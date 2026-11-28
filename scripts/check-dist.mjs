@@ -231,7 +231,7 @@ for (const { id, data } of pages) {
 	checkSelfReference(doc, id, fail);
 	checkOpening(doc, id, fail);
 	checkFootnotes(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
-	// The community section (../COMMUNITY.md): every judgment carries a link to its source.
+	// The community section (../COMMUNITY.md): every judgment links its source or names one its h2 section linked.
 	const bare = localeOf(id).dir ? id.slice(localeOf(id).dir.length + 1) : id;
 	if (bare === 'community' || bare.startsWith('community/')) {
 		checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));

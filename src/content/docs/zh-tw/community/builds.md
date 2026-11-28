@@ -37,7 +37,7 @@ sources:
 
 ## 曳爾沐
 
-|  | 叫我棉被、零號攻略組（[曳爾沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)） | 叫我棉被、零號攻略組（[曳爾沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)） |
+|  | 叫我棉被、零號攻略組（[曳爾沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)） | 叫我棉被、零號攻略組（曳爾沐攻略） |
 | --- | --- | --- |
 | 所在隊伍 | 盈蓄隊 | 創生隊 |
 | 定位 | 爆發輸出 | 爆發輸出 |
@@ -89,7 +89,7 @@ sources:
 
 ## 殘虹
 
-|  | 叫我棉被、零號攻略組（[靈可攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609)、[殘虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)） | 叫我棉被、零號攻略組（[殘虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)） |
+|  | 叫我棉被、零號攻略組（[靈可攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609)、[殘虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)） | 叫我棉被、零號攻略組（殘虹攻略） |
 | --- | --- | --- |
 | 所在隊伍 | 覆紋隊、殘虹主輸出隊 | 安魂曲 DoT 隊 |
 | 定位 | 主力輸出 | 副輸出 |
@@ -219,7 +219,7 @@ sources:
 
 ## 埃德嘉
 
-|  | 叫我棉被（[小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)） | 叫我棉被（[娜娜莉攻略](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)） |
+|  | 叫我棉被（[小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/)） | 叫我棉被（[娜娜莉攻略](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)） |
 | --- | --- | --- |
 | 所在隊伍 | — | — |
 | 定位 | 回血 | 回血 |
@@ -271,7 +271,7 @@ sources:
 
 ## 法帝婭
 
-|  | 叫我棉被（[小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)） |
+|  | 叫我棉被（[小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/)） |
 | --- | --- |
 | 所在隊伍 | — |
 | 定位 | 分攤傷害 |
@@ -311,7 +311,7 @@ sources:
 
 ## 小吱
 
-|  | 叫我棉被（[小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)） |
+|  | 叫我棉被（[小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/)） |
 | --- | --- |
 | 所在隊伍 | 盈蓄隊 |
 | 定位 | 主力輸出 |

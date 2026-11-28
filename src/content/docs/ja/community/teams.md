@@ -35,94 +35,94 @@ sources:
 
 ## 明音凛
 
-| [叫我棉被、零号攻略组，明音凛攻略](https://www.bilibili.com/video/BV1BeJC6qEAr/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，明音凛攻略](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | メンバー | 注記 |
 | --- | --- | --- |
-| [浸染チーム](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 4 人のサポートから 2 人。イロヒと早霧を両方入れるときはイロヒを「森に棲む蛍の心」にし、「音速ヘッジホッグ」はチームに 1 セットでよい |
-| [延滞チーム](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [明音凛](/ja/characters/akane-rin/) + [ハソール](/ja/characters/hathor/) + [異能者・零](/ja/characters/zero/) | 残りは任意のサポート（固定コメント） |
+| 浸染チーム | [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 4 人のサポートから 2 人。イロヒと早霧を両方入れるときはイロヒを「森に棲む蛍の心」にし、「音速ヘッジホッグ」はチームに 1 セットでよい |
+| 延滞チーム | [明音凛](/ja/characters/akane-rin/) + [ハソール](/ja/characters/hathor/) + [異能者・零](/ja/characters/zero/) | 残りは任意のサポート（固定コメント） |
 
 ## クロバネ
 
-| [叫我棉被、零号攻略组，クロバネ攻略](https://www.bilibili.com/video/BV1DaaF6AEay/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，クロバネ攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | メンバー | 注記 |
 | --- | --- | --- |
-| [クロバネメインアタッカー編成](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [クロバネ](/ja/characters/blackbird/) + [レクイエム](/ja/characters/lacrimosa/) + [翳](/ja/characters/skia/) + [早霧](/ja/characters/sakiri/) | レクイエムと翳は、任意の闇属性と相属性のキャラクターに替えられる |
+| クロバネメインアタッカー編成 | [クロバネ](/ja/characters/blackbird/) + [レクイエム](/ja/characters/lacrimosa/) + [翳](/ja/characters/skia/) + [早霧](/ja/characters/sakiri/) | レクイエムと翳は、任意の闇属性と相属性のキャラクターに替えられる |
 
 ## 残虹
 
-| [叫我棉被、零号攻略组，リンコ攻略](https://www.bilibili.com/video/BV19rtS6vEg7/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，リンコ攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | メンバー | 注記 |
 | --- | --- | --- |
-| [覆紋チーム](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [残虹](/ja/characters/zankou/) + [リンコ](/ja/characters/linko/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | イロヒ、または任意の霊属性キャラクター |
+| 覆紋チーム | [残虹](/ja/characters/zankou/) + [リンコ](/ja/characters/linko/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | イロヒ、または任意の霊属性キャラクター |
 
-| [叫我棉被、零号攻略组，残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | メンバー | 注記 |
 | --- | --- | --- |
-| [レクイエムDoTチーム](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [残虹](/ja/characters/zankou/) + [レクイエム](/ja/characters/lacrimosa/) + [早霧](/ja/characters/sakiri/) + [イロヒ](/ja/characters/iroi/) |  |
-| [残虹メインアタッカー編成](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [残虹](/ja/characters/zankou/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) + [九原](/ja/characters/jiuyuan/) | ダフォディールと九原は、任意の闇属性と霊属性のキャラクターに替えられる |
+| レクイエムDoTチーム | [残虹](/ja/characters/zankou/) + [レクイエム](/ja/characters/lacrimosa/) + [早霧](/ja/characters/sakiri/) + [イロヒ](/ja/characters/iroi/) |  |
+| 残虹メインアタッカー編成 | [残虹](/ja/characters/zankou/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) + [九原](/ja/characters/jiuyuan/) | ダフォディールと九原は、任意の闇属性と霊属性のキャラクターに替えられる |
 
 ## イロヒ
 
-| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | メンバー |
+| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | メンバー |
 | --- | --- |
-| [創生チーム](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [イロヒ](/ja/characters/iroi/) + [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ナナリ](/ja/characters/nanally/) |
+| 創生チーム | [イロヒ](/ja/characters/iroi/) + [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ナナリ](/ja/characters/nanally/) |
 
 ## 真紅
 
-| [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/) | メンバー |
+| [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | メンバー |
 | --- | --- |
-| [充蓄チーム](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
+| 充蓄チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
 ## カオス
 
-| [叫我棉被、零号攻略组，クロバネ攻略](https://www.bilibili.com/video/BV1DaaF6AEay/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，クロバネ攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | メンバー | 注記 |
 | --- | --- | --- |
-| [クロバネサブアタッカー編成 1](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [カオス](/ja/characters/chaos/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | イロヒと早霧は任意の汎用サポートに替えられる |
-| [クロバネサブアタッカー編成 2](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [カオス](/ja/characters/chaos/) + [クロバネ](/ja/characters/blackbird/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) |  |
+| クロバネサブアタッカー編成 1 | [カオス](/ja/characters/chaos/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | イロヒと早霧は任意の汎用サポートに替えられる |
+| クロバネサブアタッカー編成 2 | [カオス](/ja/characters/chaos/) + [クロバネ](/ja/characters/blackbird/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) |  |
 
 ## レクイエム
 
-| [叫我棉被、零号攻略组，リンコ攻略](https://www.bilibili.com/video/BV19rtS6vEg7/) | メンバー |
+| [叫我棉被、零号攻略组，リンコ攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | メンバー |
 | --- | --- |
-| [プラグアンドプレイ編成](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [レクイエム](/ja/characters/lacrimosa/) + [リンコ](/ja/characters/linko/) + [アドレー](/ja/characters/adler/) + [早霧](/ja/characters/sakiri/) |
+| プラグアンドプレイ編成 | [レクイエム](/ja/characters/lacrimosa/) + [リンコ](/ja/characters/linko/) + [アドレー](/ja/characters/adler/) + [早霧](/ja/characters/sakiri/) |
 
 ## ナナリ
 
-| [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/) | メンバー |
+| [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | メンバー |
 | --- | --- |
-| [創生チーム](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [ナナリ](/ja/characters/nanally/) + [九原](/ja/characters/jiuyuan/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
+| 創生チーム | [ナナリ](/ja/characters/nanally/) + [九原](/ja/characters/jiuyuan/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
 ## ハニア
 
-| [叫我棉被、零号攻略组，カオス攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/) | メンバー |
+| [叫我棉被、零号攻略组，カオス攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | メンバー |
 | --- | --- |
-| [延滞連環チーム](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [ハニア](/ja/characters/haniel/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
+| 延滞連環チーム | [ハニア](/ja/characters/haniel/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
 
 ## ハソール
 
-| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | メンバー |
+| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | メンバー |
 | --- | --- |
-| [充蓄チーム（真紅）](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [異能者・零](/ja/characters/zero/) + [イロヒ](/ja/characters/iroi/) + [真紅](/ja/characters/shinku/) |
+| 充蓄チーム（真紅） | [ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [異能者・零](/ja/characters/zero/) + [イロヒ](/ja/characters/iroi/) + [真紅](/ja/characters/shinku/) |
 
 ## 早霧
 
-| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | メンバー | 注記 |
 | --- | --- | --- |
-| [汎用直撃ダメージチーム](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [早霧](/ja/characters/sakiri/) + [ハニア](/ja/characters/haniel/) + [イロヒ](/ja/characters/iroi/) + [レクイエム](/ja/characters/lacrimosa/) | レクイエム、または任意のメインアタッカー |
+| 汎用直撃ダメージチーム | [早霧](/ja/characters/sakiri/) + [ハニア](/ja/characters/haniel/) + [イロヒ](/ja/characters/iroi/) + [レクイエム](/ja/characters/lacrimosa/) | レクイエム、または任意のメインアタッカー |
 
 ## ちぃちゃん
 
 | [叫我棉被，ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/) | メンバー |
 | --- | --- |
-| [チーム](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34) | [ちぃちゃん](/ja/characters/chiz/) + [エドガー](/ja/characters/edgar/) + [ファルディーヤ](/ja/characters/fadia/) + [アドレー](/ja/characters/adler/) |
-| [充蓄チーム](https://www.bilibili.com/video/BV1yXokBKEj4/?t=338) | [ちぃちゃん](/ja/characters/chiz/) + [ハソール](/ja/characters/hathor/) + [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/)または[ナナリ](/ja/characters/nanally/) |
-| [チーム](https://www.bilibili.com/video/BV1yXokBKEj4/?t=428) | [ちぃちゃん](/ja/characters/chiz/) + [ハソール](/ja/characters/hathor/) + [エドガー](/ja/characters/edgar/) + [九原](/ja/characters/jiuyuan/)または[ナナリ](/ja/characters/nanally/) |
+| チーム | [ちぃちゃん](/ja/characters/chiz/) + [エドガー](/ja/characters/edgar/) + [ファルディーヤ](/ja/characters/fadia/) + [アドレー](/ja/characters/adler/) |
+| 充蓄チーム | [ちぃちゃん](/ja/characters/chiz/) + [ハソール](/ja/characters/hathor/) + [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/)または[ナナリ](/ja/characters/nanally/) |
+| チーム | [ちぃちゃん](/ja/characters/chiz/) + [ハソール](/ja/characters/hathor/) + [エドガー](/ja/characters/edgar/) + [九原](/ja/characters/jiuyuan/)または[ナナリ](/ja/characters/nanally/) |
 
 ## 異能者・零
 
-| [叫我棉被、零号攻略组，カオス攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/) | メンバー |
+| [叫我棉被、零号攻略组，カオス攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | メンバー |
 | --- | --- |
-| [充蓄必殺チーム](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
-| [充蓄必殺チーム（低コスト版）](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [異能者・零](/ja/characters/zero/) + [ミント](/ja/characters/mint/) + [翳](/ja/characters/skia/) + [カオス](/ja/characters/chaos/) |
+| 充蓄必殺チーム | [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
+| 充蓄必殺チーム（低コスト版） | [異能者・零](/ja/characters/zero/) + [ミント](/ja/characters/mint/) + [翳](/ja/characters/skia/) + [カオス](/ja/characters/chaos/) |
 
 ## Exe
 
-| [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/) | メンバー | 注記 |
+| [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | メンバー | 注記 |
 | --- | --- | --- |
-| [暗星チーム](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Exe + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) | イロヒは操作が簡単、リンコは上限が高い（固定コメント） |
+| 暗星チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) | イロヒは操作が簡単、リンコは上限が高い（固定コメント） |

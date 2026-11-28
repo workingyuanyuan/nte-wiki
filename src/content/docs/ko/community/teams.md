@@ -35,94 +35,94 @@ sources:
 
 ## 아카네 린
 
-| [叫我棉被, 零号攻略组, 아카네 린 공략](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, 아카네 린 공략](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | 멤버 | 비고 |
 | --- | --- | --- |
-| [스테인 파티](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 서포터 네 명 중 두 명. 일로이와 사키리를 함께 쓰면 일로이는 「숲속 반딧불의 마음」을 쓰고, 「음속 블루 고슴도치」는 파티에 한 세트면 된다 |
-| [레모라 파티](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [아카네 린](/ko/characters/akane-rin/) + [하토르](/ko/characters/hathor/) + [이능력자·제로](/ko/characters/zero/) | 나머지는 아무 서포터(고정 댓글) |
+| 스테인 파티 | [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 서포터 네 명 중 두 명. 일로이와 사키리를 함께 쓰면 일로이는 「숲속 반딧불의 마음」을 쓰고, 「음속 블루 고슴도치」는 파티에 한 세트면 된다 |
+| 레모라 파티 | [아카네 린](/ko/characters/akane-rin/) + [하토르](/ko/characters/hathor/) + [이능력자·제로](/ko/characters/zero/) | 나머지는 아무 서포터(고정 댓글) |
 
 ## 레이븐
 
-| [叫我棉被, 零号攻略组, 레이븐 공략](https://www.bilibili.com/video/BV1DaaF6AEay/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, 레이븐 공략](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | 멤버 | 비고 |
 | --- | --- | --- |
-| [레이븐 메인 딜러 파티](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [레이븐](/ko/characters/blackbird/) + [라크리모사](/ko/characters/lacrimosa/) + [스키아](/ko/characters/skia/) + [사키리](/ko/characters/sakiri/) | 라크리모사와 스키아는 아무 암속성·상속성 캐릭터로 바꿀 수 있다 |
+| 레이븐 메인 딜러 파티 | [레이븐](/ko/characters/blackbird/) + [라크리모사](/ko/characters/lacrimosa/) + [스키아](/ko/characters/skia/) + [사키리](/ko/characters/sakiri/) | 라크리모사와 스키아는 아무 암속성·상속성 캐릭터로 바꿀 수 있다 |
 
 ## 잔홍
 
-| [叫我棉被, 零号攻略组, 링코 공략](https://www.bilibili.com/video/BV19rtS6vEg7/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, 링코 공략](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | 멤버 | 비고 |
 | --- | --- | --- |
-| [헥스 파티](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [잔홍](/ko/characters/zankou/) + [링코](/ko/characters/linko/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 일로이 또는 아무 령속성 캐릭터 |
+| 헥스 파티 | [잔홍](/ko/characters/zankou/) + [링코](/ko/characters/linko/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 일로이 또는 아무 령속성 캐릭터 |
 
-| [叫我棉被, 零号攻略组, 잔홍 공략](https://www.bilibili.com/video/BV1ksg76LETE/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, 잔홍 공략](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | 멤버 | 비고 |
 | --- | --- | --- |
-| [라크리모사 DoT 파티](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [잔홍](/ko/characters/zankou/) + [라크리모사](/ko/characters/lacrimosa/) + [사키리](/ko/characters/sakiri/) + [일로이](/ko/characters/iroi/) |  |
-| [잔홍 메인 딜러 파티](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [잔홍](/ko/characters/zankou/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) + [구원](/ko/characters/jiuyuan/) | 다포딜과 구원은 아무 암속성·령속성 캐릭터로 바꿀 수 있다 |
+| 라크리모사 DoT 파티 | [잔홍](/ko/characters/zankou/) + [라크리모사](/ko/characters/lacrimosa/) + [사키리](/ko/characters/sakiri/) + [일로이](/ko/characters/iroi/) |  |
+| 잔홍 메인 딜러 파티 | [잔홍](/ko/characters/zankou/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) + [구원](/ko/characters/jiuyuan/) | 다포딜과 구원은 아무 암속성·령속성 캐릭터로 바꿀 수 있다 |
 
 ## 일로이
 
-| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | 멤버 |
+| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 멤버 |
 | --- | --- |
-| [블라썸 파티](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [일로이](/ko/characters/iroi/) + [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [나나리](/ko/characters/nanally/) |
+| 블라썸 파티 | [일로이](/ko/characters/iroi/) + [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [나나리](/ko/characters/nanally/) |
 
 ## 신쿠
 
-| [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 멤버 |
+| [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 멤버 |
 | --- | --- |
-| [차지 파티](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
+| 차지 파티 | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
 
 ## 카오스
 
-| [叫我棉被, 零号攻略组, 레이븐 공략](https://www.bilibili.com/video/BV1DaaF6AEay/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, 레이븐 공략](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | 멤버 | 비고 |
 | --- | --- | --- |
-| [레이븐 서브 딜러 파티 1](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [카오스](/ko/characters/chaos/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 일로이와 사키리는 아무 범용 서포터로 바꿀 수 있다 |
-| [레이븐 서브 딜러 파티 2](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [카오스](/ko/characters/chaos/) + [레이븐](/ko/characters/blackbird/) + [이능력자·제로](/ko/characters/zero/) + [하토르](/ko/characters/hathor/) |  |
+| 레이븐 서브 딜러 파티 1 | [카오스](/ko/characters/chaos/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 일로이와 사키리는 아무 범용 서포터로 바꿀 수 있다 |
+| 레이븐 서브 딜러 파티 2 | [카오스](/ko/characters/chaos/) + [레이븐](/ko/characters/blackbird/) + [이능력자·제로](/ko/characters/zero/) + [하토르](/ko/characters/hathor/) |  |
 
 ## 라크리모사
 
-| [叫我棉被, 零号攻略组, 링코 공략](https://www.bilibili.com/video/BV19rtS6vEg7/) | 멤버 |
+| [叫我棉被, 零号攻略组, 링코 공략](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | 멤버 |
 | --- | --- |
-| [플러그 앤 플레이 파티](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [라크리모사](/ko/characters/lacrimosa/) + [링코](/ko/characters/linko/) + [아들러](/ko/characters/adler/) + [사키리](/ko/characters/sakiri/) |
+| 플러그 앤 플레이 파티 | [라크리모사](/ko/characters/lacrimosa/) + [링코](/ko/characters/linko/) + [아들러](/ko/characters/adler/) + [사키리](/ko/characters/sakiri/) |
 
 ## 나나리
 
-| [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 멤버 |
+| [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 멤버 |
 | --- | --- |
-| [블라썸 파티](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [나나리](/ko/characters/nanally/) + [구원](/ko/characters/jiuyuan/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
+| 블라썸 파티 | [나나리](/ko/characters/nanally/) + [구원](/ko/characters/jiuyuan/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
 
 ## 하니엘
 
-| [叫我棉被, 零号攻略组, 카오스 공략](https://www.bilibili.com/video/BV1bFLd6yEmD/) | 멤버 |
+| [叫我棉被, 零号攻略组, 카오스 공략](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 멤버 |
 | --- | --- |
-| [레모라 사이클 파티](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [하니엘](/ko/characters/haniel/) + [이능력자·제로](/ko/characters/zero/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
+| 레모라 사이클 파티 | [하니엘](/ko/characters/haniel/) + [이능력자·제로](/ko/characters/zero/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
 
 ## 하토르
 
-| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | 멤버 |
+| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 멤버 |
 | --- | --- |
-| [차지 파티 (신쿠)](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [이능력자·제로](/ko/characters/zero/) + [일로이](/ko/characters/iroi/) + [신쿠](/ko/characters/shinku/) |
+| 차지 파티 (신쿠) | [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [이능력자·제로](/ko/characters/zero/) + [일로이](/ko/characters/iroi/) + [신쿠](/ko/characters/shinku/) |
 
 ## 사키리
 
-| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 멤버 | 비고 |
 | --- | --- | --- |
-| [범용 직접 피해 파티](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) + [일로이](/ko/characters/iroi/) + [라크리모사](/ko/characters/lacrimosa/) | 라크리모사 또는 아무 메인 딜러 |
+| 범용 직접 피해 파티 | [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) + [일로이](/ko/characters/iroi/) + [라크리모사](/ko/characters/lacrimosa/) | 라크리모사 또는 아무 메인 딜러 |
 
 ## 치즈
 
 | [叫我棉被, 치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/) | 멤버 |
 | --- | --- |
-| [파티](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34) | [치즈](/ko/characters/chiz/) + [에드가](/ko/characters/edgar/) + [파디아](/ko/characters/fadia/) + [아들러](/ko/characters/adler/) |
-| [차지 파티](https://www.bilibili.com/video/BV1yXokBKEj4/?t=338) | [치즈](/ko/characters/chiz/) + [하토르](/ko/characters/hathor/) + [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) 또는 [나나리](/ko/characters/nanally/) |
-| [파티](https://www.bilibili.com/video/BV1yXokBKEj4/?t=428) | [치즈](/ko/characters/chiz/) + [하토르](/ko/characters/hathor/) + [에드가](/ko/characters/edgar/) + [구원](/ko/characters/jiuyuan/) 또는 [나나리](/ko/characters/nanally/) |
+| 파티 | [치즈](/ko/characters/chiz/) + [에드가](/ko/characters/edgar/) + [파디아](/ko/characters/fadia/) + [아들러](/ko/characters/adler/) |
+| 차지 파티 | [치즈](/ko/characters/chiz/) + [하토르](/ko/characters/hathor/) + [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) 또는 [나나리](/ko/characters/nanally/) |
+| 파티 | [치즈](/ko/characters/chiz/) + [하토르](/ko/characters/hathor/) + [에드가](/ko/characters/edgar/) + [구원](/ko/characters/jiuyuan/) 또는 [나나리](/ko/characters/nanally/) |
 
 ## 이능력자·제로
 
-| [叫我棉被, 零号攻略组, 카오스 공략](https://www.bilibili.com/video/BV1bFLd6yEmD/) | 멤버 |
+| [叫我棉被, 零号攻略组, 카오스 공략](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 멤버 |
 | --- | --- |
-| [차지 울티메이트 파티](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
-| [차지 울티메이트 파티(저비용판)](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [이능력자·제로](/ko/characters/zero/) + [민트](/ko/characters/mint/) + [스키아](/ko/characters/skia/) + [카오스](/ko/characters/chaos/) |
+| 차지 울티메이트 파티 | [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
+| 차지 울티메이트 파티(저비용판) | [이능력자·제로](/ko/characters/zero/) + [민트](/ko/characters/mint/) + [스키아](/ko/characters/skia/) + [카오스](/ko/characters/chaos/) |
 
 ## Exe
 
-| [叫我棉被, 零号攻略组, Exe 공략](https://www.bilibili.com/video/BV1zMyyzDEyG/) | 멤버 | 비고 |
+| [叫我棉被, 零号攻略组, Exe 공략](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 멤버 | 비고 |
 | --- | --- | --- |
-| [노바 파티](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Exe + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) | 일로이는 조작이 쉽고 링코는 상한이 더 높다(고정 댓글) |
+| 노바 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) | 일로이는 조작이 쉽고 링코는 상한이 더 높다(고정 댓글) |

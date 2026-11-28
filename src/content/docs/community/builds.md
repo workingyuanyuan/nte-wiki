@@ -37,7 +37,7 @@ sources:
 
 ## Elyms
 
-|  | 叫我棉被, 零号攻略组 ([Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) | 叫我棉被, 零号攻略组 ([Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) |
+|  | 叫我棉被, 零号攻略组 ([Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) | 叫我棉被, 零号攻略组 (Elyms guide) |
 | --- | --- | --- |
 | Team | Charge team | Blossom team |
 | Role | Burst DPS | Burst DPS |
@@ -89,7 +89,7 @@ sources:
 
 ## Zankou
 
-|  | 叫我棉被, 零号攻略组 ([Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609), [Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) | 叫我棉被, 零号攻略组 ([Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) |
+|  | 叫我棉被, 零号攻略组 ([Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609), [Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) | 叫我棉被, 零号攻略组 (Zankou guide) |
 | --- | --- | --- |
 | Team | Hexed team, Zankou as main DPS | Lacrimosa DoT team |
 | Role | Main DPS | Sub-DPS |
@@ -219,7 +219,7 @@ sources:
 
 ## Edgar
 
-|  | 叫我棉被 ([Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)) | 叫我棉被 ([Nanally guide](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)) |
+|  | 叫我棉被 ([Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/)) | 叫我棉被 ([Nanally guide](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)) |
 | --- | --- | --- |
 | Team | — | — |
 | Role | Healer | Healer |
@@ -271,7 +271,7 @@ sources:
 
 ## Fadia
 
-|  | 叫我棉被 ([Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)) |
+|  | 叫我棉被 ([Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/)) |
 | --- | --- |
 | Team | — |
 | Role | Damage share |
@@ -311,7 +311,7 @@ sources:
 
 ## Chiz
 
-|  | 叫我棉被 ([Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)) |
+|  | 叫我棉被 ([Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/)) |
 | --- | --- |
 | Team | Charge team |
 | Role | Main DPS |

@@ -35,94 +35,94 @@ sources:
 
 ## 明音凛
 
-| [叫我棉被、零号攻略组，明音凛攻略](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，明音凛攻略](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | 成员 | 备注 |
 | --- | --- | --- |
-| [浸染队](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[灵可](/zh-cn/characters/linko/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) | 四名辅助任选两名；伊洛伊与早雾同队时，伊洛伊改用「森林萤火之心」，队伍只需一套「音速蓝刺猬」 |
-| [延滞队](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [明音凛](/zh-cn/characters/akane-rin/) + [哈索尔](/zh-cn/characters/hathor/) + [异能者·零](/zh-cn/characters/zero/) | 再加任意辅助（置顶评论） |
+| 浸染队 | [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[灵可](/zh-cn/characters/linko/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) | 四名辅助任选两名；伊洛伊与早雾同队时，伊洛伊改用「森林萤火之心」，队伍只需一套「音速蓝刺猬」 |
+| 延滞队 | [明音凛](/zh-cn/characters/akane-rin/) + [哈索尔](/zh-cn/characters/hathor/) + [异能者·零](/zh-cn/characters/zero/) | 再加任意辅助（置顶评论） |
 
 ## 黑羽
 
-| [叫我棉被、零号攻略组，黑羽攻略](https://www.bilibili.com/video/BV1DaaF6AEay/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，黑羽攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | 成员 | 备注 |
 | --- | --- | --- |
-| [黑羽主输出队](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [黑羽](/zh-cn/characters/blackbird/) + [安魂曲](/zh-cn/characters/lacrimosa/) + [翳](/zh-cn/characters/skia/) + [早雾](/zh-cn/characters/sakiri/) | 安魂曲与翳可换成任意暗属性与相属性角色 |
+| 黑羽主输出队 | [黑羽](/zh-cn/characters/blackbird/) + [安魂曲](/zh-cn/characters/lacrimosa/) + [翳](/zh-cn/characters/skia/) + [早雾](/zh-cn/characters/sakiri/) | 安魂曲与翳可换成任意暗属性与相属性角色 |
 
 ## 残虹
 
-| [叫我棉被、零号攻略组，灵可攻略](https://www.bilibili.com/video/BV19rtS6vEg7/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，灵可攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | 成员 | 备注 |
 | --- | --- | --- |
-| [覆纹队](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [残虹](/zh-cn/characters/zankou/) + [灵可](/zh-cn/characters/linko/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊或任意灵属性角色 |
+| 覆纹队 | [残虹](/zh-cn/characters/zankou/) + [灵可](/zh-cn/characters/linko/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊或任意灵属性角色 |
 
-| [叫我棉被、零号攻略组，残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | 成员 | 备注 |
 | --- | --- | --- |
-| [安魂曲 DoT 队](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [残虹](/zh-cn/characters/zankou/) + [安魂曲](/zh-cn/characters/lacrimosa/) + [早雾](/zh-cn/characters/sakiri/) + [伊洛伊](/zh-cn/characters/iroi/) |  |
-| [残虹主输出队](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [残虹](/zh-cn/characters/zankou/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [九原](/zh-cn/characters/jiuyuan/) | 达芙蒂尔与九原可换成任意暗属性与灵属性角色 |
+| 安魂曲 DoT 队 | [残虹](/zh-cn/characters/zankou/) + [安魂曲](/zh-cn/characters/lacrimosa/) + [早雾](/zh-cn/characters/sakiri/) + [伊洛伊](/zh-cn/characters/iroi/) |  |
+| 残虹主输出队 | [残虹](/zh-cn/characters/zankou/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [九原](/zh-cn/characters/jiuyuan/) | 达芙蒂尔与九原可换成任意暗属性与灵属性角色 |
 
 ## 伊洛伊
 
-| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | 成员 |
+| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 成员 |
 | --- | --- |
-| [创生队](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [伊洛伊](/zh-cn/characters/iroi/) + [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/) + [娜娜莉](/zh-cn/characters/nanally/) |
+| 创生队 | [伊洛伊](/zh-cn/characters/iroi/) + [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/) + [娜娜莉](/zh-cn/characters/nanally/) |
 
 ## 真红
 
-| [叫我棉被、零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 成员 |
+| [叫我棉被、零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 成员 |
 | --- | --- |
-| [盈蓄队](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [真红](/zh-cn/characters/shinku/) + [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
+| 盈蓄队 | [真红](/zh-cn/characters/shinku/) + [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
 ## 卡厄斯
 
-| [叫我棉被、零号攻略组，黑羽攻略](https://www.bilibili.com/video/BV1DaaF6AEay/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，黑羽攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | 成员 | 备注 |
 | --- | --- | --- |
-| [黑羽副输出队 1](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [卡厄斯](/zh-cn/characters/chaos/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊与早雾可换成任意通用辅助 |
-| [黑羽副输出队 2](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [卡厄斯](/zh-cn/characters/chaos/) + [黑羽](/zh-cn/characters/blackbird/) + [异能者·零](/zh-cn/characters/zero/) + [哈索尔](/zh-cn/characters/hathor/) |  |
+| 黑羽副输出队 1 | [卡厄斯](/zh-cn/characters/chaos/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊与早雾可换成任意通用辅助 |
+| 黑羽副输出队 2 | [卡厄斯](/zh-cn/characters/chaos/) + [黑羽](/zh-cn/characters/blackbird/) + [异能者·零](/zh-cn/characters/zero/) + [哈索尔](/zh-cn/characters/hathor/) |  |
 
 ## 安魂曲
 
-| [叫我棉被、零号攻略组，灵可攻略](https://www.bilibili.com/video/BV19rtS6vEg7/) | 成员 |
+| [叫我棉被、零号攻略组，灵可攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | 成员 |
 | --- | --- |
-| [即插即用队](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [安魂曲](/zh-cn/characters/lacrimosa/) + [灵可](/zh-cn/characters/linko/) + [阿德勒](/zh-cn/characters/adler/) + [早雾](/zh-cn/characters/sakiri/) |
+| 即插即用队 | [安魂曲](/zh-cn/characters/lacrimosa/) + [灵可](/zh-cn/characters/linko/) + [阿德勒](/zh-cn/characters/adler/) + [早雾](/zh-cn/characters/sakiri/) |
 
 ## 娜娜莉
 
-| [叫我棉被、零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 成员 |
+| [叫我棉被、零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 成员 |
 | --- | --- |
-| [创生队](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [娜娜莉](/zh-cn/characters/nanally/) + [九原](/zh-cn/characters/jiuyuan/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
+| 创生队 | [娜娜莉](/zh-cn/characters/nanally/) + [九原](/zh-cn/characters/jiuyuan/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
 ## 哈尼娅
 
-| [叫我棉被、零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/) | 成员 |
+| [叫我棉被、零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 成员 |
 | --- | --- |
-| [延滞环合队](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [哈尼娅](/zh-cn/characters/haniel/) + [异能者·零](/zh-cn/characters/zero/) + [哈索尔](/zh-cn/characters/hathor/) + [卡厄斯](/zh-cn/characters/chaos/) |
+| 延滞环合队 | [哈尼娅](/zh-cn/characters/haniel/) + [异能者·零](/zh-cn/characters/zero/) + [哈索尔](/zh-cn/characters/hathor/) + [卡厄斯](/zh-cn/characters/chaos/) |
 
 ## 哈索尔
 
-| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | 成员 |
+| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 成员 |
 | --- | --- |
-| [盈蓄队（真红）](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) + [异能者·零](/zh-cn/characters/zero/) + [伊洛伊](/zh-cn/characters/iroi/) + [真红](/zh-cn/characters/shinku/) |
+| 盈蓄队（真红） | [哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) + [异能者·零](/zh-cn/characters/zero/) + [伊洛伊](/zh-cn/characters/iroi/) + [真红](/zh-cn/characters/shinku/) |
 
 ## 早雾
 
-| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 成员 | 备注 |
 | --- | --- | --- |
-| [通用直伤队](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [早雾](/zh-cn/characters/sakiri/) + [哈尼娅](/zh-cn/characters/haniel/) + [伊洛伊](/zh-cn/characters/iroi/) + [安魂曲](/zh-cn/characters/lacrimosa/) | 安魂曲或任意主力输出 |
+| 通用直伤队 | [早雾](/zh-cn/characters/sakiri/) + [哈尼娅](/zh-cn/characters/haniel/) + [伊洛伊](/zh-cn/characters/iroi/) + [安魂曲](/zh-cn/characters/lacrimosa/) | 安魂曲或任意主力输出 |
 
 ## 小吱
 
 | [叫我棉被，小吱攻略](https://www.bilibili.com/video/BV1yXokBKEj4/) | 成员 |
 | --- | --- |
-| [队伍](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34) | [小吱](/zh-cn/characters/chiz/) + [埃德嘉](/zh-cn/characters/edgar/) + [法帝娅](/zh-cn/characters/fadia/) + [阿德勒](/zh-cn/characters/adler/) |
-| [盈蓄队](https://www.bilibili.com/video/BV1yXokBKEj4/?t=338) | [小吱](/zh-cn/characters/chiz/) + [哈索尔](/zh-cn/characters/hathor/) + [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/)或[娜娜莉](/zh-cn/characters/nanally/) |
-| [队伍](https://www.bilibili.com/video/BV1yXokBKEj4/?t=428) | [小吱](/zh-cn/characters/chiz/) + [哈索尔](/zh-cn/characters/hathor/) + [埃德嘉](/zh-cn/characters/edgar/) + [九原](/zh-cn/characters/jiuyuan/)或[娜娜莉](/zh-cn/characters/nanally/) |
+| 队伍 | [小吱](/zh-cn/characters/chiz/) + [埃德嘉](/zh-cn/characters/edgar/) + [法帝娅](/zh-cn/characters/fadia/) + [阿德勒](/zh-cn/characters/adler/) |
+| 盈蓄队 | [小吱](/zh-cn/characters/chiz/) + [哈索尔](/zh-cn/characters/hathor/) + [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/)或[娜娜莉](/zh-cn/characters/nanally/) |
+| 队伍 | [小吱](/zh-cn/characters/chiz/) + [哈索尔](/zh-cn/characters/hathor/) + [埃德嘉](/zh-cn/characters/edgar/) + [九原](/zh-cn/characters/jiuyuan/)或[娜娜莉](/zh-cn/characters/nanally/) |
 
 ## 异能者·零
 
-| [叫我棉被、零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/) | 成员 |
+| [叫我棉被、零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 成员 |
 | --- | --- |
-| [盈蓄大招队](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/) + [哈索尔](/zh-cn/characters/hathor/) + [卡厄斯](/zh-cn/characters/chaos/) |
-| [低配版盈蓄大招队](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [异能者·零](/zh-cn/characters/zero/) + [薄荷](/zh-cn/characters/mint/) + [翳](/zh-cn/characters/skia/) + [卡厄斯](/zh-cn/characters/chaos/) |
+| 盈蓄大招队 | [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/) + [哈索尔](/zh-cn/characters/hathor/) + [卡厄斯](/zh-cn/characters/chaos/) |
+| 低配版盈蓄大招队 | [异能者·零](/zh-cn/characters/zero/) + [薄荷](/zh-cn/characters/mint/) + [翳](/zh-cn/characters/skia/) + [卡厄斯](/zh-cn/characters/chaos/) |
 
 ## Exe
 
-| [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/) | 成员 | 备注 |
+| [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 成员 | 备注 |
 | --- | --- | --- |
-| [黯星队](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Exe + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[灵可](/zh-cn/characters/linko/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊操作简单，灵可上限更高（置顶评论） |
+| 黯星队 | Exe + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[灵可](/zh-cn/characters/linko/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊操作简单，灵可上限更高（置顶评论） |

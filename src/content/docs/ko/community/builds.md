@@ -37,7 +37,7 @@ sources:
 
 ## 엘림
 
-|  | 叫我棉被, 零号攻略组 ([엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) | 叫我棉被, 零号攻略组 ([엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) |
+|  | 叫我棉被, 零号攻略组 ([엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) | 叫我棉被, 零号攻略组 (엘림 공략) |
 | --- | --- | --- |
 | 파티 | 차지 파티 | 블라썸 파티 |
 | 역할 | 버스트 딜러 | 버스트 딜러 |
@@ -89,7 +89,7 @@ sources:
 
 ## 잔홍
 
-|  | 叫我棉被, 零号攻略组 ([링코 공략](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609), [잔홍 공략](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) | 叫我棉被, 零号攻略组 ([잔홍 공략](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) |
+|  | 叫我棉被, 零号攻略组 ([링코 공략](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609), [잔홍 공략](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) | 叫我棉被, 零号攻略组 (잔홍 공략) |
 | --- | --- | --- |
 | 파티 | 헥스 파티, 잔홍 메인 딜러 파티 | 라크리모사 DoT 파티 |
 | 역할 | 메인 딜러 | 서브 딜러 |
@@ -219,7 +219,7 @@ sources:
 
 ## 에드가
 
-|  | 叫我棉被 ([치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)) | 叫我棉被 ([나나리 공략](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)) |
+|  | 叫我棉被 ([치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/)) | 叫我棉被 ([나나리 공략](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)) |
 | --- | --- | --- |
 | 파티 | — | — |
 | 역할 | 회복 | 회복 |
@@ -271,7 +271,7 @@ sources:
 
 ## 파디아
 
-|  | 叫我棉被 ([치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)) |
+|  | 叫我棉被 ([치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/)) |
 | --- | --- |
 | 파티 | — |
 | 역할 | 피해 분담 |
@@ -311,7 +311,7 @@ sources:
 
 ## 치즈
 
-|  | 叫我棉被 ([치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)) |
+|  | 叫我棉被 ([치즈 공략](https://www.bilibili.com/video/BV1yXokBKEj4/)) |
 | --- | --- |
 | 파티 | 차지 파티 |
 | 역할 | 메인 딜러 |

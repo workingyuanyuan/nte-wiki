@@ -37,7 +37,7 @@ sources:
 
 ## イェルム
 
-|  | 叫我棉被、零号攻略组（[イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)） | 叫我棉被、零号攻略组（[イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)） |
+|  | 叫我棉被、零号攻略组（[イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)） | 叫我棉被、零号攻略组（イェルム攻略） |
 | --- | --- | --- |
 | チーム | 充蓄チーム | 創生チーム |
 | 役割 | バーストアタッカー | バーストアタッカー |
@@ -89,7 +89,7 @@ sources:
 
 ## 残虹
 
-|  | 叫我棉被、零号攻略组（[リンコ攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609)、[残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)） | 叫我棉被、零号攻略组（[残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)） |
+|  | 叫我棉被、零号攻略组（[リンコ攻略](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609)、[残虹攻略](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)） | 叫我棉被、零号攻略组（残虹攻略） |
 | --- | --- | --- |
 | チーム | 覆紋チーム、残虹メインアタッカー編成 | レクイエムDoTチーム |
 | 役割 | メインアタッカー | サブアタッカー |
@@ -219,7 +219,7 @@ sources:
 
 ## エドガー
 
-|  | 叫我棉被（[ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)） | 叫我棉被（[ナナリ攻略](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)） |
+|  | 叫我棉被（[ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/)） | 叫我棉被（[ナナリ攻略](https://www.bilibili.com/video/BV1ybo8BPEpx/#reply297114644609)） |
 | --- | --- | --- |
 | チーム | — | — |
 | 役割 | 回復 | 回復 |
@@ -271,7 +271,7 @@ sources:
 
 ## ファルディーヤ
 
-|  | 叫我棉被（[ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)） |
+|  | 叫我棉被（[ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/)） |
 | --- | --- |
 | チーム | — |
 | 役割 | ダメージ分担 |
@@ -311,7 +311,7 @@ sources:
 
 ## ちぃちゃん
 
-|  | 叫我棉被（[ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34)） |
+|  | 叫我棉被（[ちぃちゃん攻略](https://www.bilibili.com/video/BV1yXokBKEj4/)） |
 | --- | --- |
 | チーム | 充蓄チーム |
 | 役割 | メインアタッカー |

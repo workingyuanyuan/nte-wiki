@@ -35,94 +35,94 @@ sources:
 
 ## Akane Rin
 
-| [叫我棉被, 零号攻略组, Akane Rin guide](https://www.bilibili.com/video/BV1BeJC6qEAr/) | Members | Note |
+| [叫我棉被, 零号攻略组, Akane Rin guide](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | Members | Note |
 | --- | --- | --- |
-| [Stain team](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [Akane Rin](/characters/akane-rin/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | Two of the four supports; with Iroi and Sakiri together, Iroi takes Fireflies and the Forest and the team needs one Speedy Hedgehog |
-| [Remora team](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | [Akane Rin](/characters/akane-rin/) + [Hathor](/characters/hathor/) + [Esper Zero](/characters/zero/) | Plus any support (pinned comment) |
+| Stain team | [Akane Rin](/characters/akane-rin/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | Two of the four supports; with Iroi and Sakiri together, Iroi takes Fireflies and the Forest and the team needs one Speedy Hedgehog |
+| Remora team | [Akane Rin](/characters/akane-rin/) + [Hathor](/characters/hathor/) + [Esper Zero](/characters/zero/) | Plus any support (pinned comment) |
 
 ## Blackbird
 
-| [叫我棉被, 零号攻略组, Blackbird guide](https://www.bilibili.com/video/BV1DaaF6AEay/) | Members | Note |
+| [叫我棉被, 零号攻略组, Blackbird guide](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | Members | Note |
 | --- | --- | --- |
-| [Blackbird as main DPS](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [Blackbird](/characters/blackbird/) + [Lacrimosa](/characters/lacrimosa/) + [Skia](/characters/skia/) + [Sakiri](/characters/sakiri/) | Lacrimosa and Skia: any Chaos character and any Lakshana character can stand in |
+| Blackbird as main DPS | [Blackbird](/characters/blackbird/) + [Lacrimosa](/characters/lacrimosa/) + [Skia](/characters/skia/) + [Sakiri](/characters/sakiri/) | Lacrimosa and Skia: any Chaos character and any Lakshana character can stand in |
 
 ## Zankou
 
-| [叫我棉被, 零号攻略组, Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/) | Members | Note |
+| [叫我棉被, 零号攻略组, Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | Members | Note |
 | --- | --- | --- |
-| [Hexed team](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [Zankou](/characters/zankou/) + [Linko](/characters/linko/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | Iroi, or any Anima character |
+| Hexed team | [Zankou](/characters/zankou/) + [Linko](/characters/linko/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | Iroi, or any Anima character |
 
-| [叫我棉被, 零号攻略组, Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/) | Members | Note |
+| [叫我棉被, 零号攻略组, Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | Members | Note |
 | --- | --- | --- |
-| [Lacrimosa DoT team](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [Zankou](/characters/zankou/) + [Lacrimosa](/characters/lacrimosa/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |  |
-| [Zankou as main DPS](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601) | [Zankou](/characters/zankou/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) + [Jiuyuan](/characters/jiuyuan/) | Daffodill and Jiuyuan: any Chaos character and any Anima character can stand in |
+| Lacrimosa DoT team | [Zankou](/characters/zankou/) + [Lacrimosa](/characters/lacrimosa/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |  |
+| Zankou as main DPS | [Zankou](/characters/zankou/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) + [Jiuyuan](/characters/jiuyuan/) | Daffodill and Jiuyuan: any Chaos character and any Anima character can stand in |
 
 ## Iroi
 
-| [叫我棉被, 零号攻略组, Iroi guide](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | Members |
+| [叫我棉被, 零号攻略组, Iroi guide](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | Members |
 | --- | --- |
-| [Blossom team](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [Iroi](/characters/iroi/) + [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Nanally](/characters/nanally/) |
+| Blossom team | [Iroi](/characters/iroi/) + [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Nanally](/characters/nanally/) |
 
 ## Shinku
 
-| [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/) | Members |
+| [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | Members |
 | --- | --- |
-| [Charge team](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
+| Charge team | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
 
 ## Chaos
 
-| [叫我棉被, 零号攻略组, Blackbird guide](https://www.bilibili.com/video/BV1DaaF6AEay/) | Members | Note |
+| [叫我棉被, 零号攻略组, Blackbird guide](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | Members | Note |
 | --- | --- | --- |
-| [Blackbird as sub-DPS 1](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [Chaos](/characters/chaos/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | Iroi and Sakiri: any general support can stand in |
-| [Blackbird as sub-DPS 2](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | [Chaos](/characters/chaos/) + [Blackbird](/characters/blackbird/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) |  |
+| Blackbird as sub-DPS 1 | [Chaos](/characters/chaos/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | Iroi and Sakiri: any general support can stand in |
+| Blackbird as sub-DPS 2 | [Chaos](/characters/chaos/) + [Blackbird](/characters/blackbird/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) |  |
 
 ## Lacrimosa
 
-| [叫我棉被, 零号攻略组, Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/) | Members |
+| [叫我棉被, 零号攻略组, Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | Members |
 | --- | --- |
-| [Plug-and-play team](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609) | [Lacrimosa](/characters/lacrimosa/) + [Linko](/characters/linko/) + [Adler](/characters/adler/) + [Sakiri](/characters/sakiri/) |
+| Plug-and-play team | [Lacrimosa](/characters/lacrimosa/) + [Linko](/characters/linko/) + [Adler](/characters/adler/) + [Sakiri](/characters/sakiri/) |
 
 ## Nanally
 
-| [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/) | Members |
+| [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | Members |
 | --- | --- |
-| [Blossom team](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | [Nanally](/characters/nanally/) + [Jiuyuan](/characters/jiuyuan/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
+| Blossom team | [Nanally](/characters/nanally/) + [Jiuyuan](/characters/jiuyuan/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
 
 ## Haniel
 
-| [叫我棉被, 零号攻略组, Chaos guide](https://www.bilibili.com/video/BV1bFLd6yEmD/) | Members |
+| [叫我棉被, 零号攻略组, Chaos guide](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | Members |
 | --- | --- |
-| [Remora Cycle team](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [Haniel](/characters/haniel/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
+| Remora Cycle team | [Haniel](/characters/haniel/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
 
 ## Hathor
 
-| [叫我棉被, 零号攻略组, Iroi guide](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | Members |
+| [叫我棉被, 零号攻略组, Iroi guide](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | Members |
 | --- | --- |
-| [Charge team (Shinku)](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Esper Zero](/characters/zero/) + [Iroi](/characters/iroi/) + [Shinku](/characters/shinku/) |
+| Charge team (Shinku) | [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Esper Zero](/characters/zero/) + [Iroi](/characters/iroi/) + [Shinku](/characters/shinku/) |
 
 ## Sakiri
 
-| [叫我棉被, 零号攻略组, Iroi guide](https://www.bilibili.com/video/BV1Hfgm6eE2A/) | Members | Note |
+| [叫我棉被, 零号攻略组, Iroi guide](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | Members | Note |
 | --- | --- | --- |
-| [General direct-damage team](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | [Sakiri](/characters/sakiri/) + [Haniel](/characters/haniel/) + [Iroi](/characters/iroi/) + [Lacrimosa](/characters/lacrimosa/) | Lacrimosa, or any main DPS |
+| General direct-damage team | [Sakiri](/characters/sakiri/) + [Haniel](/characters/haniel/) + [Iroi](/characters/iroi/) + [Lacrimosa](/characters/lacrimosa/) | Lacrimosa, or any main DPS |
 
 ## Chiz
 
 | [叫我棉被, Chiz guide](https://www.bilibili.com/video/BV1yXokBKEj4/) | Members |
 | --- | --- |
-| [Team](https://www.bilibili.com/video/BV1yXokBKEj4/?t=34) | [Chiz](/characters/chiz/) + [Edgar](/characters/edgar/) + [Fadia](/characters/fadia/) + [Adler](/characters/adler/) |
-| [Charge team](https://www.bilibili.com/video/BV1yXokBKEj4/?t=338) | [Chiz](/characters/chiz/) + [Hathor](/characters/hathor/) + [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) or [Nanally](/characters/nanally/) |
-| [Team](https://www.bilibili.com/video/BV1yXokBKEj4/?t=428) | [Chiz](/characters/chiz/) + [Hathor](/characters/hathor/) + [Edgar](/characters/edgar/) + [Jiuyuan](/characters/jiuyuan/) or [Nanally](/characters/nanally/) |
+| Team | [Chiz](/characters/chiz/) + [Edgar](/characters/edgar/) + [Fadia](/characters/fadia/) + [Adler](/characters/adler/) |
+| Charge team | [Chiz](/characters/chiz/) + [Hathor](/characters/hathor/) + [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) or [Nanally](/characters/nanally/) |
+| Team | [Chiz](/characters/chiz/) + [Hathor](/characters/hathor/) + [Edgar](/characters/edgar/) + [Jiuyuan](/characters/jiuyuan/) or [Nanally](/characters/nanally/) |
 
 ## Esper Zero
 
-| [叫我棉被, 零号攻略组, Chaos guide](https://www.bilibili.com/video/BV1bFLd6yEmD/) | Members |
+| [叫我棉被, 零号攻略组, Chaos guide](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | Members |
 | --- | --- |
-| [Charge Ultimate team](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
-| [Charge Ultimate team, budget version](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | [Esper Zero](/characters/zero/) + [Mint](/characters/mint/) + [Skia](/characters/skia/) + [Chaos](/characters/chaos/) |
+| Charge Ultimate team | [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
+| Charge Ultimate team, budget version | [Esper Zero](/characters/zero/) + [Mint](/characters/mint/) + [Skia](/characters/skia/) + [Chaos](/characters/chaos/) |
 
 ## Exe
 
-| [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/) | Members | Note |
+| [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Members | Note |
 | --- | --- | --- |
-| [Nova team](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) | Iroi is the simpler pick; Linko has the higher ceiling (pinned comment) |
+| Nova team | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) | Iroi is the simpler pick; Linko has the higher ceiling (pinned comment) |

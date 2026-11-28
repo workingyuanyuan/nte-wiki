@@ -8,9 +8,10 @@ after scripts/to-zh-cn.py, which leaves community/ alone: this script writes zh-
 game's Simplified names.
 
 records/community/sources.json holds one record per guide video; records/community/claims.json one
-record per team and per character card of a guide's summary picture (一图流), with the id of the
-creator's comment under the video that carries the picture (`reply`) or the second of the video
-(`at`). A claim keeps the creator's own text in Simplified Chinese (arcs, stats, skill order, with the
+record per team and per character card of a guide's summary picture (一图流), and per piece of
+advice, with the id of the creator's comment under the video that carries it (`reply`) or the second
+of the video (`at`). A page links each source once per section, not each claim: the second stays in
+the records. A claim keeps the creator's own text in Simplified Chinese (arcs, stats, skill order, with the
 creator's operators > ≈ = ≥ /), and every name in it must resolve here against the site's records:
 characters against the character pages, Arcs against records/arcs.json, cartridge sets and Exe
 (no page yet) against records/community/names.json. An unknown name stops the build.
@@ -303,27 +304,27 @@ ACTS = {  # the guides' words for one action in a rotation, beyond the four skil
 
 G = {  # strings of the character guide pages
     'en': dict(title='{name} guide', pull='Pulls and Awakenings', teams='Teams and rotations', build='Arcs and cartridges', play='Playing tips',
-               awak='Awakening {n}', res='Resonance {n}', gain='Gain ({who})', cond='Conditions', at='Video', item='Item',
+               awak='Awakening {n}', res='Resonance {n}', gain='Gain ({who})', cond='Conditions', item='Item',
                advice='Advice ({who})', rotation='Rotation', reason='Reason', tip='Tip', then=' → ', step='{who}: {acts}',
                desc='Bilibili creators\' advice on {name}: pulls, Awakening gains, team rotations, Arcs, cartridges and tips.',
                caveat='Every gain is the creator\'s own estimate under the conditions in its row, for the game version the creator played.'),
     'zh-tw': dict(title='{name}攻略', pull='抽取與覺醒', teams='配隊與出招順序', build='弧盤與卡帶', play='操作技巧',
-                  awak='覺醒 {n}', res='共鳴 {n}', gain='收益（{who}）', cond='條件', at='影片', item='項目',
+                  awak='覺醒 {n}', res='共鳴 {n}', gain='收益（{who}）', cond='條件', item='項目',
                   advice='建議（{who}）', rotation='出招順序', reason='理由', tip='技巧', then=' → ', step='{who}：{acts}',
                   desc='Bilibili 攻略創作者的{name}攻略：抽取與覺醒收益、配隊出招順序、弧盤與卡帶、操作技巧。',
                   caveat='每項收益都是創作者在該列條件下、於其所玩版本的估算。'),
     'zh-cn': dict(title='{name}攻略', pull='抽取与觉醒', teams='配队与出招顺序', build='弧盘与卡带', play='操作技巧',
-                  awak='觉醒 {n}', res='共鸣 {n}', gain='收益（{who}）', cond='条件', at='视频', item='项目',
+                  awak='觉醒 {n}', res='共鸣 {n}', gain='收益（{who}）', cond='条件', item='项目',
                   advice='建议（{who}）', rotation='出招顺序', reason='理由', tip='技巧', then=' → ', step='{who}：{acts}',
                   desc='Bilibili 攻略创作者的{name}攻略：抽取与觉醒收益、配队出招顺序、弧盘与卡带、操作技巧。',
                   caveat='每项收益都是创作者在该行条件下、于其所玩版本的估算。'),
     'ja': dict(title='{name}攻略', pull='入手と覚醒', teams='編成と立ち回り', build='弧盤とカートリッジ', play='操作のコツ',
-               awak='覚醒{n}', res='共振{n}', gain='効果（{who}）', cond='条件', at='動画', item='項目',
+               awak='覚醒{n}', res='共振{n}', gain='効果（{who}）', cond='条件', item='項目',
                advice='推奨（{who}）', rotation='立ち回り', reason='理由', tip='コツ', then=' → ', step='{who}：{acts}',
                desc='Bilibiliの攻略投稿者による{name}の攻略：入手と覚醒の効果、編成の立ち回り、弧盤とカートリッジ、操作のコツ。',
                caveat='各効果は投稿者がその行の条件で、プレイしたバージョンについて見積もった値である。'),
     'ko': dict(title='{name} 공략', pull='획득과 각성', teams='파티와 로테이션', build='아크와 카트리지', play='조작 팁',
-               awak='각성 {n}', res='공명 {n}', gain='효과({who})', cond='조건', at='영상', item='항목',
+               awak='각성 {n}', res='공명 {n}', gain='효과({who})', cond='조건', item='항목',
                advice='추천({who})', rotation='로테이션', reason='이유', tip='팁', then=' → ', step='{who}: {acts}',
                desc='Bilibili 공략 제작자의 {name} 공략: 획득과 각성 효과, 파티 로테이션, 아크와 카트리지, 조작 팁.',
                caveat='각 효과는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전을 기준으로 추정한 값이다.'),
@@ -396,9 +397,11 @@ def table(head, rows):
     return '\n'.join(out) + '\n'
 
 
-def at(s, c):
-    """Where a claim is shown: the creator's comment under the video, or the video at the second."""
-    return f"{s['url']}#reply{c['reply']}" if 'reply' in c else f"{s['url']}?t={c['at']}"
+def where(s, cs):
+    """The one link of a section to a source: the creator's comment when every claim of the section
+    comes from that comment, else the video. Each claim's second stays in the records only."""
+    replies = {c.get('reply') for c in cs}
+    return f"{s['url']}#reply{replies.pop()}" if len(replies) == 1 and None not in replies else s['url']
 
 
 def main():
@@ -616,8 +619,9 @@ def main():
                 for c in (c for c in cs if c['source'] == sid):
                     members = ' + '.join(t['any_one'].join(name(x) for x in alt) if len(alt) > 1 else name(alt[0]) for alt in c['slugs'])
                     label = team_label(c['label']) if c['label'] else t['team']
-                    rows.append([f'[{label}]({at(s, c)})', members] + ([c.get('note', {}).get(lang, '')] if notes else []))
-                head = [f"[{who(s)}，{guide(s)}]({s['url']})" if lang in ZH else f"[{who(s)}, {guide(s)}]({s['url']})", t['members']] + ([t['note']] if notes else [])
+                    rows.append([label, members] + ([c.get('note', {}).get(lang, '')] if notes else []))
+                url = where(s, [c for c in cs if c['source'] == sid])
+                head = [f"[{who(s)}，{guide(s)}]({url})" if lang in ZH else f"[{who(s)}, {guide(s)}]({url})", t['members']] + ([t['note']] if notes else [])
                 body += [table(head, rows)]
         n_teams = len(mains)
         write('teams.md', t['teams'], t['teams_desc'].format(n=n_teams), applies(team_srcs), t['teams_caveat'], team_srcs, aliases('teams', lang), '\n'.join(body))
@@ -640,10 +644,18 @@ def main():
                     same[2].append(c)
                 else:
                     cols.append([key, [c], [c]])
-            heads = []
+            heads, linked = [], set()
             for _, cs, _all in cols:
                 s0 = sources[cs[0]['source']]
-                links = t['sep'].join(f"[{guide(sources[c['source']])}]({at(sources[c['source']], c)})" for c in cs)
+                parts = []
+                for c in cs:
+                    s1 = sources[c['source']]
+                    if s1['id'] in linked:
+                        parts.append(guide(s1))
+                    else:
+                        linked.add(s1['id'])
+                        parts.append(f"[{guide(s1)}]({where(s1, [x for col in cols for x in col[2] if x['source'] == s1['id']])})")
+                links = t['sep'].join(parts)
                 heads.append(f"{who(s0)}（{links}）" if lang in ZH else f"{who(s0)} ({links})")
             rows = []
             labels = [t['in_team'], t['role'], t['arcs'], t['cart'], t['cart_main'], t['sub'], t['talents'], t['skills']]
@@ -684,8 +696,6 @@ def main():
             srcs_g = sorted({c['source']: sources[c['source']] for c in cs}.values(), key=lambda s: s['published'], reverse=True)
             awk = chars[subj][lang]['awakenings']
 
-            def when(s, c):
-                return f"[{c['at'] // 60}:{c['at'] % 60:02d}]({at(s, c)})"
 
             def item_label(item):
                 if 'awakening' in item:
@@ -714,19 +724,22 @@ def main():
             body = []
             for s in srcs_g:
                 mine = [c for c in cs if c['source'] == s['id']]
-                who_ = f"[{who(s)}]({s['url']})"
+                # Each section links the source once, in its first table's header (COMMUNITY.md).
+                def sec(cs_):
+                    return [f"[{who(s)}]({where(s, cs_)})", who(s)]
                 kinds = {'rotation': g['rotation'], 'reason': g['reason'], 'tip': g['tip'], 'pull': g['tip']}
                 # pulls and Awakenings
                 pulls = [c for c in mine if c['kind'] == 'pull']
                 gains = [c for c in mine if c['kind'] == 'gain' and ({'awakening', 'resonance'} & set(c['item']))]
                 if pulls or gains:
                     body += [f"## {g['pull']}", '']
+                    hw = sec(pulls + gains)
                     if pulls:
-                        body += [table([g['advice'].format(who=who_), g['at']], [[row_text(c), when(s, c)] for c in pulls])]
+                        body += [table([g['advice'].format(who=hw.pop(0) if len(hw) > 1 else hw[0])], [[row_text(c)] for c in pulls])]
                     if gains:
                         gains.sort(key=lambda c: (c['item'].get('awakening', 0) + 10 * c['item'].get('resonance', 0) // 3))
-                        body += [table([g['item'], g['gain'].format(who=who_), g['cond'], g['at']],
-                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang), when(s, c)] for c in gains])]
+                        body += [table([g['item'], g['gain'].format(who=hw.pop(0) if len(hw) > 1 else hw[0]), g['cond']],
+                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang)] for c in gains])]
                 # teams, in the order of the guide's own team list
                 # A team the guide leaves unnamed is keyed "@<second>" and headed by its members.
                 teams_s = {(c['label'] or f"@{c['at']}"): c for c in claims if c['kind'] == 'team' and c['source'] == s['id']}
@@ -736,6 +749,7 @@ def main():
                 team_rows = {lab: [c for c in mine if c.get('team') == lab or c.get('topic') == 'team:' + lab] for lab in labels}
                 if any(team_rows.values()):
                     body += [f"## {g['teams']}", '']
+                    hw = sec([c for lab in labels for c in team_rows[lab]])
                     for lab in labels:
                         if not team_rows[lab]:
                             continue
@@ -745,20 +759,21 @@ def main():
                             head_ = sep.join('/'.join(plain(slug_of(n)) for n in m) for m in teams_s[lab]['members'])
                         else:
                             head_ = team_label(lab)
-                        body += [f'### {head_}', '', table(['', who_, g['at']], [[kinds[c['kind']], row_text(c), when(s, c)] for c in rows])]
+                        body += [f'### {head_}', '', table(['', hw.pop(0) if len(hw) > 1 else hw[0]], [[kinds[c['kind']], row_text(c)] for c in rows])]
                 # Arcs and cartridges
                 bgains = [c for c in mine if c['kind'] == 'gain' and ({'arc', 'cartridge'} & set(c['item']))]
                 breasons = [c for c in mine if c.get('topic') == 'build']
                 if bgains or breasons:
                     body += [f"## {g['build']}", '']
+                    hw = sec(bgains + breasons)
                     if bgains:
-                        body += [table([g['item'], g['gain'].format(who=who_), g['cond'], g['at']],
-                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang), when(s, c)] for c in sorted(bgains, key=lambda c: c['at'])])]
+                        body += [table([g['item'], g['gain'].format(who=hw.pop(0) if len(hw) > 1 else hw[0]), g['cond']],
+                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang)] for c in sorted(bgains, key=lambda c: c['at'])])]
                     if breasons:
-                        body += [table(['', who_, g['at']], [[kinds[c['kind']], row_text(c), when(s, c)] for c in sorted(breasons, key=lambda c: c['at'])])]
+                        body += [table(['', hw.pop(0) if len(hw) > 1 else hw[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(breasons, key=lambda c: c['at'])])]
                 play = [c for c in mine if c.get('topic') == 'play']
                 if play:
-                    body += [f"## {g['play']}", '', table(['', who_, g['at']], [[kinds[c['kind']], row_text(c), when(s, c)] for c in sorted(play, key=lambda c: c['at'])])]
+                    body += [f"## {g['play']}", '', table(['', sec(play)[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(play, key=lambda c: c['at'])])]
             name_ = plain(subj)
             others = [G[x]['title'].format(name=chars[subj][x]['name']) for x in LANGS if x != lang]
             write(f'{subj}.md', g['title'].format(name=name_), g['desc'].format(name=name_), applies(srcs_g), g['caveat'], srcs_g,
