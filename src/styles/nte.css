@@ -575,6 +575,18 @@ site-search button[data-open-modal] {
 	margin: 0.4rem 6px 1.25rem 1.75rem;
 	box-shadow: 6px 6px 0 var(--nte-pink);
 }
+/* A character with two forms (Esper Zero) shows both portraits side by side in one frame. */
+.sl-markdown-content p:has(> img[src*='/art/characters/'] + img) {
+	--portrait: min(50%, 24rem);
+	display: flex;
+	border: 1px solid var(--nte-line);
+	background: var(--nte-card);
+	line-height: 0;
+}
+.sl-markdown-content p:has(> img[src*='/art/characters/'] + img) > img {
+	display: block;
+	width: 50%;
+}
 .sl-markdown-content .answer + p:has(> img[src*='/art/characters/']) + .sl-heading-wrapper {
 	margin-top: 1.5rem;
 	padding-top: 0;
@@ -606,6 +618,9 @@ site-search button[data-open-modal] {
 		float: none;
 		width: min(100%, 18rem);
 		margin: 0 auto 1.5rem;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/characters/'] + img) {
+		width: min(100%, 24rem);
 	}
 }
 
