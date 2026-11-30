@@ -49,9 +49,6 @@ sources:
 | Level cap | A character cannot pass the player's Hunter Level[^1] |
 | Awakenings | Six per character, one per duplicate, chosen in any order; Resonances at 3 and 6 Awakenings. Awakenings in use can be swapped or removed at any time.[^2] |
 
-[^1]: [Prydwen, Character Progression guide](https://www.prydwen.gg/neverness-to-everness/guides/character-progression)
-[^2]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23), 6:52](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=412)
-
 ## Character EXP
 
 | Item | Use | Sources |

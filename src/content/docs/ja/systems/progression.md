@@ -49,9 +49,6 @@ sources:
 | レベル上限 | キャラはプレイヤーのハンターレベルを超えられない[^1] |
 | 覚醒 | キャラごとに6つあり、重複1体につき1つを好きな順番で選ぶ。覚醒3つと6つで共振が開放される。有効にした覚醒はいつでも入れ替えたり外したりできる。[^2] |
 
-[^1]: [Prydwen、キャラ育成ガイド](https://www.prydwen.gg/neverness-to-everness/guides/character-progression)
-[^2]: [叫我棉被、ナナリ攻略動画、Bilibili、簡体字中国語（2026-04-23）、6:52](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=412)
-
 ## キャラEXP
 
 | アイテム | 用途 | 入手方法 |

@@ -49,9 +49,6 @@ sources:
 | 等级上限 | 角色等级不能超过玩家的猎人等级[^1] |
 | 觉醒 | 每名角色 6 项，每取得一个重复角色解锁一项，顺序自选；觉醒数达 3 与 6 时解锁共鸣。已启用的觉醒可随时更换或卸下。[^2] |
 
-[^1]: [Prydwen 的角色养成指南（英文）](https://www.prydwen.gg/neverness-to-everness/guides/character-progression)
-[^2]: [叫我棉被，娜娜莉攻略影片，Bilibili（简体中文，2026-04-23），6:52](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=412)
-
 ## 角色经验
 
 | 物品 | 用途 | 来源 |

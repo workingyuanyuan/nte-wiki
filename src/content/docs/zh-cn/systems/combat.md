@@ -55,16 +55,9 @@ sources:
 
 游戏资料中有四名角色带有「持续伤害」角色标签：[阿德勒](/zh-cn/characters/adler/)、[白藏](/zh-cn/characters/baicang/)、[安魂曲](/zh-cn/characters/lacrimosa/)与[残虹](/zh-cn/characters/zankou/)。只有游戏判定为持续伤害的伤害才能吃到持续伤害加成（例如[早雾](/zh-cn/characters/sakiri/)的被动），而角色标签是实际辨别的依据：技能每秒造成伤害本身不代表它属于持续伤害。[^1]
 
-[^1]: [零号攻略组，伤害乘区解析影片，Bilibili（简体中文，2026-06-21）](https://www.bilibili.com/video/BV13ijt6gEF4/)
-
 敌人身上的抗性降低与攻击者的无视抗性相加，且游戏内未标注哪些效果属于独立乘区。[^1]心灵伤害无视防御力，「轨外之境」以外多数敌人的防御力为 600 + 6 × 敌人等级，抗性高于 60% 时则改用另一条更陡的曲线。[^2]心灵伤害不会无视抗性：敌人另有心灵抗性，通常与其他属性抗性相同。[^3][法帝娅](/zh-cn/characters/fadia/)造成的心灵伤害可受伤害加成影响，通用增伤与心灵伤害加成皆然；黯星则不受影响，因为所有异能环合都不受伤害加成影响。
 
-[^2]: [NGA 论坛玩家分析：伤害与异能环合机制（简体中文，2026-11-21 读取）](https://bbs.nga.cn/read.php?tid=46659382)
-[^3]: [零号攻略组，环合结算机制影片，Bilibili（简体中文，2026-06-25）](https://www.bilibili.com/video/BV1E97868EJ7/)
-
 「浊燃」等持续伤害的暴击率固定为 50%，再提高暴击率也没有收益。[^4]
-
-[^4]: [叫我棉被、零号攻略组，残虹攻略影片，Bilibili（简体中文，2026-08-13），10:36](https://www.bilibili.com/video/BV1ksg76LETE/?t=636)
 
 ## 倾陷
 
@@ -102,6 +95,10 @@ sources:
 
 极轨终结动画播放期间，敌人的行动、计时器、增益持续时间与技能冷却都会停止；队员已经打出的动作则照常打完，刚切到后台的角色也一样。[^5][^6][^7]
 
-[^5]: [叫我棉被，娜娜莉攻略影片，Bilibili（简体中文，2026-04-23），12:36](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=756)
-[^6]: [叫我棉被、零号攻略组，安魂曲攻略影片，Bilibili（简体中文，2026-05-28），1:35](https://www.bilibili.com/video/BV1BNGS6KEXm/?t=95)
-[^7]: [叫我棉被、零号攻略组，灵可攻略影片，Bilibili（简体中文，2026-09-03），15:11](https://www.bilibili.com/video/BV19rtS6vEg7/?t=911)
+[^1]: [零号攻略组，伤害乘区解析影片，Bilibili（简体中文，2026-06-21）](https://www.bilibili.com/video/BV13ijt6gEF4/)
+[^2]: [NGA 论坛玩家分析：伤害与异能环合机制（简体中文，2026-11-21 读取）](https://bbs.nga.cn/read.php?tid=46659382)
+[^3]: [零号攻略组，环合结算机制影片，Bilibili（简体中文，2026-06-25）](https://www.bilibili.com/video/BV1E97868EJ7/)
+[^4]: [叫我棉被、零号攻略组，残虹攻略影片，Bilibili（简体中文，2026-08-13）](https://www.bilibili.com/video/BV1ksg76LETE/)
+[^5]: [叫我棉被，娜娜莉攻略影片，Bilibili（简体中文，2026-04-23）](https://www.bilibili.com/video/BV1ybo8BPEpx/)
+[^6]: [叫我棉被、零号攻略组，安魂曲攻略影片，Bilibili（简体中文，2026-05-28）](https://www.bilibili.com/video/BV1BNGS6KEXm/)
+[^7]: [叫我棉被、零号攻略组，灵可攻略影片，Bilibili（简体中文，2026-09-03）](https://www.bilibili.com/video/BV19rtS6vEg7/)

@@ -43,8 +43,6 @@ sources:
 | Set effect | 2 and 4 Modules of the shapes the Cartridge lists activate its 2-piece and 4-piece effects |
 | Character bonus | Each character gains a stat for every Module of one type |
 
-[^1]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23), 5:24](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=324)
-
 ## Where they come from
 
 | Item | Source |
@@ -66,8 +64,6 @@ Cartridges and Modules follow the same rules:
 | Beetle Coin cost | 1 coin per 50 EXP of Manhole items used, or per 50 base EXP of a piece fed in. Coins spent on EXP beyond the level cap are not refunded |
 | EXP beyond the cap | Comes back as Manhole items; any remainder under 1,000 is lost |
 | Dismantling | EXP from upgrades comes back in full as Manhole items, with 80% of its coins. Base EXP comes back as Manhole items, or as Carrota of the piece's rarity: 12 for a Cartridge, 8 for a Module |
-
-[^2]: [NGA forum, player test of Cartridge and Module EXP, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46767393)
 
 ## Module types
 
@@ -127,3 +123,6 @@ Six sets add damage of one attribute; six serve any character.
 | [Skia](/characters/skia/) | Type III | ATK Bonus +10% |
 | [Zankou](/characters/zankou/) | Type III | CRIT DMG +16% |
 | [Esper Zero](/characters/zero/) | Type III | ATK Bonus +10% |
+
+[^1]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23)](https://www.bilibili.com/video/BV1ybo8BPEpx/)
+[^2]: [NGA forum, player test of Cartridge and Module EXP, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46767393)

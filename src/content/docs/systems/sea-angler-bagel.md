@@ -45,9 +45,6 @@ Sea Angler is the fishing hobby, one of the Hethereau Hobbies. It opens at City 
 
 Sources disagree on the City Stamina cost: GameWith gives 1 point per fish, while the NGA analysis says the cost differs by species. A Fish Market sale spends extra City Stamina in line with its higher price; fish still sell for Scale Coins when City Stamina runs out, without the Fons; and bait raises the odds of certain fish but cannot bring a fish the spot does not have.[^1] Fishing level 10 allows trading Scale Coins for Beetle Coins.[^2]
 
-[^1]: [NGA forum, player analysis including fishing, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46659382)
-[^2]: [GameWith, Sea Angler guide](https://gamewith.net/nte/74127)
-
 [Version 1.2](/versions/1-2/) added fish tanks at home.
 
 ## Bagel
@@ -64,8 +61,9 @@ Reacting to other players' posts pays up to 2,000 Praise Jam a day, without post
 
 The game tallies these reactions once a day, so the Praise Jam shows up the following day.[^3]
 
-[^3]: [GameWith, Bagel and Praise Jam guide](https://gamewith.net/nte/76018)
-
 Your own posts earn Praise Jam on top of that. Each day the game scores your posts at 5 points per view, 30 per like and 60 per comment, follow or bookmark, then converts the score in steps with falling rates. 950 points give 400 Praise Jam, 5,716 give 1,199, 14,798 give 1,999, and the daily maximum is 13,998 at 1,128,000 points.[^4]
 
+[^1]: [NGA forum, player analysis including fishing, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46659382)
+[^2]: [GameWith, Sea Angler guide](https://gamewith.net/nte/74127)
+[^3]: [GameWith, Bagel and Praise Jam guide](https://gamewith.net/nte/76018)
 [^4]: [NGA forum, Praise Jam rules, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46921946)

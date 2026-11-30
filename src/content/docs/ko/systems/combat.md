@@ -55,16 +55,9 @@ sources:
 
 게임 데이터에서 역할 태그 「지속 피해형」을 가진 캐릭터는 [아들러](/ko/characters/adler/), [백장](/ko/characters/baicang/), [라크리모사](/ko/characters/lacrimosa/), [잔홍](/ko/characters/zankou/) 4명이다. [사키리](/ko/characters/sakiri/)의 패시브 같은 지속 피해 보너스는 게임이 지속 피해로 분류한 피해에만 적용되며, 실제로는 역할 태그로 구별하는 것이 확실하다. 매초 피해를 주는 스킬이라고 해서 그것만으로 지속 피해가 되지는 않는다.[^1]
 
-[^1]: [零号攻略组, 피해 배율 해설 영상, Bilibili, 간체 중국어(2026-06-21)](https://www.bilibili.com/video/BV13ijt6gEF4/)
-
 적에게 건 저항 감소와 공격자의 저항 무시는 더해지며, 게임은 어떤 효과가 독립 배율인지 표시하지 않는다.[^1] 정신 피해는 방어력을 무시하고, 「궤도 너머」 밖의 적 대부분은 방어력이 600 + 6 × 레벨이며, 60%를 넘는 저항은 더 가파른 별도의 곡선을 따른다.[^2] 정신 피해는 저항은 무시하지 않는다. 적에게는 정신 피해 저항이 따로 있으며, 보통 다른 속성 저항과 같다.[^3] [파디아](/ko/characters/fadia/)의 정신 피해는 범용 피해 보너스와 정신 피해 보너스를 모두 받지만, 노바는 받지 않는다. 어떤 이능 사이클 반응도 피해 보너스를 받지 않기 때문이다.
 
-[^2]: [NGA 포럼, 피해와 에스퍼 사이클 메커니즘에 관한 플레이어 분석, 간체 중국어(2026-11-21 열람)](https://bbs.nga.cn/read.php?tid=46659382)
-[^3]: [零号攻略组, 사이클 정산 방식 해설 영상, Bilibili, 간체 중국어(2026-06-25)](https://www.bilibili.com/video/BV1E97868EJ7/)
-
 「스코치」 같은 지속 피해는 치명 확률이 50%로 고정되어, 치명 확률을 올려도 효과가 없다.[^4]
-
-[^4]: [叫我棉被·零号攻略组, 잔홍 공략 영상, Bilibili, 중국어 간체(2026-08-13), 10:36](https://www.bilibili.com/video/BV1ksg76LETE/?t=636)
 
 ## 붕괴
 
@@ -102,6 +95,10 @@ sources:
 
 울티메이트 연출 중에는 적의 행동, 타이머, 버프 지속 시간, 스킬 쿨타임이 멈춘다. 파티원이 이미 시작한 동작은 끝까지 이어지며, 방금 교체되어 나간 캐릭터도 마찬가지다.[^5][^6][^7]
 
-[^5]: [叫我棉被, 나나리 공략 영상, Bilibili, 중국어 간체(2026-04-23), 12:36](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=756)
-[^6]: [叫我棉被·零号攻略组, 라크리모사 공략 영상, Bilibili, 중국어 간체(2026-05-28), 1:35](https://www.bilibili.com/video/BV1BNGS6KEXm/?t=95)
-[^7]: [叫我棉被·零号攻略组, 링코 공략 영상, Bilibili, 중국어 간체(2026-09-03), 15:11](https://www.bilibili.com/video/BV19rtS6vEg7/?t=911)
+[^1]: [零号攻略组, 피해 배율 해설 영상, Bilibili, 간체 중국어(2026-06-21)](https://www.bilibili.com/video/BV13ijt6gEF4/)
+[^2]: [NGA 포럼, 피해와 에스퍼 사이클 메커니즘에 관한 플레이어 분석, 간체 중국어(2026-11-21 열람)](https://bbs.nga.cn/read.php?tid=46659382)
+[^3]: [零号攻略组, 사이클 정산 방식 해설 영상, Bilibili, 간체 중국어(2026-06-25)](https://www.bilibili.com/video/BV1E97868EJ7/)
+[^4]: [叫我棉被·零号攻略组, 잔홍 공략 영상, Bilibili, 중국어 간체(2026-08-13)](https://www.bilibili.com/video/BV1ksg76LETE/)
+[^5]: [叫我棉被, 나나리 공략 영상, Bilibili, 중국어 간체(2026-04-23)](https://www.bilibili.com/video/BV1ybo8BPEpx/)
+[^6]: [叫我棉被·零号攻略组, 라크리모사 공략 영상, Bilibili, 중국어 간체(2026-05-28)](https://www.bilibili.com/video/BV1BNGS6KEXm/)
+[^7]: [叫我棉被·零号攻略组, 링코 공략 영상, Bilibili, 중국어 간체(2026-09-03)](https://www.bilibili.com/video/BV19rtS6vEg7/)

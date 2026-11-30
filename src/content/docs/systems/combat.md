@@ -55,16 +55,9 @@ In Beyond the Rails an enemy's DEF is 540 + 6 × its level, so a level 80 charac
 
 Four characters carry the role tag "DoT" in the game data: [Adler](/characters/adler/), [Baicang](/characters/baicang/), [Lacrimosa](/characters/lacrimosa/) and [Zankou](/characters/zankou/). Only damage the game classes as DoT gains DoT bonuses such as [Sakiri](/characters/sakiri/)'s passive, and the role tag is the practical way to tell: a skill that hurts every second is not DoT by that alone.[^1]
 
-[^1]: [零号攻略组, video on damage multipliers, Bilibili, in Simplified Chinese (2026-06-21)](https://www.bilibili.com/video/BV13ijt6gEF4/)
-
 RES reduction on the enemy and RES ignore on the attacker add up, and the game does not mark which effects are independent multipliers.[^1] Mental damage ignores DEF, most enemies outside Beyond the Rails have 600 + 6 × level DEF, and resistance above 60% follows a different, steeper curve.[^2] Mental damage does not ignore RES: enemies have a Mental RES of their own, usually equal to their other resistances.[^3] [Fadia](/characters/fadia/)'s Mental damage takes DMG bonuses, General and Mental alike; Nova's does not, because no Esper Cycle reaction does.
 
-[^2]: [NGA forum, player analysis of damage and Esper Cycle mechanics, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46659382)
-[^3]: [零号攻略组, video on how Esper Cycles resolve, Bilibili, in Simplified Chinese (2026-06-25)](https://www.bilibili.com/video/BV1E97868EJ7/)
-
 Damage over time such as Scorch has a fixed Crit Rate of 50%, so more Crit Rate does nothing for it.[^4]
-
-[^4]: [叫我棉被 and 零号攻略组, Zankou guide video, Bilibili, in Simplified Chinese (2026-08-13), 10:36](https://www.bilibili.com/video/BV1ksg76LETE/?t=636)
 
 ## Break
 
@@ -102,6 +95,10 @@ Each action has a fixed base energy, which attack, damage and crits do not chang
 
 While an Ultimate's animation plays, enemies' actions, timers, buff durations and skill cooldowns stop. Actions that party members have already started play to their end, those of a character just switched out included.[^5][^6][^7]
 
-[^5]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23), 12:36](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=756)
-[^6]: [叫我棉被 and 零号攻略组, Lacrimosa guide video, Bilibili, in Simplified Chinese (2026-05-28), 1:35](https://www.bilibili.com/video/BV1BNGS6KEXm/?t=95)
-[^7]: [叫我棉被 and 零号攻略组, Linko guide video, Bilibili, in Simplified Chinese (2026-09-03), 15:11](https://www.bilibili.com/video/BV19rtS6vEg7/?t=911)
+[^1]: [零号攻略组, video on damage multipliers, Bilibili, in Simplified Chinese (2026-06-21)](https://www.bilibili.com/video/BV13ijt6gEF4/)
+[^2]: [NGA forum, player analysis of damage and Esper Cycle mechanics, in Simplified Chinese (read 2026-11-21)](https://bbs.nga.cn/read.php?tid=46659382)
+[^3]: [零号攻略组, video on how Esper Cycles resolve, Bilibili, in Simplified Chinese (2026-06-25)](https://www.bilibili.com/video/BV1E97868EJ7/)
+[^4]: [叫我棉被 and 零号攻略组, Zankou guide video, Bilibili, in Simplified Chinese (2026-08-13)](https://www.bilibili.com/video/BV1ksg76LETE/)
+[^5]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23)](https://www.bilibili.com/video/BV1ybo8BPEpx/)
+[^6]: [叫我棉被 and 零号攻略组, Lacrimosa guide video, Bilibili, in Simplified Chinese (2026-05-28)](https://www.bilibili.com/video/BV1BNGS6KEXm/)
+[^7]: [叫我棉被 and 零号攻略组, Linko guide video, Bilibili, in Simplified Chinese (2026-09-03)](https://www.bilibili.com/video/BV19rtS6vEg7/)

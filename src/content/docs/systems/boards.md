@@ -96,8 +96,6 @@ sources:
 
 The counter toward a guaranteed limited S-Class character carries over from one Limited Board to the next, while Arc programs and the Standard Board keep counters of their own.[^1] That counter is not the roll count of a Perks page.
 
-[^1]: [Prydwen, banners page (standard banner)](https://www.prydwen.gg/neverness-to-everness/banners)
-
 ## Board history
 
 All times are UTC+8. A run starts after the maintenance of its first day and ends at 05:59 on its last day.
@@ -148,3 +146,5 @@ The first runs of "Bright Moon Special" and "Nocturne Special", in Versions 1.0 
 | --- | --- | --- |
 | S-Class Standard Character Selection Box | Version 1.2 Summer Special Gift Pack, by mail; City Tycoon "Puka Membership Program" in Version 1.4 | Sakiri, Baicang, Hathor, Fadia, Daffodill or Jiuyuan |
 | "Puka Membership" S-Class Arc Selection Box | City Tycoon "Puka Membership Program" in Version 1.4 | Reality Refuge, Youthful Fantasy, Good Boy's Grand Adventure, Camellia Society, Raging Flames, Blow up the Crowd, Tears Beneath the Mask, Eternal Waltz or Song of the Whale |
+
+[^1]: [Prydwen, banners page (standard banner)](https://www.prydwen.gg/neverness-to-everness/banners)
