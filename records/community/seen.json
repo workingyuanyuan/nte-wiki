@@ -1,5 +1,5 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries published more than twice the watch window ago.",
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago; `pnpm scout release` deletes one.",
  "seen": [
   {
    "id": "BV1UAn36aEFy",
@@ -18,14 +18,6 @@
    "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
   },
   {
-   "id": "BV1Js486QECh",
-   "published": "2026-11-05",
-   "decided": "2026-12-01 18:05",
-   "creator": "带侠虎",
-   "title": "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流",
-   "reason": "Elyms already has a version 1.5 guide (mianbei-elyms) while other characters lack one"
-  },
-  {
    "id": "BV1SSxZ6LEWU",
    "published": "2026-11-05",
    "decided": "2026-12-01 18:05",
@@ -40,14 +32,6 @@
    "creator": "叫我棉被",
    "title": "【異環】曳爾沐全攻略！盈蓄&延滯雙體系輔助 配隊養成＋保姆級操作講解",
    "reason": "YouTube upload of a source already taken (mianbei-elyms, BV1Czxo6AEBF)"
-  },
-  {
-   "id": "BV1Y4y2zjEeH",
-   "published": "2026-11-26",
-   "decided": "2026-12-01 18:05",
-   "creator": "大宅鱼儿",
-   "title": "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！",
-   "reason": "Exe already has a version 1.5 guide (mianbei-exe) while other characters lack one"
   }
  ]
 }
