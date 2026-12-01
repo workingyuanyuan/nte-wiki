@@ -1,4 +1,62 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries published more than twice the watch window ago.",
- "seen": []
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV1N4Ji6FEmV",
+   "published": "2026-10-17",
+   "decided": "2026-12-01 19:39",
+   "creator": "",
+   "title": "",
+   "reason": "Roster-wide team and build overview (version 1.4, pinned summary pictures for every character): build_community.py renders only single-character guides",
+   "held": true
+  },
+  {
+   "id": "BV1UAn36aEFy",
+   "published": "2026-10-18",
+   "decided": "2026-12-01 18:05",
+   "creator": "喵喵菌儿",
+   "title": "【异环1.4】盖棺定论!半周年最新强度榜从夯到拉攻略",
+   "reason": "Version 1.4 tier list; the same creator published a version 1.5 tier list (BV15ysg6nEW4)"
+  },
+  {
+   "id": "BV1wUx769EoL",
+   "published": "2026-10-28",
+   "decided": "2026-12-01 18:05",
+   "creator": "叫我棉被",
+   "title": "【异环】1.5前瞻省流 这是彻底放飞自我了?！电子后室？都市开坦克！曳尔沐+EXE解析",
+   "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
+  },
+  {
+   "id": "BV1SSxZ6LEWU",
+   "published": "2026-11-05",
+   "decided": "2026-12-01 18:05",
+   "creator": "绝不是dd",
+   "title": "异环1.5版本强度榜，曳尔沐正式上线，真红/明音体系巨大加强",
+   "reason": "Replaced by the same creator's later version 1.5 tier list (BV1pBykzpE1M, second half of 1.5)"
+  },
+  {
+   "id": "yt:B2qKLkMUXtY",
+   "published": "2026-11-10",
+   "decided": "2026-12-01 18:05",
+   "creator": "叫我棉被",
+   "title": "【異環】曳爾沐全攻略！盈蓄&延滯雙體系輔助 配隊養成＋保姆級操作講解",
+   "reason": "YouTube upload of a source already taken (mianbei-elyms, BV1Czxo6AEBF)"
+  },
+  {
+   "id": "BV15ysg6nEW4",
+   "published": "2026-11-17",
+   "decided": "2026-12-01 19:26",
+   "creator": "",
+   "title": "",
+   "reason": "Tier list (version 1.5); the community section carries no tier lists"
+  },
+  {
+   "id": "BV1pBykzpE1M",
+   "published": "2026-11-26",
+   "decided": "2026-12-01 19:26",
+   "creator": "",
+   "title": "",
+   "reason": "Tier list (version 1.5, second half); the community section carries no tier lists"
+  }
+ ]
 }

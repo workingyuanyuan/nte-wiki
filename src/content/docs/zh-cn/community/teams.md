@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服；9 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28 读取）"
-lastVerified: 2026-11-28
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服；11 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01 读取）"
+lastVerified: 2026-12-01
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅鱼儿，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili，带侠虎，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili，叫我棉被、零号攻略组，2026-11-05）"
@@ -64,6 +68,10 @@ sources:
 | 创生队 | [伊洛伊](/zh-cn/characters/iroi/) + [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/) + [娜娜莉](/zh-cn/characters/nanally/) |
 
 ## 真红
+
+| [带侠虎，曳尔沐攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 成员 | 备注 |
+| --- | --- | --- |
+| 盈蓄队 | [真红](/zh-cn/characters/shinku/) + [伊洛伊](/zh-cn/characters/iroi/) + [曳尔沐](/zh-cn/characters/elyms/) + [哈索尔](/zh-cn/characters/hathor/)或[明音凛](/zh-cn/characters/akane-rin/) |  |
 
 | [叫我棉被、零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 成员 |
 | --- | --- |
@@ -122,6 +130,10 @@ sources:
 | 低配版盈蓄大招队 | [异能者·零](/zh-cn/characters/zero/) + [薄荷](/zh-cn/characters/mint/) + [翳](/zh-cn/characters/skia/) + [卡厄斯](/zh-cn/characters/chaos/) |
 
 ## Exe
+
+| [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成员 |
+| --- | --- |
+| 队伍 | Exe + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[灵可](/zh-cn/characters/linko/) + [早雾](/zh-cn/characters/sakiri/) |
 
 | [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 成员 | 备注 |
 | --- | --- | --- |

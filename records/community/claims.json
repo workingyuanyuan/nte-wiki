@@ -2,6 +2,553 @@
  "_about": "One record per team and per character card of a guide's one-image summary, read from the picture of the creator's pinned comment (`reply`, the comment id) or from the video (`at`, the second). `team`: `label` is the creator's name for the team, `members` one list per slot (any one of those listed), `note` the creator's condition, in each language. `build`: one card as printed, in the creator's Simplified Chinese with the creator's operators (> ≈ = ≥ /; names separated by spaces only are not ranked): `team` the team the card stands under (none where the picture lists cards apart from the teams), `role`, `arcs`, `cartridge` (the cartridge set), `main` (the cartridge main stat), `sub` (sub-stats), `talents` (天赋1 and 天赋2 are the character's Passive 1 and 2), `skills` (skill level order), `note` the creator's condition beside the card, in each language. Two independent readers transcribed each picture; every difference was settled against the picture at full resolution.",
  "claims": [
   {
+   "source": "dazhaiyuer-exe",
+   "at": 90,
+   "kind": "team",
+   "label": "",
+   "members": [
+    [
+     "EXE"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "伊洛伊",
+     "灵可"
+    ],
+    [
+     "早雾"
+    ]
+   ]
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "team:@90",
+   "at": 36,
+   "text": {
+    "en": "The team is built to fill Exe's energy gauge fast, so that after starting his Ultimate he can attack rapidly.",
+    "zh-tw": "配隊的核心是讓 EXE 快速攢滿能量條，開大招後能快速打出攻擊。",
+    "ja": "編成の要は、Exeのエネルギーゲージを素早く溜め、EXレール終結を発動した後に素早く攻撃を繰り出せるようにすることである。",
+    "ko": "파티의 핵심은 Exe의 에너지 게이지를 빠르게 채워, 울티메이트를 발동한 뒤 빠르게 공격을 퍼부을 수 있게 하는 것이다.",
+    "zh-cn": "配队的核心是让 EXE 快速攒满能量条，开大招后能快速打出攻击。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "team:@90",
+   "at": 42,
+   "text": {
+    "en": "Passive 1 lifts Exe's rating straight to SS when the team sets off Nova, and a higher rating fills the gauge faster, so the team wants a character who sets off Nova quickly.",
+    "zh-tw": "被動 1 在隊伍觸發「黯星」時把 EXE 的評分直接升到 SS，評分越高攢能量條越快，所以要找能快速觸發「黯星」的角色。",
+    "ja": "パッシブ1はチームが暗星を起こすとExeの評価を一気にSSへ上げ、評価が高いほどゲージが早く溜まるため、暗星を素早く起こせるキャラクターが欲しい。",
+    "ko": "패시브 1은 파티가 노바를 일으키면 Exe의 평가를 곧바로 SS로 올리고, 평가가 높을수록 게이지가 빨리 차므로 노바를 빠르게 일으키는 캐릭터가 필요하다.",
+    "zh-cn": "被动 1 在队伍触发「黯星」时把 EXE 的评分直接升到 SS，评分越高攒能量条越快，所以要找能快速触发「黯星」的角色。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "team:@90",
+   "at": 62,
+   "text": {
+    "en": "{char:黑羽} fits best: she sets off Nova quickly, and her summons stack Passive 2's DMG bonus, which needs a summoner besides Exe; the other two slots take supports.",
+    "zh-tw": "{char:黑羽}最合適：她能快速觸發「黯星」，她的召喚物也能疊加被動 2 的增傷，而被動 2 需要 EXE 以外還有一名能召喚的角色；其餘兩個位置選輔助。",
+    "ja": "{char:黑羽}が最適：暗星を素早く起こせるうえ、召喚物でパッシブ2のダメージアップを重ねられる。パッシブ2にはExe以外にも召喚できるキャラクターが要る。残り2枠はサポートを選ぶ。",
+    "ko": "{char:黑羽}가 가장 잘 맞는다. 노바를 빠르게 일으키고, 소환물로 패시브 2의 피해 증가를 쌓을 수 있는데, 패시브 2에는 Exe 외에 소환하는 캐릭터가 하나 더 필요하다. 나머지 두 자리는 서포터로 채운다.",
+    "zh-cn": "{char:黑羽}最合适：她能快速触发「黯星」，她的召唤物也能叠加被动 2 的增伤，而被动 2 需要 EXE 以外还有一名能召唤的角色；其余两个位置选辅助。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "en": "Skill levels: Basic Attack first, then Skill, Ultimate and Support Skill (rated S, S−, A and B).",
+    "zh-tw": "技能升級：普通攻擊優先，其次技能、極軌終結、支援技能（評為 S、S−、A、B）。",
+    "ja": "スキルのレベル上げ：通常攻撃が最優先、次にバイレールスキル、EXレール終結、サポートスキル（評価S、S−、A、B）。",
+    "ko": "스킬 레벨: 일반 공격이 먼저, 그다음 바이레일 스킬, 울티메이트, 서포트 스킬 순이다(평가 S, S−, A, B).",
+    "zh-cn": "技能升级：普通攻击优先，其次技能、极轨终结、支援技能（评为 S、S−、A、B）。"
+   },
+   "at": 94
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 96,
+   "text": {
+    "en": "Basic Attack comes first: it is Exe's core damage, both while filling the gauge and after the Ultimate.",
+    "zh-tw": "普通攻擊優先：無論前期攢能量條還是開大招後輸出都離不開普攻，是 EXE 最關鍵的核心輸出。",
+    "ja": "通常攻撃が最優先：ゲージを溜める段階でもEXレール終結後の攻撃でも欠かせない、Exeの中核となるダメージ源である。",
+    "ko": "일반 공격이 먼저다. 게이지를 채울 때도 울티메이트 후 딜을 넣을 때도 빠질 수 없는 Exe의 핵심 딜이다.",
+    "zh-cn": "普通攻击优先：无论前期攒能量条还是开大招后输出都离不开普攻，是 EXE 最关键的核心输出。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 104,
+   "text": {
+    "en": "The Skill comes second: by Passive 2 every hit of his clones (数字残像) shortens its cooldown, so it can be used often.",
+    "zh-tw": "技能排第二：依被動 2，「數字殘像」每次攻擊造成傷害都會縮短技能冷卻，所以能頻繁施放。",
+    "ja": "バイレールスキルが2番目：パッシブ2により分身（数字残像）の攻撃が当たるたびにクールタイムが短くなり、頻繁に使える。",
+    "ko": "바이레일 스킬이 두 번째다. 패시브 2에 따라 분신(数字残像)의 공격이 적중할 때마다 쿨타임이 줄어 자주 쓸 수 있다.",
+    "zh-cn": "技能排第二：依被动 2，「数字残像」每次攻击造成伤害都会缩短技能冷却，所以能频繁施放。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 117,
+   "text": {
+    "en": "The signature Arc {arc:虚线彼方} comes first: besides ATK and CRIT DMG it raises his summons' damage, and each Chaos hit raises the damage of every summon on the field, {char:黑羽}'s too, up to 10 stacks for 20 s, refreshed on each new stack, in effect a lasting buff.",
+    "zh-tw": "專屬弧盤{arc:虚线彼方}優先：除了攻擊力與暴擊傷害，還提高裝備者召喚物的傷害；每造成一次暗屬性傷害，再額外提高全場召喚物的傷害，{char:黑羽}的召喚物也吃得到，最高 10 層、持續 20 秒且可重複刷新，相當於常駐增益。",
+    "ja": "専用弧盤{arc:虚线彼方}が最優先：攻撃力とクリティカルダメージに加えて召喚物のダメージを上げ、闇ダメージを与えるたびに場の全召喚物のダメージも上がる。{char:黑羽}の召喚物も対象で、最大10層、20秒、重ねるたびに更新されるため実質常時のバフになる。",
+    "ko": "전용 아크 {arc:虚线彼方}가 먼저다. 공격력과 치명 피해에 더해 소환물 피해를 올리고, 암속성 피해를 줄 때마다 필드의 모든 소환물 피해도 올린다. {char:黑羽}의 소환물도 받으며 최대 10중첩, 20초, 쌓을 때마다 갱신되어 사실상 상시 버프다.",
+    "zh-cn": "专属弧盘{arc:虚线彼方}优先：除了攻击力与暴击伤害，还提高装备者召唤物的伤害；每造成一次暗属性伤害，再额外提高全场召唤物的伤害，{char:黑羽}的召唤物也吃得到，最高 10 层、持续 20 秒且可重复刷新，相当于常驻增益。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 143,
+   "text": {
+    "en": "Short of pulls, {char:娜娜莉}'s {arc:预备备} stands in: Exe keeps using Basic Attacks after his Ultimate, and it raises Basic Attack damage by 15% after the Ultimate and, with Skill and Ultimate alternating, damage to bosses by 10%.",
+    "zh-tw": "抽數不足時可用{char:娜娜莉}的{arc:预备备}替代：EXE 放完大招後要不斷普攻，它在施放極軌終結後提高普通攻擊傷害 15%，穿插技能與極軌終結還能讓對 Boss 傷害提高 10%。",
+    "ja": "ガチャの回数が足りなければ{char:娜娜莉}の{arc:预备备}で代用できる：ExeはEXレール終結の後に通常攻撃を続けるが、これは終結後の通常攻撃ダメージを15%上げ、スキルと終結を交互に使えばボスへのダメージも10%上げる。",
+    "ko": "뽑기 횟수가 부족하면 {char:娜娜莉}의 {arc:预备备}로 대체할 수 있다. Exe는 울티메이트 후 일반 공격을 계속 쓰는데, 이 아크는 울티메이트 후 일반 공격 피해를 15% 올리고 스킬과 울티메이트를 번갈아 쓰면 보스에게 주는 피해도 10% 올린다.",
+    "zh-cn": "抽数不足时可用{char:娜娜莉}的{arc:预备备}替代：EXE 放完大招后要不断普攻，它在施放极轨终结后提高普通攻击伤害 15%，穿插技能与极轨终结还能让对 Boss 伤害提高 10%。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 163,
+   "text": {
+    "en": "After those, the common {arc:不屈之绵}: 22% more damage, 28% against enemies below 50% HP.",
+    "zh-tw": "再來是常見的{arc:不屈之绵}：傷害提高 22%，敵人生命值低於 50% 時提升至 28%。",
+    "ja": "その次はよく使われる{arc:不屈之绵}：ダメージ22%アップ、HP50%未満の敵には28%になる。",
+    "ko": "그다음은 흔히 쓰는 {arc:不屈之绵}: 피해 22% 증가, 생명력 50% 미만인 적에게는 28%가 된다.",
+    "zh-cn": "再来是常见的{arc:不屈之绵}：伤害提高 22%，敌人生命值低于 50% 时提升至 28%。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 171,
+   "text": {
+    "en": "The cartridge set is {cart:迪亚波罗斯}, with little else to choose: Chaos DMG, and its 4-piece ignores 12% of the enemy's Chaos RES, 24% when the wearer takes part in setting off Nova.",
+    "zh-tw": "卡帶首選{cart:迪亚波罗斯}，沒有太多其他選擇：增加暗屬性傷害，四件套無視敵人 12% 暗屬性異能抗性，裝備者參與觸發「黯星」時提升至 24%。",
+    "ja": "カートリッジは{cart:迪亚波罗斯}一択に近い：闇ダメージが上がり、4セットで敵の闇耐性を12%無視、装備者が暗星の発生に関わると24%になる。",
+    "ko": "카트리지는 {cart:迪亚波罗斯} 외에 고를 것이 많지 않다. 암속성 피해가 오르고 4세트는 적의 암속성 저항을 12% 무시하며, 착용자가 노바 발동에 참여하면 24%가 된다.",
+    "zh-cn": "卡带首选{cart:迪亚波罗斯}，没有太多其他选择：增加暗属性伤害，四件套无视敌人 12% 暗属性异能抗性，装备者参与触发「黯星」时提升至 24%。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "tip",
+   "topic": "build",
+   "at": 187,
+   "text": {
+    "en": "Stats: CRIT Rate first, since it raises Exe's damage a lot; then Chaos DMG bonus and CRIT DMG; then ATK Bonus.",
+    "zh-tw": "詞條：優先暴擊率，對 EXE 提升很高；其次暗屬性傷害加成與暴擊傷害；再其次攻擊力百分比。",
+    "ja": "ステータス：クリティカル率を最優先（Exeへの効果が大きい）、次に闇ダメージアップとクリティカルダメージ、その次に攻撃力％。",
+    "ko": "옵션: 치명 확률이 먼저(Exe에게 효과가 크다), 그다음 암속성 피해 증가와 치명 피해, 그다음 공격력%.",
+    "zh-cn": "词条：优先暴击率，对 EXE 提升很高；其次暗属性伤害加成与暴击伤害；再其次攻击力百分比。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "pull",
+   "at": 198,
+   "text": {
+    "en": "Pick Awakening 4 first: summons on the field deal 10% more, and the clones another 30% on top, 40% in all; Exe deals his damage mainly through the clones, so this is the largest gain.",
+    "zh-tw": "覺醒優先選第四個：場上召喚物傷害提高 10%，「數字殘像」在此基礎上再額外增加 30%，合計 40%；EXE 主要靠「數字殘像」輸出，所以這項提升最大。",
+    "ja": "覚醒はまず4番目：場の召喚物のダメージが10%、分身はさらに30%上がり、計40%。Exeの主なダメージは分身によるため、これが最大の伸びになる。",
+    "ko": "각성은 4번째를 먼저 고른다. 필드의 소환물 피해가 10%, 분신은 그 위에 30% 더 올라 합계 40%다. Exe의 딜은 주로 분신에서 나오므로 가장 큰 상승이다.",
+    "zh-cn": "觉醒优先选第四个：场上召唤物伤害提高 10%，「数字残像」在此基础上再额外增加 30%，合计 40%；EXE 主要靠「数字残像」输出，所以这项提升最大。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "pull",
+   "at": 218,
+   "text": {
+    "en": "Then Awakening 3: the Skill pulls enemies in and lowers their Chaos RES by 15% for 12 s; with the 4-piece cartridge set that is 27% Chaos RES shred at all times and 39% after Nova.",
+    "zh-tw": "其次覺醒 3：技能能吸附範圍內敵人，並降低目標 15% 暗屬性抗性 12 秒；配合卡帶四件套，常駐削減 27% 暗屬性抗性，觸發「黯星」後達 39%。",
+    "ja": "次に覚醒3：バイレールスキルが範囲内の敵を引き寄せ、闇耐性を12秒間15%下げる。カートリッジ4セットと合わせると常時27%、暗星の後は39%の闇耐性ダウンになる。",
+    "ko": "다음은 각성 3: 바이레일 스킬이 범위 안의 적을 끌어모으고 12초간 암속성 저항을 15% 낮춘다. 카트리지 4세트와 합치면 상시 27%, 노바 후에는 39%의 암속성 저항 감소가 된다.",
+    "zh-cn": "其次觉醒 3：技能能吸附范围内敌人，并降低目标 15% 暗属性抗性 12 秒；配合卡带四件套，常驻削减 27% 暗属性抗性，触发「黯星」后达 39%。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "pull",
+   "at": 238,
+   "text": {
+    "en": "Next, without {char:黑羽} pick Awakening 2, an ATK bonus at every rating; with her, pick Awakening 1 instead: 20% Chaos DMG bonus at a high rating (the creator says SSS or above; the Awakening text shown says SS or above), which she keeps up with far shorter gaps.",
+    "zh-tw": "再其次：沒有{char:黑羽}選覺醒 2，評分各階段都有不同程度的攻擊力加成；有{char:黑羽}則直接選覺醒 1，評分夠高時獲得 20% 暗屬性增傷（創作者口述為 SSS 級以上，畫面上的覺醒說明為 SS 及以上），有她時觸發空窗期會短很多。",
+    "ja": "その次は、{char:黑羽}がいなければ覚醒2（評価の各段階で攻撃力アップ）、いれば覚醒1：評価が高いと闇ダメージ20%アップ（投稿者の説明ではSSS以上、画面の覚醒説明ではSS以上）で、彼女がいると効果の途切れる時間がずっと短くなる。",
+    "ko": "그다음은 {char:黑羽}가 없으면 각성 2(평가 단계마다 공격력 증가), 있으면 각성 1을 고른다. 평가가 높을 때 암속성 피해 20% 증가(제작자는 SSS 이상이라고 말하고, 화면의 각성 설명은 SS 이상)이며, 그녀가 있으면 효과가 끊기는 시간이 훨씬 짧아진다.",
+    "zh-cn": "再其次：没有{char:黑羽}选觉醒 2，评分各阶段都有不同程度的攻击力加成；有{char:黑羽}则直接选觉醒 1，评分够高时获得 20% 暗属性增伤（创作者口述为 SSS 级以上，画面上的觉醒说明为 SS 及以上），有她时触发空窗期会短很多。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "pull",
+   "at": 258,
+   "text": {
+    "en": "Resonance 3 adds little damage: it mainly raises energy gain and keeps the rating from dropping (the Resonance text shown: until the battle is left), so the gauge refills fast; worth it without {char:黑羽}, much less so with her.",
+    "zh-tw": "第三次覺醒後的共鳴對傷害提升不高，主要提高充能效率，評分也不會下降（畫面上的共鳴說明為直至脫離本次戰鬥），能快速補充能量條；沒有{char:黑羽}時很不錯，有了{char:黑羽}就沒那麼強。",
+    "ja": "覚醒3回後の共振はダメージの伸びが小さく、主にチャージ効率が上がり、評価も下がらなくなる（画面の共振説明では戦闘を離れるまで）のでゲージを素早く補充できる。{char:黑羽}がいなければ有用、いればそれほど強くない。",
+    "ko": "각성 3회 후의 공명은 피해 상승이 크지 않고 주로 충전 효율을 높이며 평가도 떨어지지 않아(화면의 공명 설명은 전투를 벗어날 때까지) 게이지를 빨리 채운다. {char:黑羽}가 없으면 좋지만 있으면 그리 강하지 않다.",
+    "zh-cn": "第三次觉醒后的共鸣对伤害提升不高，主要提高充能效率，评分也不会下降（画面上的共鸣说明为直至脱离本次战斗），能快速补充能量条；没有{char:黑羽}时很不错，有了{char:黑羽}就没那么强。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "pull",
+   "at": 275,
+   "text": {
+    "en": "Resonance 6 is very strong: faster rating gain, 50% more interruption resistance, a new rating with an extra 50% ATK, and Basic Attacks after the Ultimate execute bosses below 5% HP; a large gain that matters for speedrunners.",
+    "zh-tw": "第六次覺醒後的共鳴非常強力：提高評分效率與 50% 抗打斷能力，解鎖新評分額外提供 50% 攻擊力，大招後的普通攻擊還能斬殺生命值低於 5% 的 Boss；提升巨大，對速通玩家很關鍵。",
+    "ja": "覚醒6回後の共振は非常に強力：評価の上昇効率と怯み耐性50%アップ、攻撃力がさらに50%上がる新しい評価が解放され、EXレール終結後の通常攻撃でHP5%未満のボスを処刑できる。伸びが大きく、スピードクリア勢には重要。",
+    "ko": "각성 6회 후의 공명은 매우 강력하다. 평가 상승 효율과 경직 저항 50% 증가, 공격력을 50% 더 주는 새 평가 해금, 울티메이트 후 일반 공격으로 생명력 5% 미만 보스 처형. 상승 폭이 커서 스피드런 플레이어에게 중요하다.",
+    "zh-cn": "第六次觉醒后的共鸣非常强力：提高评分效率与 50% 抗打断能力，解锁新评分额外提供 50% 攻击力，大招后的普通攻击还能斩杀生命值低于 5% 的 Boss；提升巨大，对速通玩家很关键。"
+   }
+  },
+  {
+   "source": "dazhaiyuer-exe",
+   "kind": "tip",
+   "topic": "play",
+   "at": 29,
+   "text": {
+    "en": "Once the gauge is full, start the Ultimate, which spends it; during it keep using Basic Attacks and press whichever skill lights up.",
+    "zh-tw": "能量條攢滿後開大招會消耗能量條；期間不斷普攻，哪個技能亮了就按哪個。",
+    "ja": "ゲージが満タンになったらEXレール終結を発動（ゲージを消費）。その間は通常攻撃を続け、光ったスキルを押す。",
+    "ko": "게이지가 가득 차면 울티메이트를 발동한다(게이지 소모). 그동안 일반 공격을 계속하고 빛나는 스킬을 누른다.",
+    "zh-cn": "能量条攒满后开大招会消耗能量条；期间不断普攻，哪个技能亮了就按哪个。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "reply": 319269610097,
+   "kind": "team",
+   "label": "盈蓄队",
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "哈索尔",
+     "明音凛"
+    ]
+   ],
+   "note": {
+    "en": "Akane Rin can take slot 4 (pinned comment); the team does not need her",
+    "zh-tw": "四號位可以用明音凜（置頂留言）；此隊不需要明音凜",
+    "ja": "4枠目は明音凛でもよい（固定コメント）。この編成に彼女は必須ではない",
+    "ko": "4번 자리는 아카네 린도 된다(고정 댓글). 이 파티에 그녀가 꼭 필요하지는 않다"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "pull",
+   "reply": 319269610097,
+   "text": {
+    "en": "The team needs {char:真红}'s Awakening 1, which stacks Menacing Gaze off-field; {char:明音凛} is not required.",
+    "zh-tw": "此隊必須有{char:真红}的覺醒 1（在後台疊「威懾凝視」）；不一定要{char:明音凛}。",
+    "ja": "この編成には{char:真红}の覚醒1（待機中に「見切り竜眼」を重ねる）が必須で、{char:明音凛}は必須ではない。",
+    "ko": "이 파티에는 {char:真红}의 각성 1(대기 중 「위압적 응시」 중첩)이 필수이고, {char:明音凛}은 필수가 아니다.",
+    "zh-cn": "此队必须有{char:真红}的觉醒 1（在后台叠「威慑凝视」）；不一定要{char:明音凛}。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "pull",
+   "reply": 319269610097,
+   "text": {
+    "en": "With {char:真红} at three Awakenings and her signature Arc (the creator's own, “3+1”), pick Awakenings 1, 2 and 3, or 2, 3 and 6; with {char:曳尔沐} at Awakening 3, who starts the team at once, {char:真红} needs the Awakening that raises Menacing Gaze to 16 stacks.",
+    "zh-tw": "{char:真红}三覺醒加專屬弧盤時（同創作者的「三加一」），覺醒選 1、2、3 或 2、3、6；若{char:曳尔沐}三覺醒能秒啟動，{char:真红}則需要「威懾凝視」16 層的那個覺醒。",
+    "ja": "{char:真红}が覚醒3つと専用弧盤なら（投稿者と同じ「3+1」）、覚醒は1・2・3か2・3・6を選ぶ。{char:曳尔沐}が覚醒3で即座に始動できる場合、{char:真红}には「見切り竜眼」を16スタックにする覚醒が必要になる。",
+    "ko": "{char:真红}가 각성 3개에 전용 아크라면(제작자와 같은 \"3+1\") 각성은 1·2·3 또는 2·3·6을 고른다. {char:曳尔沐}가 각성 3으로 바로 시동할 수 있다면 {char:真红}에게는 「위압적 응시」를 16중첩으로 만드는 각성이 필요하다.",
+    "zh-cn": "{char:真红}三觉醒加专属弧盘时（同创作者的「三加一」），觉醒选 1、2、3 或 2、3、6；若{char:曳尔沐}三觉醒能秒启动，{char:真红}则需要「威慑凝视」16 层的那个觉醒。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "team:盈蓄队",
+   "at": 11,
+   "text": {
+    "en": "The rotation shown is for {char:曳尔沐} below Awakening 3; with her Resonance 3, Skill, Skill, Ultimate already reaches Strong Connection.",
+    "zh-tw": "影片的手法適用於低於三覺醒、沒有三覺共鳴的{char:曳尔沐}；有三覺共鳴時，直接技能、技能、大招就能進入「強信號」。",
+    "ja": "動画の立ち回りは覚醒3未満（3覚醒の共振なし）の{char:曳尔沐}向けで、共振があればスキル、スキル、EXレール終結だけで「電波：強」になる。",
+    "ko": "영상의 로테이션은 각성 3 미만(3각성 공명 없음)의 {char:曳尔沐}용이며, 공명이 있으면 스킬, 스킬, 울티메이트만으로 「강한 신호」가 된다.",
+    "zh-cn": "影片的手法适用于低于三觉醒、没有三觉共鸣的{char:曳尔沐}；有三觉共鸣时，直接技能、技能、大招就能进入「强信号」。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "rotation",
+   "team": "盈蓄队",
+   "at": 105,
+   "variant": {
+    "en": "opener, starting with 8 Menacing Gaze stacks (Awakening 4 not taken)",
+    "zh-tw": "開局，帶著 8 層「威懾凝視」（未點第四個覺醒）",
+    "ja": "開幕、「見切り竜眼」8スタックで開始（覚醒4は未取得）",
+    "ko": "시작, 「위압적 응시」 8중첩으로 시작(각성 4 미선택)",
+    "zh-cn": "开局，带着 8 层「威慑凝视」（未点第四个觉醒）"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能",
+     "note": {
+      "en": "buffs",
+      "zh-tw": "上增益",
+      "ja": "バフ",
+      "ko": "버프",
+      "zh-cn": "上增益"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能>强化技能>普攻>强化技能>大招",
+     "note": {
+      "en": "Basic Attacks until the pink Enhanced Skill, three Skills in all; the Ultimate once its icon turns pink, which marks Strong Connection",
+      "zh-tw": "普攻打出粉紅色的強化技能，共三個技能；大招圖示變成粉紅色就是「強信號」，此時開大招",
+      "ja": "ピンクの強化スキルが出るまで通常攻撃、スキルは計3回。終結のアイコンがピンクになれば「電波：強」なので発動",
+      "ko": "분홍색 강화 스킬이 나올 때까지 일반 공격, 스킬은 모두 3회. 울티메이트 아이콘이 분홍색이 되면 「강한 신호」이므로 발동",
+      "zh-cn": "普攻打出粉红色的强化技能，共三个技能；大招图示变成粉红色就是「强信号」，此时开大招"
+     }
+    },
+    {
+     "who": "哈索尔",
+     "do": "大招",
+     "note": {
+      "en": "swap in with the Esper Cycle; the Ultimate on landing sets off {cart:音速蓝刺猬}'s ATK bonus",
+      "zh-tw": "直接環合切入，落地就開大招，觸發{cart:音速蓝刺猬}加攻擊力",
+      "ja": "異能連環で交代し、着地したら終結を発動、{cart:音速蓝刺猬}の攻撃力アップを起こす",
+      "ko": "에스퍼 사이클로 교체해 착지하면 울티메이트, {cart:音速蓝刺猬}의 공격력 증가 발동",
+      "zh-cn": "直接环合切入，落地就开大招，触发{cart:音速蓝刺猬}加攻击力"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "stacks built off-field; fills the Esper Cycle",
+      "zh-tw": "後台已疊層，打滿環合",
+      "ja": "待機中にスタック済み、異能連環を満たす",
+      "ko": "대기 중 중첩 완료, 에스퍼 사이클을 채운다",
+      "zh-cn": "后台已叠层，打满环合"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>长按普攻>普攻",
+     "note": {
+      "en": "swapping in sets off Blossom and Charge; after the Ultimate's animation hold attack, release as she lifts off, tap attack once more",
+      "zh-tw": "切入觸發創生與盈蓄；大招動畫結束後長按攻擊，起飛時馬上鬆開，再點一下攻擊",
+      "ja": "交代で創生と充蓄を起こす。終結の演出後に攻撃を長押しし、飛び上がったら離してもう一度攻撃",
+      "ko": "교체로 블라썸과 차지 발동. 울티메이트 연출 후 공격을 길게 누르다 떠오를 때 떼고 공격을 한 번 더",
+      "zh-cn": "切入触发创生与盈蓄；大招动画结束后长按攻击，起飞时马上松开，再点一下攻击"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "大招>技能>普攻>大招",
+     "note": {
+      "en": "the Skill whenever ready and Basic Attacks between, five Skills in all; then the Ultimate again to finish",
+      "zh-tw": "有技能就放，其餘時間普攻，共五個技能；最後大招亮了再按大招收尾",
+      "ja": "スキルは使えるたびに使い、間は通常攻撃、計5回。最後に終結を再び押して締める",
+      "ko": "스킬은 쓸 수 있을 때마다 쓰고 사이에 일반 공격, 모두 5회. 마지막에 울티메이트를 다시 눌러 마무리",
+      "zh-cn": "有技能就放，其余时间普攻，共五个技能；最后大招亮了再按大招收尾"
+     }
+    }
+   ]
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "rotation",
+   "team": "盈蓄队",
+   "at": 180,
+   "variant": {
+    "en": "if the boss survives the Ultimate's finisher, without setting off the Esper Cycle at once",
+    "zh-tw": "大招收尾後 Boss 還沒死時，不直接觸發環合",
+    "ja": "終結の締めでボスが倒れないとき、すぐには異能連環を起こさずに",
+    "ko": "울티메이트 마무리 후 보스가 살아 있을 때, 에스퍼 사이클을 바로 일으키지 않고",
+    "zh-cn": "大招收尾后 Boss 还没死时，不直接触发环合"
+   },
+   "steps": [
+    {
+     "who": "曳尔沐",
+     "do": "技能>强化技能>普攻>强化技能>大招",
+     "note": {
+      "en": "up to the pink Enhanced Skill, as in the opener",
+      "zh-tw": "同開局打出粉紅色強化技能",
+      "ja": "開幕と同じくピンクの強化スキルまで",
+      "ko": "시작과 같이 분홍색 강화 스킬까지",
+      "zh-cn": "同开局打出粉红色强化技能"
+     }
+    },
+    {
+     "who": "哈索尔",
+     "do": "大招",
+     "note": {
+      "en": "swapping in sets off Remora",
+      "zh-tw": "切入觸發延滯",
+      "ja": "交代で延滞を起こす",
+      "ko": "교체로 레모라 발동",
+      "zh-cn": "切入触发延滞"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招",
+     "note": {
+      "en": "swapping in sets off Blossom; swap combo as in the opener",
+      "zh-tw": "切入觸發創生；同開局合軸",
+      "ja": "交代で創生を起こす。開幕と同じく合軸",
+      "ko": "교체로 블라썸 발동. 시작과 같이 합축",
+      "zh-cn": "切入触发创生；同开局合轴"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能>大招",
+     "note": {
+      "en": "Charge on the field gives Ultimate energy at once; the second Ultimate still reaches five Skills",
+      "zh-tw": "吃到前台盈蓄馬上就有大招能量；第二輪大招依然能打滿五個技能",
+      "ja": "場で充蓄を受けるとすぐに終結のエネルギーが溜まり、2回目の終結でもスキルを5回使える",
+      "ko": "필드에서 차지를 받으면 바로 울티메이트 에너지가 차고, 두 번째 울티메이트에서도 스킬을 5회 쓸 수 있다",
+      "zh-cn": "吃到前台盈蓄马上就有大招能量；第二轮大招依然能打满五个技能"
+     }
+    }
+   ],
+   "note": {
+    "en": "the loop repeats from here",
+    "zh-tw": "之後一直這樣循環",
+    "ja": "以後はこれを繰り返す",
+    "ko": "이후 이를 반복한다",
+    "zh-cn": "之后一直这样循环"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "reason",
+   "topic": "team:盈蓄队",
+   "at": 205,
+   "text": {
+    "en": "Remora first, then Blossom: {char:曳尔沐}'s passive keeps Remora going without end, so Blossom can cover all 13 s of {char:真红}'s Ultimate.",
+    "zh-tw": "先延滯後創生：{char:曳尔沐}的延滯被動能讓延滯無限續，讓創生覆蓋滿{char:真红}大招的 13 秒。",
+    "ja": "延滞を先に、創生を後に：{char:曳尔沐}のパッシブで延滞が途切れず続くため、創生で{char:真红}の終結13秒をすべて覆える。",
+    "ko": "레모라 먼저, 블라썸 나중: {char:曳尔沐}의 패시브로 레모라가 끝없이 이어지므로 블라썸이 {char:真红}의 울티메이트 13초를 모두 덮는다.",
+    "zh-cn": "先延滞后创生：{char:曳尔沐}的延滞被动能让延滞无限续，让创生覆盖满{char:真红}大招的 13 秒。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "team:盈蓄队",
+   "at": 245,
+   "text": {
+    "en": "Against a boss that changes phase and brings in a new boss, keep Remora and the Esper Cycle the fight starts with for the new boss.",
+    "zh-tw": "Boss 轉階段會出新 Boss 時，要留住延滯以及開局自帶的環合。",
+    "ja": "段階が変わって新しいボスが出るボスでは、延滞と開幕時の異能連環を残しておく。",
+    "ko": "단계가 바뀌며 새 보스가 나오는 보스에게는 레모라와 시작할 때의 에스퍼 사이클을 남겨 둔다.",
+    "zh-cn": "Boss 转阶段会出新 Boss 时，要留住延滞以及开局自带的环合。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "en": "Arcs on the summary card: {char:真红} {arc:穿过胭红蜃景}; {char:伊洛伊} {arc:错误的门} or {arc:灵感大逃杀}; {char:曳尔沐} {arc:静候彩铃}; {char:哈索尔} {arc:焰魂狂飙}.",
+    "zh-tw": "一圖流的弧盤：{char:真红}{arc:穿过胭红蜃景}；{char:伊洛伊}{arc:错误的门}或{arc:灵感大逃杀}；{char:曳尔沐}{arc:静候彩铃}；{char:哈索尔}{arc:焰魂狂飙}。",
+    "ja": "まとめ画像の弧盤：{char:真红}は{arc:穿过胭红蜃景}、{char:伊洛伊}は{arc:错误的门}か{arc:灵感大逃杀}、{char:曳尔沐}は{arc:静候彩铃}、{char:哈索尔}は{arc:焰魂狂飙}。",
+    "ko": "요약 이미지의 아크: {char:真红} {arc:穿过胭红蜃景}, {char:伊洛伊} {arc:错误的门} 또는 {arc:灵感大逃杀}, {char:曳尔沐} {arc:静候彩铃}, {char:哈索尔} {arc:焰魂狂飙}.",
+    "zh-cn": "一图流的弧盘：{char:真红}{arc:穿过胭红蜃景}；{char:伊洛伊}{arc:错误的门}或{arc:灵感大逃杀}；{char:曳尔沐}{arc:静候彩铃}；{char:哈索尔}{arc:焰魂狂飙}。"
+   },
+   "at": 38
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 50,
+   "text": {
+    "en": "Cartridge sets: {char:曳尔沐} and {char:真红} {cart:失落光芒}; {char:伊洛伊} {cart:森林萤火之心}, so that she adds some damage in swap combos; {char:哈索尔} {cart:音速蓝刺猬}, whose Ultimate sets off a team-wide ATK bonus, and she needs no investment.",
+    "zh-tw": "卡帶：{char:曳尔沐}與{char:真红}選{cart:失落光芒}；{char:伊洛伊}選{cart:森林萤火之心}，讓她合軸時打一點傷害；{char:哈索尔}帶{cart:音速蓝刺猬}，開大觸發全隊加攻擊力，練度不用練。",
+    "ja": "カートリッジ：{char:曳尔沐}と{char:真红}は{cart:失落光芒}、{char:伊洛伊}は合軸で少しダメージを出せるよう{cart:森林萤火之心}、{char:哈索尔}は{cart:音速蓝刺猬}で、終結でチーム全体の攻撃力アップを起こす。育成は不要。",
+    "ko": "카트리지: {char:曳尔沐}과 {char:真红}는 {cart:失落光芒}, {char:伊洛伊}는 합축 때 피해를 조금 넣도록 {cart:森林萤火之心}, {char:哈索尔}는 {cart:音速蓝刺猬}로 울티메이트 때 파티 전체 공격력 증가를 일으킨다. 육성은 필요 없다.",
+    "zh-cn": "卡带：{char:曳尔沐}与{char:真红}选{cart:失落光芒}；{char:伊洛伊}选{cart:森林萤火之心}，让她合轴时打一点伤害；{char:哈索尔}带{cart:音速蓝刺猬}，开大触发全队加攻击力，练度不用练。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 69,
+   "text": {
+    "en": "With {char:明音凛} in slot 4, {char:伊洛伊} takes {cart:音速蓝刺猬} and {char:明音凛} {cart:街头拳王} for a little more damage.",
+    "zh-tw": "四號位帶{char:明音凛}時，{char:伊洛伊}改帶{cart:音速蓝刺猬}，{char:明音凛}帶{cart:街头拳王}增加一點傷害。",
+    "ja": "4枠目が{char:明音凛}なら、{char:伊洛伊}が{cart:音速蓝刺猬}を、{char:明音凛}が{cart:街头拳王}を付けて少しダメージを足す。",
+    "ko": "4번 자리가 {char:明音凛}이면 {char:伊洛伊}가 {cart:音速蓝刺猬}를, {char:明音凛}이 {cart:街头拳王}를 착용해 피해를 조금 더한다.",
+    "zh-cn": "四号位带{char:明音凛}时，{char:伊洛伊}改带{cart:音速蓝刺猬}，{char:明音凛}带{cart:街头拳王}增加一点伤害。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 84,
+   "text": {
+    "en": "{char:曳尔沐}'s cartridge main stat: CRIT DMG first, else Cosmos DMG bonus, because her drive trait already adds CRIT Rate; her sub-stats are the main DPS's: CRIT Rate, CRIT DMG, DMG bonus, ATK.",
+    "zh-tw": "{char:曳尔沐}的卡帶主詞條首選暴擊傷害，沒有就選光屬性傷害，因為她的驅動特性加暴擊率；副詞條與主 C 相同：雙暴、增傷、攻擊力。",
+    "ja": "{char:曳尔沐}のカートリッジのメインステータスはクリティカルダメージが第一、なければ光ダメージアップ。ドライブの特性ですでにクリティカル率が上がるため。サブステータスはメインアタッカーと同じでクリティカル率・クリティカルダメージ、ダメージアップ、攻撃力。",
+    "ko": "{char:曳尔沐}의 카트리지 주 옵션은 치명 피해가 먼저, 없으면 빛속성 피해 증가. 드라이브 특성이 이미 치명 확률을 올리기 때문이다. 부 옵션은 메인 딜러와 같이 치명 확률·치명 피해, 피해 증가, 공격력.",
+    "zh-cn": "{char:曳尔沐}的卡带主词条首选暴击伤害，没有就选光属性伤害，因为她的驱动特性加暴击率；副词条与主 C 相同：双暴、增伤、攻击力。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 39,
+   "text": {
+    "en": "Cartridge stats on the summary card: {char:真红} main stat Cosmos DMG bonus, CRIT DMG or CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK; {char:伊洛伊} main stat CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK or Cycle Intensity, then Break Intensity; {char:哈索尔} main stat Break Intensity, sub-stats Break Intensity, the rest any.",
+    "zh-tw": "一圖流的卡帶詞條：{char:真红}主詞條光屬性增傷／暴擊傷害／暴擊率，副詞條暴擊率／暴擊傷害／傷害增加 > 攻擊力% > 攻擊力；{char:伊洛伊}主詞條暴擊率，副詞條暴擊率／暴擊傷害／傷害增加 > 攻擊力% > 攻擊力／環合強度 > 傾陷強度；{char:哈索尔}主詞條傾陷強度，副詞條傾陷強度，其他隨意。",
+    "ja": "まとめ画像のカートリッジのステータス：{char:真红}はメインが光ダメージアップ／クリティカルダメージ／クリティカル率、サブがクリティカル率／クリティカルダメージ／ダメージアップ > 攻撃力％ > 攻撃力。{char:伊洛伊}はメインがクリティカル率、サブがクリティカル率／クリティカルダメージ／ダメージアップ > 攻撃力％ > 攻撃力／連環パワー > ブレイクパワー。{char:哈索尔}はメインがブレイクパワー、サブがブレイクパワー、他は任意。",
+    "ko": "요약 이미지의 카트리지 옵션: {char:真红}는 주 옵션 빛속성 피해 증가/치명 피해/치명 확률, 부 옵션 치명 확률/치명 피해/피해 증가 > 공격력% > 공격력. {char:伊洛伊}는 주 옵션 치명 확률, 부 옵션 치명 확률/치명 피해/피해 증가 > 공격력% > 공격력/사이클 강도 > 붕괴 강도. {char:哈索尔}는 주 옵션 붕괴 강도, 부 옵션 붕괴 강도, 나머지는 무관.",
+    "zh-cn": "一图流的卡带词条：{char:真红}主词条光属性增伤／暴击伤害／暴击率，副词条暴击率／暴击伤害／伤害增加 > 攻击力% > 攻击力；{char:伊洛伊}主词条暴击率，副词条暴击率／暴击伤害／伤害增加 > 攻击力% > 攻击力／环合强度 > 倾陷强度；{char:哈索尔}主词条倾陷强度，副词条倾陷强度，其他随意。"
+   }
+  },
+  {
    "source": "mianbei-exe",
    "reply": 321328711745,
    "kind": "team",

@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー；Bilibili の動画 9 本（2026-04-28〜2026-11-26 投稿、2026-11-28 確認）"
-lastVerified: 2026-11-28
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー；Bilibili の動画 11 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01 確認）"
+lastVerified: 2026-12-01
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili、大宅鱼儿、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili、带侠虎、2026-11-05）"
+    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili、叫我棉被、零号攻略组、2026-11-05）"
@@ -64,6 +68,10 @@ sources:
 | 創生チーム | [イロヒ](/ja/characters/iroi/) + [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ナナリ](/ja/characters/nanally/) |
 
 ## 真紅
+
+| [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | メンバー | 注記 |
+| --- | --- | --- |
+| 充蓄チーム | [真紅](/ja/characters/shinku/) + [イロヒ](/ja/characters/iroi/) + [イェルム](/ja/characters/elyms/) + [ハソール](/ja/characters/hathor/)または[明音凛](/ja/characters/akane-rin/) | 4枠目は明音凛でもよい（固定コメント）。この編成に彼女は必須ではない |
 
 | [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | メンバー |
 | --- | --- |
@@ -122,6 +130,10 @@ sources:
 | 充蓄必殺チーム（低コスト版） | [異能者・零](/ja/characters/zero/) + [ミント](/ja/characters/mint/) + [翳](/ja/characters/skia/) + [カオス](/ja/characters/chaos/) |
 
 ## Exe
+
+| [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | メンバー |
+| --- | --- |
+| チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) |
 
 | [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | メンバー | 注記 |
 | --- | --- | --- |

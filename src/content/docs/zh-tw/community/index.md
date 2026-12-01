@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《異環》玩家攻略：11 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
+description: "《異環》玩家攻略：13 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,12 +8,16 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服；11 部 Bilibili 影片（2026-04-23 至 2026-11-26 發布，2026-11-28 讀取）"
-lastVerified: 2026-11-28
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服；13 部 Bilibili 影片（2026-04-23 至 2026-11-26 發布，2026-11-28、2026-12-01 讀取）"
+lastVerified: 2026-12-01
 caveat: "每支隊伍與每份養成都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅魚兒，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili，帶俠虎，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili，叫我棉被、零號攻略組，2026-11-05）"
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-10-15）"
@@ -56,7 +60,9 @@ sources:
 
 | 創作者 | 影片 | 發布日期 | 伺服器 | 遊戲版本 | 角色 |
 | --- | --- | --- | --- | --- | --- |
+| 大宅魚兒 | [《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
 | 叫我棉被、零號攻略組 | [【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1zMyyzDEyG/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
+| 帶俠虎 | [【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流](https://www.bilibili.com/video/BV1Js486QECh/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 叫我棉被、零號攻略組 | [【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 叫我棉被、零號攻略組 | [【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 2026-10-15 | 國服 | 1.4 版 | 明音凜 |
 | 叫我棉被、零號攻略組 | [【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1DaaF6AEay/) | 2026-09-24 | 國服 | 1.4 版 | 黑羽 |

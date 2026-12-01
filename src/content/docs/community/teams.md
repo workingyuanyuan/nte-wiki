@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server; 9 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28)"
-lastVerified: 2026-11-28
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server; 11 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -64,6 +68,10 @@ sources:
 | Blossom team | [Iroi](/characters/iroi/) + [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Nanally](/characters/nanally/) |
 
 ## Shinku
+
+| [带侠虎, Elyms guide](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | Members | Note |
+| --- | --- | --- |
+| Charge team | [Shinku](/characters/shinku/) + [Iroi](/characters/iroi/) + [Elyms](/characters/elyms/) + [Hathor](/characters/hathor/) or [Akane Rin](/characters/akane-rin/) | Akane Rin can take slot 4 (pinned comment); the team does not need her |
 
 | [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | Members |
 | --- | --- |
@@ -122,6 +130,10 @@ sources:
 | Charge Ultimate team, budget version | [Esper Zero](/characters/zero/) + [Mint](/characters/mint/) + [Skia](/characters/skia/) + [Chaos](/characters/chaos/) |
 
 ## Exe
+
+| [大宅鱼儿, Exe guide](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | Members |
+| --- | --- |
+| Team | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) |
 
 | [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Members | Note |
 | --- | --- | --- |

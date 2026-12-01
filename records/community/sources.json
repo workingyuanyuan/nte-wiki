@@ -2,6 +2,36 @@
  "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played, the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
   {
+   "id": "dazhaiyuer-exe",
+   "creator": "大宅鱼儿",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！",
+   "url": "https://www.bilibili.com/video/BV1Y4y2zjEeH/",
+   "published": "2026-11-26",
+   "read": "2026-12-01",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe",
+   "picture_comment": 321345630401,
+   "picture_by": "大宅鱼儿"
+  },
+  {
+   "id": "daixiahu-elyms",
+   "creator": "带侠虎",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流",
+   "url": "https://www.bilibili.com/video/BV1Js486QECh/",
+   "published": "2026-11-05",
+   "read": "2026-12-01",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "elyms",
+   "picture_comment": 319269610097,
+   "picture_by": "带侠虎"
+  },
+  {
    "id": "mianbei-exe",
    "creator": "叫我棉被",
    "with": [

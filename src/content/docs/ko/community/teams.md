@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버; Bilibili 영상 9편(2026-04-28~2026-11-26 게시, 2026-11-28 확인)"
-lastVerified: 2026-11-28
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버; Bilibili 영상 11편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01 확인)"
+lastVerified: 2026-12-01
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -64,6 +68,10 @@ sources:
 | 블라썸 파티 | [일로이](/ko/characters/iroi/) + [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [나나리](/ko/characters/nanally/) |
 
 ## 신쿠
+
+| [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 멤버 | 비고 |
+| --- | --- | --- |
+| 차지 파티 | [신쿠](/ko/characters/shinku/) + [일로이](/ko/characters/iroi/) + [엘림](/ko/characters/elyms/) + [하토르](/ko/characters/hathor/) 또는 [아카네 린](/ko/characters/akane-rin/) | 4번 자리는 아카네 린도 된다(고정 댓글). 이 파티에 그녀가 꼭 필요하지는 않다 |
 
 | [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 멤버 |
 | --- | --- |
@@ -122,6 +130,10 @@ sources:
 | 차지 울티메이트 파티(저비용판) | [이능력자·제로](/ko/characters/zero/) + [민트](/ko/characters/mint/) + [스키아](/ko/characters/skia/) + [카오스](/ko/characters/chaos/) |
 
 ## Exe
+
+| [大宅鱼儿, Exe 공략](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 멤버 |
+| --- | --- |
+| 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) |
 
 | [叫我棉被, 零号攻略组, Exe 공략](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 멤버 | 비고 |
 | --- | --- | --- |
