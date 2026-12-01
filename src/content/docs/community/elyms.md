@@ -6,13 +6,44 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server; 1 Bilibili video (published 2026-11-05, read 2026-11-28)"
-lastVerified: 2026-11-28
+appliesTo: "Version 1.5, CN server; 2 Bilibili videos (published 2026-11-05, read 2026-11-28, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
 ---
+
+## Pulls and Awakenings
+
+| Advice ([带侠虎](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097)) |
+| --- |
+| The team needs Shinku's Awakening 1, which stacks Menacing Gaze off-field; Akane Rin is not required. |
+| With Shinku at three Awakenings and her signature Arc (the creator's own, “3+1”), pick Awakenings 1, 2 and 3, or 2, 3 and 6; with Elyms at Awakening 3, who starts the team at once, Shinku needs the Awakening that raises Menacing Gaze to 16 stacks. |
+
+## Teams and rotations
+
+### Charge team
+
+|  | [带侠虎](https://www.bilibili.com/video/BV1Js486QECh/) |
+| --- | --- |
+| Rotation | opener, starting with 8 Menacing Gaze stacks (Awakening 4 not taken): Shinku: Skill; Iroi: Skill (buffs); Elyms: Skill → Enhanced Skill → Basic Attack → Enhanced Skill → Ultimate (Basic Attacks until the pink Enhanced Skill, three Skills in all; the Ultimate once its icon turns pink, which marks Strong Connection); Hathor: Ultimate (swap in with the Esper Cycle; the Ultimate on landing sets off Speedy Hedgehog's ATK bonus); Shinku: Skill (stacks built off-field; fills the Esper Cycle); Iroi: Ultimate → hold Basic Attack → Basic Attack (swapping in sets off Blossom and Charge; after the Ultimate's animation hold attack, release as she lifts off, tap attack once more); Shinku: Ultimate → Skill → Basic Attack → Ultimate (the Skill whenever ready and Basic Attacks between, five Skills in all; then the Ultimate again to finish) |
+| Rotation | if the boss survives the Ultimate's finisher, without setting off the Esper Cycle at once: Elyms: Skill → Enhanced Skill → Basic Attack → Enhanced Skill → Ultimate (up to the pink Enhanced Skill, as in the opener); Hathor: Ultimate (swapping in sets off Remora); Shinku: Skill; Iroi: Skill → Ultimate (swapping in sets off Blossom; swap combo as in the opener); Shinku: Skill → Ultimate (Charge on the field gives Ultimate energy at once; the second Ultimate still reaches five Skills). the loop repeats from here |
+| Tip | The rotation shown is for Elyms below Awakening 3; with her Resonance 3, Skill, Skill, Ultimate already reaches Strong Connection. |
+| Reason | Remora first, then Blossom: Elyms's passive keeps Remora going without end, so Blossom can cover all 13 s of Shinku's Ultimate. |
+| Tip | Against a boss that changes phase and brings in a new boss, keep Remora and the Esper Cycle the fight starts with for the new boss. |
+
+## Arcs and cartridges
+
+|  | [带侠虎](https://www.bilibili.com/video/BV1Js486QECh/) |
+| --- | --- |
+| Tip | Arcs on the summary card: Shinku Blushing Mirage; Iroi The Wrong Gate or Mind Royale; Elyms Echoes on Hold; Hathor Raging Flames. |
+| Tip | Cartridge stats on the summary card: Shinku main stat Cosmos DMG bonus, CRIT DMG or CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK; Iroi main stat CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, ATK or Cycle Intensity, then Break Intensity; Hathor main stat Break Intensity, sub-stats Break Intensity, the rest any. |
+| Tip | Cartridge sets: Elyms and Shinku Lost Radiance; Iroi Fireflies and the Forest, so that she adds some damage in swap combos; Hathor Speedy Hedgehog, whose Ultimate sets off a team-wide ATK bonus, and she needs no investment. |
+| Tip | With Akane Rin in slot 4, Iroi takes Speedy Hedgehog and Akane Rin Street Boxer for a little more damage. |
+| Tip | Elyms's cartridge main stat: CRIT DMG first, else Cosmos DMG bonus, because her drive trait already adds CRIT Rate; her sub-stats are the main DPS's: CRIT Rate, CRIT DMG, DMG bonus, ATK. |
 
 ## Pulls and Awakenings
 

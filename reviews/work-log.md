@@ -2,6 +2,13 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-01: unattended guide watch, two guides taken
+
+- Writer: Claude Opus 5.5 (unattended run). Sources: 大宅鱼儿's Exe guide (`BV1Y4y2zjEeH`, 17 claims plus one added after review) and 带侠虎's Shinku–Elyms Charge team guide (`BV1Js486QECh`, 12 claims plus one), read from their burned-in captions (RapidOCR at 2 fps), frames and pinned comments with pictures.
+- Checked: Gemini Neon (medium, through agy) watched both videos in full and checked all 29 drafted claims against the cited second or comment, and the four languages against each other: 26 right, 3 wrong (one wording, one threshold the creator says differently from the screen, one Resonance condition misread by the creator); all three fixed. It listed advice left out; two items were added (Exe's Ultimate play, the cartridge stats of the Charge team card) and one step (Hathor's Ultimate in the loop), checked by the writer against the frames, captions and picture, not by a second model.
+- Not recorded as build cards: neither picture fits the card fields (no passives or skill order on 带侠虎's card, roles 核心奶辅, 增伤副C, 延长延滞 that `build_community.py` does not render; 大宅鱼儿's 词条选择 does not say main or sub-stat). Their content is in tip claims.
+- Prose ledger: 142 units read by gpt-6.2-sol (Codex, medium); 4 Korean cells flagged for a missing source were accepted (the table header links the creator).
+
 ## 2026-11-28: community section 社群攻略
 
 - Writer: Claude Opus 5.5. Sources: the 11 character guides of 叫我棉被 (with 零号攻略组) that the owner chose on Bilibili; `pipeline/scout_guides.py read` fetched each video's description, tags, pinned comment with its picture and the creator's replies.

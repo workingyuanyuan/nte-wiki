@@ -4,13 +4,54 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server; 1 Bilibili video (published 2026-11-26, read 2026-11-28)"
-lastVerified: 2026-11-28
+appliesTo: "Version 1.5, CN server; 2 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
 ---
+
+## Pulls and Awakenings
+
+| Advice ([大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/)) |
+| --- |
+| Pick Awakening 4 first: summons on the field deal 10% more, and the clones another 30% on top, 40% in all; Exe deals his damage mainly through the clones, so this is the largest gain. |
+| Then Awakening 3: the Skill pulls enemies in and lowers their Chaos RES by 15% for 12 s; with the 4-piece cartridge set that is 27% Chaos RES shred at all times and 39% after Nova. |
+| Next, without Blackbird pick Awakening 2, an ATK bonus at every rating; with her, pick Awakening 1 instead: 20% Chaos DMG bonus at a high rating (the creator says SSS or above; the Awakening text shown says SS or above), which she keeps up with far shorter gaps. |
+| Resonance 3 adds little damage: it mainly raises energy gain and keeps the rating from dropping (the Resonance text shown: until the battle is left), so the gauge refills fast; worth it without Blackbird, much less so with her. |
+| Resonance 6 is very strong: faster rating gain, 50% more interruption resistance, a new rating with an extra 50% ATK, and Basic Attacks after the Ultimate execute bosses below 5% HP; a large gain that matters for speedrunners. |
+
+## Teams and rotations
+
+### Exe, Blackbird, Iroi/Linko, Sakiri
+
+|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+| --- | --- |
+| Reason | The team is built to fill Exe's energy gauge fast, so that after starting his Ultimate he can attack rapidly. |
+| Reason | Passive 1 lifts Exe's rating straight to SS when the team sets off Nova, and a higher rating fills the gauge faster, so the team wants a character who sets off Nova quickly. |
+| Reason | Blackbird fits best: she sets off Nova quickly, and her summons stack Passive 2's DMG bonus, which needs a summoner besides Exe; the other two slots take supports. |
+
+## Arcs and cartridges
+
+|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+| --- | --- |
+| Tip | Skill levels: Basic Attack first, then Skill, Ultimate and Support Skill (rated S, S−, A and B). |
+| Reason | Basic Attack comes first: it is Exe's core damage, both while filling the gauge and after the Ultimate. |
+| Reason | The Skill comes second: by Passive 2 every hit of his clones (数字残像) shortens its cooldown, so it can be used often. |
+| Reason | The signature Arc Dotted Horizon comes first: besides ATK and CRIT DMG it raises his summons' damage, and each Chaos hit raises the damage of every summon on the field, Blackbird's too, up to 10 stacks for 20 s, refreshed on each new stack, in effect a lasting buff. |
+| Reason | Short of pulls, Nanally's Ready-Ready stands in: Exe keeps using Basic Attacks after his Ultimate, and it raises Basic Attack damage by 15% after the Ultimate and, with Skill and Ultimate alternating, damage to bosses by 10%. |
+| Reason | After those, the common Fluff of Fortitude: 22% more damage, 28% against enemies below 50% HP. |
+| Reason | The cartridge set is Diabolos, with little else to choose: Chaos DMG, and its 4-piece ignores 12% of the enemy's Chaos RES, 24% when the wearer takes part in setting off Nova. |
+| Tip | Stats: CRIT Rate first, since it raises Exe's damage a lot; then Chaos DMG bonus and CRIT DMG; then ATK Bonus. |
+
+## Playing tips
+
+|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+| --- | --- |
+| Tip | Once the gauge is full, start the Ultimate, which spends it; during it keep using Basic Attacks and press whichever skill lights up. |
 
 ## Pulls and Awakenings
 
