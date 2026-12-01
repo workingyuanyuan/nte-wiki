@@ -8,6 +8,7 @@ Read this before running a script in this folder, translating a page into Japane
 # community section (../COMMUNITY.md): find and read guides; nothing they fetch is committed
 pnpm scout watch   # new guides in the places of records/community/watch.json, not yet a source or declined (../COMMUNITY.md, Unattended runs)
 pnpm scout seen <id> --published <date> --reason "<why>"   # record a declined candidate in records/community/seen.json
+pnpm scout hold <id> --published <date> --reason "<what it waits on>"   # one waiting on a decision or a script change; `release <id>` lists it again
 pnpm scout search 异环 强度榜 --since 2026-11-25   # newest guide videos on Bilibili; * = already a source
 pnpm scout read <BV id>   # a guide's description, tags, pinned comment with its pictures, the creator's replies (BILIBILI_COOKIES = cookie file)
 
