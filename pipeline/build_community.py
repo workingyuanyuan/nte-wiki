@@ -1,6 +1,6 @@
 """Write the community section (社群攻略, /community/) in every language from records/community/.
 
-  python3 pipeline/build_community.py
+  uv run --with opencc-python-reimplemented pipeline/build_community.py
   python3 pipeline/build_community.py --check draft.json   # validate draft claims, write nothing
 
 Pages: community/index, community/teams, community/builds, in en, zh-tw, zh-cn, ja and ko. Run it
@@ -220,14 +220,24 @@ def aliases(kind, lang):
 
 
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'zh-cn': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
-CREATORS = {  # creators' names, as their channels write them; zh-tw converts the characters only
-    '叫我棉被': {'zh-tw': '叫我棉被'},
-    '零号攻略组': {'zh-tw': '零號攻略組'},
-}
+CREATORS = {}  # a creator's name that a language writes otherwise than below, {name: {lang: name}}
+_s2t = []
 
 
 def creator(name, lang):
-    return CREATORS.get(name, {}).get(lang, name)
+    """A creator's name as the channel writes it; zh-tw converts its characters to Traditional (OpenCC
+    s2t, characters only), so a creator the unattended watch adds needs no entry here."""
+    if lang in CREATORS.get(name, {}):
+        return CREATORS[name][lang]
+    if lang != 'zh-tw':
+        return name
+    if not _s2t:
+        try:
+            from opencc import OpenCC
+        except ImportError:
+            raise SystemExit('build_community: run it with `uv run --with opencc-python-reimplemented` (zh-tw creator names)')
+        _s2t.append(OpenCC('s2t'))
+    return _s2t[0].convert(name)
 
 
 # ---------------------------------------------------------------- names

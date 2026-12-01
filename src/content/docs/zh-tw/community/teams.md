@@ -13,9 +13,9 @@ appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服�
 lastVerified: 2026-12-01
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
-  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅鱼儿，2026-11-26）"
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅魚兒，2026-11-26）"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
-  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili，带侠虎，2026-11-05）"
+  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili，帶俠虎，2026-11-05）"
     url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
@@ -69,7 +69,7 @@ sources:
 
 ## 真紅
 
-| [带侠虎，曳爾沐攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 成員 | 備註 |
+| [帶俠虎，曳爾沐攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 成員 | 備註 |
 | --- | --- | --- |
 | 盈蓄隊 | [真紅](/zh-tw/characters/shinku/) + [伊洛伊](/zh-tw/characters/iroi/) + [曳爾沐](/zh-tw/characters/elyms/) + [哈索爾](/zh-tw/characters/hathor/)或[明音凜](/zh-tw/characters/akane-rin/) | 四號位可以用明音凜（置頂留言）；此隊不需要明音凜 |
 
@@ -131,7 +131,7 @@ sources:
 
 ## Exe
 
-| [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成員 |
+| [大宅魚兒，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成員 |
 | --- | --- |
 | 隊伍 | Exe + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/)或[靈可](/zh-tw/characters/linko/) + [早霧](/zh-tw/characters/sakiri/) |
 

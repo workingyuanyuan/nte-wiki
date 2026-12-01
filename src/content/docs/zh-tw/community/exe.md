@@ -8,7 +8,7 @@ appliesTo: "1.5 版，國服；2 部 Bilibili 影片（2026-11-26 發布，2026-
 lastVerified: 2026-12-01
 caveat: "每項收益都是創作者在該列條件下、於其所玩版本的估算。"
 sources:
-  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅鱼儿，2026-11-26）"
+  - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅魚兒，2026-11-26）"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
@@ -16,7 +16,7 @@ sources:
 
 ## 抽取與覺醒
 
-| 建議（[大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/)） |
+| 建議（[大宅魚兒](https://www.bilibili.com/video/BV1Y4y2zjEeH/)） |
 | --- |
 | 覺醒優先選第四個：場上召喚物傷害提高 10%，「數字殘像」在此基礎上再額外增加 30%，合計 40%；EXE 主要靠「數字殘像」輸出，所以這項提升最大。 |
 | 其次覺醒 3：技能能吸附範圍內敵人，並降低目標 15% 暗屬性抗性 12 秒；配合卡帶四件套，常駐削減 27% 暗屬性抗性，觸發「黯星」後達 39%。 |
@@ -28,7 +28,7 @@ sources:
 
 ### Exe、黑羽、伊洛伊/靈可、早霧
 
-|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+|  | [大宅魚兒](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
 | --- | --- |
 | 理由 | 配隊的核心是讓 EXE 快速攢滿能量條，開大招後能快速打出攻擊。 |
 | 理由 | 被動 1 在隊伍觸發「黯星」時把 EXE 的評分直接升到 SS，評分越高攢能量條越快，所以要找能快速觸發「黯星」的角色。 |
@@ -36,7 +36,7 @@ sources:
 
 ## 弧盤與卡帶
 
-|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+|  | [大宅魚兒](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
 | --- | --- |
 | 技巧 | 技能升級：普通攻擊優先，其次技能、極軌終結、支援技能（評為 S、S−、A、B）。 |
 | 理由 | 普通攻擊優先：無論前期攢能量條還是開大招後輸出都離不開普攻，是 EXE 最關鍵的核心輸出。 |
@@ -49,7 +49,7 @@ sources:
 
 ## 操作技巧
 
-|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+|  | [大宅魚兒](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
 | --- | --- |
 | 技巧 | 能量條攢滿後開大招會消耗能量條；期間不斷普攻，哪個技能亮了就按哪個。 |
 
