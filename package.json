@@ -11,7 +11,8 @@
     "astro": "astro",
     "check": "node scripts/check-dist.mjs",
     "verify": "node scripts/check-agents.mjs && node scripts/subset-font.mjs && astro build && node scripts/check-dist.mjs",
-    "upstream": "node scripts/upstream.mjs"
+    "upstream": "node scripts/upstream.mjs",
+    "scout": "python3 -I pipeline/scout_guides.py"
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "0.4.10",
