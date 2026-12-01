@@ -40,7 +40,7 @@ sources:
 |  | [带侠虎](https://www.bilibili.com/video/BV1Js486QECh/) |
 | --- | --- |
 | Tip | Arcs on the summary card: Shinku Blushing Mirage; Iroi The Wrong Gate or Mind Royale; Elyms Echoes on Hold; Hathor Raging Flames. |
-| Tip | Cartridge stats on the summary card: Shinku main stat Cosmos DMG bonus, CRIT DMG or CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK; Iroi main stat CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, ATK or Cycle Intensity, then Break Intensity; Hathor main stat Break Intensity, sub-stats Break Intensity, the rest any. |
+| Tip | Cartridge stats on the summary card: Shinku main stat Cosmos DMG bonus, CRIT DMG or CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK; Iroi main stat CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK or Cycle Intensity, then Break Intensity; Hathor main stat Break Intensity, sub-stats Break Intensity, the rest any. |
 | Tip | Cartridge sets: Elyms and Shinku Lost Radiance; Iroi Fireflies and the Forest, so that she adds some damage in swap combos; Hathor Speedy Hedgehog, whose Ultimate sets off a team-wide ATK bonus, and she needs no investment. |
 | Tip | With Akane Rin in slot 4, Iroi takes Speedy Hedgehog and Akane Rin Street Boxer for a little more damage. |
 | Tip | Elyms's cartridge main stat: CRIT DMG first, else Cosmos DMG bonus, because her drive trait already adds CRIT Rate; her sub-stats are the main DPS's: CRIT Rate, CRIT DMG, DMG bonus, ATK. |

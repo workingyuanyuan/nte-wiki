@@ -541,11 +541,11 @@
    "topic": "build",
    "at": 39,
    "text": {
-    "en": "Cartridge stats on the summary card: {char:真红} main stat Cosmos DMG bonus, CRIT DMG or CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK; {char:伊洛伊} main stat CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, ATK or Cycle Intensity, then Break Intensity; {char:哈索尔} main stat Break Intensity, sub-stats Break Intensity, the rest any.",
-    "zh-tw": "一圖流的卡帶詞條：{char:真红}主詞條光屬性增傷／暴擊傷害／暴擊率，副詞條暴擊率／暴擊傷害／傷害增加 > 攻擊力% > 攻擊力；{char:伊洛伊}主詞條暴擊率，副詞條暴擊率／暴擊傷害／傷害增加 > 攻擊力%／攻擊力／環合強度 > 傾陷強度；{char:哈索尔}主詞條傾陷強度，副詞條傾陷強度，其他隨意。",
-    "ja": "まとめ画像のカートリッジのステータス：{char:真红}はメインが光ダメージアップ／クリティカルダメージ／クリティカル率、サブがクリティカル率／クリティカルダメージ／ダメージアップ > 攻撃力％ > 攻撃力。{char:伊洛伊}はメインがクリティカル率、サブがクリティカル率／クリティカルダメージ／ダメージアップ > 攻撃力％／攻撃力／連環パワー > ブレイクパワー。{char:哈索尔}はメインがブレイクパワー、サブがブレイクパワー、他は任意。",
-    "ko": "요약 이미지의 카트리지 옵션: {char:真红}는 주 옵션 빛속성 피해 증가/치명 피해/치명 확률, 부 옵션 치명 확률/치명 피해/피해 증가 > 공격력% > 공격력. {char:伊洛伊}는 주 옵션 치명 확률, 부 옵션 치명 확률/치명 피해/피해 증가 > 공격력%/공격력/사이클 강도 > 붕괴 강도. {char:哈索尔}는 주 옵션 붕괴 강도, 부 옵션 붕괴 강도, 나머지는 무관.",
-    "zh-cn": "一图流的卡带词条：{char:真红}主词条光属性增伤／暴击伤害／暴击率，副词条暴击率／暴击伤害／伤害增加 > 攻击力% > 攻击力；{char:伊洛伊}主词条暴击率，副词条暴击率／暴击伤害／伤害增加 > 攻击力%／攻击力／环合强度 > 倾陷强度；{char:哈索尔}主词条倾陷强度，副词条倾陷强度，其他随意。"
+    "en": "Cartridge stats on the summary card: {char:真红} main stat Cosmos DMG bonus, CRIT DMG or CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK; {char:伊洛伊} main stat CRIT Rate, sub-stats CRIT Rate, CRIT DMG or DMG bonus, then ATK Bonus, then ATK or Cycle Intensity, then Break Intensity; {char:哈索尔} main stat Break Intensity, sub-stats Break Intensity, the rest any.",
+    "zh-tw": "一圖流的卡帶詞條：{char:真红}主詞條光屬性增傷／暴擊傷害／暴擊率，副詞條暴擊率／暴擊傷害／傷害增加 > 攻擊力% > 攻擊力；{char:伊洛伊}主詞條暴擊率，副詞條暴擊率／暴擊傷害／傷害增加 > 攻擊力% > 攻擊力／環合強度 > 傾陷強度；{char:哈索尔}主詞條傾陷強度，副詞條傾陷強度，其他隨意。",
+    "ja": "まとめ画像のカートリッジのステータス：{char:真红}はメインが光ダメージアップ／クリティカルダメージ／クリティカル率、サブがクリティカル率／クリティカルダメージ／ダメージアップ > 攻撃力％ > 攻撃力。{char:伊洛伊}はメインがクリティカル率、サブがクリティカル率／クリティカルダメージ／ダメージアップ > 攻撃力％ > 攻撃力／連環パワー > ブレイクパワー。{char:哈索尔}はメインがブレイクパワー、サブがブレイクパワー、他は任意。",
+    "ko": "요약 이미지의 카트리지 옵션: {char:真红}는 주 옵션 빛속성 피해 증가/치명 피해/치명 확률, 부 옵션 치명 확률/치명 피해/피해 증가 > 공격력% > 공격력. {char:伊洛伊}는 주 옵션 치명 확률, 부 옵션 치명 확률/치명 피해/피해 증가 > 공격력% > 공격력/사이클 강도 > 붕괴 강도. {char:哈索尔}는 주 옵션 붕괴 강도, 부 옵션 붕괴 강도, 나머지는 무관.",
+    "zh-cn": "一图流的卡带词条：{char:真红}主词条光属性增伤／暴击伤害／暴击率，副词条暴击率／暴击伤害／伤害增加 > 攻击力% > 攻击力；{char:伊洛伊}主词条暴击率，副词条暴击率／暴击伤害／伤害增加 > 攻击力% > 攻击力／环合强度 > 倾陷强度；{char:哈索尔}主词条倾陷强度，副词条倾陷强度，其他随意。"
    }
   },
   {

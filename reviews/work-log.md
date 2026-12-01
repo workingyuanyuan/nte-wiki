@@ -8,6 +8,8 @@ Who wrote and checked what, with which model, and how much was checked.
 - Checked: Gemini Neon (medium, through agy) watched both videos in full and checked all 29 drafted claims against the cited second or comment, and the four languages against each other: 26 right, 3 wrong (one wording, one threshold the creator says differently from the screen, one Resonance condition misread by the creator); all three fixed. It listed advice left out; two items were added (Exe's Ultimate play, the cartridge stats of the Charge team card) and one step (Hathor's Ultimate in the loop), checked by the writer against the frames, captions and picture, not by a second model.
 - Not recorded as build cards: neither picture fits the card fields (no passives or skill order on 带侠虎's card, roles 核心奶辅, 增伤副C, 延长延滞 that `build_community.py` does not render; 大宅鱼儿's 词条选择 does not say main or sub-stat). Their content is in tip claims.
 - Prose ledger: 142 units read by gpt-6.2-sol (Codex, medium); 4 Korean cells flagged for a missing source were accepted (the table header links the creator).
+- Second check of the three items added after review: Gemini Neon (medium, through agy) against both videos and 带侠虎's pinned picture. Exe's Ultimate play and Hathor's Ultimate in the loop are right; the cartridge sub-stats of 伊洛伊 had `攻击力%` and `攻击力` as equals where the picture ranks `攻击力%` first, fixed in every language and checked against the picture by the main agent (Claude Opus 5.5).
+- zh-tw creator names: `build_community.py` converts them with OpenCC s2t (大宅魚兒, 帶俠虎).
 
 ## 2026-11-28: community section 社群攻略
 
