@@ -2,6 +2,15 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-02: unattended guide watch, two guides of 零号攻略组 taken
+
+- Writer: Claude Opus 5.5 (unattended run). Sources: 零号攻略组's Shinku rerun guide (`BV1va4t6uE81`, version 1.5, 29 claims; no pinned comment, no replies by the creator) and Chaos rerun guide (`BV15AymzQEDP`, version 1.5, 26 claims; pinned comment read). Read from a timestamped transcript of captions and on-screen panels by Gemini Neon (medium, through agy); the writer checked every summary card, the Awakening and Resonance figures and both rotation charts of each video against full-resolution frames.
+- Checked: Gemini Neon (medium, through agy) watched each video in full and checked every drafted claim against the cited second or comment, and the four languages against each other. Chaos: 24 right, 2 wrong (a Stain label the rotation chart prints over Chaos where the play sets off Remora, now left out; an English note that said more than the other languages), both fixed. Shinku: 29 right; three places where the video's screens and narration differ were handled (the passive's group damage stated without the figure; the summary cards' CRIT Rate > CRIT DMG named beside the narration's ≈). Advice it listed as left out was added where a player acts on it (the stand-in Arc's sub-stat, Awakening 6's pull-in, the reason for CRIT Rate among sub-stats), checked by the writer against the transcript, not by a second model.
+- Not recorded as build cards: neither video's cards give passives or skill order; their content is in tip claims. The Chaos card names 月的对跖点 where the narration names his signature Arc 众人追寻之物; the claim says so.
+- `援护入场` is written as an entry by Support Skill, as the site's other guide claims write it.
+- Prose ledger: 235 units read by gpt-6.2-sol (Codex, medium); 4 flagged: one Shinku reason that described the video's choice of rotations was removed (28 claims remain), two flags on attribution were accepted (the table header links the creator; the bug claim must stay the creator's).
+- Not committed: `src/community-guides.json`, which `build_community.py` rewrites to add `shinku` to the sidebar, is outside the paths an unattended run may change; until it is committed the Shinku guide page is reached from the section's index only.
+
 ## 2026-12-01: unattended guide watch, two guides taken
 
 - Writer: Claude Opus 5.5 (unattended run). Sources: 大宅鱼儿's Exe guide (`BV1Y4y2zjEeH`, 17 claims plus one added after review) and 带侠虎's Shinku–Elyms Charge team guide (`BV1Js486QECh`, 12 claims plus one), read from their burned-in captions (RapidOCR at 2 fps), frames and pinned comments with pictures.

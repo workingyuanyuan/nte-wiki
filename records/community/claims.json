@@ -11506,6 +11506,1370 @@
     "ko": "스킬 후 캐릭터 선택은 고르지 않고 끌 수 있어(시간 정지 약 14초), {char:伊洛伊}와의 스왑 콤보에 효과가 크다. 다만 시간 정지 중에 블라썸 꽃은 공격하지 않는다.",
     "zh-cn": "放技能选人时可以拖着不选（时停约 14 秒），搭配{char:伊洛伊}合轴有奇效；但创生花在时停期间不会攻击。"
    }
+  },
+  {
+   "source": "linghao-chaos",
+   "reply": 321331974001,
+   "kind": "team",
+   "label": "盈蓄队",
+   "members": [
+    [
+     "卡厄斯"
+    ],
+    [
+     "哈索尔"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "主角"
+    ]
+   ]
+  },
+  {
+   "source": "linghao-chaos",
+   "reply": 321331974001,
+   "kind": "team",
+   "label": "浸染队",
+   "members": [
+    [
+     "黑羽"
+    ],
+    [
+     "卡厄斯"
+    ],
+    [
+     "哈索尔"
+    ],
+    [
+     "主角"
+    ]
+   ]
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "pull",
+   "reply": 321331974001,
+   "text": {
+    "en": "For easy play, take the Charge team, which has a survival slot; for damage, the Stain team with {char:黑羽}, which gives up the survival slot and asks for careful movement and play.",
+    "zh-tw": "想玩得輕鬆選盈蓄隊，帶生存位；追求輸出選帶{char:黑羽}的浸染隊，要放棄生存位，實戰注意走位與操作。",
+    "ja": "楽に遊ぶなら生存枠のある充蓄編成、火力を求めるなら{char:黑羽}入りの浸染編成。こちらは生存枠を捨てるため、実戦では立ち位置と操作に注意する。",
+    "ko": "편하게 하려면 생존 담당이 있는 차지 파티, 화력을 원하면 {char:黑羽}가 들어간 스테인 파티. 후자는 생존 담당을 포기하므로 실전에서 위치 선정과 조작에 주의한다.",
+    "zh-cn": "想玩得轻松选盈蓄队，带生存位；追求输出选带{char:黑羽}的浸染队，要放弃生存位，实战注意走位与操作。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "pull",
+   "at": 115,
+   "text": {
+    "en": "Awakening order: 6, 1, 2, 3, 5, 4.",
+    "zh-tw": "覺醒順序推薦 6、1、2、3、5、4。",
+    "ja": "覚醒の推奨順は6、1、2、3、5、4。",
+    "ko": "각성 추천 순서는 6, 1, 2, 3, 5, 4.",
+    "zh-cn": "觉醒顺序推荐 6、1、2、3、5、4。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 120,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "en": "about +7.3%",
+    "zh-tw": "約 +7.3%",
+    "ja": "約+7.3%",
+    "ko": "약 +7.3%",
+    "zh-cn": "约 +7.3%"
+   },
+   "cond": {
+    "en": "the usual gain, tied to the rotation; about +14.7% if the rotation becomes three heavy attacks, which mostly cannot be done",
+    "zh-tw": "常規提升，與輸出手法掛鉤；手法變成打 3 次重擊時約 +14.7%，但大部分情況做不到",
+    "ja": "通常時の上昇で、立ち回りに左右される。重撃3回の立ち回りになれば約+14.7%だが、ほとんどの場合はできない",
+    "ko": "일반적인 상승폭으로 로테이션에 좌우된다. 강공격 3회 로테이션이 되면 약 +14.7%이지만 대부분은 불가능하다",
+    "zh-cn": "常规提升，与输出手法挂钩；手法变成打 3 次重击时约 +14.7%，但大部分情况做不到"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 131,
+   "item": {
+    "awakening": 2
+   },
+   "value": {
+    "en": "about +11.1%",
+    "zh-tw": "約 +11.1%",
+    "ja": "約+11.1%",
+    "ko": "약 +11.1%",
+    "zh-cn": "约 +11.1%"
+   },
+   "cond": {
+    "en": "with no other DEF reduction in play",
+    "zh-tw": "沒有其他減防效果參與時",
+    "ja": "他の防御ダウン効果がない場合",
+    "ko": "다른 방어 감소 효과가 없을 때",
+    "zh-cn": "没有其他减防效果参与时"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 136,
+   "item": {
+    "awakening": 3
+   },
+   "value": {
+    "en": "about +9.2%, alone",
+    "zh-tw": "單人約 +9.2%",
+    "ja": "単体で約+9.2%",
+    "ko": "단독 약 +9.2%",
+    "zh-cn": "单人约 +9.2%"
+   },
+   "cond": {
+    "en": "his own CRIT DMG is already high, which lowers this gain",
+    "zh-tw": "卡厄斯單人暴傷區偏高，使三覺收益降低",
+    "ja": "単体でのクリティカルダメージがすでに高く、この上昇幅を下げている",
+    "ko": "단독 치명 피해가 이미 높아 이 상승폭이 줄어든다",
+    "zh-cn": "卡厄斯单人暴伤区偏高，使三觉收益降低"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 143,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "no gain in numbers",
+    "zh-tw": "沒有數值提升",
+    "ja": "数値上の上昇なし",
+    "ko": "수치 상승 없음",
+    "zh-cn": "没有数值提升"
+   },
+   "cond": {
+    "en": "only a special effect against groups",
+    "zh-tw": "僅是對群的特殊效果",
+    "ja": "集団戦向けの特殊効果のみ",
+    "ko": "다수전용 특수 효과뿐",
+    "zh-cn": "仅是对群的特殊效果"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 146,
+   "item": {
+    "awakening": 5
+   },
+   "value": {
+    "en": "about +8.6%",
+    "zh-tw": "約 +8.6%",
+    "ja": "約+8.6%",
+    "ko": "약 +8.6%",
+    "zh-cn": "约 +8.6%"
+   },
+   "cond": {
+    "en": "against a single target",
+    "zh-tw": "對單時",
+    "ja": "単体戦",
+    "ko": "단일 대상",
+    "zh-cn": "对单时"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 149,
+   "item": {
+    "awakening": 6
+   },
+   "value": {
+    "en": "about +14.7%",
+    "zh-tw": "約 +14.7%",
+    "ja": "約+14.7%",
+    "ko": "약 +14.7%",
+    "zh-cn": "约 +14.7%"
+   },
+   "cond": {
+    "en": "it makes the rotation reliably three empowered heavy attacks",
+    "zh-tw": "讓卡厄斯的輸出手法穩定變成打 3 次強化重擊",
+    "ja": "立ち回りが安定して強化重撃3回になる",
+    "ko": "로테이션이 안정적으로 강화 강공격 3회가 된다",
+    "zh-cn": "让卡厄斯的输出手法稳定变成打 3 次强化重击"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 157,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "about +5.5%, alone",
+    "zh-tw": "單人約 +5.5%",
+    "ja": "単体で約+5.5%",
+    "ko": "단독 약 +5.5%",
+    "zh-cn": "单人约 +5.5%"
+   },
+   "cond": {
+    "en": "the +1 skill levels at 3 Awakenings in total",
+    "zh-tw": "累計 3 次覺醒的技能等級 +1",
+    "ja": "覚醒累計3のスキルレベル+1",
+    "ko": "각성 누적 3의 스킬 레벨 +1",
+    "zh-cn": "累计 3 次觉醒的技能等级 +1"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 163,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "about +14.3%, alone",
+    "zh-tw": "單人約 +14.3%",
+    "ja": "単体で約+14.3%",
+    "ko": "단독 약 +14.3%",
+    "zh-cn": "单人约 +14.3%"
+   },
+   "cond": {
+    "en": "against enemies without a weakness in Beyond the Rails",
+    "zh-tw": "在軌外之境面對無弱點敵人時",
+    "ja": "「軌道外領域」で弱点のない敵に対して",
+    "ko": "「궤도 너머」에서 약점이 없는 적에게",
+    "zh-cn": "在轨外之境面对无弱点敌人时"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "gain",
+   "at": 55,
+   "item": {
+    "arc": "凶猛之绵"
+   },
+   "value": {
+    "en": "Ascension 1: about 83.4%; Ascension 5: about 92.2%",
+    "zh-tw": "1 階約 83.4%、5 階約 92.2%",
+    "ja": "1段階約83.4%、5段階約92.2%",
+    "ko": "1단계 약 83.4%, 5단계 약 92.2%",
+    "zh-cn": "1 阶约 83.4%、5 阶约 92.2%"
+   },
+   "cond": {
+    "en": "his damage alone, relative to {arc:众人追寻之物} with a Lakshana DMG main stat; with this Arc, change the cartridge main stat to CRIT Rate",
+    "zh-tw": "卡厄斯單人傷害，相對於相屬性增傷主詞條的{arc:众人追寻之物}；帶此弧盤時卡帶主詞條要換成暴擊率",
+    "ja": "単体ダメージで、相ダメージアップがメインステータスの{arc:众人追寻之物}に対する比率。この弧盤ならカートリッジのメインステータスをクリティカル率に替える",
+    "ko": "단독 피해이며 상속성 피해 증가 주 옵션의 {arc:众人追寻之物} 대비. 이 아크라면 카트리지 주 옵션을 치명 확률로 바꾼다",
+    "zh-cn": "卡厄斯单人伤害，相对于相属性增伤主词条的{arc:众人追寻之物}；带此弧盘时卡带主词条要换成暴击率"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "reason",
+   "topic": "build",
+   "at": 34,
+   "text": {
+    "en": "His signature Arc {arc:众人追寻之物} is the first choice: its sub-stat and effect suit him and its buff is up all the time; the monthly-pass Arc {arc:凶猛之绵} is the stand-in, for its high CRIT DMG and a sub-stat of fair use to him.",
+    "zh-tw": "首選專屬弧盤{arc:众人追寻之物}：副詞條與特效都適配卡厄斯，增益覆蓋率拉滿；次選大月卡弧盤{arc:凶猛之绵}，特效提供高額暴傷，副詞條收益也尚可，是下位替代。",
+    "ja": "第一候補は専用弧盤{arc:众人追寻之物}：サブステータスと効果がどちらも合い、バフの維持率も満点。次点は月パスの弧盤{arc:凶猛之绵}で、効果のクリティカルダメージが高く、サブステータスもまずまず役立つ代替。",
+    "ko": "1순위는 전용 아크 {arc:众人追寻之物}: 부 옵션과 효과가 모두 맞고 버프 유지율도 최대다. 2순위는 월정액 아크 {arc:凶猛之绵}로, 효과의 치명 피해가 높고 부 옵션도 그럭저럭 쓸 만한 대체품이다.",
+    "zh-cn": "首选专属弧盘{arc:众人追寻之物}：副词条与特效都适配卡厄斯，增益覆盖率拉满；次选大月卡弧盘{arc:凶猛之绵}，特效提供高额暴伤，副词条收益也尚可，是下位替代。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "reason",
+   "topic": "build",
+   "at": 65,
+   "text": {
+    "en": "As a Remora main DPS he takes the {cart:街头拳王} 4-piece set: its condition is easy to meet and it gives a lot of CRIT Rate.",
+    "zh-tw": "作為延滯主 C，卡厄斯帶{cart:街头拳王}四件套：觸發條件寬鬆，能提供大量暴擊。",
+    "ja": "延滞のメインアタッカーとして{cart:街头拳王}4セットを付ける：発動条件が緩く、クリティカル率を大きく上げる。",
+    "ko": "레모라 메인 딜러로서 {cart:街头拳王} 4세트를 쓴다: 발동 조건이 느슨하고 치명 확률을 많이 준다.",
+    "zh-cn": "作为延滞主 C，卡厄斯带{cart:街头拳王}四件套：触发条件宽松，能提供大量暴击。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "tip",
+   "topic": "build",
+   "at": 85,
+   "text": {
+    "en": "With his signature Arc, his cartridge main stat: Lakshana DMG bonus > CRIT DMG > ATK Bonus > the others; sub-stats: CRIT Rate > CRIT DMG ≈ DMG bonus of any kind > ATK Bonus > Cycle Intensity > the others.",
+    "zh-tw": "以帶專屬弧盤計算，卡帶主詞條：相屬性傷害加成 > 暴擊傷害 > 攻擊力百分比 > 其他；副詞條：暴擊率 > 暴擊傷害 ≈ 通用傷害加成 > 攻擊力% > 環合強度 > 其他。",
+    "ja": "専用弧盤を前提に、カートリッジのメインステータスは相ダメージアップ > クリティカルダメージ > 攻撃力％ > その他、サブステータスはクリティカル率 > クリティカルダメージ ≈ 汎用のダメージアップ > 攻撃力％ > 連環パワー > その他。",
+    "ko": "전용 아크 기준으로 카트리지 주 옵션은 상속성 피해 증가 > 치명 피해 > 공격력% > 나머지, 부 옵션은 치명 확률 > 치명 피해 ≈ 범용 피해 증가 > 공격력% > 사이클 강도 > 나머지.",
+    "zh-cn": "以带专属弧盘计算，卡带主词条：相属性伤害加成 > 暴击伤害 > 攻击力百分比 > 其他；副词条：暴击率 > 暴击伤害 ≈ 通用伤害加成 > 攻击力% > 环合强度 > 其他。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "reason",
+   "topic": "build",
+   "at": 73,
+   "text": {
+    "en": "His CRIT is already well covered by the set, his own CRIT DMG buff and his signature Arc, so the stats should favour other multipliers; with that much CRIT Rate, a CRIT DMG main stat still gains more than ATK Bonus.",
+    "zh-tw": "街頭拳王、暴傷自拐與專屬弧盤已給足雙暴，詞條要多考慮其他乘區；因為暴擊很高，暴傷主詞條的實際收益仍比攻擊力百分比高。",
+    "ja": "セット効果、自身のクリティカルダメージバフ、専用弧盤でクリティカルは十分なので、ステータスは他の乗算枠を重視する。クリティカル率が高いため、メインステータスのクリティカルダメージは攻撃力％より効果が大きい。",
+    "ko": "세트 효과, 자신의 치명 피해 버프, 전용 아크로 치명은 충분하므로 옵션은 다른 곱연산 항목을 중시한다. 치명 확률이 높아 치명 피해 주 옵션이 공격력%보다 실제 효과가 크다.",
+    "zh-cn": "街头拳王、暴伤自拐与专属弧盘已给足双暴，词条要多考虑其他乘区；因为暴击很高，暴伤主词条的实际收益仍比攻击力百分比高。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "reason",
+   "topic": "build",
+   "at": 94,
+   "text": {
+    "en": "Cycle Intensity is a useful stat but gains too little for the main stat; as a sub-stat it helps only when the team sets off Stain reliably, and even then little, so rolling it is no loss.",
+    "zh-tw": "環合強度雖算有效詞條但收益太低，主詞條不選；副詞條只有隊伍打浸染且觸發夠穩定時才有作用，收益仍偏低，只能說歪到不算虧。",
+    "ja": "連環パワーは有効なステータスだが効果が小さすぎるのでメインには選ばない。サブではチームが浸染を安定して起こすときだけ役立ち、それでも効果は低く、付いても損ではない程度。",
+    "ko": "사이클 강도는 유효 옵션이지만 효과가 너무 낮아 주 옵션으로는 고르지 않는다. 부 옵션으로는 파티가 스테인을 안정적으로 일으킬 때만 쓸모가 있고 그래도 낮아, 붙어도 손해는 아닌 정도다.",
+    "zh-cn": "环合强度虽算有效词条但收益太低，主词条不选；副词条只有队伍打浸染且触发够稳定时才有作用，收益仍偏低，只能说歪到不算亏。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "tip",
+   "topic": "build",
+   "at": 1,
+   "text": {
+    "en": "Arcs and cartridge sets on the summary cards: {char:卡厄斯} {arc:月的对跖点} (the card's label; the narration names {arc:众人追寻之物}) with {cart:街头拳王}; {char:伊洛伊} {arc:错误的门} with {cart:森林萤火之心}; {char:哈索尔} {arc:焰魂狂飙} with {cart:街头拳王}; {char:主角} {arc:引爆全场} with {cart:音速蓝刺猬}; {char:黑羽} {arc:罪与罚} or {arc:好狗狗走四方} with {cart:恶魔之血：诅咒}.",
+    "zh-tw": "一圖流的弧盤與卡帶：{char:卡厄斯}{arc:月的对跖点}（圖上所寫；解說講的是{arc:众人追寻之物}），{cart:街头拳王}；{char:伊洛伊}{arc:错误的门}，{cart:森林萤火之心}；{char:哈索尔}{arc:焰魂狂飙}，{cart:街头拳王}；{char:主角}{arc:引爆全场}，{cart:音速蓝刺猬}；{char:黑羽}{arc:罪与罚}或{arc:好狗狗走四方}，{cart:恶魔之血：诅咒}。",
+    "ja": "まとめ画像の弧盤とカートリッジ：{char:卡厄斯}は{arc:月的对跖点}（画像の表記。解説では{arc:众人追寻之物}）と{cart:街头拳王}、{char:伊洛伊}は{arc:错误的门}と{cart:森林萤火之心}、{char:哈索尔}は{arc:焰魂狂飙}と{cart:街头拳王}、{char:主角}は{arc:引爆全场}と{cart:音速蓝刺猬}、{char:黑羽}は{arc:罪与罚}か{arc:好狗狗走四方}と{cart:恶魔之血：诅咒}。",
+    "ko": "요약 이미지의 아크와 카트리지: {char:卡厄斯} {arc:月的对跖点}(이미지의 표기, 해설은 {arc:众人追寻之物}) 및 {cart:街头拳王}, {char:伊洛伊} {arc:错误的门} 및 {cart:森林萤火之心}, {char:哈索尔} {arc:焰魂狂飙} 및 {cart:街头拳王}, {char:主角} {arc:引爆全场} 및 {cart:音速蓝刺猬}, {char:黑羽} {arc:罪与罚} 또는 {arc:好狗狗走四方} 및 {cart:恶魔之血：诅咒}.",
+    "zh-cn": "一图流的弧盘与卡带：{char:卡厄斯}{arc:月的对跖点}（图上所写；解说讲的是{arc:众人追寻之物}），{cart:街头拳王}；{char:伊洛伊}{arc:错误的门}，{cart:森林萤火之心}；{char:哈索尔}{arc:焰魂狂飙}，{cart:街头拳王}；{char:主角}{arc:引爆全场}，{cart:音速蓝刺猬}；{char:黑羽}{arc:罪与罚}或{arc:好狗狗走四方}，{cart:恶魔之血：诅咒}。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "tip",
+   "topic": "build",
+   "at": 2,
+   "text": {
+    "en": "Teammates' cartridge stats on the summary cards: {char:伊洛伊} main stat CRIT Rate > CRIT DMG > Anima DMG bonus > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:哈索尔} main stat CRIT DMG > Lakshana DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:主角} main stat CRIT DMG > Cosmos DMG bonus > ATK Bonus > the others, sub-stats CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:黑羽} main stat CRIT DMG > Psyche DMG bonus > ATK Bonus > CRIT Rate > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others.",
+    "zh-tw": "一圖流的隊友卡帶詞條：{char:伊洛伊}主詞條暴擊率 > 暴擊傷害 > 靈屬性傷害加成 > 攻擊力% > 其他，副詞條暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:哈索尔}主詞條暴擊傷害 > 相屬性傷害加成 > 暴擊率 > 攻擊力% > 其他，副詞條暴擊率 > 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:主角}主詞條暴擊傷害 > 光屬性傷害加成 > 攻擊力% > 其他，副詞條暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:黑羽}主詞條暴擊傷害 > 魂屬性傷害加成 > 攻擊力% > 暴擊率 > 其他，副詞條暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他。",
+    "ja": "まとめ画像の味方のカートリッジのステータス：{char:伊洛伊}はメインがクリティカル率 > クリティカルダメージ > 霊ダメージアップ > 攻撃力％ > その他、サブがクリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:哈索尔}はメインがクリティカルダメージ > 相ダメージアップ > クリティカル率 > 攻撃力％ > その他、サブがクリティカル率 > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:主角}はメインがクリティカルダメージ > 光ダメージアップ > 攻撃力％ > その他、サブがクリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:黑羽}はメインがクリティカルダメージ > 魂ダメージアップ > 攻撃力％ > クリティカル率 > その他、サブがクリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。",
+    "ko": "요약 이미지의 아군 카트리지 옵션: {char:伊洛伊}는 주 옵션 치명 확률 > 치명 피해 > 령속성 피해 증가 > 공격력% > 나머지, 부 옵션 치명 확률 ≈ 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:哈索尔}는 주 옵션 치명 피해 > 상속성 피해 증가 > 치명 확률 > 공격력% > 나머지, 부 옵션 치명 확률 > 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:主角}은 주 옵션 치명 피해 > 빛속성 피해 증가 > 공격력% > 나머지, 부 옵션 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:黑羽}는 주 옵션 치명 피해 > 혼속성 피해 증가 > 공격력% > 치명 확률 > 나머지, 부 옵션 치명 확률 ≈ 치명 피해 > 범용 피해 증가 > 공격력% > 나머지.",
+    "zh-cn": "一图流的队友卡带词条：{char:伊洛伊}主词条暴击率 > 暴击伤害 > 灵属性伤害加成 > 攻击力% > 其他，副词条暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:哈索尔}主词条暴击伤害 > 相属性伤害加成 > 暴击率 > 攻击力% > 其他，副词条暴击率 > 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:主角}主词条暴击伤害 > 光属性伤害加成 > 攻击力% > 其他，副词条暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:黑羽}主词条暴击伤害 > 魂属性伤害加成 > 攻击力% > 暴击率 > 其他，副词条暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "rotation",
+   "team": "浸染队",
+   "at": 202,
+   "variant": {
+    "en": "opener",
+    "zh-tw": "啟動",
+    "ja": "開幕",
+    "ko": "시작",
+    "zh-cn": "启动"
+   },
+   "steps": [
+    {
+     "who": "主角",
+     "do": "技能"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "哈索尔",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill, setting off Stain",
+      "zh-tw": "援護入場，觸發浸染",
+      "ja": "サポートスキルで登場して浸染を起こす",
+      "ko": "서포트 스킬로 등장해 스테인 발동",
+      "zh-cn": "援护入场，触发浸染"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招*2",
+     "note": {
+      "en": "both parts of the Ultimate in a row",
+      "zh-tw": "連續放兩段大招",
+      "ja": "終結を2段続けて",
+      "ko": "울티메이트 두 단계를 연속으로",
+      "zh-cn": "连续放两段大招"
+     }
+    },
+    {
+     "who": "哈索尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "主角",
+     "do": "大招"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "大招>普攻*2>重击>普攻*5>重击>技能",
+     "note": {
+      "en": "the heavy attacks are empowered; press a direction key once after the first to reset the Basic Attack string",
+      "zh-tw": "重擊為強化重擊；第一次後按 1 次方向鍵讓普攻段數回到第一段",
+      "ja": "重撃は強化重撃。1回目の後に方向キーを1回押して通常攻撃の段数を1段目に戻す",
+      "ko": "강공격은 강화 강공격. 첫 번째 후 방향키를 한 번 눌러 일반 공격 단계를 1단으로 되돌린다",
+      "zh-cn": "重击为强化重击；第一次后按 1 次方向键让普攻段数回到第一段"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "rotation",
+   "team": "浸染队",
+   "at": 266,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "ja": "ループ",
+    "ko": "순환",
+    "zh-cn": "循环"
+   },
+   "steps": [
+    {
+     "who": "黑羽",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill, setting off Stain",
+      "zh-tw": "援護入場，觸發浸染",
+      "ja": "サポートスキルで登場して浸染を起こす",
+      "ko": "서포트 스킬로 등장해 스테인 발동",
+      "zh-cn": "援护入场，触发浸染"
+     }
+    },
+    {
+     "who": "哈索尔",
+     "do": "技能"
+    },
+    {
+     "who": "主角",
+     "do": "技能",
+     "note": {
+      "en": "then {char:卡厄斯} enters by Support Skill, setting off Remora, and swaps out",
+      "zh-tw": "接著{char:卡厄斯}援護入場觸發延滯，再切走",
+      "ja": "続いて{char:卡厄斯}がサポートスキルで登場して延滞を起こし、交代する",
+      "ko": "이어서 {char:卡厄斯}가 서포트 스킬로 등장해 레모라를 일으킨 뒤 교체",
+      "zh-cn": "接着{char:卡厄斯}援护入场触发延滞，再切走"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招*2"
+    },
+    {
+     "who": "哈索尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "主角",
+     "do": "大招"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "大招>普攻*2>重击>普攻*5>重击>技能"
+    }
+   ],
+   "note": {
+    "en": "after {char:黑羽}'s Ultimates, the same as the opener",
+    "zh-tw": "{char:黑羽}的大招之後與首輪相同",
+    "ja": "{char:黑羽}の終結の後は開幕と同じ",
+    "ko": "{char:黑羽}의 울티메이트 뒤로는 시작과 같다",
+    "zh-cn": "{char:黑羽}的大招之后与首轮相同"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "rotation",
+   "team": "盈蓄队",
+   "at": 284,
+   "variant": {
+    "en": "opener",
+    "zh-tw": "啟動",
+    "ja": "開幕",
+    "ko": "시작",
+    "zh-cn": "启动"
+   },
+   "steps": [
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "主角",
+     "do": "大招>技能"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill, setting off Remora",
+      "zh-tw": "援護入場，觸發延滯",
+      "ja": "サポートスキルで登場して延滞を起こす",
+      "ko": "서포트 스킬로 등장해 레모라 발동",
+      "zh-cn": "援护入场，触发延滞"
+     }
+    },
+    {
+     "who": "哈索尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "大招>普攻*2>重击>普攻*5>重击>技能",
+     "note": {
+      "en": "a direction key once between the two empowered heavy attacks, as in the Stain team",
+      "zh-tw": "兩次強化重擊之間同樣按 1 次方向鍵",
+      "ja": "2回の強化重撃の間に、浸染編成と同じく方向キーを1回",
+      "ko": "두 강화 강공격 사이에 스테인 파티처럼 방향키 한 번",
+      "zh-cn": "两次强化重击之间同样按 1 次方向键"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "rotation",
+   "team": "盈蓄队",
+   "at": 332,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "ja": "ループ",
+    "ko": "순환",
+    "zh-cn": "循环"
+   },
+   "steps": [
+    {
+     "who": "主角",
+     "do": "大招>技能",
+     "note": {
+      "en": "enters by Support Skill, setting off Remora",
+      "zh-tw": "援護入場，觸發延滯",
+      "ja": "サポートスキルで登場して延滞を起こす",
+      "ko": "서포트 스킬로 등장해 레모라 발동",
+      "zh-cn": "援护入场，触发延滞"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能",
+     "note": {
+      "en": "the swap sets off Blossom",
+      "zh-tw": "切入觸發創生",
+      "ja": "交代で創生を起こす",
+      "ko": "교체로 블라썸 발동",
+      "zh-cn": "切入触发创生"
+     }
+    },
+    {
+     "who": "卡厄斯",
+     "do": "技能"
+    },
+    {
+     "who": "哈索尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "大招>普攻*2>重击>普攻*5>重击>技能",
+     "note": {
+      "en": "on the field he takes the energy from Charge; the Ultimate as soon as it is full",
+      "zh-tw": "入場吃盈蓄給的回能，能量一滿就開大",
+      "ja": "場に出て充蓄のエネルギーを受け、満タンになったらすぐ終結",
+      "ko": "필드에서 차지의 에너지를 받고, 가득 차면 바로 울티메이트",
+      "zh-cn": "入场吃盈蓄给的回能，能量一满就开大"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "reason",
+   "topic": "team:盈蓄队",
+   "at": 284,
+   "text": {
+    "en": "The first round sets off Remora first; from the second, {char:卡厄斯} swaps to {char:主角} for Remora and {char:主角} to {char:伊洛伊} for Blossom, then {char:卡厄斯} stays on the field for the Charge energy, which brings the loop close to 16 s.",
+    "zh-tw": "第一輪先觸發延滯；從第二輪起，{char:卡厄斯}環合給{char:主角}觸發延滯，{char:主角}環合給{char:伊洛伊}觸發創生，再讓{char:卡厄斯}站場吃盈蓄回能，循環能往 16 秒一輪靠近。",
+    "ja": "1巡目は延滞を先に起こす。2巡目からは{char:卡厄斯}から{char:主角}への異能連環で延滞、{char:主角}から{char:伊洛伊}で創生を起こし、{char:卡厄斯}が場に残って充蓄のエネルギーを受ける。これでループは1巡16秒に近づく。",
+    "ko": "첫 바퀴는 레모라를 먼저 일으킨다. 두 번째부터 {char:卡厄斯}에서 {char:主角}으로 에스퍼 사이클을 넘겨 레모라, {char:主角}에서 {char:伊洛伊}로 블라썸을 일으키고, {char:卡厄斯}가 필드에 남아 차지의 에너지를 받는다. 이렇게 하면 순환이 한 바퀴 16초에 가까워진다.",
+    "zh-cn": "第一轮先触发延滞；从第二轮起，{char:卡厄斯}环合给{char:主角}触发延滞，{char:主角}环合给{char:伊洛伊}触发创生，再让{char:卡厄斯}站场吃盈蓄回能，循环能往 16 秒一轮靠近。"
+   }
+  },
+  {
+   "source": "linghao-chaos",
+   "kind": "tip",
+   "topic": "play",
+   "at": 180,
+   "text": {
+    "en": "Both teams leave out {char:曳尔沐}: with {char:哈索尔}, their Remora passives setting off together may, the creator says, hit a bug that delays {char:卡厄斯}'s passive and lowers the gain, avoidable only with a special rotation.",
+    "zh-tw": "兩隊都不帶{char:曳尔沐}：創作者說她與{char:哈索尔}的延滯天賦同時觸發時可能有 bug，使{char:卡厄斯}的天賦延後觸發、收益降低，暫時只能靠特殊排軸規避。",
+    "ja": "どちらの編成も{char:曳尔沐}を入れない：投稿者によれば、{char:哈索尔}と延滞のパッシブが同時に発動するとバグで{char:卡厄斯}のパッシブが遅れて発動し効果が下がることがあり、特殊な立ち回りでしか避けられない。",
+    "ko": "두 파티 모두 {char:曳尔沐}를 넣지 않는다: 제작자에 따르면 {char:哈索尔}와 레모라 패시브가 동시에 발동하면 버그로 {char:卡厄斯}의 패시브가 늦게 발동해 효과가 줄 수 있고, 특수한 로테이션으로만 피할 수 있다.",
+    "zh-cn": "两队都不带{char:曳尔沐}：创作者说她与{char:哈索尔}的延滞天赋同时触发时可能有 bug，使{char:卡厄斯}的天赋延后触发、收益降低，暂时只能靠特殊排轴规避。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "at": 344,
+   "kind": "team",
+   "label": null,
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "明音凛"
+    ],
+    [
+     "伊洛伊"
+    ]
+   ]
+  },
+  {
+   "source": "linghao-shinku",
+   "at": 440,
+   "kind": "team",
+   "label": null,
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "翳"
+    ],
+    [
+     "主角"
+    ],
+    [
+     "伊洛伊"
+    ]
+   ]
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "pull",
+   "at": 4,
+   "text": {
+    "en": "The best team is {char:曳尔沐}, {char:明音凛}, {char:真红} and {char:伊洛伊}, but it costs a lot: {char:明音凛} can lead a team herself, so putting her in {char:真红}'s team at the same investment is expensive.",
+    "zh-tw": "隊伍最優解是{char:曳尔沐}、{char:明音凛}、{char:真红}和{char:伊洛伊}，但造價較高：{char:明音凛}本身就能單獨帶隊，同配置下放進{char:真红}隊成本較高。",
+    "ja": "最適な編成は{char:曳尔沐}、{char:明音凛}、{char:真红}、{char:伊洛伊}だがコストが高い：{char:明音凛}は単独で編成の軸になれるため、同じ育成で{char:真红}編成に入れるのは高くつく。",
+    "ko": "최적 파티는 {char:曳尔沐}, {char:明音凛}, {char:真红}, {char:伊洛伊}이지만 비용이 크다: {char:明音凛}은 혼자서도 파티를 이끌 수 있어, 같은 육성으로 {char:真红} 파티에 넣는 것은 비싸다.",
+    "zh-cn": "队伍最优解是{char:曳尔沐}、{char:明音凛}、{char:真红}和{char:伊洛伊}，但造价较高：{char:明音凛}本身就能单独带队，同配置下放进{char:真红}队成本较高。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "pull",
+   "at": 18,
+   "text": {
+    "en": "Although her passive adds damage against groups, without Awakening 6 she still plays poorly against groups.",
+    "zh-tw": "雖然天賦有對群的增傷，但沒有覺醒 6 時對群實戰體驗依舊較差。",
+    "ja": "パッシブに集団向けのダメージアップがあるが、覚醒6がないと集団戦の実戦での使い心地はまだ悪い。",
+    "ko": "패시브에 다수 대상 피해 증가가 있지만, 각성 6이 없으면 다수전 실전 체감은 여전히 나쁘다.",
+    "zh-cn": "虽然天赋有对群的增伤，但没有觉醒 6 时对群实战体验依旧较差。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "pull",
+   "at": 25,
+   "text": {
+    "en": "Fans and collectors can pull within their means; she still has an edge for getting around the open world.",
+    "zh-tw": "喜愛角色或追求全圖鑑的玩家可依自身資源抽取；她在大世界跑圖上依然有一定優勢。",
+    "ja": "キャラが好きな人や図鑑を集める人は資源に合わせて引けばよい。フィールドの移動ではまだ一定の強みがある。",
+    "ko": "캐릭터를 좋아하거나 도감을 모으는 플레이어는 자원에 맞춰 뽑으면 된다. 오픈 월드 이동에서는 여전히 어느 정도 강점이 있다.",
+    "zh-cn": "喜爱角色或追求全图鉴的玩家可依自身资源抽取；她在大世界跑图上依然有一定优势。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "pull",
+   "at": 33,
+   "text": {
+    "en": "Players who pull for strength, have no {char:明音凛} and do not plan to pull {char:曳尔沐} can skip this rerun of {char:真红}.",
+    "zh-tw": "強度黨若沒有{char:明音凛}、也不準備抽{char:曳尔沐}，這次{char:真红}復刻可以不考慮。",
+    "ja": "強さ重視で{char:明音凛}がおらず、{char:曳尔沐}も引く予定がないなら、今回の{char:真红}の復刻は見送ってよい。",
+    "ko": "성능 위주인데 {char:明音凛}이 없고 {char:曳尔沐}도 뽑을 계획이 없다면 이번 {char:真红} 복각은 넘겨도 된다.",
+    "zh-cn": "强度党若没有{char:明音凛}、也不准备抽{char:曳尔沐}，这次{char:真红}复刻可以不考虑。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 199,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "en": "about +7.95%, alone",
+    "zh-tw": "單人約 +7.95%",
+    "ja": "単体で約+7.95%",
+    "ko": "단독 약 +7.95%",
+    "zh-cn": "单人约 +7.95%"
+   },
+   "cond": {
+    "en": "the more DEF ignore teammates give, the higher the gain",
+    "zh-tw": "隊友提供的無視防禦越多，收益越高",
+    "ja": "味方の防御無視が多いほど効果が上がる",
+    "ko": "아군이 주는 방어 무시가 많을수록 효과가 크다",
+    "zh-cn": "队友提供的无视防御越多，收益越高"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 215,
+   "item": {
+    "awakening": 2
+   },
+   "value": {
+    "en": "about +14.3%, alone",
+    "zh-tw": "單人約 +14.3%",
+    "ja": "単体で約+14.3%",
+    "ko": "단독 약 +14.3%",
+    "zh-cn": "单人约 +14.3%"
+   },
+   "cond": {
+    "en": "against enemies without a weakness in Beyond the Rails; the higher a monster's base RES, the higher the gain",
+    "zh-tw": "以軌外之境無弱點環境為例；怪物原始抗性越高，減抗收益越高",
+    "ja": "「軌道外領域」の弱点なしの環境の場合。敵の元の耐性が高いほど効果が上がる",
+    "ko": "「궤도 너머」의 약점 없는 환경 기준. 적의 원래 저항이 높을수록 효과가 크다",
+    "zh-cn": "以轨外之境无弱点环境为例；怪物原始抗性越高，减抗收益越高"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 222,
+   "item": {
+    "awakening": 3
+   },
+   "value": {
+    "en": "a slightly smoother loop; the damage gain within the loop is negligible",
+    "zh-tw": "稍微改善循環流暢度；循環軸內的傷害提升基本可忽略",
+    "ja": "ループが少し滑らかになる。ループ内のダメージ上昇はほぼ無視できる",
+    "ko": "순환이 조금 매끄러워진다. 순환 안의 피해 상승은 거의 무시할 수준",
+    "zh-cn": "稍微改善循环流畅度；循环轴内的伤害提升基本可忽略"
+   },
+   "cond": {
+    "en": "a mechanic Awakening that works with Awakening 4",
+    "zh-tw": "機制型覺醒，可與覺醒 4 聯動",
+    "ja": "仕組みを変える覚醒で、覚醒4と連動する",
+    "ko": "메커니즘형 각성으로 각성 4와 연계된다",
+    "zh-cn": "机制型觉醒，可与觉醒 4 联动"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 237,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "a small damage gain within the loop; a faster start and a stronger first burst in Beyond the Rails",
+    "zh-tw": "循環軸內傷害提升較小；能加快軌外之境的啟動速度、提高首輪爆發",
+    "ja": "ループ内のダメージ上昇は小さいが、「軌道外領域」の立ち上がりが速くなり、最初のバーストが上がる",
+    "ko": "순환 안의 피해 상승은 작지만 「궤도 너머」의 시동이 빨라지고 첫 폭딜이 오른다",
+    "zh-cn": "循环轴内伤害提升较小；能加快轨外之境的启动速度、提高首轮爆发"
+   },
+   "cond": {
+    "en": "works with Awakening 3; the knockback and paralysis do not work on bosses",
+    "zh-tw": "與覺醒 3 聯動；擊退與癱瘓對 Boss 無效",
+    "ja": "覚醒3と連動。ノックバックと麻痺はボスに効かない",
+    "ko": "각성 3과 연계. 넉백과 마비는 보스에게 통하지 않는다",
+    "zh-cn": "与觉醒 3 联动；击退与瘫痪对 Boss 无效"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 265,
+   "item": {
+    "awakening": 5
+   },
+   "value": {
+    "en": "no direct damage gain",
+    "zh-tw": "沒有直接的輸出提升",
+    "ja": "直接のダメージ上昇なし",
+    "ko": "직접적인 피해 상승 없음",
+    "zh-cn": "没有直接的输出提升"
+   },
+   "cond": {
+    "en": "purely for survival; makes staying on the field easier",
+    "zh-tw": "純生存覺醒，主要改善站場體驗",
+    "ja": "純粋な生存用の覚醒で、場に居続けやすくなる",
+    "ko": "순수 생존 각성으로 필드 유지가 편해진다",
+    "zh-cn": "纯生存觉醒，主要改善站场体验"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 291,
+   "item": {
+    "awakening": 6
+   },
+   "value": {
+    "en": "about +6.9% to 10.2% within the loop, alone",
+    "zh-tw": "循環軸內單人約 +6.9%～10.2%",
+    "ja": "ループ内で単体約+6.9〜10.2%",
+    "ko": "순환 안에서 단독 약 +6.9~10.2%",
+    "zh-cn": "循环轴内单人约 +6.9%～10.2%"
+   },
+   "cond": {
+    "en": "depends on how many Charge hits land: the more, the smaller this Awakening's share; it also pulls enemies together with her Enhanced Skill and the first part of her Ultimate",
+    "zh-tw": "受盈蓄命中次數影響；命中越多，此覺醒的提升占比越小；強化技能和大招第一段還能吸附範圍目標",
+    "ja": "充蓄の命中回数に左右され、多いほどこの覚醒の割合は小さくなる。強化スキルと終結の1段目で範囲内の敵を引き寄せる効果もある",
+    "ko": "차지 적중 횟수에 좌우되며, 많을수록 이 각성의 비중은 작아진다. 강화 스킬과 울티메이트 1단으로 범위 내 적을 끌어모으는 효과도 있다",
+    "zh-cn": "受盈蓄命中次数影响；命中越多，此觉醒的提升占比越小；强化技能和大招第一段还能吸附范围目标"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 312,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "about +19.1% overall",
+    "zh-tw": "總體約 +19.1%",
+    "ja": "全体で約+19.1%",
+    "ko": "전체 약 +19.1%",
+    "zh-cn": "总体约 +19.1%"
+   },
+   "cond": {
+    "en": "skill levels +1, and 30% more damage while she is transformed",
+    "zh-tw": "技能等級 +1，並在變身期間傷害額外提升 30%",
+    "ja": "スキルレベル+1と、変身中のダメージ30%アップ",
+    "ko": "스킬 레벨 +1, 변신 중 피해 30% 추가 증가",
+    "zh-cn": "技能等级 +1，并在变身期间伤害额外提升 30%"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 320,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "about +18.7% to 21.4% overall",
+    "zh-tw": "總體約 +18.7%～21.4%",
+    "ja": "全体で約+18.7〜21.4%",
+    "ko": "전체 약 +18.7~21.4%",
+    "zh-cn": "总体约 +18.7%～21.4%"
+   },
+   "cond": {
+    "en": "rises with the DEF ignore the team gives",
+    "zh-tw": "隊伍提供的無視防禦越多，收益越高",
+    "ja": "編成の防御無視が多いほど上がる",
+    "ko": "파티의 방어 무시가 많을수록 커진다",
+    "zh-cn": "队伍提供的无视防御越多，收益越高"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 86,
+   "item": {
+    "arc": "众人追寻之物"
+   },
+   "value": {
+    "en": "Ascension 1: about 86.1%",
+    "zh-tw": "1 階約 86.1%",
+    "ja": "1段階約86.1%",
+    "ko": "1단계 약 86.1%",
+    "zh-cn": "1 阶约 86.1%"
+   },
+   "cond": {
+    "en": "her damage alone relative to her signature Arc, with a CRIT Rate main stat; she gets no use from its element DMG bonus, so the gain is from CRIT",
+    "zh-tw": "真紅單人傷害，相對於專屬弧盤，以暴擊率主詞條為基準；她吃不到屬性增傷，收益主要來自雙暴",
+    "ja": "単体ダメージで専用弧盤との比率、メインステータスはクリティカル率。属性ダメージアップは乗らず、効果はクリティカルから",
+    "ko": "단독 피해이며 전용 아크 대비, 치명 확률 주 옵션 기준. 속성 피해 증가는 받지 못해 효과는 치명에서 나온다",
+    "zh-cn": "真红单人伤害，相对于专属弧盘，以暴击率主词条为基准；她吃不到属性增伤，收益主要来自双暴"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "gain",
+   "at": 93,
+   "item": {
+    "arc": "凶猛之绵"
+   },
+   "value": {
+    "en": "Ascension 1: about 72.6%",
+    "zh-tw": "1 階約 72.6%",
+    "ja": "1段階約72.6%",
+    "ko": "1단계 약 72.6%",
+    "zh-cn": "1 阶约 72.6%"
+   },
+   "cond": {
+    "en": "same basis; if neither limited Arc is owned; its ATK Bonus sub-stat helps her little and its CRIT DMG is diluted",
+    "zh-tw": "同上基準；兩把限定弧盤都沒有時的選擇；副詞條攻擊力百分比對她提升小，暴傷也會被稀釋",
+    "ja": "同じ基準。限定弧盤が2本ともない場合の選択。サブステータスの攻撃力％は効果が小さく、クリティカルダメージも薄まる",
+    "ko": "같은 기준. 한정 아크가 둘 다 없을 때의 선택. 부 옵션 공격력%는 효과가 작고 치명 피해도 희석된다",
+    "zh-cn": "同上基准；两把限定弧盘都没有时的选择；副词条攻击力百分比对她提升小，暴伤也会被稀释"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "reason",
+   "topic": "build",
+   "at": 50,
+   "text": {
+    "en": "Her signature Arc {arc:穿过胭红蜃景} is the first choice: a large gain, an easy trigger and high uptime, and its DEF ignore, DMG bonus and CRIT Rate are all stats she needs; {arc:众人追寻之物} comes second.",
+    "zh-tw": "首選專屬弧盤{arc:穿过胭红蜃景}：提升大、特效觸發簡單、覆蓋率高，無視防禦、增傷和暴擊率都是她需要的屬性；次選{arc:众人追寻之物}。",
+    "ja": "第一候補は専用弧盤{arc:穿过胭红蜃景}：上昇幅が大きく、発動が簡単で維持率も高く、防御無視・ダメージアップ・クリティカル率はどれも必要なステータス。次点は{arc:众人追寻之物}。",
+    "ko": "1순위는 전용 아크 {arc:穿过胭红蜃景}: 상승폭이 크고 발동이 쉬우며 유지율도 높고, 방어 무시·피해 증가·치명 확률 모두 필요한 옵션이다. 2순위는 {arc:众人追寻之物}.",
+    "zh-cn": "首选专属弧盘{arc:穿过胭红蜃景}：提升大、特效触发简单、覆盖率高，无视防御、增伤和暴击率都是她需要的属性；次选{arc:众人追寻之物}。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "reason",
+   "topic": "build",
+   "at": 99,
+   "text": {
+    "en": "The {cart:失落光芒} 4-piece set is her best: both parts of her Ultimate set off its DEF ignore, so it covers the whole time, and DEF ignore gains more the more is stacked, on top of her signature Arc and teammates.",
+    "zh-tw": "畢業卡帶選{cart:失落光芒}四件套：大招第一段和第二段都能觸發，無視防禦可全程覆蓋；無視防禦的邊際收益遞增，疊上專屬弧盤與隊友的無視防禦後收益更高。",
+    "ja": "最適なのは{cart:失落光芒}4セット：終結の1段目と2段目のどちらでも発動するため防御無視を常に維持でき、防御無視は重ねるほど効果が増すので、専用弧盤や味方の分に重ねるとさらに上がる。",
+    "ko": "최종 세트는 {cart:失落光芒} 4세트: 울티메이트 1단과 2단 모두 발동하므로 방어 무시를 상시 유지하고, 방어 무시는 쌓을수록 효과가 커져 전용 아크와 아군 몫에 더하면 더 오른다.",
+    "zh-cn": "毕业卡带选{cart:失落光芒}四件套：大招第一段和第二段都能触发，无视防御可全程覆盖；无视防御的边际收益递增，叠上专属弧盘与队友的无视防御后收益更高。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "tip",
+   "topic": "build",
+   "at": 126,
+   "text": {
+    "en": "Cartridge main stat: CRIT Rate > Cosmos DMG bonus > CRIT DMG > ATK Bonus > the others; sub-stats: CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others (the two team summary cards print CRIT Rate > CRIT DMG).",
+    "zh-tw": "卡帶主詞條：暴擊率 > 光屬性傷害加成 > 暴擊傷害 > 攻擊力% > 其他；副詞條：暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他（兩張配隊一圖流寫的是暴擊率 > 暴擊傷害）。",
+    "ja": "カートリッジのメインステータス：クリティカル率 > 光ダメージアップ > クリティカルダメージ > 攻撃力％ > その他。サブステータス：クリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他（2枚の編成まとめ画像ではクリティカル率 > クリティカルダメージ）。",
+    "ko": "카트리지 주 옵션: 치명 확률 > 빛속성 피해 증가 > 치명 피해 > 공격력% > 나머지. 부 옵션: 치명 확률 ≈ 치명 피해 > 범용 피해 증가 > 공격력% > 나머지(두 파티 요약 이미지에는 치명 확률 > 치명 피해).",
+    "zh-cn": "卡带主词条：暴击率 > 光属性伤害加成 > 暴击伤害 > 攻击力% > 其他；副词条：暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他（两张配队一图流写的是暴击率 > 暴击伤害）。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "reason",
+   "topic": "build",
+   "at": 133,
+   "text": {
+    "en": "CRIT Rate comes first because her Type III drive blocks already give high CRIT DMG; Cosmos DMG bonus fills the DMG multiplier; a CRIT DMG main stat comes after it for dilution; ATK Bonus is last, as her passive gives 50% ATK and teams add ATK buffs. Among sub-stats, CRIT Rate mainly makes her damage steadier.",
+    "zh-tw": "主詞條先選暴擊率，因為 III 型特化驅動塊已給高額暴傷；其次光屬性傷害加成補增傷區；暴傷主詞條因稀釋排在其後；攻擊力百分比最低，因為天賦已給 50% 攻擊力，隊伍裡還有攻擊拐。副詞條中暴擊率主要用來提高出傷穩定性。",
+    "ja": "メインはまずクリティカル率：III型特化ドライブで既にクリティカルダメージが高いため。次に光ダメージアップでダメージ枠を補う。クリティカルダメージは薄まるのでその後。攻撃力％はパッシブで攻撃力50%があり、編成の攻撃力バフもあるので最後。サブステータスのクリティカル率は主にダメージを安定させるため。",
+    "ko": "주 옵션은 먼저 치명 확률: III형 특화 드라이브가 이미 높은 치명 피해를 주기 때문이다. 다음은 빛속성 피해 증가로 피해 항목을 채운다. 치명 피해는 희석 때문에 그 뒤. 공격력%는 패시브로 공격력 50%가 있고 파티의 공격력 버프도 있어 마지막이다. 부 옵션의 치명 확률은 주로 피해를 안정시키기 위해서다.",
+    "zh-cn": "主词条先选暴击率，因为 III 型特化驱动块已给高额暴伤；其次光属性伤害加成补增伤区；暴伤主词条因稀释排在其后；攻击力百分比最低，因为天赋已给 50% 攻击力，队伍里还有攻击拐。副词条中暴击率主要用来提高出伤稳定性。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "tip",
+   "topic": "build",
+   "at": 173,
+   "text": {
+    "en": "For score content, set the main stat by whether consumables are allowed: where they are, take Cosmos DMG bonus, since consumables give CRIT and ATK and CRIT Rate would overflow; where they are not, as in Beyond the Rails, keep CRIT Rate.",
+    "zh-tw": "追求爬塔或爭鋒賞宴成績時，主詞條依能否吃藥調整：允許吃藥時選光屬性傷害加成，因為藥物主要加雙暴與攻擊，再帶暴擊率主詞條會溢出；軌外之境這類不允許吃藥的環境仍選暴擊率。",
+    "ja": "スコアを狙うコンテンツでは、薬が使えるかでメインステータスを変える：使えるなら光ダメージアップ。薬は主にクリティカルと攻撃力を上げ、クリティカル率メインだと溢れるため。「軌道外領域」のように使えない場合はクリティカル率のまま。",
+    "ko": "점수를 노리는 콘텐츠에서는 약 사용 가능 여부로 주 옵션을 정한다: 가능하면 빛속성 피해 증가. 약이 주로 치명과 공격력을 올려 치명 확률 주 옵션은 넘치기 때문이다. 「궤도 너머」처럼 불가능하면 치명 확률 그대로.",
+    "zh-cn": "追求爬塔或争锋赏宴成绩时，主词条依能否吃药调整：允许吃药时选光属性伤害加成，因为药物主要加双暴与攻击，再带暴击率主词条会溢出；轨外之境这类不允许吃药的环境仍选暴击率。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "tip",
+   "topic": "build",
+   "at": 344,
+   "text": {
+    "en": "Teammates on the summary card of the costly team: {char:曳尔沐} {arc:静候彩铃} with {cart:失落光芒}, main stat CRIT DMG > Cosmos DMG bonus > ATK Bonus > CRIT Rate > the others; {char:明音凛} {arc:月的对跖点} with {cart:街头拳王}, main stat Lakshana DMG bonus > CRIT DMG > CRIT Rate > ATK Bonus > the others; {char:伊洛伊} {arc:错误的门} with {cart:音速蓝刺猬}, main stat CRIT Rate > CRIT DMG > Anima DMG bonus > ATK Bonus > the others; sub-stats for all three CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others.",
+    "zh-tw": "高配陣容一圖流的隊友：{char:曳尔沐}{arc:静候彩铃}，{cart:失落光芒}，主詞條暴擊傷害 > 光屬性傷害加成 > 攻擊力% > 暴擊率 > 其他；{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主詞條相屬性傷害加成 > 暴擊傷害 > 暴擊率 > 攻擊力% > 其他；{char:伊洛伊}{arc:错误的门}，{cart:音速蓝刺猬}，主詞條暴擊率 > 暴擊傷害 > 靈屬性傷害加成 > 攻擊力% > 其他；三人副詞條皆為暴擊率 > 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他。",
+    "ja": "高コスト編成のまとめ画像の味方：{char:曳尔沐}は{arc:静候彩铃}と{cart:失落光芒}、メインはクリティカルダメージ > 光ダメージアップ > 攻撃力％ > クリティカル率 > その他。{char:明音凛}は{arc:月的对跖点}と{cart:街头拳王}、メインは相ダメージアップ > クリティカルダメージ > クリティカル率 > 攻撃力％ > その他。{char:伊洛伊}は{arc:错误的门}と{cart:音速蓝刺猬}、メインはクリティカル率 > クリティカルダメージ > 霊ダメージアップ > 攻撃力％ > その他。3人ともサブはクリティカル率 > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。",
+    "ko": "고비용 파티 요약 이미지의 아군: {char:曳尔沐} {arc:静候彩铃} 및 {cart:失落光芒}, 주 옵션 치명 피해 > 빛속성 피해 증가 > 공격력% > 치명 확률 > 나머지. {char:明音凛} {arc:月的对跖点} 및 {cart:街头拳王}, 주 옵션 상속성 피해 증가 > 치명 피해 > 치명 확률 > 공격력% > 나머지. {char:伊洛伊} {arc:错误的门} 및 {cart:音速蓝刺猬}, 주 옵션 치명 확률 > 치명 피해 > 령속성 피해 증가 > 공격력% > 나머지. 세 명 모두 부 옵션은 치명 확률 > 치명 피해 > 범용 피해 증가 > 공격력% > 나머지.",
+    "zh-cn": "高配阵容一图流的队友：{char:曳尔沐}{arc:静候彩铃}，{cart:失落光芒}，主词条暴击伤害 > 光属性伤害加成 > 攻击力% > 暴击率 > 其他；{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主词条相属性伤害加成 > 暴击伤害 > 暴击率 > 攻击力% > 其他；{char:伊洛伊}{arc:错误的门}，{cart:音速蓝刺猬}，主词条暴击率 > 暴击伤害 > 灵属性伤害加成 > 攻击力% > 其他；三人副词条皆为暴击率 > 暴击伤害 > 通用伤害加成 > 攻击力% > 其他。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "tip",
+   "topic": "build",
+   "at": 441,
+   "text": {
+    "en": "Teammates on the summary card of the budget team: {char:翳} {arc:噬心诡刃} with {cart:音速蓝刺猬}, any stats; {char:主角} {arc:引爆全场} with {cart:失落光芒}, main stat Cycle Intensity, sub-stats Cycle Intensity > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:伊洛伊} {arc:错误的门} with {cart:森林萤火之心}, the same stats as in the costly team.",
+    "zh-tw": "低配陣容一圖流的隊友：{char:翳}{arc:噬心诡刃}，{cart:音速蓝刺猬}，詞條任意；{char:主角}{arc:引爆全场}，{cart:失落光芒}，主詞條環合強度，副詞條環合強度 > 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:伊洛伊}{arc:错误的门}，{cart:森林萤火之心}，詞條與高配相同。",
+    "ja": "低コスト編成のまとめ画像の味方：{char:翳}は{arc:噬心诡刃}と{cart:音速蓝刺猬}、ステータスは任意。{char:主角}は{arc:引爆全场}と{cart:失落光芒}、メインは連環パワー、サブは連環パワー > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:伊洛伊}は{arc:错误的门}と{cart:森林萤火之心}、ステータスは高コスト編成と同じ。",
+    "ko": "저비용 파티 요약 이미지의 아군: {char:翳} {arc:噬心诡刃} 및 {cart:音速蓝刺猬}, 옵션 무관. {char:主角} {arc:引爆全场} 및 {cart:失落光芒}, 주 옵션 사이클 강도, 부 옵션 사이클 강도 > 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:伊洛伊} {arc:错误的门} 및 {cart:森林萤火之心}, 옵션은 고비용 파티와 같다.",
+    "zh-cn": "低配阵容一图流的队友：{char:翳}{arc:噬心诡刃}，{cart:音速蓝刺猬}，词条任意；{char:主角}{arc:引爆全场}，{cart:失落光芒}，主词条环合强度，副词条环合强度 > 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:伊洛伊}{arc:错误的门}，{cart:森林萤火之心}，词条与高配相同。"
+   }
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "rotation",
+   "team": "@344",
+   "at": 349,
+   "variant": {
+    "en": "opener",
+    "zh-tw": "啟動",
+    "ja": "開幕",
+    "ko": "시작",
+    "zh-cn": "启动"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "at 8 Menacing Gaze stacks",
+      "zh-tw": "8 層凝視",
+      "ja": "「見切り竜眼」8スタック",
+      "ko": "「위압적 응시」 8중첩",
+      "zh-cn": "8 层凝视"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能"
+    },
+    {
+     "who": "明音凛",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能"
+    },
+    {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "at 5 Menacing Gaze stacks",
+      "zh-tw": "5 層凝視",
+      "ja": "「見切り竜眼」5スタック",
+      "ko": "「위압적 응시」 5중첩",
+      "zh-cn": "5 层凝视"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "大招"
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "the first part of the Ultimate",
+      "zh-tw": "第一段大招",
+      "ja": "終結の1段目",
+      "ko": "울티메이트 1단",
+      "zh-cn": "第一段大招"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "真红",
+     "do": "大招>普攻>技能>大招*3>大招",
+     "note": {
+      "en": "the first part of the Ultimate, Basic Attack then Skill five times, then the Ultimate three times and its second part, all while the Ultimate lasts",
+      "zh-tw": "第一段大招後，普攻接技能共五次，再三次大招加第二段大招，都在大招持續期間內打完",
+      "ja": "終結の1段目の後、通常攻撃とスキルを5回、続けて終結3回と2段目。すべて終結の持続中に",
+      "ko": "울티메이트 1단 후 일반 공격과 스킬을 5회, 이어서 울티메이트 3회와 2단. 모두 울티메이트 지속 중에",
+      "zh-cn": "第一段大招后，普攻接技能共五次，再三次大招加第二段大招，都在大招持续期间内打完"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "rotation",
+   "team": "@344",
+   "at": 393,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "ja": "ループ",
+    "ko": "순환",
+    "zh-cn": "循环"
+   },
+   "steps": [
+    {
+     "who": "伊洛伊",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招>技能",
+     "note": {
+      "en": "the second part of the Ultimate",
+      "zh-tw": "第二段大招",
+      "ja": "終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "第二段大招"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能"
+    },
+    {
+     "who": "真红",
+     "do": "技能>普攻*4>技能",
+     "note": {
+      "en": "four Basic Attacks and a Skill, repeated until the energy is full",
+      "zh-tw": "普攻四下接技能，重複到能量打滿",
+      "ja": "通常攻撃4回とスキルを、エネルギーが満タンになるまで繰り返す",
+      "ko": "일반 공격 4회와 스킬을 에너지가 가득 찰 때까지 반복",
+      "zh-cn": "普攻四下接技能，重复到能量打满"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "重击",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "the first part of the Ultimate",
+      "zh-tw": "第一段大招",
+      "ja": "終結の1段目",
+      "ko": "울티메이트 1단",
+      "zh-cn": "第一段大招"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "大招"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "真红",
+     "do": "大招>普攻>技能>大招*3>大招",
+     "note": {
+      "en": "as in the opener",
+      "zh-tw": "同啟動",
+      "ja": "開幕と同じ",
+      "ko": "시작과 같다",
+      "zh-cn": "同启动"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "rotation",
+   "team": "@440",
+   "at": 442,
+   "variant": {
+    "en": "opener",
+    "zh-tw": "啟動",
+    "ja": "開幕",
+    "ko": "시작",
+    "zh-cn": "启动"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能>技能",
+     "note": {
+      "en": "at 8, then 5 Menacing Gaze stacks",
+      "zh-tw": "8 層凝視、再 5 層凝視",
+      "ja": "「見切り竜眼」8スタック、続いて5スタック",
+      "ko": "「위압적 응시」 8중첩, 이어서 5중첩",
+      "zh-cn": "8 层凝视、再 5 层凝视"
+     }
+    },
+    {
+     "who": "翳",
+     "do": "大招>技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "主角",
+     "do": "大招>技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "大招>普攻>技能>大招*3>大招",
+     "note": {
+      "en": "the first part of the Ultimate, Basic Attack then Skill five times, then the Ultimate three times and its second part, all while the Ultimate lasts",
+      "zh-tw": "第一段大招後，普攻接技能共五次，再三次大招加第二段大招，都在大招持續期間內打完",
+      "ja": "終結の1段目の後、通常攻撃とスキルを5回、続けて終結3回と2段目。すべて終結の持続中に",
+      "ko": "울티메이트 1단 후 일반 공격과 스킬을 5회, 이어서 울티메이트 3회와 2단. 모두 울티메이트 지속 중에",
+      "zh-cn": "第一段大招后，普攻接技能共五次，再三次大招加第二段大招，都在大招持续期间内打完"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "rotation",
+   "team": "@440",
+   "at": 485,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "ja": "ループ",
+    "ko": "순환",
+    "zh-cn": "循环"
+   },
+   "steps": [
+    {
+     "who": "翳",
+     "do": "大招>技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "主角",
+     "do": "大招>技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "真红",
+     "do": "技能>普攻*4>技能",
+     "note": {
+      "en": "four Basic Attacks and a Skill, repeated until the energy is full",
+      "zh-tw": "普攻四下接技能，重複到能量打滿",
+      "ja": "通常攻撃4回とスキルを、エネルギーが満タンになるまで繰り返す",
+      "ko": "일반 공격 4회와 스킬을 에너지가 가득 찰 때까지 반복",
+      "zh-cn": "普攻四下接技能，重复到能量打满"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "大招>普攻>技能>大招*3>大招",
+     "note": {
+      "en": "as in the opener",
+      "zh-tw": "同啟動",
+      "ja": "開幕と同じ",
+      "ko": "시작과 같다",
+      "zh-cn": "同启动"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-shinku",
+   "kind": "tip",
+   "topic": "play",
+   "at": 433,
+   "text": {
+    "en": "After an Enhanced Skill, a dodge returns her dragon-form Basic Attack string to its first hit, for a little more damage.",
+    "zh-tw": "強化技能後可以接一個閃避，讓龍形態普攻段數回到第一段，能多打一點傷害。",
+    "ja": "強化スキルの後に回避を挟むと、竜形態の通常攻撃の段数が1段目に戻り、少しダメージが増える。",
+    "ko": "강화 스킬 뒤에 회피를 넣으면 용 형태 일반 공격 단계가 1단으로 돌아가 피해가 조금 늘어난다.",
+    "zh-cn": "强化技能后可以接一个闪避，让龙形态普攻段数回到第一段，能多打一点伤害。"
+   }
   }
  ]
 }

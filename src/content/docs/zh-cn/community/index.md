@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《异环》玩家攻略：13 部 Bilibili 攻略视频为 24 名角色排的配队与养成。"
+description: "《异环》玩家攻略：15 部 Bilibili 攻略视频为 24 名角色排的配队与养成。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,14 +8,18 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服；13 部 Bilibili 视频（2026-04-23 至 2026-11-26 发布，2026-11-28、2026-12-01 读取）"
-lastVerified: 2026-12-01
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服；15 部 Bilibili 视频（2026-04-23 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02 读取）"
+lastVerified: 2026-12-02
 caveat: "每支队伍与每份养成都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
 sources:
+  - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-26）"
+    url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅鱼儿，2026-11-26）"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
+  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili，带侠虎，2026-11-05）"
     url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili，叫我棉被、零号攻略组，2026-11-05）"
@@ -50,6 +54,7 @@ sources:
 - [灵可攻略](/zh-cn/community/linko/)
 - [残虹攻略](/zh-cn/community/zankou/)
 - [伊洛伊攻略](/zh-cn/community/iroi/)
+- [真红攻略](/zh-cn/community/shinku/)
 - [卡厄斯攻略](/zh-cn/community/chaos/)
 - [安魂曲攻略](/zh-cn/community/lacrimosa/)
 - [娜娜莉攻略](/zh-cn/community/nanally/)
@@ -60,8 +65,10 @@ sources:
 
 | 创作者 | 视频 | 发布日期 | 服务器 | 游戏版本 | 角色 |
 | --- | --- | --- | --- | --- | --- |
+| 零号攻略组 | [【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV15AymzQEDP/) | 2026-11-26 | 国服 | 1.5 版 | 卡厄斯 |
 | 大宅鱼儿 | [《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 2026-11-26 | 国服 | 1.5 版 | Exe |
 | 叫我棉被、零号攻略组 | [【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1zMyyzDEyG/) | 2026-11-26 | 国服 | 1.5 版 | Exe |
+| 零号攻略组 | [【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV1va4t6uE81/) | 2026-11-05 | 国服 | 1.5 版 | 真红 |
 | 带侠虎 | [【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流](https://www.bilibili.com/video/BV1Js486QECh/) | 2026-11-05 | 国服 | 1.5 版 | 曳尔沐 |
 | 叫我棉被、零号攻略组 | [【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 2026-11-05 | 国服 | 1.5 版 | 曳尔沐 |
 | 叫我棉被、零号攻略组 | [【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 2026-10-15 | 国服 | 1.4 版 | 明音凛 |

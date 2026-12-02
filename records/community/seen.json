@@ -1,5 +1,5 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago; `pnpm scout release` deletes one.",
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
  "seen": [
   {
    "id": "BV1N4Ji6FEmV",
@@ -19,12 +19,150 @@
    "reason": "Version 1.4 tier list; the same creator published a version 1.5 tier list (BV15ysg6nEW4)"
   },
   {
+   "id": "BV1qpn36UEQc",
+   "published": "2026-10-18",
+   "decided": "2026-12-02 12:01",
+   "creator": "苏小柔ii",
+   "title": "趣奇诡乐屋10000噗卡票，4分钟跟跑，极速满分攻略！",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1yBnt6kEzV",
+   "published": "2026-10-23",
+   "decided": "2026-12-02 12:01",
+   "creator": "糖糖SO",
+   "title": "异环哪些时装最值得入手？从泳装到睡衣，盘点各角色！",
+   "reason": "Not a guide: outfits"
+  },
+  {
+   "id": "BV1yUHK6JEnY",
+   "published": "2026-10-24",
+   "decided": "2026-12-02 12:01",
+   "creator": "是飞鹅不是飞蛾",
+   "title": "以防你不知道，异环刚开局的新西里安市直到现在10月底依然可以到处探索",
+   "reason": "Not a guide: exploration of the opening area"
+  },
+  {
+   "id": "BV1aDn968EUm",
+   "published": "2026-10-26",
+   "decided": "2026-12-02 12:01",
+   "creator": "LOVESTEVEALEXawa",
+   "title": "截止至1.4下半 盘点异环所有强势主C的单人能力",
+   "reason": "Version 1.4 ranking of main DPS characters (a tier list); the community section carries no tier lists"
+  },
+  {
+   "id": "BV15sx76gEt3",
+   "published": "2026-10-28",
+   "decided": "2026-12-02 12:01",
+   "creator": "12dora",
+   "title": "坦克大战/儿童摇摇车/梦核迷因主线/大量游戏优化 异环1.5版本前瞻回顾",
+   "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
+  },
+  {
+   "id": "BV1Pmx76sE3T",
+   "published": "2026-10-28",
+   "decided": "2026-12-02 12:01",
+   "creator": "梦轩dada",
+   "title": "【异环】1.5前瞻省流！ETD双队长实装！上半曳尔沐+真红，下半EXE+卡厄斯，桌游/坦克/摇摇车/开公司/大优化! 1.5前瞻直播攻略！",
+   "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
+  },
+  {
+   "id": "BV1wDx76pEpM",
+   "published": "2026-10-28",
+   "decided": "2026-12-02 12:01",
+   "creator": "在下油甘",
+   "title": "【异环】1.5前瞻省流，卡池/兑换码/坦克及坦克大战/物流中心/运钞车/押运车/救护车/都市活力及体力溢出储存！",
+   "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
+  },
+  {
    "id": "BV1wUx769EoL",
    "published": "2026-10-28",
    "decided": "2026-12-01 18:05",
    "creator": "叫我棉被",
    "title": "【异环】1.5前瞻省流 这是彻底放飞自我了?！电子后室？都市开坦克！曳尔沐+EXE解析",
    "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
+  },
+  {
+   "id": "BV1wmxL62ET4",
+   "published": "2026-10-28",
+   "decided": "2026-12-02 12:01",
+   "creator": "一只扁扁哇",
+   "title": "在异环氪金能买到什么？游戏充钱到底值不值？",
+   "reason": "Not a guide: what purchases buy (spending)"
+  },
+  {
+   "id": "BV1GHsX6KELK",
+   "published": "2026-10-29",
+   "decided": "2026-12-02 12:01",
+   "creator": "哇是wind啊",
+   "title": "【异环】晦暗掠影、失焦掠影、褪色掠影速刷路线 【曳尔沐、伊洛伊、娜娜莉、九原、薄荷、法帝娅突破材料及各种武器突破材料】",
+   "reason": "Not a guide: material farming routes (collection routes)"
+  },
+  {
+   "id": "BV1PcxB67EAw",
+   "published": "2026-10-31",
+   "decided": "2026-12-02 12:01",
+   "creator": "魚粮",
+   "title": "【影之刃零】英雄悲歌全流程 外加荒行子特殊语录",
+   "reason": "Not about this game (Phantom Blade Zero)"
+  },
+  {
+   "id": "BV19xxb6MEuM",
+   "published": "2026-11-01",
+   "decided": "2026-12-02 12:01",
+   "creator": "魚粮",
+   "title": "【影之刃零】再会兄长 全流程 胭脂盒（饰品）绣花鞋（红妆鬼斩铸魂材料）",
+   "reason": "Not about this game (Phantom Blade Zero)"
+  },
+  {
+   "id": "BV1WExx6jEsC",
+   "published": "2026-11-01",
+   "decided": "2026-12-02 12:01",
+   "creator": "魚粮",
+   "title": "【影之刃零】崇拜大侠的小雪 杀气头巾（饰品） 全流程",
+   "reason": "Not about this game (Phantom Blade Zero)"
+  },
+  {
+   "id": "BV1Z9x463EQs",
+   "published": "2026-11-01",
+   "decided": "2026-12-02 12:01",
+   "creator": "钻石蘑菇Yume",
+   "title": "【异环】盖棺定论！1.4全角色深境表现排行，含队伍DPS计算对比",
+   "reason": "Version 1.4 ranking of every character (a tier list); the community section carries no tier lists"
+  },
+  {
+   "id": "BV1Ug4F6SEWZ",
+   "published": "2026-11-02",
+   "decided": "2026-12-02 12:01",
+   "creator": "辉夜海灵顿",
+   "title": "【P5X】最新全角色强度榜+抽取推荐配队攻略⚡2.5周年庆哈姆子P3P联动版本|兑换码合集|女神异闻录夜幕魅影5.4.2",
+   "reason": "Not about this game (Persona 5: The Phantom X)"
+  },
+  {
+   "id": "BV11D4T6vEWd",
+   "published": "2026-11-03",
+   "decided": "2026-12-02 12:01",
+   "creator": "魚粮",
+   "title": "【影之刃零】3个浑源石位置 鬼斩客我的好大哥！忠义英雄像 青龙偃月刀铸魂材料 浑源经脉仪获取全流程",
+   "reason": "Not about this game (Phantom Blade Zero)"
+  },
+  {
+   "id": "BV18qxQ6FEsA",
+   "published": "2026-11-04",
+   "decided": "2026-12-02 12:01",
+   "creator": "零号攻略组",
+   "title": "【异环】1.5抽曳尔沐前必看！即瞬环合+全队加攻？曳尔沐技能机制、配队与弧盘预测",
+   "reason": "Pre-release prediction of 曳尔沐's kit; not a guide to the released character"
+  },
+  {
+   "id": "BV1La4t6uEAT",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 12:01",
+   "creator": "锅了个锅zyi",
+   "title": "【异环 车评Vol.3】1.5版本8台全新载具详细测评与抽取建议",
+   "reason": "Vehicle reviews and pull advice; the section has no page for vehicles and no decision on them",
+   "held": true
   },
   {
    "id": "BV1SSxZ6LEWU",
@@ -35,12 +173,72 @@
    "reason": "Replaced by the same creator's later version 1.5 tier list (BV1pBykzpE1M, second half of 1.5)"
   },
   {
+   "id": "BV1Y34B6YEEa",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 12:01",
+   "creator": "一棵平衡树",
+   "title": "平衡树带你看懂异环抽卡系统",
+   "reason": "Not a guide: an explanation of the gacha system (pulls)"
+  },
+  {
+   "id": "BV1Y54B6hE3Q",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 12:01",
+   "creator": "XnWwa",
+   "title": "【异环】平民玩家首选阵容！1.5版本曳尔沐出来后全新的阵容选择",
+   "reason": "Roster-wide team overview for low-spending players (version 1.5); build_community.py renders only single-character guides",
+   "held": true
+  },
+  {
+   "id": "BV1UK4E6NESv",
+   "published": "2026-11-07",
+   "decided": "2026-12-02 12:01",
+   "creator": "安魂曲大湿",
+   "title": "异环1.5剧情超越二游范畴，社会性实验讨论人性的辩论赛",
+   "reason": "Not a guide: a discussion of the story"
+  },
+  {
+   "id": "BV13a4x6hE45",
+   "published": "2026-11-08",
+   "decided": "2026-12-02 12:01",
+   "creator": "念思雨_",
+   "title": "震撼首发！纯01创生队34000审判官无隐金",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1ZBW46eEHy",
+   "published": "2026-11-09",
+   "decided": "2026-12-02 12:01",
+   "creator": "六月捏捏",
+   "title": "全网首发，3金争锋满分10W分全BOSS合集(含分数选择，手法讲解)",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
    "id": "yt:B2qKLkMUXtY",
    "published": "2026-11-10",
    "decided": "2026-12-01 18:05",
    "creator": "叫我棉被",
    "title": "【異環】曳爾沐全攻略！盈蓄&延滯雙體系輔助 配隊養成＋保姆級操作講解",
    "reason": "YouTube upload of a source already taken (mianbei-elyms, BV1Czxo6AEBF)"
+  },
+  {
+   "id": "BV1CpWi6iEdS",
+   "published": "2026-11-13",
+   "decided": "2026-12-02 12:01",
+   "creator": "零号攻略组",
+   "title": "【异环】真红明音队全0+1 争锋赏宴10w分",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1Nts56mEoS",
+   "published": "2026-11-14",
+   "decided": "2026-12-02 12:01",
+   "creator": "带侠虎",
+   "title": "【异环】1.6妮夏终于来了！前瞻预测首位心灵伤害主C",
+   "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
   },
   {
    "id": "BV15ysg6nEW4",
@@ -51,12 +249,96 @@
    "reason": "Tier list (version 1.5); the community section carries no tier lists"
   },
   {
+   "id": "BV1JPsz6gE9i",
+   "published": "2026-11-17",
+   "decided": "2026-12-02 12:01",
+   "creator": "安魂曲大湿",
+   "title": "这就是入坑异环最好的版本！平民最舒服的开放世界二游",
+   "reason": "Not a guide: an opinion on starting the game"
+  },
+  {
+   "id": "BV1hKsQ64EFa",
+   "published": "2026-11-19",
+   "decided": "2026-12-02 12:00",
+   "creator": "梅川内酷晓解",
+   "title": "老e看GTA6内置个PS5，里面游戏还真能玩惊呆",
+   "reason": "Not about this game (GTA6)"
+  },
+  {
+   "id": "BV1RWsa6VEgE",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 12:01",
+   "creator": "锅了个锅zyi",
+   "title": "【异环】顶富一圈！Lion号环海特洛领先对手2W米！",
+   "reason": "Not a guide: a race showcase"
+  },
+  {
+   "id": "BV1DcyXztEJB",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 12:01",
+   "creator": "大宅鱼儿",
+   "title": "《异环》紧急通知！限时联动道具别忘买！实体礼包哪个最值？联动礼包周边套组测评！角色立牌夯爆了？",
+   "reason": "Not a guide: collaboration items and merchandise (shop news)"
+  },
+  {
+   "id": "BV1rayfzhEir",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 12:01",
+   "creator": "零号攻略组",
+   "title": "【异环】1.5抽Exe前必看！新体系主C？Exe技能机制 配队配装预测",
+   "reason": "Pre-release prediction of Exe's kit; not a guide to the released character"
+  },
+  {
+   "id": "BV1ESyyzXEq5",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 12:01",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】铺满全城玩法详解，全网最细通关攻略。速通奖励/建筑摆放/策略机制/无尽焚决",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1chymzYEFg",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 12:01",
+   "creator": "莫凡的退休生活",
+   "title": "一键通关焚决，铺满全城自动摆放计算器。解放大脑，异环小丑牌",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1h9ymzmEqb",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 12:01",
+   "creator": "奶茶☆",
+   "title": "小丑牌高手教你一键通关！超轮椅逃课铺满全城攻略！【异环】",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
    "id": "BV1pBykzpE1M",
    "published": "2026-11-26",
    "decided": "2026-12-01 19:26",
    "creator": "",
    "title": "",
    "reason": "Tier list (version 1.5, second half); the community section carries no tier lists"
+  },
+  {
+   "id": "BV1nZ1szzED9",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 12:01",
+   "creator": "五月大忽悠",
+   "title": "异环铺满全城手把手教你，全程抄答案，无脑通关拿满奖励",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1pp1QzEEVK",
+   "published": "2026-11-30",
+   "decided": "2026-12-02 12:01",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】1.5全主C队伍伤害排行榜。0觉-6觉综合数据排名。娜娜莉/卡厄斯/安魂曲/残虹/真红/黑羽/明音/EXE",
+   "reason": "Damage ranking of every main DPS (a tier list); the community section carries no tier lists"
   }
  ]
 }

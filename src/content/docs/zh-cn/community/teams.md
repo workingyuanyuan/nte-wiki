@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服；11 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01 读取）"
-lastVerified: 2026-12-01
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服；12 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02 读取）"
+lastVerified: 2026-12-02
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
+  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-26）"
+    url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅鱼儿，2026-11-26）"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili，带侠虎，2026-11-05）"
@@ -23,8 +27,6 @@ sources:
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-10-15）"
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
-  - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-09-24）"
-    url: https://www.bilibili.com/video/BV1DaaF6AEay/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解（Bilibili，叫我棉被、零号攻略组，2026-09-03）"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学（Bilibili，叫我棉被、零号攻略组，2026-08-13）"
@@ -46,9 +48,9 @@ sources:
 
 ## 黑羽
 
-| [叫我棉被、零号攻略组，黑羽攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | 成员 | 备注 |
-| --- | --- | --- |
-| 黑羽主输出队 | [黑羽](/zh-cn/characters/blackbird/) + [安魂曲](/zh-cn/characters/lacrimosa/) + [翳](/zh-cn/characters/skia/) + [早雾](/zh-cn/characters/sakiri/) | 安魂曲与翳可换成任意暗属性与相属性角色 |
+| [零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV15AymzQEDP/#reply321331974001) | 成员 |
+| --- | --- |
+| 浸染队 | [黑羽](/zh-cn/characters/blackbird/) + [卡厄斯](/zh-cn/characters/chaos/) + [哈索尔](/zh-cn/characters/hathor/) + [异能者·零](/zh-cn/characters/zero/) |
 
 ## 残虹
 
@@ -77,12 +79,16 @@ sources:
 | --- | --- |
 | 盈蓄队 | [真红](/zh-cn/characters/shinku/) + [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
+| [零号攻略组，真红攻略](https://www.bilibili.com/video/BV1va4t6uE81/) | 成员 |
+| --- | --- |
+| 队伍 | [真红](/zh-cn/characters/shinku/) + [曳尔沐](/zh-cn/characters/elyms/) + [明音凛](/zh-cn/characters/akane-rin/) + [伊洛伊](/zh-cn/characters/iroi/) |
+| 队伍 | [真红](/zh-cn/characters/shinku/) + [翳](/zh-cn/characters/skia/) + [异能者·零](/zh-cn/characters/zero/) + [伊洛伊](/zh-cn/characters/iroi/) |
+
 ## 卡厄斯
 
-| [叫我棉被、零号攻略组，黑羽攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | 成员 | 备注 |
-| --- | --- | --- |
-| 黑羽副输出队 1 | [卡厄斯](/zh-cn/characters/chaos/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 伊洛伊与早雾可换成任意通用辅助 |
-| 黑羽副输出队 2 | [卡厄斯](/zh-cn/characters/chaos/) + [黑羽](/zh-cn/characters/blackbird/) + [异能者·零](/zh-cn/characters/zero/) + [哈索尔](/zh-cn/characters/hathor/) |  |
+| [零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV15AymzQEDP/#reply321331974001) | 成员 |
+| --- | --- |
+| 盈蓄队 | [卡厄斯](/zh-cn/characters/chaos/) + [哈索尔](/zh-cn/characters/hathor/) + [伊洛伊](/zh-cn/characters/iroi/) + [异能者·零](/zh-cn/characters/zero/) |
 
 ## 安魂曲
 
