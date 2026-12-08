@@ -237,6 +237,32 @@
    "subject": "nanally",
    "picture_comment": 297114644609,
    "picture_by": "叫我棉被"
+  },
+  {
+   "id": "katya-exe",
+   "creator": "卡特亚",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩））",
+   "url": "https://www.bilibili.com/video/BV1DyyCzTEw9/",
+   "published": "2026-11-26",
+   "read": "2026-12-08",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "katya-elyms",
+   "creator": "卡特亚",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！",
+   "url": "https://www.bilibili.com/video/BV1Fkxo6wERc/",
+   "published": "2026-11-05",
+   "read": "2026-12-08",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "elyms"
   }
  ]
 }

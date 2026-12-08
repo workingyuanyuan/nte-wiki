@@ -1,6 +1,6 @@
 ---
 title: "配隊"
-description: "《異環》Bilibili 攻略創作者為 14 名角色推薦的配隊。"
+description: "《異環》Bilibili 攻略創作者為 17 名角色推薦的配隊。"
 aliases:
   - "Teams"
   - "配队"
@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服；12 部 Bilibili 影片（2026-04-28 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02 讀取）"
-lastVerified: 2026-12-02
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服；14 部 Bilibili 影片（2026-04-28 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08 讀取）"
+lastVerified: 2026-12-08
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零號攻略組，2026-11-05）"
@@ -37,7 +37,18 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: "【异环】小吱攻略！免费送的T0角色 后面还能拿6+5？养成配队作业+进阶技巧（Bilibili，叫我棉被，2026-04-28）"
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
+  - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩））（Bilibili，卡特亞，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1DyyCzTEw9/
+  - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！（Bilibili，卡特亞，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
+
+## 曳爾沐
+
+| [卡特亞，曳爾沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) + [明音凜](/zh-tw/characters/akane-rin/)或[哈索爾](/zh-tw/characters/hathor/)或[翳](/zh-tw/characters/skia/) + [真紅](/zh-tw/characters/shinku/) | 靈屬性推薦{char:伊洛伊}，相屬性推薦{char:明音凛}，沒有的話就{char:哈索尔}或{char:翳} |
+| 隊伍 | [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) + [黑羽](/zh-tw/characters/blackbird/) + [明音凜](/zh-tw/characters/akane-rin/) |  |
 
 ## 明音凜
 
@@ -96,17 +107,33 @@ sources:
 | --- | --- |
 | 即插即用隊 | [安魂曲](/zh-tw/characters/lacrimosa/) + [靈可](/zh-tw/characters/linko/) + [阿德勒](/zh-tw/characters/adler/) + [早霧](/zh-tw/characters/sakiri/) |
 
+## 潯
+
+| [卡特亞，曳爾沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [潯](/zh-tw/characters/hotori/) + [娜娜莉](/zh-tw/characters/nanally/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) | 更傳統的{char:浔}隊伍 |
+
 ## 娜娜莉
 
 | [叫我棉被、零號攻略組，曳爾沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 成員 |
 | --- | --- |
 | 創生隊 | [娜娜莉](/zh-tw/characters/nanally/) + [九原](/zh-tw/characters/jiuyuan/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) |
 
+| [卡特亞，曳爾沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成員 |
+| --- | --- |
+| 隊伍 | [娜娜莉](/zh-tw/characters/nanally/) + [九原](/zh-tw/characters/jiuyuan/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) |
+
 ## 哈尼婭
 
 | [叫我棉被、零號攻略組，卡厄斯攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 成員 |
 | --- | --- |
 | 延滯環合隊 | [哈尼婭](/zh-tw/characters/haniel/) + [異能者·零](/zh-tw/characters/zero/) + [哈索爾](/zh-tw/characters/hathor/) + [卡厄斯](/zh-tw/characters/chaos/) |
+
+## 達芙蒂爾
+
+| [卡特亞，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [達芙蒂爾](/zh-tw/characters/daffodill/) + [殘虹](/zh-tw/characters/zankou/) + Exe + [黑羽](/zh-tw/characters/blackbird/) | 像之前的{char:黑羽}{char:残虹}失諧隊；沒有{char:灵可}且 Exe 抽得壯時可以塞進去 |
 
 ## 哈索爾
 
@@ -144,3 +171,8 @@ sources:
 | [叫我棉被、零號攻略組，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 成員 | 備註 |
 | --- | --- | --- |
 | 黯星隊 | Exe + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/)或[靈可](/zh-tw/characters/linko/) + [早霧](/zh-tw/characters/sakiri/) | 伊洛伊操作簡單，靈可上限更高（置頂留言） |
+
+| [卡特亞，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 成員 |
+| --- | --- |
+| 隊伍 | Exe + [黑羽](/zh-tw/characters/blackbird/) + [早霧](/zh-tw/characters/sakiri/) + [伊洛伊](/zh-tw/characters/iroi/) |
+| 隊伍 | Exe + [明音凜](/zh-tw/characters/akane-rin/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) |

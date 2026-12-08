@@ -1,6 +1,6 @@
 ---
 title: "파티 구성"
-description: "이환(NTE) Bilibili 공략 제작자가 캐릭터 14명에게 추천하는 파티 구성."
+description: "이환(NTE) Bilibili 공략 제작자가 캐릭터 17명에게 추천하는 파티 구성."
 aliases:
   - "Teams"
   - "配隊"
@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버; Bilibili 영상 12편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02 확인)"
-lastVerified: 2026-12-02
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버; Bilibili 영상 14편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08 확인)"
+lastVerified: 2026-12-08
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -37,7 +37,18 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: "【异环】小吱攻略！免费送的T0角色 后面还能拿6+5？养成配队作业+进阶技巧 (Bilibili, 叫我棉被, 2026-04-28)"
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
+  - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩）） (Bilibili, 卡特亚, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1DyyCzTEw9/
+  - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
+
+## 엘림
+
+| [卡特亚, 엘림 공략](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [신쿠](/ko/characters/shinku/) | 령속성은 {char:伊洛伊}, 상속성은 {char:明音凛}, 없으면 {char:哈索尔}나 {char:翳} |
+| 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [레이븐](/ko/characters/blackbird/) + [아카네 린](/ko/characters/akane-rin/) |  |
 
 ## 아카네 린
 
@@ -96,17 +107,33 @@ sources:
 | --- | --- |
 | 플러그 앤 플레이 파티 | [라크리모사](/ko/characters/lacrimosa/) + [링코](/ko/characters/linko/) + [아들러](/ko/characters/adler/) + [사키리](/ko/characters/sakiri/) |
 
+## 호토리
+
+| [卡特亚, 엘림 공략](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [호토리](/ko/characters/hotori/) + [나나리](/ko/characters/nanally/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) | 더 전통적인 {char:浔} 파티 |
+
 ## 나나리
 
 | [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 멤버 |
 | --- | --- |
 | 블라썸 파티 | [나나리](/ko/characters/nanally/) + [구원](/ko/characters/jiuyuan/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
 
+| [卡特亚, 엘림 공략](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 멤버 |
+| --- | --- |
+| 파티 | [나나리](/ko/characters/nanally/) + [구원](/ko/characters/jiuyuan/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
+
 ## 하니엘
 
 | [叫我棉被, 零号攻略组, 카오스 공략](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 멤버 |
 | --- | --- |
 | 레모라 사이클 파티 | [하니엘](/ko/characters/haniel/) + [이능력자·제로](/ko/characters/zero/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
+
+## 다포딜
+
+| [卡特亚, Exe 공략](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [다포딜](/ko/characters/daffodill/) + [잔홍](/ko/characters/zankou/) + Exe + [레이븐](/ko/characters/blackbird/) | 이전의 {char:黑羽}·{char:残虹} 불협 파티. {char:灵可}가 없고 Exe를 많이 뽑았을 때 |
 
 ## 하토르
 
@@ -144,3 +171,8 @@ sources:
 | [叫我棉被, 零号攻略组, Exe 공략](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 멤버 | 비고 |
 | --- | --- | --- |
 | 노바 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) | 일로이는 조작이 쉽고 링코는 상한이 더 높다(고정 댓글) |
+
+| [卡特亚, Exe 공략](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 멤버 |
+| --- | --- |
+| 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [일로이](/ko/characters/iroi/) |
+| 파티 | Exe + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |

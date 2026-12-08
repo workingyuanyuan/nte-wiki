@@ -2,6 +2,12 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-08: unattended guide watch, 卡特亚's Elyms and Exe reviews taken
+
+- Writer: Claude Opus 5.5 (unattended run). Sources: 卡特亚's Exe review (`BV1DyyCzTEw9`, version 1.5, 35 claims; no pinned comment, no replies by the creator) and Elyms review (`BV1Fkxo6wERc`, version 1.5, 32 claims; the pinned comment only notes the 2026-11-06 fix of Awakening 1). Read from timestamped transcripts of captions and on-screen tables by Gemini 4 Neon (medium, through agy), one 60-second chunk at a time; the writer checked every Arc table, the Exe Arc chart, every Awakening table, the cartridge cards and the team screens against full-resolution frames.
+- Checked: Gemini 4 Neon (medium, through agy) watched each video and checked every drafted claim against the cited second, and the four languages against each other. Exe: 26 of 33 right, 7 fixed (the stand-in Arc is best only at high Ascension; a misread of 贷款一些未来; Ω rating's faster Frame gain; Sakiri's Ultimate in the rotation; 上三环 named; drives in general, not type IV; the execute extends the Ultimate). Elyms: 28 of 31 right, 3 fixed (Ascension 1 named for the DEF-ignore figure; Blackbird's Ultimate in the rotation; 大月卡). Omissions it listed were added where a player acts on them (Exe: the summon list, the second-round order; Elyms: the Support Skill note); the nine changed Exe claims were checked again by the same model: all right but 大月卡, which both checks read as the battle pass and the claims now say so. The step changes were confirmed by the writer against frames.
+- Prose ledger: 272 units read by Gemini 4 Hydrogen (medium, through agy; Codex's login was revoked); 1 flag accepted (the creator's own reason that Resonance 6 is an estimate).
+
 ## 2026-12-02: unattended guide watch, two guides of 零号攻略组 taken
 
 - Writer: Claude Opus 5.5 (unattended run). Sources: 零号攻略组's Shinku rerun guide (`BV1va4t6uE81`, version 1.5, 29 claims; no pinned comment, no replies by the creator) and Chaos rerun guide (`BV15AymzQEDP`, version 1.5, 26 claims; pinned comment read). Read from a timestamped transcript of captions and on-screen panels by Gemini Neon (medium, through agy); the writer checked every summary card, the Awakening and Resonance figures and both rotation charts of each video against full-resolution frames.

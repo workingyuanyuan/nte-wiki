@@ -1,6 +1,6 @@
 ---
 title: "Teams"
-description: "NTE teams that Bilibili guide creators recommend for 14 characters."
+description: "NTE teams that Bilibili guide creators recommend for 17 characters."
 aliases:
   - "配隊"
   - "配队"
@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server; 12 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02)"
-lastVerified: 2026-12-02
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server; 14 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08)"
+lastVerified: 2026-12-08
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -37,7 +37,18 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: "【异环】小吱攻略！免费送的T0角色 后面还能拿6+5？养成配队作业+进阶技巧 (Bilibili, 叫我棉被, 2026-04-28)"
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
+  - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩）） (Bilibili, 卡特亚, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1DyyCzTEw9/
+  - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
+
+## Elyms
+
+| [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
+| --- | --- | --- |
+| Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Shinku](/characters/shinku/) | Anima: {char:伊洛伊}; Lakshana: {char:明音凛}, without her {char:哈索尔} or {char:翳} |
+| Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Blackbird](/characters/blackbird/) + [Akane Rin](/characters/akane-rin/) |  |
 
 ## Akane Rin
 
@@ -96,17 +107,33 @@ sources:
 | --- | --- |
 | Plug-and-play team | [Lacrimosa](/characters/lacrimosa/) + [Linko](/characters/linko/) + [Adler](/characters/adler/) + [Sakiri](/characters/sakiri/) |
 
+## Hotori
+
+| [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
+| --- | --- | --- |
+| Team | [Hotori](/characters/hotori/) + [Nanally](/characters/nanally/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) | the more traditional team of {char:浔} |
+
 ## Nanally
 
 | [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | Members |
 | --- | --- |
 | Blossom team | [Nanally](/characters/nanally/) + [Jiuyuan](/characters/jiuyuan/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
 
+| [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members |
+| --- | --- |
+| Team | [Nanally](/characters/nanally/) + [Jiuyuan](/characters/jiuyuan/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
+
 ## Haniel
 
 | [叫我棉被, 零号攻略组, Chaos guide](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | Members |
 | --- | --- |
 | Remora Cycle team | [Haniel](/characters/haniel/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
+
+## Daffodill
+
+| [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members | Note |
+| --- | --- | --- |
+| Team | [Daffodill](/characters/daffodill/) + [Zankou](/characters/zankou/) + Exe + [Blackbird](/characters/blackbird/) | the creator's earlier {char:黑羽}–{char:残虹} Dissonance team, for those without {char:灵可} whose Exe is well built |
 
 ## Hathor
 
@@ -144,3 +171,8 @@ sources:
 | [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Members | Note |
 | --- | --- | --- |
 | Nova team | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) | Iroi is the simpler pick; Linko has the higher ceiling (pinned comment) |
+
+| [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members |
+| --- | --- |
+| Team | Exe + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |
+| Team | Exe + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |

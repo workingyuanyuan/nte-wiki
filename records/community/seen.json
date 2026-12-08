@@ -92,6 +92,14 @@
    "reason": "Not a guide: what purchases buy (spending)"
   },
   {
+   "id": "BV1Ctsd6ZEjE",
+   "published": "2026-10-29",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.5 livestream (news)"
+  },
+  {
    "id": "BV1GHsX6KELK",
    "published": "2026-10-29",
    "decided": "2026-12-02 12:01",
@@ -207,6 +215,14 @@
    "held": true
   },
   {
+   "id": "BV1E6W76GED2",
+   "published": "2026-11-08",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: an analysis of the version 1.5 story"
+  },
+  {
    "id": "BV1ZBW46eEHy",
    "published": "2026-11-09",
    "decided": "2026-12-02 12:01",
@@ -233,12 +249,29 @@
    "held": true
   },
   {
+   "id": "BV1WpWi6qEvy",
+   "published": "2026-11-13",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: material farming points and routes (collection routes)"
+  },
+  {
    "id": "BV1Nts56mEoS",
    "published": "2026-11-14",
    "decided": "2026-12-02 12:01",
    "creator": "带侠虎",
    "title": "【异环】1.6妮夏终于来了！前瞻预测首位心灵伤害主C",
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1YvsP6wErC",
+   "published": "2026-11-16",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Game-mode guide (a timed clear of one boss, 玛门, not a character); the section has no page for game modes and no decision on them",
+   "held": true
   },
   {
    "id": "BV15ysg6nEW4",
@@ -324,6 +357,15 @@
    "reason": "Tier list (version 1.5, second half); the community section carries no tier lists"
   },
   {
+   "id": "BV1r3yUzNETn",
+   "published": "2026-11-26",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
    "id": "BV1nZ1szzED9",
    "published": "2026-11-27",
    "decided": "2026-12-02 12:01",
@@ -339,6 +381,23 @@
    "creator": "莫凡的退休生活",
    "title": "【异环】1.5全主C队伍伤害排行榜。0觉-6觉综合数据排名。娜娜莉/卡厄斯/安魂曲/残虹/真红/黑羽/明音/EXE",
    "reason": "Damage ranking of every main DPS (a tier list); the community section carries no tier lists"
+  },
+  {
+   "id": "BV1NhkzzyEs4",
+   "published": "2026-12-03",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV12pkxzrEgH",
+   "published": "2026-12-04",
+   "decided": "2026-12-08 10:40",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: presents a team, build and DPS calculator that players built (a player-made tool; no page lists or links such tools)"
   }
  ]
 }

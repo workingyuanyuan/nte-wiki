@@ -4,14 +4,16 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server; 2 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01)"
-lastVerified: 2026-12-01
+appliesTo: "Version 1.5, CN server; 3 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08)"
+lastVerified: 2026-12-08
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
+  - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩）） (Bilibili, 卡特亚, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1DyyCzTEw9/
 ---
 
 ## Pulls and Awakenings
@@ -110,3 +112,73 @@ sources:
 | Tip | If Frames are left over each rotation, use the Ultimate first and then enter by Support Skill to spend the rest. |
 | Tip | Dodge freely and use dodge counters: a counter returns 10 Frames, as much as a full Basic Attack string, so there is no need to memorize a fixed rotation. |
 | Tip | Use the Skill before the Ultimate where you can: with Passive 2 the clones' hits cut the Skill's cooldown, and the Ultimate spends many Frames on clones. |
+
+## Pulls and Awakenings
+
+| Advice ([卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/)) |
+| --- |
+| On numbers alone the signature Arc beats a first Awakening; but the extra pulls behind an Awakening are often nearly enough for the Arc, and Awakening 3 alone adds over 15% and pulls enemies together, so if the analysis stopped there the Awakening would be the pick. |
+| Yet Dotted Horizon gives its 28% CRIT DMG and 28% ATK without condition, so any wearer gets most of it, all but the summon DMG bonus; for that versatility, counting on its use for other characters later, the Arc can also come first. |
+| Awakening order: 3 first, for pulling enemies together and lowering RES, good in mechanics and numbers; then 4, a clear damage gain; then 6 for survival, or else 1 or 2. |
+
+| Item | Gain (卡特亚) | Conditions |
+| --- | --- | --- |
+| Awakening 1 | +12.90% | 20% Chaos DMG bonus at a rating of SS or above |
+| Awakening 2 | +7.63% | an ATK bonus by rating; computed at rating SS, 20% ATK |
+| Awakening 3 | +15.96% (the table's column 30% RES); +13.16% (10% RES) | the Skill pulls enemies together and lowers their Chaos RES by 15% for 12 s |
+| Awakening 4 | +14.78% overall | summons on the field deal 10% more, clones another 30% on top; the Vita Pistils of Blossom take no DMG bonus, so the 10% buffs only other summons |
+| Awakening 5 | about +7.16% | during the Ultimate, clones strike the area around them as they vanish |
+| Awakening 6 | no direct damage | heals on gaining Frames and raises the rating on spending them, so SSS is easy to reach; that ties in with Awakening 2 |
+| Resonance 3 | no figure given | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration; the rating does not drop until the battle is left, in effect locking it |
+| Resonance 6 | roughly 30%, by the creator's feel | hard to tabulate, since it turns on the rating and on clone summoning; rating gain and interruption resistance +50%, which changes how play feels a lot; the Ω rating, with faster Frame gain and Awakening 2 giving 50% ATK instead; during the Ultimate the branch attack executes bosses below 5% HP |
+
+## Teams and rotations
+
+### Exe, Blackbird, Sakiri, Iroi
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/) |
+| --- | --- |
+| Rotation | demonstration: Exe: Skill → Basic Attack (a Basic Attack string first, to store some Frames); Sakiri: Ultimate → Skill (buffs); Iroi: Skill (buffs); Blackbird: Skill → Ultimate (sets off Nova); Exe: Skill → Ultimate (the Skill is ready again on entry; after the Ultimate use the Skill whenever ready and Basic Attack otherwise; Exe can stay on the field, or Blackbird can come out for a round); Blackbird: Ultimate (second-stage Ultimate to finish) |
+| Reason | Summons that count, as the creator lists them: Nanally's deputy, Iroi's three sheep, Blackbird's bird, Chaos's Tindalos, Haniel's Guguzi, Adler's Kongruo and all of Exe's own damage; the Arc summons 「黑之书」, 「静默庭院」 and 「通行正义」; and the Vita Pistils of Blossom, which take no DMG bonus. |
+| Reason | Pair Exe with a teammate who has summons, such as Blackbird, whose bird counts as one, so that Passive 2 is fully stacked. |
+| Reason | With Blackbird and two buffers such as Sakiri and Iroi the team needs little thought: they buff, Blackbird's Ultimate buffs too, Exe stays on the field to deal damage, and her second-stage Ultimate finishes; her instant Esper Cycle also raises Exe's rating; just swap in turn. |
+| Tip | From the second round, Sakiri and Iroi buff first, then Blackbird uses Skill and Ultimate, then swap to Exe. |
+
+### Daffodill, Zankou, Exe, Blackbird
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Zankou warms up first; after Nova, her two Ultimate stages, Blackbird's Ultimate and a round of Exe on the field deal concentrated damage. |
+
+### Exe, Akane Rin, Elyms, Iroi
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Exe's share of Esper Cycles is not high and he still works at a lower rating, so another way is a team of the "upper three" Esper Cycles (上三环), here Akane Rin, Elyms and Iroi: they buff and burst, then Exe comes out alone for a round. |
+
+## Arcs and cartridges
+
+| Item | Gain ([卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/)) | Conditions |
+| --- | --- | --- |
+| Dotted Horizon | Ascension 2: 107.07%; Ascension 1: 100% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; first choice |
+| Fluff of Fortitude | Ascension 5: 85.47%; Ascension 3: 80.73%; Ascension 1: 75.98% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; counted over killing the enemy; at high Ascension the best stand-in, but a battle-pass Arc takes time to build up |
+| Ready-Ready | Ascension 1: 81.80% against bosses, 77.23% against small enemies | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; its boss bonus counted by uptime |
+| Voice of the Voyager | Ascension 1: 79.99% | relative expected damage, Ascension 1 Dotted Horizon counted as 100% |
+| Raging Flames | Ascension 1: 72.57% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; its Skill bonus counted by uptime |
+| Song of the Whale | Ascension 1: 74.49% against enemies in Break, 69.65% otherwise | relative expected damage, Ascension 1 Dotted Horizon counted as 100% |
+| Oraora! | Ascension 5: 67.65% | relative expected damage, Ascension 1 Dotted Horizon counted as 100% |
+| Drawn Blade | Ascension 5: 64.39% | relative expected damage, Ascension 1 Dotted Horizon counted as 100% |
+
+|  | 卡特亚 |
+| --- | --- |
+| Tip | Cartridge set: Diabolos. Main stat CRIT Rate / CRIT DMG / Chaos DMG bonus; sub-stats CRIT DMG / CRIT Rate / DMG bonus of any kind; with the signature Arc CRIT Rate is slightly above DMG bonus, without it DMG bonus is slightly above CRIT DMG. |
+| Tip | Chaos DMG and the two CRIT main stats differ little, so take the cartridge with the better sub-stats; on drives, sub-stats CRIT Rate, CRIT DMG and DMG bonus as usual. |
+
+## Playing tips
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/) |
+| --- | --- |
+| Tip | Open with Nova and the rating jumps high at once; if you fear it dropping, use the Skill as Exe comes on to keep it steady. |
+| Tip | Beyond mashing Basic Attack, mix in some held Basic Attacks: during the Ultimate the branch attack targets the small enemy with the lowest HP, executes it below 15% and extends the Ultimate by 2 s. |
+| Tip | Spend Frames as fast as you can rather than storing them, since damage comes from spending them; do not hold back the Skill, whose cooldown drops fast as clones hit. |
+| Tip | After the Skill, wait a moment before the Ultimate, or it may swallow some of the Skill's damage; with Skill then Ultimate, the Skill is nearly ready again when the Ultimate's animation ends. |
