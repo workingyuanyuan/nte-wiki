@@ -117,7 +117,7 @@ T = {
         source='Source', team='Team', members='Members', note='Note',
         role='Role', arcs='Arcs', cart='Cartridge set', cart_main='Cartridge main stat', sub='Sub-stats', talents='Passives',
         skills='Skill levels', in_team='Team', passive='Passive {n}', any_one=' or ', sep=', ', and_=' and ',
-        guide='{name} guide', cn='CN server',
+        guide='{name} guide', cn='CN server', cn_creator='CN creator test server',
         team_of='{name} team', main_team='{name} as main DPS', sub_team='{name} as sub-DPS {n}', cycle_team='{cycle} team',
         idx_title='Community guides', idx_desc='NTE player guides: teams and builds for {n} characters from {v} Bilibili guide videos.',
         idx_caveat='Every team and build is a named creator\'s recommendation for the version and server the creator played, not game data.',
@@ -136,7 +136,7 @@ T = {
         source='來源', team='隊伍', members='成員', note='備註',
         role='定位', arcs='弧盤', cart='卡帶套裝', cart_main='卡帶主詞條', sub='副詞條', talents='被動技能',
         skills='技能升級', in_team='所在隊伍', passive='被動 {n}', any_one='或', sep='、', and_='與',
-        guide='{name}攻略', cn='國服',
+        guide='{name}攻略', cn='國服', cn_creator='國服創作體驗服',
         team_of='{name}隊', main_team='{name}主輸出隊', sub_team='{name}副輸出隊 {n}', cycle_team='{cycle}隊',
         idx_title='社群攻略', idx_desc='《異環》玩家攻略：{v} 部 Bilibili 攻略影片為 {n} 名角色排的配隊與養成。',
         idx_caveat='每支隊伍與每份養成都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。',
@@ -155,7 +155,7 @@ T = {
         source='来源', team='队伍', members='成员', note='备注',
         role='定位', arcs='弧盘', cart='卡带套装', cart_main='卡带主词条', sub='副词条', talents='被动技能',
         skills='技能升级', in_team='所在队伍', passive='被动 {n}', any_one='或', sep='、', and_='与',
-        guide='{name}攻略', cn='国服',
+        guide='{name}攻略', cn='国服', cn_creator='国服创作体验服',
         team_of='{name}队', main_team='{name}主输出队', sub_team='{name}副输出队 {n}', cycle_team='{cycle}队',
         idx_title='社群攻略', idx_desc='《异环》玩家攻略：{v} 部 Bilibili 攻略视频为 {n} 名角色排的配队与养成。',
         idx_caveat='每支队伍与每份养成都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。',
@@ -174,7 +174,7 @@ T = {
         source='出典', team='チーム', members='メンバー', note='注記',
         role='役割', arcs='弧盤', cart='カートリッジセット', cart_main='カートリッジのメインステータス', sub='サブステータス', talents='パッシブ',
         skills='スキルレベル', in_team='チーム', passive='パッシブ {n}', any_one='または', sep='、', and_='と',
-        guide='{name}攻略', cn='中国サーバー',
+        guide='{name}攻略', cn='中国サーバー', cn_creator='中国版クリエイター体験サーバー',
         team_of='{name}チーム', main_team='{name}メインアタッカー編成', sub_team='{name}サブアタッカー編成 {n}', cycle_team='{cycle}チーム',
         idx_title='コミュニティ攻略', idx_desc='NTE（異環）のプレイヤー攻略：Bilibili の攻略動画 {v} 本による {n} キャラクターの編成と育成。',
         idx_caveat='どの編成と育成も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。',
@@ -193,7 +193,7 @@ T = {
         source='출처', team='파티', members='멤버', note='비고',
         role='역할', arcs='아크', cart='카트리지 세트', cart_main='카트리지 주 능력치', sub='부 능력치', talents='패시브',
         skills='스킬 레벨', in_team='파티', passive='패시브 {n}', any_one=' 또는 ', sep=', ', and_='와 ',
-        guide='{name} 공략', cn='중국 서버',
+        guide='{name} 공략', cn='중국 서버', cn_creator='중국 서버 크리에이터 체험 서버',
         team_of='{name} 파티', main_team='{name} 메인 딜러 파티', sub_team='{name} 서브 딜러 파티 {n}', cycle_team='{cycle} 파티',
         idx_title='커뮤니티 공략', idx_desc='이환(NTE) 플레이어 공략: Bilibili 공략 영상 {v}편이 정리한 캐릭터 {n}명의 파티 구성과 육성.',
         idx_caveat='모든 파티와 육성은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 추천한 것이며 게임 데이터가 아니다.',
@@ -465,6 +465,9 @@ def main():
             out.append((ACTS[w][lang] if w in ACTS else slot_word(w, lang)) + (f' ×{n}' if n else ''))
         return G[lang]['then'].join(out)
 
+    for s in sources.values():  # cn: the live CN server; cn_creator: its creator test server (创作体验服), ahead of it
+        if s['server'] not in ('cn', 'cn_creator'):
+            raise SystemExit(f"records/community/sources.json: unknown server {s['server']!r} in {s['id']}")
     for c in claims:  # every name resolves, every claim has one place
         if c['source'] not in sources:
             raise SystemExit(f"records/community/claims.json: unknown source {c['source']}")
@@ -629,7 +632,7 @@ def main():
                 for c in (c for c in cs if c['source'] == sid):
                     members = ' + '.join(t['any_one'].join(name(x) for x in alt) if len(alt) > 1 else name(alt[0]) for alt in c['slugs'])
                     label = team_label(c['label']) if c['label'] else t['team']
-                    rows.append([label, members] + ([c.get('note', {}).get(lang, '')] if notes else []))
+                    rows.append([label, members] + ([fill(c.get('note', {}).get(lang, ''), lang)] if notes else []))
                 url = where(s, [c for c in cs if c['source'] == sid])
                 head = [f"[{who(s)}，{guide(s)}]({url})" if lang in ZH else f"[{who(s)}, {guide(s)}]({url})", t['members']] + ([t['note']] if notes else [])
                 body += [table(head, rows)]
@@ -692,7 +695,7 @@ def main():
                     elif i == 7:
                         row.append(skill_order(c['skills']))
                     else:
-                        row.append(c.get('note', {}).get(lang, ''))
+                        row.append(fill(c.get('note', {}).get(lang, ''), lang))
                 rows.append(row)
             body += [f'## {plain(subj)}', '', table(['', *heads], rows)]
         write('builds.md', t['builds'], t['builds_desc'].format(n=len(subjects)), applies(build_srcs), t['builds_caveat'], build_srcs, aliases('builds', lang), '\n'.join(body))
