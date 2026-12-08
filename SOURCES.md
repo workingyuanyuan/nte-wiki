@@ -61,7 +61,7 @@ Mid-version changes (the second Board of each version) are announced in notices 
 - `starlight-links-validator` accepts a zh-tw link without the `/zh-tw/` prefix because the English page exists. The home page check in `check-dist.mjs` catches it.
 - The official character names on `nte.perfectworld.com` are images. Take names from the patch notes.
 - Official English texts write "Daffodill"; Prydwen and Game8 write "Daffodil" (Prydwen's page slug is `daffodil`).
-- Vite rewrites `url('/fonts/pixel.woff2')` in `nte.css` with the site's sub-path; no manual prefix is needed.
+- Vite rewrites `url('/fonts/display-tc.woff2')` in `nte.css` with the site's sub-path; no manual prefix is needed.
 - A float does not work inside a flex or grid container, so the page notes cannot be moved below the body with CSS `order` while the portrait floats. The notes are placed after the body in the DOM instead.
 
 - Starlight wraps each heading in `div.sl-heading-wrapper`; sibling selectors must target the wrapper, not `h2`.

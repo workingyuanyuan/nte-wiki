@@ -24,7 +24,7 @@ By the owner unless marked `agent`.
 - Time-limited facts are left out; prefer facts that two sites share.
 - The home page reaches the character pages through the character list, and each new set of pages the same way, through an index page it links (2026-11-23, 2026-11-25); `INDEX_PAGES` in `scripts/check-dist.mjs` names them. System pages are a plain link list on the home page. Each set of pages per character has an index page of its own under `characters/` (`archives`, `voices`), one row and one link per character; the character list keeps Character, Class and Attribute and links no sub-pages (2026-11-26). A new page set per character gets its own index page the same way.
 - Official art is used, although the publisher's Derivative Work Guidelines forbid direct copying of official materials. Remove an image when the publisher asks.
-- Look: pixel terminal in the official colours, cyan `#39d5fc` and pink `#fb5692`. Motion is sparing: the title is typed once, the first blocks print in once, the cursors blink. Removed as too much, not to be added back: the moving logo mark, the signal meter, the moving band under the header, motion and scan lines on images, the status line. The mark before the site name is two slanted cards, cyan over pink, drawn in CSS; it does not move, the cursor after the name does (2026-11-25).
+- Look (owner, 2026-12-08): the game's own menus as version 1.4 shows them in play; the brief, with the traits the skin takes, heads `src/styles/nte.css`. The mark before the site name is two slanted cards, cyan over pink, and does not move. Rejected, not to be added back: the pixel font with its typing, cursors and dot grid; gradient fills on selected rows; dashed rings; a two-tone tab after the title.
 - `pnpm upstream` runs every day in a workflow that keeps one issue (2026-11-25); it also compares the text of the cited notices of the current version.
 
 ## Commands
@@ -58,9 +58,9 @@ Game text from records: after any `zh-tw` change run the scripts in the order `p
 
 ## Skin rules
 
-- The skin is `src/styles/nte.css`. Text drawn with CSS `content` (marks, prefixes, counters, the cursor) needs a pattern in check 5 of `scripts/check-dist.mjs`.
-- The pixel font is Fusion Pixel 12px, used at 12, 24 or 36 px only; `scripts/subset-font.mjs` cuts it before every build. Licences, the Korean glyphs and the body font stacks per script: `pipeline/README.md` (Fonts).
-- Images are shown in a frame with an offset shadow. Screenshots need a wait of about two seconds for the opening animation.
+- The skin is `src/styles/nte.css`. Text drawn with CSS `content` (section names, counters, footnote marks) needs a pattern in check 5 of `scripts/check-dist.mjs`.
+- Display type is Barlow Condensed and Noto Sans Black, cut before every build by `scripts/subset-font.mjs`, which names any heading character the sources lack; `pipeline/display_fonts.py` makes the sources. Body font stacks per script: `pipeline/README.md` (Fonts).
+- Images sit on a rounded card. Screenshots need a wait of about half a second for the entrances, or reduced motion.
 - Overrides: `SiteTitle`, `MarkdownContent`, `ThemeSelect`. The header links the six sections in the sidebar's order, community guides last.
 
 ## Where things are

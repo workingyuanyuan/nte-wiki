@@ -1,148 +1,183 @@
-/* Skin for the NTE wiki: a pixel terminal in the game's colours, cyan #39d5fc and
-   pink #fb5692 (both from the official site's stylesheet).
-   Rule: every mark, prefix and cursor here is drawn with CSS and is never
-   written into the page text, so the text an agent extracts from a page stays clean.
+/* Skin for the NTE wiki. Brief: readers look up a character, an item or a version and read
+   tables; the look is the game's own menus as version 1.4 shows them in play, with
+   the name and the art taken away. Traits it takes:
+   - charcoal panels with round corners, pill buttons and tabs;
+   - a lime pill marks the current section, a card-coloured pill ringed in pink the current
+     page, as the mall marks its selected tab and row;
+   - column heads on a dark band, and portraits on a white tag card with a punched hole, a
+     dashed tear line and a tilted blue sticker, like the skill and character cards;
+   - the section's name huge and faint behind the title, as MATERIALS or TYCOON RANK sit
+     behind a panel;
+   - heavy italic condensed Latin and numerals, upright black Han, kana and Hangul;
+   - cyan #39d5fc and pink #fb5692 from the official site's stylesheet; a light theme of
+     white cards on a pale ground, the city by day;
+   - motion: menus pop in fast, and tone-on-tone discs drift as the stamps drift along the
+     menu backgrounds;
+   - the 404 number in a comic burst, the frame of the game's promotional art, used once.
+   Rule: every mark here is drawn with CSS and is never written into the page text, so the
+   text an agent extracts from a page stays clean.
    All motion sits inside `prefers-reduced-motion: no-preference`. */
 
-/* Fusion Pixel 12px (SIL OFL 1.1), cut down to the characters this site uses by
-   scripts/subset-font.mjs. It is crisp at multiples of 12px: 12, 24 and 36. */
+/* Display type, cut to the characters of titles, headings and the header by
+   scripts/subset-font.mjs: Barlow Condensed ExtraBold Italic (SIL OFL 1.1) for Latin and
+   numerals, italic like the game's numerals; Noto Sans Black (SIL OFL 1.1) for Han, kana and
+   Hangul, upright, since these scripts have no true italic and a slanted Black blurs its
+   strokes. Each language takes the Noto of its own glyph forms, and Han, kana and Hangul
+   pages leave dashes, ellipses and curly quotes to it, so they keep their full width. The
+   faces are declared upright so that the browser never slants a glyph itself. */
 @font-face {
-	font-family: 'Fusion Pixel 12';
-	src: url('/fonts/pixel.woff2') format('woff2');
+	font-family: 'NTE Display';
+	src: url('/fonts/display-latin.woff2') format('woff2');
+	font-weight: 700 900;
 	font-display: swap;
-}
-/* Japanese and Korean pages load the same font cut from its Japanese and Korean files,
-   which have the kana, Hangul and the glyph forms of those languages. */
-@font-face {
-	font-family: 'Fusion Pixel 12 JA';
-	src: url('/fonts/pixel-ja.woff2') format('woff2');
-	font-display: swap;
-}
-@font-face {
-	font-family: 'Fusion Pixel 12 KO';
-	src: url('/fonts/pixel-ko.woff2') format('woff2');
-	font-display: swap;
-}
-/* The pixel font draws curly quotes and the ellipsis at full width, as Chinese and Japanese
-   set them. English and Korean pages leave out those characters (U+2018–201D, U+2026) and
-   take them from the next font, so "won’t" and "now…" keep their Latin width. */
-@font-face {
-	font-family: 'Fusion Pixel 12 Latin';
-	src: url('/fonts/pixel.woff2') format('woff2');
-	font-display: swap;
-	unicode-range: U+0000-2017, U+201E-2025, U+2027-10FFFF;
+	unicode-range: U+0000-024F, U+2010-2027, U+2030-205E;
 }
 @font-face {
-	font-family: 'Fusion Pixel 12 KO Latin';
-	src: url('/fonts/pixel-ko.woff2') format('woff2');
+	font-family: 'NTE Display Latin';
+	src: url('/fonts/display-latin.woff2') format('woff2');
+	font-weight: 700 900;
 	font-display: swap;
-	unicode-range: U+0000-2017, U+201E-2025, U+2027-10FFFF;
+	unicode-range: U+0000-024F;
+}
+@font-face {
+	font-family: 'NTE Display TC';
+	src: url('/fonts/display-tc.woff2') format('woff2');
+	font-weight: 700 900;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'NTE Display SC';
+	src: url('/fonts/display-sc.woff2') format('woff2');
+	font-weight: 700 900;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'NTE Display JP';
+	src: url('/fonts/display-jp.woff2') format('woff2');
+	font-weight: 700 900;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'NTE Display KR';
+	src: url('/fonts/display-kr.woff2') format('woff2');
+	font-weight: 700 900;
+	font-display: swap;
 }
 
 :root,
 ::backdrop {
 	--nte-cyan: #39d5fc;
 	--nte-pink: #fb5692;
-	--nte-pink-text: #ff7fae;
-	--nte-card: #151b20;
-	--nte-line: #2f3b43;
-	--nte-dot: rgb(57 213 252 / 0.5);
-	--nte-row: rgb(57 213 252 / 0.08);
-	--nte-ink: #0b1014;
-	--nte-pixel: 'Fusion Pixel 12', ui-monospace, 'Cascadia Mono', Consolas, 'Noto Sans TC', 'Microsoft JhengHei', monospace;
+	--nte-lime: #d4f53c;
+	--nte-pink-text: #ff8ab6;
+	--nte-ground: #18181b;
+	--nte-card: #222226;
+	--nte-card-head: #0e0e10;
+	--nte-tag-band: #2e2e34;
+	--nte-line: #313137;
+	--nte-row: rgb(57 213 252 / 0.07);
+	--nte-ink: #0b0c10;
+	--nte-chip: #f4f6fa;
+	--nte-chip-ink: #0b0c10;
+	--nte-disc: rgb(255 255 255 / 0.03);
+	--nte-disc-card: rgb(255 255 255 / 0.05);
+	--nte-watermark: rgb(255 255 255 / 0.05);
+	--nte-display: 'NTE Display', 'NTE Display TC', 'Noto Sans TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--nte-radius: 14px;
 
 	--sl-color-accent-low: #0a3340;
 	--sl-color-accent: #14a9d1;
 	--sl-color-accent-high: #8be6fd;
 	--sl-color-white: #ffffff;
-	--sl-color-gray-1: #eaf4f8;
-	--sl-color-gray-2: #c2ced4;
-	--sl-color-gray-3: #93a1a8;
-	--sl-color-gray-4: #556168;
-	--sl-color-gray-5: #2f3b43;
-	--sl-color-gray-6: #171d22;
-	--sl-color-black: #0e1317;
+	--sl-color-gray-1: #ededf0;
+	--sl-color-gray-2: #c8c8cf;
+	--sl-color-gray-3: #9b9ba5;
+	--sl-color-gray-4: #5f5f69;
+	--sl-color-gray-5: #313137;
+	--sl-color-gray-6: #222226;
+	--sl-color-black: #18181b;
 
-	--sl-color-bg-nav: #0b1014;
-	--sl-color-bg-sidebar: #0b1014;
+	--sl-color-bg-nav: #18181b;
+	--sl-color-bg-sidebar: #18181b;
 
 	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'Yu Gothic UI', 'Malgun Gothic', system-ui, sans-serif;
 	--sl-content-width: 50rem;
-	--sl-text-h1: 24px;
+	--sl-text-h1: 30px;
 	--sl-text-h2: 24px;
-	/* Every level the pages use is set here, one step below the level above it at every width:
-	   left to Starlight, h3 was 29px bold under a 24px h2. */
-	--sl-text-h3: 18px;
+	/* Every level the pages use is set here, one step below the level above it at every width. */
+	--sl-text-h3: 19px;
 	--sl-text-h4: 16px;
 }
 
-:root[lang='en'] {
-	--nte-pixel: 'Fusion Pixel 12 Latin', ui-monospace, 'Cascadia Mono', Consolas, monospace;
-}
-
 /* Simplified Chinese pages take Simplified fonts, so punctuation sits where mainland readers expect it. */
+:root[lang='zh-TW'] {
+	--nte-display: 'NTE Display Latin', 'NTE Display TC', 'Noto Sans TC', 'Microsoft JhengHei', system-ui, sans-serif;
+}
 :root[lang='zh-CN'] {
+	--nte-display: 'NTE Display Latin', 'NTE Display SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
 	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Yu Gothic UI', 'Malgun Gothic', system-ui, sans-serif;
 }
 
 /* Japanese and Korean pages take fonts of their own language for kana, Hangul and kanji forms. */
 :root[lang='ja'] {
+	--nte-display: 'NTE Display Latin', 'NTE Display JP', 'Noto Sans JP', 'Yu Gothic UI', system-ui, sans-serif;
 	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic UI', 'Meiryo', 'Malgun Gothic', system-ui, sans-serif;
-	--nte-pixel: 'Fusion Pixel 12 JA', ui-monospace, 'Cascadia Mono', Consolas, 'Noto Sans JP', 'Meiryo', monospace;
 }
 :root[lang='ko'] {
+	--nte-display: 'NTE Display Latin', 'NTE Display KR', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
 	--sl-font: 'Inter', 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Yu Gothic UI', 'Malgun Gothic', 'Meiryo', system-ui, sans-serif;
-	--nte-pixel: 'Fusion Pixel 12 KO Latin', ui-monospace, 'Cascadia Mono', Consolas, 'Noto Sans KR', 'Malgun Gothic', monospace;
 	word-break: keep-all;
 }
 
+/* Light theme: the game's daytime city, white tag cards on a pale sky ground. Lime and cyan
+   are fills under black text here, never text or thin lines. */
 :root[data-theme='light'],
 [data-theme='light'] ::backdrop {
-	--nte-pink-text: #cf2468;
+	--nte-pink-text: #c4185c;
+	--nte-ground: #f2f5fa;
 	--nte-card: #ffffff;
-	--nte-line: #bfd3dc;
-	--nte-dot: rgb(20 169 209 / 0.45);
-	--nte-row: rgb(57 213 252 / 0.14);
+	--nte-card-head: #14161c;
+	--nte-tag-band: #14161c;
+	--nte-line: #d5dbe5;
+	--nte-row: rgb(20 120 160 / 0.06);
+	--nte-chip: #14161c;
+	--nte-chip-ink: #ffffff;
+	--nte-disc: rgb(20 22 28 / 0.035);
+	--nte-disc-card: rgb(20 22 28 / 0.06);
+	--nte-watermark: rgb(20 22 28 / 0.055);
 
 	--sl-color-accent-low: #cff3fd;
 	--sl-color-accent: #007797;
-	--sl-color-accent-high: #053d4d;
-	--sl-color-white: #0e1317;
-	--sl-color-gray-1: #20272c;
-	--sl-color-gray-2: #333d44;
-	--sl-color-gray-3: #556168;
-	--sl-color-gray-4: #7b8990;
-	--sl-color-gray-5: #bfd3dc;
-	--sl-color-gray-6: #e3eff4;
-	--sl-color-gray-7: #f1f8fa;
-	--sl-color-black: #fbfdfe;
+	--sl-color-accent-high: #04516a;
+	--sl-color-white: #12141a;
+	--sl-color-gray-1: #23262e;
+	--sl-color-gray-2: #3a3f4a;
+	--sl-color-gray-3: #5a606e;
+	--sl-color-gray-4: #8a909e;
+	--sl-color-gray-5: #d5dbe5;
+	--sl-color-gray-6: #e8edf4;
+	--sl-color-gray-7: #f2f5fa;
+	--sl-color-black: #f2f5fa;
 
-	--sl-color-bg-nav: #f1f8fa;
-	--sl-color-bg-sidebar: #f1f8fa;
+	--sl-color-bg-nav: #f2f5fa;
+	--sl-color-bg-sidebar: #f2f5fa;
 }
 
 @media (min-width: 50em) {
 	:root {
-		--sl-text-h1: 36px;
+		--sl-text-h1: 40px;
+		--sl-text-h2: 28px;
+		--sl-text-h3: 20px;
+		--sl-text-h4: 17px;
 	}
 }
 
-/* Square corners: nothing on a pixel screen is round. */
-*,
-*::before,
-*::after {
-	border-radius: 0 !important;
-}
 ::selection {
 	background: var(--nte-pink);
 	color: #fff;
 }
-
-/* The page sits on a faint pixel grid. */
 body {
-	background-image: radial-gradient(circle, var(--nte-line) 1px, transparent 1.2px);
-	background-size: 24px 24px;
-	background-attachment: fixed;
+	background: var(--nte-ground);
 }
 
 /* Wide windows: the table of contents keeps the width of the left sidebar and the text
@@ -379,117 +414,180 @@ starlight-toc a[aria-current='true'] {
 	}
 }
 
-/* Header. */
+/* Header. Its lower edge is a fine tick stripe with a short pink segment where the frame
+   starts, from the dotted rows on the game's ticket cards. */
 header.header {
-	border-bottom: 1px solid var(--nte-line);
+	border-bottom: 0;
+	background:
+		repeating-linear-gradient(90deg, var(--sl-color-gray-4) 0 1.5px, transparent 1.5px 6px) 0 100% / 100% 4px no-repeat,
+		var(--sl-color-bg-nav);
 }
-header.header :is(button, a, select, span) {
-	font-family: var(--nte-pixel);
-}
-theme-buttons button {
-	font-family: var(--nte-pixel);
-	font-size: 12px;
-	line-height: 24px;
+header.header::after {
+	content: '';
+	position: absolute;
+	inset-block-end: 0;
+	inset-inline-start: var(--frame-gap, 0px);
+	width: 3.5rem;
+	height: 4px;
+	background: var(--nte-pink);
 }
 site-search button[data-open-modal] {
-	font-size: 12px;
 	border: 1px solid var(--nte-line);
+	border-radius: 999px;
+	background: var(--nte-card);
+}
+site-search button[data-open-modal] kbd {
+	border-radius: 999px;
 }
 
-/* Page title: a prompt before it and a block cursor after it. */
+/* Page title in the display face. Behind it, at the right of the title band, the section's
+   name in huge tone-on-tone italics, as the game's menus set MATERIALS or TYCOON RANK behind a
+   panel. Static; drawn with CSS content, so it never reaches the page text. */
 .content-panel h1#_top {
+	position: relative;
+	z-index: 1;
 	display: inline-block;
-	font-family: var(--nte-pixel);
-	font-weight: 400;
-	line-height: 1.25;
-	letter-spacing: 0;
+	font-family: var(--nte-display);
+	font-weight: 900;
+	line-height: 1.2;
+	letter-spacing: 0.01em;
 }
-.content-panel h1#_top::before {
-	content: '> ';
-	color: var(--nte-pink);
+:root:has(nav.sections a[aria-current='true'][href*='/versions/']) { --nte-word: 'VERSIONS'; }
+:root:has(nav.sections a[aria-current='true'][href*='/characters/']) { --nte-word: 'CHARACTERS'; }
+:root:has(nav.sections a[aria-current='true'][href*='/anomalies/']) { --nte-word: 'ANOMALIES'; }
+:root:has(nav.sections a[aria-current='true'][href*='/items/']) { --nte-word: 'ITEMS'; }
+:root:has(nav.sections a[aria-current='true'][href*='/systems/']) { --nte-word: 'SYSTEMS'; }
+:root:has(nav.sections a[aria-current='true'][href*='/community/']) { --nte-word: 'COMMUNITY'; }
+.content-panel:has(h1#_top) {
+	position: relative;
+	overflow: clip;
 }
-.content-panel h1#_top::after {
-	content: '';
-	display: inline-block;
-	width: 0.5em;
-	height: 0.92em;
-	margin-inline-start: 0.2em;
-	background: var(--nte-cyan);
-	vertical-align: -0.08em;
+.content-panel:has(h1#_top)::before {
+	content: var(--nte-word, '');
+	position: absolute;
+	inset-inline-end: 0.5rem;
+	inset-block-end: -0.16em;
+	font-family: 'NTE Display', sans-serif;
+	font-size: clamp(3.25rem, 8vw, 7.5rem);
+	font-weight: 900;
+	line-height: 1;
+	color: var(--nte-watermark);
+	white-space: nowrap;
+	pointer-events: none;
+	user-select: none;
 }
 .content-panel + .content-panel {
 	border-top: 0;
 	padding-top: 0;
 }
-/* The rule under the title spans the text column, not the space between the sidebars. */
+/* The rule under the title spans the text column, not the space between the sidebars; a
+   short hatch at its end, drawn as stripes. */
 .content-panel + .content-panel > .sl-container {
+	position: relative;
 	padding-top: 1.5rem;
-	border-top: 2px dashed var(--nte-line);
+	border-top: 1px solid var(--nte-line);
+}
+.content-panel + .content-panel > .sl-container::before {
+	content: '';
+	position: absolute;
+	inset-block-start: -4px;
+	inset-inline-end: 0;
+	width: 64px;
+	height: 7px;
+	background: repeating-linear-gradient(-60deg, var(--sl-color-gray-4) 0 2px, transparent 2px 6px);
 }
 
-/* The one-sentence answer under the title. */
+/* The one-sentence answer under the title: a rounded pink bar. */
 .sl-markdown-content .answer {
-	border-inline-start: 6px solid var(--nte-cyan);
-	box-shadow: -3px 0 0 var(--nte-pink);
-	margin-inline-start: 3px;
+	position: relative;
+	padding-inline-start: 1.1rem;
+}
+.sl-markdown-content .answer::before {
+	content: '';
+	position: absolute;
+	inset-block: 0.3rem;
+	inset-inline-start: 0;
+	width: 5px;
+	border-radius: 999px;
+	background: var(--nte-pink);
 }
 
-/* Section headings: a two-digit counter in an inverse block, like a line number. */
+/* Section headings: the counter in a pill with italic numerals, like the game's 1/10 counters. */
 .sl-markdown-content {
 	counter-reset: section;
 }
 .sl-markdown-content .sl-heading-wrapper.level-h2 {
 	margin-top: 3rem;
-	padding-top: 1.5rem;
-	border-top: 2px dashed var(--nte-line);
 }
 .sl-markdown-content h2 {
 	counter-increment: section;
-	font-family: var(--nte-pixel);
-	font-weight: 400;
+	font-family: var(--nte-display);
+	font-weight: 900;
 	line-height: 1.3;
 }
 .sl-markdown-content h2::before {
 	content: counter(section, decimal-leading-zero);
 	display: inline-block;
-	margin-inline-end: 12px;
-	padding: 0 6px;
-	background: var(--nte-pink);
-	color: #fff;
-	font-size: 12px;
-	line-height: 24px;
-	vertical-align: 3px;
-	box-shadow: 3px 3px 0 var(--nte-cyan);
+	min-width: 2.4em;
+	margin-inline-end: 0.5em;
+	padding: 0 0.6em;
+	border-radius: 999px;
+	background: var(--nte-chip);
+	color: var(--nte-chip-ink);
+	font-family: 'NTE Display', sans-serif;
+	font-size: 0.62em;
+	line-height: 1.55;
+	text-align: center;
+	vertical-align: 0.18em;
 }
 .sl-markdown-content h3 {
-	padding-inline-start: 0.7rem;
-	border-inline-start: 6px solid var(--nte-pink);
+	position: relative;
+	padding-inline-start: 0.9rem;
 	font-weight: 700;
 }
+.sl-markdown-content h3::before {
+	content: '';
+	position: absolute;
+	inset-block: 0.3em;
+	inset-inline-start: 0;
+	width: 4px;
+	border-radius: 999px;
+	background: var(--nte-pink);
+}
 
-/* Tables: column heads in pixel type on a tinted row. */
+/* Tables: a rounded card; the column heads sit on a dark band, as in the game's tag cards. */
 .sl-markdown-content table:not(:where(.not-content *)) {
 	display: table;
 	width: 100%;
-	border-top: 3px solid var(--nte-cyan);
-	border-collapse: collapse;
+	border: 1px solid var(--nte-line);
+	border-collapse: separate;
+	border-spacing: 0;
+	border-radius: var(--nte-radius);
+	overflow: hidden;
 	background: var(--nte-card);
 	font-size: var(--sl-text-sm);
+	font-variant-numeric: tabular-nums;
 }
 .sl-markdown-content :is(th, td):not(:where(.not-content *)) {
-	padding: 0.5rem 0.75rem;
-	border-bottom: 1px dashed var(--nte-line);
+	padding: 0.55rem 0.8rem;
+	border: 0;
+	border-bottom: 1px solid var(--nte-line);
 	vertical-align: top;
 }
+.sl-markdown-content tbody tr:last-child td:not(:where(.not-content *)) {
+	border-bottom: 0;
+}
 .sl-markdown-content th:not(:where(.not-content *)) {
-	background: var(--nte-row);
-	color: var(--sl-color-text-accent);
-	font-family: var(--nte-pixel);
-	font-size: 12px;
-	font-weight: 400;
-	line-height: 24px;
+	background: var(--nte-card-head);
+	color: #fff;
+	font-size: var(--sl-text-xs);
+	font-weight: 700;
+	letter-spacing: 0.04em;
 	text-align: start;
 	white-space: nowrap;
+}
+.sl-markdown-content th:not(:where(.not-content *)) a {
+	color: var(--nte-cyan);
 }
 .sl-markdown-content tr:nth-child(2n):not(:where(.not-content *)) {
 	background: transparent;
@@ -500,10 +598,6 @@ site-search button[data-open-modal] {
 .sl-markdown-content td:first-child:not(:where(.not-content *)) {
 	color: var(--sl-color-white);
 	font-weight: 600;
-	box-shadow: inset 3px 0 0 transparent;
-}
-.sl-markdown-content tbody tr:hover td:first-child {
-	box-shadow: inset 3px 0 0 var(--nte-pink);
 }
 @media (max-width: 50rem) {
 	.sl-markdown-content table:not(:where(.not-content *)) {
@@ -526,71 +620,123 @@ site-search button[data-open-modal] {
 	background: var(--nte-card);
 }
 .sl-markdown-content table:has(th:nth-child(10)) th:first-child:not(:where(.not-content *)) {
-	background: var(--nte-row);
+	background: var(--nte-card-head);
 }
 
-/* Links: selected like a row in a terminal menu on hover. */
+/* Links: underlined; under the pointer, a lime pill like the game's selected tab. */
 .sl-markdown-content a:not(:where(.not-content *)) {
 	color: var(--sl-color-text-accent);
-	text-decoration: underline dotted var(--nte-cyan);
+	text-decoration: underline 1px;
 	text-underline-offset: 0.25em;
+	border-radius: 999px;
 }
 .sl-markdown-content a:hover:not(:where(.not-content *)) {
-	background: var(--nte-cyan);
+	background: var(--nte-lime);
+	box-shadow: 0 0 0 0.15em var(--nte-lime);
 	color: var(--nte-ink);
 	text-decoration: none;
 }
 .sl-markdown-content blockquote:not(:where(.not-content *)) {
-	border-inline-start: 6px solid var(--nte-pink);
+	border-inline-start: 5px solid var(--nte-pink);
+	border-radius: 3px;
 	color: var(--sl-color-gray-2);
 }
 .sl-markdown-content :not(pre) > code {
 	border: 1px solid var(--nte-line);
+	border-radius: 6px;
 	background: var(--nte-card);
 }
 .sl-markdown-content li::marker {
 	color: var(--nte-pink);
 }
 
-/* Official art is shown as it is, in a frame with an offset shadow: no overlay and no
-   motion. A character portrait sits to the right of the first section, with
-   that section's table beside it; the key visual on the home page spans the column. */
+/* Official art is shown as it is, on a white tag card: no overlay and no motion. A
+   character portrait sits to the right of the first section, with that section's table
+   beside it, on a card with a dark header band and a punched hole, a dashed tear line under
+   the band, and a tilted sticker on its corner; a grooved disc stands behind the card. The key
+   visual on the home page spans the column. */
 .sl-markdown-content p:has(> img:only-child) {
 	width: fit-content;
 	max-width: 100%;
+	padding: 8px;
 	border: 1px solid var(--nte-line);
+	border-radius: var(--nte-radius);
 	background: var(--nte-card);
-	box-shadow: 6px 6px 0 var(--nte-cyan);
 	line-height: 0;
 }
 .sl-markdown-content p:has(> img:only-child) > img {
 	display: block;
+	border-radius: calc(var(--nte-radius) - 6px);
 }
 .sl-markdown-content {
 	--portrait: min(40%, 18rem);
 }
 .sl-markdown-content p:has(> img[src*='/art/characters/']) {
+	position: relative;
 	float: inline-end;
 	width: var(--portrait);
-	margin: 0.4rem 6px 1.25rem 1.75rem;
-	box-shadow: 6px 6px 0 var(--nte-pink);
+	margin: 0.4rem 0.5rem 1.75rem 2.25rem;
+	padding: 34px 10px 10px;
+	background:
+		radial-gradient(circle at 18px 13px, var(--nte-ground) 0 4.5px, transparent 5px),
+		linear-gradient(var(--nte-tag-band) 0 26px, transparent 26px),
+		repeating-linear-gradient(90deg, #8a909e 0 6px, transparent 6px 11px) 0 27px / 100% 1px no-repeat,
+		#fff;
+	border-color: transparent;
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 6px 18px rgb(0 0 0 / 0.08);
 }
-/* A character with two forms (Esper Zero) shows both portraits side by side in one frame. */
+.sl-markdown-content p:has(> img[src*='/art/characters/']) > img {
+	border-radius: 4px;
+}
+/* The sticker: a tilted blue label with a hatch, no text. */
+.sl-markdown-content p:has(> img[src*='/art/characters/'])::before {
+	content: '';
+	position: absolute;
+	inset-block-start: -10px;
+	inset-inline-end: 14px;
+	width: 58px;
+	height: 22px;
+	border: 2px solid #fff;
+	border-radius: 3px;
+	background:
+		repeating-linear-gradient(-60deg, rgb(255 255 255 / 0.85) 0 3px, transparent 3px 8px) 30px 0 / 26px 100% no-repeat,
+		#2c4bd8;
+	transform: rotate(6deg);
+	box-shadow: 0 2px 0 rgb(0 0 0 / 0.25);
+}
+/* Behind the card, one large tone-on-tone disc with grooves, like the stamps on the game's
+   menu backgrounds. Static. */
+.sl-markdown-content p:has(> img[src*='/art/characters/'])::after {
+	content: '';
+	position: absolute;
+	z-index: -1;
+	inset-block-start: -3rem;
+	inset-inline-end: -4.5rem;
+	width: 85%;
+	aspect-ratio: 1;
+	background: var(--nte-disc-card);
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cmask id='a'%3E%3Crect width='100%' height='100%' fill='%23fff'/%3E%3Ccircle cx='100' cy='100' r='80.0' fill='none' stroke='%23000' stroke-width='3.5'/%3E%3Ccircle cx='100' cy='100' r='66.0' fill='none' stroke='%23000' stroke-width='3.5'/%3E%3Ccircle cx='100' cy='100' r='52.0' fill='none' stroke='%23000' stroke-width='3.5'/%3E%3Ccircle cx='100' cy='100' r='26.0' fill='%23000'/%3E%3Ccircle cx='100' cy='100' r='7.0' fill='%23fff'/%3E%3C/mask%3E%3Ccircle cx='100' cy='100' r='100' mask='url(%23a)'/%3E%3C/svg%3E") center / contain no-repeat;
+	pointer-events: none;
+}
+/* Below 72rem nothing stands to the right of the column, so the disc stays inside it. */
+@media (max-width: 71.99rem) {
+	.sl-markdown-content p:has(> img[src*='/art/characters/'])::after {
+		inset-inline-end: 0;
+	}
+}
+/* A character with two forms (Esper Zero) shows both portraits side by side on one card. */
 .sl-markdown-content p:has(> img[src*='/art/characters/'] + img) {
 	--portrait: min(50%, 24rem);
 	display: flex;
-	border: 1px solid var(--nte-line);
-	background: var(--nte-card);
+	gap: 6px;
 	line-height: 0;
 }
 .sl-markdown-content p:has(> img[src*='/art/characters/'] + img) > img {
 	display: block;
-	width: 50%;
+	width: calc(50% - 3px);
 }
 .sl-markdown-content .answer + p:has(> img[src*='/art/characters/']) + .sl-heading-wrapper {
 	margin-top: 1.5rem;
-	padding-top: 0;
-	border-top: 0;
 }
 /* The first table fills the width beside the portrait, or the column once it is below it
    (root AGENTS.md, Visible page): a table next to a float stretches to the space left. */
@@ -617,16 +763,16 @@ site-search button[data-open-modal] {
 	.sl-markdown-content p:has(> img[src*='/art/characters/']) {
 		float: none;
 		width: min(100%, 18rem);
-		margin: 0 auto 1.5rem;
+		margin: 0.75rem auto 1.75rem;
 	}
 	.sl-markdown-content p:has(> img[src*='/art/characters/'] + img) {
 		width: min(100%, 24rem);
 	}
 }
 
-/* Sidebar: group names in pixel type; the current page is the selected row. From 50rem
-   it lies on the page's own ground and dot grid, so no change of tone marks its edge.
-   Below that it is the phone menu over the page and keeps its own ground. */
+/* Sidebar: group names in small display type; the current page is a card-coloured pill
+   ringed in pink, as the game's mall marks the selected row. From 50rem it lies on the page's own ground, so no
+   change of tone marks its edge. Below that it is the phone menu over the page. */
 @media (min-width: 50rem) {
 	.sidebar-pane {
 		background: transparent;
@@ -634,26 +780,26 @@ site-search button[data-open-modal] {
 }
 .sidebar-content .large,
 .sidebar-content summary .large {
-	font-family: var(--nte-pixel);
-	font-size: 12px;
-	font-weight: 400;
-	letter-spacing: 0.08em;
-	color: var(--nte-pink-text);
+	font-family: var(--nte-display);
+	font-size: 14px;
+	font-weight: 900;
+	letter-spacing: 0.06em;
+	color: var(--sl-color-white);
 }
 .sidebar-content a {
+	border-radius: 999px;
 	font-size: var(--sl-text-sm);
+}
+.sidebar-content a:hover {
+	background: var(--nte-row);
 }
 .sidebar-content a[aria-current='page'],
 .sidebar-content a[aria-current='page']:hover,
 .sidebar-content a[aria-current='page']:focus {
-	background: var(--nte-cyan);
-	color: var(--nte-ink);
+	background: var(--nte-card);
+	box-shadow: inset 0 0 0 1.5px var(--nte-pink);
+	color: var(--sl-color-white);
 	font-weight: 700;
-	box-shadow: 3px 3px 0 var(--nte-pink);
-}
-.sidebar-content a[aria-current='page']::before {
-	content: '> ';
-	font-family: var(--nte-pixel);
 }
 
 /* A character's archive: a child row under the character, joined to it by a tree line
@@ -671,13 +817,12 @@ site-search button[data-open-modal] {
 	height: calc(50% + 0.3rem);
 	border-inline-start: 2px solid var(--nte-line);
 	border-bottom: 2px solid var(--nte-line);
+	border-end-start-radius: 6px;
 }
 
 /* Table of contents and the links to the previous and next page. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
-	font-family: var(--nte-pixel);
-	font-weight: 400;
+	border-radius: 999px;
 }
 starlight-toc a[aria-current='true'] {
 	border-inline-start-color: var(--nte-pink);
@@ -685,64 +830,138 @@ starlight-toc a[aria-current='true'] {
 }
 .pagination-links a {
 	border: 1px solid var(--nte-line);
+	border-radius: var(--nte-radius);
 	background: var(--nte-card);
-	box-shadow: 4px 4px 0 var(--nte-line);
 }
 .pagination-links a:hover {
 	border-color: var(--nte-cyan);
-	box-shadow: 4px 4px 0 var(--nte-pink);
 }
 .pagination-links .link-title {
-	font-family: var(--nte-pixel);
-	font-size: 24px;
+	font-family: var(--nte-display);
+	font-size: 22px;
+	font-weight: 900;
 	line-height: 1.3;
 }
 
-/* Motion: the title is typed once, the first blocks print in once, and the cursors blink.
-   Nothing else moves. */
-@keyframes nte-blink {
-	50% {
+/* Motion. Entrances copy the game's menus: blocks pop in once, fast, with a short slide.
+   Continuous: tone-on-tone discs (a grooved record, an arrow badge) drift up the strip behind
+   the sidebar and the table of contents, as stamps drift along the game's menu backgrounds;
+   faint, fading out towards the top, never behind the text column. */
+@keyframes nte-pop {
+	from {
 		opacity: 0;
+		transform: translateY(10px) scale(0.985);
 	}
 }
-@keyframes nte-type {
+@keyframes nte-slide {
 	from {
-		clip-path: inset(0 100% 0 0);
+		opacity: 0;
+		transform: translateX(-18px);
+	}
+}
+@keyframes nte-drift {
+	to {
+		mask-position: 320px -320px, 0 0;
+	}
+}
+/* The right strip starts half a tile on, and moves one tile, so the loop has no seam. */
+@keyframes nte-drift-2 {
+	from {
+		mask-position: 160px 40px, 0 0;
 	}
 	to {
-		clip-path: inset(0 -1em 0 0);
+		mask-position: 480px -280px, 0 0;
 	}
 }
-@keyframes nte-print {
-	from {
-		opacity: 0;
-		transform: translateY(6px);
+@media (min-width: 50rem) {
+	body::before,
+	body::after {
+		content: '';
+		position: fixed;
+		z-index: -1;
+		inset-block: var(--sl-nav-height) 0;
+		width: var(--sl-sidebar-width);
+		background: var(--nte-disc);
+		mask:
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cmask id='a'%3E%3Crect width='100%' height='100%' fill='%23fff'/%3E%3Ccircle cx='86' cy='96' r='51.2' fill='none' stroke='%23000' stroke-width='2.2'/%3E%3Ccircle cx='86' cy='96' r='42.2' fill='none' stroke='%23000' stroke-width='2.2'/%3E%3Ccircle cx='86' cy='96' r='33.3' fill='none' stroke='%23000' stroke-width='2.2'/%3E%3Ccircle cx='86' cy='96' r='16.6' fill='%23000'/%3E%3Ccircle cx='86' cy='96' r='4.5' fill='%23fff'/%3E%3C/mask%3E%3Ccircle cx='86' cy='96' r='64' mask='url(%23a)'/%3E%3Cmask id='b'%3E%3Crect width='100%' height='100%' fill='%23fff'/%3E%3Ccircle cx='236' cy='240' r='38.6' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Cpath d='M219.0 224.0l14.0 16.0-14.0 16.0h10.0l14.0-16.0-14.0-16.0z M237.0 224.0l14.0 16.0-14.0 16.0h10.0l14.0-16.0-14.0-16.0z' fill='%23000'/%3E%3C/mask%3E%3Ccircle cx='236' cy='240' r='46' mask='url(%23b)'/%3E%3C/svg%3E") 0 0 / 320px 320px repeat,
+			linear-gradient(to top, #000 30%, transparent 90%) 0 0 / 100% 100% no-repeat;
+		mask-composite: intersect;
+		pointer-events: none;
 	}
+	body::before {
+		inset-inline-start: var(--frame-gap, 0px);
+	}
+}
+@media (min-width: 72rem) {
+	body::after {
+		inset-inline-end: var(--frame-gap, 0px);
+		mask-position: 160px 40px, 0 0;
+	}
+}
+@media (max-width: 71.99rem) {
+	body::after {
+		display: none;
+	}
+}
+/* A page without a sidebar or table of contents (the 404 page) has no strip to run behind. */
+:root:not([data-has-sidebar]) body::before,
+:root:not([data-has-toc]) body::after {
+	display: none;
 }
 @media (prefers-reduced-motion: no-preference) {
 	.content-panel h1#_top {
-		animation: nte-type 0.55s steps(14) both;
+		animation: nte-slide 0.26s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 	}
-	.content-panel h1#_top::after {
-		animation: nte-blink 1s steps(1) infinite;
+	.sl-markdown-content > :nth-child(-n + 6):not(p:has(> img)) {
+		animation: nte-pop 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 	}
-	/* The first blocks of a page appear one after another, like lines printed to a screen. */
-	.sl-markdown-content > :nth-child(-n + 9) {
-		animation: nte-print 0.24s steps(3) both;
-	}
-	.sl-markdown-content > :nth-child(2) { animation-delay: 0.3s; }
-	.sl-markdown-content > :nth-child(3) { animation-delay: 0.38s; }
-	.sl-markdown-content > :nth-child(4) { animation-delay: 0.46s; }
-	.sl-markdown-content > :nth-child(5) { animation-delay: 0.54s; }
-	.sl-markdown-content > :nth-child(6) { animation-delay: 0.62s; }
-	.sl-markdown-content > :nth-child(7) { animation-delay: 0.7s; }
-	.sl-markdown-content > :nth-child(8) { animation-delay: 0.78s; }
-	.sl-markdown-content > :nth-child(9) { animation-delay: 0.86s; }
-	.sidebar-content a[aria-current='page']::before {
-		animation: nte-blink 1s steps(1) infinite;
+	.sl-markdown-content > :nth-child(2) { animation-delay: 0.08s; }
+	.sl-markdown-content > :nth-child(3) { animation-delay: 0.12s; }
+	.sl-markdown-content > :nth-child(4) { animation-delay: 0.16s; }
+	.sl-markdown-content > :nth-child(5) { animation-delay: 0.2s; }
+	.sl-markdown-content > :nth-child(6) { animation-delay: 0.24s; }
+	@media (min-width: 50rem) {
+		body::before {
+			animation: nte-drift 70s linear infinite;
+		}
+		body::after {
+			animation: nte-drift-2 90s linear infinite;
+		}
 	}
 }
 
+/* The 404 number in a comic burst, the game's one loud frame, used once on the site. */
+[data-has-hero] .hero h1#_top {
+	position: relative;
+	isolation: isolate;
+	display: inline-grid;
+	place-items: center;
+	width: 2.6em;
+	aspect-ratio: 1;
+	padding: 0;
+	color: var(--nte-ink);
+	font-family: var(--nte-display);
+	font-size: clamp(3.5rem, 10vw, 5.5rem);
+	font-weight: 900;
+	line-height: 1;
+}
+[data-has-hero] .hero h1#_top::before,
+[data-has-hero] .hero h1#_top::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	clip-path: polygon(50.0% 4.0%, 56.9% 10.9%, 68.4% -0.6%, 69.4% 16.3%, 79.9% 14.4%, 74.2% 29.7%, 95.8% 23.6%, 82.0% 38.3%, 97.2% 41.7%, 90.8% 50.0%, 100.3% 58.9%, 84.6% 62.6%, 93.2% 75.0%, 73.8% 69.9%, 81.5% 87.6%, 68.1% 81.4%, 67.8% 98.8%, 57.1% 90.3%, 50.0% 97.3%, 44.0% 84.1%, 31.7% 100.2%, 34.3% 77.2%, 20.3% 85.4%, 20.6% 74.7%, 3.2% 77.0%, 12.3% 63.7%, 4.6% 58.0%, 17.3% 50.0%, -2.7% 40.7%, 19.3% 38.8%, 9.3% 26.5%, 19.3% 24.2%, 16.5% 10.0%, 30.8% 16.7%, 33.3% 4.2%, 44.6% 19.1%);
+}
+[data-has-hero] .hero h1#_top::before {
+	background: var(--nte-lime);
+	transform: rotate(-6deg);
+}
+[data-has-hero] .hero h1#_top::after {
+	z-index: -2;
+	background: var(--nte-pink);
+	transform: translate(6px, 7px) rotate(-6deg);
+}
 /* Tables whose corner cell is empty (the community build tables) label their rows in the first
    column: keep those labels on one line, so a narrow window scrolls the table instead of
    stacking a label one character per line. */

@@ -237,22 +237,22 @@ for (const { id, data } of pages) {
 		checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
 	}
 
-	// 5. No decoration leak into extracted text. Text that the Markdown source holds (game text
-	// that contains "###" or "█") is content, not decoration: the skin's marks are never in it.
+	// 5. No decoration leak into extracted text. Text that the Markdown source holds (a game
+	// text that says "ITEMS") is content, not decoration: the skin's marks are never in it.
 	const visible = normalize(doc.body.textContent);
 	const source = normalize(quotes(mdBody.replace(/\\(.)/g, '$1')));
 	for (const [name, pattern] of [
 		// Add a pattern here for every piece of text the skin draws with CSS `content`.
-		['heading mark', /(^|\s)#{1,3} \S/g],
-		['list or table marker drawn by the skin', /[◆▶■█▮]\s/g],
+		['section name drawn behind the title', /\b(VERSIONS|CHARACTERS|ANOMALIES|ITEMS|SYSTEMS|COMMUNITY)\b/g],
+		['footnote brackets or back mark drawn by the skin', /\[\d+\]|↩/g],
 	]) {
 		const leaked = [...visible.matchAll(pattern)].some((m) => !source.includes(quotes(visible.slice(m.index, m.index + 12)).trim()));
 		if (leaked) fail(id, `decoration leaked into page text: ${name}`);
 	}
-	// The skin draws a prompt before the page title and a two-digit counter before each
-	// section heading. Neither may be typed into a heading.
+	// The skin draws a two-digit counter before each section heading; it may not be typed
+	// into a heading.
 	for (const h of doc.querySelectorAll('main h1, main h2, main h3')) {
-		if (/^(>|\$|\d\d\s)/.test(h.textContent.trim())) fail(id, `decoration typed into a heading: ${h.textContent.trim().slice(0, 40)}`);
+		if (/^\d\d\s/.test(h.textContent.trim())) fail(id, `decoration typed into a heading: ${h.textContent.trim().slice(0, 40)}`);
 	}
 	// No page strikes text through. Game text shown as written uses `~` freely ("好啊~"), and
 	// GitHub-flavoured Markdown strikes through what lies between two of them unless they are escaped.
