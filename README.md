@@ -15,4 +15,4 @@ See `AGENTS.md` for the rules of this site.
 ## Credits
 
 - Game art and names belong to Perfect World Games and Hotta Studio. Each page credits its images in the page notes.
-- Pixel font: Fusion Pixel Font 12px, SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
+- Display fonts: Barlow Condensed and Noto Sans TC, SC, JP and KR (Black), SIL Open Font License 1.1 (`assets/fonts/OFL-*.txt`).

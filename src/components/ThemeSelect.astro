@@ -37,12 +37,16 @@ const choices = [
 <style>
 	theme-buttons {
 		display: inline-flex;
+		padding: 2px;
 		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 999px;
+		background: var(--nte-card);
 	}
 	button {
 		margin: 0;
-		padding: 0 0.6em;
+		padding: 0 0.8em;
 		border: 0;
+		border-radius: 999px;
 		background: transparent;
 		color: var(--sl-color-gray-2);
 		font: inherit;
@@ -51,15 +55,13 @@ const choices = [
 		white-space: nowrap;
 		cursor: pointer;
 	}
-	button + button {
-		border-inline-start: 1px solid var(--sl-color-gray-5);
-	}
 	button:hover {
 		color: var(--sl-color-white);
 	}
 	button[aria-pressed='true'] {
-		background: var(--sl-color-text-accent);
-		color: var(--sl-color-black);
+		background: var(--nte-chip);
+		color: var(--nte-chip-ink);
+		font-weight: 700;
 	}
 </style>
 

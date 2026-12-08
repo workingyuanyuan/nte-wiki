@@ -38,11 +38,11 @@ uv run --with opencc-python-reimplemented pipeline/build_community.py         # 
 | Path | Role |
 | --- | --- |
 | `pipeline/`, `records/` | Game text: fetch (`pipeline/cache/`, not committed), records, and the scripts that write it into the pages |
-| `assets/fonts/`, `scripts/subset-font.mjs` | Pixel font source with its licence, and the subsetter |
+| `assets/fonts/`, `scripts/subset-font.mjs`, `pipeline/display_fonts.py` | Display font sources with their licences, the subsetter, and the script that makes the Han sources |
 
 ## Fonts
 
-- The pixel font is Fusion Pixel 12px (SIL OFL; Korean glyphs from Galmuri, licences in `assets/fonts/LICENSES/`), used at 12, 24 or 36 px only. `scripts/subset-font.mjs` cuts it to the characters the pages use before every build and writes `public/fonts/pixel*.woff2`, which are not committed.
+- Display type (titles, headings, the header) is Barlow Condensed ExtraBold Italic for Latin and numerals and Noto Sans Black for Han, kana and Hangul: TC for English and Traditional Chinese pages, SC, JP and KR for the others (SIL OFL, licences in `assets/fonts/`). `pipeline/display_fonts.py` makes the Noto sources from google/fonts at a pinned revision; `scripts/subset-font.mjs` cuts every source to the characters of titles and headings before every build and writes `public/fonts/display-*.woff2`, which are not committed.
 - `:root[lang]` swaps in the body fonts of each script, so punctuation and kana sit right; every stack also names fonts of the other scripts, because the names page mixes all five in one table.
 
 ## Japanese and Korean
