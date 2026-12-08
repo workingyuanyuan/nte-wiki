@@ -263,6 +263,45 @@
    "version": "1.5",
    "server": "cn_creator",
    "subject": "elyms"
+  },
+  {
+   "id": "linghao-elyms",
+   "creator": "零号攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解",
+   "url": "https://www.bilibili.com/video/BV1hpWd6MEdW/",
+   "published": "2026-11-12",
+   "read": "2026-12-09",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "elyms"
+  },
+  {
+   "id": "dingguang-shinku",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇",
+   "url": "https://www.bilibili.com/video/BV12sW76pErY/",
+   "published": "2026-11-08",
+   "read": "2026-12-09",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "shinku"
+  },
+  {
+   "id": "mengxuan-exe",
+   "creator": "梦轩dada",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！",
+   "url": "https://www.bilibili.com/video/BV16Fy6z6EjZ/",
+   "published": "2026-11-26",
+   "read": "2026-12-09",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
   }
  ]
 }

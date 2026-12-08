@@ -5,13 +5,28 @@ aliases:
   - "真紅攻略"
   - "真红攻略"
   - "신쿠 공략"
-appliesTo: "Version 1.5, CN server; 1 Bilibili video (published 2026-11-05, read 2026-12-02)"
-lastVerified: 2026-12-02
+appliesTo: "Version 1.5, CN server; 2 Bilibili videos (2026-11-05 to 2026-11-08, read 2026-12-02, 2026-12-09)"
+lastVerified: 2026-12-09
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
+  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-08)"
+    url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
+
+## Teams and rotations
+
+### Shinku, Akane Rin, Elyms, Iroi
+
+|  | [叮咣一顿炫](https://www.bilibili.com/video/BV12sW76pErY/) |
+| --- | --- |
+| Rotation | easy rotation (轮椅轴), opener: Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (Skill then Ultimate sets off her own buff, her signature Arc and then Speedy Hedgehog; then a heavy attack into a Basic Attack for the floating cannon); Akane Rin: Skill → Ultimate (first the creator's Shinku (two Awakenings) comes on for one quick kick, which fills the Esper Cycle gauge, then Akane Rin; sets off a permanent Remora); Elyms: Skill → Ultimate (Skill and Ultimate already give all her buffs, so do not stay on for more; then switch to Iroi, which sets off Blossom and so Charge); Shinku: Skill ×5 → Ultimate ×3 (now with every buff: after a flurry of attacks, five Skills and three Ultimates) |
+| Rotation | easy rotation (轮椅轴), loop: Akane Rin: Ultimate → Skill (the second part of the Ultimate); Elyms: Skill → Ultimate (if you play fast and her Ultimate is 2 seconds short, fit in one more Skill; otherwise play it normally; switch out only after the Ultimate); Iroi: Skill → Ultimate (her entry sets off Blossom and Charge; Skill and Ultimate bring every buff up again, then the floating cannon); Akane Rin: Ultimate (not straight back to Shinku: Akane Rin's Ultimate can be fitted in here, with every buff on her; then back to Shinku to deal damage) |
+| Tip | In the creator's testing, Elyms's Strong Connection is of little use unless she has three Awakenings; otherwise do not count on it. |
+| Tip | This opener can be used as it is in 深渊 (the Abyss), in the creator's words. |
+| Tip | The loop is basically the four in order, over and over; the one extra is switching to Akane Rin after Iroi for her Ultimate. |
+| Reason | Why the easy rotation: in the creator's test under the same conditions (none of the four with a signature Arc, two characters' cartridges removed), the boss fell with 8:26 left on the 10:00 timer with the easy rotation, before Shinku had even burst, and with 8:19 left with the creator's advanced rotation. |
 
 ## Pulls and Awakenings
 
