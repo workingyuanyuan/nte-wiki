@@ -6,13 +6,19 @@ aliases:
   - 真红
   - 신쿠
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Shinku is limited: obtainable only while the "Before the Dawn" Board is open. The current run closes on 2026-12-02 at 05:59 (UTC+8).'
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 'Shinku is limited: obtainable only while the "Before the Dawn" Board is open. It last closed on 2026-12-02 at 05:59 (UTC+8).'
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Version 1.2 patch notes, 2026-07-06
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260706/263029.html
   - title: Version 1.2 patch notes, 2026-07-06 (Japanese)

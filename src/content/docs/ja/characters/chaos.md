@@ -6,13 +6,19 @@ aliases:
   - 卡厄斯
   - 카오스
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: カオスは限定キャラであり、「還らざる路」ボードの開催中にのみ入手できる。直近の開催は2026-07-08 05:59 (UTC+8) に終了した。2026-12-02から復刻される。
-effectiveDate: 2026-06-23
-lastVerified: 2026-11-22
+caveat: カオスは限定キャラであり、「還らざる路」ボードの開催中にのみ入手できる。復刻は2026-12-02から2026-12-23 05:59 (UTC+8) まで開催される。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: キャラクター紹介
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-06-23のメンテナンスのお知らせ（バージョン1.1後半）
     url: https://nte.perfectworld.com/en/article/news/gamebroad/20260623/262810.html
   - title: 2026-06-23のメンテナンスのお知らせ（バージョン1.1後半、日本語）
@@ -35,10 +41,6 @@ sources:
     url: https://www.prydwen.gg/neverness-to-everness/characters/chaos
   - title: Game8、カオスの育成ページ（スキルと属性）
     url: https://game8.co/games/Neverness-to-Everness/archives/606517
-  - title: Prydwen、ガチャページ（今後の復刻）
-    url: https://www.prydwen.gg/neverness-to-everness/banners
-  - title: Game8、ガチャ一覧（今後の復刻）
-    url: https://game8.co/games/Neverness-to-Everness/archives/592071
   - title: nanoka.cc ゲームデータ1.5.4、キャラクターファイル（英語）
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1071.json
   - title: nanoka.cc ゲームデータ1.5.4、キャラクターファイル（中国語）
@@ -76,11 +78,12 @@ sources:
 | --- | --- |
 | ボード | スカボロー市場の限定ボード「還らざる路」 |
 | 初回開催 | 2026-06-24のメンテナンス終了後から2026-07-08 05:59 (UTC+8) まで |
+| 復刻 | 2026-12-02のメンテナンス終了後から2026-12-23 05:59 (UTC+8) まで |
 | 開放条件 | 本編クエスト「序章 - 新たな目的地 - 『骨董品屋エイボン』へ」をクリア |
 | ボードのAランクキャラ | [ハニア](/ja/characters/haniel/)、[海月](/ja/characters/aurelia/)、[翳](/ja/characters/skia/) |
 | サイコロ報酬 | グライダースキン「ダークチェイサー」、Novis ST-X 950の乗り物スキン「ハウンドラッシュ」、コスチューム「サニーデイズ」。「混沌ギフト」画面で累計50、120、200回で受け取れるほか、マスに止まって先に手に入ることもある |
 
-バージョン1.5後半の2026-12-02から「還らざる路」と弧盤「オムニ・デザイア」が復刻される。終了は2026-12-23 05:59 (UTC+8) である。[^1]
+サイコロの回数はボード名ごとに数えられ、初回開催での混沌ギフトの進行状況は復刻に引き継がれる。
 
 ## スキル
 
@@ -126,7 +129,7 @@ sources:
 | --- | --- |
 | 弧盤 | 「オムニ・デザイア」、限定Sランク |
 | 場所 | 「追猟特別号」弧盤研究プロジェクト |
-| コスト | トリプルキー |
+| コスト | トリプルキー。復刻では追猟キーも使える |
 | 開催 | ボードと同じ期間 |
 
 ## コスチューム
@@ -200,5 +203,4 @@ sources:
 - Gキーを押すとマスクを着ける。[^2]
 - カオスの料理インタラクションでは料理が作れ、パーティ全員の攻撃力が180秒間100上がる。マルチプレイでは自分のキャラにのみ効果がある。[^2]
 
-[^1]: [Game8、ガチャ一覧（今後の復刻）](https://game8.co/games/Neverness-to-Everness/archives/592071)
 [^2]: [叫我棉被・零号攻略组、カオス攻略動画、Bilibili、簡体字中国語（2026-06-18）](https://www.bilibili.com/video/BV1bFLd6yEmD/)

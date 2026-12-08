@@ -6,13 +6,19 @@ aliases:
   - 薄荷
   - 민트
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: ミントはバージョン1.5の両方の限定ボードに登場し、どちらも2026-12-02 05:59 (UTC+8) に終了する。
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 2026-12-02に始まった2つの限定ボードはどちらもミントを含まず、どちらにもハニア、海月、翳が登場する。ミントが登場した最後のボードは2026-12-02 05:59 (UTC+8) に終了した。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: キャラクター紹介
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Ver1.4アップデートのお知らせ、2026-09-29
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260929/264409.html
   - title: Ver1.4アップデートのお知らせ、2026-09-29（日本語）

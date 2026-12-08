@@ -8,9 +8,19 @@ aliases:
   - 다섯 언어의 명칭
 appliesTo: 截至 1.5 版官方公告及 1.5.4 版游戏资料中所使用的名称
 caveat: 繁体中文一栏以港澳台服为准，简体中文一栏以国际版官网中文页面为准，日文与韩文则依游戏资料与国际版官网的日文、韩文公告。部分攻略网站将官方名称 Daffodill 写为 Daffodil。
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: 2026-11-30 停服维护公告（英文）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服维护公告（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服维护公告（韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
+  - title: 2026-12-01 停服维护公告（繁体中文）
+    url: https://nte.iwplay.com.tw/news/view/20261201/9d656507.html
+  - title: 2026-11-30 停服维护公告（简体中文）
+    url: https://nte.perfectworld.com/cn/article/news/gamenews/20261201/265319.html
   - title: 1.5 版更新公告（英文），2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: 1.5 版更新公告（日文），2026-11-09
@@ -104,6 +114,7 @@ sources:
 | [Blackbird](/zh-cn/characters/blackbird/) | 黑羽 | 黑羽 | クロバネ | 레이븐 |
 | [Akane Rin](/zh-cn/characters/akane-rin/) | 明音凜 | 明音凛 | 明音凛 | 아카네 린 |
 | [Elyms](/zh-cn/characters/elyms/) | 曳爾沐 | 曳尔沐 | イェルム | 엘림 |
+| Exe | Exe | Exe | Exe | Exe |
 
 港澳台服文本对 Fadia 有两种写法：法帝婭（官网角色介绍）与法蒂婭（2026-09-09 新闻稿）。
 
@@ -165,7 +176,7 @@ sources:
 | The Ichi-daime | 王牌一代目 | 王牌一代目 | エース・一代目 | 초대 가주 넘버원 |
 | Misty Tipsy Style | 獨酌朧月流 | 独酌胧月流 | 独り酔い朧月流 | 달빛 한 잔 |
 | Fading Reverie | 久夢初醒時 | 久梦初醒时 | 永き夢の目覚め | 단꿈에서 깨어날 때 |
-| Forsaken Path | | 无归路 | 還らざる路 | 돌아올 수 없는 길 |
+| Forsaken Path | 無歸路 | 无归路 | 還らざる路 | 돌아올 수 없는 길 |
 | Before the Dawn | 破曉前 | 破晓前 | 夜明けの刻 | 동틀 녘 |
 | The Lifeline | 生命線 | 生命线 | ラスト・リゾート | 생명선 |
 | Alluring Shadows | 惑心譎影 | 惑心谲影 | 惑心の影 | 현혹의 그림자 |
@@ -173,10 +184,11 @@ sources:
 | Foretold Finale | 預言終幕時 | 预言终幕时 | 終局のオラクル | 예언의 마지막 순간 |
 | Dazzling Star | 燦爛的星 | 灿烂的星 | 一番星 | 찬란한 별 |
 | Android Dreams | 電子人之夢 | 电子人之梦 | 電脳の夢 | 디지털 드림 |
+| Offline Equations | 離線的算式 | 离线的算式 | 圏外の数式 | 오프라인 알고리즘 |
 | Ready-Ready | 預備備 | 预备备 | プリペア | 준비, 준비 |
 | Marching Beyond Time | 行進於時間之外 | 行进于时间之外 | 時間外を行く | 시간 밖으로의 행진 |
 | The Last Rose | 最後一朵玫瑰 | 最后一朵玫瑰 | ラスト・ローズ | 마지막 장미 |
-| What's Desired | | 众人追寻之物 | オムニ・デザイア | 만인의 갈망 |
+| What's Desired | 眾人追尋之物 | 众人追寻之物 | オムニ・デザイア | 만인의 갈망 |
 | Blushing Mirage | 穿過胭紅蜃景 | 穿过胭红蜃景 | 紅き蜃気楼 | 홍염의 신기루 |
 | The Wrong Gate | | 错误的门 | 偽りの門 | 금기의 문 |
 | Ravenous Blade | 噬心詭刃 | 噬心诡刃 | 喰心刃 | 심장을 좀먹는 칼 |
@@ -184,6 +196,7 @@ sources:
 | Crime and Punishment | 罪與罰 | 罪与罚 | 罪と罰 | 죄와 벌 |
 | Far Side of the Moon | 月的對蹠點 | 月的对跖点 | 月のB面 | 달의 대척점 |
 | Echoes on Hold | 靜候彩鈴 | 静候彩铃 | あなたを待ってる | 연결음이 흐르는 동안 |
+| Dotted Horizon | 虛線彼方 | 虚线彼方 | 虚線の彼方 | 점선 너머 |
 
 日文与韩文名称出自游戏资料与公告，两者写法相同。
 

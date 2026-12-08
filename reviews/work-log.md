@@ -2,6 +2,11 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-09: unattended upstream watch, second half of Version 1.5
+
+- Writer: Claude Opus 5.5, from the maintenance notice of 2026-11-30 in English, Japanese, Korean, Simplified Chinese and its Taiwan post of 2026-12-01: `versions/1-5`, `systems/boards`, `names`, and the pages of Chaos, Elyms, Shinku and the six A-Class characters (en, zh-tw, ja, ko; zh-cn by script). Exe gets no page in this run.
+- Checked: a Claude Sonnet 5.5 agent compared every changed line of en, zh-tw, ja and ko with the five notices (facts, names per language, parity) and found nothing wrong; the prose ledger read 113 new units with Claude Sonnet 5.5 (none flagged); `pnpm upstream` clean; `pnpm verify` passed.
+
 ## 2026-12-08: unattended guide watch, 卡特亚's Elyms and Exe reviews taken
 
 - Writer: Claude Opus 5.5 (unattended run). Sources: 卡特亚's Exe review (`BV1DyyCzTEw9`, version 1.5, 35 claims; no pinned comment, no replies by the creator) and Elyms review (`BV1Fkxo6wERc`, version 1.5, 32 claims; the pinned comment only notes the 2026-11-06 fix of Awakening 1). Read from timestamped transcripts of captions and on-screen tables by Gemini 4 Neon (medium, through agy), one 60-second chunk at a time; the writer checked every Arc table, the Exe Arc chart, every Awakening table, the cartridge cards and the team screens against full-resolution frames.

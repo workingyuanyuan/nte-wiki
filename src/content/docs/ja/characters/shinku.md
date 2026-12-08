@@ -6,13 +6,19 @@ aliases:
   - 真红
   - 신쿠
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: 真紅は限定キャラで、ボード「夜明けの刻」の開催中にしか入手できない。現在の開催は2026-12-02 05:59 (UTC+8) に終了する。
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 真紅は限定キャラで、ボード「夜明けの刻」の開催中にしか入手できない。直近の開催は2026-12-02 05:59 (UTC+8) に終了した。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: キャラクター紹介
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Ver1.2アップデートのお知らせ、2026-07-06
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260706/263029.html
   - title: Ver1.2アップデートのお知らせ、2026-07-06（日本語）

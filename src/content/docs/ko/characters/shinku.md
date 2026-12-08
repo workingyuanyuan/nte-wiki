@@ -6,13 +6,19 @@ aliases:
   - 真紅
   - 真红
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 신쿠는 한정 캐릭터로, 「동틀 녘」 보드가 열려 있을 때만 얻을 수 있다. 현재 기간은 2026-12-02 05:59 (UTC+8)에 끝난다.
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 신쿠는 한정 캐릭터로, 「동틀 녘」 보드가 열려 있을 때만 얻을 수 있다. 마지막 기간은 2026-12-02 05:59 (UTC+8)에 닫혔다.
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 점검 공지(1.5 버전 후반)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.2 버전 업데이트 공지, 2026-07-06
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260706/263029.html
   - title: 1.2 버전 업데이트 공지, 2026-07-06(일본어)

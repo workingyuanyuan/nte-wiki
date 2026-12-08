@@ -6,13 +6,19 @@ aliases:
   - 真紅
   - 신쿠
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 真红是限定角色，只能在「破晓前」限定棋盘开放期间取得。本期开放将于 2026-12-02 05:59 (UTC+8) 结束。
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 真红是限定角色，只能在「破晓前」限定棋盘开放期间取得。最近一次开放已于 2026-12-02 05:59 (UTC+8) 结束。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 角色介绍
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 停服维护公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.2 版更新公告，2026-07-06
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260706/263029.html
   - title: 1.2 版更新公告，2026-07-06（日文）

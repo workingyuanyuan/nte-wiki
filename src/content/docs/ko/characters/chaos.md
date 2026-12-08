@@ -6,13 +6,19 @@ aliases:
   - 卡厄斯
   - カオス
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 카오스는 한정 캐릭터로, 「돌아올 수 없는 길」 보드가 열려 있는 동안에만 얻을 수 있다. 마지막으로 닫힌 것은 2026-07-08 05:59 (UTC+8)이며, 2026-12-02부터 복각된다.
-effectiveDate: 2026-06-23
-lastVerified: 2026-11-22
+caveat: 카오스는 한정 캐릭터로, 「돌아올 수 없는 길」 보드가 열려 있는 동안에만 얻을 수 있다. 복각은 2026-12-02부터 2026-12-23 05:59 (UTC+8)까지 열린다.
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 점검 공지(1.5 버전 후반)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-06-23 점검 공지(1.1 버전 후반)
     url: https://nte.perfectworld.com/en/article/news/gamebroad/20260623/262810.html
   - title: 2026-06-23 점검 공지(1.1 버전 후반, 일본어)
@@ -35,10 +41,6 @@ sources:
     url: https://www.prydwen.gg/neverness-to-everness/characters/chaos
   - title: Game8, 카오스 빌드 페이지(스킬과 속성)
     url: https://game8.co/games/Neverness-to-Everness/archives/606517
-  - title: Prydwen, 배너 페이지(예정된 복각)
-    url: https://www.prydwen.gg/neverness-to-everness/banners
-  - title: Game8, 배너 목록(예정된 복각)
-    url: https://game8.co/games/Neverness-to-Everness/archives/592071
   - title: nanoka.cc 게임 데이터 1.5.4, 영어 캐릭터 파일
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1071.json
   - title: nanoka.cc 게임 데이터 1.5.4, 중국어 캐릭터 파일
@@ -76,11 +78,12 @@ Chaos는 영어판에서 암속성의 이름이기도 하다.
 | --- | --- |
 | 보드 | 스카버러 마켓의 한정 보드 「돌아올 수 없는 길」 |
 | 첫 기간 | 2026-06-24 점검 후부터 2026-07-08 05:59 (UTC+8)까지 |
+| 복각 | 2026-12-02 점검 후부터 2026-12-23 05:59 (UTC+8)까지 |
 | 개방 조건 | 메인 임무 「프롤로그 - 새로운 목적지 - '에이본 골동품 가게'로 이동」 완료 |
 | 보드의 A급 캐릭터 | [하니엘](/ko/characters/haniel/), [우미츠키](/ko/characters/aurelia/), [스키아](/ko/characters/skia/) |
 | 주사위 보상 | 글라이더 리버리 「스카이 라이더」, Novis ST-X 950 리버리 「사냥개의 습격」, 코스튬 「화창한 하루」: 누적 주사위 50, 120, 200회에 안개 특전 화면에서 받으며, 칸에서 먼저 나올 수도 있다 |
 
-1.5 버전 후반인 2026-12-02부터 「돌아올 수 없는 길」과 아크 「만인의 갈망」이 복각된다. 종료는 2026-12-23 05:59 (UTC+8)이다.[^1]
+주사위 횟수는 보드 이름별로 집계된다. 첫 기간에 쌓은 「안개 특전」 진행도는 복각으로 이어진다.
 
 ## 스킬
 
@@ -126,7 +129,7 @@ Chaos는 영어판에서 암속성의 이름이기도 하다.
 | --- | --- |
 | 아크 | 「만인의 갈망」, 한정 S급 |
 | 위치 | 「사냥꾼 특간」 아크 연구 모집 계획 |
-| 비용 | 삼중 열쇠 |
+| 비용 | 삼중 열쇠. 복각에서는 사냥꾼 열쇠도 사용 |
 | 오픈 기간 | 보드와 같은 기간 |
 
 ## 코스튬
@@ -200,5 +203,4 @@ Chaos는 영어판에서 암속성의 이름이기도 하다.
 - G 키를 누르면 마스크를 쓴다.[^2]
 - 카오스의 요리 상호작용으로 요리를 만들 수 있으며, 파티 전원의 공격력이 180초 동안 100 오른다. 멀티플레이에서는 자신의 캐릭터에만 적용된다.[^2]
 
-[^1]: [Game8, 배너 목록(예정된 복각)](https://game8.co/games/Neverness-to-Everness/archives/592071)
 [^2]: [叫我棉被·零号攻略组, 카오스 공략 영상, Bilibili, 중국어 간체(2026-06-18)](https://www.bilibili.com/video/BV1bFLd6yEmD/)

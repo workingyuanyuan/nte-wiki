@@ -6,13 +6,19 @@ aliases:
   - カオス
   - 카오스
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 卡厄斯是限定角色，只能在「无归路」限定棋盘开放期间取得。最近一次开放已于 2026-07-08 05:59 (UTC+8) 结束；自 2026-12-02 起返场。
-effectiveDate: 2026-06-23
-lastVerified: 2026-11-22
+caveat: 卡厄斯是限定角色，只能在「无归路」限定棋盘开放期间取得。返场期间为 2026-12-02 至 2026-12-23 05:59 (UTC+8)。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 角色介绍
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 停服维护公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-06-23 维护公告（1.1 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamebroad/20260623/262810.html
   - title: 2026-06-23 维护公告（1.1 版下半，日文）
@@ -35,10 +41,6 @@ sources:
     url: https://www.prydwen.gg/neverness-to-everness/characters/chaos
   - title: Game8，卡厄斯配装页面（技能与属性）
     url: https://game8.co/games/Neverness-to-Everness/archives/606517
-  - title: Prydwen，棋盘页面（即将返场）
-    url: https://www.prydwen.gg/neverness-to-everness/banners
-  - title: Game8，棋盘一览（即将返场）
-    url: https://game8.co/games/Neverness-to-Everness/archives/592071
   - title: nanoka.cc 游戏资料 1.5.4，角色档案（英文）
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1071.json
   - title: nanoka.cc 游戏资料 1.5.4，角色档案（中文）
@@ -76,11 +78,12 @@ Chaos 同时也是英文版中「暗」属性的名称，与角色卡厄斯同�
 | --- | --- |
 | 棋盘 | 「斯卡布罗集市」的限定棋盘「无归路」 |
 | 首次开放 | 2026-06-24 维护后至 2026-07-08 05:59 (UTC+8) |
+| 返场 | 2026-12-02 维护后至 2026-12-23 05:59 (UTC+8) |
 | 开放条件 | 完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」 |
 | 同棋盘 A 级角色 | [哈尼娅](/zh-cn/characters/haniel/)、[海月](/zh-cn/characters/aurelia/)、[翳](/zh-cn/characters/skia/) |
 | 掷骰奖励 | 滑翔翼皮肤「天际猎手」、Novis ST-X 950 涂装「猎犬奔袭」、时装「放晴日」：累计掷骰 50、120、200 次后于「沉雾礼遇」界面领取，也可能提前掷到对应格子 |
 
-「无归路」与弧盘「众人追寻之物」将在 1.5 版下半期返场，自 2026-12-02 起；结束时间为 2026-12-23 05:59 (UTC+8)。[^1]
+掷骰次数依棋盘名称计算：首次开放时累积的沉雾礼遇进度会保留到返场。
 
 ## 技能
 
@@ -126,7 +129,7 @@ Chaos 同时也是英文版中「暗」属性的名称，与角色卡厄斯同�
 | --- | --- |
 | 弧盘 | 「众人追寻之物」，限定 S 级 |
 | 研募计划 | 「追猎特刊」弧盘研募计划 |
-| 消耗 | 三重钥匙 |
+| 消耗 | 三重钥匙；返场时也可用追猎钥匙 |
 | 开放时间 | 与棋盘开放期间相同 |
 
 ## 时装
@@ -200,5 +203,4 @@ Chaos 同时也是英文版中「暗」属性的名称，与角色卡厄斯同�
 - 按 G 键可戴上面罩。[^2]
 - 卡厄斯的做饭互动能做出一道料理，使队伍中所有角色攻击力增加 100，持续 180 秒；多人游戏时仅对自己的角色生效。[^2]
 
-[^1]: [Game8，棋盘一览（即将返场）](https://game8.co/games/Neverness-to-Everness/archives/592071)
 [^2]: [叫我棉被、零号攻略组，卡厄斯攻略影片，Bilibili（简体中文，2026-06-18）](https://www.bilibili.com/video/BV1bFLd6yEmD/)

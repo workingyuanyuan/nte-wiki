@@ -6,13 +6,19 @@ aliases:
   - ミント
   - 민트
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 薄荷同时出现在 1.5 版的两个限定棋盘中，两者皆于 2026-12-02 05:59 (UTC+8) 结束。
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 2026-12-02 开放的两个限定棋盘皆不包含薄荷，两者都收录哈尼娅、海月与翳。最后收录薄荷的棋盘已于 2026-12-02 05:59 (UTC+8) 结束。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 角色介绍
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 停服维护公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.4 版更新公告，2026-09-29
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260929/264409.html
   - title: 1.4 版更新公告，2026-09-29（日文）

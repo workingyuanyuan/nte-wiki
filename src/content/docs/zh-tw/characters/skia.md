@@ -5,10 +5,16 @@ aliases:
   - Skia
   - 스키아
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 1.5 版的兩個限定棋盤皆不包含翳，兩者都只收錄薄荷、埃德嘉與阿德勒。最後一個收錄翳的棋盤已於 2026-11-11 05:59 (UTC+8) 結束。
-effectiveDate: 2026-10-19
-lastVerified: 2026-11-22
+caveat: 翳出現在 2026-12-02 至 2026-12-23 05:59 (UTC+8) 開放的兩個限定棋盤：Exe 的「離線的算式」與卡厄斯的「無歸路」。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: 2026-11-30 停服維護公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服維護公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服維護公告（1.5 版下半，韓文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-09-08 停服維護公告（1.3 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260908/263947.html
   - title: 2026-09-08 停服維護公告（1.3 版下半，日文）
@@ -63,6 +69,8 @@ sources:
 | 「獨酌朧月流」 | [潯](/zh-tw/characters/hotori/) | 2026-09-09 維護後至 2026-09-30 05:59 (UTC+8) |
 | 「全頻帶漫遊中！」 | [靈可](/zh-tw/characters/linko/) | 2026-09-09 維護後至 2026-09-30 05:59 (UTC+8) |
 | 「燦爛的星」 | [明音凜](/zh-tw/characters/akane-rin/) | 2026-10-21 維護後至 2026-11-11 05:59 (UTC+8) |
+| 「無歸路」 | [卡厄斯](/zh-tw/characters/chaos/) | 2026-12-02 維護後至 2026-12-23 05:59 (UTC+8) |
+| 「離線的算式」 | Exe | 2026-12-02 維護後至 2026-12-23 05:59 (UTC+8) |
 
 ## 技能
 

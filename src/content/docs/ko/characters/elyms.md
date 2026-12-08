@@ -7,13 +7,19 @@ aliases:
   - 曳尔沐
   - イェルム
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 엘림은 한정 캐릭터로, 「디지털 드림」 보드가 열려 있는 동안에만 얻을 수 있다. 이번 기간은 2026-12-02 05:59 (UTC+8)에 끝난다.
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 엘림은 한정 캐릭터로, 「디지털 드림」 보드가 열려 있는 동안에만 얻을 수 있다. 마지막 기간은 2026-12-02 05:59 (UTC+8)에 닫혔다.
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 점검 공지(1.5 버전 후반)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.5 버전 업데이트 공지, 2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: 1.5 버전 업데이트 공지, 2026-11-09(일본어)
@@ -71,7 +77,7 @@ sources:
 | 항목 | 내용 |
 | --- | --- |
 | 보드 | 스카버러 마켓의 한정 보드 「디지털 드림」 |
-| 오픈 기간 | 2026-11-11 점검 후부터 2026-12-02 05:59 (UTC+8)까지 |
+| 첫 기간 | 2026-11-11 점검 후부터 2026-12-02 05:59 (UTC+8)까지 |
 | 오픈 조건 | 메인 임무 「프롤로그 - 새로운 목적지 - '에이본 골동품 가게'로 이동」 완료 |
 | 보드의 A급 캐릭터 | [민트](/ko/characters/mint/), [에드가](/ko/characters/edgar/), [아들러](/ko/characters/adler/) |
 | 주사위 보상 | 글라이더 「나들이 앵커」, 노버스 A001 리버리 「+우정 구급센터+」, 코스튬 「꽃밭의 추억」: 누적 주사위 50, 120, 200회에 다이얼 특전 화면에서 받거나, 일정 확률로 칸에서 먼저 얻는다 |
