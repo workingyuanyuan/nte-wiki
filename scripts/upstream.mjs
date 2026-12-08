@@ -6,6 +6,9 @@
 //   pnpm upstream --write    also record the notices seen and the fingerprints of the cited notices
 //                            in upstream/manifest.json (exit 0 whatever it reports)
 //
+// A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
+// does not count as a difference, and --write does not record its notice (upstream/README.md).
+//
 // Four things are watched, all read from the English pages and the sources:
 //
 //   1. The official notice list (nte.perfectworld.com/en/article/news/), newest first, until a
@@ -28,6 +31,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DOCS = join(ROOT, 'src/content/docs');
 const MANIFEST = join(ROOT, 'upstream/manifest.json');
+const HELD = join(ROOT, 'upstream/held.json');
 const write = process.argv.includes('--write');
 
 const OFFICIAL = 'https://nte.perfectworld.com';
@@ -43,6 +47,8 @@ const LANGUAGE_DIRS = new Set(['zh-tw', 'zh-cn', 'ja', 'ko']);
 // A plain client name, without personal details (see the root AGENTS.md).
 const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-check)' };
 
+/** The key a line is held by: its kind and id, the first two fields. */
+const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
 const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
 const day = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? ''));
 
@@ -123,6 +129,9 @@ async function main() {
 	const old = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
 	const oldNotices = old.notices ?? [];
 	const oldCited = old.cited ?? {};
+	const held = existsSync(HELD) ? JSON.parse(readFileSync(HELD, 'utf8')) : {};
+	// The ids of held lines: --write leaves their notices and fingerprints as they were.
+	const heldIds = new Set(Object.keys(held).map((key) => key.split(': ')[1]));
 
 	const pages = englishPages(YAML);
 	const differences = [];
@@ -235,12 +244,24 @@ async function main() {
 		}
 	}
 
-	for (const line of [...differences, ...notes]) console.log(line);
-	console.log(`${seen.length} new notices read, ${Object.keys(cited).length} cited notices of ${current.id} read, ${pages.length} pages; ${differences.length} differences, ${notes.length} notes.`);
+	const holding = differences.filter((line) => Object.hasOwn(held, keyOf(line)));
+	const open = differences.filter((line) => !Object.hasOwn(held, keyOf(line)));
+	for (const key of Object.keys(held)) if (!differences.some((line) => keyOf(line) === key)) notes.push(`note: held, not reported: ${key}`);
+	for (const line of open) console.log(line);
+	for (const line of holding) console.log(`held: ${line} — ${held[keyOf(line)]}`);
+	for (const line of notes) console.log(line);
+	console.log(`${seen.length} new notices read, ${Object.keys(cited).length} cited notices of ${current.id} read, ${pages.length} pages; ${open.length} differences, ${notes.length} notes, ${holding.length} held.`);
 	if (failures.length) throw new Error(failures.join('; '));
 
 	if (write) {
-		const byUrl = new Map([...oldNotices, ...read].map((n) => [n.url, n]));
+		const isHeld = (url) => heldIds.has(url.match(/(\d+)\.html$/)?.[1] ?? url);
+		const knownUrls = new Set(oldNotices.map((n) => n.url));
+		const byUrl = new Map([...oldNotices, ...read.filter((n) => knownUrls.has(n.url) || !isHeld(n.url))].map((n) => [n.url, n]));
+		for (const url of Object.keys(cited)) {
+			if (!isHeld(url)) continue;
+			if (oldCited[url]) cited[url] = oldCited[url];
+			else delete cited[url];
+		}
 		const notices = [...byUrl.values()].sort((a, b) => b.date.localeCompare(a.date) || b.url.localeCompare(a.url));
 		const manifest = { origin: OFFICIAL, list: LIST, read: new Date().toISOString().slice(0, 10), notices, cited };
 		mkdirSync(dirname(MANIFEST), { recursive: true });
@@ -248,7 +269,7 @@ async function main() {
 		console.log('manifest updated.');
 		return 0;
 	}
-	return differences.length ? 1 : 0;
+	return open.length ? 1 : 0;
 }
 
 try {
