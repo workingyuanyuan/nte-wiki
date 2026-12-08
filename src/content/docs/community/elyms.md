@@ -6,7 +6,7 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server; 3 Bilibili videos (published 2026-11-05, read 2026-11-28, 2026-12-01, 2026-12-08)"
+appliesTo: "Version 1.5, CN server, CN creator test server; 3 Bilibili videos (published 2026-11-05, read 2026-11-28, 2026-12-01, 2026-12-08)"
 lastVerified: 2026-12-08
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
@@ -132,7 +132,7 @@ sources:
 
 | Item | Gain (卡特亚) | Conditions |
 | --- | --- | --- |
-| Awakening 1 (404: Island Out of Reach) | +3.46% at 10% CRIT DMG; +13.83% at 40% | after the Ultimate the team gets +10% CRIT DMG per Optical Illusion stack spent before it; taken alone that is only 10%, so it needs the other Awakenings |
+| Awakening 1 (404: Island Out of Reach) | +3.46% at 10% CRIT DMG; +13.83% at 40% | after the Ultimate the team gets +10% CRIT DMG per Optical Illusion stack spent before it; taken alone that is only 10%, so it needs the other Awakenings; the pinned comment says Awakening 1 was bugged at recording and its CRIT DMG might not apply correctly, and the update notice of 6 November attached to it lists the fix |
 | Awakening 2 (200: Nodes Connected) | +4.58% at 1 stack; +5.58% at 4 | Ultimate multiplier +30%; her third Skill ignores 5% DEF per Optical Illusion stack it spends |
 | Awakening 3 (504: Gateway Timeout) | no figure given | 3 Optical Illusion stacks on reaching Strong Connection, up to 4; it works with Awakenings 1 and 2 |
 | Awakening 4 (302: Wish Redirected) | no figure given | the team's CRIT DMG +20% while she is in the team |
@@ -165,7 +165,7 @@ sources:
 | Echoes on Hold | Ascension 2: 108.91%; Ascension 1: the baseline | Elyms's own damage, relative to Ascension 1 Echoes on Hold; its team buff raises Shinku's damage by about 17.70%–20.44% at Ascension 1 and 22.96%–26.79% at Ascension 2, its DEF ignore alone by 6.56%–7.59% at Ascension 1; all its effects counted as triggered on entering battle; an Arc with excellent support ability |
 | Marching Beyond Time | Ascension 1: 89.70% with stacks, 81.12% without | Elyms's own damage, relative to Ascension 1 Echoes on Hold |
 | Hethereau's Keeper | Ascension 1: 77.75% against bosses, 71.27% against small enemies | Elyms's own damage, relative to Ascension 1 Echoes on Hold; its rat's attacks not counted; no support ability |
-| Fluff of Fearlessness | Ascension 5: 79.52%; Ascension 3: 77.30%; Ascension 1: 75.08% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; a battle-pass Arc |
+| Fluff of Fearlessness | Ascension 5: 79.52%; Ascension 3: 77.30%; Ascension 1: 75.08% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; a paid Circle Bounty Arc |
 | The Rain That Shook the World | Ascension 1: 74.83% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; Cycle Intensity not counted |
 | Blow up the Crowd | Ascension 1: 68.89% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; the only stand-in with a support effect, about +6.95% to Shinku |
 

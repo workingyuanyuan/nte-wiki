@@ -64,7 +64,7 @@ sources:
 | Item | Gain ([叫我棉被](https://www.bilibili.com/video/BV1ybo8BPEpx/)) | Conditions |
 | --- | --- | --- |
 | Ready-Ready | Ascension 5: 119.46%; Ascension 1: 100% | relative figures, Ascension 1 Ready-Ready counted as 100%; first choice |
-| Fluff of Fortitude | Ascension 1: 84.6% | the level-30 reward of the season pass; about 15.4% below her signature Arc |
+| Fluff of Fortitude | Ascension 1: 84.6% | the level-30 reward of the Circle Bounty; about 15.4% below her signature Arc |
 | Raging Flames | Ascension 1: 77.38% | close to Song of the Whale; better when the team has Haniel and Sakiri |
 | Song of the Whale | Ascension 1: 76.93%; 82.58% against targets in Break | better when enemies are often knocked into Break |
 | Oraora! | Ascension 5: 67.68% | A-rank; even fully ascended, 4-star Arcs fall far short of Ready-Ready and serve only as stopgaps |

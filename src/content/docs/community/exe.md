@@ -4,7 +4,7 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server; 3 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08)"
+appliesTo: "Version 1.5, CN server, CN creator test server; 3 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08)"
 lastVerified: 2026-12-08
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
@@ -139,7 +139,7 @@ sources:
 |  | [卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/) |
 | --- | --- |
 | Rotation | demonstration: Exe: Skill → Basic Attack (a Basic Attack string first, to store some Frames); Sakiri: Ultimate → Skill (buffs); Iroi: Skill (buffs); Blackbird: Skill → Ultimate (sets off Nova); Exe: Skill → Ultimate (the Skill is ready again on entry; after the Ultimate use the Skill whenever ready and Basic Attack otherwise; Exe can stay on the field, or Blackbird can come out for a round); Blackbird: Ultimate (second-stage Ultimate to finish) |
-| Reason | Summons that count, as the creator lists them: Nanally's deputy, Iroi's three sheep, Blackbird's bird, Chaos's Tindalos, Haniel's Guguzi, Adler's Kongruo and all of Exe's own damage; the Arc summons 「黑之书」, 「静默庭院」 and 「通行正义」; and the Vita Pistils of Blossom, which take no DMG bonus. |
+| Reason | Summons that count, as the creator lists them: Nanally's deputy, Iroi's three sheep, Blackbird's bird, Chaos's Tindalos, Haniel's Guguzi, Adler's Kongruo and all of Exe's own damage; the Arc summons Black Tome, 「静默庭院」 and Justice Executioner; and the Vita Pistils of Blossom, which take no DMG bonus. |
 | Reason | Pair Exe with a teammate who has summons, such as Blackbird, whose bird counts as one, so that Passive 2 is fully stacked. |
 | Reason | With Blackbird and two buffers such as Sakiri and Iroi the team needs little thought: they buff, Blackbird's Ultimate buffs too, Exe stays on the field to deal damage, and her second-stage Ultimate finishes; her instant Esper Cycle also raises Exe's rating; just swap in turn. |
 | Tip | From the second round, Sakiri and Iroi buff first, then Blackbird uses Skill and Ultimate, then swap to Exe. |
@@ -161,7 +161,7 @@ sources:
 | Item | Gain ([卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/)) | Conditions |
 | --- | --- | --- |
 | Dotted Horizon | Ascension 2: 107.07%; Ascension 1: 100% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; first choice |
-| Fluff of Fortitude | Ascension 5: 85.47%; Ascension 3: 80.73%; Ascension 1: 75.98% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; counted over killing the enemy; at high Ascension the best stand-in, but a battle-pass Arc takes time to build up |
+| Fluff of Fortitude | Ascension 5: 85.47%; Ascension 3: 80.73%; Ascension 1: 75.98% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; counted over killing the enemy; at high Ascension the best stand-in, but a paid Circle Bounty Arc takes time to build up |
 | Ready-Ready | Ascension 1: 81.80% against bosses, 77.23% against small enemies | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; its boss bonus counted by uptime |
 | Voice of the Voyager | Ascension 1: 79.99% | relative expected damage, Ascension 1 Dotted Horizon counted as 100% |
 | Raging Flames | Ascension 1: 72.57% | relative expected damage, Ascension 1 Dotted Horizon counted as 100%; its Skill bonus counted by uptime |

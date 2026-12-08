@@ -9,7 +9,7 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー；Bilibili の動画 14 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08 確認）"
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 14 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08 確認）"
 lastVerified: 2026-12-08
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
@@ -47,7 +47,7 @@ sources:
 
 | [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー | 注記 |
 | --- | --- | --- |
-| チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [真紅](/ja/characters/shinku/) | 霊属性は{char:伊洛伊}、相属性は{char:明音凛}、いなければ{char:哈索尔}か{char:翳} |
+| チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [真紅](/ja/characters/shinku/) | 霊属性はイロヒ、相属性は明音凛、いなければハソールか翳 |
 | チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [クロバネ](/ja/characters/blackbird/) + [明音凛](/ja/characters/akane-rin/) |  |
 
 ## 明音凛
@@ -111,7 +111,7 @@ sources:
 
 | [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー | 注記 |
 | --- | --- | --- |
-| チーム | [潯](/ja/characters/hotori/) + [ナナリ](/ja/characters/nanally/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) | より定番の{char:浔}編成 |
+| チーム | [潯](/ja/characters/hotori/) + [ナナリ](/ja/characters/nanally/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) | より定番の潯編成 |
 
 ## ナナリ
 
@@ -133,7 +133,7 @@ sources:
 
 | [卡特亚，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | メンバー | 注記 |
 | --- | --- | --- |
-| チーム | [ダフォディール](/ja/characters/daffodill/) + [残虹](/ja/characters/zankou/) + Exe + [クロバネ](/ja/characters/blackbird/) | 以前の{char:黑羽}・{char:残虹}の失諧編成。{char:灵可}がおらず、Exeを厚く引いた場合 |
+| チーム | [ダフォディール](/ja/characters/daffodill/) + [残虹](/ja/characters/zankou/) + Exe + [クロバネ](/ja/characters/blackbird/) | 以前のクロバネ・残虹の失諧編成。リンコがおらず、Exeを厚く引いた場合 |
 
 ## ハソール
 

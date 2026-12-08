@@ -9,7 +9,7 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server; 14 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08)"
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server, CN creator test server; 14 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08)"
 lastVerified: 2026-12-08
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
@@ -47,7 +47,7 @@ sources:
 
 | [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
 | --- | --- | --- |
-| Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Shinku](/characters/shinku/) | Anima: {char:伊洛伊}; Lakshana: {char:明音凛}, without her {char:哈索尔} or {char:翳} |
+| Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Shinku](/characters/shinku/) | Anima: Iroi; Lakshana: Akane Rin, without her Hathor or Skia |
 | Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Blackbird](/characters/blackbird/) + [Akane Rin](/characters/akane-rin/) |  |
 
 ## Akane Rin
@@ -111,7 +111,7 @@ sources:
 
 | [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
 | --- | --- | --- |
-| Team | [Hotori](/characters/hotori/) + [Nanally](/characters/nanally/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) | the more traditional team of {char:浔} |
+| Team | [Hotori](/characters/hotori/) + [Nanally](/characters/nanally/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) | the more traditional team of Hotori |
 
 ## Nanally
 
@@ -133,7 +133,7 @@ sources:
 
 | [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members | Note |
 | --- | --- | --- |
-| Team | [Daffodill](/characters/daffodill/) + [Zankou](/characters/zankou/) + Exe + [Blackbird](/characters/blackbird/) | the creator's earlier {char:黑羽}–{char:残虹} Dissonance team, for those without {char:灵可} whose Exe is well built |
+| Team | [Daffodill](/characters/daffodill/) + [Zankou](/characters/zankou/) + Exe + [Blackbird](/characters/blackbird/) | the creator's earlier Blackbird–Zankou Dissonance team, for those without Linko whose Exe is well built |
 
 ## Hathor
 

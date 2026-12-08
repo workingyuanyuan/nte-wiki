@@ -9,7 +9,7 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버; Bilibili 영상 14편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08 확인)"
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 14편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08 확인)"
 lastVerified: 2026-12-08
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
@@ -47,7 +47,7 @@ sources:
 
 | [卡特亚, 엘림 공략](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [신쿠](/ko/characters/shinku/) | 령속성은 {char:伊洛伊}, 상속성은 {char:明音凛}, 없으면 {char:哈索尔}나 {char:翳} |
+| 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [신쿠](/ko/characters/shinku/) | 령속성은 일로이, 상속성은 아카네 린, 없으면 하토르나 스키아 |
 | 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [레이븐](/ko/characters/blackbird/) + [아카네 린](/ko/characters/akane-rin/) |  |
 
 ## 아카네 린
@@ -111,7 +111,7 @@ sources:
 
 | [卡特亚, 엘림 공략](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 파티 | [호토리](/ko/characters/hotori/) + [나나리](/ko/characters/nanally/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) | 더 전통적인 {char:浔} 파티 |
+| 파티 | [호토리](/ko/characters/hotori/) + [나나리](/ko/characters/nanally/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) | 더 전통적인 호토리 파티 |
 
 ## 나나리
 
@@ -133,7 +133,7 @@ sources:
 
 | [卡特亚, Exe 공략](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 파티 | [다포딜](/ko/characters/daffodill/) + [잔홍](/ko/characters/zankou/) + Exe + [레이븐](/ko/characters/blackbird/) | 이전의 {char:黑羽}·{char:残虹} 불협 파티. {char:灵可}가 없고 Exe를 많이 뽑았을 때 |
+| 파티 | [다포딜](/ko/characters/daffodill/) + [잔홍](/ko/characters/zankou/) + Exe + [레이븐](/ko/characters/blackbird/) | 이전의 레이븐·잔홍 불협 파티. 링코가 없고 Exe를 많이 뽑았을 때 |
 
 ## 하토르
 

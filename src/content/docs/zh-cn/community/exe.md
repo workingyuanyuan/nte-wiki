@@ -4,7 +4,7 @@ description: "Bilibili 攻略创作者的Exe攻略：抽取与觉醒收益、配
 aliases:
   - "Exe guide"
   - "Exe 공략"
-appliesTo: "1.5 版，国服；3 部 Bilibili 视频（2026-11-26 发布，2026-11-28、2026-12-01、2026-12-08 读取）"
+appliesTo: "1.5 版，国服、国服创作体验服；3 部 Bilibili 视频（2026-11-26 发布，2026-11-28、2026-12-01、2026-12-08 读取）"
 lastVerified: 2026-12-08
 caveat: "每项收益都是创作者在该行条件下、于其所玩版本的估算。"
 sources:

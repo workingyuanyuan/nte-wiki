@@ -4185,8 +4185,8 @@
    },
    "cond": {
     "zh-tw": "環期賞令 30 級獎勵；與專屬弧盤差約 15.4%",
-    "en": "the level-30 reward of the season pass; about 15.4% below her signature Arc",
-    "ja": "シーズンパスLv.30の報酬。専用弧盤との差は約15.4%",
+    "en": "the level-30 reward of the Circle Bounty; about 15.4% below her signature Arc",
+    "ja": "ハンター褒章Lv.30の報酬。専用弧盤との差は約15.4%",
     "ko": "시즌 패스 30레벨 보상. 전용 아크와의 차이는 약 15.4%",
     "zh-cn": "环期赏令 30 级奖励；与专属弧盘差约 15.4%"
    }
@@ -4992,9 +4992,9 @@
    },
    "cond": {
     "zh-tw": "大月卡武器；最優次選",
-    "en": "the premium season-pass Arc; the best second choice",
-    "ja": "上位シーズンパスの弧盤。次点として最適",
-    "ko": "프리미엄 시즌 패스 아크. 최적의 차선",
+    "en": "the paid Circle Bounty Arc; the best second choice",
+    "ja": "ハンター褒章の有料弧盤。次点として最適",
+    "ko": "유료 시즌 패스 아크. 최적의 차선",
     "zh-cn": "大月卡武器；最优次选"
    }
   },
@@ -11775,10 +11775,10 @@
    "topic": "build",
    "at": 34,
    "text": {
-    "en": "His signature Arc {arc:众人追寻之物} is the first choice: its sub-stat and effect suit him and its buff is up all the time; the monthly-pass Arc {arc:凶猛之绵} is the stand-in, for its high CRIT DMG and a sub-stat of fair use to him.",
+    "en": "His signature Arc {arc:众人追寻之物} is the first choice: its sub-stat and effect suit him and its buff is up all the time; the paid Circle Bounty Arc {arc:凶猛之绵} is the stand-in, for its high CRIT DMG and a sub-stat of fair use to him.",
     "zh-tw": "首選專屬弧盤{arc:众人追寻之物}：副詞條與特效都適配卡厄斯，增益覆蓋率拉滿；次選大月卡弧盤{arc:凶猛之绵}，特效提供高額暴傷，副詞條收益也尚可，是下位替代。",
-    "ja": "第一候補は専用弧盤{arc:众人追寻之物}：サブステータスと効果がどちらも合い、バフの維持率も満点。次点は月パスの弧盤{arc:凶猛之绵}で、効果のクリティカルダメージが高く、サブステータスもまずまず役立つ代替。",
-    "ko": "1순위는 전용 아크 {arc:众人追寻之物}: 부 옵션과 효과가 모두 맞고 버프 유지율도 최대다. 2순위는 월정액 아크 {arc:凶猛之绵}로, 효과의 치명 피해가 높고 부 옵션도 그럭저럭 쓸 만한 대체품이다.",
+    "ja": "第一候補は専用弧盤{arc:众人追寻之物}：サブステータスと効果がどちらも合い、バフの維持率も満点。次点はハンター褒章の有料弧盤{arc:凶猛之绵}で、効果のクリティカルダメージが高く、サブステータスもまずまず役立つ代替。",
+    "ko": "1순위는 전용 아크 {arc:众人追寻之物}: 부 옵션과 효과가 모두 맞고 버프 유지율도 최대다. 2순위는 유료 시즌 패스 아크 {arc:凶猛之绵}로, 효과의 치명 피해가 높고 부 옵션도 그럭저럭 쓸 만한 대체품이다.",
     "zh-cn": "首选专属弧盘{arc:众人追寻之物}：副词条与特效都适配卡厄斯，增益覆盖率拉满；次选大月卡弧盘{arc:凶猛之绵}，特效提供高额暴伤，副词条收益也尚可，是下位替代。"
    }
   },
@@ -12908,10 +12908,10 @@
     "zh-cn": "5 阶 85.47%、3 阶 80.73%、1 阶 75.98%"
    },
    "cond": {
-    "en": "relative expected damage, Ascension 1 {arc:虚线彼方} counted as 100%; counted over killing the enemy; at high Ascension the best stand-in, but a battle-pass Arc takes time to build up",
+    "en": "relative expected damage, Ascension 1 {arc:虚线彼方} counted as 100%; counted over killing the enemy; at high Ascension the best stand-in, but a paid Circle Bounty Arc takes time to build up",
     "zh-tw": "相對傷害期望，1 階{arc:虚线彼方}記為 100%；按把怪物打死計算；高階時是表現最好的下位替代，但大月卡弧盤需要時間慢慢累積",
-    "ja": "相対的なダメージ期待値で、1段階の{arc:虚线彼方}を100%とする。敵を倒し切るまでで計算。高段階なら最も良い代替だが、バトルパスの弧盤は積み上げに時間がかかる",
-    "ko": "상대적인 기대 피해량이며 1단계 {arc:虚线彼方}을 100%로 둔다. 적을 처치할 때까지로 계산. 높은 단계라면 가장 좋은 대체품이지만 배틀패스 아크는 쌓는 데 시간이 걸린다",
+    "ja": "相対的なダメージ期待値で、1段階の{arc:虚线彼方}を100%とする。敵を倒し切るまでで計算。高段階なら最も良い代替だが、ハンター褒章の有料弧盤は積み上げに時間がかかる",
+    "ko": "상대적인 기대 피해량이며 1단계 {arc:虚线彼方}을 100%로 둔다. 적을 처치할 때까지로 계산. 높은 단계라면 가장 좋은 대체품이지만 유료 시즌 패스 아크는 쌓는 데 시간이 걸린다",
     "zh-cn": "相对伤害期望，1 阶{arc:虚线彼方}记为 100%；按把怪物打死计算；高阶时是表现最好的下位替代，但大月卡弧盘需要时间慢慢累积"
    }
   },
@@ -13543,10 +13543,10 @@
    "topic": "team:@445",
    "at": 46,
    "text": {
-    "en": "Summons that count, as the creator lists them: {char:娜娜莉}'s deputy, {char:伊洛伊}'s three sheep, {char:黑羽}'s bird, {char:卡厄斯}'s Tindalos, {char:哈尼娅}'s Guguzi, {char:阿德勒}'s Kongruo and all of Exe's own damage; the Arc summons 「黑之书」, 「静默庭院」 and 「通行正义」; and the Vita Pistils of Blossom, which take no DMG bonus.",
-    "zh-tw": "召喚物範圍（創作者列出的）：{char:娜娜莉}的副手、{char:伊洛伊}的 3 隻小羊、{char:黑羽}的失樂鳥、{char:卡厄斯}的廷達羅斯、{char:哈尼娅}的咕咕子、{char:阿德勒}的空若、Exe 自身所有的傷害；弧盤召喚的「黑之书」「静默庭院」「通行正义」；環合反應的創生花（環合反應不吃增傷）。",
-    "ja": "召喚物に数えるもの（投稿者の一覧）：{char:娜娜莉}の副手、{char:伊洛伊}の羊3匹、{char:黑羽}の鳥、{char:卡厄斯}のティンダロス、{char:哈尼娅}のググ子、{char:阿德勒}の空若、Exe自身のすべてのダメージ。弧盤の召喚「黑之书」「静默庭院」「通行正义」。連環反応の創生花（ダメージアップの対象外）。",
-    "ko": "소환물로 치는 것(제작자의 목록): {char:娜娜莉}의 부관, {char:伊洛伊}의 양 3마리, {char:黑羽}의 새, {char:卡厄斯}의 틴달로스, {char:哈尼娅}의 구구코, {char:阿德勒}의 공약, Exe 자신의 모든 피해. 아크 소환 「黑之书」, 「静默庭院」, 「通行正义」. 사이클 반응의 「창조의 꽃」(피해 증가는 받지 않는다).",
+    "en": "Summons that count, as the creator lists them: {char:娜娜莉}'s deputy, {char:伊洛伊}'s three sheep, {char:黑羽}'s bird, {char:卡厄斯}'s Tindalos, {char:哈尼娅}'s Guguzi, {char:阿德勒}'s Kongruo and all of Exe's own damage; the Arc summons Black Tome, 「静默庭院」 and Justice Executioner; and the Vita Pistils of Blossom, which take no DMG bonus.",
+    "zh-tw": "召喚物範圍（創作者列出的）：{char:娜娜莉}的副手、{char:伊洛伊}的 3 隻小羊、{char:黑羽}的失樂鳥、{char:卡厄斯}的廷達羅斯、{char:哈尼娅}的咕咕子、{char:阿德勒}的空若、Exe 自身所有的傷害；弧盤召喚的「黑之書」「靜默庭院」「通行正義」；環合反應的創生花（環合反應不吃增傷）。",
+    "ja": "召喚物に数えるもの（投稿者の一覧）：{char:娜娜莉}の副手、{char:伊洛伊}の羊3匹、{char:黑羽}の鳥、{char:卡厄斯}のティンダロス、{char:哈尼娅}のググ子、{char:阿德勒}の空若、Exe自身のすべてのダメージ。弧盤の召喚「魔の書」「静默庭院」「通行正義」。連環反応の創生花（ダメージアップの対象外）。",
+    "ko": "소환물로 치는 것(제작자의 목록): {char:娜娜莉}의 부관, {char:伊洛伊}의 양 3마리, {char:黑羽}의 새, {char:卡厄斯}의 틴달로스, {char:哈尼娅}의 구구코, {char:阿德勒}의 공약, Exe 자신의 모든 피해. 아크 소환 「검은 책」, 「静默庭院」, 「통행 정의」. 사이클 반응의 「창조의 꽃」(피해 증가는 받지 않는다).",
     "zh-cn": "召唤物范围（创作者列出的）：{char:娜娜莉}的副手、{char:伊洛伊}的 3 只小羊、{char:黑羽}的失乐鸟、{char:卡厄斯}的廷达罗斯、{char:哈尼娅}的咕咕子、{char:阿德勒}的空若、Exe 自身所有的伤害；弧盘召唤的「黑之书」「静默庭院」「通行正义」；环合反应的创生花（环合反应不吃增伤）。"
    }
   },
@@ -13644,10 +13644,10 @@
     "zh-cn": "5 阶 79.52%、3 阶 77.30%、1 阶 75.08%"
    },
    "cond": {
-    "en": "{char:曳尔沐}'s own damage, relative to Ascension 1 {arc:静候彩铃}; a battle-pass Arc",
+    "en": "{char:曳尔沐}'s own damage, relative to Ascension 1 {arc:静候彩铃}; a paid Circle Bounty Arc",
     "zh-tw": "{char:曳尔沐}自身傷害，以 1 階{arc:静候彩铃}為基準；大月卡弧盤",
-    "ja": "{char:曳尔沐}自身のダメージで、1段階の{arc:静候彩铃}を基準とする。バトルパスの弧盤",
-    "ko": "{char:曳尔沐} 자신의 피해이며 1단계 {arc:静候彩铃}을 기준으로 한다. 배틀패스 아크",
+    "ja": "{char:曳尔沐}自身のダメージで、1段階の{arc:静候彩铃}を基準とする。ハンター褒章の有料弧盤",
+    "ko": "{char:曳尔沐} 자신의 피해이며 1단계 {arc:静候彩铃}을 기준으로 한다. 유료 시즌 패스 아크",
     "zh-cn": "{char:曳尔沐}自身伤害，以 1 阶{arc:静候彩铃}为基准；大月卡弧盘"
    }
   },
@@ -13734,11 +13734,11 @@
     "zh-cn": "10% 暴伤 +3.46%、40% 暴伤 +13.83%"
    },
    "cond": {
-    "en": "after the Ultimate the team gets +10% CRIT DMG per Optical Illusion stack spent before it; taken alone that is only 10%, so it needs the other Awakenings",
-    "zh-tw": "大招後依釋放前累計消耗的「錯視幻覺」層數，每層使全隊暴傷 +10%；只點這一個覺醒就只有 10%，需要搭配其他覺醒",
-    "ja": "EXレール終結の後、それまでに消費した「錯視」1スタックにつきチーム全体のクリティカルダメージ+10%。この覚醒だけでは10%しかなく、他の覚醒と組み合わせる必要がある",
-    "ko": "울티메이트 후, 그 전에 소비한 「착시적 환각」 1중첩마다 파티 전체 치명 피해 +10%. 이 각성만으로는 10%뿐이라 다른 각성과 함께해야 한다",
-    "zh-cn": "大招后依释放前累计消耗的「错视幻觉」层数，每层使全队暴伤 +10%；只点这一个觉醒就只有 10%，需要搭配其他觉醒"
+    "en": "after the Ultimate the team gets +10% CRIT DMG per Optical Illusion stack spent before it; taken alone that is only 10%, so it needs the other Awakenings; the pinned comment says Awakening 1 was bugged at recording and its CRIT DMG might not apply correctly, and the update notice of 6 November attached to it lists the fix",
+    "zh-tw": "大招後依釋放前累計消耗的「錯視幻覺」層數，每層使全隊暴傷 +10%；只點這一個覺醒就只有 10%，需要搭配其他覺醒；置頂留言說錄製時覺醒 1 有 bug，暴傷可能加得不對，附圖的 11 月 6 日更新公告列出此問題已修復",
+    "ja": "EXレール終結の後、それまでに消費した「錯視」1スタックにつきチーム全体のクリティカルダメージ+10%。この覚醒だけでは10%しかなく、他の覚醒と組み合わせる必要がある。固定コメントによると収録時は覚醒1に不具合があり、クリティカルダメージが正しく上がらないことがあった。添付された11月6日の更新告知に修正が載っている",
+    "ko": "울티메이트 후, 그 전에 소비한 「착시적 환각」 1중첩마다 파티 전체 치명 피해 +10%. 이 각성만으로는 10%뿐이라 다른 각성과 함께해야 한다. 고정 댓글에 따르면 녹화 당시 각성 1에 버그가 있어 치명 피해가 제대로 오르지 않을 수 있었고, 첨부된 11월 6일 업데이트 공지에 수정이 실려 있다",
+    "zh-cn": "大招后依释放前累计消耗的「错视幻觉」层数，每层使全队暴伤 +10%；只点这一个觉醒就只有 10%，需要搭配其他觉醒；置顶留言说录制时觉醒 1 有 bug，暴伤可能加得不对，附图的 11 月 6 日更新公告列出此问题已修复"
    }
   },
   {

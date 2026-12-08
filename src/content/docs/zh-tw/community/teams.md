@@ -9,7 +9,7 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服；14 部 Bilibili 影片（2026-04-28 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08 讀取）"
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服、國服創作體驗服；14 部 Bilibili 影片（2026-04-28 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08 讀取）"
 lastVerified: 2026-12-08
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
@@ -47,7 +47,7 @@ sources:
 
 | [卡特亞，曳爾沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成員 | 備註 |
 | --- | --- | --- |
-| 隊伍 | [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) + [明音凜](/zh-tw/characters/akane-rin/)或[哈索爾](/zh-tw/characters/hathor/)或[翳](/zh-tw/characters/skia/) + [真紅](/zh-tw/characters/shinku/) | 靈屬性推薦{char:伊洛伊}，相屬性推薦{char:明音凛}，沒有的話就{char:哈索尔}或{char:翳} |
+| 隊伍 | [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) + [明音凜](/zh-tw/characters/akane-rin/)或[哈索爾](/zh-tw/characters/hathor/)或[翳](/zh-tw/characters/skia/) + [真紅](/zh-tw/characters/shinku/) | 靈屬性推薦伊洛伊，相屬性推薦明音凜，沒有的話就哈索爾或翳 |
 | 隊伍 | [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) + [黑羽](/zh-tw/characters/blackbird/) + [明音凜](/zh-tw/characters/akane-rin/) |  |
 
 ## 明音凜
@@ -111,7 +111,7 @@ sources:
 
 | [卡特亞，曳爾沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成員 | 備註 |
 | --- | --- | --- |
-| 隊伍 | [潯](/zh-tw/characters/hotori/) + [娜娜莉](/zh-tw/characters/nanally/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) | 更傳統的{char:浔}隊伍 |
+| 隊伍 | [潯](/zh-tw/characters/hotori/) + [娜娜莉](/zh-tw/characters/nanally/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) | 更傳統的潯隊伍 |
 
 ## 娜娜莉
 
@@ -133,7 +133,7 @@ sources:
 
 | [卡特亞，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 成員 | 備註 |
 | --- | --- | --- |
-| 隊伍 | [達芙蒂爾](/zh-tw/characters/daffodill/) + [殘虹](/zh-tw/characters/zankou/) + Exe + [黑羽](/zh-tw/characters/blackbird/) | 像之前的{char:黑羽}{char:残虹}失諧隊；沒有{char:灵可}且 Exe 抽得壯時可以塞進去 |
+| 隊伍 | [達芙蒂爾](/zh-tw/characters/daffodill/) + [殘虹](/zh-tw/characters/zankou/) + Exe + [黑羽](/zh-tw/characters/blackbird/) | 像之前的黑羽殘虹失諧隊；沒有靈可且 Exe 抽得壯時可以塞進去 |
 
 ## 哈索爾
 

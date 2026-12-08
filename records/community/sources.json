@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played, the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
+ "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played (`cn`, or `cn_creator` for the CN creator test server 创作体验服, which a video's watermark names), the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
   {
    "id": "linghao-shinku",
@@ -248,7 +248,7 @@
    "published": "2026-11-26",
    "read": "2026-12-08",
    "version": "1.5",
-   "server": "cn",
+   "server": "cn_creator",
    "subject": "exe"
   },
   {
@@ -261,7 +261,7 @@
    "published": "2026-11-05",
    "read": "2026-12-08",
    "version": "1.5",
-   "server": "cn",
+   "server": "cn_creator",
    "subject": "elyms"
   }
  ]
