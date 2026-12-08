@@ -1,6 +1,6 @@
 ---
 title: "編成"
-description: "NTE（異環）の Bilibili 攻略投稿者が 14 キャラクターに推奨する編成。"
+description: "NTE（異環）の Bilibili 攻略投稿者が 17 キャラクターに推奨する編成。"
 aliases:
   - "Teams"
   - "配隊"
@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー；Bilibili の動画 11 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01 確認）"
-lastVerified: 2026-12-01
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 14 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08 確認）"
+lastVerified: 2026-12-08
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
+  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-05）"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-26）"
+    url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili、大宅鱼儿、2026-11-26）"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili、带侠虎、2026-11-05）"
@@ -23,8 +27,6 @@ sources:
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-10-15）"
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
-  - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-09-24）"
-    url: https://www.bilibili.com/video/BV1DaaF6AEay/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解（Bilibili、叫我棉被、零号攻略组、2026-09-03）"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学（Bilibili、叫我棉被、零号攻略组、2026-08-13）"
@@ -35,7 +37,18 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: "【异环】小吱攻略！免费送的T0角色 后面还能拿6+5？养成配队作业+进阶技巧（Bilibili、叫我棉被、2026-04-28）"
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
+  - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩））（Bilibili、卡特亚、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1DyyCzTEw9/
+  - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！（Bilibili、卡特亚、2026-11-05）"
+    url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
+
+## イェルム
+
+| [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [真紅](/ja/characters/shinku/) | 霊属性はイロヒ、相属性は明音凛、いなければハソールか翳 |
+| チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [クロバネ](/ja/characters/blackbird/) + [明音凛](/ja/characters/akane-rin/) |  |
 
 ## 明音凛
 
@@ -46,9 +59,9 @@ sources:
 
 ## クロバネ
 
-| [叫我棉被、零号攻略组，クロバネ攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | メンバー | 注記 |
-| --- | --- | --- |
-| クロバネメインアタッカー編成 | [クロバネ](/ja/characters/blackbird/) + [レクイエム](/ja/characters/lacrimosa/) + [翳](/ja/characters/skia/) + [早霧](/ja/characters/sakiri/) | レクイエムと翳は、任意の闇属性と相属性のキャラクターに替えられる |
+| [零号攻略组，カオス攻略](https://www.bilibili.com/video/BV15AymzQEDP/#reply321331974001) | メンバー |
+| --- | --- |
+| 浸染チーム | [クロバネ](/ja/characters/blackbird/) + [カオス](/ja/characters/chaos/) + [ハソール](/ja/characters/hathor/) + [異能者・零](/ja/characters/zero/) |
 
 ## 残虹
 
@@ -77,12 +90,16 @@ sources:
 | --- | --- |
 | 充蓄チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
+| [零号攻略组，真紅攻略](https://www.bilibili.com/video/BV1va4t6uE81/) | メンバー |
+| --- | --- |
+| チーム | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [明音凛](/ja/characters/akane-rin/) + [イロヒ](/ja/characters/iroi/) |
+| チーム | [真紅](/ja/characters/shinku/) + [翳](/ja/characters/skia/) + [異能者・零](/ja/characters/zero/) + [イロヒ](/ja/characters/iroi/) |
+
 ## カオス
 
-| [叫我棉被、零号攻略组，クロバネ攻略](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | メンバー | 注記 |
-| --- | --- | --- |
-| クロバネサブアタッカー編成 1 | [カオス](/ja/characters/chaos/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | イロヒと早霧は任意の汎用サポートに替えられる |
-| クロバネサブアタッカー編成 2 | [カオス](/ja/characters/chaos/) + [クロバネ](/ja/characters/blackbird/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) |  |
+| [零号攻略组，カオス攻略](https://www.bilibili.com/video/BV15AymzQEDP/#reply321331974001) | メンバー |
+| --- | --- |
+| 充蓄チーム | [カオス](/ja/characters/chaos/) + [ハソール](/ja/characters/hathor/) + [イロヒ](/ja/characters/iroi/) + [異能者・零](/ja/characters/zero/) |
 
 ## レクイエム
 
@@ -90,17 +107,33 @@ sources:
 | --- | --- |
 | プラグアンドプレイ編成 | [レクイエム](/ja/characters/lacrimosa/) + [リンコ](/ja/characters/linko/) + [アドレー](/ja/characters/adler/) + [早霧](/ja/characters/sakiri/) |
 
+## 潯
+
+| [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [潯](/ja/characters/hotori/) + [ナナリ](/ja/characters/nanally/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) | より定番の潯編成 |
+
 ## ナナリ
 
 | [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | メンバー |
 | --- | --- |
 | 創生チーム | [ナナリ](/ja/characters/nanally/) + [九原](/ja/characters/jiuyuan/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
+| [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー |
+| --- | --- |
+| チーム | [ナナリ](/ja/characters/nanally/) + [九原](/ja/characters/jiuyuan/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
+
 ## ハニア
 
 | [叫我棉被、零号攻略组，カオス攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | メンバー |
 | --- | --- |
 | 延滞連環チーム | [ハニア](/ja/characters/haniel/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
+
+## ダフォディール
+
+| [卡特亚，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ダフォディール](/ja/characters/daffodill/) + [残虹](/ja/characters/zankou/) + Exe + [クロバネ](/ja/characters/blackbird/) | 以前のクロバネ・残虹の失諧編成。リンコがおらず、Exeを厚く引いた場合 |
 
 ## ハソール
 
@@ -138,3 +171,8 @@ sources:
 | [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | メンバー | 注記 |
 | --- | --- | --- |
 | 暗星チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) | イロヒは操作が簡単、リンコは上限が高い（固定コメント） |
+
+| [卡特亚，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | メンバー |
+| --- | --- |
+| チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [イロヒ](/ja/characters/iroi/) |
+| チーム | Exe + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |

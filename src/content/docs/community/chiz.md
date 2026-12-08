@@ -60,7 +60,7 @@ sources:
 | --- | --- | --- |
 | Contemplative Cat | Ascension 5: 107.37%; Ascension 1: 100% | relative figures, Ascension 1 Contemplative Cat counted as 100%; first choice |
 | Cosmos Daze, Wild Reverie | Ascension 5: 96.81% | A-rank; a theoretical figure with every buff up, inflated because the Support Skill often does not happen in combat and uptime is hard to keep |
-| Fluff of Finesse | Ascension 1: 95.31% | the premium season-pass Arc; the best second choice |
+| Fluff of Finesse | Ascension 1: 95.31% | the paid Circle Bounty Arc; the best second choice |
 | Contemplative Cat | level 1: 86.26% | only 13.74% below max level; Chiz gains little from ATK and mainly uses the Arc's effect, active from level 1; when resources are tight early on, leave the Arc unleveled |
 
 |  | 叫我棉被 |

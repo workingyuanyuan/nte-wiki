@@ -1,6 +1,6 @@
 ---
 title: "Teams"
-description: "NTE teams that Bilibili guide creators recommend for 14 characters."
+description: "NTE teams that Bilibili guide creators recommend for 17 characters."
 aliases:
   - "配隊"
   - "配队"
@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server; 11 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01)"
-lastVerified: 2026-12-01
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server, CN creator test server; 14 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08)"
+lastVerified: 2026-12-08
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
+  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
@@ -23,8 +27,6 @@ sources:
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-10-15)"
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
-  - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-09-24)"
-    url: https://www.bilibili.com/video/BV1DaaF6AEay/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解 (Bilibili, 叫我棉被, 零号攻略组, 2026-09-03)"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-08-13)"
@@ -35,7 +37,18 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: "【异环】小吱攻略！免费送的T0角色 后面还能拿6+5？养成配队作业+进阶技巧 (Bilibili, 叫我棉被, 2026-04-28)"
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
+  - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩）） (Bilibili, 卡特亚, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1DyyCzTEw9/
+  - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
+
+## Elyms
+
+| [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
+| --- | --- | --- |
+| Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Shinku](/characters/shinku/) | Anima: Iroi; Lakshana: Akane Rin, without her Hathor or Skia |
+| Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Blackbird](/characters/blackbird/) + [Akane Rin](/characters/akane-rin/) |  |
 
 ## Akane Rin
 
@@ -46,9 +59,9 @@ sources:
 
 ## Blackbird
 
-| [叫我棉被, 零号攻略组, Blackbird guide](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | Members | Note |
-| --- | --- | --- |
-| Blackbird as main DPS | [Blackbird](/characters/blackbird/) + [Lacrimosa](/characters/lacrimosa/) + [Skia](/characters/skia/) + [Sakiri](/characters/sakiri/) | Lacrimosa and Skia: any Chaos character and any Lakshana character can stand in |
+| [零号攻略组, Chaos guide](https://www.bilibili.com/video/BV15AymzQEDP/#reply321331974001) | Members |
+| --- | --- |
+| Stain team | [Blackbird](/characters/blackbird/) + [Chaos](/characters/chaos/) + [Hathor](/characters/hathor/) + [Esper Zero](/characters/zero/) |
 
 ## Zankou
 
@@ -77,12 +90,16 @@ sources:
 | --- | --- |
 | Charge team | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
 
+| [零号攻略组, Shinku guide](https://www.bilibili.com/video/BV1va4t6uE81/) | Members |
+| --- | --- |
+| Team | [Shinku](/characters/shinku/) + [Elyms](/characters/elyms/) + [Akane Rin](/characters/akane-rin/) + [Iroi](/characters/iroi/) |
+| Team | [Shinku](/characters/shinku/) + [Skia](/characters/skia/) + [Esper Zero](/characters/zero/) + [Iroi](/characters/iroi/) |
+
 ## Chaos
 
-| [叫我棉被, 零号攻略组, Blackbird guide](https://www.bilibili.com/video/BV1DaaF6AEay/#reply314872543937) | Members | Note |
-| --- | --- | --- |
-| Blackbird as sub-DPS 1 | [Chaos](/characters/chaos/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | Iroi and Sakiri: any general support can stand in |
-| Blackbird as sub-DPS 2 | [Chaos](/characters/chaos/) + [Blackbird](/characters/blackbird/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) |  |
+| [零号攻略组, Chaos guide](https://www.bilibili.com/video/BV15AymzQEDP/#reply321331974001) | Members |
+| --- | --- |
+| Charge team | [Chaos](/characters/chaos/) + [Hathor](/characters/hathor/) + [Iroi](/characters/iroi/) + [Esper Zero](/characters/zero/) |
 
 ## Lacrimosa
 
@@ -90,17 +107,33 @@ sources:
 | --- | --- |
 | Plug-and-play team | [Lacrimosa](/characters/lacrimosa/) + [Linko](/characters/linko/) + [Adler](/characters/adler/) + [Sakiri](/characters/sakiri/) |
 
+## Hotori
+
+| [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
+| --- | --- | --- |
+| Team | [Hotori](/characters/hotori/) + [Nanally](/characters/nanally/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) | the more traditional team of Hotori |
+
 ## Nanally
 
 | [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | Members |
 | --- | --- |
 | Blossom team | [Nanally](/characters/nanally/) + [Jiuyuan](/characters/jiuyuan/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
 
+| [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members |
+| --- | --- |
+| Team | [Nanally](/characters/nanally/) + [Jiuyuan](/characters/jiuyuan/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
+
 ## Haniel
 
 | [叫我棉被, 零号攻略组, Chaos guide](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | Members |
 | --- | --- |
 | Remora Cycle team | [Haniel](/characters/haniel/) + [Esper Zero](/characters/zero/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
+
+## Daffodill
+
+| [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members | Note |
+| --- | --- | --- |
+| Team | [Daffodill](/characters/daffodill/) + [Zankou](/characters/zankou/) + Exe + [Blackbird](/characters/blackbird/) | the creator's earlier Blackbird–Zankou Dissonance team, for those without Linko whose Exe is well built |
 
 ## Hathor
 
@@ -138,3 +171,8 @@ sources:
 | [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Members | Note |
 | --- | --- | --- |
 | Nova team | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) | Iroi is the simpler pick; Linko has the higher ceiling (pinned comment) |
+
+| [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members |
+| --- | --- |
+| Team | Exe + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |
+| Team | Exe + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |

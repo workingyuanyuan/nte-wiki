@@ -1,6 +1,32 @@
 {
- "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played, the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
+ "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played (`cn`, or `cn_creator` for the CN creator test server 创作体验服, which a video's watermark names), the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
+  {
+   "id": "linghao-shinku",
+   "creator": "零号攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略",
+   "url": "https://www.bilibili.com/video/BV1va4t6uE81/",
+   "published": "2026-11-05",
+   "read": "2026-12-02",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "shinku"
+  },
+  {
+   "id": "linghao-chaos",
+   "creator": "零号攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略",
+   "url": "https://www.bilibili.com/video/BV15AymzQEDP/",
+   "published": "2026-11-26",
+   "read": "2026-12-02",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "chaos"
+  },
   {
    "id": "dazhaiyuer-exe",
    "creator": "大宅鱼儿",
@@ -211,6 +237,32 @@
    "subject": "nanally",
    "picture_comment": 297114644609,
    "picture_by": "叫我棉被"
+  },
+  {
+   "id": "katya-exe",
+   "creator": "卡特亚",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩））",
+   "url": "https://www.bilibili.com/video/BV1DyyCzTEw9/",
+   "published": "2026-11-26",
+   "read": "2026-12-08",
+   "version": "1.5",
+   "server": "cn_creator",
+   "subject": "exe"
+  },
+  {
+   "id": "katya-elyms",
+   "creator": "卡特亚",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！",
+   "url": "https://www.bilibili.com/video/BV1Fkxo6wERc/",
+   "published": "2026-11-05",
+   "read": "2026-12-08",
+   "version": "1.5",
+   "server": "cn_creator",
+   "subject": "elyms"
   }
  ]
 }

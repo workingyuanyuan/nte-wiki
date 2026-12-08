@@ -6,14 +6,16 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server; 2 Bilibili videos (published 2026-11-05, read 2026-11-28, 2026-12-01)"
-lastVerified: 2026-12-01
+appliesTo: "Version 1.5, CN server, CN creator test server; 3 Bilibili videos (published 2026-11-05, read 2026-11-28, 2026-12-01, 2026-12-08)"
+lastVerified: 2026-12-08
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
+  - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
 
 ## Pulls and Awakenings
@@ -119,3 +121,64 @@ sources:
 | Tip | A timer-cover team with Zankou, Linko and Sakiri: Zankou does one Basic Attack, charged hold, Basic Attack string each time, alternating with allies; each round needs 10 full strings with RES shred and Hexed kept up throughout. |
 | Tip | In the timer-cover team, Elyms uses her first-stage Enhanced Skill, then two Basic Attacks, taps once more before the second ends, and swaps out so she finishes the third. |
 | Tip | In the timer-cover team, her first-round Ultimate comes before her Connection is full; from the second round she uses it at full Connection and adds one Skill after it, with all else and the round time unchanged. |
+
+## Pulls and Awakenings
+
+| Advice ([卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/)) |
+| --- |
+| Between the signature Arc and Awakening 5: on damage and support alone the Arc is ahead, but Awakening 5 sets her Esper Cycle gauge to 100 on entering battle, so she sets off two Esper Cycles at the start, which helps the team more the shorter the fight; if your play is not so practised, take the Arc, whose gain is steady; if you like planning rotations, the Awakening first. |
+| She gives a clear boost to teams of the "upper three" Esper Cycles (上三环), the Charge team most of all; her all-round ATK buff and flexible quick-swap or short-burst use let her also serve as a general support; if you can, at least the character herself is recommended. |
+| Awakening order: with one, Awakening 5 (two Esper Cycles at the start) or 4 (some CRIT DMG first); with two, 4 and 5; with three, 1, 3 and 4 for 60% team CRIT DMG, or move one of them to 5. |
+
+| Item | Gain (卡特亚) | Conditions |
+| --- | --- | --- |
+| Awakening 1 (404: Island Out of Reach) | +3.46% at 10% CRIT DMG; +13.83% at 40% | after the Ultimate the team gets +10% CRIT DMG per Optical Illusion stack spent before it; taken alone that is only 10%, so it needs the other Awakenings; the pinned comment says Awakening 1 was bugged at recording and its CRIT DMG might not apply correctly, and the update notice of 6 November attached to it lists the fix |
+| Awakening 2 (200: Nodes Connected) | +4.58% at 1 stack; +5.58% at 4 | Ultimate multiplier +30%; her third Skill ignores 5% DEF per Optical Illusion stack it spends |
+| Awakening 3 (504: Gateway Timeout) | no figure given | 3 Optical Illusion stacks on reaching Strong Connection, up to 4; it works with Awakenings 1 and 2 |
+| Awakening 4 (302: Wish Redirected) | no figure given | the team's CRIT DMG +20% while she is in the team |
+| Awakening 5 (304: Nothing Has Changed) | no figure given | her first Skill's multiplier +100%, and her Esper Cycle gauge is 100 on entering battle, so she sets off two Esper Cycles herself at the start |
+| Awakening 6 (301: Moved Permanently) | +7.63% at 1 stack; +28.71% at 4 | after the Ultimate her follow-up attack damage +25% per Optical Illusion stack spent before it, for 20 s |
+| Resonance 6: Until Next Time, New Friend | RES shred alone about 12.24%–15.38%; for her own damage about 30%–40%, by the length of the rotation | while she is alive in the team, the team ignores 12% of all RES; her third Skill's last hit adds a hit when it spent Optical Illusion stacks |
+
+## Teams and rotations
+
+### Elyms, Iroi, Akane Rin/Hathor/Skia, Shinku
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/) |
+| --- | --- |
+| Rotation | demonstration: Shinku: Basic Attack (stands still at the start, then one swipe); Iroi: Skill (then Shinku stands still a few more seconds until the Esper Cycle gauge is full); Akane Rin: Skill → Ultimate (applies Remora and buffs); Elyms: Skill ×2 → Basic Attack → Skill → Ultimate (the third Skill is the enhanced one); Iroi: Skill (tops up the buff); Shinku: Ultimate (deals the damage); Iroi: Skill; Akane Rin: Skill → Ultimate (she can also stay for a round before leaving; then back to Elyms for the second round) |
+| Reason | Use her as you would Esper Zero: any team that takes Esper Zero can take her. |
+| Tip | Elyms can quick-swap or stay for a burst round: whoever has the higher Awakenings stays on the field longer; with a high-Awakening Akane Rin, Elyms just uses Skill twice and the Ultimate and leaves, and Akane Rin stays on longer. |
+
+### Elyms, Iroi, Blackbird, Akane Rin
+
+|  | 卡特亚 |
+| --- | --- |
+| Rotation | demonstration: Iroi: Skill; Elyms: Skill ×2 → Ultimate (the short rotation: out at once); Akane Rin: Skill (applies Remora); Blackbird: Skill → Ultimate (adds the ATK buff); Akane Rin: Ultimate → Basic Attack → Enhanced Skill → Basic Attack (enters by Support Skill, applies Stain); Blackbird: Basic Attack → Skill → Basic Attack → Ultimate; Akane Rin: Skill (end of the first round) |
+| Reason | Two characters with instant Esper Cycles make it a lively team to play. |
+| Tip | The second round again starts with Iroi; since Remora is now kept up, from then on Elyms can swap to Iroi for a little Blossom. |
+
+## Arcs and cartridges
+
+| Item | Gain ([卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | Ascension 2: 108.91%; Ascension 1: the baseline | Elyms's own damage, relative to Ascension 1 Echoes on Hold; its team buff raises Shinku's damage by about 17.70%–20.44% at Ascension 1 and 22.96%–26.79% at Ascension 2, its DEF ignore alone by 6.56%–7.59% at Ascension 1; all its effects counted as triggered on entering battle; an Arc with excellent support ability |
+| Marching Beyond Time | Ascension 1: 89.70% with stacks, 81.12% without | Elyms's own damage, relative to Ascension 1 Echoes on Hold |
+| Hethereau's Keeper | Ascension 1: 77.75% against bosses, 71.27% against small enemies | Elyms's own damage, relative to Ascension 1 Echoes on Hold; its rat's attacks not counted; no support ability |
+| Fluff of Fearlessness | Ascension 5: 79.52%; Ascension 3: 77.30%; Ascension 1: 75.08% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; a paid Circle Bounty Arc |
+| The Rain That Shook the World | Ascension 1: 74.83% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; Cycle Intensity not counted |
+| Blow up the Crowd | Ascension 1: 68.89% | Elyms's own damage, relative to Ascension 1 Echoes on Hold; the only stand-in with a support effect, about +6.95% to Shinku |
+
+|  | 卡特亚 |
+| --- | --- |
+| Tip | Cartridge set: Lost Radiance or Speedy Hedgehog. Main stat CRIT DMG / Cosmos DMG bonus; sub-stats CRIT DMG / DMG bonus of any kind / CRIT Rate. |
+| Reason | Lost Radiance is the recommended set: its 2-piece adds Cosmos DMG and its 4-piece ignores DEF after the Ultimate, stacking with her signature Arc; in the creator's table CRIT DMG is the best main stat. |
+
+## Playing tips
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/) |
+| --- | --- |
+| Tip | If teammates have high Awakenings, she goes quick-swap: Skill twice, Ultimate, out; if the team's Awakenings are similar, Skill twice, a Basic Attack string, the enhanced third Skill, then the Ultimate and out. |
+| Tip | A weak-signal Basic Attack string also lights up her second Skill to reach Medium Connection, but that is rarely used; the usual way is the first Skill, then the second. |
+| Tip | Her Support Skill also raises her signal, but that changes nothing in how she is played: on entering, still use the Skill twice. |
+| Tip | With Awakenings 1 and 3 but below Resonance 3, reaching 4 stacks is awkward: Awakening 3's stacks come only once her third Skill lifts her to Strong Connection, and only another third Skill spends them; either stay on longer for another Basic Attack string and third Skill, or, at Resonance 3, her second Skill jumps straight to Strong Connection and the third follows at once, spending all 4 stacks before the Ultimate: a shorter rotation with more burst and more buffs. |

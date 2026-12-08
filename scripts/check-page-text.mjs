@@ -106,6 +106,9 @@ export function checkOpening(doc, id, fail) {
 export function checkCommunity(doc, id, fail, sources) {
 	const content = doc.querySelector('main .sl-markdown-content');
 	if (!content) return;
+	// A name placeholder of claims.json ({char:X}) that reached the page was never resolved.
+	const left = content.textContent.match(/\{(?:char|arc|cart|op):[^}]*\}/);
+	if (left) fail(id, `community page: an unresolved placeholder: ${left[0]}`);
 	const own = (el) => [...el.querySelectorAll('a[href]')].filter((a) => sources.some((s) => a.getAttribute('href').startsWith(s)));
 	const section = /^\/(?:[^/]+\/)*community\/[^/]+\/$/;
 	// The names of the sources linked so far in the current h2 section.
