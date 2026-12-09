@@ -506,3 +506,5 @@ if __name__ == '__main__':
     build_anomalies()
     from list_pages import build_lists
     build_lists()
+    from minigame_pages import build_minigames
+    build_minigames()
