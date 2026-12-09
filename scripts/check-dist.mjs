@@ -246,7 +246,9 @@ for (const { id, data } of pages) {
 		['section name drawn behind the title', /\b(VERSIONS|CHARACTERS|ANOMALIES|ITEMS|SYSTEMS|COMMUNITY)\b/g],
 		['footnote brackets or back mark drawn by the skin', /\[\d+\]|↩/g],
 	]) {
-		const leaked = [...visible.matchAll(pattern)].some((m) => !source.includes(quotes(visible.slice(m.index, m.index + 12)).trim()));
+		// Game text that ends a table cell ("numbered [123].") is matched with the text before it.
+		const inSource = (m) => [visible.slice(m.index, m.index + 12), visible.slice(Math.max(0, m.index - 12), m.index + m[0].length)].some((s) => source.includes(quotes(s).trim()));
+		const leaked = [...visible.matchAll(pattern)].some((m) => !inSource(m));
 		if (leaked) fail(id, `decoration leaked into page text: ${name}`);
 	}
 	// The skin draws a two-digit counter before each section heading; it may not be typed

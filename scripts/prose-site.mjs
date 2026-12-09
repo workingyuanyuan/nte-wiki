@@ -79,7 +79,8 @@ export default {
 		if (bare.startsWith('items/') && existsSync(new URL('../records/lists.json', import.meta.url))) {
 			const rec = json('records/lists.json');
 			const l = key(lang);
-			const items = ['gliders', 'mod-parts', 'figurines', 'gifts'].flatMap((k) => rec[k].flatMap((r) => [r[l].name, r[l].use, r[l].text, ...r[l].sources]));
+			const lists = ['gliders', 'mod-parts', 'figurines', 'gifts', 'titles', 'namecards', 'frames', 'avatars', 'accessories', 'furniture', 'ingredients', 'recipes', 'cafe'];
+			const items = lists.filter((k) => rec[k]).flatMap((k) => rec[k].flatMap((r) => [r[l].name, r[l].use, r[l].text, ...r[l].sources]));
 			const ach = rec.achievements.flatMap((c) => [c[l].label, c[l].name, `${c[l].label}：${c[l].name}`, `${c[l].label}: ${c[l].name}`, ...c.achievements.flatMap((a) => [a[l].title, a[l].desc])]);
 			return found(path, [...items, ...ach]);
 		}
