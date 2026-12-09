@@ -1,6 +1,6 @@
 ---
 title: Ingredients and recipes
-description: 38 ingredients, 10 recipes and 31 café decorations in NTE.
+description: 38 ingredients, 10 recipes and 42 café decorations in NTE.
 aliases:
   - 食材與配方
   - 食材与配方
@@ -105,6 +105,9 @@ sources:
 | Aqua Quattra | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | Solitude | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | Diligent Hive | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
+| The Frames of Time | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
+| Lazy Cat | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
+| Linear Order | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | We Are One | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | Invade Party | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | Sin, Vice, Crime | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
@@ -117,3 +120,11 @@ sources:
 | HAHA | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | Chill Out | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
 | Secrets of the Bag… | A decorative painting. Increases Collection with each piece. Display at home to increase Comfort. Display in a café to increase Popularity by 50. |
+| Crimson Four-Seat | Default Home Decor for The Cafe by Origen |
+| Black Iron Four-Seat | One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 150. |
+| Cream Four-Seat | One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 125. |
+| Rustic Four-Seat | One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 100. |
+| Crimson Double Seat | Default Home Decor for The Cafe by Origen. |
+| Black Iron Double Seat | One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 120. |
+| Cream Double Seat | One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 100. |
+| Rustic Double Seat | One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 80. |

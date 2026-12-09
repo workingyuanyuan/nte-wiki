@@ -87,18 +87,30 @@ def item_keys():
 # placeholders; their rows are listed by PROFILE, FURNITURE and the item types below.
 LISTS = ('gliders', 'mod-parts', 'figurines', 'gifts')
 NEW_LISTS = ('titles', 'namecards', 'frames', 'avatars', 'accessories', 'furniture', 'ingredients', 'recipes', 'cafe')
-PROFILE = {'titles': 'Title_', 'namecards': 'BusinessCard_', 'frames': 'Frame_', 'avatars': 'Avatar_'}
-# Furniture sections, read from the item ids (the game data has no furniture category field); the
-# first pattern that matches an id wins. Music: also a record player whose id says nothing.
+# Profile items by id prefix; the per-character sets (`Universal_*_<character>`) included. The second
+# avatar of each character (`Universal_avatar2_`, a combat avatar "under development") is not listed.
+PROFILE = {'titles': ('Title_',), 'namecards': ('BusinessCard_', 'Universal_BusinessCard_'),
+           'frames': ('Frame_', 'Universal_frame_'), 'avatars': ('Avatar_', 'Universal_avatar1_')}
+# Items the café uses: the `cafe` tag, or an English use line that names the café.
+CAFE = r'café|Cafe by Origen'
+# Furniture sections, read from the item ids (the game data has no furniture category field): an
+# override for one id first, then the first pattern that matches. Music: also a record player whose id
+# says nothing. Overrides place an item by what its name and use line say it is.
+FURNITURE_IDS = {'Furniture_teapoy_009': 'storage', 'Furniture_Ornament_032': 'storage', 'Furniture_Ornament_033': 'storage',
+                 'Furniture_cabinet_0010': 'tables', 'Furniture_cabinet_0015': 'tables',
+                 **{f'Furniture_FlowerPot_00{n}': 'vases' for n in range(1, 6)},
+                 **{f'Furniture_shelf_00{n}': 'plants' for n in range(1, 5)}}
 FURNITURE = [('cafe', r'^Store_'), ('figures', r'^Furniture_Figues_'), ('seating', r'^Furniture_Chair_'),
              ('tables', r'^Furniture_teapoy_'), ('storage', r'^Furniture_(cabinet|shelf)_'), ('beds', r'^Furniture_Bed_'),
              ('lighting', r'^Furniture_Light_'), ('rugs', r'^Furniture_carpet'), ('paintings', r'^Furniture_draw_'),
              ('posters', r'^(Big|Small)Poster'), ('screens', r'_pinfeng$'), ('books', r'_book$'), ('vases', r'_handicraft$'),
-             ('plants', r'^Furniture_(bonsai|FlowerPot|Basin)_|^Flower_'), ('music', r'^Furniture_(Jukebox|Piano)_'),
+             ('plants', r'^Furniture_(bonsai|Basin)_|^Flower_|^BigFlower'), ('music', r'^Furniture_(Jukebox|Piano)_'),
              ('aquarium', r'^Furniture_(Fishtank|landscaping)_'), ('collectibles', r'^Furniture_auction_'), ('other', r'')]
 
 
 def furniture_group(i):
+    if i['id'] in FURNITURE_IDS:
+        return FURNITURE_IDS[i['id']]
     if (i['context'] or '').startswith('Home decor that plays music'):
         return 'music'
     return next(g for g, pat in FURNITURE if re.search(pat, i['id']))
@@ -106,11 +118,12 @@ def furniture_group(i):
 
 def translated(data, key):
     # False for an item whose English, Japanese or Korean text is still the Simplified original, an
-    # English name with Han characters in it, or a placeholder (<!>, 测试).
+    # English name with Han characters in it, or a placeholder (<!> in the text, "test" in the id;
+    # 测试 is also a real name: Fadia's namecard 测试游戏).
     en = data['en'][key]
-    if not en['name'] or re.search(r'[\u4e00-\u9fff]', en['name']):
+    if not en['name'] or re.search(r'[\u4e00-\u9fff]', en['name']) or re.search(r'(^|_)test', key, re.I):
         return False
-    if any(p in (data[lang][key][f] or '') for lang in data for f in ('name', 'context') for p in ('<!>', '测试')):
+    if any('<!>' in (data[lang][key][f] or '') for lang in data for f in ('name', 'context')):
         return False
     # Japanese names written in kanji alone (絹豆腐, 牛乳, and 星夜 the same as the Simplified name) are
     # Japanese: a short Japanese text counts as the original only when it is the Simplified text and
@@ -134,8 +147,9 @@ def jis(text):
 def label_only(i):
     # True when the English use line only names what the item grants ("Namecard: Deal!"), not how
     # it is obtained.
-    m = re.fullmatch(r'[A-Za-z ]+: (.+)', i['context'] or '')
-    return bool(m) and (i['name'] or '').endswith(m.group(1))
+    ctx, name = (i['context'] or '').rstrip('.').lower(), (i['name'] or '').rstrip('.').lower()
+    m = re.fullmatch(r'[a-z ]+: (.+)', ctx)
+    return bool(m) and name.endswith(m.group(1)) or bool(re.fullmatch(r'grants an? [a-z ]+', ctx))
 
 
 def list_keys():
@@ -151,13 +165,13 @@ def list_keys():
                 out[kind].append(key)
             if i['type_id'] == 'ITEM_TYPE_DECORATION':
                 out['accessories'].append(key)
-            if i['type_id'] == 'ITEM_TYPE_FURNITURE' or i['type_id'].startswith('ITEM_TYPE_LANDSPACE'):
+            if i['type_id'] in ('ITEM_TYPE_FURNITURE', 'ITEM_TYPE_BIG_FLOWER') or i['type_id'].startswith('ITEM_TYPE_LANDSPACE'):
                 out['furniture'].append(key)
             if i['type_id'] == 'ITEM_TYPE_COOK_MATERIAL':
                 out['ingredients'].append(key)
             if i['type_id'] == 'ITEM_TYPE_COOK_BOOK':
                 out['recipes'].append(key)
-            if 'cafe' in tags:
+            if 'cafe' in tags or re.search(CAFE, i['context'] or ''):
                 out['cafe'].append(key)
         if i['type_id'] == 'ITEM_TYPE_GLIDE':
             out['gliders'].append(key)
