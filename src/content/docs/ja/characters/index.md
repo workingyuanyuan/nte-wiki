@@ -1,16 +1,23 @@
 ---
 title: キャラクター一覧
-description: バージョン1.5のプレイアブルキャラは25名で、Sランク19名、Aランク6名である。
+description: バージョン1.5のプレイアブルキャラは26名で、Sランク20名、Aランク6名である。
 aliases:
   - Characters
   - 角色列表
   - 캐릭터 목록
 appliesTo: バージョン1.5、ゲームデータ1.5.4
 caveat: 異能者・零は全プレイヤーが最初から所持しているキャラクターである。
-lastVerified: 2026-11-18
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sidebar:
   order: 0
 sources:
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Ver1.5アップデートのお知らせ、2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: Ver1.5アップデートのお知らせ、2026-11-09（日本語）
@@ -25,6 +32,7 @@ sources:
 
 | キャラクター | ランク | 属性 |
 | --- | --- | --- |
+| [Exe](/ja/characters/exe/) | S、限定 | 闇 |
 | [イェルム](/ja/characters/elyms/) | S、限定 | 光 |
 | [明音凛](/ja/characters/akane-rin/) | S、限定 | 相 |
 | [クロバネ](/ja/characters/blackbird/) | S、限定 | 魂 |

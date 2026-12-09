@@ -159,11 +159,14 @@ def untranslated_parts(cid):
 
 def record(slug, cid):
     data = character_data(cid)
-    ev = load(os.path.join(EVERNESS, cid + '.json'))
     archive = {lang: [{'title': clean(e['name']), 'text': clean(e['desc'])} for e in d['profile_detail']] for lang, d in data.items()}
-    archive['zh-tw'] = [{'title': clean(e['title']), 'text': clean(e['text'])} for e in ev['entries']]
-    sources = {lang: f'{BASE}/{src}/character/{cid}.json' for lang, src in NANOKA.items()} | {'zh-tw': ev['url']}
-    reads = {'zh-tw': ev['read']}
+    sources = {lang: f'{BASE}/{src}/character/{cid}.json' for lang, src in NANOKA.items()}
+    reads = {}
+    # A character whose game data has no archive entries at all (Exe in 1.5.4) needs no everness.info page.
+    if archive['en']:
+        ev = load(os.path.join(EVERNESS, cid + '.json'))
+        archive['zh-tw'] = [{'title': clean(e['title']), 'text': clean(e['text'])} for e in ev['entries']]
+        sources['zh-tw'], reads['zh-tw'] = ev['url'], ev['read']
     fixes = untranslated_parts(cid)
     for lang, part, key in fixes:
         if part == 'espers':
@@ -171,7 +174,7 @@ def record(slug, cid):
             archive[lang] = [{'title': clean(x['title']), 'text': clean(x['text'])} for x in e['entries']]
             sources[lang], reads[lang] = e['url'], e['read']
     # A character whose archive the game has not opened yet has one placeholder entry.
-    if [e['title'] for e in archive['en']] == ['Profile locked']:
+    if [e['title'] for e in archive['en']] in (['Profile locked'], []):
         archive = {}
     counts = {lang: len(v) for lang, v in archive.items()}
     if archive and len(set(counts.values())) != 1:

@@ -8,7 +8,7 @@ aliases:
   - 카오스 보이스
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | キャラクター | ボイス |
 | --- | --- |
+| [Exe](/ja/characters/exe/) | Exeについて、特殊切替・Exe、仲間気絶・EXE |
 | [イェルム](/ja/characters/elyms/) | イェルムについて、特殊切替・イェルム、仲間気絶・イェルム |
 | [リンコ](/ja/characters/linko/) | リンコについて、特殊切替・リンコ、仲間気絶・リンコ |
 | [ダフォディール](/ja/characters/daffodill/) | ダフォディールについて |

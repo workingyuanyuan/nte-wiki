@@ -1,13 +1,13 @@
 ---
 title: 아카이브 목록
-description: 이환(NTE)의 플레이 가능 캐릭터 25명 중 24명에게 아카이브가 있다.
+description: 이환(NTE)의 플레이 가능 캐릭터 26명 중 24명에게 아카이브가 있다.
 aliases:
   - Archives
   - 個人檔案列表
   - 个人档案列表
   - アーカイブ一覧
 appliesTo: 게임 데이터 1.5.4
-caveat: 게임 데이터 1.5.4에는 이능력자·제로의 아카이브가 없다.
+caveat: 게임 데이터 1.5.4에는 Exe, 이능력자·제로의 아카이브가 없다.
 lastVerified: 2026-11-26
 sidebar:
   order: 1

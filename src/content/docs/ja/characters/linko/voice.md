@@ -8,7 +8,7 @@ aliases:
   - 링코 보이스
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -29,6 +29,7 @@ sources:
 | --- | --- |
 | [カオス](/ja/characters/chaos/) | カオスについて、特殊切替・カオス、仲間気絶・カオス |
 | [イェルム](/ja/characters/elyms/) | イェルムについて、特殊切替・イェルム、仲間気絶・イェルム |
+| [Exe](/ja/characters/exe/) | Exeについて、特殊切替・Exe、仲間気絶・EXE |
 | [異能者・零](/ja/characters/zero/) | 特殊切替・零、仲間気絶・零 |
 
 ## 日常
