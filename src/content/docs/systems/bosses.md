@@ -55,7 +55,7 @@ sources:
 | Boss | Location | Weakness | Material | Characters |
 | --- | --- | --- | --- | --- |
 | [Black Tome](/anomalies/black-tome/) | Hethereau | Chaos | [A Page from Delusion's Shore](/systems/progression/) | [Iroi](/characters/iroi/), [Mint](/characters/mint/), [Nanally](/characters/nanally/) |
-| Serenetti | Hethereau | Incantation | [Confessional Flower Seed](/systems/progression/) | Exe, [Hotori](/characters/hotori/), [Lacrimosa](/characters/lacrimosa/), [Skia](/characters/skia/) |
+| Serenetti | Hethereau | Incantation | [Confessional Flower Seed](/systems/progression/) | [Exe](/characters/exe/), [Hotori](/characters/hotori/), [Lacrimosa](/characters/lacrimosa/), [Skia](/characters/skia/) |
 | [Beat King](/anomalies/beat-king/) | Hethereau | Psyche | [Water Moon Pick](/systems/progression/) | [Adler](/characters/adler/), [Fadia](/characters/fadia/), [Linko](/characters/linko/) |
 | [Sea Prisoner](/anomalies/sea-prisoner/) | Nautili Tunnel | Anima | [Tear of the Sea](/systems/progression/) | [Chaos](/characters/chaos/), [Chiz](/characters/chiz/), [Elyms](/characters/elyms/), [Jiuyuan](/characters/jiuyuan/) |
 | Swallowtail | Hethereau | Anima | [Colorful Ticket Stub](/systems/progression/) | [Blackbird](/characters/blackbird/), [Edgar](/characters/edgar/), [Hathor](/characters/hathor/) |
@@ -67,7 +67,7 @@ sources:
 - Claiming the rewards of an Anomaly Hunt or Anomaly Pilgrimage run costs 60 Character Pixels.
 - Anomaly Hunt bosses stand in the open world and return a while after they are defeated.[^1]
 - Anomaly Pilgrimage rewards can be claimed a limited number of times a week. GameWith gives three claims a week and a weekly reset at 5:00 on Monday, server time;[^2] Game8 gives one claim a week and a reset at 4:00 on Monday.[^1]
-- Each Anomaly Hunt boss is weak to one attribute and resists it less than the others: 16% against 20% at its highest level. [Combat formulas](/systems/combat/) explains the Break gauge.
+- Each Anomaly Hunt boss is weak to one attribute and resists it less than the others: 16% against 20% at its highest level.
 
 [^1]: [Game8, list of all bosses](https://game8.co/games/Neverness-to-Everness/archives/594529)
 [^2]: [GameWith, weekly reset content](https://gamewith.net/nte/74415)
@@ -93,7 +93,7 @@ Each boss has 8 levels, from 25 to 80 (Beat King: 23 to 78); the values are thos
 | Morphix | Green Wall Slope | [Good Boy Stamp](/systems/progression/) | [Akane Rin](/characters/akane-rin/), [Aurelia](/characters/aurelia/), [Baicang](/characters/baicang/), [Chiz](/characters/chiz/), [Edgar](/characters/edgar/), [Esper Zero](/characters/zero/), [Hathor](/characters/hathor/), [Iroi](/characters/iroi/), [Mint](/characters/mint/), [Nanally](/characters/nanally/), [Sakiri](/characters/sakiri/) |
 | The Never-ending Arachne | Talin Avenue | [Dress Hem of Vanity](/systems/progression/) | [Adler](/characters/adler/), [Daffodill](/characters/daffodill/), [Fadia](/characters/fadia/), [Haniel](/characters/haniel/), [Hotori](/characters/hotori/), [Jiuyuan](/characters/jiuyuan/), [Lacrimosa](/characters/lacrimosa/), [Linko](/characters/linko/), [Shinku](/characters/shinku/), [Skia](/characters/skia/) |
 | Debt Collector | Whitetail Ridge Road | [Eternal Memory](/systems/progression/) | [Blackbird](/characters/blackbird/), [Chaos](/characters/chaos/), [Zankou](/characters/zankou/) |
-| Amber Broodmother | — | [Hollowflower Seeds](/systems/progression/) | [Elyms](/characters/elyms/), Exe |
+| Amber Broodmother | — | [Hollowflower Seeds](/systems/progression/) | [Elyms](/characters/elyms/), [Exe](/characters/exe/) |
 
 No character uses The Good Boy's Fluff, Dandelion's Pass, Crown Called Nobility or Scepter Called Prestige for ascension or skill upgrades.
 

@@ -1132,7 +1132,7 @@
     "ids": [
      "1074"
     ],
-    "slug": null,
+    "slug": "exe",
     "names": {
      "en": "Exe",
      "zh-tw": "Exe",
@@ -3432,7 +3432,7 @@
     },
     "characters": [
      {
-      "slug": null,
+      "slug": "exe",
       "names": {
        "en": "Exe",
        "zh-tw": "Exe",
@@ -4369,7 +4369,7 @@
         }
        },
        {
-        "slug": null,
+        "slug": "exe",
         "names": {
          "en": "Exe",
          "zh-tw": "Exe",

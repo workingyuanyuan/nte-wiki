@@ -55,7 +55,7 @@ sources:
 | ボス | 場所 | 弱点 | 素材 | キャラクター |
 | --- | --- | --- | --- | --- |
 | [魔の書](/ja/anomalies/black-tome/) | ヘテロシティ | 闇 | [妄想の向こうのワンページ](/ja/systems/progression/) | [イロヒ](/ja/characters/iroi/)、[ミント](/ja/characters/mint/)、[ナナリ](/ja/characters/nanally/) |
-| セレニティ | ヘテロシティ | 呪 | [語らいの花種](/ja/systems/progression/) | Exe、[潯](/ja/characters/hotori/)、[レクイエム](/ja/characters/lacrimosa/)、[翳](/ja/characters/skia/) |
+| セレニティ | ヘテロシティ | 呪 | [語らいの花種](/ja/systems/progression/) | [Exe](/ja/characters/exe/)、[潯](/ja/characters/hotori/)、[レクイエム](/ja/characters/lacrimosa/)、[翳](/ja/characters/skia/) |
 | [音ゲー魔王](/ja/anomalies/beat-king/) | ヘテロシティ | 魂 | [水月色のピック](/ja/systems/progression/) | [アドレー](/ja/characters/adler/)、[ファルディーヤ](/ja/characters/fadia/)、[リンコ](/ja/characters/linko/) |
 | [シープリズン](/ja/anomalies/sea-prisoner/) | オウム貝トンネル | 霊 | [海の涙](/ja/systems/progression/) | [カオス](/ja/characters/chaos/)、[ちぃちゃん](/ja/characters/chiz/)、[イェルム](/ja/characters/elyms/)、[九原](/ja/characters/jiuyuan/) |
 | 斑蝶 | ヘテロシティ | 霊 | [色鮮やかな半券](/ja/systems/progression/) | [クロバネ](/ja/characters/blackbird/)、[エドガー](/ja/characters/edgar/)、[ハソール](/ja/characters/hathor/) |
@@ -67,7 +67,7 @@ sources:
 - 異象狩りまたは異象巡礼の1回分の報酬を受け取るには、本性ピクセルを60消費する。
 - 異象狩りのボスはオープンワールドにいて、倒してからしばらくすると再び現れる。[^1]
 - 異象巡礼の報酬を受け取れる回数は週ごとに限られる。GameWithでは週3回で、毎週月曜日のサーバー時間5:00にリセットされるとされ、[^2]Game8では週1回で、月曜日の4:00にリセットされるとされる。[^1]
-- 異象狩りの各ボスには弱点属性が一つあり、その属性への耐性はほかの属性より低い。最高レベルでは16%で、ほかの属性は20%である。ブレイクゲージについては[戦闘の計算式](/ja/systems/combat/)を参照。
+- 異象狩りの各ボスには弱点属性が一つあり、その属性への耐性はほかの属性より低い。最高レベルでは16%で、ほかの属性は20%である。
 
 [^1]: [Game8、全ボス一覧（英語）](https://game8.co/games/Neverness-to-Everness/archives/594529)
 [^2]: [GameWith、毎週リセットされるコンテンツ（英語）](https://gamewith.net/nte/74415)
@@ -93,7 +93,7 @@ sources:
 | モルフィックス | エメラル丘 | [ワンワンスタンプ](/ja/systems/progression/) | [明音凛](/ja/characters/akane-rin/)、[海月](/ja/characters/aurelia/)、[白蔵](/ja/characters/baicang/)、[ちぃちゃん](/ja/characters/chiz/)、[エドガー](/ja/characters/edgar/)、[異能者・零](/ja/characters/zero/)、[ハソール](/ja/characters/hathor/)、[イロヒ](/ja/characters/iroi/)、[ミント](/ja/characters/mint/)、[ナナリ](/ja/characters/nanally/)、[早霧](/ja/characters/sakiri/) |
 | 踊りだせアラクネ | タリン大通り | [誇らしげな裳裾](/ja/systems/progression/) | [アドレー](/ja/characters/adler/)、[ダフォディール](/ja/characters/daffodill/)、[ファルディーヤ](/ja/characters/fadia/)、[ハニア](/ja/characters/haniel/)、[潯](/ja/characters/hotori/)、[九原](/ja/characters/jiuyuan/)、[レクイエム](/ja/characters/lacrimosa/)、[リンコ](/ja/characters/linko/)、[真紅](/ja/characters/shinku/)、[翳](/ja/characters/skia/) |
 | 取り立て屋 | 白尾樹山道 | [記憶の固執](/ja/systems/progression/) | [クロバネ](/ja/characters/blackbird/)、[カオス](/ja/characters/chaos/)、[残虹](/ja/characters/zankou/) |
-| 貴腐の巣母 | — | [ココロのタネ](/ja/systems/progression/) | [イェルム](/ja/characters/elyms/)、Exe |
+| 貴腐の巣母 | — | [ココロのタネ](/ja/systems/progression/) | [イェルム](/ja/characters/elyms/)、[Exe](/ja/characters/exe/) |
 
 ワンワンのモフ毛、タンポポの通行証、高貴な王冠や輝かしい王杖を突破やスキル強化に使うキャラクターはいない。
 

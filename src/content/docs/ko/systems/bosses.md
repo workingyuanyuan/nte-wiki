@@ -55,7 +55,7 @@ sources:
 | 보스 | 장소 | 약점 | 재료 | 캐릭터 |
 | --- | --- | --- | --- | --- |
 | [검은 책](/ko/anomalies/black-tome/) | 헤테로 시티 | 암 | [망상 저편의 한 페이지](/ko/systems/progression/) | [일로이](/ko/characters/iroi/), [민트](/ko/characters/mint/), [나나리](/ko/characters/nanally/) |
-| 세레니티 | 헤테로 시티 | 주 | [고백의 꽃씨](/ko/systems/progression/) | Exe, [호토리](/ko/characters/hotori/), [라크리모사](/ko/characters/lacrimosa/), [스키아](/ko/characters/skia/) |
+| 세레니티 | 헤테로 시티 | 주 | [고백의 꽃씨](/ko/systems/progression/) | [Exe](/ko/characters/exe/), [호토리](/ko/characters/hotori/), [라크리모사](/ko/characters/lacrimosa/), [스키아](/ko/characters/skia/) |
 | [비트 마왕](/ko/anomalies/beat-king/) | 헤테로 시티 | 혼 | [워터문 피크](/ko/systems/progression/) | [아들러](/ko/characters/adler/), [파디아](/ko/characters/fadia/), [링코](/ko/characters/linko/) |
 | [심해 감옥](/ko/anomalies/sea-prisoner/) | 노틸러스 터널 | 령 | [바다의 눈물](/ko/systems/progression/) | [카오스](/ko/characters/chaos/), [치즈](/ko/characters/chiz/), [엘림](/ko/characters/elyms/), [구원](/ko/characters/jiuyuan/) |
 | 왕나비 | 헤테로 시티 | 령 | [알록달록 티켓 조각](/ko/systems/progression/) | [레이븐](/ko/characters/blackbird/), [에드가](/ko/characters/edgar/), [하토르](/ko/characters/hathor/) |
@@ -67,7 +67,7 @@ sources:
 - 이상 추적이나 이상 순례 1회분의 보상을 받으려면 본성 픽셀 60을 소모한다.
 - 이상 추적 보스는 오픈 월드에 있으며, 쓰러뜨리고 나서 얼마 뒤 다시 나타난다.[^1]
 - 이상 순례 보상은 주마다 받을 수 있는 횟수가 정해져 있다. GameWith는 주 3회이며 매주 월요일 서버 시간 5:00에 초기화된다고 하고,[^2] Game8은 주 1회이며 월요일 4:00에 초기화된다고 한다.[^1]
-- 이상 추적 보스마다 약점 속성이 하나 있으며, 그 속성에 대한 저항은 다른 속성보다 낮다. 가장 높은 레벨에서 16%이고 다른 속성은 20%다. 붕괴 게이지는 [전투 공식](/ko/systems/combat/)에서 설명한다.
+- 이상 추적 보스마다 약점 속성이 하나 있으며, 그 속성에 대한 저항은 다른 속성보다 낮다. 가장 높은 레벨에서 16%이고 다른 속성은 20%다.
 
 [^1]: [Game8, 전체 보스 목록(영어)](https://game8.co/games/Neverness-to-Everness/archives/594529)
 [^2]: [GameWith, 주간 초기화 콘텐츠(영어)](https://gamewith.net/nte/74415)
@@ -93,7 +93,7 @@ sources:
 | 모픽스 | 초록 벽 언덕 | [착한 강아지 도장](/ko/systems/progression/) | [아카네 린](/ko/characters/akane-rin/), [우미츠키](/ko/characters/aurelia/), [백장](/ko/characters/baicang/), [치즈](/ko/characters/chiz/), [에드가](/ko/characters/edgar/), [이능력자·제로](/ko/characters/zero/), [하토르](/ko/characters/hathor/), [일로이](/ko/characters/iroi/), [민트](/ko/characters/mint/), [나나리](/ko/characters/nanally/), [사키리](/ko/characters/sakiri/) |
 | 멈추지 않는 아라크네 | 탈린 거리 | [휘날리는 드레스 자락](/ko/systems/progression/) | [아들러](/ko/characters/adler/), [다포딜](/ko/characters/daffodill/), [파디아](/ko/characters/fadia/), [하니엘](/ko/characters/haniel/), [호토리](/ko/characters/hotori/), [구원](/ko/characters/jiuyuan/), [라크리모사](/ko/characters/lacrimosa/), [링코](/ko/characters/linko/), [신쿠](/ko/characters/shinku/), [스키아](/ko/characters/skia/) |
 | 수금원 | 흰꼬리 산악 도로 | [기억의 영속성](/ko/systems/progression/) | [레이븐](/ko/characters/blackbird/), [카오스](/ko/characters/chaos/), [잔홍](/ko/characters/zankou/) |
-| 우아한 부패자, 둥지 어미 | — | [속 빈 꽃씨](/ko/systems/progression/) | [엘림](/ko/characters/elyms/), Exe |
+| 우아한 부패자, 둥지 어미 | — | [속 빈 꽃씨](/ko/systems/progression/) | [엘림](/ko/characters/elyms/), [Exe](/ko/characters/exe/) |
 
 다음 아이템은 어떤 캐릭터의 돌파나 스킬 강화에도 쓰이지 않는다: 착한 강아지의 솜털, 단델리온 통행증, 존귀한 크라운, 명망의 지팡이.
 

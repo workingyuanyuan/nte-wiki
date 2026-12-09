@@ -157,7 +157,7 @@ Swift Travel, also written Swift Cab, is taxi work: accept a passenger order in 
 
 ## City Delivery
 
-City Delivery carries cargo to an address within a time limit. The Fons paid rise and fall with the cargo's durability and the time left, and claiming them spends 1 City Stamina per 1,000 Fons; each delivery can be taken once a day.[^4] It opens at City Tycoon level 8.[^1] Version 1.3 added orders in the new areas and Auto-Drive. The Old Mailbox, an anomaly furniture piece, adds a special delivery: see [Properties](/systems/properties/).
+City Delivery carries cargo to an address within a time limit. The Fons paid rise and fall with the cargo's durability and the time left, and claiming them spends 1 City Stamina per 1,000 Fons; each delivery can be taken once a day.[^4] It opens at City Tycoon level 8.[^1] Version 1.3 added orders in the new areas and Auto-Drive. The Old Mailbox, a piece of [anomaly furniture](/systems/properties/), adds a special delivery.
 
 ## Pink Paws Heist
 
@@ -179,7 +179,7 @@ Tetrominoes is a falling-block game on a cabinet in the Arcade, solo against the
 
 ## Owner's Selection and The Cafe by Origen
 
-The Cafe by Origen is the player's own cafe. Its menu sells dishes made from ingredients bought in the city: see [Food](/items/food/).
+The Cafe by Origen is the player's own cafe. Its menu sells dishes made from [ingredients](/items/food/) bought in the city.
 
 | Topic | Detail |
 | --- | --- |
@@ -236,12 +236,6 @@ Pukaland is a theme park, open since Version 1.4. Its attractions pay Puka Stars
 | --- | --- |
 | Flora Maze | A timed hedge maze with one open exit out of four. Entry costs 500 Fons, 50 with the Gold Pass; Lollipop Goggles show the way, and heart playing cards are hidden inside. The score decides the Puka Stars[^12] |
 | Spooky Cookies | A haunted house played with a flashlight; it holds the anomaly commission "No Rest for the Cookies", added on 2026-10-21. Seals open with the house's own items, and The Count waits at the end[^13] |
-
-## Other activities
-
-- Fishing and the Bagel app: [Sea Angler and Bagel](/systems/sea-angler-bagel/)
-- Cars, karts and their mod parts: [Vehicles](/systems/vehicles/)
-- Homes and anomaly furniture: [Properties](/systems/properties/)
 
 [^1]: [GameWith, All Hethereau Hobbies List (read 2026-12-09)](https://gamewith.net/nte/74146)
 [^2]: [GameWith, Racing guide (read 2026-12-09)](https://gamewith.net/nte/74117)

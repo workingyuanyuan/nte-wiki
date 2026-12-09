@@ -142,10 +142,6 @@ The Platform Seals are cleared and the Otherworld Resonance and every stop's ene
 
 In the Gauntlet of Valor, Normal has 99 floors, with a mini-boss every fifth floor and a boss every tenth; Infinite opens after floor 99 and counts waves. Every tenth floor pays Warren Gold Coins and equipment once.[^6]
 
-## Weekly bosses
-
-The weekly Anomaly Pilgrimage bosses and the world bosses: [Bosses](/systems/bosses/).
-
 ## High-Risk Commissions
 
 High-Risk Commissions are harder versions of some open-world and weekly bosses.[^7] They are taken from the Anomaly Commissions on the map and pit high-level enemies against a strict time limit.[^8] Version 1.1 added the High-Risk Commission "Mist Pursuit".

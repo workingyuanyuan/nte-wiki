@@ -55,7 +55,7 @@ sources:
 | 首领 | 地点 | 弱点 | 材料 | 角色 |
 | --- | --- | --- | --- | --- |
 | [黑之书](/zh-cn/anomalies/black-tome/) | 海特洛市 | 暗 | [妄想彼端的一页](/zh-cn/systems/progression/) | [伊洛伊](/zh-cn/characters/iroi/)、[薄荷](/zh-cn/characters/mint/)、[娜娜莉](/zh-cn/characters/nanally/) |
-| 塞润尼缇 | 海特洛市 | 咒 | [倾诉花种](/zh-cn/systems/progression/) | Exe、[浔](/zh-cn/characters/hotori/)、[安魂曲](/zh-cn/characters/lacrimosa/)、[翳](/zh-cn/characters/skia/) |
+| 塞润尼缇 | 海特洛市 | 咒 | [倾诉花种](/zh-cn/systems/progression/) | [Exe](/zh-cn/characters/exe/)、[浔](/zh-cn/characters/hotori/)、[安魂曲](/zh-cn/characters/lacrimosa/)、[翳](/zh-cn/characters/skia/) |
 | [音霸魔王](/zh-cn/anomalies/beat-king/) | 海特洛市 | 魂 | [水月色拨片](/zh-cn/systems/progression/) | [阿德勒](/zh-cn/characters/adler/)、[法帝娅](/zh-cn/characters/fadia/)、[灵可](/zh-cn/characters/linko/) |
 | [海囚](/zh-cn/anomalies/sea-prisoner/) | 鹦鹉螺隧道 | 灵 | [海之泪](/zh-cn/systems/progression/) | [卡厄斯](/zh-cn/characters/chaos/)、[小吱](/zh-cn/characters/chiz/)、[曳尔沐](/zh-cn/characters/elyms/)、[九原](/zh-cn/characters/jiuyuan/) |
 | 斑蝶 | 海特洛市 | 灵 | [斑斓的票根](/zh-cn/systems/progression/) | [黑羽](/zh-cn/characters/blackbird/)、[埃德嘉](/zh-cn/characters/edgar/)、[哈索尔](/zh-cn/characters/hathor/) |
@@ -67,7 +67,7 @@ sources:
 - 领取异象追猎或异象巡礼一次的奖励需消耗 60 点本性像素。
 - 异象追猎的首领位于开放世界，被击败后过一段时间会再出现。[^1]
 - 异象巡礼的奖励每周只能领取有限次数。GameWith 记载每周三次，并于周一服务器时间 5:00 每周重置；[^2]Game8 记载每周一次，于周一 4:00 重置。[^1]
-- 每个异象追猎首领有一个弱点属性，对该属性的抗性低于其他属性：最高等级时为 16%，其他属性为 20%。倾陷值的说明见[战斗数值](/zh-cn/systems/combat/)。
+- 每个异象追猎首领有一个弱点属性，对该属性的抗性低于其他属性：最高等级时为 16%，其他属性为 20%。
 
 [^1]: [Game8 的全首领列表（英文）](https://game8.co/games/Neverness-to-Everness/archives/594529)
 [^2]: [GameWith 的每周重置内容（英文）](https://gamewith.net/nte/74415)
@@ -93,7 +93,7 @@ sources:
 | 墨菲克斯 | 绿墙坡 | [好狗狗印章](/zh-cn/systems/progression/) | [明音凛](/zh-cn/characters/akane-rin/)、[海月](/zh-cn/characters/aurelia/)、[白藏](/zh-cn/characters/baicang/)、[小吱](/zh-cn/characters/chiz/)、[埃德嘉](/zh-cn/characters/edgar/)、[异能者·零](/zh-cn/characters/zero/)、[哈索尔](/zh-cn/characters/hathor/)、[伊洛伊](/zh-cn/characters/iroi/)、[薄荷](/zh-cn/characters/mint/)、[娜娜莉](/zh-cn/characters/nanally/)、[早雾](/zh-cn/characters/sakiri/) |
 | 永不谢幕的阿拉克涅 | 塔林大道 | [名为炫耀的裙袂](/zh-cn/systems/progression/) | [阿德勒](/zh-cn/characters/adler/)、[达芙蒂尔](/zh-cn/characters/daffodill/)、[法帝娅](/zh-cn/characters/fadia/)、[哈尼娅](/zh-cn/characters/haniel/)、[浔](/zh-cn/characters/hotori/)、[九原](/zh-cn/characters/jiuyuan/)、[安魂曲](/zh-cn/characters/lacrimosa/)、[灵可](/zh-cn/characters/linko/)、[真红](/zh-cn/characters/shinku/)、[翳](/zh-cn/characters/skia/) |
 | 讨债人 | 白尾树盘山公路 | [记忆的永恒](/zh-cn/systems/progression/) | [黑羽](/zh-cn/characters/blackbird/)、[卡厄斯](/zh-cn/characters/chaos/)、[残虹](/zh-cn/characters/zankou/) |
-| 贵腐巢母 | — | [空心花籽](/zh-cn/systems/progression/) | [曳尔沐](/zh-cn/characters/elyms/)、Exe |
+| 贵腐巢母 | — | [空心花籽](/zh-cn/systems/progression/) | [曳尔沐](/zh-cn/characters/elyms/)、[Exe](/zh-cn/characters/exe/) |
 
 没有角色在突破或技能升级时使用好狗狗的毛茸茸、蒲公英的通行证、名为尊贵的冠冕或名为显赫的权杖。
 

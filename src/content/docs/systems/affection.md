@@ -62,9 +62,9 @@ sources:
 
 ## Raising Affection
 
-- Gifts raise Affection; [Gifts](/items/gifts/) lists them with the characters who prefer them. GameWith gives a limit of 10 gifts a day in all and 3 per character; Icy Veins gives 10 gifts per character a day.
+- [Gifts](/items/gifts/) raise Affection. GameWith gives a limit of 10 gifts a day in all and 3 per character; Icy Veins gives 10 gifts per character a day.
 - [Esper Zero](/characters/zero/)'s Life Skill "Five-Star Paragon" raises the Affection gained from gifts by 5% while the character's Bond Level is at or below a threshold: 4 at skill level 1, then 5, 6, 7 and 8 at levels 2 to 5.
-- City Hangouts give Affection without spending Fons, one per character a day.[^1] Only some characters have them; for each of these, the stage items below name the stage that unlocks City Hangouts or a special City Hangout.
+- City Hangouts give Affection without spending Fons, one per character a day.[^1]
 - Encounters, short conversation events with a character in the city, give Affection, claimed from the Bond menu.
 - The ten levels take 56,100 Affection in all. Bond Level 10 raises one stat of the character: ATK, CRIT Rate, DEF or HP, depending on the character.[^1]
 
@@ -86,7 +86,7 @@ sources:
 | [Daffodill](/characters/daffodill/) | Unlocks Daffodill's passenger seat feature. Used to invite Daffodill to compete in Little Sparrow. |
 | [Edgar](/characters/edgar/) | Unlocks Edgar's passenger seat feature. Used to invite Edgar to compete in Little Sparrow. |
 | [Elyms](/characters/elyms/) | Unlocks Elyms's passenger seat feature. Used to invite Elyms to compete in Little Sparrow. |
-| Exe | Unlocks Exe's passenger seat feature. Used to invite Exe to compete in Little Sparrow. |
+| [Exe](/characters/exe/) | Unlocks Exe's passenger seat feature. Used to invite Exe to compete in Little Sparrow. |
 | [Fadia](/characters/fadia/) | Unlocks Fadia's passenger seat feature. Used to invite Fadia to compete in Little Sparrow. |
 | [Haniel](/characters/haniel/) | Unlocks Haniel's passenger seat feature. Used to invite Haniel to compete in Little Sparrow. |
 | [Hathor](/characters/hathor/) | Unlocks Hathor's passenger seat feature. Used to invite Hathor to compete in Little Sparrow. |
@@ -115,7 +115,7 @@ sources:
 | [Daffodill](/characters/daffodill/) | Unlocks Daffodill's basic interaction actions. Used to invite Daffodill to visit your home. |
 | [Edgar](/characters/edgar/) | Unlocks Edgar's basic interaction actions. Used to invite Edgar to visit your home. |
 | [Elyms](/characters/elyms/) | Unlocks Elyms's basic interaction actions. Used to invite Elyms to visit your home. Unlocks the City Hangouts event. |
-| Exe | Unlocks Exe's basic interaction actions. Used to invite Exe to visit your home. Unlocks the City Hangouts event. |
+| [Exe](/characters/exe/) | Unlocks Exe's basic interaction actions. Used to invite Exe to visit your home. Unlocks the City Hangouts event. |
 | [Fadia](/characters/fadia/) | Unlocks Fadia's basic interaction actions. Used to invite Fadia to visit your home. Unlocks the City Hangouts event. |
 | [Haniel](/characters/haniel/) | Unlocks Haniel's basic interaction actions. Used to invite Haniel to visit your home. |
 | [Hathor](/characters/hathor/) | Unlocks Hathor's basic interaction actions. Used to invite Hathor to visit your home. |
@@ -144,7 +144,7 @@ sources:
 | [Daffodill](/characters/daffodill/) | Unlocks Daffodill's special interaction actions. |
 | [Edgar](/characters/edgar/) | Unlocks Edgar's special interaction actions. |
 | [Elyms](/characters/elyms/) | Unlocks Elyms's special interaction actions. Unlocks the City Hangouts event. |
-| Exe | Unlocks Exe's special interaction actions. Unlocks the City Hangouts event. |
+| [Exe](/characters/exe/) | Unlocks Exe's special interaction actions. Unlocks the City Hangouts event. |
 | [Fadia](/characters/fadia/) | Unlocks Fadia's special interaction actions. Unlocks the City Hangouts event. |
 | [Haniel](/characters/haniel/) | Unlocks Haniel's special interaction actions. |
 | [Hathor](/characters/hathor/) | Unlocks Hathor's special interaction actions. |
@@ -168,7 +168,7 @@ sources:
 | [Blackbird](/characters/blackbird/) | Unlocks Blackbird's special City Hangouts event. |
 | [Chaos](/characters/chaos/) | Unlocks Chaos's special City Hangouts event. |
 | [Elyms](/characters/elyms/) | Unlocks Elyms's special City Hangouts event. |
-| Exe | Unlocks Exe's special City Hangouts event. |
+| [Exe](/characters/exe/) | Unlocks Exe's special City Hangouts event. |
 | [Hotori](/characters/hotori/) | Unlocks Hotori's special City Hangouts event. |
 | [Iroi](/characters/iroi/) | Unlocks Iroi's special City Hangouts event. |
 | [Lacrimosa](/characters/lacrimosa/) | Unlocks Lacrimosa's special City Hangouts event. |

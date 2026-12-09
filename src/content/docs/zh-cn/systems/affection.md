@@ -62,9 +62,9 @@ sources:
 
 ## 提升好感度
 
-- 送礼会提升好感度；[礼物](/zh-cn/items/gifts/)列出各件礼物与偏好它的角色。GameWith 记载每日共可送 10 次、每名角色 3 次；Icy Veins 则记载每名角色每日 10 件。
+- 送[礼物](/zh-cn/items/gifts/)会提升好感度。GameWith 记载每日共可送 10 次、每名角色 3 次；Icy Veins 则记载每名角色每日 10 件。
 - [异能者·零](/zh-cn/characters/zero/)的都市特技「五星好人」在角色羁遇等级不超过门槛时，使送礼获得的好感度提高 5%：都市特技 1 级时门槛为 4，2 至 5 级依序为 5、6、7、8。
-- 都市偕游不需花费方斯即可获得好感度，每名角色每日一次。[^1]只有部分角色有都市偕游；这些角色的都市偕游或特殊都市偕游由哪个阶段解锁，写在下方的阶段道具中。
+- 都市偕游不需花费方斯即可获得好感度，每名角色每日一次。[^1]
 - 在城市中与角色触发的简短对话事件也会给予好感度，可在羁遇菜单领取。
 - 十个等级合计需要 56,100 好感度。羁遇等级 10 会提升角色的一项属性：依角色不同为攻击力、暴击率、防御力或生命值。[^1]
 
@@ -86,7 +86,7 @@ sources:
 | [达芙蒂尔](/zh-cn/characters/daffodill/) | 解锁达芙蒂尔副驾驶乘坐功能。可以邀请达芙蒂尔来「小小麻雀」同台竞技。 |
 | [埃德嘉](/zh-cn/characters/edgar/) | 解锁埃德嘉副驾驶乘坐功能。可以邀请埃德嘉来「小小麻雀」同台竞技。 |
 | [曳尔沐](/zh-cn/characters/elyms/) | 解锁曳尔沐副驾驶乘坐功能。可以邀请曳尔沐来「小小麻雀」同台竞技。 |
-| Exe | 解锁Exe副驾驶乘坐功能。可以邀请Exe来「小小麻雀」同台竞技。 |
+| [Exe](/zh-cn/characters/exe/) | 解锁Exe副驾驶乘坐功能。可以邀请Exe来「小小麻雀」同台竞技。 |
 | [法帝娅](/zh-cn/characters/fadia/) | 解锁法帝娅副驾驶乘坐功能。可以邀请法帝娅来「小小麻雀」同台竞技。 |
 | [哈尼娅](/zh-cn/characters/haniel/) | 解锁哈尼娅副驾驶乘坐功能。可以邀请哈尼娅来「小小麻雀」同台竞技。 |
 | [哈索尔](/zh-cn/characters/hathor/) | 解锁哈索尔副驾驶乘坐功能。可以邀请哈索尔来「小小麻雀」同台竞技。 |
@@ -115,7 +115,7 @@ sources:
 | [达芙蒂尔](/zh-cn/characters/daffodill/) | 解锁达芙蒂尔基础交互动作，可邀请达芙蒂尔来家做客。 |
 | [埃德嘉](/zh-cn/characters/edgar/) | 解锁埃德嘉基础交互动作，可邀请埃德嘉来家做客。 |
 | [曳尔沐](/zh-cn/characters/elyms/) | 解锁曳尔沐基础交互动作，可邀请曳尔沐来家做客。解锁都市偕游事件。 |
-| Exe | 解锁Exe基础交互动作，可邀请Exe来家做客。解锁都市偕游事件。 |
+| [Exe](/zh-cn/characters/exe/) | 解锁Exe基础交互动作，可邀请Exe来家做客。解锁都市偕游事件。 |
 | [法帝娅](/zh-cn/characters/fadia/) | 解锁法帝娅基础交互动作，可邀请法帝娅来家做客。解锁都市偕游事件。 |
 | [哈尼娅](/zh-cn/characters/haniel/) | 解锁哈尼娅基础交互动作，可邀请哈尼娅来家做客。 |
 | [哈索尔](/zh-cn/characters/hathor/) | 解锁哈索尔基础交互动作，可邀请哈索尔来家做客。 |
@@ -144,7 +144,7 @@ sources:
 | [达芙蒂尔](/zh-cn/characters/daffodill/) | 解锁达芙蒂尔特殊交互动作。 |
 | [埃德嘉](/zh-cn/characters/edgar/) | 解锁埃德嘉特殊交互动作。 |
 | [曳尔沐](/zh-cn/characters/elyms/) | 解锁曳尔沐特殊交互动作。解锁都市偕游事件。 |
-| Exe | 解锁Exe特殊交互动作。解锁都市偕游事件。 |
+| [Exe](/zh-cn/characters/exe/) | 解锁Exe特殊交互动作。解锁都市偕游事件。 |
 | [法帝娅](/zh-cn/characters/fadia/) | 解锁法帝娅特殊交互动作。解锁都市偕游事件。 |
 | [哈尼娅](/zh-cn/characters/haniel/) | 解锁哈尼娅特殊交互动作。 |
 | [哈索尔](/zh-cn/characters/hathor/) | 解锁哈索尔特殊交互动作。 |
@@ -168,7 +168,7 @@ sources:
 | [黑羽](/zh-cn/characters/blackbird/) | 解锁黑羽特殊都市偕游事件。 |
 | [卡厄斯](/zh-cn/characters/chaos/) | 解锁卡厄斯特殊都市偕游事件。 |
 | [曳尔沐](/zh-cn/characters/elyms/) | 解锁曳尔沐特殊都市偕游事件。 |
-| Exe | 解锁Exe特殊都市偕游事件。 |
+| [Exe](/zh-cn/characters/exe/) | 解锁Exe特殊都市偕游事件。 |
 | [浔](/zh-cn/characters/hotori/) | 解锁浔特殊都市偕游事件。 |
 | [伊洛伊](/zh-cn/characters/iroi/) | 解锁伊洛伊特殊都市偕游事件。 |
 | [安魂曲](/zh-cn/characters/lacrimosa/) | 解锁安魂曲特殊都市偕游事件。 |
