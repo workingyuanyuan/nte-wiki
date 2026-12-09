@@ -27,7 +27,7 @@ root = sys.argv[1] if len(sys.argv) > 1 else 'src/content/docs'
 # brings in a new Taiwan term or a name that the two services write differently.
 VOC = [
     # Names that differ between the Taiwan and the Simplified Chinese notices
-    ('掏方斯記', '淘方斯记'), ('末班公車之夜', '末班公交车之夜'), ('神秘鈕扣', '神秘纽扣'),
+    ('掏方斯記', '淘方斯记'), ('末班公車之夜', '末班公交车之夜'), ('神秘鈕扣', '神秘纽扣'), ('鈕扣商店', '纽扣商店'),
     ('不曾想像的未來', '不曾想象的未来'), ('電子螢幕', '电子屏幕'),
     ('惡夢週目', '噩梦周目'),
     ('線上對戰', '在线对战'), ('「螢幕之外」', '「荧幕之外」'),
