@@ -85,6 +85,8 @@ export default {
 		}
 		if (bare === 'systems/arcs/') return found(path, named(json('records/arcs.json').arcs, lang));
 		if (bare === 'systems/progression/') return found(path, named(json('records/items.json').items, lang));
+		if (bare === 'systems/endgame/' && existsSync(new URL('../records/endgame.json', import.meta.url)))
+			return found(path, Object.values(json('records/endgame.json').items).flatMap((o) => [o[key(lang)].name, o[key(lang)].use, o[key(lang)].text]));
 		return [];
 	},
 };
