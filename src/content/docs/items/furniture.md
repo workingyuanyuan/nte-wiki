@@ -1,6 +1,6 @@
 ---
 title: Furniture
-description: 334 pieces of furniture and home decor in NTE.
+description: 340 pieces of furniture and home decor in NTE.
 aliases:
   - 家具
   - 가구
@@ -75,6 +75,8 @@ sources:
 
 | Furniture | Source | Description |
 | --- | --- | --- |
+| Dark Mirror Bar Counter | DeLuxur Decor - Miguel District | Decor that brings happiness. A modern minimalist black bar counter with a mirror-smooth surface that effectively enhances the overall texture of your space. |
+| Telescope Bartop | DeLuxur Decor - Illusion Town | Furniture that boosts your mood. This countertop has a smooth, glossy texture with a refined finish that matches any bar stool—perfect for a modern space. |
 | Obsidian Table | DeLuxur Decor - Illusion Town | A table that meets various needs. The unique cone-shaped design combined with a marble top is suitable for small spaces. |
 | White Cone | DeLuxur Decor - Miguel District | A table that meets various needs. The cone-shaped base and round marble tabletop are simple yet exquisite, suitable for modern homes. |
 | Striped Coffee Table | DeLuxur Decor - Miguel District | A table that meets various needs. The radial monochrome pattern on the round tabletop is as eye-catching as starlight. Paired with a metal frame, it serves as a symbol of trendiness. |
@@ -84,7 +86,6 @@ sources:
 | Pure White Square Table | DeLuxur Decor - Miguel District | A table that meets various needs. The double-layer square design features a stacked, modern white appearance that is both simple and distinguished, making it suitable for various styles of indoor spaces. |
 | Wooden Storage Table | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The combination of practical drawers and exquisite wood materials enables it to function as both storage and decoration. |
 | Wooden Desk | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The smooth wood grain tabletop, combined with slender drawers, makes it both tasteful and practical. |
-| Wooden Cabinet | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The design is simple and practical, providing an ingenious solution to storage problems. |
 | White Stone Coffee Table - Square | DeLuxur Decor - New Herland District | Furniture with a marble texture. This minimalist square white coffee table adds a refined touch and complements diverse spaces. |
 | White Stone Coffee Table - Rectangular | DeLuxur Decor - New Herland District | Furniture with a marble texture. This minimalist rectangular white coffee table adds a refined touch and complements diverse spaces. |
 | Floating Oval Long Table | DeLuxur Decor - New Herland District | A table that can meet various needs. This oval double-layer floating table has a unique design that greatly enhances any home. |
@@ -107,10 +108,6 @@ sources:
 
 | Furniture | Source | Description |
 | --- | --- | --- |
-| Wooden Bench | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The simple and practical wooden bench is suitable for use as bar stools in a home. |
-| Wooden Long Bench | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The striped design is both aesthetically pleasing and practical, adding rustic charm. |
-| Wooden Shelf - Triple | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The simple three-tier design, featuring delicate natural textures, combines practicality with aesthetics, significantly enhancing both storage and decoration. |
-| Wooden Shelf - Double | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The simple two-tier design allows it to function as both a storage rack and a decorative shelf for the home. |
 | Display Cabinet - Black | DSD POP - Bridge Crossings | Practical storage furniture. The black frame and light wood shelves create a contrasting design, offering a neat and simple modern display space for items. |
 | Display Cabinet - White | DSD POP - Illusion Town, DSD POP - New Herland District | Practical storage furniture. The pure white design provides a neat and simple modern display space for items. |
 | Ingenious Bookshelf | DeLuxur Decor - Illusion Town | Furniture that boosts your mood. A refreshing design perfect for organizing and storing books. Practical and stylish, it's the ideal choice for decorating your home. |
@@ -120,18 +117,19 @@ sources:
 | White Stone Cabinet | DeLuxur Decor - Miguel District | Furniture with marble texture. A long, low-profile storage cabinet with substantial capacity, perfect for displaying decor items and storing miscellaneous objects. |
 | Natural Wood Bookshelf | DeLuxur Decor - Illusion Town | Furniture crafted from solid wood, preserving the unique grain patterns of natual wood. A multi-tier natural wood bookshelf with a sturdy structure that can accommodate hundreds of books. |
 | Natural Wood Bookcase | DeLuxur Decor - Illusion Town | Furniture crafted from solid wood, preserving the unique grain patterns of natual wood. Designed with adjustable shelving, it can store books while also displaying decor items. |
-| Dark Mirror Bar Counter | DeLuxur Decor - Miguel District | Decor that brings happiness. A modern minimalist black bar counter with a mirror-smooth surface that effectively enhances the overall texture of your space. |
 | Two-Tier Chest | DeLuxur Decor - Miguel District | Furniture that boosts your mood. A two-tier chest of drawers that provides large-capacity storage space, compatible with various furniture series as a home accent piece. |
 | Multi-Function Cabinet | DeLuxur Decor - Miguel District | Furniture that boosts your mood. A storage cabinet with clothing racks, both convenient and practical for meeting various daily living needs. |
 | Wooden Nightstand | DeLuxur Decor - Miguel District | Furniture that boosts your mood. A nightstand with a natural wooden surface. Its height matches the average bed, making it the model bedside table. |
 | Oak Cabinet | DeLuxur Decor - Miguel District | A piece of furniture made from oak. A storage cabinet with a generous capacity, perfect for displaying decor and storing everyday odds and ends. |
-| Telescope Bartop | DeLuxur Decor - Illusion Town | Furniture that boosts your mood. This countertop has a smooth, glossy texture with a refined finish that matches any bar stool—perfect for a modern space. |
 | Natural Wood Sideboard | DeLuxur Decor - New Herland District | Furniture crafted from solid wood, preserving the unique patterns of the natural wood itself. This piece is versatile enough to serve as a bookcase, sideboard, or display shelf. It can easily adapt to any layout or style. |
 | Natural Wood Base Cabinet | DeLuxur Decor - New Herland District | Furniture crafted from solid wood, preserving the unique patterns of the natural wood itself. Excellent artistry went into perfecting this cabinet for all your organizational needs. |
 | Natural Wood Wall Cabinet | DeLuxur Decor - New Herland District | Furniture crafted from solid wood, preserving the unique patterns of the natural wood itself. With such sturdy shelves, this cabinet is able to hold plenty of knick-knacks. |
 | Natural Wood Tall Cabinet | DeLuxur Decor - New Herland District | Furniture crafted from solid wood, preserving the unique patterns of the natural wood itself. The emphasis on this piece is on its immaculate use of vertical space, providing you with a great source of storage. |
 | Natural Wood Storage Cabinet | DeLuxur Decor - New Herland District | Furniture crafted from solid wood, preserving the unique patterns of the natural wood itself. This cabinet keeps small items sorted and easy to reach. For such a compact piece of furniture, it can greatly improve the storage efficiency of your home! |
 | Natural Wood Wardrobe | DeLuxur Decor - New Herland District | Furniture crafted from solid wood, preserving the unique patterns of the natural wood itself. Due to its hinged door style, it won't take up too much space while still providing plenty of practical function. |
+| Wooden Cabinet | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The design is simple and practical, providing an ingenious solution to storage problems. |
+| Woven Storage Box - Brown | Oops! Chest Gift Shop - Illusion Town | A practical storage solution. A brown large-capacity storage box that's sturdy and durable, perfect for storing various miscellaneous items and reclaiming space. |
+| Woven Storage Box - White | Oops! Chest Gift Shop - Illusion Town | A practical storage solution. A white large-capacity storage box that's sturdy and durable, perfect for storing various miscellaneous items and reclaiming space. |
 
 ## Beds
 
@@ -295,6 +293,11 @@ sources:
 
 | Furniture | Source | Description |
 | --- | --- | --- |
+| Yellow Glaze Vase | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. Featuring golden glazing and a unique geometric shape, it's both high-class and fashionable, making it an ideal choice for embellishing your space. |
+| Moon Vase | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. The plain moon white resembles the soft light of dawn, warm and delicate. |
+| Sky Vase | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. The sky blue glazing is as clear as the starry night, perfectly blending tranquility and refinement. |
+| Golden Dawn | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. Featuring a splash of eye-catching gold in the lustruous white, it's like the golden light breaking through the air at dawn, dazzling and brilliant. |
+| Glimmering Ice | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. It's shaped as smoothly as water, while the ice blue glass refracts glimmers of light. |
 | Snow Belly Vase | Oops! Chest Gift Shop - Miguel District | An essential furniture ornament. A pure white bulbous vase that works with various flower arrangements and can enhance your home's atmosphere. |
 | Ouroboros Vase - White | Oops! Chest Gift Shop - Bridge Crossings | An essential furniture ornament. A ring-shaped white ceramic vase, cool to the touch and possessing a harmonious, well-rounded beauty. |
 | Ouroboros Vase - Blue | Oops! Chest Gift Shop - Bridge Crossings | An essential furniture ornament. A ring-shaped blue ceramic vase, cool to the touch and possessing a harmonious, well-rounded beauty. |
@@ -338,8 +341,6 @@ sources:
 | Cruise Skates | Oops! Chest Gift Shop - Bridge Crossings | A common household fitness item. Roller skates with a fresh and fashionable color scheme. Both lightweight and fast, just remember to wear your helmet while using them. |
 | Commuter Briefcase | Oops! Chest Gift Shop - Bridge Crossings | A lightweight and durable briefcase. Features a dual buckle design with excellent security and a generous capacity, making it an indispensable work companion for office workers. |
 | Camera | Brown Electronics Store - New Herland District | A practical everyday item. A powerful camera that's compact and portable, perfect for capturing every frame of life worth remembering. |
-| Woven Storage Box - Brown | Oops! Chest Gift Shop - Illusion Town | A practical storage solution. A brown large-capacity storage box that's sturdy and durable, perfect for storing various miscellaneous items and reclaiming space. |
-| Woven Storage Box - White | Oops! Chest Gift Shop - Illusion Town | A practical storage solution. A white large-capacity storage box that's sturdy and durable, perfect for storing various miscellaneous items and reclaiming space. |
 | Home Target | DeLuxur Decor - Illusion Town | A household archery target designed for beginners. Its thick composite material makes it highly durable. |
 | Ares Treadmill | DeLuxur Decor - Miguel District | A professional treadmill with 15 incline settings. Just 10 minutes a day is enough to feel the joy of exercise. |
 | Ares Exercise Bike | DeLuxur Decor - Illusion Town | A home exercise bike with excellent shock absorption, smart resistance control, and a new self-generating power system. Start pedaling and enjoy a moment of healthy movement. |
@@ -354,11 +355,12 @@ sources:
 | Furniture | Source | Description |
 | --- | --- | --- |
 | Rosen Intent | Hillside Blooms Florist - Illusion Town | Love is the paradoxical unity of beauty and fragility, the entanglement of the fleeting and the eternal. It is like a rose blooming in a garden, nurtured with care, reflecting those rich and passionate moments in life. My floral language speaks of intense love. |
-| Yellow Glaze Vase | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. Featuring golden glazing and a unique geometric shape, it's both high-class and fashionable, making it an ideal choice for embellishing your space. |
-| Moon Vase | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. The plain moon white resembles the soft light of dawn, warm and delicate. |
-| Sky Vase | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. The sky blue glazing is as clear as the starry night, perfectly blending tranquility and refinement. |
-| Golden Dawn | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. Featuring a splash of eye-catching gold in the lustruous white, it's like the golden light breaking through the air at dawn, dazzling and brilliant. |
-| Glimmering Ice | Hillside Blooms Florist - Bridge Crossings, Hillside Blooms Florist - Miguel District | A well-designed decorative piece. It's shaped as smoothly as water, while the ice blue glass refracts glimmers of light. |
+| Speckled Undergrowth | Lively Greens Plant Shop - Illusion Town | An eye-catching plant arrangement with turtle-shaped leaves that are bold and vibrant, making it a perfect choice for creating an open atmosphere. |
+| Viridian Shrubbery | Lively Greens Plant Shop - Illusion Town | An eye-catching plant arrangement with interlaced leaves, adding a touch of vitality to the home with its layered greenery. |
+| Swaying Branches | Lively Greens Plant Shop - Illusion Town | An eye-catching plant arrangement with slender leaves growing sparsely, simple yet pleasing to the eye. |
+| Dense Green Brush | Lively Greens Plant Shop - Illusion Town | An eye-catching plant arrangement with light and sparse leaves, exuding harmony amidst its natural lushness. |
+| Olive Ferns | Lively Greens Plant Shop - Illusion Town | An eye-catching green plant arrangement with slender leaves layered like feathers, creating a uniquely viridian beauty. |
+| Emerald Thicket | Lively Greens Plant Shop - Illusion Town | An eye-catching plant arrangement with delicate leaves that naturally stretch, presenting a light yet richly layered shape. |
 | Pristine Square Pot | Hillside Blooms Florist - Illusion Town, Hillside Blooms Florist - New Herland District | A household decorative flowerpot, with a modern minimalist design, a versatile choice for worry-warts. |
 | Plain White Round Pot | Hillside Blooms Florist - Illusion Town, Hillside Blooms Florist - New Herland District | A household decorative flowerpot, with a simple and elegant color coupled with smooth shape. Pairs well with green plants for a softer look. |
 | Ceramic Round Pot | Hillside Blooms Florist - Illusion Town, Hillside Blooms Florist - New Herland District | A household decorative flowerpot, with a warm ceramic pot, creating a comfortable atmosphere. |
@@ -376,6 +378,10 @@ sources:
 | Whispers of the Forest | Lively Greens Plant Shop - Illusion Town | An eye-catching green plant arrangement, with it's healthy green leaves perfectly blending in with the pastel white flowerpot, serene yet dynamically natural. |
 | Jade Haven | Lively Greens Plant Shop - Illusion Town | Eye-catching green plant displays with an evergreen foliage that stays vibrant year-round. Their unique shapes often make them the visual centerpiece of any home. |
 | Snowfall | Spinoff Quest: To Us, Back Then | Snow-white petals adorn the branches, while slender stems and an elegant ceramic pot bring a touch of tranquility to your home. |
+| Wooden Bench | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The simple and practical wooden bench is suitable for use as bar stools in a home. |
+| Wooden Long Bench | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The striped design is both aesthetically pleasing and practical, adding rustic charm. |
+| Wooden Shelf - Triple | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The simple three-tier design, featuring delicate natural textures, combines practicality with aesthetics, significantly enhancing both storage and decoration. |
+| Wooden Shelf - Double | DeLuxur Decor - Illusion Town | Furniture made of solid wood, retaining the unique texture of the material. The simple two-tier design allows it to function as both a storage rack and a decorative shelf for the home. |
 
 ## Fish tanks and aquascapes
 

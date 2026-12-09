@@ -11,7 +11,9 @@
 #                             obtained (the sources and the use line, unless it only names the item) and description
 #   - items/furniture.md      furniture in sections read from the item ids: name, source and description
 #   - items/food.md           ingredients (name, where they are bought, description), recipes (name,
-#                             what they unlock) and the items tagged as café decorations (name, use)
+#                             what they unlock) and the décor the café uses (name, use): the items tagged
+#                             for it or whose use line names it. Such furniture also stays on the
+#                             furniture page, in the section of what it is (café seats: Café seating).
 # English, Simplified Chinese, Japanese and Korean are the game's own editions. Traditional Chinese
 # is everness.info's Taiwan text where it has the entry, else the record's conversion of the
 # Simplified text.
