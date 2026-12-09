@@ -12,7 +12,10 @@
 # whose English, Japanese or Korean text is still the Simplified original, and items that come from
 # a time-limited event (Volley Star's "Summer Glow" frame, the Shadow-n-Seek "Gotcha!" frame, the
 # Echo Bookmark scratchers, the Pukaland Travelogue album "Wonderlog") or whose source is unknown
-# (the "Highest Bidder Wins" title, also a 1.2 event reward; the Pukaland title, frame and namecard).
+# (the "Highest Bidder Wins" title, also a 1.2 event reward; the Pukaland title, frame and namecard),
+# and the season rewards: the Going, Going, Gone! season quest and season ranking titles and the
+# Volley Star rank titles (Title_bidking_, Title_VolleyballRank_), which no notice shows as
+# obtainable outside their season.
 
 import json
 import os
@@ -31,8 +34,8 @@ GROUPS = [
     ('heist', ['RobBankLvExp', 'steal_gold']),
     ('sparrow', ['DefaultBack_', 'DefaulTable_', 'DefaultCard_', 'DefaulTips_', 'DefaultEffect_', 'DefaultRiichiStick_', 'DefaultRiichiEffect_']),
     ('cafe', ['Store_dianzan', 'Store_Table']),
-    ('volley', ['Volleyball_', 'MemoryBread', 'Title_VolleyballRank_']),
-    ('auction', ['BidkingCoin_', 'bidding_cabinet_', 'Title_bidking_']),
+    ('volley', ['Volleyball_', 'MemoryBread']),
+    ('auction', ['BidkingCoin_', 'bidding_cabinet_']),
     ('nights', ['Title_FinalTower_']),
     ('pukaland', ['PukalandDiscountCard', 'Pukaland_atmosphere_ticket_', 'Transformer_Pukaland_']),
     ('maze', ['Maze_magiclook', 'PukaPoker']),
