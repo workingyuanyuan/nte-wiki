@@ -5,6 +5,7 @@
 #   records/items.json              the description of each item on the progression page
 #   records/anomalies.json          anomaly commissions, archive files and enemy manual entries (--monsters)
 #   records/lists.json              glider skins, mod parts, figurines, gifts and achievements (--lists)
+#   records/systems.json            Bond, exploration items and bosses (--systems; pipeline/system_pages.py)
 # English, Simplified Chinese, Japanese and Korean come from the nanoka.cc files
 # (pipeline/fetch_nanoka.py); Traditional Chinese from everness.info (pipeline/fetch_everness.mjs).
 # The text is kept as the game writes it; only line endings are normalised. The exceptions:
@@ -536,6 +537,11 @@ if __name__ == '__main__':
         save('records/lists.json', r)
         print('records/lists.json:', ', '.join(f'{len(r[k])} {k}' for k in LISTS), '|', sum(len(c['achievements']) for c in r['achievements']), 'achievements,',
               len(r['everness']), 'items and', len((r['achievements_page'] or {}).get('matched', [])), 'achievements with Traditional Chinese text from everness.info')
+        sys.exit()
+    if sys.argv[1:] == ['--systems']:
+        from system_pages import OUT as SYSTEMS, systems_record
+        save(SYSTEMS, systems_record())
+        print(SYSTEMS, 'written')
         sys.exit()
     if sys.argv[1:] == ['--monsters']:
         r = monsters_record()
