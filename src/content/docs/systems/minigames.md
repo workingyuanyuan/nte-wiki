@@ -9,7 +9,7 @@ aliases:
 appliesTo: Version 1.5, game data 1.5.4
 lastVerified: 2026-12-09
 effectiveDate: 2026-11-09
-caveat: Most Hethereau Hobbies pay Fons only by spending City Stamina, which refills once a week; Pink Paws Heist spends none.
+caveat: Since Version 1.3, Fons from Pink Paws Heist, the Volley Star Weekly Match and the Going, Going, Gone! display cases all come out of one allowance, the Tycoon Incentive Fund.
 sources:
   - title: Maintenance notice of 2026-05-12 (Pink Paws Heist, Owner's Selection)
     url: https://nte.perfectworld.com/en/article/news/gamebroad/20260512/262144.html
@@ -139,17 +139,17 @@ sources:
 
 The city's mini-games sit under Hethereau Hobbies, opened from the menu through City Tycoon. Races, Swift Travel, City Delivery, Pink Paws Heist, Sea Angler, Little Sparrow, Tetrominoes, Owner's Selection, Super Sound and Fight Club are there.[^1] Volley Star, Going, Going, Gone! and Shadow-n-Seek joined them in [Version 1.3](/versions/1-3/), Brick by Brick on 2026-09-09.
 
-Most of them pay Fons by spending City Stamina, which refills in full once a week.[^1] Since Version 1.3, Fons from Pink Paws Heist, the Volley Star "Weekly Match" and the Going, Going, Gone! display cases come out of one allowance, the "Tycoon Incentive Fund". City Stamina beyond the cap goes to the City Stamina Reserve, up to 1,000, since [Version 1.5](/versions/1-5/).
+Most of them pay Fons by spending City Stamina, which refills in full once a week.[^1] City Stamina beyond the cap goes to the City Stamina Reserve, up to 1,000, since [Version 1.5](/versions/1-5/).
 
 ## Races
 
 | Topic | Detail |
 | --- | --- |
 | Unlock | City Tycoon level 2, with a vehicle of your own[^2] |
-| Challenge | Races against NPC racing teams for City Stamina rewards. Each team races only at certain hours[^2] |
+| Challenge | Races against NPC racing teams, spending City Stamina for rewards. Each team races only at certain hours[^2] |
 | Teams | Sunday, Coastal Drift, Full Speed Ahead, Meridian, Tempestas and Uncrowned King; Night Raptor, Chapter Nova, First Sense and Silver Crown since Version 1.3 |
 | Online Battle | Ranked races against other players; reaching tier IV of the Amateur, Pro, Legend and Ace Driver ranks gives a title for 60 days. Player reporting since Version 1.2, more tracks since Version 1.3 |
-| Friends | Races against friends; four more tracks since 2026-09-09 |
+| Friends | Races against friends; four more tracks since 2026-09-09, which a player who already met their clear requirements unlocks by completing them again |
 
 ## Swift Travel
 
@@ -167,7 +167,7 @@ City Delivery carries cargo to an address within a time limit. The Fons paid ris
 | Play | Gather collectibles inside the time limit and leave through a Phone Booth. Six extraction points open at random at the start of each match and stay open |
 | Pay | Fons by the kind and number of collectibles, with no City Stamina spent[^1]; Pink Paws Credit toward reward thresholds |
 | Help | Chiz's Life Skill marks every collectible on the map (Version 1.1); a minimap since Version 1.3 |
-| Maintenance | The entrance closes at 05:30 (UTC+8) on version maintenance days |
+| Maintenance | The entrance closes at 05:30 (UTC+8) on maintenance days and reopens when maintenance ends |
 
 ## Little Sparrow
 
@@ -202,7 +202,7 @@ Super Sound is a rhythm game on the drum set on StarSign's stage, open from 03:0
 | Rewards | 1st to 4th place spend 15, 12, 8 or 6 City Stamina for Fons and Strong Painkillers; with no City Stamina, the Strong Painkillers still come |
 | Scoring | Knockouts and damage dealt weigh more since Version 1.2 |
 
-Fighting is bare-handed, matches last 5 minutes and pay 15,000, 12,000, 8,000 or 6,000 Fons by place; random matchmaking is the only mode.[^10]
+Fighting is bare-handed and matches last 5 minutes, paying 15,000, 12,000, 8,000 or 6,000 Fons by place. Defeating Tornado in the Fight Arena unlocks three PvE challenges.[^10]
 
 ## Volley Star
 
@@ -214,7 +214,7 @@ Going, Going, Gone! is a four-player auction: players judge each lot's worth fro
 
 ## Shadow-n-Seek
 
-Shadow-n-Seek is a multiplayer hide-and-seek between seekers and hiders. First a Version 1.2 event, it became a Hethereau Hobby in Version 1.3, each round spending City Stamina. Since Version 1.5, AI opponents fill a match after a long wait and some objects move each match.
+Shadow-n-Seek is a multiplayer hide-and-seek between seekers and hiders. First a Version 1.2 event, it became a Hethereau Hobby in Version 1.3, each round spending City Stamina. Since Version 1.5, AI opponents fill a match when matchmaking exceeds a certain wait, and the spawn locations of certain objects are randomized each match.
 
 ## Brick by Brick
 
@@ -222,11 +222,11 @@ Brick by Brick joined Hethereau Hobbies on 2026-09-09.
 
 ## 999 Nights
 
-999 Nights is a permanent board-game RPG on Warren Continent, added in Version 1.2: a party of four with [Mint](/characters/mint/), [Iroi](/characters/iroi/) and [Shinku](/characters/shinku/) fights through its areas and collects gear. Mystery Buttons buy outfits and a title at the Button Shop. Version 1.3 added the "Gauntlet of Valor" mode; since 2026-09-09, two more gear sets and two accessories drop at random from the Mysterious Fuzzy Merchant's jars on its floors 71 to 99 and on Nightmare. Clearing on Normal, Hard and Nightmare gives a title each.
+999 Nights is a mini-game set on Warren Continent, added in Version 1.2 with no end date. Version 1.3 added the "Gauntlet of Valor" mode to it.
 
 ## Scratchers
 
-The Midnight Catzebo sells scratchers, since Version 1.2: scratch off the film, and an icon that matches wins the prize shown beneath it. New scratchers came in Version 1.3; Fons won from them no longer count toward Tycoon level or the Pawbes Rich List, and "Beyond the Screen", "Hethereau Daily", "What Do Cats Dream Of?", "The Art of Ramen" and "Beyond the Book" left the shelves.
+The Midnight Catzebo sells scratchers: scratch off the film, and an icon that matches wins the prize shown beneath it. Version 1.2 added a teleport point there. New scratchers came in Version 1.3; Fons won from them no longer count toward Tycoon level or the Pawbes Rich List, and "Beyond the Screen", "Hethereau Daily", "What Do Cats Dream Of?", "The Art of Ramen" and "Beyond the Book" left the shelves.
 
 ## Pukaland
 
@@ -309,11 +309,6 @@ Pukaland is a theme park, open since Version 1.4. Its attractions pay Puka Stars
 
 | Item | Use | Description |
 | --- | --- | --- |
-| Jade Star | Title: Jade Star | What's your wish? Whatever it is, I may or may not be able to make it come true. Sorry! |
-| Jade Gleam | Title: Jade Gleam | Climb a little higher, so that you may soar among the stars. |
-| Rising Tide | Title: Rising Tide | The champion's throne, glimpsed from afar… |
-| Rising Dawn | Title: Rising Dawn | You've still got a long way to go—keep going! |
-| Court Keeper | Title: Court Keeper | Wakey, wakey! You've got a match to win! |
 | Talent Bread | Used to increase the player's talent | A slice of bread packed with… volleyball moves? Eat it to boost your talent. Just… don't eat too much, okay? |
 | Volleyball | Grants Volleyball: Volleyball | A common volleyball. You'll probably replace it before long. |
 | Hethereau Sunrise | Grants Volleyball: Hethereau Sunrise | The sun rises on one Hethereau, and sets on another. |
@@ -330,13 +325,6 @@ Pukaland is a theme park, open since Version 1.4. Its attractions pay Puka Stars
 | Item | Use | Description |
 | --- | --- | --- |
 | Gold Shell ×100,000 | Used in Going, Going, Gone! to obtain Auction Items. | Pearls gleam upon plates of bone, and gold runs bright within the goblets. |
-| Hammer Down | Going, Going, Gone! Season Quest Reward | Is it a seashell or a pearl? You won't know until the gavel falls. |
-| Keen Eye | Going, Going, Gone! Season Quest Reward | Luck and a keen eye, hand in hand. |
-| Treasure Ship Collector | Going, Going, Gone! Season Ranking Reward | Once the gavel falls, the Treasure Ship will be yours to command, Captain. |
-| Pearls to Spare | Going, Going, Gone! Season Ranking Reward | Even pearls are nothing more than foam spilling over an overfilled cup. |
-| Eternal Heart | Going, Going, Gone! Season Ranking Reward | May the brilliance of this moment shine forever. |
-| Deep Pockets | Going, Going, Gone! Season Ranking Reward | If Gold Shell could be exchanged for Fons one-to-one… |
-| Final Knock | Going, Going, Gone! Season Ranking Reward | Going once, going twice… Welcome to the Treasure Ship Auction. |
 | Jade Mist | Changes the look of the auction interface when used. | Moonlight washes the endless sea as mist curls around jade peaks. |
 
 ### 999 Nights
