@@ -10,6 +10,7 @@
 #   - the anomaly list, one page per anomaly file and the enemy manual (records/anomalies.json,
 #     pipeline/anomaly_pages.py)
 #   - the item and achievement lists (records/lists.json, pipeline/list_pages.py)
+#   - the section index pages systems/ and items/ (pipeline/index_pages.py), from the pages' own titles
 #   - the game-data sections of the Bond, exploration and boss pages (records/systems.json,
 #     pipeline/system_pages.py)
 #   - the item text table at the end of the endgame modes page (records/endgame.json,
@@ -516,3 +517,5 @@ if __name__ == '__main__':
     build_endgame()
     from minigame_pages import build_minigames
     build_minigames()
+    from index_pages import build_indexes
+    build_indexes()

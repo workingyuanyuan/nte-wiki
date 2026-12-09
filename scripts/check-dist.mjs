@@ -72,7 +72,7 @@ const firstIn = (dir) => {
 	const inDir = pages.map((p) => p.id).filter((id) => localeOf(id).dir === '' && (id === dir || id.startsWith(`${dir}/`)));
 	return inDir.includes(dir) ? dir : inDir.sort(collator.compare)[0];
 };
-const SECTIONS = [firstIn('versions'), firstIn('characters'), firstIn('anomalies'), 'items/gliders', 'systems/boards', 'community'];
+const SECTIONS = [firstIn('versions'), firstIn('characters'), firstIn('anomalies'), 'items', 'systems', 'community'];
 const ids = new Set(pages.map((p) => p.id));
 /** Each language's llms.txt, by locale. */
 const llmsTxt = new Map(LOCALES.map((l) => [l, read(llmsPath(l).slice(1))]));
@@ -309,7 +309,7 @@ for (const locale of LOCALES) {
 // extractor returns, either itself or through an index page it links there (INDEX_PAGES),
 // whose own first 5,000 characters link the page. An agent on a small fetch budget then
 // reaches any page in at most two fetches from the home page.
-const INDEX_PAGES = ['characters', 'characters/archives', 'characters/voices', 'anomalies', 'community'];
+const INDEX_PAGES = ['characters', 'characters/archives', 'characters/voices', 'anomalies', 'items', 'systems', 'community'];
 for (const home of pages.filter((p) => p.id === 'index' || LOCALES.some((l) => l.dir === p.id))) {
 	const lang = localeOf(home.id);
 	const prefix = home.id === 'index' ? '' : home.id + '/';

@@ -61,18 +61,10 @@ sources:
 | [1.1「夢巡る回廊」](/ja/versions/1-1/) | 2026-06-03 |
 | [1.0](/ja/versions/1-0/) | 2026-04-29 |
 
-## システムと名称
+## システムとアイテム
 
-- [ボードと弧盤研究プロジェクト](/ja/systems/boards/)
-- [異能連環](/ja/systems/esper-cycles/)
-- [戦闘の計算式](/ja/systems/combat/)
-- [弧盤](/ja/systems/arcs/)
-- [ギア](/ja/systems/consoles/)
-- [育成素材](/ja/systems/progression/)
-- [乗り物](/ja/systems/vehicles/)
-- [海釣りとベーグル](/ja/systems/sea-angler-bagel/)
-- [物件](/ja/systems/properties/)
-- [プラットフォームとサーバー](/ja/systems/platforms/)
+- [システム](/ja/systems/)
+- [アイテムと実績](/ja/items/)
 - [5言語の名称対照](/ja/names/)
 
 ## 異象
@@ -80,21 +72,13 @@ sources:
 - [異象一覧](/ja/anomalies/)
 - [敵図鑑](/ja/anomalies/enemies/)
 
-## アイテムと実績
-
-- [グライダースキン](/ja/items/gliders/)
-- [改造パーツ](/ja/items/mod-parts/)
-- [フィギュア](/ja/items/figurines/)
-- [プレゼント](/ja/items/gifts/)
-- [実績](/ja/items/achievements/)
-
 ## キャラクター
 
-バージョン1.5の[プレイアブルキャラ](/ja/characters/)は25名である。
+バージョン1.5の[プレイアブルキャラ](/ja/characters/)は26名である。
 
-[イェルム](/ja/characters/elyms/)、[明音凛](/ja/characters/akane-rin/)、[クロバネ](/ja/characters/blackbird/)、[リンコ](/ja/characters/linko/)、[残虹](/ja/characters/zankou/)、[イロヒ](/ja/characters/iroi/)、[真紅](/ja/characters/shinku/)、[カオス](/ja/characters/chaos/)、[レクイエム](/ja/characters/lacrimosa/)、[潯](/ja/characters/hotori/)、[ナナリ](/ja/characters/nanally/)、[翳](/ja/characters/skia/)、[海月](/ja/characters/aurelia/)、[ハニア](/ja/characters/haniel/)、[アドレー](/ja/characters/adler/)、[エドガー](/ja/characters/edgar/)、[ミント](/ja/characters/mint/)、[九原](/ja/characters/jiuyuan/)、[ダフォディール](/ja/characters/daffodill/)、[ファルディーヤ](/ja/characters/fadia/)、[ハソール](/ja/characters/hathor/)、[白蔵](/ja/characters/baicang/)、[早霧](/ja/characters/sakiri/)、[ちぃちゃん](/ja/characters/chiz/)、[異能者・零](/ja/characters/zero/)。
+[Exe](/ja/characters/exe/)、[イェルム](/ja/characters/elyms/)、[明音凛](/ja/characters/akane-rin/)、[クロバネ](/ja/characters/blackbird/)、[リンコ](/ja/characters/linko/)、[残虹](/ja/characters/zankou/)、[イロヒ](/ja/characters/iroi/)、[真紅](/ja/characters/shinku/)、[カオス](/ja/characters/chaos/)、[レクイエム](/ja/characters/lacrimosa/)、[潯](/ja/characters/hotori/)、[ナナリ](/ja/characters/nanally/)、[翳](/ja/characters/skia/)、[海月](/ja/characters/aurelia/)、[ハニア](/ja/characters/haniel/)、[アドレー](/ja/characters/adler/)、[エドガー](/ja/characters/edgar/)、[ミント](/ja/characters/mint/)、[九原](/ja/characters/jiuyuan/)、[ダフォディール](/ja/characters/daffodill/)、[ファルディーヤ](/ja/characters/fadia/)、[ハソール](/ja/characters/hathor/)、[白蔵](/ja/characters/baicang/)、[早霧](/ja/characters/sakiri/)、[ちぃちゃん](/ja/characters/chiz/)、[異能者・零](/ja/characters/zero/)。
 
-そのうち24名に[アーカイブ](/ja/characters/archives/)があり、25名全員に[ボイス](/ja/characters/voices/)がある。
+そのうち24名に[アーカイブ](/ja/characters/archives/)があり、25名に[ボイス](/ja/characters/voices/)がある。
 
 ## コミュニティ攻略
 
