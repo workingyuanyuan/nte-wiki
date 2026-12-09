@@ -514,3 +514,5 @@ if __name__ == '__main__':
     build_systems()
     from endgame_pages import build_endgame
     build_endgame()
+    from minigame_pages import build_minigames
+    build_minigames()
