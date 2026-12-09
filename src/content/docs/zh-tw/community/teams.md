@@ -43,6 +43,21 @@ sources:
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
 
+## Exe
+
+| [大宅魚兒，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成員 |
+| --- | --- |
+| 隊伍 | [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/)或[靈可](/zh-tw/characters/linko/) + [早霧](/zh-tw/characters/sakiri/) |
+
+| [叫我棉被、零號攻略組，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 成員 | 備註 |
+| --- | --- | --- |
+| 黯星隊 | [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/)或[靈可](/zh-tw/characters/linko/) + [早霧](/zh-tw/characters/sakiri/) | 伊洛伊操作簡單，靈可上限更高（置頂留言） |
+
+| [卡特亞，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 成員 |
+| --- | --- |
+| 隊伍 | [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) + [早霧](/zh-tw/characters/sakiri/) + [伊洛伊](/zh-tw/characters/iroi/) |
+| 隊伍 | [Exe](/zh-tw/characters/exe/) + [明音凜](/zh-tw/characters/akane-rin/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) |
+
 ## 曳爾沐
 
 | [卡特亞，曳爾沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成員 | 備註 |
@@ -133,7 +148,7 @@ sources:
 
 | [卡特亞，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 成員 | 備註 |
 | --- | --- | --- |
-| 隊伍 | [達芙蒂爾](/zh-tw/characters/daffodill/) + [殘虹](/zh-tw/characters/zankou/) + Exe + [黑羽](/zh-tw/characters/blackbird/) | 像之前的黑羽殘虹失諧隊；沒有靈可且 Exe 抽得壯時可以塞進去 |
+| 隊伍 | [達芙蒂爾](/zh-tw/characters/daffodill/) + [殘虹](/zh-tw/characters/zankou/) + [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) | 像之前的黑羽殘虹失諧隊；沒有靈可且 Exe 抽得壯時可以塞進去 |
 
 ## 哈索爾
 
@@ -161,18 +176,3 @@ sources:
 | --- | --- |
 | 盈蓄大招隊 | [異能者·零](/zh-tw/characters/zero/) + [九原](/zh-tw/characters/jiuyuan/) + [哈索爾](/zh-tw/characters/hathor/) + [卡厄斯](/zh-tw/characters/chaos/) |
 | 低配版盈蓄大招隊 | [異能者·零](/zh-tw/characters/zero/) + [薄荷](/zh-tw/characters/mint/) + [翳](/zh-tw/characters/skia/) + [卡厄斯](/zh-tw/characters/chaos/) |
-
-## Exe
-
-| [大宅魚兒，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成員 |
-| --- | --- |
-| 隊伍 | Exe + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/)或[靈可](/zh-tw/characters/linko/) + [早霧](/zh-tw/characters/sakiri/) |
-
-| [叫我棉被、零號攻略組，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 成員 | 備註 |
-| --- | --- | --- |
-| 黯星隊 | Exe + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/)或[靈可](/zh-tw/characters/linko/) + [早霧](/zh-tw/characters/sakiri/) | 伊洛伊操作簡單，靈可上限更高（置頂留言） |
-
-| [卡特亞，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 成員 |
-| --- | --- |
-| 隊伍 | Exe + [黑羽](/zh-tw/characters/blackbird/) + [早霧](/zh-tw/characters/sakiri/) + [伊洛伊](/zh-tw/characters/iroi/) |
-| 隊伍 | Exe + [明音凜](/zh-tw/characters/akane-rin/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) |

@@ -35,6 +35,19 @@ sources:
     url: https://www.bilibili.com/video/BV1ybo8BPEpx/
 ---
 
+## Exe
+
+|  | 叫我棉被, 零号攻略组 ([Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745)) |
+| --- | --- |
+| Team | Nova team |
+| Role | Main DPS |
+| Arcs | Dotted Horizon > Ready-Ready > Fluff of Fortitude > Raging Flames |
+| Cartridge set | Diabolos |
+| Cartridge main stat | CRIT Rate > Chaos DMG > CRIT DMG |
+| Sub-stats | CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus |
+| Passives | Passive 2 (Burst Overclock) > Passive 1 (Extra Score) |
+| Skill levels | Basic Attack > Skill > Ultimate > Support Skill |
+
 ## Elyms
 
 |  | 叫我棉被, 零号攻略组 ([Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153)) | 叫我棉被, 零号攻略组 (Elyms guide) |
@@ -334,16 +347,3 @@ sources:
 | Sub-stats | Cycle Intensity > DMG bonus of any kind > CRIT Rate and CRIT DMG |
 | Passives | Passive 1 (Appraiser) = Passive 2 (Anomaly Perception) |
 | Skill levels | Skill > Ultimate = Support Skill > Basic Attack |
-
-## Exe
-
-|  | 叫我棉被, 零号攻略组 ([Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745)) |
-| --- | --- |
-| Team | Nova team |
-| Role | Main DPS |
-| Arcs | Dotted Horizon > Ready-Ready > Fluff of Fortitude > Raging Flames |
-| Cartridge set | Diabolos |
-| Cartridge main stat | CRIT Rate > Chaos DMG > CRIT DMG |
-| Sub-stats | CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus |
-| Passives | Passive 2 (临时超频) > Passive 1 (额外得分) |
-| Skill levels | Basic Attack > Skill > Ultimate > Support Skill |

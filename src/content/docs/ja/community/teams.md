@@ -43,6 +43,21 @@ sources:
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
 
+## Exe
+
+| [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | メンバー |
+| --- | --- |
+| チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) |
+
+| [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | メンバー | 注記 |
+| --- | --- | --- |
+| 暗星チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) | イロヒは操作が簡単、リンコは上限が高い（固定コメント） |
+
+| [卡特亚，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | メンバー |
+| --- | --- |
+| チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [イロヒ](/ja/characters/iroi/) |
+| チーム | [Exe](/ja/characters/exe/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
+
 ## イェルム
 
 | [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー | 注記 |
@@ -133,7 +148,7 @@ sources:
 
 | [卡特亚，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | メンバー | 注記 |
 | --- | --- | --- |
-| チーム | [ダフォディール](/ja/characters/daffodill/) + [残虹](/ja/characters/zankou/) + Exe + [クロバネ](/ja/characters/blackbird/) | 以前のクロバネ・残虹の失諧編成。リンコがおらず、Exeを厚く引いた場合 |
+| チーム | [ダフォディール](/ja/characters/daffodill/) + [残虹](/ja/characters/zankou/) + [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) | 以前のクロバネ・残虹の失諧編成。リンコがおらず、Exeを厚く引いた場合 |
 
 ## ハソール
 
@@ -161,18 +176,3 @@ sources:
 | --- | --- |
 | 充蓄必殺チーム | [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
 | 充蓄必殺チーム（低コスト版） | [異能者・零](/ja/characters/zero/) + [ミント](/ja/characters/mint/) + [翳](/ja/characters/skia/) + [カオス](/ja/characters/chaos/) |
-
-## Exe
-
-| [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | メンバー |
-| --- | --- |
-| チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) |
-
-| [叫我棉被、零号攻略组，Exe攻略](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | メンバー | 注記 |
-| --- | --- | --- |
-| 暗星チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/) + [早霧](/ja/characters/sakiri/) | イロヒは操作が簡単、リンコは上限が高い（固定コメント） |
-
-| [卡特亚，Exe攻略](https://www.bilibili.com/video/BV1DyyCzTEw9/) | メンバー |
-| --- | --- |
-| チーム | Exe + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [イロヒ](/ja/characters/iroi/) |
-| チーム | Exe + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
