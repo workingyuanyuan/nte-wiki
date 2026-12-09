@@ -10,6 +10,8 @@
 #   - the anomaly list, one page per anomaly file and the enemy manual (records/anomalies.json,
 #     pipeline/anomaly_pages.py)
 #   - the item and achievement lists (records/lists.json, pipeline/list_pages.py)
+#   - the item text table at the end of the endgame modes page (records/endgame.json,
+#     pipeline/endgame_pages.py)
 # Each language gets its own game text (Traditional Chinese from the Taiwan localisation,
 # Simplified Chinese from the Simplified data, never converted). Run it after
 # scripts/to-zh-cn.py, which skips the archive pages and whose Outfits cells this replaces.
@@ -506,3 +508,5 @@ if __name__ == '__main__':
     build_anomalies()
     from list_pages import build_lists
     build_lists()
+    from endgame_pages import build_endgame
+    build_endgame()
