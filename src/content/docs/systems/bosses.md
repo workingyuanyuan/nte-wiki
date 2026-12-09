@@ -7,7 +7,7 @@ aliases:
   - ボス
   - 보스
 appliesTo: Game data 1.5.4
-caveat: Anomaly Pilgrimage rewards are limited each week; guides disagree on the number of claims, three or one.
+caveat: The Anomaly Hunt stats are those of each boss's highest level; the same boss has lower stats at its lower levels.
 lastVerified: 2026-12-09
 sources:
   - title: nanoka.cc game data 1.5.4, monster list
@@ -66,12 +66,15 @@ sources:
 
 - Claiming the rewards of an Anomaly Hunt or Anomaly Pilgrimage run costs 60 Character Pixels.
 - Anomaly Hunt bosses stand in the open world and return a while after they are defeated.[^1]
-- Anomaly Pilgrimage rewards can be claimed a limited number of times a week, and the count starts again each Monday. GameWith gives three claims a week; Game8 gives one.
-- The weakness is the attribute of the boss's Break gauge, which the boss also resists less than the other attributes; [Combat formulas](/systems/combat/) explains Break.
+- Anomaly Pilgrimage rewards can be claimed a limited number of times a week. GameWith gives three claims a week and a weekly reset at 5:00 on Monday, server time;[^2] Game8 gives one claim a week and a reset at 4:00 on Monday.[^1]
+- Each Anomaly Hunt boss is weak to one attribute and resists it less than the others: 16% against 20% at its highest level. [Combat formulas](/systems/combat/) explains the Break gauge.
 
 [^1]: [Game8, list of all bosses](https://game8.co/games/Neverness-to-Everness/archives/594529)
+[^2]: [GameWith, weekly reset content](https://gamewith.net/nte/74415)
 
 ## Anomaly Hunt stats
+
+Each boss has 8 levels, from 25 to 80 (Beat King: 23 to 78); the values are those of the highest level.
 
 | Boss | Level | HP | ATK | DEF | Break gauge | RES |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -92,7 +95,7 @@ sources:
 | Debt Collector | Whitetail Ridge Road | [Eternal Memory](/systems/progression/) | [Blackbird](/characters/blackbird/), [Chaos](/characters/chaos/), [Zankou](/characters/zankou/) |
 | Amber Broodmother | — | [Hollowflower Seeds](/systems/progression/) | [Elyms](/characters/elyms/), Exe |
 
-No character in game data 1.5.4 uses The Good Boy's Fluff, Dandelion's Pass, Crown Called Nobility and Scepter Called Prestige.
+No character uses The Good Boy's Fluff, Dandelion's Pass, Crown Called Nobility or Scepter Called Prestige for ascension or skill upgrades.
 
 ## High-Risk Commissions
 
@@ -116,7 +119,7 @@ No character in game data 1.5.4 uses The Good Boy's Fluff, Dandelion's Pass, Cro
 
 - Each High-Risk Commission has six difficulties and a time limit of 300 seconds. The minimum character level is 40, 50, 60, 70, 80 and 80 for difficulties 1 to 6.
 - A commission opens after the anomaly commission with the same code, or after a quest for Silent Garden and Mist Pursuit, and at the Hunter Level in the table where one is given.
-- Each difficulty gives a reward on its first clear. The first High-Risk Commission completed gives Peril Hunt Medals, exchanged at the Medal Shop.
+- Each difficulty gives a reward on its first clear. Peril Hunt Medals, a reward obtained after completing your first High-Risk Commission, are exchanged for items at the Medal Shop.
 
 ## Difficulty rules
 

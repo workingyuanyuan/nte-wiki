@@ -6,7 +6,7 @@ aliases:
   - 探索アイテム
   - 탐색 아이템
 appliesTo: Game data 1.5.4
-caveat: Each Lost Locker Key opens one locker; a key can instead be handed in at a Security Office for a Goodheart Crispy Mouse Cookie.
+caveat: Each Lost Locker Key opens one locker compartment.
 lastVerified: 2026-12-09
 sources:
   - title: nanoka.cc game data 1.5.4, items in English
@@ -71,17 +71,19 @@ sources:
 
 ## Using the keys
 
-- A key can be handed in at a Security Office instead of opening its locker; it then gives a Goodheart Crispy Mouse Cookie, the currency of the Security Office's exchange.
-- Using a key from the bag marks its locker on the map, one locker at a time.[^1]
+- A key can be handed in at a Security Office instead of opening its locker; it then gives a Goodheart Crispy Mouse Cookie, which buys goods at the Security Office's shop. GameWith gives the key alone as the cost;[^1] Icy Veins also lists one Danzaburou's Mischief.[^2]
+- Lockers whose key you hold are highlighted on the map.[^1]
+- Using a key from the bag shows its locker's location on the map. Only one locker can be tracked at a time.[^1]
 - A locker gives a random mix of items, materials and currency, such as Manhole Thug, Rising Hunter Guide, Beetle Coins and cooking ingredients.[^1]
-- Keys lie at street level, often at bus stops and shop counters.[^1] The Guide does not point to them.[^2]
+- Keys lie at street level, often at bus stops and shop counters.[^1] The Guide does not point to them.[^3]
 
 ## Where to get them
 
-- The Guide: from a short quest at Clement Academy in Illusion Town, which starts with the Irritated Student by the sports field.[^2]
-- Fluffy: from defeating Fluffies in the open world.[^3]
-- Beep-Beep Speaker and Pssh-Pssh Bug Spray: sold at Eibon's Warehouse in Bridge Crossings.[^3]
+- The Guide: from a short quest at Clement Academy in Illusion Town, which starts with the Irritated Student by the sports field.[^3]
+- Fluffy: from defeating Fluffies in the open world.[^4]
+- Beep-Beep Speaker and Pssh-Pssh Bug Spray: sold at Eibon's Warehouse in Bridge Crossings.[^4]
 
 [^1]: [GameWith, Griddy Storage Locker guide](https://gamewith.net/nte/75394)
-[^2]: [GameWith, how to get The Guide](https://gamewith.net/nte/75385)
-[^3]: [GameWith, all items list](https://gamewith.net/nte/74276)
+[^2]: [Icy Veins, item page "Lost Locker Key - A102"](https://www.icy-veins.com/neverness-to-everness/items/cabinetkey-102)
+[^3]: [GameWith, how to get The Guide](https://gamewith.net/nte/75385)
+[^4]: [GameWith, all items list](https://gamewith.net/nte/74276)

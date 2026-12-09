@@ -281,6 +281,7 @@ def bosses_record(data, cc, gloss, read):
                       'anomaly': slug_of.get(e['anomaly']),
                       'weakness': weak, 'pixels': en['StaminaNum'], 'material': {'id': mat, 'names': material(mat)},
                       'characters': char_cells(use.get(mat, []), chars, by_cid),
+                      'levels': [x['MonsterWorldLevel'] for x in child['WorldLevelArray']],
                       'stats': {'level': top['MonsterWorldLevel'], 'hp': st['HPMaxBase'], 'atk': st['AtkBase'], 'def': st['DefBase'],
                                 'break': st['UnbalMax'], 'res_weak': res[weak], 'res_other': others}})
     hunts.sort(key=lambda h: h['sort'])
@@ -364,50 +365,50 @@ LS = {
         portable='Portable anomalies', battle='Battle items', item='Item', use='Use', desc='Description', keys='Lost Locker Keys',
         block='Block', codes='Key codes', key_text='The key', key_line='{n} keys in four blocks, A to D; each key opens one "Griddy" locker.',
         hunts='Anomaly Hunts', boss='Boss', weakness='Weakness', material='Material', chars='Characters', pixels='Character Pixels',
-        hunt_stats='Anomaly Hunt stats', lvl='Level', hp='HP', atk='ATK', dfn='DEF', brk='Break gauge', res='RES',
-        res_cell='{weak}: {w}; other attributes: {o}', pilg='Anomaly Pilgrimages', place='Location', none_line='No character in game data {v} uses {names}.',
+        stats_line='Each boss has {n} levels, from {lo} to {hi}{exc}; the values are those of the highest level.', stats_exc=' ({name}: {lo} to {hi})', hunt_stats='Anomaly Hunt stats', lvl='Level', hp='HP', atk='ATK', dfn='DEF', brk='Break gauge', res='RES',
+        res_cell='{weak}: {w}; other attributes: {o}', pilg='Anomaly Pilgrimages', place='Location', none_line='No character uses {names} for ascension or skill upgrades.',
         risk='High-Risk Commissions', commission='Commission', code='Code', enemy='Enemy', hunter='Hunter Level', rules_for='Difficulties {d}, {who}:', all='every commission', rules='Difficulty rules', diff='Difficulty', rule='Rules',
-        and_=' and ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
+        and_=' and ', or_=' or ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
     'zh-tw': dict(
         levels='羈遇等級', level='羈遇等級', affection='該級所需好感度', stage='階段道具', stages='階段道具', character='角色', unlocks='解鎖內容',
         at_level='{name}（羈遇等級 {lv}）',
         portable='便攜異象', battle='戰鬥道具', item='道具', use='用途', desc='說明', keys='遺失的儲物櫃鑰匙',
         block='區', codes='鑰匙編號', key_text='鑰匙', key_line='共 {n} 把鑰匙，分為 A 至 D 四區；每把鑰匙打開一個「一格」儲物櫃格口。',
         hunts='異象追獵', boss='首領', weakness='弱點', material='材料', chars='角色', pixels='本性像素',
-        hunt_stats='異象追獵首領數值', lvl='等級', hp='生命值', atk='攻擊力', dfn='防禦力', brk='傾陷值', res='抗性',
-        res_cell='{weak}：{w}；其他屬性：{o}', pilg='異象巡禮', place='地點', none_line='遊戲資料 {v} 中沒有角色使用{names}。',
+        stats_line='每個首領有 {n} 個等級，從 {lo} 到 {hi}{exc}；表中數值為最高等級時的數值。', stats_exc='（{name}為 {lo} 到 {hi}）', hunt_stats='異象追獵首領數值', lvl='等級', hp='生命值', atk='攻擊力', dfn='防禦力', brk='傾陷值', res='抗性',
+        res_cell='{weak}：{w}；其他屬性：{o}', pilg='異象巡禮', place='地點', none_line='沒有角色在突破或技能升級時使用{names}。',
         risk='危險委託', commission='委託', code='編號', enemy='敵人', hunter='獵人等級', rules_for='難度 {d}，{who}：', all='所有委託', rules='難度規則', diff='難度', rule='規則',
-        and_='與', sep='、', dash='—', pct='{x}%', num='{:,}'),
+        and_='與', or_='或', sep='、', dash='—', pct='{x}%', num='{:,}'),
     'zh-cn': dict(
         levels='羁遇等级', level='羁遇等级', affection='该级所需好感度', stage='阶段道具', stages='阶段道具', character='角色', unlocks='解锁内容',
         at_level='{name}（羁遇等级 {lv}）',
         portable='便携异象', battle='战斗道具', item='道具', use='用途', desc='说明', keys='遗失的储物柜钥匙',
         block='区', codes='钥匙编号', key_text='钥匙', key_line='共 {n} 把钥匙，分为 A 至 D 四区；每把钥匙打开一个「一格」储物柜格口。',
         hunts='异象追猎', boss='首领', weakness='弱点', material='材料', chars='角色', pixels='本性像素',
-        hunt_stats='异象追猎首领数值', lvl='等级', hp='生命值', atk='攻击力', dfn='防御力', brk='倾陷值', res='抗性',
-        res_cell='{weak}：{w}；其他属性：{o}', pilg='异象巡礼', place='地点', none_line='游戏数据 {v} 中没有角色使用{names}。',
+        stats_line='每个首领有 {n} 个等级，从 {lo} 到 {hi}{exc}；表中数值为最高等级时的数值。', stats_exc='（{name}为 {lo} 到 {hi}）', hunt_stats='异象追猎首领数值', lvl='等级', hp='生命值', atk='攻击力', dfn='防御力', brk='倾陷值', res='抗性',
+        res_cell='{weak}：{w}；其他属性：{o}', pilg='异象巡礼', place='地点', none_line='没有角色在突破或技能升级时使用{names}。',
         risk='高危委托', commission='委托', code='编号', enemy='敌人', hunter='猎人等级', rules_for='难度 {d}，{who}：', all='所有委托', rules='难度规则', diff='难度', rule='规则',
-        and_='与', sep='、', dash='—', pct='{x}%', num='{:,}'),
+        and_='与', or_='或', sep='、', dash='—', pct='{x}%', num='{:,}'),
     'ja': dict(
         levels='絆レベル', level='絆レベル', affection='そのレベルに必要な好感度', stage='段階アイテム', stages='段階アイテム', character='キャラクター', unlocks='解放内容',
         at_level='{name}（絆レベル{lv}）',
         portable='携帯異象', battle='戦闘アイテム', item='アイテム', use='用途', desc='説明', keys='失くした収納ロッカーの鍵',
         block='ブロック', codes='鍵の番号', key_text='鍵', key_line='鍵は{n}本で、A～Dの4ブロックに分かれる。1本の鍵で「ひと枠」収納ロッカーを1つ開けられる。',
         hunts='異象狩り', boss='ボス', weakness='弱点', material='素材', chars='キャラクター', pixels='本性ピクセル',
-        hunt_stats='異象狩りボスのステータス', lvl='レベル', hp='HP', atk='攻撃力', dfn='防御力', brk='ブレイクゲージ', res='耐性',
-        res_cell='{weak}：{w}、その他の属性：{o}', pilg='異象巡礼', place='場所', none_line='ゲームデータ{v}では、{names}を使うキャラクターはいない。',
+        stats_line='各ボスには{lo}～{hi}の{n}段階のレベルがあり{exc}、表の値は最高レベルのものである。', stats_exc='（{name}は{lo}～{hi}）', hunt_stats='異象狩りボスのステータス', lvl='レベル', hp='HP', atk='攻撃力', dfn='防御力', brk='ブレイクゲージ', res='耐性',
+        res_cell='{weak}：{w}、その他の属性：{o}', pilg='異象巡礼', place='場所', none_line='{names}を突破やスキル強化に使うキャラクターはいない。',
         risk='ハイリスク依頼', commission='依頼', code='コード', enemy='敵', hunter='ハンターレベル', rules_for='難易度{d}、{who}：', all='すべての依頼', rules='難易度ごとのルール', diff='難易度', rule='ルール',
-        and_='と', sep='、', dash='—', pct='{x}%', num='{:,}'),
+        and_='と', or_='や', sep='、', dash='—', pct='{x}%', num='{:,}'),
     'ko': dict(
         levels='인연 레벨', level='인연 레벨', affection='해당 레벨에 필요한 호감도', stage='단계 아이템', stages='단계 아이템', character='캐릭터', unlocks='해제 내용',
         at_level='{name}(인연 레벨 {lv})',
         portable='휴대용 이상', battle='전투 아이템', item='아이템', use='용도', desc='설명', keys='잃어버린 캐비닛 열쇠',
         block='구역', codes='열쇠 번호', key_text='열쇠', key_line='열쇠는 {n}개이며 A~D 네 구역으로 나뉜다. 열쇠 하나로 「1칸」 캐비닛 하나를 연다.',
         hunts='이상 추적', boss='보스', weakness='약점', material='재료', chars='캐릭터', pixels='본성 픽셀',
-        hunt_stats='이상 추적 보스 능력치', lvl='레벨', hp='HP', atk='공격력', dfn='방어력', brk='붕괴 게이지', res='저항',
-        res_cell='{weak}: {w}, 그 밖의 속성: {o}', pilg='이상 순례', place='장소', none_line='게임 데이터 {v}에서 {names}을 사용하는 캐릭터는 없다.',
+        stats_line='보스마다 {lo}–{hi}의 레벨 {n}단계가 있으며{exc}, 표의 값은 가장 높은 레벨의 값이다.', stats_exc='({name}: {lo}–{hi})', hunt_stats='이상 추적 보스 능력치', lvl='레벨', hp='HP', atk='공격력', dfn='방어력', brk='붕괴 게이지', res='저항',
+        res_cell='{weak}: {w}, 그 밖의 속성: {o}', pilg='이상 순례', place='장소', none_line='다음 아이템은 어떤 캐릭터의 돌파나 스킬 강화에도 쓰이지 않는다: {names}.',
         risk='고위험 의뢰', commission='의뢰', code='코드', enemy='적', hunter='헌터 레벨', rules_for='난이도 {d}, {who}:', all='모든 의뢰', rules='난이도별 규칙', diff='난이도', rule='규칙',
-        and_=', ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
+        and_=', ', or_=', ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
 }
 
 GAME_SRC = {
@@ -484,6 +485,11 @@ def bosses_parts(rec, lang):
                     lab['num'].format(round(h['stats']['def'])), lab['num'].format(round(h['stats']['break'])) if h['stats']['break'] else lab['dash'],
                     lab['res_cell'].format(weak=ATTR[lang][h['weakness']], w=pct(h['stats']['res_weak']), o=lab['sep'].join(pct(x) for x in h['stats']['res_other']))]
                    for h in b['hunts']])
+    # Each boss's levels: the common range, and the bosses whose range differs.
+    ranges = [(len(h['levels']), h['levels'][0], h['levels'][-1]) for h in b['hunts']]
+    n, lo, hi = max(set(ranges), key=ranges.count)
+    exc = ''.join(lab['stats_exc'].format(name=md_escape(h['names'][lang]), lo=r[1], hi=r[2]) for h, r in zip(b['hunts'], ranges) if r != (n, lo, hi))
+    stats = lab['stats_line'].format(n=n, lo=lo, hi=hi, exc=exc) + '\n\n' + stats
     rows, unused = [], []
     for g in b['pilgrimages']:
         used = [m for m in g['materials'] if m['characters']]
@@ -493,8 +499,8 @@ def bosses_parts(rec, lang):
     pilg = table([lab['boss'], lab['place'], lab['material'], lab['chars']], rows)
     if unused:
         names = [md_escape(m['names'][lang]) for m in unused]
-        joined = lab['sep'].join(names[:-1]) + lab['and_'] + names[-1] if len(names) > 1 else names[0]
-        pilg += '\n\n' + lab['none_line'].format(v=v, names=joined)
+        joined = lab['sep'].join(names[:-1]) + lab['or_'] + names[-1] if len(names) > 1 else names[0]
+        pilg += '\n\n' + lab['none_line'].format(names=joined)
     risk = table([lab['commission'], lab['code'], lab['enemy'], lab['hunter']],
                  [[md_escape(r[lang]['name']), md_escape(r['code']), md_escape(r[lang]['enemy']), str(r['hunter']) if r['hunter'] else lab['dash']] for r in b['high_risk']])
     # The rules of each difficulty, grouped: commissions that share an English text are named
