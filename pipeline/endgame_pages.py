@@ -1,8 +1,8 @@
 # The game's own text on the endgame modes page (systems/endgame.md): the use and description of
-# the items the page names (the Beyond the Rails currencies and the 999 Nights titles), in a table
-# after the last section, in each language's own edition. English, Simplified Chinese, Japanese and
-# Korean come from the nanoka.cc item files, Traditional Chinese from the everness.info item pages
-# (the Taiwan localisation), never converted.
+# the items the page names (the Beyond the Rails currencies, the Fracture Circle's Haniel card and the
+# 999 Nights titles), in a table after the last section, in each language's own edition. English,
+# Simplified Chinese, Japanese and Korean come from the nanoka.cc item files, Traditional Chinese from
+# the everness.info item pages (the Taiwan localisation), never converted.
 #
 #   python3 pipeline/endgame_pages.py --records   # records/endgame.json, from pipeline/cache/
 #   python3 pipeline/endgame_pages.py             # the table in every language (build_pages.py calls it)
@@ -22,7 +22,7 @@ RECORD = 'records/endgame.json'
 EVERNESS = os.path.join(os.path.dirname(__file__), 'cache', 'everness')
 NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # Item ids (the `id` field of item.json, which is also the everness.info page name), in table order.
-ITEMS = ['Abyss_ticket', 'abysspoint_common', 'Title_FinalTower_001', 'Title_FinalTower_002', 'Title_FinalTower_003']
+ITEMS = ['Abyss_ticket', 'abysspoint_common', 'NewBieGoals_Display_04', 'Title_FinalTower_001', 'Title_FinalTower_002', 'Title_FinalTower_003']
 
 LAB = {
     'en': dict(head='Item text', item='Item', use='Use'),
@@ -81,12 +81,15 @@ def build_endgame():
             continue
         lab = LAB[lang]
         md = open(path, encoding='utf-8').read()
-        s = section(md, lab['head'])
-        if s:
-            md = md[:s[0] - len(f"## {lab['head']}\n")].rstrip('\n') + '\n' + md[s[1]:]
-        # Footnote definitions stay at the end of the page, after the table.
+        # Footnote definitions stay at the end of the page, after the table: set them aside
+        # before the old table goes, since its section runs to the end of the file.
         m = re.search(r'\n(\[\^[^\]]+\]: .*\n?)+\Z', md)
         body, notes = (md[:m.start()], md[m.start():]) if m else (md, '')
+        s = section(body, lab['head'])
+        if s:
+            body = body[:s[0] - len(f"## {lab['head']}\n")].rstrip('\n') + '\n' + body[s[1]:]
+        if not notes and '[^' in body:
+            sys.exit(f'{path}: footnote references without definitions')
         rows = [f"| {lab['item']} | {lab['use']} | {L[lang]['desc']} |", '| --- | --- | --- |']
         for key in ITEMS:
             t = items[key][lang]

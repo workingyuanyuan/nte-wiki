@@ -65,6 +65,35 @@
     "read": "2026-12-09"
    }
   },
+  "NewBieGoals_Display_04": {
+   "en": {
+    "name": "Haniel",
+    "use": "Available after clearing Beyond the Rails - Fracture Circle Stage 10.",
+    "text": ""
+   },
+   "zh-cn": {
+    "name": "哈尼娅",
+    "use": "通关「轨外之境-节理环线」第10关后领取。",
+    "text": ""
+   },
+   "ja": {
+    "name": "ハニア",
+    "use": "「軌道外領域-ジョイント環状線」第10駅のクリア後に受け取る。",
+    "text": ""
+   },
+   "ko": {
+    "name": "하니엘",
+    "use": "「궤도 너머-균열의 고리」 스테이지 10 클리어 시 수령.",
+    "text": ""
+   },
+   "zh-tw": {
+    "name": "哈尼婭",
+    "use": "通關「軌外之境-節理環線」第10關後領取。",
+    "text": "",
+    "url": "https://everness.info/zh-Hant/items/NewBieGoals_Display_04",
+    "read": "2026-12-09"
+   }
+  },
   "Title_FinalTower_001": {
    "en": {
     "name": "Dragon Hunter",
