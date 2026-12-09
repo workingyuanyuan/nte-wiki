@@ -222,7 +222,7 @@ Brick by Brick joined Hethereau Hobbies on 2026-09-09.
 
 ## 999 Nights
 
-999 Nights is a mini-game set on Warren Continent, added in Version 1.2 with no end date. Version 1.3 added the "Gauntlet of Valor" mode to it.
+999 Nights is a mini-game set on Warren Continent, added in Version 1.2 with no end date. Version 1.3 added the "[Gauntlet of Valor](/systems/endgame/)" mode to it.
 
 ## Scratchers
 

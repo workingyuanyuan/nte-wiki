@@ -20,6 +20,9 @@ python3 pipeline/build_records.py --voices [slug ...]                         # 
 uv run --with opencc-python-reimplemented pipeline/build_records.py --monsters   # records/anomalies.json (after fetch_nanoka.py --monsters)
 uv run --with opencc-python-reimplemented pipeline/build_records.py --lists      # records/lists.json (after fetch_nanoka.py --lists and fetch_everness.mjs)
 uv run --with opencc-python-reimplemented scripts/to-zh-cn.py
+uv run --with opencc-python-reimplemented pipeline/build_records.py --systems    # records/systems.json (system_pages.py --fetch first fetches the DT_AdvVision files)
+python3 pipeline/minigame_pages.py --record                                    # records/minigames.json (--keys: its item keys, already in everness_keys.py)
+python3 pipeline/endgame_pages.py --records                                    # records/endgame.json
 python3 pipeline/build_pages.py [slug ...]
 uv run --with opencc-python-reimplemented pipeline/build_community.py         # records/community/ -> community/ in every language (after to-zh-cn.py)
 ```
@@ -52,3 +55,4 @@ uv run --with opencc-python-reimplemented pipeline/build_community.py         # 
 ## What the list scripts leave out
 
 - Agent's choices on the lists (2026-11-26): mod parts whose English, Japanese or Korean text is still the Simplified original are left out; dishes that characters prefer and achievement rewards are left out.
+- Profile, furniture and food lists (agent, 2026-12-09): a use line that only names what the item grants ("Namecard: X") is not shown as how it is obtained; rows identical in every edition are merged; furniture sections come from the item ids, with per-id overrides where the id misleads (`FURNITURE` in `build_records.py`).
