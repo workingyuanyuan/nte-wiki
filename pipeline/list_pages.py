@@ -7,6 +7,13 @@
 #                             description; then the prices that guide videos show (records/gift-prices.json),
 #                             each with a footnote to its video
 #   - items/achievements.md   achievements by category: name, condition and whether hidden
+#   - items/profile.md        titles, namecards, frames, avatars and accessories: name, how they are
+#                             obtained (the sources and the use line, unless it only names the item) and description
+#   - items/furniture.md      furniture in sections read from the item ids: name, source and description
+#   - items/food.md           ingredients (name, where they are bought, description), recipes (name,
+#                             what they unlock) and the décor the café uses (name, use): the items tagged
+#                             for it or whose use line names it. Such furniture also stays on the
+#                             furniture page, in the section of what it is (café seats: Café seating).
 # English, Simplified Chinese, Japanese and Korean are the game's own editions. Traditional Chinese
 # is everness.info's Taiwan text where it has the entry, else the record's conversion of the
 # Simplified text.
@@ -81,7 +88,7 @@ LL = {
         src_char='nanoka.cc 게임 데이터 {v}, {lang} 캐릭터 파일 (예: {name})',
         src_evach='Everness, 업적 페이지(번체 중국어, {read} 확인)'),
 }
-ORDER = ['gliders', 'mod-parts', 'figurines', 'gifts', 'achievements']
+ORDER = ['gliders', 'mod-parts', 'figurines', 'gifts', 'achievements', 'profile', 'furniture', 'food']
 SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 NONE = '—'
 
@@ -248,7 +255,141 @@ def build_lists():
     for lang in LANGS:
         d = f'{DOCS}/{PREFIX[lang]}items'
         os.makedirs(d, exist_ok=True)
-        for kind in ORDER[:-1]:
+        for kind in ORDER[:4]:
             write_archive(f'{d}/{kind}.md', item_page(rec, kind, lang))
         write_archive(f'{d}/achievements.md', achievements_page(rec, lang))
+        for kind in SECTIONED:
+            if all(k in rec for k, _ in SECTIONED[kind]):
+                write_archive(f'{d}/{kind}.md', sectioned_page(rec, kind, lang))
     print(len(ORDER), 'item and achievement lists written per language')
+
+
+# The lists with one section per kind of item (2026-12-09): {page: [(record list, columns)]}.
+# Columns: 'obtain' (sources, then the use line unless it only names the item), 'sources', 'use'.
+SECTIONED = {
+    'profile': [('titles', ['obtain', 'text']), ('namecards', ['obtain', 'text']), ('frames', ['obtain', 'text']),
+                ('avatars', ['obtain', 'text']), ('accessories', ['obtain', 'text'])],
+    'furniture': [('furniture', ['sources', 'text'])],
+    'food': [('ingredients', ['sources', 'text']), ('recipes', ['use']), ('cafe', ['use'])],
+}
+# Furniture sections in page order; the group of each row is in the record (build_records.FURNITURE).
+FURNITURE = ['seating', 'tables', 'storage', 'beds', 'lighting', 'rugs', 'paintings', 'posters', 'screens', 'books', 'vases',
+             'other', 'plants', 'aquarium', 'music', 'figures', 'collectibles', 'cafe']
+LN = {
+    'en': dict(
+        titles={'profile': 'Profile items', 'furniture': 'Furniture', 'food': 'Ingredients and recipes'},
+        desc={'profile': '{titles} titles, {namecards} namecards, {frames} frames, {avatars} avatars and {accessories} accessories in NTE.',
+              'furniture': '{furniture} pieces of furniture and home decor in NTE.',
+              'food': '{ingredients} ingredients, {recipes} recipes and {cafe} café decorations in NTE.'},
+        heads={'titles': 'Titles', 'namecards': 'Namecards', 'frames': 'Frames', 'avatars': 'Avatars', 'accessories': 'Accessories',
+               'ingredients': 'Ingredients', 'recipes': 'Recipes', 'cafe': 'Decorations for {cafe}'},
+        row={'titles': 'Title', 'namecards': 'Namecard', 'frames': 'Frame', 'avatars': 'Avatar', 'accessories': 'Accessory',
+             'furniture': 'Furniture', 'ingredients': 'Ingredient', 'recipes': 'Recipe', 'cafe': 'Item'},
+        obtain='How to obtain', buy='Where to buy',
+        groups={'seating': 'Seating', 'tables': 'Tables', 'storage': 'Cabinets and shelves', 'beds': 'Beds', 'lighting': 'Lighting',
+                'rugs': 'Rugs', 'paintings': 'Paintings', 'posters': 'Posters', 'screens': 'Screens and dividers', 'books': 'Books',
+                'vases': 'Vases and crafts', 'other': 'Other decorations', 'plants': 'Plants and flowerpots',
+                'aquarium': 'Fish tanks and aquascapes', 'music': 'Music', 'figures': 'Large figurines',
+                'collectibles': 'Auction collectibles', 'cafe': 'Café seating'}),
+    'zh-tw': dict(
+        titles={'profile': '個人資料外觀', 'furniture': '家具', 'food': '食材與配方'},
+        desc={'profile': '《異環》的 {titles} 個稱號、{namecards} 張名片、{frames} 個頭像框、{avatars} 個頭像和 {accessories} 個配飾。',
+              'furniture': '《異環》的 {furniture} 件家具與擺設。',
+              'food': '《異環》的 {ingredients} 種食材、{recipes} 份配方和 {cafe} 件咖啡廳擺設。'},
+        heads={'titles': '稱號', 'namecards': '名片', 'frames': '頭像框', 'avatars': '頭像', 'accessories': '配飾',
+               'ingredients': '食材', 'recipes': '配方', 'cafe': '{cafe}擺設'},
+        row={'titles': '稱號', 'namecards': '名片', 'frames': '頭像框', 'avatars': '頭像', 'accessories': '配飾',
+             'furniture': '家具', 'ingredients': '食材', 'recipes': '配方', 'cafe': '道具'},
+        obtain='獲得方式', buy='購買地點',
+        groups={'seating': '座椅', 'tables': '桌子', 'storage': '櫃子與架子', 'beds': '床', 'lighting': '燈具', 'rugs': '地毯',
+                'paintings': '畫作', 'posters': '海報', 'screens': '屏風與隔板', 'books': '書', 'vases': '花瓶與擺件',
+                'other': '其他擺設', 'plants': '盆栽與花盆', 'aquarium': '魚缸與造景', 'music': '音樂', 'figures': '大型手辦',
+                'collectibles': '拍賣收藏品', 'cafe': '咖啡廳座位'}),
+    'zh-cn': dict(
+        titles={'profile': '个人资料外观', 'furniture': '家具', 'food': '食材与配方'},
+        desc={'profile': '《异环》的 {titles} 个称号、{namecards} 张名片、{frames} 个头像框、{avatars} 个头像和 {accessories} 个配饰。',
+              'furniture': '《异环》的 {furniture} 件家具与摆设。',
+              'food': '《异环》的 {ingredients} 种食材、{recipes} 份配方和 {cafe} 件咖啡厅摆设。'},
+        heads={'titles': '称号', 'namecards': '名片', 'frames': '头像框', 'avatars': '头像', 'accessories': '配饰',
+               'ingredients': '食材', 'recipes': '配方', 'cafe': '{cafe}摆设'},
+        row={'titles': '称号', 'namecards': '名片', 'frames': '头像框', 'avatars': '头像', 'accessories': '配饰',
+             'furniture': '家具', 'ingredients': '食材', 'recipes': '配方', 'cafe': '道具'},
+        obtain='获得方式', buy='购买地点',
+        groups={'seating': '座椅', 'tables': '桌子', 'storage': '柜子与架子', 'beds': '床', 'lighting': '灯具', 'rugs': '地毯',
+                'paintings': '画作', 'posters': '海报', 'screens': '屏风与隔板', 'books': '书', 'vases': '花瓶与摆件',
+                'other': '其他摆设', 'plants': '盆栽与花盆', 'aquarium': '鱼缸与造景', 'music': '音乐', 'figures': '大型手办',
+                'collectibles': '拍卖收藏品', 'cafe': '咖啡厅座位'}),
+    'ja': dict(
+        titles={'profile': 'プロフィール装飾', 'furniture': '家具', 'food': '食材とレシピ'},
+        desc={'profile': 'NTE（異環）の称号{titles}種、名刺{namecards}種、アイコンフレーム{frames}種、アイコン{avatars}種、デコパーツ{accessories}種。',
+              'furniture': 'NTE（異環）の家具とインテリア{furniture}種。',
+              'food': 'NTE（異環）の食材{ingredients}種、レシピ{recipes}種、カフェの装飾{cafe}種。'},
+        heads={'titles': '称号', 'namecards': '名刺', 'frames': 'アイコンフレーム', 'avatars': 'アイコン', 'accessories': 'デコパーツ',
+               'ingredients': '食材', 'recipes': 'レシピ', 'cafe': '{cafe}の装飾'},
+        row={'titles': '称号', 'namecards': '名刺', 'frames': 'アイコンフレーム', 'avatars': 'アイコン', 'accessories': 'デコパーツ',
+             'furniture': '家具', 'ingredients': '食材', 'recipes': 'レシピ', 'cafe': 'アイテム'},
+        obtain='入手方法', buy='購入場所',
+        groups={'seating': '椅子・ソファ', 'tables': 'テーブル', 'storage': '棚・キャビネット', 'beds': 'ベッド', 'lighting': '照明',
+                'rugs': 'ラグ', 'paintings': '絵画', 'posters': 'ポスター', 'screens': '屏風・パーティション', 'books': '本',
+                'vases': '花瓶・工芸品', 'other': 'その他の装飾', 'plants': '鉢植え・植木鉢', 'aquarium': '水槽・ジオラマ', 'music': '音楽',
+                'figures': '大型フィギュア', 'collectibles': 'オークションの収蔵品', 'cafe': 'カフェの席'}),
+    'ko': dict(
+        titles={'profile': '프로필 꾸미기', 'furniture': '가구', 'food': '식재료와 레시피'},
+        desc={'profile': '이환(NTE)의 칭호 {titles}종, 명함 {namecards}종, 프로필 테두리 {frames}종, 프로필 {avatars}종, 액세서리 {accessories}종.',
+              'furniture': '이환(NTE)의 가구와 인테리어 {furniture}종.',
+              'food': '이환(NTE)의 식재료 {ingredients}종, 레시피 {recipes}종, 카페 장식 {cafe}종.'},
+        heads={'titles': '칭호', 'namecards': '명함', 'frames': '프로필 테두리', 'avatars': '프로필', 'accessories': '액세서리',
+               'ingredients': '식재료', 'recipes': '레시피', 'cafe': '{cafe} 장식'},
+        row={'titles': '칭호', 'namecards': '명함', 'frames': '프로필 테두리', 'avatars': '프로필', 'accessories': '액세서리',
+             'furniture': '가구', 'ingredients': '식재료', 'recipes': '레시피', 'cafe': '아이템'},
+        obtain='획득 방법', buy='구매처',
+        groups={'seating': '의자·소파', 'tables': '테이블', 'storage': '수납장·선반', 'beds': '침대', 'lighting': '조명', 'rugs': '러그',
+                'paintings': '그림', 'posters': '포스터', 'screens': '병풍·파티션', 'books': '책', 'vases': '꽃병·공예품',
+                'other': '기타 장식', 'plants': '화분', 'aquarium': '어항·조경', 'music': '음악', 'figures': '대형 피규어',
+                'collectibles': '경매 소장품', 'cafe': '카페 좌석'}),
+}
+for _k, _v in LN.items():
+    LL[_k]['titles'].update(_v['titles'])
+    LL[_k]['desc'].update(_v['desc'])
+
+
+def obtain(lang, r):
+    t = r[lang]
+    return [*t['sources'], *([t['use']] if t['use'] and not r.get('label') else [])]
+
+
+def sectioned_page(rec, kind, lang):
+    lab, ln = LL[lang], LN[lang]
+    lists = SECTIONED[kind]
+    rows = [r for k, _ in lists for r in rec[k]]
+    desc = lab['desc'][kind].format(**{k: len(rec[k]) for k, _ in lists})
+    # Share of rows whose text is everness.info's Taiwan text; sources are always converted.
+    taiwan = sum(1 for r in rows if r['id'] in rec['everness']) / len(rows) * (0.99 if any(r['zh-tw']['sources'] for r in rows) else 1)
+    fm = frontmatter(lang, kind, desc, rec, sources(lang, rec, kind, rows), taiwan)
+    parts = []
+    for k, cols in lists:
+        if k == 'furniture':
+            parts += [(ln['groups'][g], k, cols, [r for r in rec[k] if r['group'] == g]) for g in FURNITURE]
+        else:
+            parts.append((ln['heads'][k].format(cafe=rec['cafe_name'][lang]), k, cols, rec[k]))
+    out = []
+    for title, k, cols, part in parts:
+        if not part:
+            continue
+        # A column that is empty on every row of a section is left out (namecards name no source).
+        cols = [c for c in cols if c == 'text' or any(cell_text(lang, c, r) for r in part)]
+        head = [ln['row'][k]] + [{'obtain': ln['obtain'], 'sources': ln['buy'] if k == 'ingredients' else lab['source'],
+                                  'use': lab['use'], 'text': L[lang]['desc']}[c] for c in cols]
+        out += [('\n' if out else '') + '## ' + md_escape(title), '', '| ' + ' | '.join(head) + ' |', '|' + ' --- |' * len(head)]
+        for r in part:
+            out.append('| ' + ' | '.join([md_escape(r[lang]['name'])] + [cell(cell_text(lang, c, r)) for c in cols]) + ' |')
+    return fm + '\n\n' + '\n'.join(out) + '\n'
+
+
+def cell_text(lang, col, r):
+    t = r[lang]
+    if col == 'obtain':
+        return L[lang]['sep'].join(obtain(lang, r))
+    if col == 'sources':
+        return L[lang]['sep'].join(t['sources'])
+    return t[col]

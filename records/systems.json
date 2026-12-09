@@ -1,0 +1,7103 @@
+{
+ "version": "1.5.4",
+ "sources": {
+  "en": "https://static.nanoka.cc/nte/1.5.4/en/",
+  "zh-cn": "https://static.nanoka.cc/nte/1.5.4/zh/",
+  "ja": "https://static.nanoka.cc/nte/1.5.4/ja/",
+  "ko": "https://static.nanoka.cc/nte/1.5.4/ko/"
+ },
+ "bond": {
+  "levels": [
+   {
+    "level": 1,
+    "affection": 100,
+    "stage": null
+   },
+   {
+    "level": 2,
+    "affection": 500,
+    "stage": "1"
+   },
+   {
+    "level": 3,
+    "affection": 1000,
+    "stage": null
+   },
+   {
+    "level": 4,
+    "affection": 2000,
+    "stage": "2"
+   },
+   {
+    "level": 5,
+    "affection": 3500,
+    "stage": null
+   },
+   {
+    "level": 6,
+    "affection": 5000,
+    "stage": "3"
+   },
+   {
+    "level": 7,
+    "affection": 7000,
+    "stage": null
+   },
+   {
+    "level": 8,
+    "affection": 9000,
+    "stage": "4"
+   },
+   {
+    "level": 9,
+    "affection": 12000,
+    "stage": null
+   },
+   {
+    "level": 10,
+    "affection": 16000,
+    "stage": null
+   }
+  ],
+  "stage_names": {
+   "1": {
+    "en": "Acquainted",
+    "zh-tw": "相逢初識",
+    "zh-cn": "相逢初识",
+    "ja": "初めての出会い",
+    "ko": "인연의 시작"
+   },
+   "2": {
+    "en": "Familiar",
+    "zh-tw": "意氣相投",
+    "zh-cn": "意气相投",
+    "ja": "意気投合",
+    "ko": "의기투합"
+   },
+   "3": {
+    "en": "Close Friends",
+    "zh-tw": "至交密友",
+    "zh-cn": "至交密友",
+    "ja": "親友の証",
+    "ko": "깊은 우정"
+   },
+   "4": {
+    "en": "Heartbond",
+    "zh-tw": "契心之交",
+    "zh-cn": "契心之交",
+    "ja": "魂の親友",
+    "ko": "각별한 사이"
+   },
+   "bike": {
+    "en": "Bike Pass",
+    "zh-tw": "單車之約",
+    "zh-cn": "单车之约",
+    "ja": "相乗りの絆",
+    "ko": "자전거 승차권"
+   }
+  },
+  "characters": [
+   {
+    "ids": [
+     "1033"
+    ],
+    "slug": "adler",
+    "names": {
+     "en": "Adler",
+     "zh-tw": "阿德勒",
+     "zh-cn": "阿德勒",
+     "ja": "アドレー",
+     "ko": "아들러"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Adler",
+       "use": "Unlocks Adler's passenger seat feature. Used to invite Adler to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：阿德勒",
+       "use": "解鎖阿德勒副駕駛乘坐功能。可以邀請阿德勒來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：阿德勒",
+       "use": "解锁阿德勒副驾驶乘坐功能。可以邀请阿德勒来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：アドレー",
+       "use": "アドレーの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にアドレーを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 아들러",
+       "use": "아들러의 조수석 탑승 기능이 해제된다. 아들러를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Adler",
+       "use": "Unlocks Adler's basic interaction actions. Used to invite Adler to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：阿德勒",
+       "use": "解鎖阿德勒基礎交互動作，可邀請阿德勒來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：阿德勒",
+       "use": "解锁阿德勒基础交互动作，可邀请阿德勒来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：アドレー",
+       "use": "アドレーの基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 아들러",
+       "use": "아들러의 기본 상호작용 동작 해제, 아들러를 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Adler",
+       "use": "Unlocks Adler's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：阿德勒",
+       "use": "解鎖阿德勒特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：阿德勒",
+       "use": "解锁阿德勒特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：アドレー",
+       "use": "アドレーの特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 아들러",
+       "use": "아들러의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Adler",
+       "use": "Unlocks bike rides with Adler."
+      },
+      "zh-tw": {
+       "name": "單車之約：阿德勒",
+       "use": "解鎖阿德勒單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：阿德勒",
+       "use": "解锁阿德勒单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：アドレー",
+       "use": "アドレーの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 아들러",
+       "use": "아들러의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1057"
+    ],
+    "slug": "akane-rin",
+    "names": {
+     "en": "Akane Rin",
+     "zh-tw": "明音凜",
+     "zh-cn": "明音凛",
+     "ja": "明音凛",
+     "ko": "아카네 린"
+    },
+    "stages": {
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Akane Rin",
+       "use": "Unlocks bike rides with Akane Rin."
+      },
+      "zh-tw": {
+       "name": "單車之約：明音凜",
+       "use": "解鎖明音凜單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：明音凛",
+       "use": "解锁明音凛单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：明音凛",
+       "use": "明音凛の相乗り機能が解放される。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 아카네 린",
+       "use": "아카네 린의 자전거 탑승 기능이 해제된다."
+      }
+     },
+     "1": {
+      "en": {
+       "name": "Acquainted: Akane Rin",
+       "use": "Unlocks Akane Rin's passenger seat feature. Used to invite Akane Rin to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：明音凜",
+       "use": "解鎖明音凜副駕駛乘坐功能。可以邀請明音凜來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：明音凛",
+       "use": "解锁明音凛副驾驶乘坐功能。可以邀请明音凛来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：明音凛",
+       "use": "明音凛の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に明音凛を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 아카네 린",
+       "use": "아카네 린의 조수석 탑승 기능이 해제된다. 아카네 린을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Akane Rin",
+       "use": "Unlocks Akane Rin's basic interaction actions. Used to invite Akane Rin to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：明音凜",
+       "use": "解鎖明音凜基礎交互動作，可邀請明音凜來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：明音凛",
+       "use": "解锁明音凛基础交互动作，可邀请明音凛来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：明音凛",
+       "use": "明音凛の基本アクションが解放され、家に招待できる。"
+      },
+      "ko": {
+       "name": "의기투합: 아카네 린",
+       "use": "아카네 린의 기본 상호작용 모션 해제, 아카네 린을 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Akane Rin",
+       "use": "Unlocks Akane Rin's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：明音凜",
+       "use": "解鎖明音凜特殊交互動作，解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：明音凛",
+       "use": "解锁明音凛特殊交互动作，解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：明音凛",
+       "use": "明音凛の特殊アクションが解放され、都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "깊은 우정: 아카네 린",
+       "use": "아카네 린의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Akane Rin",
+       "use": "Unlocks Akane Rin's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：明音凜",
+       "use": "解鎖明音凜特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：明音凛",
+       "use": "解锁明音凛特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：明音凛",
+       "use": "明音凛の特別な都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "각별한 사이: 아카네 린",
+       "use": "아카네 린의 특별 도시 산책 이벤트가 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1070"
+    ],
+    "slug": "aurelia",
+    "names": {
+     "en": "Aurelia",
+     "zh-tw": "海月",
+     "zh-cn": "海月",
+     "ja": "海月",
+     "ko": "우미츠키"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Aurelia",
+       "use": "Unlocks Aurelia's passenger seat feature. Used to invite Aurelia to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：海月",
+       "use": "解鎖海月副駕駛乘坐功能。可以邀請海月來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：海月",
+       "use": "解锁海月副驾驶乘坐功能。可以邀请海月来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：海月",
+       "use": "海月の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に海月を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 우미츠키",
+       "use": "우미츠키의 조수석 탑승 기능이 해제된다. 우미츠키를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Aurelia",
+       "use": "Unlocks bike rides with Aurelia."
+      },
+      "zh-tw": {
+       "name": "單車之約：海月",
+       "use": "解鎖海月單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：海月",
+       "use": "解锁海月单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：海月",
+       "use": "海月の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 우미츠키",
+       "use": "우미츠키의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1023"
+    ],
+    "slug": "baicang",
+    "names": {
+     "en": "Baicang",
+     "zh-tw": "白藏",
+     "zh-cn": "白藏",
+     "ja": "白蔵",
+     "ko": "백장"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Baicang",
+       "use": "Unlocks Baicang's passenger seat feature. Used to invite Baicang to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：白藏",
+       "use": "解鎖白藏副駕駛乘坐功能。可以邀請白藏來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：白藏",
+       "use": "解锁白藏副驾驶乘坐功能。可以邀请白藏来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：白蔵",
+       "use": "白蔵の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に白蔵を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 백장",
+       "use": "백장의 조수석 탑승 기능이 해제된다. 백장을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Baicang",
+       "use": "Unlocks Baicang's basic interaction actions. Used to invite Baicang to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：白藏",
+       "use": "解鎖白藏基礎交互動作，可邀請白藏來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：白藏",
+       "use": "解锁白藏基础交互动作，可邀请白藏来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：白蔵",
+       "use": "白蔵の基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 백장",
+       "use": "백장의 기본 상호작용 동작 해제, 백장을 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Baicang",
+       "use": "Unlocks Baicang's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：白藏",
+       "use": "解鎖白藏特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：白藏",
+       "use": "解锁白藏特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：白蔵",
+       "use": "白蔵の特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 백장",
+       "use": "백장의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Baicang",
+       "use": "Unlocks bike rides with Baicang."
+      },
+      "zh-tw": {
+       "name": "單車之約：白藏",
+       "use": "解鎖白藏單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：白藏",
+       "use": "解锁白藏单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：白蔵",
+       "use": "白蔵の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 백장",
+       "use": "백장의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1042"
+    ],
+    "slug": "blackbird",
+    "names": {
+     "en": "Blackbird",
+     "zh-tw": "黑羽",
+     "zh-cn": "黑羽",
+     "ja": "クロバネ",
+     "ko": "레이븐"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Blackbird",
+       "use": "Unlocks Blackbird's passenger seat feature. Used to invite Blackbird to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：黑羽",
+       "use": "解鎖黑羽副駕駛乘坐功能。可以邀請黑羽來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：黑羽",
+       "use": "解锁黑羽副驾驶乘坐功能。可以邀请黑羽来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：クロバネ",
+       "use": "クロバネの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にクロバネを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 레이븐",
+       "use": "레이븐의 조수석 탑승 기능이 해제된다. 레이븐을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Blackbird",
+       "use": "Unlocks Blackbird's basic interaction actions. Used to invite Blackbird to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：黑羽",
+       "use": "解鎖黑羽基礎交互動作，可邀請黑羽來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：黑羽",
+       "use": "解锁黑羽基础交互动作，可邀请黑羽来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：クロバネ",
+       "use": "クロバネの基本アクションが解放され、家に招待できる。都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "의기투합: 레이븐",
+       "use": "레이븐의 기본 상호작용 모션 해제, 레이븐을 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Blackbird",
+       "use": "Unlocks Blackbird's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：黑羽",
+       "use": "解鎖黑羽特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：黑羽",
+       "use": "解锁黑羽特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：クロバネ",
+       "use": "クロバネの特殊アクションが解放され、都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "깊은 우정: 레이븐",
+       "use": "레이븐의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Blackbird",
+       "use": "Unlocks Blackbird's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：黑羽",
+       "use": "解鎖黑羽特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：黑羽",
+       "use": "解锁黑羽特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：クロバネ",
+       "use": "クロバネの特別な都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "각별한 사이: 레이븐",
+       "use": "레이븐의 특별 도시 산책 이벤트가 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1071"
+    ],
+    "slug": "chaos",
+    "names": {
+     "en": "Chaos",
+     "zh-tw": "卡厄斯",
+     "zh-cn": "卡厄斯",
+     "ja": "カオス",
+     "ko": "카오스"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Chaos",
+       "use": "Unlocks Chaos's passenger seat feature. Used to invite Chaos to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：卡厄斯",
+       "use": "解鎖卡厄斯副駕駛乘坐功能。可以邀請卡厄斯來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：卡厄斯",
+       "use": "解锁卡厄斯副驾驶乘坐功能。可以邀请卡厄斯来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：カオス",
+       "use": "カオスの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にカオスを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 카오스",
+       "use": "카오스의 조수석 탑승 기능이 해제된다. 카오스를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Chaos",
+       "use": "Unlocks Chaos's basic interaction actions. Used to invite Chaos to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：卡厄斯",
+       "use": "解鎖卡厄斯基礎交互動作，可邀請卡厄斯來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：卡厄斯",
+       "use": "解锁卡厄斯基础交互动作，可邀请卡厄斯来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：カオス",
+       "use": "カオスとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 카오스",
+       "use": "카오스의 기본 상호작용 모션 해제, 카오스를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Chaos",
+       "use": "Unlocks Chaos's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：卡厄斯",
+       "use": "解鎖卡厄斯特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：卡厄斯",
+       "use": "解锁卡厄斯特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：カオス",
+       "use": "カオスの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 카오스",
+       "use": "카오스의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Chaos",
+       "use": "Unlocks Chaos's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：卡厄斯",
+       "use": "解鎖卡厄斯特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：卡厄斯",
+       "use": "解锁卡厄斯特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：カオス",
+       "use": "カオスの特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 카오스",
+       "use": "카오스의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Chaos",
+       "use": "Unlocks bike rides with Chaos."
+      },
+      "zh-tw": {
+       "name": "單車之約：卡厄斯",
+       "use": "解鎖卡厄斯單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：卡厄斯",
+       "use": "解锁卡厄斯单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：カオス",
+       "use": "カオスの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 카오스",
+       "use": "카오스의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1073"
+    ],
+    "slug": "chiz",
+    "names": {
+     "en": "Chiz",
+     "zh-tw": "小吱",
+     "zh-cn": "小吱",
+     "ja": "ちぃちゃん",
+     "ko": "치즈"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Chiz",
+       "use": "Unlocks Chiz's passenger seat feature. Used to invite Chiz to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：小吱",
+       "use": "解鎖小吱副駕駛乘坐功能。可以邀請小吱來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：小吱",
+       "use": "解锁小吱副驾驶乘坐功能。可以邀请小吱来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ちぃちゃん",
+       "use": "ちぃちゃんの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にちぃちゃんを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 치즈",
+       "use": "치즈의 조수석 탑승 기능이 해제된다. 치즈를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Chiz",
+       "use": "Unlocks Chiz's basic interaction actions. Used to invite Chiz to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：小吱",
+       "use": "解鎖小吱基礎交互動作，可邀請小吱來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：小吱",
+       "use": "解锁小吱基础交互动作，可邀请小吱来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：ちぃちゃん",
+       "use": "ちぃちゃんとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 치즈",
+       "use": "치즈의 기본 상호작용 모션 해제, 치즈를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Chiz",
+       "use": "Unlocks Chiz's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：小吱",
+       "use": "解鎖小吱特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：小吱",
+       "use": "解锁小吱特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：ちぃちゃん",
+       "use": "ちぃちゃんの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 치즈",
+       "use": "치즈의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Chiz",
+       "use": "Unlocks bike rides with Chiz."
+      },
+      "zh-tw": {
+       "name": "單車之約：小吱",
+       "use": "解鎖小吱單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：小吱",
+       "use": "解锁小吱单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ちぃちゃん",
+       "use": "ちぃちゃんの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 치즈",
+       "use": "치즈의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1005",
+     "1054"
+    ],
+    "slug": "daffodill",
+    "names": {
+     "en": "Daffodill",
+     "zh-tw": "達芙蒂爾",
+     "zh-cn": "达芙蒂尔",
+     "ja": "ダフォディール",
+     "ko": "다포딜"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Daffodill",
+       "use": "Unlocks Daffodill's passenger seat feature. Used to invite Daffodill to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：達芙蒂爾",
+       "use": "解鎖達芙蒂爾副駕駛乘坐功能。可以邀請達芙蒂爾來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：达芙蒂尔",
+       "use": "解锁达芙蒂尔副驾驶乘坐功能。可以邀请达芙蒂尔来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ダフォディール",
+       "use": "ダフォディールの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にダフォディールを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 다포딜",
+       "use": "다포딜의 조수석 탑승 기능이 해제된다. 다포딜을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Daffodill",
+       "use": "Unlocks Daffodill's basic interaction actions. Used to invite Daffodill to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：達芙蒂爾",
+       "use": "解鎖達芙蒂爾基礎交互動作，可邀請達芙蒂爾來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：达芙蒂尔",
+       "use": "解锁达芙蒂尔基础交互动作，可邀请达芙蒂尔来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：ダフォディール",
+       "use": "ダフォディールの基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 다포딜",
+       "use": "다포딜의 기본 상호작용 동작 해제, 다포딜을 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Daffodill",
+       "use": "Unlocks Daffodill's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：達芙蒂爾",
+       "use": "解鎖達芙蒂爾特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：达芙蒂尔",
+       "use": "解锁达芙蒂尔特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：ダフォディール",
+       "use": "ダフォディールの特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 다포딜",
+       "use": "다포딜의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Daffodill",
+       "use": "Unlocks bike rides with Daffodill."
+      },
+      "zh-tw": {
+       "name": "單車之約：達芙蒂爾",
+       "use": "解鎖達芙蒂爾單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：达芙蒂尔",
+       "use": "解锁达芙蒂尔单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ダフォディール",
+       "use": "ダフォディールの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 다포딜",
+       "use": "다포딜의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1021"
+    ],
+    "slug": "edgar",
+    "names": {
+     "en": "Edgar",
+     "zh-tw": "埃德嘉",
+     "zh-cn": "埃德嘉",
+     "ja": "エドガー",
+     "ko": "에드가"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Edgar",
+       "use": "Unlocks Edgar's passenger seat feature. Used to invite Edgar to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：埃德嘉",
+       "use": "解鎖埃德嘉副駕駛乘坐功能。可以邀請埃德嘉來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：埃德嘉",
+       "use": "解锁埃德嘉副驾驶乘坐功能。可以邀请埃德嘉来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：エドガー",
+       "use": "エドガーの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にエドガーを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 에드가",
+       "use": "에드가의 조수석 탑승 기능이 해제된다. 에드가를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Edgar",
+       "use": "Unlocks Edgar's basic interaction actions. Used to invite Edgar to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：埃德嘉",
+       "use": "解鎖埃德嘉基礎交互動作，可邀請埃德嘉來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：埃德嘉",
+       "use": "解锁埃德嘉基础交互动作，可邀请埃德嘉来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：エドガー",
+       "use": "エドガーの基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 에드가",
+       "use": "에드가의 기본 상호작용 동작 해제, 에드가를 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Edgar",
+       "use": "Unlocks Edgar's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：埃德嘉",
+       "use": "解鎖埃德嘉特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：埃德嘉",
+       "use": "解锁埃德嘉特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：エドガー",
+       "use": "エドガーの特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 에드가",
+       "use": "에드가의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Edgar",
+       "use": "Unlocks bike rides with Edgar."
+      },
+      "zh-tw": {
+       "name": "單車之約：埃德嘉",
+       "use": "解鎖埃德嘉單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：埃德嘉",
+       "use": "解锁埃德嘉单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：エドガー",
+       "use": "エドガーの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 에드가",
+       "use": "에드가의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1090"
+    ],
+    "slug": "elyms",
+    "names": {
+     "en": "Elyms",
+     "zh-tw": "曳爾沐",
+     "zh-cn": "曳尔沐",
+     "ja": "イェルム",
+     "ko": "엘림"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Elyms",
+       "use": "Unlocks Elyms's passenger seat feature. Used to invite Elyms to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：曳爾沐",
+       "use": "解鎖曳爾沐副駕駛乘坐功能。可以邀請曳爾沐來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：曳尔沐",
+       "use": "解锁曳尔沐副驾驶乘坐功能。可以邀请曳尔沐来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：イェルム",
+       "use": "イェルムの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にイェルムを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 엘림",
+       "use": "엘림의 조수석 탑승 기능이 해제된다. 엘림을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Elyms",
+       "use": "Unlocks Elyms's basic interaction actions. Used to invite Elyms to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：曳爾沐",
+       "use": "解鎖曳爾沐基礎交互動作，可邀請曳爾沐來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：曳尔沐",
+       "use": "解锁曳尔沐基础交互动作，可邀请曳尔沐来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：イェルム",
+       "use": "イェルムの基本アクションが解放され、家に招待できる。都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "의기투합: 엘림",
+       "use": "엘림의 기본 상호작용 모션 해제, 엘림을 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Elyms",
+       "use": "Unlocks Elyms's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：曳爾沐",
+       "use": "解鎖曳爾沐特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：曳尔沐",
+       "use": "解锁曳尔沐特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：イェルム",
+       "use": "イェルムの特殊アクションが解放され、都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "깊은 우정: 엘림",
+       "use": "엘림의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Elyms",
+       "use": "Unlocks Elyms's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：曳爾沐",
+       "use": "解鎖曳爾沐特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：曳尔沐",
+       "use": "解锁曳尔沐特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：イェルム",
+       "use": "イェルムの特別な都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "각별한 사이: 엘림",
+       "use": "엘림의 특별 도시 산책 이벤트가 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1074"
+    ],
+    "slug": "exe",
+    "names": {
+     "en": "Exe",
+     "zh-tw": "Exe",
+     "zh-cn": "Exe",
+     "ja": "Exe",
+     "ko": "Exe"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Exe",
+       "use": "Unlocks Exe's passenger seat feature. Used to invite Exe to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：Exe",
+       "use": "解鎖Exe副駕駛乘坐功能。可以邀請Exe來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：Exe",
+       "use": "解锁Exe副驾驶乘坐功能。可以邀请Exe来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：Exe",
+       "use": "Exeの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にExeを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: Exe",
+       "use": "Exe의 조수석 탑승 기능이 해제된다. Exe를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Exe",
+       "use": "Unlocks Exe's basic interaction actions. Used to invite Exe to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：Exe",
+       "use": "解鎖Exe基礎交互動作，可邀請Exe來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：Exe",
+       "use": "解锁Exe基础交互动作，可邀请Exe来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：Exe",
+       "use": "Exeの基本アクションが解放され、家に招待できる。都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "의기투합: Exe",
+       "use": "Exe의 기본 상호작용 모션 해제, Exe를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Exe",
+       "use": "Unlocks Exe's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：Exe",
+       "use": "解鎖Exe特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：Exe",
+       "use": "解锁Exe特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：Exe",
+       "use": "Exeの特殊アクションが解放され、都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "깊은 우정: Exe",
+       "use": "Exe의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Exe",
+       "use": "Unlocks Exe's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：Exe",
+       "use": "解鎖Exe特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：Exe",
+       "use": "解锁Exe特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：Exe",
+       "use": "Exeの特別な都市散策イベントが解放される。"
+      },
+      "ko": {
+       "name": "각별한 사이: Exe",
+       "use": "Exe의 특별 도시 산책 이벤트가 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1039"
+    ],
+    "slug": "fadia",
+    "names": {
+     "en": "Fadia",
+     "zh-tw": "法帝婭",
+     "zh-cn": "法帝娅",
+     "ja": "ファルディーヤ",
+     "ko": "파디아"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Fadia",
+       "use": "Unlocks Fadia's passenger seat feature. Used to invite Fadia to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：法帝婭",
+       "use": "解鎖法帝婭副駕駛乘坐功能。可以邀請法帝婭來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：法帝娅",
+       "use": "解锁法帝娅副驾驶乘坐功能。可以邀请法帝娅来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ファルディーヤ",
+       "use": "ファルディーヤの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にファルディーヤを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 파디아",
+       "use": "파디아의 조수석 탑승 기능이 해제된다. 파디아를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Fadia",
+       "use": "Unlocks Fadia's basic interaction actions. Used to invite Fadia to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：法帝婭",
+       "use": "解鎖法帝婭基礎交互動作，可邀請法帝婭來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：法帝娅",
+       "use": "解锁法帝娅基础交互动作，可邀请法帝娅来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：ファルディーヤ",
+       "use": "ファルディーヤとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 파디아",
+       "use": "파디아의 기본 상호작용 모션 해제, 파디아를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Fadia",
+       "use": "Unlocks Fadia's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：法帝婭",
+       "use": "解鎖法帝婭特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：法帝娅",
+       "use": "解锁法帝娅特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "親友の証：ファルディーヤ",
+       "use": "ファルディーヤの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 파디아",
+       "use": "파디아의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Fadia",
+       "use": "Unlocks bike rides with Fadia."
+      },
+      "zh-tw": {
+       "name": "單車之約：法帝婭",
+       "use": "解鎖法帝婭單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：法帝娅",
+       "use": "解锁法帝娅单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ファルディーヤ",
+       "use": "ファルディーヤの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 파디아",
+       "use": "파디아의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1020"
+    ],
+    "slug": "haniel",
+    "names": {
+     "en": "Haniel",
+     "zh-tw": "哈尼婭",
+     "zh-cn": "哈尼娅",
+     "ja": "ハニア",
+     "ko": "하니엘"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Haniel",
+       "use": "Unlocks Haniel's passenger seat feature. Used to invite Haniel to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：哈尼婭",
+       "use": "解鎖哈尼婭副駕駛乘坐功能。可以邀請哈尼婭來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：哈尼娅",
+       "use": "解锁哈尼娅副驾驶乘坐功能。可以邀请哈尼娅来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ハニア",
+       "use": "ハニアの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にハニアを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 하니엘",
+       "use": "하니엘의 조수석 탑승 기능이 해제된다. 하니엘을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Haniel",
+       "use": "Unlocks Haniel's basic interaction actions. Used to invite Haniel to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：哈尼婭",
+       "use": "解鎖哈尼婭基礎交互動作，可邀請哈尼婭來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：哈尼娅",
+       "use": "解锁哈尼娅基础交互动作，可邀请哈尼娅来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：ハニア",
+       "use": "ハニアの基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 하니엘",
+       "use": "하니엘의 기본 상호작용 동작 해제, 하니엘을 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Haniel",
+       "use": "Unlocks Haniel's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：哈尼婭",
+       "use": "解鎖哈尼婭特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：哈尼娅",
+       "use": "解锁哈尼娅特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：ハニア",
+       "use": "ハニアの特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 하니엘",
+       "use": "하니엘의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Haniel",
+       "use": "Unlocks bike rides with Haniel."
+      },
+      "zh-tw": {
+       "name": "單車之約：哈尼婭",
+       "use": "解鎖哈尼婭單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：哈尼娅",
+       "use": "解锁哈尼娅单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ハニア",
+       "use": "ハニアの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 하니엘",
+       "use": "하니엘의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1025"
+    ],
+    "slug": "hathor",
+    "names": {
+     "en": "Hathor",
+     "zh-tw": "哈索爾",
+     "zh-cn": "哈索尔",
+     "ja": "ハソール",
+     "ko": "하토르"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Hathor",
+       "use": "Unlocks Hathor's passenger seat feature. Used to invite Hathor to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：哈索爾",
+       "use": "解鎖哈索爾副駕駛乘坐功能。可以邀請哈索爾來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：哈索尔",
+       "use": "解锁哈索尔副驾驶乘坐功能。可以邀请哈索尔来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ハソール",
+       "use": "ハソールの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にハソールを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 하토르",
+       "use": "하토르의 조수석 탑승 기능이 해제된다. 하토르를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Hathor",
+       "use": "Unlocks Hathor's basic interaction actions. Used to invite Hathor to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：哈索爾",
+       "use": "解鎖哈索爾基礎交互動作，可邀請哈索爾來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：哈索尔",
+       "use": "解锁哈索尔基础交互动作，可邀请哈索尔来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：ハソール",
+       "use": "ハソールの基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 하토르",
+       "use": "하토르의 기본 상호작용 동작 해제, 하토르를 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Hathor",
+       "use": "Unlocks Hathor's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：哈索爾",
+       "use": "解鎖哈索爾特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：哈索尔",
+       "use": "解锁哈索尔特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：ハソール",
+       "use": "ハソールの特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 하토르",
+       "use": "하토르의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Hathor",
+       "use": "Unlocks bike rides with Hathor."
+      },
+      "zh-tw": {
+       "name": "單車之約：哈索爾",
+       "use": "解鎖哈索爾單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：哈索尔",
+       "use": "解锁哈索尔单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ハソール",
+       "use": "ハソールの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 하토르",
+       "use": "하토르의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1029",
+     "1052"
+    ],
+    "slug": "hotori",
+    "names": {
+     "en": "Hotori",
+     "zh-tw": "潯",
+     "zh-cn": "浔",
+     "ja": "潯",
+     "ko": "호토리"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Hotori",
+       "use": "Unlocks Hotori's passenger seat feature. Used to invite Hotori to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：潯",
+       "use": "解鎖潯副駕駛乘坐功能。可以邀請潯來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：浔",
+       "use": "解锁浔副驾驶乘坐功能。可以邀请浔来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：潯",
+       "use": "潯の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に潯を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 호토리",
+       "use": "호토리의 조수석 탑승 기능이 해제된다. 호토리를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Hotori",
+       "use": "Unlocks Hotori's basic interaction actions. Used to invite Hotori to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：潯",
+       "use": "解鎖潯基礎交互動作，可邀請潯來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：浔",
+       "use": "解锁浔基础交互动作，可邀请浔来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：潯",
+       "use": "潯との基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 호토리",
+       "use": "호토리의 기본 상호작용 모션 해제, 호토리를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Hotori",
+       "use": "Unlocks Hotori's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：潯",
+       "use": "解鎖潯特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：浔",
+       "use": "解锁浔特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "親友の証：潯",
+       "use": "潯の特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 호토리",
+       "use": "호토리의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Hotori",
+       "use": "Unlocks Hotori's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：潯",
+       "use": "解鎖潯特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：浔",
+       "use": "解锁浔特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：潯",
+       "use": "潯の特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 호토리",
+       "use": "호토리의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Hotori",
+       "use": "Unlocks bike rides with Hotori."
+      },
+      "zh-tw": {
+       "name": "單車之約：潯",
+       "use": "解鎖潯單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：浔",
+       "use": "解锁浔单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：潯",
+       "use": "潯の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 호토리",
+       "use": "호토리의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1075"
+    ],
+    "slug": "iroi",
+    "names": {
+     "en": "Iroi",
+     "zh-tw": "伊洛伊",
+     "zh-cn": "伊洛伊",
+     "ja": "イロヒ",
+     "ko": "일로이"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Iroi",
+       "use": "Unlocks Iroi's passenger seat feature. Used to invite Iroi to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：伊洛伊",
+       "use": "解鎖伊洛伊副駕駛乘坐功能。可以邀請伊洛伊來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：伊洛伊",
+       "use": "解锁伊洛伊副驾驶乘坐功能。可以邀请伊洛伊来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：イロヒ",
+       "use": "イロヒの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にイロヒを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 일로이",
+       "use": "일로이의 조수석 탑승 기능이 해제된다. 일로이를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Iroi",
+       "use": "Unlocks Iroi's basic interaction actions. Used to invite Iroi to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：伊洛伊",
+       "use": "解鎖伊洛伊基礎交互動作，可邀請伊洛伊來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：伊洛伊",
+       "use": "解锁伊洛伊基础交互动作，可邀请伊洛伊来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：イロヒ",
+       "use": "イロヒとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 일로이",
+       "use": "일로이의 기본 상호작용 모션 해제, 일로이를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Iroi",
+       "use": "Unlocks Iroi's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：伊洛伊",
+       "use": "解鎖伊洛伊特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：伊洛伊",
+       "use": "解锁伊洛伊特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：イロヒ",
+       "use": "イロヒの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 일로이",
+       "use": "일로이의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Iroi",
+       "use": "Unlocks Iroi's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：伊洛伊",
+       "use": "解鎖伊洛伊特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：伊洛伊",
+       "use": "解锁伊洛伊特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：イロヒ",
+       "use": "イロヒの特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 일로이",
+       "use": "일로이의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Iroi",
+       "use": "Unlocks bike rides with Iroi."
+      },
+      "zh-tw": {
+       "name": "單車之約：伊洛伊",
+       "use": "解鎖伊洛伊單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：伊洛伊",
+       "use": "解锁伊洛伊单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：イロヒ",
+       "use": "イロヒの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 일로이",
+       "use": "일로이의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1014",
+     "1055"
+    ],
+    "slug": "jiuyuan",
+    "names": {
+     "en": "Jiuyuan",
+     "zh-tw": "九原",
+     "zh-cn": "九原",
+     "ja": "九原",
+     "ko": "구원"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Jiuyuan",
+       "use": "Unlocks Jiuyuan's passenger seat feature. Used to invite Jiuyuan to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：九原",
+       "use": "解鎖九原副駕駛乘坐功能。可以邀請九原來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：九原",
+       "use": "解锁九原副驾驶乘坐功能。可以邀请九原来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：九原",
+       "use": "九原の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に九原を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 구원",
+       "use": "구원의 조수석 탑승 기능이 해제된다. 구원을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Jiuyuan",
+       "use": "Unlocks Jiuyuan's basic interaction actions. Used to invite Jiuyuan to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：九原",
+       "use": "解鎖九原基礎交互動作，可邀請九原來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：九原",
+       "use": "解锁九原基础交互动作，可邀请九原来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：九原",
+       "use": "九原との基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 구원",
+       "use": "구원의 기본 상호작용 모션 해제, 구원을 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Jiuyuan",
+       "use": "Unlocks Jiuyuan's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：九原",
+       "use": "解鎖九原特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：九原",
+       "use": "解锁九原特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "親友の証：九原",
+       "use": "九原の特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 구원",
+       "use": "구원의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Jiuyuan",
+       "use": "Unlocks bike rides with Jiuyuan."
+      },
+      "zh-tw": {
+       "name": "單車之約：九原",
+       "use": "解鎖九原單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：九原",
+       "use": "解锁九原单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：九原",
+       "use": "九原の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 구원",
+       "use": "구원의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1004"
+    ],
+    "slug": "lacrimosa",
+    "names": {
+     "en": "Lacrimosa",
+     "zh-tw": "安魂曲",
+     "zh-cn": "安魂曲",
+     "ja": "レクイエム",
+     "ko": "라크리모사"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Lacrimosa",
+       "use": "Unlocks Lacrimosa's passenger seat feature. Used to invite Lacrimosa to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：安魂曲",
+       "use": "解鎖安魂曲副駕駛乘坐功能。可以邀請安魂曲來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：安魂曲",
+       "use": "解锁安魂曲副驾驶乘坐功能。可以邀请安魂曲来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：レクイエム",
+       "use": "レクイエムの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にレクイエムを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 라크리모사",
+       "use": "라크리모사의 조수석 탑승 기능이 해제된다. 라크리모사를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Lacrimosa",
+       "use": "Unlocks Lacrimosa's basic interaction actions. Used to invite Lacrimosa to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：安魂曲",
+       "use": "解鎖安魂曲基礎交互動作，可邀請安魂曲來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：安魂曲",
+       "use": "解锁安魂曲基础交互动作，可邀请安魂曲来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：レクイエム",
+       "use": "レクイエムとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 라크리모사",
+       "use": "라크리모사의 기본 상호작용 모션 해제, 라크리모사를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Lacrimosa",
+       "use": "Unlocks Lacrimosa's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：安魂曲",
+       "use": "解鎖安魂曲特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：安魂曲",
+       "use": "解锁安魂曲特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "親友の証：レクイエム",
+       "use": "レクイエムの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 라크리모사",
+       "use": "라크리모사의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Lacrimosa",
+       "use": "Unlocks Lacrimosa's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：安魂曲",
+       "use": "解鎖安魂曲特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：安魂曲",
+       "use": "解锁安魂曲特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：レクイエム",
+       "use": "レクイエムの特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 라크리모사",
+       "use": "라크리모사의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Lacrimosa",
+       "use": "Unlocks bike rides with Lacrimosa."
+      },
+      "zh-tw": {
+       "name": "單車之約：安魂曲",
+       "use": "解鎖安魂曲單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：安魂曲",
+       "use": "解锁安魂曲单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：レクイエム",
+       "use": "レクイエムの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 라크리모사",
+       "use": "라크리모사의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1072"
+    ],
+    "slug": "linko",
+    "names": {
+     "en": "Linko",
+     "zh-tw": "靈可",
+     "zh-cn": "灵可",
+     "ja": "リンコ",
+     "ko": "링코"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Linko",
+       "use": "Unlocks Linko's passenger seat feature. Used to invite Linko to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：靈可",
+       "use": "解鎖靈可副駕駛乘坐功能。可以邀請靈可來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：灵可",
+       "use": "解锁灵可副驾驶乘坐功能。可以邀请灵可来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：リンコ",
+       "use": "リンコの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にリンコを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 링코",
+       "use": "링코의 조수석 탑승 기능이 해제된다. 링코를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Linko",
+       "use": "Unlocks Linko's basic interaction actions. Used to invite Linko to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：靈可",
+       "use": "解鎖靈可基礎交互動作，可邀請靈可來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：灵可",
+       "use": "解锁灵可基础交互动作，可邀请灵可来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：リンコ",
+       "use": "リンコとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 링코",
+       "use": "링코의 기본 상호작용 모션 해제, 링코를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Linko",
+       "use": "Unlocks Linko's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：靈可",
+       "use": "解鎖靈可特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：灵可",
+       "use": "解锁灵可特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：リンコ",
+       "use": "リンコの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 링코",
+       "use": "링코의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Linko",
+       "use": "Unlocks Linko's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：靈可",
+       "use": "解鎖靈可特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：灵可",
+       "use": "解锁灵可特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：リンコ",
+       "use": "リンコの特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 링코",
+       "use": "링코의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Linko",
+       "use": "Unlocks bike rides with Linko."
+      },
+      "zh-tw": {
+       "name": "單車之約：靈可",
+       "use": "解鎖靈可單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：灵可",
+       "use": "解锁灵可单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：リンコ",
+       "use": "リンコの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 링코",
+       "use": "링코의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1019"
+    ],
+    "slug": "mint",
+    "names": {
+     "en": "Mint",
+     "zh-tw": "薄荷",
+     "zh-cn": "薄荷",
+     "ja": "ミント",
+     "ko": "민트"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Mint",
+       "use": "Unlocks Mint's passenger seat feature. Used to invite Mint to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：薄荷",
+       "use": "解鎖薄荷副駕駛乘坐功能。可以邀請薄荷來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：薄荷",
+       "use": "解锁薄荷副驾驶乘坐功能。可以邀请薄荷来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ミント",
+       "use": "ミントの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にミントを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 민트",
+       "use": "민트의 조수석 탑승 기능이 해제된다. 민트를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Mint",
+       "use": "Unlocks Mint's basic interaction actions. Used to invite Mint to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：薄荷",
+       "use": "解鎖薄荷基礎交互動作，可邀請薄荷來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：薄荷",
+       "use": "解锁薄荷基础交互动作，可邀请薄荷来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：ミント",
+       "use": "ミントとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 민트",
+       "use": "민트의 기본 상호작용 모션 해제, 민트를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Mint",
+       "use": "Unlocks Mint's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：薄荷",
+       "use": "解鎖薄荷特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：薄荷",
+       "use": "解锁薄荷特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "親友の証：ミント",
+       "use": "ミントの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 민트",
+       "use": "민트의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Mint",
+       "use": "Unlocks Mint's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：薄荷",
+       "use": "解鎖薄荷特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：薄荷",
+       "use": "解锁薄荷特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：ミント",
+       "use": "ミントの特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 민트",
+       "use": "민트의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Mint",
+       "use": "Unlocks bike rides with Mint."
+      },
+      "zh-tw": {
+       "name": "單車之約：薄荷",
+       "use": "解鎖薄荷單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：薄荷",
+       "use": "解锁薄荷单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ミント",
+       "use": "ミントの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 민트",
+       "use": "민트의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1010"
+    ],
+    "slug": "nanally",
+    "names": {
+     "en": "Nanally",
+     "zh-tw": "娜娜莉",
+     "zh-cn": "娜娜莉",
+     "ja": "ナナリ",
+     "ko": "나나리"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Nanally",
+       "use": "Unlocks Nanally's passenger seat feature. Used to invite Nanally to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：娜娜莉",
+       "use": "解鎖娜娜莉副駕駛乘坐功能。可以邀請娜娜莉來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：娜娜莉",
+       "use": "解锁娜娜莉副驾驶乘坐功能。可以邀请娜娜莉来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：ナナリ",
+       "use": "ナナリの助手席搭乗機能を解放。「雀荘ジャン」で同じ卓にナナリを招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 나나리",
+       "use": "나나리의 조수석 탑승 기능이 해제된다. 나나리를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Nanally",
+       "use": "Unlocks Nanally's basic interaction actions. Used to invite Nanally to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：娜娜莉",
+       "use": "解鎖娜娜莉基礎交互動作，可邀請娜娜莉來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：娜娜莉",
+       "use": "解锁娜娜莉基础交互动作，可邀请娜娜莉来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：ナナリ",
+       "use": "ナナリとの基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 나나리",
+       "use": "나나리의 기본 상호작용 모션 해제, 나나리를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Nanally",
+       "use": "Unlocks Nanally's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：娜娜莉",
+       "use": "解鎖娜娜莉特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：娜娜莉",
+       "use": "解锁娜娜莉特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "親友の証：ナナリ",
+       "use": "ナナリの特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 나나리",
+       "use": "나나리의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Nanally",
+       "use": "Unlocks Nanally's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：娜娜莉",
+       "use": "解鎖娜娜莉特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：娜娜莉",
+       "use": "解锁娜娜莉特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：ナナリ",
+       "use": "ナナリの特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 나나리",
+       "use": "나나리의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Nanally",
+       "use": "Unlocks bike rides with Nanally."
+      },
+      "zh-tw": {
+       "name": "單車之約：娜娜莉",
+       "use": "解鎖娜娜莉單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：娜娜莉",
+       "use": "解锁娜娜莉单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：ナナリ",
+       "use": "ナナリの相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 나나리",
+       "use": "나나리의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1003"
+    ],
+    "slug": "sakiri",
+    "names": {
+     "en": "Sakiri",
+     "zh-tw": "早霧",
+     "zh-cn": "早雾",
+     "ja": "早霧",
+     "ko": "사키리"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Sakiri",
+       "use": "Unlocks Sakiri's passenger seat feature. Used to invite Sakiri to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：早霧",
+       "use": "解鎖早霧副駕駛乘坐功能。可以邀請早霧來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：早雾",
+       "use": "解锁早雾副驾驶乘坐功能。可以邀请早雾来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：早霧",
+       "use": "早霧の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に早霧を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 사키리",
+       "use": "사키리의 조수석 탑승 기능이 해제된다. 사키리를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Sakiri",
+       "use": "Unlocks Sakiri's basic interaction actions. Used to invite Sakiri to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：早霧",
+       "use": "解鎖早霧基礎交互動作，可邀請早霧來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：早雾",
+       "use": "解锁早雾基础交互动作，可邀请早雾来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：早霧",
+       "use": "早霧の基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 사키리",
+       "use": "사키리의 기본 상호작용 동작 해제, 사키리를 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Sakiri",
+       "use": "Unlocks Sakiri's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：早霧",
+       "use": "解鎖早霧特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：早雾",
+       "use": "解锁早雾特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：早霧",
+       "use": "早霧の特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 사키리",
+       "use": "사키리의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Sakiri",
+       "use": "Unlocks bike rides with Sakiri."
+      },
+      "zh-tw": {
+       "name": "單車之約：早霧",
+       "use": "解鎖早霧單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：早雾",
+       "use": "解锁早雾单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：早霧",
+       "use": "早霧の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 사키리",
+       "use": "사키리의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1076"
+    ],
+    "slug": "shinku",
+    "names": {
+     "en": "Shinku",
+     "zh-tw": "真紅",
+     "zh-cn": "真红",
+     "ja": "真紅",
+     "ko": "신쿠"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Shinku",
+       "use": "Unlocks Shinku's passenger seat feature. Used to invite Shinku to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：真紅",
+       "use": "解鎖真紅副駕駛乘坐功能。可以邀請真紅來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：真红",
+       "use": "解锁真红副驾驶乘坐功能。可以邀请真红来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：真紅",
+       "use": "真紅の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に真紅を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 신쿠",
+       "use": "신쿠의 조수석 탑승 기능이 해제된다. 신쿠를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Shinku",
+       "use": "Unlocks Shinku's basic interaction actions. Used to invite Shinku to visit your home. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "意氣相投：真紅",
+       "use": "解鎖真紅基礎交互動作，可邀請真紅來家做客。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "意气相投：真红",
+       "use": "解锁真红基础交互动作，可邀请真红来家做客。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "意気投合：真紅",
+       "use": "真紅との基本インタラクションおよび自宅への招待機能、ならびに都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "의기투합: 신쿠",
+       "use": "신쿠의 기본 상호작용 모션 해제, 신쿠를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Shinku",
+       "use": "Unlocks Shinku's special interaction actions. Unlocks the City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "至交密友：真紅",
+       "use": "解鎖真紅特殊交互動作。解鎖都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "至交密友：真红",
+       "use": "解锁真红特殊交互动作。解锁都市偕游事件。"
+      },
+      "ja": {
+       "name": "無二の親友：真紅",
+       "use": "真紅の特殊インタラクションと都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 신쿠",
+       "use": "신쿠의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Shinku",
+       "use": "Unlocks Shinku's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：真紅",
+       "use": "解鎖真紅特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：真红",
+       "use": "解锁真红特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：真紅",
+       "use": "真紅の特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 신쿠",
+       "use": "신쿠의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Shinku",
+       "use": "Unlocks bike rides with Shinku."
+      },
+      "zh-tw": {
+       "name": "單車之約：真紅",
+       "use": "解鎖真紅單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：真红",
+       "use": "解锁真红单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：真紅",
+       "use": "真紅の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 신쿠",
+       "use": "신쿠의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1008"
+    ],
+    "slug": "skia",
+    "names": {
+     "en": "Skia",
+     "zh-tw": "翳",
+     "zh-cn": "翳",
+     "ja": "翳",
+     "ko": "스키아"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Skia",
+       "use": "Used to invite Skia to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：翳",
+       "use": "可以邀請翳來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：翳",
+       "use": "可以邀请翳来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：翳",
+       "use": "「雀荘ジャン」で同じ卓に翳を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 스키아",
+       "use": "스키아를 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Skia",
+       "use": "Unlocks Skia's basic interaction actions. Used to invite Skia to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：翳",
+       "use": "解鎖翳基礎交互動作，可邀請翳來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：翳",
+       "use": "解锁翳基础交互动作，可邀请翳来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：翳",
+       "use": "翳の基本アクションが解放され、家に招待できる"
+      },
+      "ko": {
+       "name": "의기투합: 스키아",
+       "use": "스키아의 기본 상호작용 동작 해제, 스키아를 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Skia",
+       "use": "Unlocks Skia's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：翳",
+       "use": "解鎖翳特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：翳",
+       "use": "解锁翳特殊交互动作。"
+      },
+      "ja": {
+       "name": "親友の証：翳",
+       "use": "翳の特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 스키아",
+       "use": "스키아의 특수 상호작용 동작이 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Skia",
+       "use": "Unlocks bike rides with Skia."
+      },
+      "zh-tw": {
+       "name": "單車之約：翳",
+       "use": "解鎖翳單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：翳",
+       "use": "解锁翳单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：翳",
+       "use": "翳の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 스키아",
+       "use": "스키아의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   },
+   {
+    "ids": [
+     "1036"
+    ],
+    "slug": "zankou",
+    "names": {
+     "en": "Zankou",
+     "zh-tw": "殘虹",
+     "zh-cn": "残虹",
+     "ja": "残虹",
+     "ko": "잔홍"
+    },
+    "stages": {
+     "1": {
+      "en": {
+       "name": "Acquainted: Zankou",
+       "use": "Unlocks Zankou's passenger seat feature. Used to invite Zankou to compete in Little Sparrow."
+      },
+      "zh-tw": {
+       "name": "相逢初識：殘虹",
+       "use": "解鎖殘虹副駕駛乘坐功能。可以邀請殘虹來「小小麻雀」同台競技。"
+      },
+      "zh-cn": {
+       "name": "相逢初识：残虹",
+       "use": "解锁残虹副驾驶乘坐功能。可以邀请残虹来「小小麻雀」同台竞技。"
+      },
+      "ja": {
+       "name": "初めての出会い：残虹",
+       "use": "残虹の助手席搭乗機能を解放。「雀荘ジャン」で同じ卓に残虹を招待できる。"
+      },
+      "ko": {
+       "name": "인연의 시작: 잔홍",
+       "use": "잔홍의 조수석 탑승 기능이 해제된다. 잔홍을 「마쨩」에 초대해 대결할 수 있다."
+      }
+     },
+     "2": {
+      "en": {
+       "name": "Familiar: Zankou",
+       "use": "Unlocks Zankou's basic interaction actions. Used to invite Zankou to visit your home."
+      },
+      "zh-tw": {
+       "name": "意氣相投：殘虹",
+       "use": "解鎖殘虹基礎交互動作，可邀請殘虹來家做客。"
+      },
+      "zh-cn": {
+       "name": "意气相投：残虹",
+       "use": "解锁残虹基础交互动作，可邀请残虹来家做客。"
+      },
+      "ja": {
+       "name": "意気投合：残虹",
+       "use": "残虹の基本アクションが解放され、家に招待できる。"
+      },
+      "ko": {
+       "name": "의기투합: 잔홍",
+       "use": "잔홍의 기본 상호작용 모션 해제, 잔홍을 집으로 초대할 수 있게 된다."
+      }
+     },
+     "3": {
+      "en": {
+       "name": "Close Friends: Zankou",
+       "use": "Unlocks Zankou's special interaction actions."
+      },
+      "zh-tw": {
+       "name": "至交密友：殘虹",
+       "use": "解鎖殘虹特殊交互動作。"
+      },
+      "zh-cn": {
+       "name": "至交密友：残虹",
+       "use": "解锁残虹特殊交互动作。"
+      },
+      "ja": {
+       "name": "無二の親友：残虹",
+       "use": "残虹の特殊インタラクションを解放。"
+      },
+      "ko": {
+       "name": "깊은 우정: 잔홍",
+       "use": "잔홍의 특수 상호작용 모션이 해제된다."
+      }
+     },
+     "4": {
+      "en": {
+       "name": "Heartbond: Zankou",
+       "use": "Unlocks Zankou's special City Hangouts event."
+      },
+      "zh-tw": {
+       "name": "契心之交：殘虹",
+       "use": "解鎖殘虹特殊都市偕遊事件。"
+      },
+      "zh-cn": {
+       "name": "契心之交：残虹",
+       "use": "解锁残虹特殊都市偕游事件。"
+      },
+      "ja": {
+       "name": "魂の親友：残虹",
+       "use": "残虹の特別な都市散策イベントを解放。"
+      },
+      "ko": {
+       "name": "각별한 사이: 잔홍",
+       "use": "잔홍의 특별 도시 산책 이벤트가 해제된다."
+      }
+     },
+     "bike": {
+      "en": {
+       "name": "Bike Pass: Zankou",
+       "use": "Unlocks bike rides with Zankou."
+      },
+      "zh-tw": {
+       "name": "單車之約：殘虹",
+       "use": "解鎖殘虹單車乘坐功能。"
+      },
+      "zh-cn": {
+       "name": "单车之约：残虹",
+       "use": "解锁残虹单车乘坐功能。"
+      },
+      "ja": {
+       "name": "相乗りの絆：残虹",
+       "use": "残虹の相乗り機能を解放。"
+      },
+      "ko": {
+       "name": "자전거 승차권: 잔홍",
+       "use": "잔홍의 자전거 탑승 기능이 해제된다."
+      }
+     }
+    }
+   }
+  ]
+ },
+ "exploration": {
+  "portable": [
+   {
+    "id": "PortableVision_Anomaly_058",
+    "en": {
+     "name": "The Guide",
+     "use": "Summons The Guide, your companion to nearby treasures. Follow its lead, and fortune is sure to follow.",
+     "text": "Initially, The Guide was discovered during a rescue operation. An Anomaly Hunter who got lost in the wilderness encountered a floating ring of smoke in the dim forest. It silently shifted shapes, guiding the Hunter and leading him out of danger. Today, these smoke ring-shaped Guides can be seen everywhere, deployed in large shopping malls and tourist attractions, replacing traditional store assistants. When someone asks for directions, The Guide always knows a shortcut… though not necessarily a safe one."
+    },
+    "zh-tw": {
+     "name": "嚮導",
+     "use": "使用後召喚「嚮導」，「嚮導」將為你指引附近心儀之物的所在。跟著嚮導走，寶貝少不了。",
+     "text": "最初，「嚮導」被發現於一場營救事件——某位在野外迷路的異象獵人，在昏暗的樹林裡遇見了一團漂浮的環形煙圈，它無聲地變換著形狀，為獵人指引方向，帶他走出絕境。如今，這些煙圈形態的「嚮導」已隨處可見，被投放至大型商場與旅遊景點，取代了傳統的銷售員。當有人詢問位置時，嚮導總知道捷徑……雖然不一定是安全的。"
+    },
+    "zh-cn": {
+     "name": "向导",
+     "use": "使用后召唤「向导」，「向导」将为你指引附近心仪之物的所在。跟着向导走，宝贝少不了。",
+     "text": "最初，「向导」被发现于一场营救事件——某位在野外迷路的异象猎人，在昏暗的树林里遇见了一团漂浮的环形烟圈，它无声地变换着形状，为猎人指引方向，带他走出绝境。如今，这些烟圈形态的「向导」已随处可见，被投放至大型商场与旅游景点，取代了传统的导购员。当有人询问位置时，向导总知道捷径……虽然不一定是安全的。"
+    },
+    "ja": {
+     "name": "旅先案内人",
+     "use": "使用すると「旅先案内人」を召喚できる。「旅先案内人」は近くにあるお目当てのアイテムの在り処を指し示してくれるので、ついていけば、お宝ゲットに間違いなし。",
+     "text": "「旅先案内人」は最初、とある救助現場で発見された。当時、野外で道に迷った異象ハンターは、暗い森の中でふよふよと浮かぶ輪っかの形をした煙を見つけた。煙は形を変えながらハンターに道を指し示し、彼を絶体絶命の状況から救い出してくれた。今となっては、このような煙の形をした「旅先案内人」は至る所で、その姿を見られるようになった。彼らは大型のショッピングモールや観光スポットに配属され、今までの人間の案内役に取って代わった。場所が分からなくなった時、旅先案内人はいつだって近道を案内してくれる。しかしまあ、その道が、安全とは限らないが…"
+    },
+    "ko": {
+     "name": "가이드",
+     "use": "사용 시 「가이드」를 소환한다. 「가이드」는 근처의 마음에 드는 물건의 위치를 알려준다. 가이드를 따라가면 보물을 얻을 수 있을 것이다.",
+     "text": "「가이드」는 한 구조 사건에서 처음 발견되었다. 어두운 숲에서 길을 잃은 이상 헌터가 둥실둥실 떠다니는 동그란 고리 모양 연기를 처음 발견했는데, 고리가 조용히 모양을 바꾸어가며 방향을 알려주었고, 절체절명의 위기에서 그를 구해냈다고 한다. 현재 고리 모양의 「가이드」는 어디서나 쉽게 볼 수 있으며, 대형 쇼핑몰과 관광지에 투입되어 기존의 구매 상담원 역할을 대신하고 있다. 누군가 길을 물으면 가이드는 항상 가장 빠른 길을 알려주는데… 항상 안전한 건 아니다."
+    }
+   },
+   {
+    "id": "PortableVision_Anomaly_010",
+    "en": {
+     "name": "Fluffy",
+     "use": "Summons Fluffy, a zero-tolerance companion who immediately counterattacks when provoked. Watch as Fluffy transforms into a muscular battle rabbit, delivering powerful, loving hooks.",
+     "text": "Fluffy is a docile Anomaly creature that resembles a white rabbit in appearance. It survives by feeding on cotton textiles and makes \"fluff fluff\" sounds, often appearing in groups during sunny afternoons. Blankets \"processed\" by Fluffy become exceptionally soft and warm, providing deep, restful sleep. Under normal circumstances, Fluffy poses no threat. However, it is extremely sensitive to flames. Once exposed to burning, it triggers a \"rage mode\" where its originally gentle appearance completely breaks down in fury, replaced by endless anger and iron fists."
+    },
+    "zh-tw": {
+     "name": "棉絨絨",
+     "use": "使用後可以召喚「棉絨絨」，它們的忍耐值為零，受到攻擊後會原地反擊，化身肌肉猛兔，使出愛的勾拳。",
+     "text": "「棉絨絨」是一種外形酷似白色兔子的溫馴異象生物，依賴棉織品而生，會發出「棉棉~棉棉」的聲音，常在陽光充足的午後成群出現。被棉絨絨「加工」後的被子，會格外蓬鬆溫暖，令人酣睡好夢，因此正常情況下，棉絨絨不存在威脅。但其對火焰極度敏感，一旦遭遇灼燒便會觸發「狂暴化」，原本溫馴的外表會在暴怒中徹底崩解，取而代之的是無窮的憤怒與鐵拳。"
+    },
+    "zh-cn": {
+     "name": "棉绒绒",
+     "use": "使用后可以召唤「棉绒绒」，它们的忍耐值为零，受到攻击后会原地反击，化身肌肉猛兔，使出爱的勾拳。",
+     "text": "「棉绒绒」是一种外形酷似白色兔子的温顺异象生物，依赖棉织品而生，会发出「棉棉~棉棉」的声音，常在阳光充足的午后成群出现。被棉绒绒「加工」后的被子，会格外蓬松温暖，令人酣睡好梦，因此正常情况下，棉绒绒不存在威胁。但其对火焰极度敏感，一旦遭遇灼烧便会触发「狂暴化」，原本温顺的外表会在暴怒中彻底崩解，取而代之的是无穷的愤怒与铁拳。"
+    },
+    "ja": {
+     "name": "モフモフ",
+     "use": "使用すると「モフモフ」を召喚できる。暴力に耐性がないため、攻撃を受けるとムキムキラビットに姿を変え、愛の鉄拳で反撃を繰り出す。",
+     "text": "「モフモフ」は、姿が白ウサギに酷似している異象だ。コットン製品を頼りに生きる彼らは、「モフンモフン～」と鳴き声を上げながら、よく日差しが気持ちいい午後に群れを成して現れる。モフモフに「加工」された布団は格別にふわふわで温かくなり、被ればすやすやと眠れることができる。この特徴から分かるように、通常、モフモフには脅威性はない。しかし彼らは火に極めて敏感であり、少しでも炎に触れれば、たちまち「凶暴化」してしまう。そうなると、温厚でおとなしい姿は見る影もなくなってしまい、それに取って代わるのは、消せない怒りと、鉄拳の制裁だ。"
+    },
+    "ko": {
+     "name": "몽글몽글",
+     "use": "사용 시 「몽글몽글」을 소환한다. 맷집이 전혀 없어 공격에 맞는 즉시 근육 토끼로 변신하며, 사랑의 훅으로 반격한다.",
+     "text": "「몽글몽글」은 하얀 토끼를 닮은 온순한 이상 생물로 면직물에 붙어 산다. 「몽글~ 몽글~」하는 소리를 내며 햇살이 나른한 오후에는 무리를 지어 나타나기도 한다. 몽글몽글을 가공해서 만든 이불은 포근하고 따뜻해 깊은 잠을 자게 해준다. 평상시 몽글몽글은 위협적이지 않지만, 불에 극도로 민감해 불을 만나면 「광폭화」한다. 온순하던 모습은 자취를 감추고 끝없는 분노와 폭력이 그 자리를 채운다."
+    }
+   },
+   {
+    "id": "PortableVision_Anomaly_041",
+    "en": {
+     "name": "Cheese",
+     "use": "Summons Cheese. Snap the shutter, and the world freezes—time stops, and silence falls. This \"still photograph\" effect can only be used once. No retakes.",
+     "text": "Cheese looks just like a camera, but when you press the shutter, it instantly freezes all living beings within the shooting range in a state of time suspension. Their bodies cannot move and their consciousness falls silent, as if trapped within a single frozen frame. Cheese is a one-time-use Anomaly that immediately disappears after use. Ordinary people are severely affected by Cheese, with freeze duration lasting up to dozens of hours, and they completely lose their memory afterward, only vaguely recalling a blinding flash. Some Espers are only frozen for a few minutes and can clearly recall all details before the shot, including the identity of the camera holder. Due to its potential uses including assassination, escape, and hostage situations, ordinary people have no access to it, and it currently circulates mainly in underground market bounty trades."
+    },
+    "zh-tw": {
+     "name": "起司",
+     "use": "使用後可以召喚「起司」，快門一響，萬物定格，時光停駐，靜默一切。但把世界定格成靜止照片的效果僅有一次，絕無重拍機會。",
+     "text": "「起司」外形酷似照相機，按下快門時，可使拍攝範圍內所有生物都瞬間陷入「時間停滯」狀態——身體無法移動，意識陷入沉寂，恍若被囚禁於一幀靜止的畫面中。起司是一次性異象，使用後會立刻泯除，普通人受「起司」影響嚴重，定格時間可長達數十小時，且事後完全喪失記憶，只能模糊記起刺眼的閃光燈。部分異能者僅會被定格住幾分鐘，且能清晰回憶起拍攝前的全部細節，包括相機持有者的身份。因其潛在用途包括暗殺、逃脫和挾制，普通人無緣得見，現主要流通於地下市場的懸賞交易中。"
+    },
+    "zh-cn": {
+     "name": "起司",
+     "use": "使用后可以召唤「起司」，快门一响，万物定格，时光停驻，静默一切。但把世界定格成静止照片的效果仅有一次，绝无重拍机会。",
+     "text": "「起司」外形酷似照相机，按下快门时，可使拍摄范围内所有生物都瞬间陷入「时间停滞」状态——身体无法移动，意识陷入沉寂，恍若被囚禁于一帧静止的画面中。起司是一次性异象，使用后会立刻泯除，普通人受「起司」影响严重，定格时间可长达数十小时，且事后完全丧失记忆，只能模糊记起刺眼的闪光灯。部分异能者仅会被定格住几分钟，且能清晰回忆起拍摄前的全部细节，包括相机持有者的身份。因其潜在用途包括暗杀、逃脱和挟制，普通人无缘得见，现主要流通于地下市场的悬赏交易中。"
+    },
+    "ja": {
+     "name": "チーズ",
+     "use": "使用すると「チーズ」を召喚できる。パシャっとシャッター音が鳴ると、何もかもが動きを止め、時間さえも止まり、静寂が辺りを包む。しかし、世界を静止画に閉じ込めるチャンスは1回だけだ。撮り直しはできないぞ。",
+     "text": "「チーズ」の外見はカメラにそっくりで、シャッターを押せば、撮影範囲内にいるすべての生物を「時間停止」状態に陥らせることができる。この状態になった人は、体を動かせず、思考も止まってしまい、まるで静止画の中に閉じ込められたようになってしまう。チーズは使い捨てタイプの異象で、使用するとすぐに排除されてしまう。一般人はその影響を強く受ける傾向にあり、長ければ数十時間時間が止まってしまう。その上、その間の記憶を完全に失い、ぼんやりと、目を刺すようなフラッシュの光しか覚えていない。一方で、一部の異能者はたとえ時間を止められてもせいぜい何分間のみで、しかも撮影前のことを事細かに覚えていられる。もちろん、カメラの持ち主のことも。この異象は暗殺や、脱獄、そして拉致などに悪用されるリスクがあるため、普通の人がお目にかかれることはまずなく、主に闇市の取引や懸賞などでしか手に入れることができない。"
+    },
+    "ko": {
+     "name": "치즈",
+     "use": "사용 시 「치즈」를 소환한다. 셔터가 눌리면 모든 것이 스톱 상태가 되고, 시간이 멈추며 고요해진다. 하지만 세상을 정지된 사진처럼 스톱시키는 효과는 단 한 번 뿐, 재촬영의 기회는 없다.",
+     "text": "「치즈」의 외형은 카메라와 비슷하다. 셔터를 누르면 촬영 범위 내에 있는 모든 생물이 순간 「시간 정지」 상태에 빠져 몸을 움직일 수 없게 되며, 의식도 멈춰 정지 화면에 갇힌 듯한 느낌을 받는다. 치즈는 일회용 이상으로, 사용 즉시 소멸한다. 일반인은 「치즈」의 영향을 심하게 받아 스톱 시간이 길게는 수십 시간 지속되며 완전히 기억을 잃고 눈부신 플래시 빛만 희미하게 기억한다. 일부 이능력자는 몇 분 동안만 스톱 상태에 머물고, 카메라 소유자의 정체 등 촬영 직전의 모든 세부 사항을 선명하게 기억할 수 있다. 암살, 탈출, 협박 등 악용 위험이 있어 일반인은 접하기 쉽지 않으며, 주로 암시장에서 현상금 거래를 통해 유통된다."
+    }
+   },
+   {
+    "id": "PortableVision_Anomaly_059",
+    "en": {
+     "name": "Screaming Airwaves",
+     "use": "Summons Screaming Airwaves, infusing sound with a vintage texture. Every note and whisper carries the stories of time itself.",
+     "text": "This Anomaly product radio, wrapped in old vacuum tubes and frequency-hopping sparks, is forever searching for music that's \"not vintage enough.\" When it captures melancholic melodies, its rusty knobs spin wildly, brutally transforming songs into the distinctive vintage crackle of vinyl records. Those \"popping bean sounds\" that enchant old music fans are the frequencies the radio preserves for distorted romance - the years that never rusted in time's torrential flow."
+    },
+    "zh-tw": {
+     "name": "尖叫電波",
+     "use": "使用後召喚「尖叫電波」，為音訊鍍上復古質感，每段被電波撫摸過的聲音，都在講述一個關於時間的故事。",
+     "text": "這台纏繞著老式真空管與跳頻火花的異象製品收音機，永遠在尋找「不夠復古」的音樂。當它捕捉到憂鬱旋律時，生銹的旋鈕會瘋狂自轉，將曲子暴改成黑膠唱片特有的復古底噪。那些讓老樂迷沉醉的「炒豆子雜音」，是收音機為失真的浪漫保留的頻率，是時間洪流裡不曾銹蝕的歲月。"
+    },
+    "zh-cn": {
+     "name": "尖叫电波",
+     "use": "使用后召唤「尖叫电波」，为音频镀上复古质感，每段被电波抚摸过的声音，都在讲述一个关于时间的故事。",
+     "text": "这台缠绕着老式真空管与跳频火花的异象制品收音机，永远在寻找「不够复古」的音乐。当它捕捉到忧郁旋律时，生锈的旋钮会疯狂自转，将曲子暴改成黑胶唱片特有的复古底噪。那些让老乐迷沉醉的「炒豆子杂音」，是收音机为失真的浪漫保留的频率，是时间洪流里不曾锈蚀的岁月。"
+    },
+    "ja": {
+     "name": "叫ぶ電波",
+     "use": "使用すると「叫ぶ電波」を召喚できる。このラジオは、音にレトロの質感を付け足す。その電波に触れられた音はみんな、時間の物語を口ずさむ。",
+     "text": "この旧式の真空管と周波数ホッピングの火花を周囲に纏った異象ラジオは、絶えず「レトロ加減が足りない」音楽を探している。ひとたび切なげなメロディーを捕捉すると、錆びたつまみは狂ったように回り、曲にレコード特有のノイズを上乗せし、レトロ感たっぷりな仕様に変えてしまう。あのシャリシャリとした「雑音」は、ラジオが色褪せた浪漫のために大切に保管したノスタルジーであり、時間の洪水の中でいつまでも錆びない歳月の生き写しだ。"
+    },
+    "ko": {
+     "name": "비명 송출기",
+     "use": "사용 시 「비명 송출기」를 소환한다. 음성에 레트로한 느낌을 입힐 수 있다. 전파의 손길을 받은 모든 소리는 시간에 관한 이야기를 전하고 있다.",
+     "text": "구식 진공관과 주파수 도약의 불꽃으로 뒤엉킨 이상 제품 라디오. 영원히 「덜 레트로한」음악을 찾아 헤맨다. 우울한 선율을 포착하면 녹슨 노브가 미친 듯이 회전하며 레코드판 특유의 레트로 노이즈를 넣어 곡을 바꿔버린다. 오래된 음악 팬들이 열광하는 「콩 볶는 소리」는 왜곡된 낭만을 위해 라디오가 남겨둔 주파수이며, 시간의 흐름 속에서도 녹슬지 않은 세월이다."
+    }
+   },
+   {
+    "id": "PortableVision_Anomaly_060",
+    "en": {
+     "name": "Peepy's Sunglasses",
+     "use": "A mysterious pair of sunglasses with lenses that gleam faintly, carefully collected by Peepy.",
+     "text": "In the unnoticed cracks of walls dwells an anomaly called \"Peepy.\" It has no complete form, and no one can even describe its outline. All witnesses can confirm is a single eye hiding behind the wall cracks. Peepy is obsessed with observing the minutiae of human life: steam rising from breakfast stalls, lovers' hesitant fingertips under streetlights, drunkards mumbling profanities at trash cans… All these vivid moments of life give it a kind of warm, tingling sensation. Unfortunately, this careful voyeurism is always perceived as an intrusion, followed by screams and angry shouts. Now… Peepy has gotten smarter. It has collected a pile of sunglasses, convinced they're the perfect disguise, fantasizing that it's wearing them and boldly blending into the bustling crowds."
+    },
+    "zh-tw": {
+     "name": "窺窺的墨鏡",
+     "use": "一副神秘的墨鏡，鏡片泛著微光，由「窺窺」精心收藏。",
+     "text": "無人注意的牆縫裡，寄居著名為「窺窺」的異象，它沒有完整的形體，甚至沒人說得清它的輪廓，因為目擊者所能確認的，只有一隻躲在牆縫後的眼睛。「窺窺」癡迷於觀察人類生活的細枝末節：早餐攤蒸騰的熱氣、情侶在路燈下欲言又止的指尖、醉漢對著垃圾桶碎念的髒話……這些有活力的生活都讓它感到某種溫暖的癢意。可惜這種小心翼翼的窺視，總會被人當成一種冒犯，隨後發出驚叫與怒叱。現在……「窺窺」學聰明了，它收藏了一堆墨鏡，篤定這是完美的偽裝，幻想自己正戴著它們，坦然地融進這熙攘的人群。"
+    },
+    "zh-cn": {
+     "name": "窥窥的墨镜",
+     "use": "一副神秘的墨镜，镜片泛着微光，由「窥窥」精心收藏。",
+     "text": "无人注意的墙缝里，寄居着名为「窥窥」的异象，它没有完整的形体，甚至没人说得清它的轮廓，因为目击者所能确认的，只有一只躲在墙缝后的眼睛。「窥窥」痴迷于观察人类生活的细枝末节：早餐摊蒸腾的热气、情侣在路灯下欲言又止的指尖、醉汉对着垃圾桶嘟囔的脏话……这些鲜活的生活都让它感到某种温暖的痒意。可惜这种小心翼翼的窥视，总会被人当成一种冒犯，随后发出惊叫与怒叱。现在……「窥窥」学聪明了，它收藏了一堆墨镜，笃定这是完美的伪装，幻想自己正戴着它们，坦然地融进这熙攘的人群。"
+    },
+    "ja": {
+     "name": "ノゾキュンのサングラス",
+     "use": "ほんのりと輝いている神秘的なサングラス。「ノゾキュン」の大切なコレクション。",
+     "text": "誰の気にも留められない壁の隙間の中に、「ノゾキュン」という異象が住んでいる。この異象には体がなく、その姿を上手く説明できる人はいない。目撃者によると、彼らが見えたのは、隙間の中に隠れた目だけなのだそうだ。「ノゾキュン」は人間の営みを隅々まで観察するのが大好きだ。例えば、朝市の屋台から立ち込める熱気や、恋人たちが街灯の下で愛の言葉を言い淀む時に触れ合う指先、そして、酔っ払いがゴミ箱に向かってぶつぶつとこぼす文句など…このようなイキイキとした生活の気配を感じて、ノゾキュンは温かくも、むずがゆい気分になってしまう。しかし残念ながら、いくら気付かれないように気を遣って覗きをしても、覗きに気づいた人はいつも青ざめてしまい、それから悲鳴か、怒声を上げてしまう…このような経験を経て、「ノゾキュン」は賢くなった。サングラスをたくさん集めたノゾキュンは、これで完璧にカモフラージュできると思った。そして今、サングラスをかけた自分が、堂々と賑やかな人たちの中に入る夢を見ている。"
+    },
+    "ko": {
+     "name": "빼꼼빼꼼의 선글라스",
+     "use": "렌즈에 희미한 빛을 띠는 신비로운 선글라스. 「빼꼼빼꼼」이 정성스레 소장 중이다.",
+     "text": "아무도 눈길을 주지 않는 벽의 틈새에 「빼꼼빼꼼」이라는 이상이 서식하고 있다. 완전한 형태가 없으며 그 모습을 설명할 수 있는 사람도 없다. 목격자들이 확인할 수 있는 것은 벽 틈 뒤에 숨어 있는 눈 하나뿐이다. 「빼꼼빼꼼」은 인간의 삶 구석구석을 관찰하는 데 푹 빠져 있다. 아침 노점에서 피어오르는 연기, 가로등 아래 연인들의 머뭇대는 손끝, 쓰레기통에 앞에서 욕설을 중얼거리는 취객… 생생한 일상을 지켜보며 따뜻하고 간질간질한 기분을 느낀다. 그러나 안타깝게도 이런 조심스러운 관찰은 언제나 침범으로 여겨지며, 비명과 분노를 자아낸다. 이제… 「빼꼼빼꼼」은 한층 더 똑똑해졌다. 잔뜩 모아둔은 선글라스를 완벽한 위장 수단이라 확신하며, 선글라스를 끼고 북적이는 사람들 속에 자연스럽게 녹아들길 꿈꾼다."
+    }
+   },
+   {
+    "id": "PortableVision_Anomaly_061",
+    "en": {
+     "name": "Empathy Eye Drops",
+     "use": "After applying the eye drops, you can temporarily enter another person's view to see the world.",
+     "text": "Drop into the left eye to see his chains, drop into the right eye to understand her loneliness. Anomaly product eye drops that, once applied, briefly allow you to enter another's view and borrow their eyes to re-examine the world. After using the eye drops, someone sitting on a park bench suddenly finds themselves on all fours, transformed into their own pet dog. Everything becomes blurry, the scenery fades, and the whole world turns dull gray. This is a dog's view after all, unable to even distinguish traffic lights. Miraculously, whenever they look at their \"self\" on the bench, everything turns bright yellow. It turns out that in a dog's eyes… their owner glows!"
+    },
+    "zh-tw": {
+     "name": "換位思考眼藥水",
+     "use": "將眼藥水滴入眼睛後，可暫時進入「其他人視角」來看世界。",
+     "text": "滴入左眼——看見他的枷鎖，滴入右眼——理解她的孤獨。異象製品滴眼淚，滴完後可短暫進入「他人視角」，借一雙眼睛，重新審視世界。滴完眼藥水後，原本坐在公園長椅上的人，突然發現自己正四腳著地，變成了自家的寵物狗。但眼前一片模糊，風景褪色，整個世界都變得灰撲撲，這就是狗的視角啊，連紅綠燈都分不清楚。但神奇的是，只要看到長椅上的「自己」，眼前就會變成明亮的黃色。原來在狗狗眼裡……主人是會發光的。"
+    },
+    "zh-cn": {
+     "name": "换位思考滴眼液",
+     "use": "将滴眼液滴入眼睛后，可暂时进入「其他人视角」来看世界。",
+     "text": "滴入左眼——看见他的枷锁，滴入右眼——理解她的孤独。异象制品滴眼泪，滴完后可短暂进入「他人视角」，借一双眼睛，重新审视世界。滴完眼药水后，原本坐在公园长椅上的人，突然发现自己正四脚着地，变成了自家的宠物狗。但眼前一片模糊，风景褪色，整个世界都变得灰扑扑，这就是狗的视角啊，连红绿灯都分不清楚。但神奇的是，只要看到长椅上的「自己」，眼前就会变成明亮的黄色。原来在狗狗眼里……主人是会发光的。"
+    },
+    "ja": {
+     "name": "視点変更目薬",
+     "use": "この目薬をさすと、「他の人の視点」で世界を見ることができる。",
+     "text": "左目に点眼すれば、彼の枷が見え、右目に点眼すれば、彼女の孤独を理解できてしまう。この異象製品の目薬を点眼すると、短い間、「他者の視点」になることができ、他者の目を借りて、全く違う見方で世界を再発見できる。例えば、公園のベンチに座っていた人が目薬をさすと、突然四つんばいになり、飼っている犬の視点になれる。しかしその視界はぼんやりとしていてよく見えず、世界が色褪せ、どこもかしこも灰色しか見えない。これが、犬が見えている世界か。これじゃあ、信号機の色も分からないな。しかし不思議なことに、ベンチに座っている「自分」が視界に入ると、たちまち目の前が明るく輝き出してしまう…どうやら、犬から見ると、飼い主は光って見えるようだ。"
+    },
+    "ko": {
+     "name": "역지사지 점안액",
+     "use": "눈에 점안액을 넣으면 잠시 동안 「타인의 시점」으로 세상을 볼 수 있다.",
+     "text": "왼쪽 눈에 넣으면 그의 족쇄가 보이고, 오른쪽 눈에 넣으면 그녀의 외로움을 이해할 수 있다. 이상 제품 점안액은 사용 시 잠시 「타인의 시점」이 되어 세상을 새롭게 바라볼 수 있다. 공원 벤치에 앉아 있던 사람이 점안액을 넣자, 자신이 네발로 서 있는 것을 발견했다. 자신이 키우는 개의 시점으로 본 세상은 흐릿하고 희미했으며, 온통 회색빛뿐이었다. 이게 개의 시점이구나… 신호등 색깔도 구분할 수 없구나 싶었다. 하지만 신기하게도 벤치에 앉은 「자신」만은 밝은 노란색으로 환하게 빛나고 있었다. 개의 눈에는… 주인이 빛나 보이는 모양이다."
+    }
+   },
+   {
+    "id": "PortableVision_BlueDrawing",
+    "en": {
+     "name": "Projection Blueprint",
+     "use": "Discarded blueprints from a pioneering architect that can project the user and surrounding space onto a two-dimensional plane.",
+     "text": "\"Architecture is the art of combining planes and space… If it's hard to understand, why not try looking at it from a different angle?\""
+    },
+    "zh-tw": {
+     "name": "投影圖紙",
+     "use": "出自先鋒建築設計師之手的廢案圖紙，能夠將使用者與周圍的空間投影至二維平面。",
+     "text": "「建築是平面和空間相結合的藝術……如果難以理解，不如換個角度試試看?」"
+    },
+    "zh-cn": {
+     "name": "投影图纸",
+     "use": "出自先锋建筑设计师之手的废案图纸，能够将使用者与周围的空间投影至二维平面。",
+     "text": "「建筑是平面和空间相结合的艺术……如果难以理解，不如换个角度试试看?」"
+    },
+    "ja": {
+     "name": "投影図",
+     "use": "前衛的な建築デザイナーの手による廃案図面。使用者と周囲の空間を二次元平面に投影できる。",
+     "text": "「建築とは平面と空間が融合した芸術作品だ…難しい？だったら、視点を変えて見てみようか？」"
+    },
+    "ko": {
+     "name": "투영 도면",
+     "use": "혁신적인 건축 디자이너의 손에서 나온 폐기된 도면. 사용자와 주변 공간을 2차원 평면으로 투영할 수 있다.",
+     "text": "「건축이란 평면과 공간이 결합된 예술이다… 이해하기 어려울 땐 다른 각도에서 바라봐 보자.」"
+    }
+   },
+   {
+    "id": "PortableVision_OrangeDrawing",
+    "en": {
+     "name": "Dimension-Shift Blueprint",
+     "use": "Discarded blueprints from a pioneering architect that allow the user to rotate the projection view within a two-dimensional plane.",
+     "text": "\"Isn't this art? Can't you just see things from a different angle?\""
+    },
+    "zh-tw": {
+     "name": "變維圖紙",
+     "use": "出自先鋒建築設計師之手的廢案圖紙，能夠將讓使用者在二維平面內旋轉投影的視角。",
+     "text": "「這難道不藝術嗎？你們就不能換個角度觀察一下？」"
+    },
+    "zh-cn": {
+     "name": "变维图纸",
+     "use": "出自先锋建筑设计师之手的废案图纸，能够将让使用者在二维平面内旋转投影的视角。",
+     "text": "「这难道不艺术吗？你们就不能换个角度观察一下？」"
+    },
+    "ja": {
+     "name": "次元変換図面",
+     "use": "前衛的な建築デザイナーの手による廃案図面。使用者はこの図面を使って、二次元平面で視点を回転することができる。",
+     "text": "「まさかこれが芸術じゃないって言うの？視点を変えて見てみたら？」"
+    },
+    "ko": {
+     "name": "차원 변환 도면",
+     "use": "혁신적인 건축 디자이너의 손에서 나온 폐기된 도면. 2차원 평면으로 투영한 사용자의 시점을 회전시킬 수 있다.",
+     "text": "「이게 예술이 아니라고? 시점을 바꿔서 봐봐!」"
+    }
+   },
+   {
+    "id": "PortableVision_Hospital_Smoke",
+    "en": {
+     "name": "Boom Boom Mist",
+     "use": "When activated, creates a smoke screen that blocks line of sight, then dissipates after a short time.",
+     "text": "Seems to be an Anomaly Product of Boom Boom Cloud."
+    },
+    "zh-tw": {
+     "name": "嘭嘭霧",
+     "use": "啟動後會產生阻隔視線的煙霧，並在短時間內消散。",
+     "text": "似乎是「嘭嘭朵」的異象製品。"
+    },
+    "zh-cn": {
+     "name": "嘭嘭雾",
+     "use": "激活后会产生阻隔视线的烟雾，并在短时间内消散。",
+     "text": "似乎是「嘭嘭朵」的异象制品。"
+    },
+    "ja": {
+     "name": "ポンポンミスト",
+     "use": "起動すると視界を遮る煙が発生し、短時間で消える。",
+     "text": "「ポムポムド」の異象製品らしい。"
+    },
+    "ko": {
+     "name": "붐붐 안개",
+     "use": "활성화 시 시야를 가리는 연기가 생성되었다가 이내 사라진다.",
+     "text": "「붐붐 구름」의 이상 제품인 듯하다."
+    }
+   }
+  ],
+  "battle": [
+   {
+    "id": "PortableVision_Hammer",
+    "en": {
+     "name": "Thud-Thud Hammer",
+     "use": "Taygedo's custom inflatable hammer. Use in battle to assist in attacking targets.",
+     "text": "One swing, everything, smashed flat!"
+    },
+    "zh-tw": {
+     "name": "噸噸錘",
+     "use": "塔吉多的特製充氣錘，在戰鬥中使用，協助攻擊目標。",
+     "text": "一下，全部，砸扁！"
+    },
+    "zh-cn": {
+     "name": "吨吨锤",
+     "use": "塔吉多的特制充气锤，在战斗中使用，协助攻击目标。",
+     "text": "一下，全部，砸扁！"
+    },
+    "ja": {
+     "name": "トントンハンマー",
+     "use": "タギド特製の空気ハンマー。バトルで使用すると、ターゲットへの攻撃をサポートしてくれる。",
+     "text": "一気に、ぜんぶ、たたきつぶせ！"
+    },
+    "ko": {
+     "name": "탕탕 뿅망치",
+     "use": "타기도의 특제 뿅망치. 전투 시에 사용하며 목표 공격을 지원한다.",
+     "text": "한 번에, 전부, 부숴버리자!"
+    }
+   },
+   {
+    "id": "PortableVision_Speaker",
+    "en": {
+     "name": "Beep-Beep Speaker",
+     "use": "Taygedo's super speaker. Use in battle to fire sound waves at target locations to assist in combat.",
+     "text": "Ahem, everyone, listen to me!"
+    },
+    "zh-tw": {
+     "name": "嗶嗶小喇叭",
+     "use": "塔吉多的音波強化喇叭，在戰鬥中使用，向目標位置發射音波協助戰鬥。",
+     "text": "咳咳，都要，聽我說話！"
+    },
+    "zh-cn": {
+     "name": "哔哔小喇叭",
+     "use": "塔吉多的音波强化喇叭，在战斗中使用，向目标位置发射音波协助战斗。",
+     "text": "咳咳，都要，听我说话！"
+    },
+    "ja": {
+     "name": "パンパカミニラッパ",
+     "use": "タギドの音波強化ラッパ。バトルで使用すると、ターゲットに向かって音波を発射し、バトルをサポートしてくれる。",
+     "text": "ねぇねぇ、みんな聞いて！ぜんぶ話すよ！"
+    },
+    "ko": {
+     "name": "뿌뿌 미니 나팔",
+     "use": "타기도의 음파 강화 나팔. 전투 시에 사용하며 목표 위치에 발사해 전투를 지원한다.",
+     "text": "아아, 다들, 내 말 좀 들어봐!"
+    }
+   },
+   {
+    "id": "PortableVision_Spray",
+    "en": {
+     "name": "Pssh-Pssh Bug Spray",
+     "use": "Taygedo's enhanced insecticide. Use in battle to generate sprayed mist at target locations to assist in combat.",
+     "text": "Alert! Alert! Pest extermination!"
+    },
+    "zh-tw": {
+     "name": "呲呲殺蟲劑",
+     "use": "塔吉多的強化殺蟲劑，在戰鬥中使用，於目標位置生成噴霧協助戰鬥。",
+     "text": "一級警報！一級警報！開始清除害蟲！"
+    },
+    "zh-cn": {
+     "name": "呲呲杀虫剂",
+     "use": "塔吉多的强化杀虫剂，在战斗中使用，于目标位置生成喷雾协助战斗。",
+     "text": "一级警报！一级警报！开始清除害虫！"
+    },
+    "ja": {
+     "name": "プシュッと殺虫剤",
+     "use": "タギドの強化殺虫剤。バトルで使用すると、ターゲットに向かって噴射し、バトルをサポートしてくれる。",
+     "text": "1級警報！1級警報！害虫駆除を開始せよ！"
+    },
+    "ko": {
+     "name": "칙칙 살충제",
+     "use": "타기도의 강화 살충제. 전투 시에 사용하며 목표 위치에 분사해 전투를 지원한다.",
+     "text": "1급 경보! 1급 경보! 해충 제거 시작!"
+    }
+   },
+   {
+    "id": "PortableVision_Truck",
+    "en": {
+     "name": "Bump-Bump Truck",
+     "use": "Taygedo's prototype toy car. Use in battle to dash forward to assist in combat.",
+     "text": "Let's bump into some luck!"
+    },
+    "zh-tw": {
+     "name": "嘟嘟小卡車",
+     "use": "塔吉多的試作型玩具車，在戰鬥中使用，向前方衝刺協助戰鬥。",
+     "text": "來「碰碰」運氣！"
+    },
+    "zh-cn": {
+     "name": "嘟嘟小卡车",
+     "use": "塔吉多的试作型玩具车，在战斗中使用，向前方冲刺协助战斗。",
+     "text": "来「碰碰」运气！"
+    },
+    "ja": {
+     "name": "ブーブーミニトラック",
+     "use": "タギドが試作中のおもちゃの車。バトルで使用すると、前方にダッシュして、バトルをサポートしてくれる。",
+     "text": "さあ、運試しだ！"
+    },
+    "ko": {
+     "name": "빵빵 미니 트럭",
+     "use": "타기도의 장난감 자동차 시제품. 전투 시에 사용하며 전방으로 돌진해 공격을 지원한다.",
+     "text": "운이 「빵빵」 터지려나~"
+    }
+   }
+  ],
+  "keys": {
+   "count": 50,
+   "blocks": {
+    "A": [
+     "A102",
+     "A106",
+     "A108",
+     "A109",
+     "A111",
+     "A203",
+     "A205",
+     "A207",
+     "A303",
+     "A306",
+     "A310",
+     "A312"
+    ],
+    "B": [
+     "B1101",
+     "B1104",
+     "B1107",
+     "B1201",
+     "B1203",
+     "B1206",
+     "B1208",
+     "B1212",
+     "B1304",
+     "B1305",
+     "B1307",
+     "B1308"
+    ],
+    "C": [
+     "C2102",
+     "C2108",
+     "C2109",
+     "C2112",
+     "C2201",
+     "C2204",
+     "C2206",
+     "C2207",
+     "C2303",
+     "C2305",
+     "C2311"
+    ],
+    "D": [
+     "D3102",
+     "D3106",
+     "D3108",
+     "D3109",
+     "D3203",
+     "D3208",
+     "D3211",
+     "D3212",
+     "D3304",
+     "D3305",
+     "D3309",
+     "D3312",
+     "D3403",
+     "D3407",
+     "D3408"
+    ]
+   },
+   "sample": "CabinetKey_102",
+   "text": {
+    "en": {
+     "name": "Lost Locker Key",
+     "use": "An ownerless locker key that can be used to open \"Griddy\" storage lockers throughout the city.",
+     "text": "One key opens one locker compartment. With the key, you own the compartment."
+    },
+    "zh-tw": {
+     "name": "遺失的儲物櫃鑰匙",
+     "use": "無主的儲物櫃鑰匙，可以用來打開城市裡的「一格」儲物櫃格口。",
+     "text": "一把鑰匙能打開一個格口，擁有了鑰匙，就擁有了格口。"
+    },
+    "zh-cn": {
+     "name": "遗失的储物柜钥匙",
+     "use": "无主的储物柜钥匙，可以用来打开城市里的「一格」储物柜格口。",
+     "text": "一把钥匙能打开一个格口，拥有了钥匙，就拥有了格口。"
+    },
+    "ja": {
+     "name": "失くした収納ロッカーの鍵",
+     "use": "持ち主不明の収納ロッカーの鍵。ヘテロシティの「ひと枠」収納ロッカーを開けられる。",
+     "text": "鍵1つにつき1つのロッカーを開けられる。鍵を持っていれば、そのロッカーの持ち主ということだ。"
+    },
+    "ko": {
+     "name": "잃어버린 캐비닛 열쇠",
+     "use": "주인 없는 캐비닛 열쇠. 사용 시 도시의 「1칸」 캐비닛을 열 수 있다.",
+     "text": "열쇠 1개로 칸 1개를 열 수 있다. 열쇠를 갖게 되면 해당 칸을 소유할 수 있다."
+    }
+   }
+  }
+ },
+ "bosses": {
+  "hunts": [
+   {
+    "id": "boss_09_BP",
+    "sort": 20050,
+    "names": {
+     "en": "Black Tome",
+     "zh-tw": "黑之書",
+     "zh-cn": "黑之书",
+     "ja": "魔の書",
+     "ko": "검은 책"
+    },
+    "place": {
+     "en": "Hethereau",
+     "zh-tw": "海特洛市",
+     "zh-cn": "海特洛市",
+     "ja": "ヘテロシティ",
+     "ko": "헤테로 시티"
+    },
+    "anomaly": "black-tome",
+    "weakness": "CHAOS",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_03",
+     "names": {
+      "en": "A Page from Delusion's Shore",
+      "zh-tw": "妄想彼端的一頁",
+      "zh-cn": "妄想彼端的一页",
+      "ja": "妄想の向こうのワンページ",
+      "ko": "망상 저편의 한 페이지"
+     }
+    },
+    "characters": [
+     {
+      "slug": "iroi",
+      "names": {
+       "en": "Iroi",
+       "zh-tw": "伊洛伊",
+       "zh-cn": "伊洛伊",
+       "ja": "イロヒ",
+       "ko": "일로이"
+      }
+     },
+     {
+      "slug": "mint",
+      "names": {
+       "en": "Mint",
+       "zh-tw": "薄荷",
+       "zh-cn": "薄荷",
+       "ja": "ミント",
+       "ko": "민트"
+      }
+     },
+     {
+      "slug": "nanally",
+      "names": {
+       "en": "Nanally",
+       "zh-tw": "娜娜莉",
+       "zh-cn": "娜娜莉",
+       "ja": "ナナリ",
+       "ko": "나나리"
+      }
+     }
+    ],
+    "levels": [
+     25,
+     35,
+     45,
+     55,
+     65,
+     70,
+     75,
+     80
+    ],
+    "stats": {
+     "level": 80,
+     "hp": 1450710.0,
+     "atk": 2727.0,
+     "def": 1080.0,
+     "break": 70.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   },
+   {
+    "id": "Boss_07_BP",
+    "sort": 20070,
+    "names": {
+     "en": "Serenetti",
+     "zh-tw": "塞潤尼緹",
+     "zh-cn": "塞润尼缇",
+     "ja": "セレニティ",
+     "ko": "세레니티"
+    },
+    "place": {
+     "en": "Hethereau",
+     "zh-tw": "海特洛市",
+     "zh-cn": "海特洛市",
+     "ja": "ヘテロシティ",
+     "ko": "헤테로 시티"
+    },
+    "anomaly": null,
+    "weakness": "INCANTATION",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_01",
+     "names": {
+      "en": "Confessional Flower Seed",
+      "zh-tw": "傾訴花種",
+      "zh-cn": "倾诉花种",
+      "ja": "語らいの花種",
+      "ko": "고백의 꽃씨"
+     }
+    },
+    "characters": [
+     {
+      "slug": "exe",
+      "names": {
+       "en": "Exe",
+       "zh-tw": "Exe",
+       "zh-cn": "Exe",
+       "ja": "Exe",
+       "ko": "Exe"
+      }
+     },
+     {
+      "slug": "hotori",
+      "names": {
+       "en": "Hotori",
+       "zh-tw": "潯",
+       "zh-cn": "浔",
+       "ja": "潯",
+       "ko": "호토리"
+      }
+     },
+     {
+      "slug": "lacrimosa",
+      "names": {
+       "en": "Lacrimosa",
+       "zh-tw": "安魂曲",
+       "zh-cn": "安魂曲",
+       "ja": "レクイエム",
+       "ko": "라크리모사"
+      }
+     },
+     {
+      "slug": "skia",
+      "names": {
+       "en": "Skia",
+       "zh-tw": "翳",
+       "zh-cn": "翳",
+       "ja": "翳",
+       "ko": "스키아"
+      }
+     }
+    ],
+    "levels": [
+     25,
+     35,
+     45,
+     55,
+     65,
+     70,
+     75,
+     80
+    ],
+    "stats": {
+     "level": 80,
+     "hp": 1533949.0,
+     "atk": 2647.0,
+     "def": 1080.0,
+     "break": 70.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   },
+   {
+    "id": "boss_15_BP",
+    "sort": 20080,
+    "names": {
+     "en": "Beat King",
+     "zh-tw": "音霸魔王",
+     "zh-cn": "音霸魔王",
+     "ja": "音ゲー魔王",
+     "ko": "비트 마왕"
+    },
+    "place": {
+     "en": "Hethereau",
+     "zh-tw": "海特洛市",
+     "zh-cn": "海特洛市",
+     "ja": "ヘテロシティ",
+     "ko": "헤테로 시티"
+    },
+    "anomaly": "beat-king",
+    "weakness": "PSYCHE",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_04",
+     "names": {
+      "en": "Water Moon Pick",
+      "zh-tw": "水月色Pick",
+      "zh-cn": "水月色拨片",
+      "ja": "水月色のピック",
+      "ko": "워터문 피크"
+     }
+    },
+    "characters": [
+     {
+      "slug": "adler",
+      "names": {
+       "en": "Adler",
+       "zh-tw": "阿德勒",
+       "zh-cn": "阿德勒",
+       "ja": "アドレー",
+       "ko": "아들러"
+      }
+     },
+     {
+      "slug": "fadia",
+      "names": {
+       "en": "Fadia",
+       "zh-tw": "法帝婭",
+       "zh-cn": "法帝娅",
+       "ja": "ファルディーヤ",
+       "ko": "파디아"
+      }
+     },
+     {
+      "slug": "linko",
+      "names": {
+       "en": "Linko",
+       "zh-tw": "靈可",
+       "zh-cn": "灵可",
+       "ja": "リンコ",
+       "ko": "링코"
+      }
+     }
+    ],
+    "levels": [
+     23,
+     33,
+     43,
+     53,
+     63,
+     68,
+     73,
+     78
+    ],
+    "stats": {
+     "level": 78,
+     "hp": 1533949.0,
+     "atk": 2222.0,
+     "def": 1068.0,
+     "break": 70.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   },
+   {
+    "id": "boss_19_BP",
+    "sort": 20100,
+    "names": {
+     "en": "Sea Prisoner",
+     "zh-tw": "海囚",
+     "zh-cn": "海囚",
+     "ja": "シープリズン",
+     "ko": "심해 감옥"
+    },
+    "place": {
+     "en": "Nautili Tunnel",
+     "zh-tw": "鸚鵡螺隧道",
+     "zh-cn": "鹦鹉螺隧道",
+     "ja": "オウム貝トンネル",
+     "ko": "노틸러스 터널"
+    },
+    "anomaly": "sea-prisoner",
+    "weakness": "NATURE",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_07",
+     "names": {
+      "en": "Tear of the Sea",
+      "zh-tw": "海之淚",
+      "zh-cn": "海之泪",
+      "ja": "海の涙",
+      "ko": "바다의 눈물"
+     }
+    },
+    "characters": [
+     {
+      "slug": "chaos",
+      "names": {
+       "en": "Chaos",
+       "zh-tw": "卡厄斯",
+       "zh-cn": "卡厄斯",
+       "ja": "カオス",
+       "ko": "카오스"
+      }
+     },
+     {
+      "slug": "chiz",
+      "names": {
+       "en": "Chiz",
+       "zh-tw": "小吱",
+       "zh-cn": "小吱",
+       "ja": "ちぃちゃん",
+       "ko": "치즈"
+      }
+     },
+     {
+      "slug": "elyms",
+      "names": {
+       "en": "Elyms",
+       "zh-tw": "曳爾沐",
+       "zh-cn": "曳尔沐",
+       "ja": "イェルム",
+       "ko": "엘림"
+      }
+     },
+     {
+      "slug": "jiuyuan",
+      "names": {
+       "en": "Jiuyuan",
+       "zh-tw": "九原",
+       "zh-cn": "九原",
+       "ja": "九原",
+       "ko": "구원"
+      }
+     }
+    ],
+    "levels": [
+     25,
+     35,
+     45,
+     55,
+     65,
+     70,
+     75,
+     80
+    ],
+    "stats": {
+     "level": 80,
+     "hp": 665913.0,
+     "atk": 2400.0,
+     "def": 1080.0,
+     "break": 0.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   },
+   {
+    "id": "boss_08_BP",
+    "sort": 20110,
+    "names": {
+     "en": "Swallowtail",
+     "zh-tw": "斑蝶",
+     "zh-cn": "斑蝶",
+     "ja": "斑蝶",
+     "ko": "왕나비"
+    },
+    "place": {
+     "en": "Hethereau",
+     "zh-tw": "海特洛市",
+     "zh-cn": "海特洛市",
+     "ja": "ヘテロシティ",
+     "ko": "헤테로 시티"
+    },
+    "anomaly": null,
+    "weakness": "NATURE",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_06",
+     "names": {
+      "en": "Colorful Ticket Stub",
+      "zh-tw": "斑斕的票根",
+      "zh-cn": "斑斓的票根",
+      "ja": "色鮮やかな半券",
+      "ko": "알록달록 티켓 조각"
+     }
+    },
+    "characters": [
+     {
+      "slug": "blackbird",
+      "names": {
+       "en": "Blackbird",
+       "zh-tw": "黑羽",
+       "zh-cn": "黑羽",
+       "ja": "クロバネ",
+       "ko": "레이븐"
+      }
+     },
+     {
+      "slug": "edgar",
+      "names": {
+       "en": "Edgar",
+       "zh-tw": "埃德嘉",
+       "zh-cn": "埃德嘉",
+       "ja": "エドガー",
+       "ko": "에드가"
+      }
+     },
+     {
+      "slug": "hathor",
+      "names": {
+       "en": "Hathor",
+       "zh-tw": "哈索爾",
+       "zh-cn": "哈索尔",
+       "ja": "ハソール",
+       "ko": "하토르"
+      }
+     }
+    ],
+    "levels": [
+     25,
+     35,
+     45,
+     55,
+     65,
+     70,
+     75,
+     80
+    ],
+    "stats": {
+     "level": 80,
+     "hp": 1590006.0,
+     "atk": 2926.0,
+     "def": 1080.0,
+     "break": 50.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   },
+   {
+    "id": "boss_33_BP",
+    "sort": 20120,
+    "names": {
+     "en": "Nestbound Bird",
+     "zh-tw": "囿巢鳥",
+     "zh-cn": "囿巢鸟",
+     "ja": "巣囚鳥",
+     "ko": "둥지새"
+    },
+    "place": {
+     "en": "Hethereau",
+     "zh-tw": "海特洛市",
+     "zh-cn": "海特洛市",
+     "ja": "ヘテロシティ",
+     "ko": "헤테로 시티"
+    },
+    "anomaly": "nestbound-bird",
+    "weakness": "COSMOS",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_05",
+     "names": {
+      "en": "Nest Guard Fragment",
+      "zh-tw": "護巢殘片",
+      "zh-cn": "护巢残片",
+      "ja": "巣籠りの残片",
+      "ko": "둥지 수호 조각"
+     }
+    },
+    "characters": [
+     {
+      "slug": "aurelia",
+      "names": {
+       "en": "Aurelia",
+       "zh-tw": "海月",
+       "zh-cn": "海月",
+       "ja": "海月",
+       "ko": "우미츠키"
+      }
+     },
+     {
+      "slug": "baicang",
+      "names": {
+       "en": "Baicang",
+       "zh-tw": "白藏",
+       "zh-cn": "白藏",
+       "ja": "白蔵",
+       "ko": "백장"
+      }
+     },
+     {
+      "slug": "haniel",
+      "names": {
+       "en": "Haniel",
+       "zh-tw": "哈尼婭",
+       "zh-cn": "哈尼娅",
+       "ja": "ハニア",
+       "ko": "하니엘"
+      }
+     },
+     {
+      "slug": "zankou",
+      "names": {
+       "en": "Zankou",
+       "zh-tw": "殘虹",
+       "zh-cn": "残虹",
+       "ja": "残虹",
+       "ko": "잔홍"
+      }
+     }
+    ],
+    "levels": [
+     25,
+     35,
+     45,
+     55,
+     65,
+     70,
+     75,
+     80
+    ],
+    "stats": {
+     "level": 80,
+     "hp": 1533949.0,
+     "atk": 2727.0,
+     "def": 1080.0,
+     "break": 70.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   },
+   {
+    "id": "boss_13_BP",
+    "sort": 20130,
+    "names": {
+     "en": "Headless Rider",
+     "zh-tw": "無首鐵馭",
+     "zh-cn": "无首铁驭",
+     "ja": "デュラハン",
+     "ko": "머리 없는 라이더"
+    },
+    "place": {
+     "en": "Hethereau",
+     "zh-tw": "海特洛市",
+     "zh-cn": "海特洛市",
+     "ja": "ヘテロシティ",
+     "ko": "헤테로 시티"
+    },
+    "anomaly": "headless-rider",
+    "weakness": "PSYCHE",
+    "pixels": 60,
+    "material": {
+     "id": "Worldboss_material_02",
+     "names": {
+      "en": "Charging Knight Spark Plug",
+      "zh-tw": "上膛騎士火星塞",
+      "zh-cn": "上膛骑士火花塞",
+      "ja": "ナイトプラグ装填",
+      "ko": "장전한 기사의 점화 플러그"
+     }
+    },
+    "characters": [
+     {
+      "slug": "akane-rin",
+      "names": {
+       "en": "Akane Rin",
+       "zh-tw": "明音凜",
+       "zh-cn": "明音凛",
+       "ja": "明音凛",
+       "ko": "아카네 린"
+      }
+     },
+     {
+      "slug": "daffodill",
+      "names": {
+       "en": "Daffodill",
+       "zh-tw": "達芙蒂爾",
+       "zh-cn": "达芙蒂尔",
+       "ja": "ダフォディール",
+       "ko": "다포딜"
+      }
+     },
+     {
+      "slug": "zero",
+      "names": {
+       "en": "Esper Zero",
+       "zh-tw": "異能者·零",
+       "zh-cn": "异能者·零",
+       "ja": "異能者・零",
+       "ko": "이능력자·제로"
+      }
+     },
+     {
+      "slug": "sakiri",
+      "names": {
+       "en": "Sakiri",
+       "zh-tw": "早霧",
+       "zh-cn": "早雾",
+       "ja": "早霧",
+       "ko": "사키리"
+      }
+     },
+     {
+      "slug": "shinku",
+      "names": {
+       "en": "Shinku",
+       "zh-tw": "真紅",
+       "zh-cn": "真红",
+       "ja": "真紅",
+       "ko": "신쿠"
+      }
+     }
+    ],
+    "levels": [
+     25,
+     35,
+     45,
+     55,
+     65,
+     70,
+     75,
+     80
+    ],
+    "stats": {
+     "level": 80,
+     "hp": 1450710.0,
+     "atk": 2727.0,
+     "def": 1080.0,
+     "break": 70.0,
+     "res_weak": 0.16,
+     "res_other": [
+      0.2
+     ]
+    }
+   }
+  ],
+  "pilgrimages": [
+   {
+    "id": "weeklycloneboss_a01",
+    "names": {
+     "en": "Morphix",
+     "zh-cn": "墨菲克斯",
+     "ja": "モルフィックス",
+     "ko": "모픽스",
+     "zh-tw": "墨菲克斯"
+    },
+    "place": {
+     "en": "Green Wall Slope",
+     "zh-tw": "綠牆坡",
+     "zh-cn": "绿墙坡",
+     "ja": "エメラル丘",
+     "ko": "초록 벽 언덕"
+    },
+    "pixels": 60,
+    "materials": [
+     {
+      "id": "weeklycloneboss_a01_01",
+      "names": {
+       "en": "Good Boy Stamp",
+       "zh-tw": "好狗狗印章",
+       "zh-cn": "好狗狗印章",
+       "ja": "ワンワンスタンプ",
+       "ko": "착한 강아지 도장"
+      },
+      "characters": [
+       {
+        "slug": "akane-rin",
+        "names": {
+         "en": "Akane Rin",
+         "zh-tw": "明音凜",
+         "zh-cn": "明音凛",
+         "ja": "明音凛",
+         "ko": "아카네 린"
+        }
+       },
+       {
+        "slug": "aurelia",
+        "names": {
+         "en": "Aurelia",
+         "zh-tw": "海月",
+         "zh-cn": "海月",
+         "ja": "海月",
+         "ko": "우미츠키"
+        }
+       },
+       {
+        "slug": "baicang",
+        "names": {
+         "en": "Baicang",
+         "zh-tw": "白藏",
+         "zh-cn": "白藏",
+         "ja": "白蔵",
+         "ko": "백장"
+        }
+       },
+       {
+        "slug": "chiz",
+        "names": {
+         "en": "Chiz",
+         "zh-tw": "小吱",
+         "zh-cn": "小吱",
+         "ja": "ちぃちゃん",
+         "ko": "치즈"
+        }
+       },
+       {
+        "slug": "edgar",
+        "names": {
+         "en": "Edgar",
+         "zh-tw": "埃德嘉",
+         "zh-cn": "埃德嘉",
+         "ja": "エドガー",
+         "ko": "에드가"
+        }
+       },
+       {
+        "slug": "zero",
+        "names": {
+         "en": "Esper Zero",
+         "zh-tw": "異能者·零",
+         "zh-cn": "异能者·零",
+         "ja": "異能者・零",
+         "ko": "이능력자·제로"
+        }
+       },
+       {
+        "slug": "hathor",
+        "names": {
+         "en": "Hathor",
+         "zh-tw": "哈索爾",
+         "zh-cn": "哈索尔",
+         "ja": "ハソール",
+         "ko": "하토르"
+        }
+       },
+       {
+        "slug": "iroi",
+        "names": {
+         "en": "Iroi",
+         "zh-tw": "伊洛伊",
+         "zh-cn": "伊洛伊",
+         "ja": "イロヒ",
+         "ko": "일로이"
+        }
+       },
+       {
+        "slug": "mint",
+        "names": {
+         "en": "Mint",
+         "zh-tw": "薄荷",
+         "zh-cn": "薄荷",
+         "ja": "ミント",
+         "ko": "민트"
+        }
+       },
+       {
+        "slug": "nanally",
+        "names": {
+         "en": "Nanally",
+         "zh-tw": "娜娜莉",
+         "zh-cn": "娜娜莉",
+         "ja": "ナナリ",
+         "ko": "나나리"
+        }
+       },
+       {
+        "slug": "sakiri",
+        "names": {
+         "en": "Sakiri",
+         "zh-tw": "早霧",
+         "zh-cn": "早雾",
+         "ja": "早霧",
+         "ko": "사키리"
+        }
+       }
+      ]
+     },
+     {
+      "id": "weeklycloneboss_a01_02",
+      "names": {
+       "en": "The Good Boy's Fluff",
+       "zh-tw": "好狗狗的毛茸茸",
+       "zh-cn": "好狗狗的毛茸茸",
+       "ja": "ワンワンのモフ毛",
+       "ko": "착한 강아지의 솜털"
+      },
+      "characters": []
+     },
+     {
+      "id": "weeklycloneboss_a01_03",
+      "names": {
+       "en": "Dandelion's Pass",
+       "zh-tw": "蒲公英的通行證",
+       "zh-cn": "蒲公英的通行证",
+       "ja": "タンポポの通行証",
+       "ko": "단델리온 통행증"
+      },
+      "characters": []
+     }
+    ]
+   },
+   {
+    "id": "weeklycloneboss_a02",
+    "names": {
+     "en": "The Never-ending Arachne",
+     "zh-cn": "永不谢幕的阿拉克涅",
+     "ja": "踊りだせアラクネ",
+     "ko": "멈추지 않는 아라크네",
+     "zh-tw": "永不謝幕的阿拉克涅"
+    },
+    "place": {
+     "en": "Talin Avenue",
+     "zh-tw": "塔林大道",
+     "zh-cn": "塔林大道",
+     "ja": "タリン大通り",
+     "ko": "탈린 거리"
+    },
+    "pixels": 60,
+    "materials": [
+     {
+      "id": "weeklycloneboss_a02_01",
+      "names": {
+       "en": "Dress Hem of Vanity",
+       "zh-tw": "名為炫耀的裙擺",
+       "zh-cn": "名为炫耀的裙袂",
+       "ja": "誇らしげな裳裾",
+       "ko": "휘날리는 드레스 자락"
+      },
+      "characters": [
+       {
+        "slug": "adler",
+        "names": {
+         "en": "Adler",
+         "zh-tw": "阿德勒",
+         "zh-cn": "阿德勒",
+         "ja": "アドレー",
+         "ko": "아들러"
+        }
+       },
+       {
+        "slug": "daffodill",
+        "names": {
+         "en": "Daffodill",
+         "zh-tw": "達芙蒂爾",
+         "zh-cn": "达芙蒂尔",
+         "ja": "ダフォディール",
+         "ko": "다포딜"
+        }
+       },
+       {
+        "slug": "fadia",
+        "names": {
+         "en": "Fadia",
+         "zh-tw": "法帝婭",
+         "zh-cn": "法帝娅",
+         "ja": "ファルディーヤ",
+         "ko": "파디아"
+        }
+       },
+       {
+        "slug": "haniel",
+        "names": {
+         "en": "Haniel",
+         "zh-tw": "哈尼婭",
+         "zh-cn": "哈尼娅",
+         "ja": "ハニア",
+         "ko": "하니엘"
+        }
+       },
+       {
+        "slug": "hotori",
+        "names": {
+         "en": "Hotori",
+         "zh-tw": "潯",
+         "zh-cn": "浔",
+         "ja": "潯",
+         "ko": "호토리"
+        }
+       },
+       {
+        "slug": "jiuyuan",
+        "names": {
+         "en": "Jiuyuan",
+         "zh-tw": "九原",
+         "zh-cn": "九原",
+         "ja": "九原",
+         "ko": "구원"
+        }
+       },
+       {
+        "slug": "lacrimosa",
+        "names": {
+         "en": "Lacrimosa",
+         "zh-tw": "安魂曲",
+         "zh-cn": "安魂曲",
+         "ja": "レクイエム",
+         "ko": "라크리모사"
+        }
+       },
+       {
+        "slug": "linko",
+        "names": {
+         "en": "Linko",
+         "zh-tw": "靈可",
+         "zh-cn": "灵可",
+         "ja": "リンコ",
+         "ko": "링코"
+        }
+       },
+       {
+        "slug": "shinku",
+        "names": {
+         "en": "Shinku",
+         "zh-tw": "真紅",
+         "zh-cn": "真红",
+         "ja": "真紅",
+         "ko": "신쿠"
+        }
+       },
+       {
+        "slug": "skia",
+        "names": {
+         "en": "Skia",
+         "zh-tw": "翳",
+         "zh-cn": "翳",
+         "ja": "翳",
+         "ko": "스키아"
+        }
+       }
+      ]
+     },
+     {
+      "id": "weeklycloneboss_a02_02",
+      "names": {
+       "en": "Crown Called Nobility",
+       "zh-tw": "名為尊貴的冠冕",
+       "zh-cn": "名为尊贵的冠冕",
+       "ja": "高貴な王冠",
+       "ko": "존귀한 크라운"
+      },
+      "characters": []
+     },
+     {
+      "id": "weeklycloneboss_a02_03",
+      "names": {
+       "en": "Scepter Called Prestige",
+       "zh-tw": "名為顯赫的權杖",
+       "zh-cn": "名为显赫的权杖",
+       "ja": "輝かしい王杖",
+       "ko": "명망의 지팡이"
+      },
+      "characters": []
+     }
+    ]
+   },
+   {
+    "id": "weeklycloneboss_a03",
+    "names": {
+     "en": "Debt Collector",
+     "zh-cn": "讨债人",
+     "ja": "取り立て屋",
+     "ko": "수금원",
+     "zh-tw": "討債人"
+    },
+    "place": {
+     "en": "Whitetail Ridge Road",
+     "zh-tw": "白尾樹盤山公路",
+     "zh-cn": "白尾树盘山公路",
+     "ja": "白尾樹山道",
+     "ko": "흰꼬리 산악 도로"
+    },
+    "pixels": 60,
+    "materials": [
+     {
+      "id": "weeklycloneboss_a03_01",
+      "names": {
+       "en": "Eternal Memory",
+       "zh-tw": "記憶的永恆",
+       "zh-cn": "记忆的永恒",
+       "ja": "記憶の固執",
+       "ko": "기억의 영속성"
+      },
+      "characters": [
+       {
+        "slug": "blackbird",
+        "names": {
+         "en": "Blackbird",
+         "zh-tw": "黑羽",
+         "zh-cn": "黑羽",
+         "ja": "クロバネ",
+         "ko": "레이븐"
+        }
+       },
+       {
+        "slug": "chaos",
+        "names": {
+         "en": "Chaos",
+         "zh-tw": "卡厄斯",
+         "zh-cn": "卡厄斯",
+         "ja": "カオス",
+         "ko": "카오스"
+        }
+       },
+       {
+        "slug": "zankou",
+        "names": {
+         "en": "Zankou",
+         "zh-tw": "殘虹",
+         "zh-cn": "残虹",
+         "ja": "残虹",
+         "ko": "잔홍"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "weeklycloneboss_a04",
+    "names": {
+     "en": "Amber Broodmother",
+     "zh-cn": "贵腐巢母",
+     "ja": "貴腐の巣母",
+     "ko": "우아한 부패자, 둥지 어미",
+     "zh-tw": "貴腐巢母"
+    },
+    "place": null,
+    "pixels": null,
+    "materials": [
+     {
+      "id": "weeklycloneboss_a04_01",
+      "names": {
+       "en": "Hollowflower Seeds",
+       "zh-tw": "空心花籽",
+       "zh-cn": "空心花籽",
+       "ja": "ココロのタネ",
+       "ko": "속 빈 꽃씨"
+      },
+      "characters": [
+       {
+        "slug": "elyms",
+        "names": {
+         "en": "Elyms",
+         "zh-tw": "曳爾沐",
+         "zh-cn": "曳尔沐",
+         "ja": "イェルム",
+         "ko": "엘림"
+        }
+       },
+       {
+        "slug": "exe",
+        "names": {
+         "en": "Exe",
+         "zh-tw": "Exe",
+         "zh-cn": "Exe",
+         "ja": "Exe",
+         "ko": "Exe"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "high_risk": [
+   {
+    "id": "AdvVision_WorldFilm",
+    "code": "R-5791[Ob]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "Brand Anniversary",
+     "enemy": "Film - MANISH",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "品牌紀念日",
+     "enemy": "膠捲-MANISH",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "品牌纪念日",
+     "enemy": "胶卷-MANISH",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "ブランド記念日",
+     "enemy": "フィルムMANISH",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "브랜드 기념일",
+     "enemy": "필름-MANISH",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_Boss33",
+    "code": "R-7799(Or)",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "Call of the Lost",
+     "enemy": "Nestbound Bird",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "喚孤歸",
+     "enemy": "囿巢鳥",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "唤孤归",
+     "enemy": "囿巢鸟",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "孤児を呼ぶ者",
+     "enemy": "巣囚鳥",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "고독한 영혼 소환",
+     "enemy": "둥지새",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_RainLiyuuQi_01",
+    "code": "T-1423-3[Ph]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": null,
+    "after": "commission",
+    "en": {
+     "name": "Heaven's Forsaken",
+     "enemy": "Skyfish Banner",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "天棄之子",
+     "enemy": "洄天魚幡",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "天弃之子",
+     "enemy": "洄天鱼幡",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "見放された子ども",
+     "enemy": "滝鯉",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "버려진 날씨의 아이",
+     "enemy": "기사회생 잉어깃발",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_PaperCastle01",
+    "code": "C-1704(Ob)",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 10,
+    "after": "commission",
+    "en": {
+     "name": "Kindness Hard to Refuse",
+     "enemy": "Expired Invitation",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "盛情難卻",
+     "enemy": "過期請柬",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "盛情难却",
+     "enemy": "过期请柬",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "熱烈な歓迎",
+     "enemy": "期限切れの招待状",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "거절할 수 없는 호의",
+     "enemy": "만료된 초대장",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_Boss08",
+    "code": "Or-8251",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "Let's Go See a Movie",
+     "enemy": "Swallowtail",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "去看電影吧",
+     "enemy": "斑蝶",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "去看电影吧",
+     "enemy": "斑蝶",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "映画を見に行こう",
+     "enemy": "斑蝶",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "영화 보러 가자",
+     "enemy": "왕나비",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_TuyaGuai_01",
+    "code": "C-9712[Ob]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 10,
+    "after": "commission",
+    "en": {
+     "name": "Lightspeed Tagger",
+     "enemy": "Bopp Pop",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "超音速塗鴉",
+     "enemy": "波普Pop",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "超音速涂鸦",
+     "enemy": "波普Pop",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "音速落書き",
+     "enemy": "ポップPop",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "초음속 그래피티",
+     "enemy": "팝 Pop",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_HeheBear",
+    "code": "C-3091-1[Ob]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": null,
+    "after": "quest",
+    "en": {
+     "name": "Mist Pursuit",
+     "enemy": "Teehee Bear",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "迷霧追蹤",
+     "enemy": "桀桀熊",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "迷雾追踪",
+     "enemy": "桀桀熊",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "迷霧ごっこ",
+     "enemy": "ジャジャクマ",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "안개 속 추격",
+     "enemy": "폭군베어",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_BoomBox",
+    "code": "R-8998[Ob]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "Rhythm Master",
+     "enemy": "Beat King",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits, adding 3 stacks of COMBO"
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits, adding 3 stacks of COMBO"
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "律動大師",
+     "enemy": "音霸魔王",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，減少1層「追獵」並增加3層「COMBO」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，減少1層「追獵」並增加3層「COMBO」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "律动大师",
+     "enemy": "音霸魔王",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，减少1层「追猎」并增加3层「COMBO」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，减少1层「追猎」并增加3层「COMBO」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "リズムマスター",
+     "enemy": "音ゲー魔王",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戦闘開始から3分後に次の効果が発生する。敵の攻撃力が10秒ごとに+10％。チーム全員の攻撃力が10秒ごとに+10％、最大100％。チーム全員が2秒ごとに最大HPの5％を失う（HPは最大HPの20％を下回らない）。\n「瞬華」：極限回避発動後、出撃中のキャラの攻撃力+20％、10秒持続。\n「猟眼」：敵の攻撃が命中するたびに「追猟」を1スタック獲得する。1スタックにつき敵の攻撃力+10％。\n「完全律動」：レール反撃すると、チーム全員のHPを20％回復、「追猟」-1スタック、「COMBO」+3スタック。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戦闘開始から3分後に次の効果が発生する。敵の攻撃力が10秒ごとに+10％。チーム全員の攻撃力が10秒ごとに+10％、最大100％。チーム全員が2秒ごとに最大HPの5％を失う（HPは最大HPの20％を下回らない）。\n「瞬華」：極限回避発動後、出撃中のキャラの攻撃力+20％、10秒持続。\n「猟眼」：敵の攻撃が命中するたびに「追猟」を1スタック獲得する。1スタックにつき敵の攻撃力+10％。\n「完全律動」：レール反撃すると、チーム全員のHPを20％回復、「追猟」-1スタック、「COMBO」+3スタック。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "리듬 마스터",
+     "enemy": "비트 마왕",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소하며, 「콤보」를 3중첩 획득한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소하며, 「콤보」를 3중첩 획득한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_MotoBoss_01",
+    "code": "T-8467[Or]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "Ride Assault",
+     "enemy": "Headless Rider",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "鐵馭強襲",
+     "enemy": "無首鐵馭",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "铁驭强袭",
+     "enemy": "无首铁驭",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "デュラハンの脅威",
+     "enemy": "デュラハン",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "라이더의 습격",
+     "enemy": "머리 없는 라이더",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_flowerBoss",
+    "code": "C-3624[Lo]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "quest",
+    "en": {
+     "name": "Silent Garden",
+     "enemy": "Serenetti",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "靜默庭園",
+     "enemy": "塞潤尼緹",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "静默庭园",
+     "enemy": "塞润尼缇",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "沈黙の庭園",
+     "enemy": "セレニティ",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "침묵의 정원",
+     "enemy": "세레니티",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_BlackBook",
+    "code": "C-7111[Ob]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "The Book of Post-Adolescence",
+     "enemy": "Black Tome",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "後青春期的書",
+     "enemy": "黑之書",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "后青春期的书",
+     "enemy": "黑之书",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "ポスト・アドレセンスの書",
+     "enemy": "魔の書",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "어른이 되지 못한 책",
+     "enemy": "검은 책",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_YaoDao_01",
+    "code": "R-7848[Ob]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": null,
+    "after": "commission",
+    "en": {
+     "name": "Where Is Home",
+     "enemy": "Crimson Hexblade",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts, increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "何處是歸鄉",
+     "enemy": "血染妖刀",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "何处是归乡",
+     "enemy": "血染妖刀",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "故郷はいずこ",
+     "enemy": "血染めの妖刀",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戦闘開始3分後、敵の攻撃力が10秒ごと+10％。味方全員の攻撃力が10秒ごと+10％上昇(最大100％)。\n「瞬華」：極限回避を発動するたびに、操作中のキャラの攻撃力+20％、10秒持続。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "돌아갈 곳은 어디인가",
+     "enemy": "피로 물든 요도",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
+      }
+     ]
+    }
+   },
+   {
+    "id": "AdvVision_Mammon",
+    "code": "C-4103[Or]",
+    "levels": [
+     40,
+     50,
+     60,
+     70,
+     80,
+     80
+    ],
+    "seconds": 300,
+    "difficulties": 6,
+    "hunter": 24,
+    "after": "commission",
+    "en": {
+     "name": "Yarn Ball or Fons?",
+     "enemy": "Mammon",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 2,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 3,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 4,
+       "text": "No Anomaly Mechanics"
+      },
+      {
+       "difficulty": 5,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      },
+      {
+       "difficulty": 6,
+       "text": "Overload: 3 minutes after battle starts: Increases Enemy ATK by 10% every 10s. Increases Team ATK by 10% every 10s, up to 100%. Reduces Team HP by 5% of Max HP every 2s, to a minimum of 20% Max HP.\nFlash Moment: Increases current character's ATK by 20% for 10s after triggering Critical Dodge\nHunter's Gaze: Enemy gains 1 stack of Hunt after each successful attack hit, each stack of Hunt increases enemy ATK by 10%.\nPerfect Rhythm: Recovers 20% HP for the Team and reduces 1 stack of Hunt when Parry Attack hits."
+      }
+     ]
+    },
+    "zh-tw": {
+     "name": "毛線球還是方斯？",
+     "enemy": "瑪門",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 2,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 3,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 4,
+       "text": "無異象機制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+      }
+     ]
+    },
+    "zh-cn": {
+     "name": "毛线球还是方斯？",
+     "enemy": "玛门",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 2,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 3,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 4,
+       "text": "无异象机制"
+      },
+      {
+       "difficulty": 5,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「超限」：战斗开始3分钟后：敌方攻击力每10秒提升10%；全队角色攻击力每10秒提升10%，最多100%；全队每2秒损失5%最大生命值，最低降至最大生命值的20%。\n「瞬华」：每次触发极限闪避后当前角色攻击力提升20%，持续10秒。\n「猎眸」：敌方每次攻击命中后获得1层「追猎」，每层「追猎」提高敌方10%攻击力。\n「完美律动」：承轨反击成功时全队回复20%生命值，并减少1层「追猎」。"
+      }
+     ]
+    },
+    "ja": {
+     "name": "毛糸玉、それともファンス？",
+     "enemy": "マモン",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 2,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 3,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 4,
+       "text": "異象メカニズム無し"
+      },
+      {
+       "difficulty": 5,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      },
+      {
+       "difficulty": 6,
+       "text": "「オーバーリミット」：戦闘開始3分後、敵の攻撃力が10秒ごとに10%上昇する。同時に、味方全体の攻撃力が10秒ごとに10%上昇し（最大100%）、味方全体が2秒ごとに最大HPの5%を失う（最低で最大HPの20%まで低下）。\n「瞬華」：極限回避発動時、現キャラの攻撃力が20%上昇する（10秒持続）。\n「ハンティングアイ」敵が攻撃を命中させるたびに「追跡」を1スタック獲得し、スタックごとに敵の攻撃力が10%上昇する。\n「パーフェクトリズム」：レール反撃成功時、味方全体のHPを20%回復させ、「追跡」を1スタック減少させる。"
+      }
+     ]
+    },
+    "ko": {
+     "name": "털 뭉치 or 폰즈?",
+     "enemy": "마몬",
+     "rules": [
+      {
+       "difficulty": 1,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 2,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 3,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 4,
+       "text": "이상 시스템 없음"
+      },
+      {
+       "difficulty": 5,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      },
+      {
+       "difficulty": 6,
+       "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "everness": {
+  "affection": {
+   "Friendship_1_1019": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1019",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1019": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1019",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1019": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1019",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1023": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1023",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1023": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1023",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1023": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1023",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1003": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1003",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1003": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1003",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1003": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1003",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1010": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1010",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1010": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1010",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1010": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1010",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1039": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1039",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1039": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1039",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1039": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1039",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1014": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1014",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1014": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1014",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1014": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1014",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1029": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1029",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1004": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1004",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1020": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1020",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1033": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1033",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1005": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1005",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1008": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1008",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1021": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1021",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1025": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1025",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1029": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1029",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1004": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1004",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1020": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1020",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1033": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1033",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1005": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1005",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1008": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1008",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1021": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1021",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1025": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1025",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1004": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1004",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1020": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1020",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1033": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1033",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1005": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1005",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1008": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1008",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1021": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1021",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1025": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1025",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1029": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1029",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1073": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1073",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1010": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1010",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1019": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1019",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1073": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1073",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1073": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1073",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1070": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1070",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1029": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1029",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1004": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1004",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1071": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1071",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1071": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1071",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1071": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1071",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1071": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1071",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1076": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1076",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1076": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1076",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1076": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1076",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1076": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1076",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1075": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1075",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1075": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1075",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1075": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1075",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1075": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1075",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1036": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1036",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1036": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1036",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1036": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1036",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1036": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1036",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1072": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1072",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1072": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1072",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1072": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1072",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1072": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1072",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1019": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1019",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1023": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1023",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1003": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1003",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1010": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1010",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1039": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1039",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1055": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1055",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1052": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1052",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1004": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1004",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1020": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1020",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1057": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1057",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1033": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1033",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1054": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1054",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1008": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1008",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1021": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1021",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1025": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1025",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1073": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1073",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1070": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1070",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1071": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1071",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1076": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1076",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1075": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1075",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1036": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1036",
+    "read": "2026-12-09"
+   },
+   "Friendship_bike_1072": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_bike_1072",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1042": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1042",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1042": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1042",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1042": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1042",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1042": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1042",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1057": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1057",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1057": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1057",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1057": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1057",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1057": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1057",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1074": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1074",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1074": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1074",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1074": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1074",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1074": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1074",
+    "read": "2026-12-09"
+   },
+   "Friendship_1_1090": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_1_1090",
+    "read": "2026-12-09"
+   },
+   "Friendship_2_1090": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_2_1090",
+    "read": "2026-12-09"
+   },
+   "Friendship_3_1090": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_3_1090",
+    "read": "2026-12-09"
+   },
+   "Friendship_4_1090": {
+    "url": "https://everness.info/zh-Hant/items/Friendship_4_1090",
+    "read": "2026-12-09"
+   }
+  },
+  "exploration": {
+   "PortableVision_Anomaly_058": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Anomaly_058",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Anomaly_010": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Anomaly_010",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Anomaly_041": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Anomaly_041",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Anomaly_059": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Anomaly_059",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Anomaly_060": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Anomaly_060",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Anomaly_061": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Anomaly_061",
+    "read": "2026-12-09"
+   },
+   "PortableVision_BlueDrawing": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_BlueDrawing",
+    "read": "2026-12-09"
+   },
+   "PortableVision_OrangeDrawing": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_OrangeDrawing",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Hospital_Smoke": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Hospital_Smoke",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Hammer": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Hammer",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Speaker": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Speaker",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Spray": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Spray",
+    "read": "2026-12-09"
+   },
+   "PortableVision_Truck": {
+    "url": "https://everness.info/zh-Hant/items/PortableVision_Truck",
+    "read": "2026-12-09"
+   },
+   "CabinetKey_102": {
+    "url": "https://everness.info/zh-Hant/items/CabinetKey_102",
+    "read": "2026-12-09"
+   }
+  },
+  "bosses": {
+   "Worldboss_material_01": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_01",
+    "read": "2026-12-09"
+   },
+   "Worldboss_material_06": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_06",
+    "read": "2026-12-09"
+   },
+   "Worldboss_material_03": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_03",
+    "read": "2026-12-09"
+   },
+   "Worldboss_material_02": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_02",
+    "read": "2026-12-09"
+   },
+   "Worldboss_material_04": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_04",
+    "read": "2026-12-09"
+   },
+   "Worldboss_material_07": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_07",
+    "read": "2026-12-09"
+   },
+   "Worldboss_material_05": {
+    "url": "https://everness.info/zh-Hant/items/Worldboss_material_05",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a01_01": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a01_01",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a01_02": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a01_02",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a01_03": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a01_03",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a02_01": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a02_01",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a02_02": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a02_02",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a02_03": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a02_03",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a03_01": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a03_01",
+    "read": "2026-12-09"
+   },
+   "weeklycloneboss_a04_01": {
+    "url": "https://everness.info/zh-Hant/items/weeklycloneboss_a04_01",
+    "read": "2026-12-09"
+   }
+  }
+ }
+}

@@ -8,7 +8,7 @@ aliases:
   - 링코 아카이브
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,7 +27,7 @@ sources:
 
 | No. | Entry | Characters named |
 | --- | --- | --- |
-| 1 | Intel | None |
+| 1 | Intel | [Exe](/characters/exe/) |
 | 2 | Hethereau Love Story | None |
 | 3 | The First Connection | None |
 | 4 | Friends | None |

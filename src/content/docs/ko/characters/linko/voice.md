@@ -8,7 +8,7 @@ aliases:
   - リンコのボイス
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -29,6 +29,7 @@ sources:
 | --- | --- |
 | [카오스](/ko/characters/chaos/) | 카오스에 관해, 특수 전환·카오스, 팀원 쓰러짐·카오스 |
 | [엘림](/ko/characters/elyms/) | 엘림에 관해, 특수 전환·엘림, 팀원 쓰러짐·엘림 |
+| [Exe](/ko/characters/exe/) | Exe에 관해, 특수 전환·Exe, 팀원 쓰러짐·Exe |
 | [이능력자·제로](/ko/characters/zero/) | 특수 전환·제로, 팀원 쓰러짐·제로 |
 
 ## 일상

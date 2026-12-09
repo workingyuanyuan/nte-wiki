@@ -4,7 +4,9 @@
 #   records/arcs.json               the description of each Arc in the All Arcs table
 #   records/items.json              the description of each item on the progression page
 #   records/anomalies.json          anomaly commissions, archive files and enemy manual entries (--monsters)
-#   records/lists.json              glider skins, mod parts, figurines, gifts and achievements (--lists)
+#   records/lists.json              glider skins, mod parts, figurines, gifts, achievements, profile items,
+#                                   furniture, ingredients, recipes and café decorations (--lists)
+#   records/systems.json            Bond, exploration items and bosses (--systems; pipeline/system_pages.py)
 # English, Simplified Chinese, Japanese and Korean come from the nanoka.cc files
 # (pipeline/fetch_nanoka.py); Traditional Chinese from everness.info (pipeline/fetch_everness.mjs).
 # The text is kept as the game writes it; only line endings are normalised. The exceptions:
@@ -81,16 +83,97 @@ def item_keys():
 # English, Japanese or Korean text is still the Simplified original (or an English name with Han
 # characters in it) are left out; so are items
 # without a name, and figurine-cabinet entries with no text (the "Remove" button).
+# The lists from 2026-12-09 (profile items, furniture, ingredients, recipes, café decorations) leave
+# out every item whose English, Japanese or Korean text is still the Simplified original, and
+# placeholders; their rows are listed by PROFILE, FURNITURE and the item types below.
 LISTS = ('gliders', 'mod-parts', 'figurines', 'gifts')
+NEW_LISTS = ('titles', 'namecards', 'frames', 'avatars', 'accessories', 'furniture', 'ingredients', 'recipes', 'cafe')
+# Profile items by id prefix; the per-character sets (`Universal_*_<character>`) included. The second
+# avatar of each character (`Universal_avatar2_`, a combat avatar "under development") is not listed.
+PROFILE = {'titles': ('Title_',), 'namecards': ('BusinessCard_', 'Universal_BusinessCard_'),
+           'frames': ('Frame_', 'Universal_frame_'), 'avatars': ('Avatar_', 'Universal_avatar1_')}
+# Items the café uses: the `cafe` tag, or an English use line that names the café.
+CAFE = r'café|Cafe by Origen'
+# Furniture sections, read from the item ids (the game data has no furniture category field): an
+# override for one id first, then the first pattern that matches. Music: also a record player whose id
+# says nothing. Overrides place an item by what its name and use line say it is.
+FURNITURE_IDS = {'Furniture_teapoy_009': 'storage', 'Furniture_Ornament_032': 'storage', 'Furniture_Ornament_033': 'storage',
+                 'Furniture_cabinet_0010': 'tables', 'Furniture_cabinet_0015': 'tables',
+                 **{f'Furniture_FlowerPot_00{n}': 'vases' for n in range(1, 6)},
+                 **{f'Furniture_shelf_00{n}': 'plants' for n in range(1, 5)}}
+FURNITURE = [('cafe', r'^Store_'), ('figures', r'^Furniture_Figues_'), ('seating', r'^Furniture_Chair_'),
+             ('tables', r'^Furniture_teapoy_'), ('storage', r'^Furniture_(cabinet|shelf)_'), ('beds', r'^Furniture_Bed_'),
+             ('lighting', r'^Furniture_Light_'), ('rugs', r'^Furniture_carpet'), ('paintings', r'^Furniture_draw_'),
+             ('posters', r'^(Big|Small)Poster'), ('screens', r'_pinfeng$'), ('books', r'_book$'), ('vases', r'_handicraft$'),
+             ('plants', r'^Furniture_(bonsai|Basin)_|^Flower_|^BigFlower'), ('music', r'^Furniture_(Jukebox|Piano)_'),
+             ('aquarium', r'^Furniture_(Fishtank|landscaping)_'), ('collectibles', r'^Furniture_auction_'), ('other', r'')]
+
+
+def furniture_group(i):
+    if i['id'] in FURNITURE_IDS:
+        return FURNITURE_IDS[i['id']]
+    if (i['context'] or '').startswith('Home decor that plays music'):
+        return 'music'
+    return next(g for g, pat in FURNITURE if re.search(pat, i['id']))
+
+
+def translated(data, key):
+    # False for an item whose English, Japanese or Korean text is still the Simplified original, an
+    # English name with Han characters in it, or a placeholder (<!> in the text, "test" in the id;
+    # 测试 is also a real name: Fadia's namecard 测试游戏).
+    en = data['en'][key]
+    if not en['name'] or re.search(r'[\u4e00-\u9fff]', en['name']) or re.search(r'(^|_)test', key, re.I):
+        return False
+    if any('<!>' in (data[lang][key][f] or '') for lang in data for f in ('name', 'context')):
+        return False
+    # Japanese names written in kanji alone (絹豆腐, 牛乳, and 星夜 the same as the Simplified name) are
+    # Japanese: a short Japanese text counts as the original only when it is the Simplified text and
+    # has a character that Japanese does not write (one outside Shift_JIS).
+    def original(lang, f):
+        t, zh = data[lang][key][f] or '', data['zh-cn'][key][f] or ''
+        if lang == 'ja' and len(t) <= 20:
+            return t == zh and not jis(t)
+        return chinese(t, lang)
+    return not any(original(lang, f) for lang in ('en', 'ja', 'ko') for f in ('name', 'context', 'description'))
+
+
+def jis(text):
+    try:
+        text.encode('cp932')
+        return True
+    except UnicodeEncodeError:
+        return False
+
+
+def label_only(i):
+    # True when the English use line only names what the item grants ("Namecard: Deal!"), not how
+    # it is obtained.
+    ctx, name = (i['context'] or '').rstrip('.').lower(), (i['name'] or '').rstrip('.').lower()
+    m = re.fullmatch(r'[a-z ]+: (.+)', ctx)
+    return bool(m) and name.endswith(m.group(1)) or bool(re.fullmatch(r'grants an? [a-z ]+', ctx))
 
 
 def list_keys():
     data = {lang: {i['id']: i for i in load(os.path.join(CACHE, src, 'item.json')).values()} for lang, src in NANOKA.items()}
-    out = {k: [] for k in LISTS}
+    out = {k: [] for k in LISTS + NEW_LISTS}
     for key, i in data['en'].items():
         if not i['name']:
             continue
         tags = i.get('tag_ids') or []
+        if translated(data, key) and i['type_id'] != 'ITEM_TYPE_QUEST':
+            kind = next((k for k, pre in PROFILE.items() if key.startswith(pre)), None)
+            if kind:
+                out[kind].append(key)
+            if i['type_id'] == 'ITEM_TYPE_DECORATION':
+                out['accessories'].append(key)
+            if i['type_id'] in ('ITEM_TYPE_FURNITURE', 'ITEM_TYPE_BIG_FLOWER') or i['type_id'].startswith('ITEM_TYPE_LANDSPACE'):
+                out['furniture'].append(key)
+            if i['type_id'] == 'ITEM_TYPE_COOK_MATERIAL':
+                out['ingredients'].append(key)
+            if i['type_id'] == 'ITEM_TYPE_COOK_BOOK':
+                out['recipes'].append(key)
+            if 'cafe' in tags or re.search(CAFE, i['context'] or ''):
+                out['cafe'].append(key)
         if i['type_id'] == 'ITEM_TYPE_GLIDE':
             out['gliders'].append(key)
         if i['type_id'] == 'ITEM_TYPE_VEHICLE_SKIN' and not re.search(r'[\u4e00-\u9fff]', i['name']) and not any(
@@ -159,11 +242,14 @@ def untranslated_parts(cid):
 
 def record(slug, cid):
     data = character_data(cid)
-    ev = load(os.path.join(EVERNESS, cid + '.json'))
     archive = {lang: [{'title': clean(e['name']), 'text': clean(e['desc'])} for e in d['profile_detail']] for lang, d in data.items()}
-    archive['zh-tw'] = [{'title': clean(e['title']), 'text': clean(e['text'])} for e in ev['entries']]
-    sources = {lang: f'{BASE}/{src}/character/{cid}.json' for lang, src in NANOKA.items()} | {'zh-tw': ev['url']}
-    reads = {'zh-tw': ev['read']}
+    sources = {lang: f'{BASE}/{src}/character/{cid}.json' for lang, src in NANOKA.items()}
+    reads = {}
+    # A character whose game data has no archive entries at all (Exe in 1.5.4) needs no everness.info page.
+    if archive['en']:
+        ev = load(os.path.join(EVERNESS, cid + '.json'))
+        archive['zh-tw'] = [{'title': clean(e['title']), 'text': clean(e['text'])} for e in ev['entries']]
+        sources['zh-tw'], reads['zh-tw'] = ev['url'], ev['read']
     fixes = untranslated_parts(cid)
     for lang, part, key in fixes:
         if part == 'espers':
@@ -171,7 +257,7 @@ def record(slug, cid):
             archive[lang] = [{'title': clean(x['title']), 'text': clean(x['text'])} for x in e['entries']]
             sources[lang], reads[lang] = e['url'], e['read']
     # A character whose archive the game has not opened yet has one placeholder entry.
-    if [e['title'] for e in archive['en']] == ['Profile locked']:
+    if [e['title'] for e in archive['en']] in (['Profile locked'], []):
         archive = {}
     counts = {lang: len(v) for lang, v in archive.items()}
     if archive and len(set(counts.values())) != 1:
@@ -496,8 +582,12 @@ def lists_record():
                 o['fans'] = fans.get(key.lower(), [])
                 if key.lower() in favor:
                     (o['favor'],) = favor[key.lower()]
+            if name in PROFILE or name == 'accessories':
+                o['label'] = label_only(data['en'][key])
+            if name == 'furniture':
+                o['group'] = furniture_group(data['en'][key])
             rows.append(o)
-        lists[name] = rows
+        lists[name] = merged(rows) if name in NEW_LISTS else rows
     match, ev = achievement_match(cc)
     ach = {lang: load(os.path.join(CACHE, src, 'achievement.json'))['categories'] for lang, src in NANOKA.items()}
     cats = []
@@ -519,9 +609,29 @@ def lists_record():
             r['zh-tw'] = {'title': e['title'], 'desc': e['desc']} if e else {f: to_tw(r['zh-cn'][f], cc, gloss) for f in ('title', 'desc')}
             cat['achievements'].append(r)
         cats.append(cat)
-    return {'version': VERSION, 'sources': {lang: f'{BASE}/{src}/' for lang, src in NANOKA.items()}, 'glossary': gloss,
+    # The café's name as each edition's tag writes it (tag id `cafe`), for the café sections.
+    key = lists['cafe'][0]['id']
+    cafe = {lang: clean(data[lang][key]['tags'][data['en'][key]['tag_ids'].index('cafe')]) for lang in NANOKA}
+    cafe['zh-tw'] = to_tw(cafe['zh-cn'], cc, gloss)
+    return {'version': VERSION, 'sources': {lang: f'{BASE}/{src}/' for lang, src in NANOKA.items()}, 'glossary': gloss, 'cafe_name': cafe,
             'everness': read, 'achievements_page': {'url': ev['url'], 'read': ev['read'], 'matched': sorted(match)} if ev else None,
             **lists, 'achievements': cats}
+
+
+def merged(rows):
+    # One row for items whose name, use and description are the same in every edition (two fish
+    # tanks, five recipes in 1.5.4), with the places of both.
+    out, seen = [], {}
+    for o in rows:
+        k = tuple((o[lang]['name'], o[lang]['use'], o[lang]['text']) for lang in NANOKA)
+        if k in seen:
+            first = seen[k]
+            for lang in [*NANOKA, 'zh-tw']:
+                first[lang]['sources'] = list(dict.fromkeys(first[lang]['sources'] + o[lang]['sources']))
+            continue
+        seen[k] = o
+        out.append(o)
+    return out
 
 
 def save(path, obj):
@@ -534,8 +644,13 @@ if __name__ == '__main__':
     if sys.argv[1:] == ['--lists']:
         r = lists_record()
         save('records/lists.json', r)
-        print('records/lists.json:', ', '.join(f'{len(r[k])} {k}' for k in LISTS), '|', sum(len(c['achievements']) for c in r['achievements']), 'achievements,',
+        print('records/lists.json:', ', '.join(f'{len(r[k])} {k}' for k in LISTS + NEW_LISTS), '|', sum(len(c['achievements']) for c in r['achievements']), 'achievements,',
               len(r['everness']), 'items and', len((r['achievements_page'] or {}).get('matched', [])), 'achievements with Traditional Chinese text from everness.info')
+        sys.exit()
+    if sys.argv[1:] == ['--systems']:
+        from system_pages import OUT as SYSTEMS, systems_record
+        save(SYSTEMS, systems_record())
+        print(SYSTEMS, 'written')
         sys.exit()
     if sys.argv[1:] == ['--monsters']:
         r = monsters_record()

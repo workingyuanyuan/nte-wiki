@@ -8,7 +8,7 @@ aliases:
   - 카오스 보이스
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | Character | Voice lines |
 | --- | --- |
+| [Exe](/characters/exe/) | About Exe, Special Switch - Exe, Teammate Down - Exe |
 | [Elyms](/characters/elyms/) | About Elyms, Special Switch - Elyms, Teammate Down - Elyms |
 | [Linko](/characters/linko/) | About Linko, Special Switch - Linko, Teammate Down - Linko |
 | [Daffodill](/characters/daffodill/) | About Daffodill |

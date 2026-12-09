@@ -27,7 +27,10 @@ root = sys.argv[1] if len(sys.argv) > 1 else 'src/content/docs'
 # brings in a new Taiwan term or a name that the two services write differently.
 VOC = [
     # Names that differ between the Taiwan and the Simplified Chinese notices
-    ('掏方斯記', '淘方斯记'), ('末班公車之夜', '末班公交车之夜'), ('神秘鈕扣', '神秘纽扣'),
+    ('掏方斯記', '淘方斯记'), ('末班公車之夜', '末班公交车之夜'), ('神秘鈕扣', '神秘纽扣'), ('鈕扣商店', '纽扣商店'),
+    ('不曾想像的未來', '不曾想象的未来'), ('電子螢幕', '电子屏幕'),
+    ('惡夢週目', '噩梦周目'),
+    ('線上對戰', '在线对战'), ('「螢幕之外」', '「荧幕之外」'),
     # Wording
     ('簡訊對話', '消息对话'), ('預先下載', '预下载'), ('永久販售', '永久在售'), ('販售', '出售'),
     ('攝影機', '摄像机'), ('機車', '摩托车'), ('儲存格', '单元格'), ('選單列', '菜单栏'),
@@ -37,7 +40,8 @@ VOC = [
     ('64 位元', '64 位'), ('記憶體', '内存'), ('字元', '字符'), ('電子信箱', '电子邮箱'),
     ('無須課金', '无须付费'), ('連線', '联机'), ('台港澳', '港澳台'), ('洋裝', '连衣裙'),
     ('計畫', '计划'), ('網路', '网络'), ('型態', '形态'), ('暫存空間', '临时空间'),
-    ('滑翔翼造型', '滑翔翼皮肤'),
+    ('滑翔翼造型', '滑翔翼皮肤'), ('危險委託', '高危委托'),
+    ('檢舉', '举报'), ('計程車', '出租车'),
 ]
 
 # The names page quotes Traditional Chinese names in its prose; put them back after conversion.
@@ -115,7 +119,7 @@ if __name__ == '__main__':
     files = sorted(glob.glob(base + '/**/*.md', recursive=True))
     # Archive pages carry each language's own game text; pipeline/build_pages.py writes the
     # Simplified Chinese ones from the Simplified game data, so they are not converted here.
-    files = [f for f in files if not re.search(r'/characters/[^/]+/(archive|voice)\.md$|/characters/(archives|voices)\.md$|/anomalies/|/items/|/community/', f)]
+    files = [f for f in files if not re.search(r'/characters/[^/]+/(archive|voice)\.md$|/characters/(archives|voices)\.md$|/anomalies/|/items/|/community/|/systems/index\.md$', f)]
     for f in files:
         page(f, os.path.relpath(f, base))
     print(len(files), 'pages written to', os.path.join(root, 'zh-cn'))

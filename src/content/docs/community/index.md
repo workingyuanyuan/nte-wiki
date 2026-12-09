@@ -52,6 +52,7 @@ sources:
 
 - [Teams](/community/teams/)
 - [Character builds](/community/builds/)
+- [Exe guide](/community/exe/)
 - [Elyms guide](/community/elyms/)
 - [Akane Rin guide](/community/akane-rin/)
 - [Blackbird guide](/community/blackbird/)
@@ -63,7 +64,6 @@ sources:
 - [Lacrimosa guide](/community/lacrimosa/)
 - [Nanally guide](/community/nanally/)
 - [Chiz guide](/community/chiz/)
-- [Exe guide](/community/exe/)
 
 ## Source
 

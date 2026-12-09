@@ -10,6 +10,11 @@
 #   - the anomaly list, one page per anomaly file and the enemy manual (records/anomalies.json,
 #     pipeline/anomaly_pages.py)
 #   - the item and achievement lists (records/lists.json, pipeline/list_pages.py)
+#   - the section index pages systems/ and items/ (pipeline/index_pages.py), from the pages' own titles
+#   - the game-data sections of the Bond, exploration and boss pages (records/systems.json,
+#     pipeline/system_pages.py)
+#   - the item text table at the end of the endgame modes page (records/endgame.json,
+#     pipeline/endgame_pages.py)
 # Each language gets its own game text (Traditional Chinese from the Taiwan localisation,
 # Simplified Chinese from the Simplified data, never converted). Run it after
 # scripts/to-zh-cn.py, which skips the archive pages and whose Outfits cells this replaces.
@@ -506,3 +511,11 @@ if __name__ == '__main__':
     build_anomalies()
     from list_pages import build_lists
     build_lists()
+    from system_pages import build_systems
+    build_systems()
+    from endgame_pages import build_endgame
+    build_endgame()
+    from minigame_pages import build_minigames
+    build_minigames()
+    from index_pages import build_indexes
+    build_indexes()

@@ -5,7 +5,8 @@
 // - skip(path, lang): text the page shows as the game writes it (pipeline/build_pages.py from
 //   records/): archive entries, voice lines, outfit descriptions, the Arc and item description tables,
 //   the anomaly files and enemy manual entries (records/anomalies.json), and the names, uses, sources,
-//   descriptions and achievement conditions of the item and achievement lists (records/lists.json).
+//   descriptions and achievement conditions of the item and achievement lists (records/lists.json),
+//   and the names, uses and descriptions of the mini-game items (records/minigames.json).
 //   Where their Traditional Chinese is converted from the Simplified game text, it is the game's text
 //   all the same.
 //   That text is the game's, not the site's prose. The Markdown renderer turns straight quotes,
@@ -79,12 +80,20 @@ export default {
 		if (bare.startsWith('items/') && existsSync(new URL('../records/lists.json', import.meta.url))) {
 			const rec = json('records/lists.json');
 			const l = key(lang);
-			const items = ['gliders', 'mod-parts', 'figurines', 'gifts'].flatMap((k) => rec[k].flatMap((r) => [r[l].name, r[l].use, r[l].text, ...r[l].sources]));
+			const lists = ['gliders', 'mod-parts', 'figurines', 'gifts', 'titles', 'namecards', 'frames', 'avatars', 'accessories', 'furniture', 'ingredients', 'recipes', 'cafe'];
+			const items = lists.filter((k) => rec[k]).flatMap((k) => rec[k].flatMap((r) => [r[l].name, r[l].use, r[l].text, ...r[l].sources]));
 			const ach = rec.achievements.flatMap((c) => [c[l].label, c[l].name, `${c[l].label}：${c[l].name}`, `${c[l].label}: ${c[l].name}`, ...c.achievements.flatMap((a) => [a[l].title, a[l].desc])]);
 			return found(path, [...items, ...ach]);
 		}
 		if (bare === 'systems/arcs/') return found(path, named(json('records/arcs.json').arcs, lang));
 		if (bare === 'systems/progression/') return found(path, named(json('records/items.json').items, lang));
+		if (bare === 'systems/endgame/' && existsSync(new URL('../records/endgame.json', import.meta.url)))
+			return found(path, Object.values(json('records/endgame.json').items).flatMap((o) => [o[key(lang)].name, o[key(lang)].use, o[key(lang)].text]));
+		if (bare === 'systems/minigames/' && existsSync(new URL('../records/minigames.json', import.meta.url))) {
+			// An item that shares a mini-game's name (the tile face "Little Sparrow") leaves that name in the prose.
+			const rec = json('records/minigames.json'), own = Object.values(rec.labels[key(lang)] ?? {});
+			return found(path, Object.values(rec.groups).flat().flatMap((r) => (r[key(lang)] ? [r[key(lang)].name, r[key(lang)].use, r[key(lang)].text] : [])).filter((s) => !own.includes(s)));
+		}
 		return [];
 	},
 };

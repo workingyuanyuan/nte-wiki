@@ -72,7 +72,7 @@ const firstIn = (dir) => {
 	const inDir = pages.map((p) => p.id).filter((id) => localeOf(id).dir === '' && (id === dir || id.startsWith(`${dir}/`)));
 	return inDir.includes(dir) ? dir : inDir.sort(collator.compare)[0];
 };
-const SECTIONS = [firstIn('versions'), firstIn('characters'), firstIn('anomalies'), 'items/gliders', 'systems/boards', 'community'];
+const SECTIONS = [firstIn('versions'), firstIn('characters'), firstIn('anomalies'), 'items', 'systems', 'community'];
 const ids = new Set(pages.map((p) => p.id));
 /** Each language's llms.txt, by locale. */
 const llmsTxt = new Map(LOCALES.map((l) => [l, read(llmsPath(l).slice(1))]));
@@ -246,7 +246,9 @@ for (const { id, data } of pages) {
 		['section name drawn behind the title', /\b(VERSIONS|CHARACTERS|ANOMALIES|ITEMS|SYSTEMS|COMMUNITY)\b/g],
 		['footnote brackets or back mark drawn by the skin', /\[\d+\]|↩/g],
 	]) {
-		const leaked = [...visible.matchAll(pattern)].some((m) => !source.includes(quotes(visible.slice(m.index, m.index + 12)).trim()));
+		// Game text that ends a table cell ("numbered [123].") is matched with the text before it.
+		const inSource = (m) => [visible.slice(m.index, m.index + 12), visible.slice(Math.max(0, m.index - 12), m.index + m[0].length)].some((s) => source.includes(quotes(s).trim()));
+		const leaked = [...visible.matchAll(pattern)].some((m) => !inSource(m));
 		if (leaked) fail(id, `decoration leaked into page text: ${name}`);
 	}
 	// The skin draws a two-digit counter before each section heading; it may not be typed
@@ -307,7 +309,7 @@ for (const locale of LOCALES) {
 // extractor returns, either itself or through an index page it links there (INDEX_PAGES),
 // whose own first 5,000 characters link the page. An agent on a small fetch budget then
 // reaches any page in at most two fetches from the home page.
-const INDEX_PAGES = ['characters', 'characters/archives', 'characters/voices', 'anomalies', 'community'];
+const INDEX_PAGES = ['characters', 'characters/archives', 'characters/voices', 'anomalies', 'items', 'systems', 'community'];
 for (const home of pages.filter((p) => p.id === 'index' || LOCALES.some((l) => l.dir === p.id))) {
 	const lang = localeOf(home.id);
 	const prefix = home.id === 'index' ? '' : home.id + '/';
