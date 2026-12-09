@@ -1,7 +1,7 @@
 ---
 title: Exe
 description: Exe is a limited S-Class character of the Chaos attribute, added in Version 1.5.
-appliesTo: Version 1.5, game data 1.5.4
+appliesTo: Version 1.5, Exe as released on 2026-12-02
 caveat: 'Exe is limited: obtainable only while the "Offline Equations" Board is open. Its first run is from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8).'
 effectiveDate: 2026-11-30
 lastVerified: 2026-12-09
@@ -51,7 +51,7 @@ sources:
     url: https://everness.info/ja/espers/1074
   - title: Everness, Exe page in Korean (skills and Awakenings, read 2026-12-09)
     url: https://everness.info/ko/espers/1074
-  - title: nanoka.cc game data 1.5.4, character file in English
+  - title: nanoka.cc game data 1.5.4, character file in English (outfit descriptions, Ascension materials)
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1074.json
   - title: nanoka.cc game data 1.5.4, character file in Chinese
     url: https://static.nanoka.cc/nte/1.5.4/zh/character/1074.json
@@ -59,7 +59,7 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1074.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1074.json
-  - title: nanoka.cc game data 1.5.4, item list in English (namecard "User X", materials)
+  - title: nanoka.cc game data 1.5.4, item list in English (material names; namecard "User X", which names Exe captain of ETD-6)
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
   - title: nanoka.cc game data 1.5.4, item list in Chinese
     url: https://static.nanoka.cc/nte/1.5.4/zh/item.json
@@ -81,7 +81,7 @@ sources:
 | Attribute | Chaos |
 | Arc type | Plasma |
 | Roles named on the official site | Main DPS, Summoner |
-| Post | Captain of ETD Squad 6 at the Bureau of Anomaly Control (BAC) |
+| Post | Captain of ETD Squad 6 at the Bureau of Anomaly Control (BAC)[^1] |
 | Joined | Version 1.5, 2026-12-02 |
 
 ## How to obtain
@@ -100,7 +100,7 @@ Exe gains Frames by landing hits and spends 10 Frames on each Digital Echo, a cl
 
 | Slot | Skills | What they do |
 | --- | --- | --- |
-| Basic Attack | Brute-Force Hacking, Vertical Breach, Network Penetration, Zero-Latency Response, Fast Track, Signal Jam | Brute-Force Hacking directs the Hand of Y in up to five hits of Chaos DMG; the last can spend Frames on 1 Digital Echo. Holding Basic Attack during it casts Network Penetration, which during Shader Compile locks onto the non-Boss enemy with the lowest HP, executes it below 15% HP and extends Shader Compile by 2s. Vertical Breach plunges from midair, with up to 100% more DMG from height. The Critical Riposte Zero-Latency Response hits twice, reduces Break, gains Frames and can spend them on 1 Digital Echo. Out of combat, Fast Track travels between two electronic screens Exe hacks while aiming, and Signal Jam (hold Basic Attack) jams nearby signals and hacks screens. |
+| Basic Attack | Brute-Force Hacking, Vertical Breach, Network Penetration, Zero-Latency Response, Fast Track, Signal Jam | Brute-Force Hacking directs the Hand of Y in up to five hits of Chaos DMG; the last can spend Frames on 1 Digital Echo. Holding Basic Attack during it casts Network Penetration, which during Shader Compile locks onto the non-Boss enemy with the lowest HP, executes it below 15% HP and extends Shader Compile by 2s. Vertical Breach plunges from midair, with up to 100% more DMG from height. The Critical Riposte Zero-Latency Response hits twice, reduces Break, gains Frames and can spend them on 1 Digital Echo, up to 3 during Shader Compile. Out of combat, Fast Track travels between two electronic screens Exe hacks while aiming, and Signal Jam (hold Basic Attack) jams nearby signals and hacks screens. |
 | Skill | Data Exfiltration | Deals several hits of Chaos DMG and spends Exe's current Frames on up to 5 Digital Echoes, up to 10 during Shader Compile. |
 | Ultimate | Mesh Collision | Deals heavy area Chaos DMG, spends current Frames on up to 10 Digital Echoes and enters Shader Compile for 15s. During Shader Compile, Exe resists Interruptions better, and his Basic Attack, Skill, Support Skill and Ultimate all spend Frames on Digital Echoes. |
 | Support Skill | Remote Control | Binds the target with data streams and deals 1 hit of Chaos DMG on entering the field; can spend Frames on 1 Digital Echo, up to 3 during Shader Compile. |
@@ -112,7 +112,7 @@ Exe gains Frames by landing hits and spends 10 Frames on each Digital Echo, a cl
 
 | Fact | Value |
 | --- | --- |
-| Base stats at Lv. 80 | HP 15,271, ATK 676, DEF 884, CRIT Rate 5%, CRIT DMG 50% |
+| Base stats at Lv. 80 | ATK 676, CRIT Rate 5%, CRIT DMG 50% |
 | Console bonus | CRIT Rate +8% for each Type III Module ([Consoles](/systems/consoles/)) |
 | Esper Cycle | Nova Enhancement, from the passive Extra Score ([Esper Cycles](/systems/esper-cycles/)) |
 | Ascension to Lv. 80 | Blurred Numeral → Unsolved Numeral → Distorted Numeral (17, 18 and 15); Confessional Flower Seed ×86 |
@@ -148,7 +148,7 @@ Game8 gives the null Pointer shockwave as 12.9% of ATK.
 
 | Outfit | How to get | Description |
 | --- | --- | --- |
-| Untouched by Rain | Shop, Riftcrystal ×3,280; ×2,680 until 2026-12-23 05:59 (UTC+8); permanent | An eye-catching waterproof outfit that could get you mistaken for a killer on a rainy night—or even the Grim Reaper. —Colors that won't wash away, for moments we refuse to let fade. |
+| Untouched by Rain | Shop, Riftcrystal ×3,280; permanent | An eye-catching waterproof outfit that could get you mistaken for a killer on a rainy night—or even the Grim Reaper. —Colors that won't wash away, for moments we refuse to let fade. |
 | Blue Snow | "Offline Equations" Board tile, or the Readout Perks page after enough rolls | In fall and winter, a trench coat is the perfect extra layer for heading outdoors. Somehow, it just seems to go with a hot cup of coffee. The scarf feels soft and light around your neck, yet keeps you surprisingly warm. |
 | X% | Bond Lvl 10 with Exe | A rare sight: a workaholic finally taking a day off. So why do they look even more miserable when they don't have to work…? |
 
@@ -156,9 +156,11 @@ Game8 gives the null Pointer shockwave as 12.9% of ATK.
 
 | Content | Requirement |
 | --- | --- |
-| Main story episode "Meet Me in the Data Stream", about Exe and [Elyms](/characters/elyms/), the lieutenant of Squad 6 | Main story episode "The Witch" completed |
+| Main story episode "Meet Me in the Data Stream", about Exe and [Elyms](/characters/elyms/), the lieutenant of Squad 6[^1] | Main story episode "The Witch" completed |
 | City Hangouts story | Exe obtained, required Bond Level reached |
 | Home Time invitation mode | Exe obtained, required Bond Level reached |
 | Passenger seat ride-along | Required Bond Level reached |
 
 Exe's Bond Quests, text message conversations and combat tutorial were added on 2026-12-02.
+
+[^1]: [Game8, Exe profile and materials page](https://game8.co/games/Neverness-to-Everness/archives/632703)
