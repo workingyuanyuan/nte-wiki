@@ -23,7 +23,7 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（各羈遇等級所需好感度，例：薄荷）
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1019.json
-  - title: nanoka.cc 遊戲資料 1.5.4，異能者·零的角色檔案（生活技能）
+  - title: nanoka.cc 遊戲資料 1.5.4，異能者·零的角色檔案（都市特技）
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1046.json
   - title: Icy Veins 的道具頁「Acquainted - Mint」（羈遇等級 2，英文，2026-12-09 讀取）
     url: https://www.icy-veins.com/neverness-to-everness/items/friendship-1-1019
@@ -63,8 +63,8 @@ sources:
 ## 提升好感度
 
 - 送禮會提升好感度；[禮物](/zh-tw/items/gifts/)列出各件禮物與偏好它的角色。GameWith 記載每日共可送 10 次、每名角色 3 次；Icy Veins 則記載每名角色每日 10 件。
-- [異能者·零](/zh-tw/characters/zero/)的生活技能「五星好人」在角色羈遇等級不超過門檻時，使送禮獲得的好感度提高 5%：技能 1 級時門檻為 4，2 至 5 級依序為 5、6、7、8。
-- 都市偕遊不需花費方斯即可獲得好感度，每名角色每日一次。[^1]只有部分角色有都市偕遊；下方的階段道具寫明由哪個階段開啟。
+- [異能者·零](/zh-tw/characters/zero/)的都市特技「五星好人」在角色羈遇等級不超過門檻時，使送禮獲得的好感度提高 5%：都市特技 1 級時門檻為 4，2 至 5 級依序為 5、6、7、8。
+- 都市偕遊不需花費方斯即可獲得好感度，每名角色每日一次。[^1]只有部分角色有都市偕遊；這些角色的都市偕遊或特殊都市偕遊由哪個階段解鎖，寫在下方的階段道具中。
 - 在城市中與角色觸發的簡短對話事件也會給予好感度，可在羈遇選單領取。
 - 十個等級合計需要 56,100 好感度。羈遇等級 10 會提升角色的一項屬性：依角色不同為攻擊力、暴擊率、防禦力或生命值。[^1]
 

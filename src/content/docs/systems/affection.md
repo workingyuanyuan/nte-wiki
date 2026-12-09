@@ -64,7 +64,7 @@ sources:
 
 - Gifts raise Affection; [Gifts](/items/gifts/) lists them with the characters who prefer them. GameWith gives a limit of 10 gifts a day in all and 3 per character; Icy Veins gives 10 gifts per character a day.
 - [Esper Zero](/characters/zero/)'s Life Skill "Five-Star Paragon" raises the Affection gained from gifts by 5% while the character's Bond Level is at or below a threshold: 4 at skill level 1, then 5, 6, 7 and 8 at levels 2 to 5.
-- City Hangouts give Affection without spending Fons, one per character a day.[^1] Only some characters have them; the stage items below name the stage that opens them.
+- City Hangouts give Affection without spending Fons, one per character a day.[^1] Only some characters have them; for each of these, the stage items below name the stage that unlocks City Hangouts or a special City Hangout.
 - Encounters, short conversation events with a character in the city, give Affection, claimed from the Bond menu.
 - The ten levels take 56,100 Affection in all. Bond Level 10 raises one stat of the character: ATK, CRIT Rate, DEF or HP, depending on the character.[^1]
 
