@@ -27,6 +27,12 @@ python3 pipeline/build_pages.py [slug ...]
 uv run --with opencc-python-reimplemented pipeline/build_community.py         # records/community/ -> community/ in every language (after to-zh-cn.py)
 ```
 
+## Hand-written sections inside script pages
+
+- `systems/exploration`: `system_pages.py` writes the commissions by district (from `achievement.json`; `DISTRICT_OF` gives each one's district and an assertion fails for a commission without one), the collectibles (`COLLECT`) and the collectible achievements (`COLLECT_ACH`). The hand-written section on finding and completing commissions sits between the district table and the collectibles and defines the notes the table cites (`NTS_NOTE`), so those notes stay defined. `Lost_wallet` is in `NO_EVERNESS`: everness.info's page under that key holds a later item, so its Traditional Chinese is converted from Simplified.
+- `systems/progression`: the Hunter Level section (label `hunter_h`) is hand-written; `set_desc_section` keeps it after the item-description table and `item_names` skips it.
+- `everness_keys.py` needs `pipeline/cache/1.5.4/weapon.json`, which `fetch_nanoka.py` does not fetch at present.
+
 ## Fixed renderings
 
 - Attributes in Chinese: 光 Cosmos, 靈 Anima, 咒 Incantation, 魂 Psyche, 暗 Chaos, 相 Lakshana. Arc types in Chinese are followed by the English in parentheses, 固態 (Solid); 聚合 (Condensate) replaced the earlier 凝聚態.

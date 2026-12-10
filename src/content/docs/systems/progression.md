@@ -203,7 +203,7 @@ Ascension from level 1 to 80 takes 17, 18 and 15 of the three tiers of one Anoma
 
 ## Hunter Level
 
-In the table posted in June 2026, during Version 1.1, Hunter Level runs from 1 to 60, and reaching level 60 takes 789,620 EXP in all.[^3]
+In Version 1.1, Hunter Level runs from 1 to 60, and reaching level 60 takes 789,620 EXP in all.[^3]
 
 | Hunter Level | EXP to the next level | Total EXP to reach the level |
 | --- | --- | --- |
