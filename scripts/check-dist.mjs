@@ -182,7 +182,8 @@ for (const { id, data } of pages) {
 	}
 
 	// 4. Equivalence, on the article that a readability-style extractor keeps.
-	const article = new Readability(new JSDOM(html, { url: SITE + htmlPath(id) }).window.document).parse();
+	const readDom = new JSDOM(html, { url: SITE + htmlPath(id) });
+	const article = new Readability(readDom.window.document).parse();
 	const mainEl = doc.querySelector('main');
 	const extracted = turndown.turndown(mainEl.innerHTML);
 	const mdBody = md.slice(md.indexOf('\n---\n') + 5);
@@ -282,6 +283,11 @@ for (const { id, data } of pages) {
 		if (!same(codeBlocks(md), codeBlocks(otherMd))) fail(id, `code blocks differ from ${otherId}`);
 		if (headings(md).length !== headings(otherMd).length) fail(id, `number of headings differs from ${otherId}`);
 	}
+
+	// jsdom frees a closed window only once the event loop turns; without this every page's DOM stays in memory.
+	dom.window.close();
+	readDom.window.close();
+	await new Promise((r) => setImmediate(r));
 }
 
 // 8. llms.txt: what an agent must know before it answers, the bundles and the other
