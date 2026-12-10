@@ -7,7 +7,7 @@ aliases:
   - ミニゲーム
   - 미니게임
 appliesTo: 1.5 版，游戏资料 1.5.4
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 effectiveDate: 2026-11-09
 caveat: 自 1.3 版起，粉爪大劫案、排球之星「周常联赛」与即刻落槌展示柜的方斯，都从同一笔额度「大亨计划激励金」支出。
 sources:
@@ -131,6 +131,18 @@ sources:
     url: https://www.theclick.gg/nte-flora-maze/
   - title: The Click 的趣奇诡乐屋指南（英文，2026-12-09 读取）
     url: https://www.theclick.gg/nte-pukaland-haunted-house/
+  - title: 异环信息站的「一咖舍」页面（简体中文，2026-09-02 版本，2026-12-10 读取）
+    url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
+  - title: NGA 讨论串：咖啡店人气值上限（简体中文，2026-05-01，连同回复于 2026-12-10 读取）
+    url: https://bbs.nga.cn/read.php?tid=46685510
+  - title: nanoka.cc 游戏资料 1.5.4，娜娜莉角色档案（英文；街道名称）
+    url: https://static.nanoka.cc/nte/1.5.4/en/character/1010.json
+  - title: nanoka.cc 游戏资料 1.5.4，娜娜莉角色档案（中文；街道名称）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/character/1010.json
+  - title: nanoka.cc 游戏资料 1.5.4，娜娜莉角色档案（日文；街道名称）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/character/1010.json
+  - title: nanoka.cc 游戏资料 1.5.4，娜娜莉角色档案（韩文；街道名称）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: Everness，道具页面（繁体中文，例：涡轮新星，2026-12-09 读取）
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -188,6 +200,16 @@ sources:
 | 店长特供 | 在店内柜台进行的关卡小游戏：依顾客点单制作并送餐。每关有三个营业额目标；每达成一星消耗都市活力换取 2,000 方斯，累计每三星可得 20 环石[^8] |
 | 店员 | 最多三名角色担任支持店员，其都市特技会生效[^8] |
 | 调整 | 2026-05-13 降低 1-5、2-5 与 3-4 关的营业额要求；1.1 版起结算画面可直接挑战下一关 |
+
+| 店面 | 售价[^14] | 经营等级[^14] | 人气值上限[^7] |
+| --- | --- | --- | --- |
+| 蓝胡子路店 | 5,000 方斯 | 一开始即解锁 | 150 |
+| 卷叶榕大道店 | 20,000 方斯 | 5 | 500 |
+| 水梨子大道店 | 40,000 方斯 | 10 | 500 |
+| 咪姆街店 | 75,000 方斯 | 17 | 750[^15] |
+| 半角街店 | 100,000 方斯 | 25 | 750[^15] |
+
+每家店的人气值各自计算；超过该店上限的人气值不会再增加收益。
 
 ## 超强音
 
@@ -250,6 +272,8 @@ sources:
 [^11]: [The Click 的噗卡乐园指南（英文，2026-12-09 读取）](https://www.theclick.gg/nte-pukaland/)
 [^12]: [The Click 的花篱秘密园指南（英文，2026-12-09 读取）](https://www.theclick.gg/nte-flora-maze/)
 [^13]: [The Click 的趣奇诡乐屋指南（英文，2026-12-09 读取）](https://www.theclick.gg/nte-pukaland-haunted-house/)
+[^14]: [异环信息站的「一咖舍」页面（简体中文）](https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D)
+[^15]: [NGA 讨论串：咖啡店人气值上限（简体中文）](https://bbs.nga.cn/read.php?tid=46685510)
 
 ## 小游戏道具
 

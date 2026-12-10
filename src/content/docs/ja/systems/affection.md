@@ -11,7 +11,7 @@ aliases:
   - 호감도
 appliesTo: ゲームデータ1.5.4
 caveat: 段階アイテムで解放される内容はキャラクターごとに異なり、都市散策と自転車の相乗りは一部のキャラクターにしかない。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc ゲームデータ1.5.4、アイテム一覧（英語、段階アイテム）
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -41,6 +41,12 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/599752
   - title: Icy Veins、おすすめプレゼントと絆を最速で上げる方法（英語、2026-12-09閲覧）
     url: https://www.icy-veins.com/neverness-to-everness/news/best-gifts-and-fastest-way-to-max-bonds-in-neverness-to-everness/
+  - title: NGA、絆の一括プレゼントのスレッド（簡体字中国語、2026-09-25、返信を含め2026-12-10閲覧）
+    url: https://bbs.nga.cn/read.php?tid=47621509
+  - title: NGA、ミントのオフィスの好感度のスレッド（簡体字中国語、2026-08-21、返信を含め2026-12-10閲覧）
+    url: https://bbs.nga.cn/read.php?tid=47414074
+  - title: NGA、ミントのオフィスでの会話のスレッド（簡体字中国語、2026-06-16、返信を含め2026-12-10閲覧）
+    url: https://bbs.nga.cn/read.php?tid=46992639
   - title: Everness、アイテムのページ（繁体字中国語、例：初めての出会い：ミント、2026-12-09取得）
     url: https://everness.info/zh-Hant/items/Friendship_1_1019
 ---
@@ -67,8 +73,13 @@ sources:
 - 都市散策ではファンスを使わずに好感度が得られ、1キャラクターにつき1日1回である。[^1]
 - 街中でキャラクターと起こる短い会話イベントでも好感度が得られ、絆メニューで受け取る。
 - 10レベル分に必要な好感度は合計56,100である。絆レベル10ではキャラクターの能力値が一つ上がり、キャラクターによって攻撃力、クリティカル率、防御力、HPのいずれかである。[^1]
+- 一括プレゼントでは、贈るプレゼントが自動で選ばれる。選んだ絆レベルに届くだけ、1日の回数制限を受けない浮氷映画チケットと手書きの手紙を贈り、足りない分は異晶で購入する。[^2]
+- ミントの絆レベル7の報酬にはミントの秘密の鍵が含まれ、異象管理局にある彼女のオフィスに入れる。[^3][^4]オフィスではまずミントが報告書をなくすストーリーがあり、[^4]その後はレクイエム、白蔵、翳、ファルディーヤのいずれかがランダムに現れ、誰もいないときもある。[^3][^4]会話するたびに相手のキャラクターの好感度が50上がり、別の日にまた会話できる。[^3][^4]
 
 [^1]: [GameWith、絆の解説（英語）](https://gamewith.net/nte/74168)
+[^2]: [NGA、絆の一括プレゼントのスレッド（簡体字中国語）](https://bbs.nga.cn/read.php?tid=47621509)
+[^3]: [NGA、ミントのオフィスの好感度のスレッド（簡体字中国語）](https://bbs.nga.cn/read.php?tid=47414074)
+[^4]: [NGA、ミントのオフィスでの会話のスレッド（簡体字中国語）](https://bbs.nga.cn/read.php?tid=46992639)
 
 ## 段階アイテム
 

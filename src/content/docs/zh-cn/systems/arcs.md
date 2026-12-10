@@ -25,6 +25,12 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen 的角色养成指南（英文，弧盘类型与升级）
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活，休息日任务影片，Bilibili（简体中文，2026-04-23，2026-12-10 观看）
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋，休息日任务影片，Bilibili（简体中文，2026-04-24，2026-12-10 观看）
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests，日蚀任务影片，YouTube（英文，2026-05-03，2026-12-10 观看）
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
   - title: Everness，弧盘页面（繁体中文，例：引爆全场，2026-11-23 读取）
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +189,27 @@ sources:
 | 入门级戏剧芯系列 | 褪色掠影系列 | 现实避难所、鲸之歌、愚者种春 |
 | 入门级戏剧芯系列 | 模糊数符系列 | 茶花会、扭曲之城的呼唤 |
 | 入门级戏剧芯系列 | 悬想幻妄系列 | 月的对跖点、「电音」狂欢 |
+
+## 取得休息日
+
+休息日由日蚀在一段任务的最后交给玩家，任务从异象管理局开始。每次对话后日蚀会离开，到下一个地点等待。
+
+| 步骤 | 地点 | 做法 |
+| --- | --- | --- |
+| 1 | 异象管理局，大厅右侧 | 早上与日蚀对话，隔天早上再对话一次[^1][^3] |
+| 2 | 桥间地半角街 | 爬上 Felicità Gelato[^3] 旁照相馆的屋顶，与日蚀对话 |
+| 3 | 绘空町 | 从学校附近[^1]的 Oops! Chest 礼品店外墙爬上屋顶，与日蚀对话 |
+| 4 | 桥间地照相馆附近的海滩[^1][^3] | 与日蚀对话 |
+| 5 | Tikal Bridge[^3] | 爬上大桥其中一座桥塔的塔顶，与日蚀对话 |
+| 6 | 异象管理局 | 与日蚀对话，她会交出休息日 |
+
+对话在晴天早上进行，时间调到 8:00。[^1][^2][^3]下雨时日蚀不会出现。[^1]
+
+每个地点是否需要换日，各影片做法不同。松鼠游戏小屋的影片在前往每个地点前，都把时间调到隔天 8:00。[^2]莫凡的退休生活的影片只在异象管理局换日：8:00 到 10:00 之间，日蚀通常当天就在下一个地点；若大桥上没有日蚀，就把时间重新调到 8:00。[^1]
+
+[^1]: [莫凡的退休生活，休息日任务影片（Bilibili，简体中文）](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋，休息日任务影片（Bilibili，简体中文）](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests，日蚀任务影片（YouTube，英文）](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## 弧盘说明
 

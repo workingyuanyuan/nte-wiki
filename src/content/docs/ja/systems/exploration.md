@@ -1,13 +1,18 @@
 ---
 title: 探索アイテム
-description: 携帯異象、タギドの戦闘アイテム、そして「ひと枠」収納ロッカーを開ける失くした収納ロッカーの鍵。
+description: 携帯異象、戦闘アイテム、失くした収納ロッカーの鍵、オラクルストーン、そして地区別の異象依頼48件。
 aliases:
   - Exploration items
   - 探索道具
   - 탐색 아이템
+  - Anomaly Commissions
+  - 異象委託
+  - 异象委托
+  - 異象依頼
+  - 이상 의뢰
 appliesTo: ゲームデータ1.5.4
 caveat: 失くした収納ロッカーの鍵1本で開けられるロッカーは1つだけである。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc ゲームデータ1.5.4、アイテム一覧（英語）
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -17,6 +22,26 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc ゲームデータ1.5.4、アイテム一覧（韓国語）
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（英語。異象依頼と収集品）
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（中国語）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（日本語）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（韓国語）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、異象一覧（音ゲー魔王の依頼）
+    url: https://static.nanoka.cc/nte/1.5.4/monster.json
+  - title: Everness、実績ページ（繁体字中国語、2026-11-26閲覧）
+    url: https://everness.info/zh-Hant/achievements
+  - title: 异环信息站、ページ「异象委托」（簡体字中国語、2026-11-26版、2026-12-10閲覧）
+    url: https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98
+  - title: GameWith、全異象依頼一覧（英語、2026-12-10閲覧）
+    url: https://gamewith.net/nte/74175
+  - title: Icy Veins、異象依頼の解説（英語、2026-10-03更新、2026-12-10閲覧）
+    url: https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview
+  - title: The Click、Spooky Cookiesの解説（英語、2026-12-10閲覧）
+    url: https://www.theclick.gg/nte-pukaland-haunted-house/
   - title: GameWith、「ひと枠」収納ロッカーの解説（英語、2026-12-09閲覧）
     url: https://gamewith.net/nte/75394
   - title: GameWith、落とし物と治安所の解説（英語、2026-12-09閲覧）
@@ -87,3 +112,52 @@ sources:
 [^2]: [Icy Veins、アイテムページ「Lost Locker Key - A102」（英語）](https://www.icy-veins.com/neverness-to-everness/items/cabinetkey-102)
 [^3]: [GameWith、旅先案内人の入手方法（英語）](https://gamewith.net/nte/75385)
 [^4]: [GameWith、全アイテム一覧（英語）](https://gamewith.net/nte/74276)
+
+## 地区別の異象依頼
+
+| 地区 | 依頼 |
+| --- | --- |
+| 橋間地 | 滝鯉の試練、裏通りの拳王、屋上の拳王、連続爆発事件、レッドゲート[^5]、Cの塔、霊感喰い[^5]、放課後、音速落書き、[デュラハンの脅威](/ja/anomalies/headless-rider/) |
+| Unheard Shores | 侵略！トレーラー蛸、[ブランド記念日](/ja/anomalies/film-manish/)、Cの魔方陣 |
+| 絵空町 | 転ばぬ先の杖、薄影カメラ、血染めの妖刀[^5]、[音ゲー魔王](/ja/anomalies/beat-king/)、徘徊偶[^5]、悪夢の憑依 |
+| ミゲル区 | [晴天を願う者](/ja/anomalies/rain-sweeping-maid/)、[雨上がりの蒼穹](/ja/anomalies/rain-sweeping-maid/)、白尾樹山路公道の影、省エネヒーロー、球場の拳王、これは絵画ではない、脳内ホール修復工事、水漏れはどこの家 |
+| ニューホランド | 見放された子、幽霊通り狂乱ラリー、[悲しきクマは泣かず](/ja/anomalies/saddy-teddy/)、パーティー拳王、角度変えてみる？、熱烈な歓迎、[深藍の嘆き](/ja/anomalies/sea-prisoner/)、[毛糸玉、それともファンス？](/ja/anomalies/mammon/)、[孤児を呼ぶ者](/ja/anomalies/nestbound-bird/)、映画を見に行こう、[ポスト・アドレセンスの書](/ja/anomalies/black-tome/) |
+| 星暮保護区 | ツイン・ブロッサム、幻灯夜行、メルヘン戦役、[終焉のロンド](/ja/anomalies/scarlet-phantom/)、子鹿の奮闘記、水葬の扉、最終バスの夜、夢中エキストラ |
+| プカランド | 鏡の国の小人たち、鬼行便 |
+
+## 依頼の探し方と達成
+
+- 異象依頼はワールドマップの異象依頼メニューから開き、依頼のファイルには異象の現れる区域が示される。[^6]そこから依頼を追跡できる。[^5]
+- その区域ではミニマップの矢印が異象の方向を指す。近づくにつれて矢印は青から緑、黄へと変わり、到着するとミニマップの枠が赤くなる。[^5]
+- 各地区のヴェルテハイモー塔には、その地区の依頼が表示される。未解決の依頼が残っている間、塔は赤く、すべて解決すると青に変わる。[^5]
+- 依頼の報酬は一度だけ受け取れる。[^6]依頼はハンターレベルEXPをくれ、弧盤もくれる依頼がある。たとえば四つの拳王の依頼はどれもオラオラ！をくれる。[^7]
+- 五つの実績は依頼を異象の名で呼ぶ。「レッドゲート」は依頼「Old School Days」、「霊感喰い」は「Reclaim Inspiration」、「血染めの妖刀」は「故郷はいずこ」、「徘徊偶」は「Lonely Player」、[^5]「音ゲー魔王」は「リズムマスター」である。
+
+[^5]: [异环信息站、ページ「异象委托」（簡体字中国語）](https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98)
+[^6]: [Icy Veins、異象依頼の解説（英語）](https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview)
+[^7]: [GameWith、全異象依頼一覧（英語）](https://gamewith.net/nte/74175)
+
+## 収集品
+
+| アイテム | 用途 | 説明 |
+| --- | --- | --- |
+| オラクルストーン | オラクルストーンを集め、魔女の家で報酬と交換できる。 | 行き場もなく、舞い降りることもできない盲目のカラスがくわえていた宝石。誰もその由来を知らない。「オラクルストーン」を拾った者は不幸になると言われているが、うっかり手に取っても焦らないで。各地にある魔女の家の「魔女」が、きっと悪運を退けてくれるはずだ。 |
+| 告げの水晶 | 一定範囲内のすべてのオラクルストーンを表示でき、最大3個まで同時に配置可能。 | それは、乾いた眼窩から流れた涙であり、悔恨と憎しみが灰の中で凝縮されてできた水晶でもある。これを通して初めて、彷徨える魂を視ることができるのだ。 |
+| 落とし物の財布 | 偶然拾った落とし物の財布。開けて使用するとファンスを獲得し、使用せずに治安所へ届けると指名手配値を下げられる。 持ち帰るか、届けるか――それが問題だ。 | — |
+| 模範ネズミクッキー | 見回りラットの注意を逸らすクッキー。指名手配中に食べると、指名手配値を500下げることができる。または治安所のショップで商品を購入するのに使用可能。 | — |
+
+## 収集の実績
+
+| 実績 | 条件 |
+| --- | --- |
+| ブラックジャックⅠ | 「21の贈り物」を累計1個開ける |
+| ブラックジャックⅡ | 「21の贈り物」を累計10個開ける |
+| ブラックジャックⅢ | 「21の贈り物」を累計50個開ける |
+| 33729Ⅰ | 「ReroRero電話ボックス」を1個解放する |
+| 33729Ⅱ | 「ReroRero電話ボックス」を5個解放する |
+| 33729Ⅲ | 「ReroRero電話ボックス」を10個解放する |
+| 三百六十五里の道 | マンダス弧盤工房の屋上にあるReroRero電話ボックスを解放する |
+| 宝箱の達人 | 宝箱を累計100回開ける |
+| 道端で拾った1ファンス | 治安所に「落とし物」を10個届ける |
+| 正直な拾い主 | 治安所に「落とし物」を50個届ける |
+| 輝く人間性 | 治安所に「落とし物」を100個届ける |

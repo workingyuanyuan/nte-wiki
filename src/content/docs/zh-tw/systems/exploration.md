@@ -1,13 +1,18 @@
 ---
 title: 探索道具
-description: 便攜異象、塔吉多的戰鬥道具，以及打開「一格」儲物櫃的遺失的儲物櫃鑰匙。
+description: 便攜異象、戰鬥道具、遺失的儲物櫃鑰匙、諭石，以及按區域列出的 48 個異象委託。
 aliases:
   - Exploration items
   - 探索アイテム
   - 탐색 아이템
+  - Anomaly Commissions
+  - 異象委託
+  - 异象委托
+  - 異象依頼
+  - 이상 의뢰
 appliesTo: 遊戲資料 1.5.4
 caveat: 每把遺失的儲物櫃鑰匙只能打開一個儲物櫃格口。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc 遊戲資料 1.5.4，道具列表（英文）
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -17,6 +22,26 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc 遊戲資料 1.5.4，道具列表（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（英文；異象委託、收集品）
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（中文）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（日文）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（韓文）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，異象列表（音霸魔王的委託）
+    url: https://static.nanoka.cc/nte/1.5.4/monster.json
+  - title: Everness，成就頁面（繁體中文，2026-11-26 讀取）
+    url: https://everness.info/zh-Hant/achievements
+  - title: 异环信息站的「异象委托」頁面（簡體中文，2026-11-26 版本，2026-12-10 讀取）
+    url: https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98
+  - title: GameWith 的全異象委託列表（英文，2026-12-10 讀取）
+    url: https://gamewith.net/nte/74175
+  - title: Icy Veins 的異象委託指南（英文，2026-10-03 更新，2026-12-10 讀取）
+    url: https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview
+  - title: The Click 的 Spooky Cookies 指南（英文，2026-12-10 讀取）
+    url: https://www.theclick.gg/nte-pukaland-haunted-house/
   - title: GameWith 的「一格」儲物櫃指南（英文，2026-12-09 讀取）
     url: https://gamewith.net/nte/75394
   - title: GameWith 的失物與治安所指南（英文，2026-12-09 讀取）
@@ -87,3 +112,52 @@ sources:
 [^2]: [Icy Veins 的道具頁「Lost Locker Key - A102」（英文）](https://www.icy-veins.com/neverness-to-everness/items/cabinetkey-102)
 [^3]: [GameWith 的嚮導取得方式（英文）](https://gamewith.net/nte/75385)
 [^4]: [GameWith 的全道具列表（英文）](https://gamewith.net/nte/74276)
+
+## 各區的異象委託
+
+| 區域 | 委託 |
+| --- | --- |
+| 橋間地 | 替班龍門、後街拳王、天台拳王、連環爆炸案、赤門[^5]、C的高塔、靈感終結者[^5]、放學後、超音速塗鴉、[鐵馭強襲](/zh-tw/anomalies/headless-rider/) |
+| 未聞浦 | 侵略！章魚拖車！、[品牌紀念日](/zh-tw/anomalies/film-manish/)、C的魔方 |
+| 繪空町 | 未雨綢繆、影像幽宅、血染妖刀[^5]、[音霸魔王](/zh-tw/anomalies/beat-king/)、素徊偶[^5]、噩夢纏身 |
+| 米格爾區 | [消雨祈晴](/zh-tw/anomalies/rain-sweeping-maid/)、[驟雪初霽](/zh-tw/anomalies/rain-sweeping-maid/)、白尾樹環山公路之影、省電俠、球場拳王、這不是一幅畫、腦洞修復工程、誰家漏水 |
+| 新赫蘭德區 | 天棄之子、幽靈大道狂野拉力賽、[傷心的熊不流淚](/zh-tw/anomalies/saddy-teddy/)、派對拳王、換個角度？、盛情難卻、[深藍之慟](/zh-tw/anomalies/sea-prisoner/)、[毛線球還是方斯？](/zh-tw/anomalies/mammon/)、[喚孤歸](/zh-tw/anomalies/nestbound-bird/)、去看電影吧、[後青春期的書](/zh-tw/anomalies/black-tome/) |
+| 泊暮區 | 雙花並蒂、提燈夜行、童話戰役、[終幕：從頭反復](/zh-tw/anomalies/scarlet-phantom/)、小鹿當家、沉水之扉、末班公交之夜、平凡的美夢 |
+| 噗卡樂園 | 鏡中世界的小人國、詭樂屋不打烊 |
+
+## 尋找與完成委託
+
+- 異象委託從世界地圖的異象委託選單開啟，委託的檔案顯示異象出現的區域。[^6]可從那裡追蹤委託。[^5]
+- 在該區域內，小地圖會以箭頭指向異象；越接近，箭頭由藍轉綠再轉黃，抵達時小地圖外框變紅。[^5]
+- 各區的維特海默塔顯示該區的委託。只要還有委託未解決，塔身就是紅色；全部解決後轉為藍色。[^5]
+- 委託的獎勵只給一次。[^6]委託會給予獵人等級經驗，有些還會給予弧盤，例如四個拳王委託都給予「歐拉歐拉！」。[^7]
+- 有五個成就以異象的名稱稱呼委託：「赤門」是委託「校園舊時光」，「靈感終結者」是「靈感奪回大作戰」，「血染妖刀」是「何處是歸鄉」，「素徊偶」是「孤獨玩家」，[^5]「音霸魔王」是「律動大師」。
+
+[^5]: [异环信息站的「异象委托」頁面（簡體中文）](https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98)
+[^6]: [Icy Veins 的異象委託指南（英文）](https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview)
+[^7]: [GameWith 的全異象委託列表（英文）](https://gamewith.net/nte/74175)
+
+## 收集品
+
+| 道具 | 用途 | 說明 |
+| --- | --- | --- |
+| 諭石 | 收集足夠的諭石，可前往魔女之家兌換對應的獎勵。 | 不知前路、難以落地的盲目烏鴉銜著的寶石，無人知曉它們來自何方。有傳言說撿到「諭石」的人會被厄運纏身，倘若不小心撿到也不用在意，位於各地的魔女之家中的「魔女」小姐能夠消弭這份厄運。 |
+| 聆諭水晶 | 可顯示一定範圍內的所有諭石，最多可同時存在3個。 | 那是乾枯眼眶中流下的淚水，加上悔和恨在灰燼中凝聚而成水晶，只有這樣才能看見迷茫的靈魂。 |
+| 遺失的錢包 | 偶然撿到的遺失錢包，開啟使用後獲得方斯，不使用並上交治安所後能夠降低通緝值。 拿走還是上交，這是個問題。 | — |
+| 善良脆鼠餅 | 能夠轉移巡哨鼠鼠注意力的餅乾，在被通緝時食用，可降低500點通緝值，或可用於治安所商店購買商品。 | — |
+
+## 收集成就
+
+| 成就 | 條件 |
+| --- | --- |
+| 黑傑克Ⅰ | 累計打開1個「21的贈禮」。 |
+| 黑傑克Ⅱ | 累計打開10個「21的贈禮」。 |
+| 黑傑克Ⅲ | 累計打開50個「21的贈禮」。 |
+| 33729Ⅰ | 解鎖1個「ReroRero電話亭」。 |
+| 33729Ⅱ | 解鎖5個「ReroRero電話亭」。 |
+| 33729Ⅲ | 解鎖10個「ReroRero電話亭」。 |
+| 三百六十五里路 | 解鎖邁達斯弧盤工房頂部的Rerorero電話亭。 |
+| 寶箱達人 | 累計開啟100次寶箱。 |
+| 我在馬路邊撿到一方斯 | 向治安所交付10個「遺失的物品」。 |
+| 拾金不昧 | 向治安所交付50個「遺失的物品」。 |
+| 人性的光輝 | 向治安所交付100個「遺失的物品」。 |

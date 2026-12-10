@@ -11,7 +11,7 @@ aliases:
   - 호감도
 appliesTo: 게임 데이터 1.5.4
 caveat: 단계 아이템으로 해제되는 내용은 캐릭터마다 다르며, 도시 산책과 자전거 동승은 일부 캐릭터에게만 있다.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc 게임 데이터 1.5.4, 영어 아이템 목록(단계 아이템)
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -41,6 +41,12 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/599752
   - title: Icy Veins, 추천 선물과 인연을 가장 빨리 올리는 방법(영어, 2026-12-09 열람)
     url: https://www.icy-veins.com/neverness-to-everness/news/best-gifts-and-fastest-way-to-max-bonds-in-neverness-to-everness/
+  - title: NGA, 인연 일괄 선물 스레드(간체 중국어, 2026-09-25, 답글 포함 2026-12-10 열람)
+    url: https://bbs.nga.cn/read.php?tid=47621509
+  - title: NGA, 민트 사무실 호감도 스레드(간체 중국어, 2026-08-21, 답글 포함 2026-12-10 열람)
+    url: https://bbs.nga.cn/read.php?tid=47414074
+  - title: NGA, 민트 사무실 대화 스레드(간체 중국어, 2026-06-16, 답글 포함 2026-12-10 열람)
+    url: https://bbs.nga.cn/read.php?tid=46992639
   - title: 'Everness, 아이템 페이지(번체 중국어, 예: 인연의 시작: 민트, 2026-12-09 확인)'
     url: https://everness.info/zh-Hant/items/Friendship_1_1019
 ---
@@ -67,8 +73,13 @@ sources:
 - 도시 산책은 폰즈를 쓰지 않고 호감도를 주며, 캐릭터당 하루 한 번이다.[^1]
 - 도시에서 캐릭터와 일어나는 짧은 대화 이벤트도 호감도를 주며, 인연 메뉴에서 받는다.
 - 10개 레벨에 필요한 호감도는 모두 56,100이다. 인연 레벨 10에서는 캐릭터의 능력치 하나가 오르며, 캐릭터에 따라 공격력, 치명타 확률, 방어력, HP 중 하나다.[^1]
+- 일괄 선물은 줄 선물을 스스로 고른다. 선택한 인연 레벨에 닿을 만큼, 일일 횟수 제한을 받지 않는 유빙 극장 티켓과 손 편지 한 통을 주고, 모자란 것은 이상 수정으로 산다.[^2]
+- 민트의 인연 레벨 7 보상에는 민트의 열쇠가 들어 있으며, 이 열쇠로 이상 관리국에 있는 민트의 사무실에 들어간다.[^3][^4] 사무실에서는 먼저 민트가 보고서를 잃어버리는 스토리가 진행되고,[^4] 그 뒤에는 라크리모사, 백장, 스키아, 파디아 중 한 명이 무작위로 나타나며, 아무도 없을 때도 있다.[^3][^4] 대화할 때마다 상대 캐릭터의 호감도가 50 오르며, 다른 날에 다시 대화할 수 있다.[^3][^4]
 
 [^1]: [GameWith, 인연 가이드(영어)](https://gamewith.net/nte/74168)
+[^2]: [NGA, 인연 일괄 선물 스레드(간체 중국어)](https://bbs.nga.cn/read.php?tid=47621509)
+[^3]: [NGA, 민트 사무실 호감도 스레드(간체 중국어)](https://bbs.nga.cn/read.php?tid=47414074)
+[^4]: [NGA, 민트 사무실 대화 스레드(간체 중국어)](https://bbs.nga.cn/read.php?tid=46992639)
 
 ## 단계 아이템
 

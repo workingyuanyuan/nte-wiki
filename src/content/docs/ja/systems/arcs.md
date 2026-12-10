@@ -25,6 +25,12 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen、キャラ育成ガイド（弧盤タイプと強化）
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活、休息日のクエスト動画、Bilibili、簡体字中国語（2026-04-23、2026-12-10視聴）
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋、休息日のクエスト動画、Bilibili、簡体字中国語（2026-04-24、2026-12-10視聴）
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests、日蝕のクエスト動画、YouTube、英語（2026-05-03、2026-12-10視聴）
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
   - title: Everness、弧盤のページ（繁体字中国語、例：熱狂の渦、2026-11-23取得）
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +189,27 @@ sources:
 | シアターチップ（入門）系 | 色褪せた姿系 | 現実の避難所、鯨の歌、愚者が春を蒔く |
 | シアターチップ（入門）系 | ぼやけた数字記号系 | 椿会、歪んだ城の呼び声 |
 | シアターチップ（入門）系 | 妄想ファントム系 | 月のB面、「電音」カーニバル |
+
+## 休息日の入手方法
+
+休息日は、異象管理局から始まるクエストの最後に日蝕から受け取る。日蝕は会話のたびに立ち去り、次の場所で待っている。
+
+| 手順 | 場所 | すること |
+| --- | --- | --- |
+| 1 | 異象管理局、ロビーの右手 | 朝に日蝕と話し、翌朝にもう一度話す[^1][^3] |
+| 2 | 橋間地のハンカク街 | Felicità Gelato[^3]の隣にある写真館の屋上に登り、日蝕と話す |
+| 3 | 絵空町 | 学校の近く[^1]にあるOops! Chestのギフトショップの外壁を登り、屋上で日蝕と話す |
+| 4 | 橋間地の写真館近くの浜辺[^1][^3] | 日蝕と話す |
+| 5 | Tikal Bridge[^3] | 橋の主塔の一つの頂上に登り、日蝕と話す |
+| 6 | 異象管理局 | 日蝕と話すと、休息日を渡される |
+
+会話は晴れた日の朝、時刻を8:00にして行う。[^1][^2][^3]雨の日には日蝕は現れない。[^1]
+
+場所ごとに日付を変える必要があるかは、動画によって異なる。松鼠游戏小屋の動画では、各場所へ向かう前に時刻を翌日の8:00に変える。[^2]莫凡的退休生活の動画で日付を変えるのは異象管理局だけで、8:00から10:00までなら日蝕はたいてい同じ日のうちに次の場所にいる。橋の上に日蝕がいなければ、時刻をもう一度8:00に合わせる。[^1]
+
+[^1]: [莫凡的退休生活、休息日のクエスト動画（Bilibili、簡体字中国語）](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋、休息日のクエスト動画（Bilibili、簡体字中国語）](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests、日蝕のクエスト動画（YouTube、英語）](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## 弧盤の説明
 

@@ -11,7 +11,7 @@ aliases:
   - 호감도
 appliesTo: Game data 1.5.4
 caveat: What a stage item unlocks differs by character; City Hangouts and bike rides exist only for some characters.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc game data 1.5.4, items in English (stage items)
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -41,6 +41,12 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/599752
   - title: Icy Veins, best gifts and fastest way to max Bonds (read 2026-12-09)
     url: https://www.icy-veins.com/neverness-to-everness/news/best-gifts-and-fastest-way-to-max-bonds-in-neverness-to-everness/
+  - title: NGA, thread on batch gifting in Simplified Chinese (2026-09-25, read with replies 2026-12-10)
+    url: https://bbs.nga.cn/read.php?tid=47621509
+  - title: NGA, thread on Affection in Mint's office in Simplified Chinese (2026-08-21, read with replies 2026-12-10)
+    url: https://bbs.nga.cn/read.php?tid=47414074
+  - title: NGA, thread on talks in Mint's office in Simplified Chinese (2026-06-16, read with replies 2026-12-10)
+    url: https://bbs.nga.cn/read.php?tid=46992639
   - title: 'Everness, item pages in Traditional Chinese (example: Acquainted: Mint, read 2026-12-09)'
     url: https://everness.info/zh-Hant/items/Friendship_1_1019
 ---
@@ -67,8 +73,13 @@ sources:
 - City Hangouts give Affection without spending Fons, one per character a day.[^1]
 - Encounters, short conversation events with a character in the city, give Affection, claimed from the Bond menu.
 - The ten levels take 56,100 Affection in all. Bond Level 10 raises one stat of the character: ATK, CRIT Rate, DEF or HP, depending on the character.[^1]
+- Batch gifting chooses the gifts itself: it gives enough to reach a chosen Bond Level, using the gifts outside the daily limit, Floe Cinema Tickets and A Handwritten Letter, and buys missing ones with Riftcrystal.[^2]
+- Mint's Bond Level 7 reward includes Mint's Key, which opens her office in the Bureau of Anomaly Control.[^3][^4] The office first holds a story about Mint's lost report;[^4] after that, Lacrimosa, Baicang, Skia or Fadia appear there at random, and at times the office is empty.[^3][^4] Each talk gives 50 Affection with the character spoken to, and the talks can be had again on later days.[^3][^4]
 
 [^1]: [GameWith, Bonds guide](https://gamewith.net/nte/74168)
+[^2]: [NGA, thread on batch gifting](https://bbs.nga.cn/read.php?tid=47621509)
+[^3]: [NGA, thread on Affection in Mint's office](https://bbs.nga.cn/read.php?tid=47414074)
+[^4]: [NGA, thread on talks in Mint's office](https://bbs.nga.cn/read.php?tid=46992639)
 
 ## Stage items
 

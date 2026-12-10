@@ -1,13 +1,18 @@
 ---
 title: 탐색 아이템
-description: 휴대용 이상, 타기도의 전투 아이템, 그리고 「1칸」 캐비닛을 여는 잃어버린 캐비닛 열쇠.
+description: 휴대용 이상, 전투 아이템, 잃어버린 캐비닛 열쇠, 신탁석, 그리고 구역별 이상 의뢰 48개.
 aliases:
   - Exploration items
   - 探索道具
   - 探索アイテム
+  - Anomaly Commissions
+  - 異象委託
+  - 异象委托
+  - 異象依頼
+  - 이상 의뢰
 appliesTo: 게임 데이터 1.5.4
 caveat: 잃어버린 캐비닛 열쇠 하나로 열 수 있는 캐비닛은 하나뿐이다.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc 게임 데이터 1.5.4, 영어 아이템 목록
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -17,6 +22,26 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc 게임 데이터 1.5.4, 한국어 아이템 목록
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 영어 업적 목록(이상 의뢰, 수집품)
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 중국어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 일본어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 한국어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 이상 목록(비트 마왕의 의뢰)
+    url: https://static.nanoka.cc/nte/1.5.4/monster.json
+  - title: Everness, 업적 페이지(번체 중국어, 2026-11-26 열람)
+    url: https://everness.info/zh-Hant/achievements
+  - title: 异环信息站, 「异象委托」 페이지(간체 중국어, 2026-11-26 판, 2026-12-10 열람)
+    url: https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98
+  - title: GameWith, 전체 이상 의뢰 목록(영어, 2026-12-10 열람)
+    url: https://gamewith.net/nte/74175
+  - title: Icy Veins, 이상 의뢰 가이드(영어, 2026-10-03 갱신, 2026-12-10 열람)
+    url: https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview
+  - title: The Click, Spooky Cookies 가이드(영어, 2026-12-10 열람)
+    url: https://www.theclick.gg/nte-pukaland-haunted-house/
   - title: GameWith, 「1칸」 캐비닛 가이드(영어, 2026-12-09 열람)
     url: https://gamewith.net/nte/75394
   - title: GameWith, 분실물과 치안소 가이드(영어, 2026-12-09 열람)
@@ -87,3 +112,52 @@ sources:
 [^2]: [Icy Veins, 아이템 페이지 「Lost Locker Key - A102」(영어)](https://www.icy-veins.com/neverness-to-everness/items/cabinetkey-102)
 [^3]: [GameWith, 가이드 획득 방법(영어)](https://gamewith.net/nte/75385)
 [^4]: [GameWith, 전체 아이템 목록(영어)](https://gamewith.net/nte/74276)
+
+## 구역별 이상 의뢰
+
+| 구역 | 의뢰 |
+| --- | --- |
+| 브릿지 구역 | 용문 대용, 뒷골목 복서, 루프탑 복서, 연쇄 폭발 사건, 붉은 문[^5], C의 탑, 영감 종결자[^5], 하교 후, 초음속 그래피티, [라이더의 습격](/ko/anomalies/headless-rider/) |
+| Unheard Shores | 습격이야! 문어 트럭이다!, [브랜드 기념일](/ko/anomalies/film-manish/), C의 큐브 |
+| 에소라마치 | 사전 대비, 영상 묘지, 피로 물든 요도[^5], [비트 마왕](/ko/anomalies/beat-king/), 배회하는 스케치인형[^5], 악몽의 속박 |
+| 미구엘 구역 | [햇살을 바라는 기도](/ko/anomalies/rain-sweeping-maid/), [소낙눈 뒤 첫 맑음](/ko/anomalies/rain-sweeping-maid/), 흰꼬리 산악 도로의 그림자, 절전맨, 코트 복서, 한 폭의 그림이 아니야, 상상력 복구 프로젝트, 어디서 물이 샌 거야 |
+| 뉴 헤랜드 구역 | 버려진 날씨의 아이, 유령 거리 와일드 랠리 경주, [슬퍼도 안 운다곰](/ko/anomalies/saddy-teddy/), 파티 복서, 다른 각도로?, 거절할 수 없는 호의, [깊은 비탄](/ko/anomalies/sea-prisoner/), [털 뭉치 or 폰즈?](/ko/anomalies/mammon/), [고독한 영혼 소환](/ko/anomalies/nestbound-bird/), 영화 보러 가자, [어른이 되지 못한 책](/ko/anomalies/black-tome/) |
+| 어스름 구역 | 쌍생화, 등불 야행, 동화 전쟁, [종막: 다시 처음으로](/ko/anomalies/scarlet-phantom/), 길 잃은 사슴, 침수된 문, 막차의 밤, 소소한 꿈 |
+| 푸카 파라다이스 | 거울 너머의 소인국, 스푸키 하우스는 오늘도 영업 중 |
+
+## 의뢰 찾기와 완료
+
+- 이상 의뢰는 월드 맵의 이상 의뢰 메뉴에서 열며, 의뢰 파일에는 이상이 나타나는 구역이 표시된다.[^6] 거기서 의뢰를 추적할 수 있다.[^5]
+- 그 구역에서는 미니맵의 화살표가 이상 쪽을 가리킨다. 가까워질수록 화살표가 파랑에서 초록, 노랑으로 바뀌고, 도착하면 미니맵 테두리가 빨갛게 변한다.[^5]
+- 각 구역의 베르트하이머 탑에는 그 구역의 의뢰가 표시된다. 해결하지 않은 의뢰가 남아 있으면 탑은 빨간색이고, 모두 해결하면 파란색으로 바뀐다.[^5]
+- 의뢰 보상은 한 번만 받는다.[^6] 의뢰는 헌터 레벨 경험치를 주며, 아크도 주는 의뢰가 있다. 예를 들어 네 복서 의뢰는 모두 오라오라!를 준다.[^7]
+- 업적 다섯 개는 의뢰를 이상의 이름으로 부른다. 「붉은 문」은 의뢰 「Old School Days」, 「영감 종결자」는 「Reclaim Inspiration」, 「피로 물든 요도」는 「돌아갈 곳은 어디인가」, 「배회하는 스케치인형」은 「Lonely Player」,[^5] 「비트 마왕」은 「리듬 마스터」다.
+
+[^5]: [异环信息站, 「异象委托」 페이지(간체 중국어)](https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98)
+[^6]: [Icy Veins, 이상 의뢰 가이드(영어)](https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview)
+[^7]: [GameWith, 전체 이상 의뢰 목록(영어)](https://gamewith.net/nte/74175)
+
+## 수집품
+
+| 아이템 | 용도 | 설명 |
+| --- | --- | --- |
+| 신탁석 | 신탁석을 충분히 모으면 마녀의 집에 가서 상응하는 보상으로 교환할 수 있다. | 어디로 가야 할지, 어떻게 착지해야 할지 모르는 눈먼 까마귀가 물고 있던 보석. 이들이 어디서 왔는지 아무도 모른다. 소문에 따르면, 「신탁석」을 주운 사람에겐 불행의 손길이 드리운다고 하는데, 혹여나 실수로 주웠다고 해도 너무 걱정하진 말자. 세계 각지에 있는 마녀의 집 「마녀」 아가씨가 나쁜 운을 몰아내줄 테니. |
+| 신탁 수정 | 일정 범위 안의 모든 신탁석이 표시되며, 동시에 최대 3개 존재 가능하다. | 메마른 눈에서 흘러내린 눈물에 후회와 증오가 더해져 잿더미 속에서 굳어진 수정. 오직 이를 통해서만 방황하는 영혼을 들여다볼 수 있다. |
+| 잃어버린 지갑 | 우연히 주운 분실 지갑. 열어서 사용하면 폰즈를 얻고, 사용하지 않고 치안소에 신고하면 수배도를 낮출 수 있다. 가져가느냐, 신고하느냐, 그것이 문제로다. | — |
+| 착한 찍찍이 쿠키 | 순찰쥐의 주의를 딴 데로 돌리는 간식. 수배 중에 먹으면 수배도를 500 낮춰준다. 치안소 상점에서 상품을 구매하는 데 사용할 수도 있다. | — |
+
+## 수집 업적
+
+| 업적 | 조건 |
+| --- | --- |
+| 블랙잭Ⅰ | 「21의 선물」 누적 1개 오픈 |
+| 블랙잭Ⅱ | 「21의 선물」 누적 10개 오픈 |
+| 블랙잭Ⅲ | 「21의 선물」 누적 50개 오픈 |
+| 33729Ⅰ | 「레로레로 전화부스」 1개 해제 |
+| 33729Ⅱ | 「레로레로 전화부스」 5개 해제 |
+| 33729Ⅲ | 「레로레로 전화부스」 10개 해제 |
+| 365리의 여정 | 미다스 아크 공방 꼭대기의 레로레로 전화부스 해제 |
+| 보물상자 마스터 | 보물상자 누적 100회 열기. |
+| 길 가다 주웠어, 1폰즈 | 치안소에 「분실물」 10개 전달 |
+| 정직한 양심 | 치안소에 「분실물」 50개 전달 |
+| 빛나는 인성 | 치안소에 「분실물」 100개 전달 |
