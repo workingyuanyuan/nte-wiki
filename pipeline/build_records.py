@@ -52,8 +52,11 @@ def arc_names(md):
 
 def item_names(md, skip):
     # Every table after the first section (levels) of the progression page.
+    # The Hunter Level section (a table of levels, not items) is left out too.
+    from build_pages import L
+    hunter = {lab['hunter_h'] for lab in L.values()}
     secs = [t for t, _ in sections(md)]
-    return first_cells(md, lambda t: t != secs[0] and t != skip)
+    return first_cells(md, lambda t: t != secs[0] and t != skip and t not in hunter)
 
 
 def arc_keys():

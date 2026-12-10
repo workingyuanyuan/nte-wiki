@@ -74,7 +74,7 @@ sources:
 - Encounters, short conversation events with a character in the city, give Affection, claimed from the Bond menu.
 - The ten levels take 56,100 Affection in all. Bond Level 10 raises one stat of the character: ATK, CRIT Rate, DEF or HP, depending on the character.[^1]
 - Batch gifting chooses the gifts itself: it gives enough to reach a chosen Bond Level, using the gifts outside the daily limit, Floe Cinema Tickets and A Handwritten Letter, and buys missing ones with Riftcrystal.[^2]
-- Mint's Bond Level 7 reward includes Mint's Key, which opens her office in the Bureau of Anomaly Control.[^3][^4] Lacrimosa, Baicang, Skia or Fadia appear there at random, and each talk gives 50 Affection with that character,[^3][^4] up to two talks a day; on some days the office is empty.[^3]
+- Mint's Bond Level 7 reward includes Mint's Key, which opens her office in the Bureau of Anomaly Control.[^3][^4] The office first holds a story about Mint's lost report;[^4] after that, Lacrimosa, Baicang, Skia or Fadia appear there at random, and at times the office is empty.[^3][^4] Each talk gives 50 Affection with the character spoken to, and the talks can be had again on later days.[^3][^4]
 
 [^1]: [GameWith, Bonds guide](https://gamewith.net/nte/74168)
 [^2]: [NGA, thread on batch gifting](https://bbs.nga.cn/read.php?tid=47621509)

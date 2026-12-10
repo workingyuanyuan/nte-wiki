@@ -36,7 +36,7 @@ TODAY = datetime.date.today().isoformat()
 L = {
     'en': dict(
         named_text='{name}: {text}',
-        arcs_h='Arc descriptions', items_h='Item descriptions', arc='Arc', item='Item', evx='Everness, {kind} pages in Traditional Chinese (example: {name}, read {read})', kinds={'outfit': 'outfit', 'arc': 'Arc', 'item': 'item'},
+        arcs_h='Arc descriptions', hunter_h='Hunter Level', items_h='Item descriptions', arc='Arc', item='Item', evx='Everness, {kind} pages in Traditional Chinese (example: {name}, read {read})', kinds={'outfit': 'outfit', 'arc': 'Arc', 'item': 'item'},
         evo='Everness, outfit {name} in Traditional Chinese (read {read})', title='{name} archive', archive='Archive', no='No.', entry='Entry', named='Characters named',
         desc='Description', profile='Profile', outfits='Outfits', applies='Game data {v}',
         description='{name} has {n} archive entries.',
@@ -45,7 +45,7 @@ L = {
         langs={'zh-tw': 'Traditional Chinese', 'en': 'English', 'zh-cn': 'Chinese', 'ja': 'Japanese', 'ko': 'Korean'}, sep=', ', none='None'),
     'zh-tw': dict(
         named_text='{name}：{text}',
-        arcs_h='弧盤說明', items_h='材料說明', arc='弧盤', item='材料', evx='Everness，{kind}頁面（繁體中文，例：{name}，{read} 讀取）', kinds={'outfit': '時裝', 'arc': '弧盤', 'item': '道具'},
+        arcs_h='弧盤說明', hunter_h='獵人等級', items_h='材料說明', arc='弧盤', item='材料', evx='Everness，{kind}頁面（繁體中文，例：{name}，{read} 讀取）', kinds={'outfit': '時裝', 'arc': '弧盤', 'item': '道具'},
         evo='Everness，時裝「{name}」（繁體中文，{read} 讀取）', title='{name}個人檔案', archive='個人檔案', no='序號', entry='條目', named='提及的角色',
         desc='說明', profile='角色資料', outfits='時裝', applies='遊戲資料 {v}',
         description='{name}的個人檔案共有 {n} 則。',
@@ -54,7 +54,7 @@ L = {
         langs={'zh-tw': '繁體中文', 'en': '英文', 'zh-cn': '中文', 'ja': '日文', 'ko': '韓文'}, sep='、', none='無'),
     'zh-cn': dict(
         named_text='{name}：{text}',
-        arcs_h='弧盘说明', items_h='材料说明', arc='弧盘', item='材料', evx='Everness，{kind}页面（繁体中文，例：{name}，{read} 读取）', kinds={'outfit': '时装', 'arc': '弧盘', 'item': '道具'},
+        arcs_h='弧盘说明', hunter_h='猎人等级', items_h='材料说明', arc='弧盘', item='材料', evx='Everness，{kind}页面（繁体中文，例：{name}，{read} 读取）', kinds={'outfit': '时装', 'arc': '弧盘', 'item': '道具'},
         evo='Everness，时装「{name}」（繁体中文，{read} 读取）', title='{name}个人档案', archive='个人档案', no='序号', entry='条目', named='提及的角色',
         desc='说明', profile='角色资料', outfits='时装', applies='游戏数据 {v}',
         description='{name}的个人档案共有 {n} 则。',
@@ -63,7 +63,7 @@ L = {
         langs={'zh-tw': '繁体中文', 'en': '英文', 'zh-cn': '中文', 'ja': '日文', 'ko': '韩文'}, sep='、', none='无'),
     'ja': dict(
         named_text='{name}：{text}',
-        arcs_h='弧盤の説明', items_h='素材の説明', arc='弧盤', item='素材', evx='Everness、{kind}のページ（繁体字中国語、例：{name}、{read}取得）', kinds={'outfit': 'コスチューム', 'arc': '弧盤', 'item': 'アイテム'},
+        arcs_h='弧盤の説明', hunter_h='ハンターレベル', items_h='素材の説明', arc='弧盤', item='素材', evx='Everness、{kind}のページ（繁体字中国語、例：{name}、{read}取得）', kinds={'outfit': 'コスチューム', 'arc': '弧盤', 'item': 'アイテム'},
         evo='Everness、コスチューム「{name}」（繁体字中国語、{read}取得）', title='{name}のアーカイブ', archive='アーカイブ', no='番号', entry='項目', named='登場するキャラクター',
         desc='説明', profile='プロフィール', outfits='コスチューム', applies='ゲームデータ {v}',
         description='{name}のアーカイブは{n}件である。',
@@ -72,7 +72,7 @@ L = {
         langs={'zh-tw': '繁体字中国語', 'en': '英語', 'zh-cn': '中国語', 'ja': '日本語', 'ko': '韓国語'}, sep='、', none='なし'),
     'ko': dict(
         named_text='{name}: {text}',
-        arcs_h='아크 설명', items_h='재료 설명', arc='아크', item='재료', evx='Everness, {kind} 페이지(번체 중국어, 예: {name}, {read} 확인)', kinds={'outfit': '코스튬', 'arc': '아크', 'item': '아이템'},
+        arcs_h='아크 설명', hunter_h='헌터 레벨', items_h='재료 설명', arc='아크', item='재료', evx='Everness, {kind} 페이지(번체 중국어, 예: {name}, {read} 확인)', kinds={'outfit': '코스튬', 'arc': '아크', 'item': '아이템'},
         evo='Everness, 코스튬 「{name}」(번체 중국어, {read} 확인)', title='{name} 아카이브', archive='아카이브', no='번호', entry='항목', named='언급된 캐릭터',
         desc='설명', profile='프로필', outfits='코스튬', applies='게임 데이터 {v}',
         description='{name}의 아카이브는 {n}건이다.',
@@ -419,6 +419,12 @@ def set_desc_section(path, lang, heading, col, names, keys, rec_items, kind, par
         t = rec_items[k][lang]['text']
         rows.append(f"| {n} | {md_escape(' '.join(t.split())) if t else '—'} |")
     md = md.rstrip('\n') + f"\n\n## {heading}\n\n" + '\n'.join(rows) + '\n'
+    # A section that rests on a lone secondary source stays after the game-data table.
+    t = section(md, lab['hunter_h'])
+    if t:
+        body = md[t[0]:t[1]]
+        md = md[:t[0] - len(f"## {lab['hunter_h']}\n")].rstrip('\n') + '\n' + md[t[1]:]
+        md = md.rstrip('\n') + f"\n\n## {lab['hunter_h']}\n" + body.rstrip('\n') + '\n'
     ex = example(rec_items[keys[0]], lang)
     md = set_source(md, lang, kind, ex, drop=part + '/')
     open(path, 'w', encoding='utf-8').write(md)

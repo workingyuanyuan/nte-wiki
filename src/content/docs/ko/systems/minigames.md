@@ -135,6 +135,14 @@ sources:
     url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
   - title: NGA, 카페 인기도 상한 스레드(간체 중국어, 2026-05-01, 답글 포함 2026-12-10 열람)
     url: https://bbs.nga.cn/read.php?tid=46685510
+  - title: nanoka.cc 게임 데이터 1.5.4, 영어 나나리 캐릭터 파일(거리 이름)
+    url: https://static.nanoka.cc/nte/1.5.4/en/character/1010.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 중국어 나나리 캐릭터 파일(거리 이름)
+    url: https://static.nanoka.cc/nte/1.5.4/zh/character/1010.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 일본어 나나리 캐릭터 파일(거리 이름)
+    url: https://static.nanoka.cc/nte/1.5.4/ja/character/1010.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 한국어 나나리 캐릭터 파일(거리 이름)
+    url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: 'Everness, 아이템 페이지(번체 중국어, 예: 터보 루키, 2026-12-09 확인)'
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -195,10 +203,10 @@ sources:
 
 | 매장 | 가격[^14] | 경영 레벨[^14] | 인기도 상한[^7] |
 | --- | --- | --- | --- |
-| Bluebeard Road | 5,000폰즈 | 처음부터 | 150 |
-| Fiscus Avenue | 20,000폰즈 | 5 | 500 |
-| Davidia Avenue | 40,000폰즈 | 10 | 500 |
-| Moomin Street | 75,000폰즈 | 17 | 750[^15] |
+| 푸른 수염길 | 5,000폰즈 | 처음부터 | 150 |
+| 卷叶榕大道店 | 20,000폰즈 | 5 | 500 |
+| 水梨子大道店 | 40,000폰즈 | 10 | 500 |
+| 咪姆街店 | 75,000폰즈 | 17 | 750[^15] |
 | 반각 거리 | 100,000폰즈 | 25 | 750[^15] |
 
 인기도는 매장마다 따로 계산하며, 매장의 상한을 넘는 인기도는 매출을 늘리지 않는다.

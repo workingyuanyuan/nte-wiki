@@ -7,7 +7,7 @@ aliases:
   - 育成素材
   - 육성 재료
 appliesTo: Version 1.5, game data 1.5.4
-lastVerified: 2026-12-10
+lastVerified: 2026-11-19
 caveat: Each character ascends with one Anomaly drop line and one Anomaly Hunt material, and upgrades skills with one Houdinii's Schemes line and one Anomaly Pilgrimage material.
 sources:
   - title: nanoka.cc game data 1.5.4, items in English
@@ -51,76 +51,8 @@ sources:
 | Level cap | A character cannot pass the player's Hunter Level[^1] |
 | Awakenings | Six per character, one per duplicate, chosen in any order; Resonances at 3 and 6 Awakenings. Awakenings in use can be swapped or removed at any time.[^2] |
 
-### Hunter Level
-
-Hunter Level runs from 1 to 60; reaching level 60 takes 789,620 EXP in all.[^3]
-
-| Hunter Level | EXP to the next level | Total EXP to reach the level |
-| --- | --- | --- |
-| 1 | 100 | 0 |
-| 2 | 200 | 100 |
-| 3 | 450 | 300 |
-| 4 | 600 | 750 |
-| 5 | 700 | 1,350 |
-| 6 | 1,150 | 2,050 |
-| 7 | 1,350 | 3,200 |
-| 8 | 1,450 | 4,550 |
-| 9 | 1,700 | 6,000 |
-| 10 | 1,780 | 7,700 |
-| 11 | 1,860 | 9,480 |
-| 12 | 1,940 | 11,340 |
-| 13 | 2,020 | 13,280 |
-| 14 | 2,110 | 15,300 |
-| 15 | 2,200 | 17,410 |
-| 16 | 2,290 | 19,610 |
-| 17 | 2,380 | 21,900 |
-| 18 | 2,470 | 24,280 |
-| 19 | 2,560 | 26,750 |
-| 20 | 3,300 | 29,310 |
-| 21 | 3,380 | 32,610 |
-| 22 | 3,460 | 35,990 |
-| 23 | 3,540 | 39,450 |
-| 24 | 3,620 | 42,990 |
-| 25 | 3,680 | 46,610 |
-| 26 | 3,740 | 50,290 |
-| 27 | 3,800 | 54,030 |
-| 28 | 3,860 | 57,830 |
-| 29 | 3,920 | 61,690 |
-| 30 | 4,000 | 65,610 |
-| 31 | 4,050 | 69,610 |
-| 32 | 4,100 | 73,660 |
-| 33 | 4,150 | 77,760 |
-| 34 | 4,200 | 81,910 |
-| 35 | 4,260 | 86,110 |
-| 36 | 4,320 | 90,370 |
-| 37 | 4,380 | 94,690 |
-| 38 | 4,440 | 99,070 |
-| 39 | 4,500 | 103,510 |
-| 40 | 8,800 | 108,010 |
-| 41 | 9,800 | 116,810 |
-| 42 | 10,880 | 126,610 |
-| 43 | 12,050 | 137,490 |
-| 44 | 13,310 | 149,540 |
-| 45 | 14,670 | 162,850 |
-| 46 | 16,140 | 177,520 |
-| 47 | 17,730 | 193,660 |
-| 48 | 19,450 | 211,390 |
-| 49 | 21,310 | 230,840 |
-| 50 | 30,000 | 252,150 |
-| 51 | 34,000 | 282,150 |
-| 52 | 38,400 | 316,150 |
-| 53 | 43,240 | 354,550 |
-| 54 | 48,560 | 397,790 |
-| 55 | 54,420 | 446,350 |
-| 56 | 60,860 | 500,770 |
-| 57 | 67,940 | 561,630 |
-| 58 | 75,740 | 629,570 |
-| 59 | 84,310 | 705,310 |
-| 60 | — | 789,620 |
-
 [^1]: [Prydwen, Character Progression guide](https://www.prydwen.gg/neverness-to-everness/guides/character-progression)
 [^2]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23), 6:52](https://www.bilibili.com/video/BV1ybo8BPEpx/?t=412)
-[^3]: [NGA, Hunter Level EXP table](https://bbs.nga.cn/read.php?tid=46946605)
 
 ## Character EXP
 
@@ -199,7 +131,6 @@ Ascension from level 1 to 80 takes 17, 18 and 15 of the three tiers of one Anoma
 | Expansion Core | A portable component used to substitute missing materials when upgrading Esper Abilities or Arcs. Core consumption scales with material rarity. | Hunter Exchange |
 | Heterogeneous Unit | An unstable heterogeneous form used when enemy drop materials are insufficient. The amount of Heterogeneous Units used can be adjusted based on the material's rarity. |  |
 | Dreamless Seed | Used to increase a character's Life Skills level. | Daily Activity; Fair Exchange; Hunter Exchange |
-
 ## Item descriptions
 
 | Item | Description |
@@ -269,3 +200,72 @@ Ascension from level 1 to 80 takes 17, 18 and 15 of the three tiers of one Anoma
 | Expansion Core | A compact and portable material supplement pack, suitable for various situations and custom-made for Anomaly Hunters. |
 | Heterogeneous Unit | A substance with highly unstable special properties. You never know what it will become the next time you view it. |
 | Dreamless Seed | "Plant a thousand seeds in a thousand fever dreams." |
+
+## Hunter Level
+
+In the table posted in June 2026, during Version 1.1, Hunter Level runs from 1 to 60, and reaching level 60 takes 789,620 EXP in all.[^3]
+
+| Hunter Level | EXP to the next level | Total EXP to reach the level |
+| --- | --- | --- |
+| 1 | 100 | 0 |
+| 2 | 200 | 100 |
+| 3 | 450 | 300 |
+| 4 | 600 | 750 |
+| 5 | 700 | 1,350 |
+| 6 | 1,150 | 2,050 |
+| 7 | 1,350 | 3,200 |
+| 8 | 1,450 | 4,550 |
+| 9 | 1,700 | 6,000 |
+| 10 | 1,780 | 7,700 |
+| 11 | 1,860 | 9,480 |
+| 12 | 1,940 | 11,340 |
+| 13 | 2,020 | 13,280 |
+| 14 | 2,110 | 15,300 |
+| 15 | 2,200 | 17,410 |
+| 16 | 2,290 | 19,610 |
+| 17 | 2,380 | 21,900 |
+| 18 | 2,470 | 24,280 |
+| 19 | 2,560 | 26,750 |
+| 20 | 3,300 | 29,310 |
+| 21 | 3,380 | 32,610 |
+| 22 | 3,460 | 35,990 |
+| 23 | 3,540 | 39,450 |
+| 24 | 3,620 | 42,990 |
+| 25 | 3,680 | 46,610 |
+| 26 | 3,740 | 50,290 |
+| 27 | 3,800 | 54,030 |
+| 28 | 3,860 | 57,830 |
+| 29 | 3,920 | 61,690 |
+| 30 | 4,000 | 65,610 |
+| 31 | 4,050 | 69,610 |
+| 32 | 4,100 | 73,660 |
+| 33 | 4,150 | 77,760 |
+| 34 | 4,200 | 81,910 |
+| 35 | 4,260 | 86,110 |
+| 36 | 4,320 | 90,370 |
+| 37 | 4,380 | 94,690 |
+| 38 | 4,440 | 99,070 |
+| 39 | 4,500 | 103,510 |
+| 40 | 8,800 | 108,010 |
+| 41 | 9,800 | 116,810 |
+| 42 | 10,880 | 126,610 |
+| 43 | 12,050 | 137,490 |
+| 44 | 13,310 | 149,540 |
+| 45 | 14,670 | 162,850 |
+| 46 | 16,140 | 177,520 |
+| 47 | 17,730 | 193,660 |
+| 48 | 19,450 | 211,390 |
+| 49 | 21,310 | 230,840 |
+| 50 | 30,000 | 252,150 |
+| 51 | 34,000 | 282,150 |
+| 52 | 38,400 | 316,150 |
+| 53 | 43,240 | 354,550 |
+| 54 | 48,560 | 397,790 |
+| 55 | 54,420 | 446,350 |
+| 56 | 60,860 | 500,770 |
+| 57 | 67,940 | 561,630 |
+| 58 | 75,740 | 629,570 |
+| 59 | 84,310 | 705,310 |
+| 60 | — | 789,620 |
+
+[^3]: [NGA, Hunter Level EXP table](https://bbs.nga.cn/read.php?tid=46946605)

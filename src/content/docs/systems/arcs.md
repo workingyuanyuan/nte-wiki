@@ -6,7 +6,7 @@ aliases:
   - 弧盘
   - 아크
 appliesTo: Version 1.5, game data 1.5.4
-lastVerified: 2026-12-10
+lastVerified: 2026-11-19
 caveat: 'A character equips only Arcs of their own Arc type. Chinese texts call the Condensate type 聚合, not 凝聚態.'
 sources:
   - title: nanoka.cc game data 1.5.4, Arc list
@@ -31,16 +31,6 @@ sources:
     url: https://www.bilibili.com/video/BV1ymo7BYEdt/
   - title: WoW Quests, Eclipse quest video, YouTube, in English (2026-05-03, read 2026-12-10)
     url: https://www.youtube.com/watch?v=JaZvoMQVC_U
-  - title: nanoka.cc game data 1.5.4, achievements in English (World Changer)
-    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
-  - title: nanoka.cc game data 1.5.4, achievements in Chinese
-    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
-  - title: nanoka.cc game data 1.5.4, achievements in Japanese
-    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
-  - title: nanoka.cc game data 1.5.4, achievements in Korean
-    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
-  - title: Everness, achievements page in Traditional Chinese (read 2026-11-26)
-    url: https://everness.info/zh-Hant/achievements
   - title: 'Everness, Arc pages in Traditional Chinese (example: Blow up the Crowd, read 2026-11-23)'
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -202,16 +192,24 @@ Each Arc ascends with one Bubble Can line and one line of Anomaly drops, in thre
 
 ## How to get Day Off
 
-Day Off is given by Eclipse at the end of a quest that starts in the Bureau of Anomaly Control. Eclipse leaves after each talk and waits at the next place. The quests form the "The Look of Eclipse" series; completing the series gives the achievement World Changer.
+Day Off is given by Eclipse at the end of a quest that starts in the Bureau of Anomaly Control. Eclipse leaves after each talk and waits at the next place.
 
 | Step | Place | What to do |
 | --- | --- | --- |
-| 1 | Bureau of Anomaly Control, right of the lobby | Talk to Eclipse in the morning, then again the next morning |
-| 2 | Hankaku Street, Bridge Crossings | Climb to the roof of the photo studio next to Felicità Gelato and talk to Eclipse |
-| 3 | Illusion Town | Climb the outside wall of the Oops! Chest gift shop near a school and talk to Eclipse on its roof |
-| 4 | The seaside | Talk to Eclipse by the sea |
-| 5 | Tikal Bridge | Climb to the top of the bridge's first tower, which has no teleport point, and talk to Eclipse |
+| 1 | Bureau of Anomaly Control, right of the lobby | Talk to Eclipse in the morning, then again the next morning[^1][^3] |
+| 2 | Hankaku Street, Bridge Crossings | Climb to the roof of the photo studio next to Felicità Gelato[^3] and talk to Eclipse |
+| 3 | Illusion Town | Climb the outside wall of the Oops! Chest gift shop near a school[^1] and talk to Eclipse on its roof |
+| 4 | The beach near the photo studio, Bridge Crossings[^1][^3] | Talk to Eclipse |
+| 5 | Tikal Bridge[^3] | Climb to the top of one of the bridge's towers and talk to Eclipse |
 | 6 | Bureau of Anomaly Control | Talk to Eclipse, who gives Day Off |
+
+The talks take place on a sunny morning with the clock set to 8:00.[^1][^2][^3] Eclipse does not appear in rain.[^1]
+
+The videos differ on whether each place needs a new day. In 松鼠游戏小屋's video the clock is moved to 8:00 of the next day before each place.[^2] In 莫凡的退休生活's video only the talks at the Bureau need a new day: from 8:00 to 10:00 Eclipse is usually at the next place on the same day, and if Eclipse is not on the bridge, the clock is set to 8:00 again.[^1]
+
+[^1]: [莫凡的退休生活, Day Off quest video on Bilibili, in Simplified Chinese](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋, Day Off quest video on Bilibili, in Simplified Chinese](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests, Eclipse quest video on YouTube, in English](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## Arc descriptions
 

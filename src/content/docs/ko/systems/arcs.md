@@ -6,7 +6,7 @@ aliases:
   - 弧盤
   - 弧盘
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-lastVerified: 2026-12-10
+lastVerified: 2026-11-19
 caveat: 캐릭터는 자신의 아크 타입과 같은 아크만 장착할 수 있다. 중국어 텍스트는 결합(Condensate) 타입을 凝聚態가 아니라 聚合라고 부른다.
 sources:
   - title: nanoka.cc 게임 데이터 1.5.4, 아크 목록
@@ -31,16 +31,6 @@ sources:
     url: https://www.bilibili.com/video/BV1ymo7BYEdt/
   - title: WoW Quests, 일식 퀘스트 영상, YouTube, 영어(2026-05-03, 2026-12-10 시청)
     url: https://www.youtube.com/watch?v=JaZvoMQVC_U
-  - title: nanoka.cc 게임 데이터 1.5.4, 영어 업적 목록
-    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
-  - title: nanoka.cc 게임 데이터 1.5.4, 중국어 업적 목록
-    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
-  - title: nanoka.cc 게임 데이터 1.5.4, 일본어 업적 목록
-    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
-  - title: nanoka.cc 게임 데이터 1.5.4, 한국어 업적 목록
-    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
-  - title: Everness, 업적 페이지(번체 중국어, 2026-11-26 열람)
-    url: https://everness.info/zh-Hant/achievements
   - title: 'Everness, 아크 페이지(번체 중국어, 예: 폭발 현장, 2026-11-23 확인)'
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -202,16 +192,24 @@ sources:
 
 ## 휴일 얻는 방법
 
-휴일은 이상 관리국에서 시작하는 퀘스트의 마지막에 일식이 건네준다. 일식은 대화할 때마다 떠나서 다음 장소에서 기다린다. 이 퀘스트들은 「일식의 형태」 시리즈 숨겨진 임무이며, 완료하면 업적 「하늘을 가리다」를 얻는다.
+휴일은 이상 관리국에서 시작하는 퀘스트의 마지막에 일식이 건네준다. 일식은 대화할 때마다 떠나서 다음 장소에서 기다린다.
 
 | 단계 | 장소 | 할 일 |
 | --- | --- | --- |
-| 1 | 이상 관리국, 로비 오른쪽 | 아침에 일식과 대화하고, 다음 날 아침에 한 번 더 대화한다 |
-| 2 | 브릿지 구역 반각 거리 | Felicità Gelato 옆 사진관 옥상에 올라가 일식과 대화한다 |
-| 3 | 에소라마치 | 학교 근처 Oops! Chest 기프트숍의 바깥벽을 타고 옥상에 올라가 일식과 대화한다 |
-| 4 | 바닷가 | 바닷가에서 일식과 대화한다 |
-| 5 | Tikal Bridge | 다리의 첫 번째 주탑 꼭대기에 올라가(텔레포트 지점은 없다) 일식과 대화한다 |
+| 1 | 이상 관리국, 로비 오른쪽 | 아침에 일식과 대화하고, 다음 날 아침에 한 번 더 대화한다[^1][^3] |
+| 2 | 브릿지 구역 반각 거리 | Felicità Gelato[^3] 옆 사진관 옥상에 올라가 일식과 대화한다 |
+| 3 | 에소라마치 | 학교 근처[^1] Oops! Chest 기프트숍의 바깥벽을 타고 옥상에 올라가 일식과 대화한다 |
+| 4 | 브릿지 구역 사진관 근처 해변[^1][^3] | 일식과 대화한다 |
+| 5 | Tikal Bridge[^3] | 다리 주탑 하나의 꼭대기에 올라가 일식과 대화한다 |
 | 6 | 이상 관리국 | 일식과 대화하면 휴일을 건네준다 |
+
+대화는 맑은 날 아침, 시각을 8:00으로 맞추고 진행한다.[^1][^2][^3] 비가 오면 일식은 나타나지 않는다.[^1]
+
+장소마다 날짜를 바꿔야 하는지는 영상마다 다르다. 松鼠游戏小屋의 영상은 각 장소로 가기 전에 시각을 다음 날 8:00으로 바꾼다.[^2] 莫凡的退休生活의 영상은 이상 관리국에서만 날짜를 바꾸며, 8:00부터 10:00 사이라면 일식은 대개 같은 날 다음 장소에 있다. 다리 위에 일식이 없으면 시각을 다시 8:00으로 맞춘다.[^1]
+
+[^1]: [莫凡的退休生活, 휴일 퀘스트 영상(Bilibili, 중국어 간체)](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋, 휴일 퀘스트 영상(Bilibili, 중국어 간체)](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests, 일식 퀘스트 영상(YouTube, 영어)](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## 아크 설명
 

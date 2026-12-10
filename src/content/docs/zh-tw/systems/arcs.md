@@ -6,7 +6,7 @@ aliases:
   - 弧盘
   - 아크
 appliesTo: 1.5 版，遊戲資料 1.5.4
-lastVerified: 2026-12-10
+lastVerified: 2026-11-19
 caveat: 角色只能裝備與自身弧盤類型相同的弧盤。中文遊戲文字把 Condensate 類型稱為「聚合」，不是「凝聚態」。
 sources:
   - title: nanoka.cc 遊戲資料 1.5.4，弧盤列表
@@ -31,16 +31,6 @@ sources:
     url: https://www.bilibili.com/video/BV1ymo7BYEdt/
   - title: WoW Quests，日蝕任務影片，YouTube（英文，2026-05-03，2026-12-10 觀看）
     url: https://www.youtube.com/watch?v=JaZvoMQVC_U
-  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（英文）
-    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
-  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（中文）
-    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
-  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（日文）
-    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
-  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（韓文）
-    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
-  - title: Everness，成就頁面（繁體中文，2026-11-26 讀取）
-    url: https://everness.info/zh-Hant/achievements
   - title: Everness，弧盤頁面（繁體中文，例：引爆全場，2026-11-23 讀取）
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -202,16 +192,24 @@ sources:
 
 ## 取得休息日
 
-休息日由日蝕在一段任務的最後交給玩家，任務從異象管理局開始。每次對話後日蝕會離開，到下一個地點等待。這些任務是「日蝕的樣子」系列彩蛋任務，完成後可得成就「改天換日」。
+休息日由日蝕在一段任務的最後交給玩家，任務從異象管理局開始。每次對話後日蝕會離開，到下一個地點等待。
 
 | 步驟 | 地點 | 做法 |
 | --- | --- | --- |
-| 1 | 異象管理局，大廳右側 | 早上與日蝕對話，隔天早上再對話一次 |
-| 2 | 橋間地半角街 | 爬上 Felicità Gelato 旁照相館的屋頂，與日蝕對話 |
-| 3 | 繪空町 | 從學校附近 Oops！Chest 禮品店的外牆爬上屋頂，與日蝕對話 |
-| 4 | 海邊 | 在海邊與日蝕對話 |
-| 5 | 提卡爾大橋 | 爬上大橋第一座橋塔的塔頂（那裡沒有傳送點），與日蝕對話 |
+| 1 | 異象管理局，大廳右側 | 早上與日蝕對話，隔天早上再對話一次[^1][^3] |
+| 2 | 橋間地半角街 | 爬上 Felicità Gelato[^3] 旁照相館的屋頂，與日蝕對話 |
+| 3 | 繪空町 | 從學校附近[^1]的 Oops! Chest 禮品店外牆爬上屋頂，與日蝕對話 |
+| 4 | 橋間地照相館附近的海灘[^1][^3] | 與日蝕對話 |
+| 5 | Tikal Bridge[^3] | 爬上大橋其中一座橋塔的塔頂，與日蝕對話 |
 | 6 | 異象管理局 | 與日蝕對話，她會交出休息日 |
+
+對話在晴天早上進行，時間調到 8:00。[^1][^2][^3]下雨時日蝕不會出現。[^1]
+
+每個地點是否需要換日，各影片做法不同。松鼠游戏小屋的影片在前往每個地點前，都把時間調到隔天 8:00。[^2]莫凡的退休生活的影片只在異象管理局換日：8:00 到 10:00 之間，日蝕通常當天就在下一個地點；若大橋上沒有日蝕，就把時間重新調到 8:00。[^1]
+
+[^1]: [莫凡的退休生活，休息日任務影片（Bilibili，簡體中文）](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋，休息日任務影片（Bilibili，簡體中文）](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests，日蝕任務影片（YouTube，英文）](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## 弧盤說明
 

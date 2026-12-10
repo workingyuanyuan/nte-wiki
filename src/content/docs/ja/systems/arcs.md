@@ -6,7 +6,7 @@ aliases:
   - 弧盘
   - 아크
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-lastVerified: 2026-12-10
+lastVerified: 2026-11-19
 caveat: キャラは自分の弧盤タイプの弧盤しか装備できない。中国語のテキストでは重合体タイプを凝聚態ではなく聚合と呼ぶ。
 sources:
   - title: nanoka.ccのゲームデータ1.5.4、弧盤一覧
@@ -31,16 +31,6 @@ sources:
     url: https://www.bilibili.com/video/BV1ymo7BYEdt/
   - title: WoW Quests、日蝕のクエスト動画、YouTube、英語（2026-05-03、2026-12-10視聴）
     url: https://www.youtube.com/watch?v=JaZvoMQVC_U
-  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（英語）
-    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
-  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（中国語）
-    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
-  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（日本語）
-    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
-  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（韓国語）
-    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
-  - title: Everness、実績ページ（繁体字中国語、2026-11-26閲覧）
-    url: https://everness.info/zh-Hant/achievements
   - title: Everness、弧盤のページ（繁体字中国語、例：熱狂の渦、2026-11-23取得）
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -202,16 +192,24 @@ sources:
 
 ## 休息日の入手方法
 
-休息日は、異象管理局から始まるクエストの最後に日蝕から受け取る。日蝕は会話のたびに立ち去り、次の場所で待っている。これらは「日蝕の様子」シリーズのクエストで、完了すると実績「日程変更」を得る。
+休息日は、異象管理局から始まるクエストの最後に日蝕から受け取る。日蝕は会話のたびに立ち去り、次の場所で待っている。
 
 | 手順 | 場所 | すること |
 | --- | --- | --- |
-| 1 | 異象管理局、ロビーの右手 | 朝に日蝕と話し、翌朝にもう一度話す |
-| 2 | 橋間地のハンカク街 | Felicità Gelatoの隣にある写真館の屋上に登り、日蝕と話す |
-| 3 | 絵空町 | 学校の近くにあるOops! Chestのギフトショップの外壁を登り、屋上で日蝕と話す |
-| 4 | 海辺 | 海辺で日蝕と話す |
-| 5 | Tikal Bridge | 橋の一つ目の主塔の頂上に登り（ワープポイントはない）、日蝕と話す |
+| 1 | 異象管理局、ロビーの右手 | 朝に日蝕と話し、翌朝にもう一度話す[^1][^3] |
+| 2 | 橋間地のハンカク街 | Felicità Gelato[^3]の隣にある写真館の屋上に登り、日蝕と話す |
+| 3 | 絵空町 | 学校の近く[^1]にあるOops! Chestのギフトショップの外壁を登り、屋上で日蝕と話す |
+| 4 | 橋間地の写真館近くの浜辺[^1][^3] | 日蝕と話す |
+| 5 | Tikal Bridge[^3] | 橋の主塔の一つの頂上に登り、日蝕と話す |
 | 6 | 異象管理局 | 日蝕と話すと、休息日を渡される |
+
+会話は晴れた日の朝、時刻を8:00にして行う。[^1][^2][^3]雨の日には日蝕は現れない。[^1]
+
+場所ごとに日付を変える必要があるかは、動画によって異なる。松鼠游戏小屋の動画では、各場所へ向かう前に時刻を翌日の8:00に変える。[^2]莫凡的退休生活の動画で日付を変えるのは異象管理局だけで、8:00から10:00までなら日蝕はたいてい同じ日のうちに次の場所にいる。橋の上に日蝕がいなければ、時刻をもう一度8:00に合わせる。[^1]
+
+[^1]: [莫凡的退休生活、休息日のクエスト動画（Bilibili、簡体字中国語）](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋、休息日のクエスト動画（Bilibili、簡体字中国語）](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests、日蝕のクエスト動画（YouTube、英語）](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## 弧盤の説明
 

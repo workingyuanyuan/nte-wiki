@@ -127,11 +127,11 @@ sources:
 
 ## Finding and completing commissions
 
-- Commissions are opened from the Anomaly Commissions menu of the World Map. A commission's file shows the area where its anomaly appears, and the commission can be tracked from there.
+- Commissions are opened from the Anomaly Commissions menu of the World Map, and a commission's file shows the area where its anomaly appears.[^6] The commission can be tracked from there.[^5]
 - In that area the minimap points an arrow at the anomaly; the arrow turns from blue to green to yellow as you close in, and the minimap frame turns red when you arrive.[^5]
 - Each district's Wertheimer Tower shows the district's commissions. The tower is red while any of them is unsolved and turns blue once all are solved.[^5]
-- A commission's rewards are given once.[^6] Some commissions give an Arc, such as Oraora! from the four Boxer commissions; others give Hunter Level EXP.[^7]
-- Four achievements name the anomaly instead of its commission: Red Door is the commission Old School Days, Inspiration Terminator is Reclaim Inspiration, Crimson Hexblade is Where Is Home and Wandering Puppets is Lonely Player.[^5] Beat King's commission is Rhythm Master.
+- A commission's rewards are given once.[^6] Commissions give Hunter Level EXP, and some also give an Arc, such as Oraora! from the four Boxer commissions.[^7]
+- Five achievements name the anomaly instead of its commission: Red Door is the commission Old School Days, Inspiration Terminator is Reclaim Inspiration, Crimson Hexblade is Where Is Home, Wandering Puppets is Lonely Player[^5] and Beat King is Rhythm Master.
 
 [^5]: [异环信息站, page 异象委托 in Simplified Chinese](https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98)
 [^6]: [Icy Veins, Anomaly Commissions guide](https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview)

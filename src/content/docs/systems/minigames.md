@@ -135,6 +135,14 @@ sources:
     url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
   - title: NGA, thread on the café Popularity cap in Simplified Chinese (2026-05-01, read with replies 2026-12-10)
     url: https://bbs.nga.cn/read.php?tid=46685510
+  - title: nanoka.cc game data 1.5.4, Nanally character file in English (street names)
+    url: https://static.nanoka.cc/nte/1.5.4/en/character/1010.json
+  - title: nanoka.cc game data 1.5.4, Nanally character file in Chinese (street names)
+    url: https://static.nanoka.cc/nte/1.5.4/zh/character/1010.json
+  - title: nanoka.cc game data 1.5.4, Nanally character file in Japanese (street names)
+    url: https://static.nanoka.cc/nte/1.5.4/ja/character/1010.json
+  - title: nanoka.cc game data 1.5.4, Nanally character file in Korean (street names)
+    url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: 'Everness, item pages in Traditional Chinese (example: Turbo Nova, read 2026-12-09)'
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -196,9 +204,9 @@ The Cafe by Origen is the player's own cafe. Its menu sells dishes made from [in
 | Shop | Price[^14] | Management Level[^14] | Popularity cap[^7] |
 | --- | --- | --- | --- |
 | Bluebeard Road | 5,000 Fons | From the start | 150 |
-| Fiscus Avenue | 20,000 Fons | 5 | 500 |
-| Davidia Avenue | 40,000 Fons | 10 | 500 |
-| Moomin Street | 75,000 Fons | 17 | 750[^15] |
+| 卷叶榕大道店 | 20,000 Fons | 5 | 500 |
+| 水梨子大道店 | 40,000 Fons | 10 | 500 |
+| 咪姆街店 | 75,000 Fons | 17 | 750[^15] |
 | Hankaku Street | 100,000 Fons | 25 | 750[^15] |
 
 Each shop has its own Popularity; Popularity above a shop's cap adds no revenue.

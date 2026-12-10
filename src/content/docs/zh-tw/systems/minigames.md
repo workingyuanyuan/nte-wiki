@@ -135,6 +135,14 @@ sources:
     url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
   - title: NGA 討論串：咖啡店人氣值上限（簡體中文，2026-05-01，連同回覆於 2026-12-10 讀取）
     url: https://bbs.nga.cn/read.php?tid=46685510
+  - title: nanoka.cc 遊戲資料 1.5.4，娜娜莉角色檔案（英文；街道名稱）
+    url: https://static.nanoka.cc/nte/1.5.4/en/character/1010.json
+  - title: nanoka.cc 遊戲資料 1.5.4，娜娜莉角色檔案（中文；街道名稱）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/character/1010.json
+  - title: nanoka.cc 遊戲資料 1.5.4，娜娜莉角色檔案（日文；街道名稱）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/character/1010.json
+  - title: nanoka.cc 遊戲資料 1.5.4，娜娜莉角色檔案（韓文；街道名稱）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: Everness，道具頁面（繁體中文，例：渦輪新星，2026-12-09 讀取）
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---

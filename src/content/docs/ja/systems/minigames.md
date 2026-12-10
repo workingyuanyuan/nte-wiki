@@ -135,6 +135,14 @@ sources:
     url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
   - title: NGA、カフェの人気値上限のスレッド（簡体字中国語、2026-05-01、返信を含め2026-12-10閲覧）
     url: https://bbs.nga.cn/read.php?tid=46685510
+  - title: nanoka.cc ゲームデータ1.5.4、ナナリのキャラクターファイル（英語。通りの名前）
+    url: https://static.nanoka.cc/nte/1.5.4/en/character/1010.json
+  - title: nanoka.cc ゲームデータ1.5.4、ナナリのキャラクターファイル（中国語。通りの名前）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/character/1010.json
+  - title: nanoka.cc ゲームデータ1.5.4、ナナリのキャラクターファイル（日本語。通りの名前）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/character/1010.json
+  - title: nanoka.cc ゲームデータ1.5.4、ナナリのキャラクターファイル（韓国語。通りの名前）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: Everness、アイテムのページ（繁体字中国語、例：ターボノヴァ、2026-12-09取得）
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -195,10 +203,10 @@ sources:
 
 | 店舗 | 価格[^14] | 経営レベル[^14] | 人気値の上限[^7] |
 | --- | --- | --- | --- |
-| Bluebeard Road | 5,000ファンス | 最初から | 150 |
-| Fiscus Avenue | 20,000ファンス | 5 | 500 |
-| Davidia Avenue | 40,000ファンス | 10 | 500 |
-| Moomin Street | 75,000ファンス | 17 | 750[^15] |
+| 青ひげ通り | 5,000ファンス | 最初から | 150 |
+| 卷叶榕大道店 | 20,000ファンス | 5 | 500 |
+| 水梨子大道店 | 40,000ファンス | 10 | 500 |
+| 咪姆街店 | 75,000ファンス | 17 | 750[^15] |
 | ハンカク街 | 100,000ファンス | 25 | 750[^15] |
 
 人気値は店舗ごとに別々で、店舗の上限を超えた人気値は売上を増やさない。
