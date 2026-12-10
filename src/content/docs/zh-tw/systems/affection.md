@@ -11,7 +11,7 @@ aliases:
   - 호감도
 appliesTo: 遊戲資料 1.5.4
 caveat: 階段道具解鎖的內容因角色而異；都市偕遊與單車共乘只有部分角色才有。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc 遊戲資料 1.5.4，道具列表（英文，階段道具）
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -41,6 +41,12 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/599752
   - title: Icy Veins 的最佳禮物與最快提升羈遇文章（英文，2026-12-09 讀取）
     url: https://www.icy-veins.com/neverness-to-everness/news/best-gifts-and-fastest-way-to-max-bonds-in-neverness-to-everness/
+  - title: NGA 討論串：羈遇的批量贈送（簡體中文，2026-09-25，連同回覆於 2026-12-10 讀取）
+    url: https://bbs.nga.cn/read.php?tid=47621509
+  - title: NGA 討論串：薄荷辦公室的好感度（簡體中文，2026-08-21，連同回覆於 2026-12-10 讀取）
+    url: https://bbs.nga.cn/read.php?tid=47414074
+  - title: NGA 討論串：薄荷辦公室的對話（簡體中文，2026-06-16，連同回覆於 2026-12-10 讀取）
+    url: https://bbs.nga.cn/read.php?tid=46992639
   - title: Everness，道具頁面（繁體中文，例：相逢初識：薄荷，2026-12-09 讀取）
     url: https://everness.info/zh-Hant/items/Friendship_1_1019
 ---
@@ -67,8 +73,13 @@ sources:
 - 都市偕遊不需花費方斯即可獲得好感度，每名角色每日一次。[^1]
 - 在城市中與角色觸發的簡短對話事件也會給予好感度，可在羈遇選單領取。
 - 十個等級合計需要 56,100 好感度。羈遇等級 10 會提升角色的一項屬性：依角色不同為攻擊力、暴擊率、防禦力或生命值。[^1]
+- 批量贈送會自行挑選禮物：送到足以達到所選的羈遇等級，使用不受每日次數限制的浮冰電影票與一封手寫信，不足的部分以異晶購買。[^2]
+- 薄荷羈遇等級 7 的獎勵包含薄荷的金鑰，可進入她在異象管理局的辦公室。[^3][^4]安魂曲、白藏、翳或法帝婭會隨機出現在那裡，每次對話給予該角色 50 好感度，[^3][^4]每天最多對話兩次；有些日子辦公室沒有人。[^3]
 
 [^1]: [GameWith 的羈遇指南（英文）](https://gamewith.net/nte/74168)
+[^2]: [NGA 討論串：羈遇的批量贈送（簡體中文）](https://bbs.nga.cn/read.php?tid=47621509)
+[^3]: [NGA 討論串：薄荷辦公室的好感度（簡體中文）](https://bbs.nga.cn/read.php?tid=47414074)
+[^4]: [NGA 討論串：薄荷辦公室的對話（簡體中文）](https://bbs.nga.cn/read.php?tid=46992639)
 
 ## 階段道具
 

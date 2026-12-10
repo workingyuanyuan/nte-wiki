@@ -7,7 +7,7 @@ aliases:
   - 小游戏
   - ミニゲーム
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 effectiveDate: 2026-11-09
 caveat: 1.3 버전부터 핑크퍼스를 털어라, 배구 스타 「주간 리그」, 땅땅땅 진열장의 폰즈는 하나의 한도인 「타이쿤 프로젝트 지원금」에서 지급된다.
 sources:
@@ -131,6 +131,10 @@ sources:
     url: https://www.theclick.gg/nte-flora-maze/
   - title: The Click, 스푸키 쿠키하우스 가이드(영어, 2026-12-09 열람)
     url: https://www.theclick.gg/nte-pukaland-haunted-house/
+  - title: 异环信息站, 「一咖舍」 페이지(간체 중국어, 2026-09-02 판, 2026-12-10 열람)
+    url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
+  - title: NGA, 카페 인기도 상한 스레드(간체 중국어, 2026-05-01, 답글 포함 2026-12-10 열람)
+    url: https://bbs.nga.cn/read.php?tid=46685510
   - title: 'Everness, 아이템 페이지(번체 중국어, 예: 터보 루키, 2026-12-09 확인)'
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -188,6 +192,16 @@ sources:
 | 점장 특제 | 가게 카운터에서 즐기는 스테이지형 게임으로, 손님의 주문을 만들어 낸다. 스테이지마다 매출 목표가 세 개 있으며, 별 하나마다 도시 활력제를 소모해 2,000폰즈, 누적 별 세 개마다 환석 20을 얻는다[^8] |
 | 점원 | 최대 세 캐릭터가 지원 점원이 되며, 그 도시 스킬이 적용된다[^8] |
 | 변경 | 2026-05-13에 스테이지 1-5, 2-5, 3-4의 매출 목표 하향. 1.1 버전부터 결과 화면에서 다음 스테이지로 바로 진행 |
+
+| 매장 | 가격[^14] | 경영 레벨[^14] | 인기도 상한[^7] |
+| --- | --- | --- | --- |
+| Bluebeard Road | 5,000폰즈 | 처음부터 | 150 |
+| Fiscus Avenue | 20,000폰즈 | 5 | 500 |
+| Davidia Avenue | 40,000폰즈 | 10 | 500 |
+| Moomin Street | 75,000폰즈 | 17 | 750[^15] |
+| 반각 거리 | 100,000폰즈 | 25 | 750[^15] |
+
+인기도는 매장마다 따로 계산하며, 매장의 상한을 넘는 인기도는 매출을 늘리지 않는다.
 
 ## Super Sound
 
@@ -250,6 +264,8 @@ Super Sound는 StarSign 무대의 드럼 세트로 즐기는 리듬 게임으로
 [^11]: [The Click, 푸카 파라다이스 가이드(영어, 2026-12-09 열람)](https://www.theclick.gg/nte-pukaland/)
 [^12]: [The Click, 시크릿 플라워 가든 가이드(영어, 2026-12-09 열람)](https://www.theclick.gg/nte-flora-maze/)
 [^13]: [The Click, 스푸키 쿠키하우스 가이드(영어, 2026-12-09 열람)](https://www.theclick.gg/nte-pukaland-haunted-house/)
+[^14]: [异环信息站, 「一咖舍」 페이지(간체 중국어)](https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D)
+[^15]: [NGA, 카페 인기도 상한 스레드(간체 중국어)](https://bbs.nga.cn/read.php?tid=46685510)
 
 ## 미니게임 아이템
 

@@ -6,7 +6,7 @@ aliases:
   - 弧盘
   - 아크
 appliesTo: Version 1.5, game data 1.5.4
-lastVerified: 2026-11-19
+lastVerified: 2026-12-10
 caveat: 'A character equips only Arcs of their own Arc type. Chinese texts call the Condensate type 聚合, not 凝聚態.'
 sources:
   - title: nanoka.cc game data 1.5.4, Arc list
@@ -25,6 +25,22 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen, Character Progression guide (Arc types and upgrades)
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活, Day Off quest video, Bilibili, in Simplified Chinese (2026-04-23, read 2026-12-10)
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋, Day Off quest video, Bilibili, in Simplified Chinese (2026-04-24, read 2026-12-10)
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests, Eclipse quest video, YouTube, in English (2026-05-03, read 2026-12-10)
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
+  - title: nanoka.cc game data 1.5.4, achievements in English (World Changer)
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc game data 1.5.4, achievements in Chinese
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc game data 1.5.4, achievements in Japanese
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc game data 1.5.4, achievements in Korean
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: Everness, achievements page in Traditional Chinese (read 2026-11-26)
+    url: https://everness.info/zh-Hant/achievements
   - title: 'Everness, Arc pages in Traditional Chinese (example: Blow up the Crowd, read 2026-11-23)'
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +199,19 @@ Each Arc ascends with one Bubble Can line and one line of Anomaly drops, in thre
 | Beginner Drama Core line | Fading Silhouette line | Reality Refuge, Song of the Whale, The Fools' Spring |
 | Beginner Drama Core line | Blurred Numeral line | Camellia Society, Call of the Twisted City |
 | Beginner Drama Core line | Suspended Delusions line | Far Side of the Moon, "Real Music" |
+
+## How to get Day Off
+
+Day Off is given by Eclipse at the end of a quest that starts in the Bureau of Anomaly Control. Eclipse leaves after each talk and waits at the next place. The quests form the "The Look of Eclipse" series; completing the series gives the achievement World Changer.
+
+| Step | Place | What to do |
+| --- | --- | --- |
+| 1 | Bureau of Anomaly Control, right of the lobby | Talk to Eclipse in the morning, then again the next morning |
+| 2 | Hankaku Street, Bridge Crossings | Climb to the roof of the photo studio next to Felicità Gelato and talk to Eclipse |
+| 3 | Illusion Town | Climb the outside wall of the Oops! Chest gift shop near a school and talk to Eclipse on its roof |
+| 4 | The seaside | Talk to Eclipse by the sea |
+| 5 | Tikal Bridge | Climb to the top of the bridge's first tower, which has no teleport point, and talk to Eclipse |
+| 6 | Bureau of Anomaly Control | Talk to Eclipse, who gives Day Off |
 
 ## Arc descriptions
 

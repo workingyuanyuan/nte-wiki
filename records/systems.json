@@ -3312,7 +3312,1075 @@
      "text": "열쇠 1개로 칸 1개를 열 수 있다. 열쇠를 갖게 되면 해당 칸을 소유할 수 있다."
     }
    }
-  }
+  },
+  "collectibles": [
+   {
+    "id": "OracleStone",
+    "en": {
+     "name": "Oracle Stone",
+     "use": "Collect enough Oracle Stones, then visit the Witch's House to claim rewards.",
+     "text": "Gems, carried by blind, lost ravens that are unable to land, their origins unknown to all.\nRumors say that those who pick up Oracle Stones will be struck by misfortune… Though, don't worry if you happen to find one; the mysterious lady from the Witch's House can dispel your misfortune."
+    },
+    "zh-tw": {
+     "name": "諭石",
+     "use": "收集足夠的諭石，可前往魔女之家兌換對應的獎勵。",
+     "text": "不知前路、難以落地的盲目烏鴉銜著的寶石，無人知曉它們來自何方。有傳言說撿到「諭石」的人會被厄運纏身，倘若不小心撿到也不用在意，位於各地的魔女之家中的「魔女」小姐能夠消弭這份厄運。"
+    },
+    "zh-cn": {
+     "name": "谕石",
+     "use": "收集足够的谕石，可前往魔女之家兑换对应的奖励。",
+     "text": "不知前路、难以落地的盲目乌鸦衔着的宝石，无人知晓它们来自何方。有传言说捡到「谕石」的人会被厄运缠身，倘若不小心捡到也不用在意，位于各地的魔女之家中的「魔女」小姐能够消弭这份厄运。"
+    },
+    "ja": {
+     "name": "オラクルストーン",
+     "use": "オラクルストーンを集め、魔女の家で報酬と交換できる。",
+     "text": "行き場もなく、舞い降りることもできない盲目のカラスがくわえていた宝石。誰もその由来を知らない。「オラクルストーン」を拾った者は不幸になると言われているが、うっかり手に取っても焦らないで。各地にある魔女の家の「魔女」が、きっと悪運を退けてくれるはずだ。"
+    },
+    "ko": {
+     "name": "신탁석",
+     "use": "신탁석을 충분히 모으면 마녀의 집에 가서 상응하는 보상으로 교환할 수 있다.",
+     "text": "어디로 가야 할지, 어떻게 착지해야 할지 모르는 눈먼 까마귀가 물고 있던 보석. 이들이 어디서 왔는지 아무도 모른다. 소문에 따르면, 「신탁석」을 주운 사람에겐 불행의 손길이 드리운다고 하는데, 혹여나 실수로 주웠다고 해도 너무 걱정하진 말자. 세계 각지에 있는 마녀의 집 「마녀」 아가씨가 나쁜 운을 몰아내줄 테니."
+    }
+   },
+   {
+    "id": "Divination_Crystal",
+    "en": {
+     "name": "Oracle Crystal",
+     "use": "Reveals all Oracle Stones within a certain range. A maximum of 3 can exist simultaneously.",
+     "text": "These are tears shed from withered eye sockets, crystallized with regret and hatred among the ashes. Only through this can one see lost souls…"
+    },
+    "zh-tw": {
+     "name": "聆諭水晶",
+     "use": "可顯示一定範圍內的所有諭石，最多可同時存在3個。",
+     "text": "那是乾枯眼眶中流下的淚水，加上悔和恨在灰燼中凝聚而成水晶，只有這樣才能看見迷茫的靈魂。"
+    },
+    "zh-cn": {
+     "name": "聆谕水晶",
+     "use": "可显示一定范围内的所有谕石，最多可同时存在3个。",
+     "text": "那是干枯眼眶中流下的泪水，加上悔和恨在灰烬中凝聚而成水晶，只有这样才能看见迷茫的灵魂。"
+    },
+    "ja": {
+     "name": "告げの水晶",
+     "use": "一定範囲内のすべてのオラクルストーンを表示でき、最大3個まで同時に配置可能。",
+     "text": "それは、乾いた眼窩から流れた涙であり、悔恨と憎しみが灰の中で凝縮されてできた水晶でもある。これを通して初めて、彷徨える魂を視ることができるのだ。"
+    },
+    "ko": {
+     "name": "신탁 수정",
+     "use": "일정 범위 안의 모든 신탁석이 표시되며, 동시에 최대 3개 존재 가능하다.",
+     "text": "메마른 눈에서 흘러내린 눈물에 후회와 증오가 더해져 잿더미 속에서 굳어진 수정. 오직 이를 통해서만 방황하는 영혼을 들여다볼 수 있다."
+    }
+   },
+   {
+    "id": "Lost_wallet",
+    "en": {
+     "name": "Lost Wallet",
+     "use": "A lost wallet found by chance. Opening it grants Fons, but turning it in to the Security Office without opening it reduces warrant.\nTo take or to turn in, that is the question.",
+     "text": ""
+    },
+    "zh-tw": {
+     "name": "遺失的錢包",
+     "use": "偶然撿到的遺失錢包，開啟使用後獲得方斯，不使用並上交治安所後能夠降低通緝值。\n拿走還是上交，這是個問題。",
+     "text": ""
+    },
+    "zh-cn": {
+     "name": "遗失的钱包",
+     "use": "偶然捡到的遗失钱包，打开使用后获得方斯，不使用并上交治安所后能够降低通缉值。\n拿走还是上交，这是个问题。",
+     "text": ""
+    },
+    "ja": {
+     "name": "落とし物の財布",
+     "use": "偶然拾った落とし物の財布。開けて使用するとファンスを獲得し、使用せずに治安所へ届けると指名手配値を下げられる。\n持ち帰るか、届けるか――それが問題だ。",
+     "text": ""
+    },
+    "ko": {
+     "name": "잃어버린 지갑",
+     "use": "우연히 주운 분실 지갑. 열어서 사용하면 폰즈를 얻고, 사용하지 않고 치안소에 신고하면 수배도를 낮출 수 있다.\n가져가느냐, 신고하느냐, 그것이 문제로다.",
+     "text": ""
+    }
+   },
+   {
+    "id": "Item_reduce_sin",
+    "en": {
+     "name": "Goodheart Crispy Mouse Cookie",
+     "use": "A cookie that can divert Officer Whisker's attention. Consume to reduce warrant by 500, or use it to purchase commodities at the Security Office shop.",
+     "text": ""
+    },
+    "zh-tw": {
+     "name": "善良脆鼠餅",
+     "use": "能夠轉移巡哨鼠鼠注意力的餅乾，在被通緝時食用，可降低500點通緝值，或可用於治安所商店購買商品。",
+     "text": ""
+    },
+    "zh-cn": {
+     "name": "善良脆鼠饼",
+     "use": "能够转移巡哨鼠鼠注意力的饼干，在被通缉时食用，可降低500点通缉值，或可用于治安所商店购买商品。",
+     "text": ""
+    },
+    "ja": {
+     "name": "模範ネズミクッキー",
+     "use": "見回りラットの注意を逸らすクッキー。指名手配中に食べると、指名手配値を500下げることができる。または治安所のショップで商品を購入するのに使用可能。",
+     "text": ""
+    },
+    "ko": {
+     "name": "착한 찍찍이 쿠키",
+     "use": "순찰쥐의 주의를 딴 데로 돌리는 간식. 수배 중에 먹으면 수배도를 500 낮춰준다. 치안소 상점에서 상품을 구매하는 데 사용할 수도 있다.",
+     "text": ""
+    }
+   }
+  ],
+  "commissions": [
+   {
+    "id": "explore_15",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Dragon Gate Substitute",
+     "zh-tw": "替班龍門",
+     "zh-cn": "替班龙门",
+     "ja": "滝鯉の試練",
+     "ko": "용문 대용"
+    }
+   },
+   {
+    "id": "explore_1",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Backstreet Boxer",
+     "zh-tw": "後街拳王",
+     "zh-cn": "后街拳王",
+     "ja": "裏通りの拳王",
+     "ko": "뒷골목 복서"
+    }
+   },
+   {
+    "id": "explore_2",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Rooftop Boxer",
+     "zh-tw": "天台拳王",
+     "zh-cn": "天台拳王",
+     "ja": "屋上の拳王",
+     "ko": "루프탑 복서"
+    }
+   },
+   {
+    "id": "explore_3",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Case of Serial Explosion",
+     "zh-tw": "連環爆炸案",
+     "zh-cn": "连环爆炸案",
+     "ja": "連続爆発事件",
+     "ko": "연쇄 폭발 사건"
+    }
+   },
+   {
+    "id": "explore_7",
+    "district": "bridge",
+    "one_source": true,
+    "anomaly": null,
+    "names": {
+     "en": "Red Door",
+     "zh-tw": "赤門",
+     "zh-cn": "赤门",
+     "ja": "レッドゲート",
+     "ko": "붉은 문"
+    }
+   },
+   {
+    "id": "explore_6",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "C's Tower",
+     "zh-tw": "C的高塔",
+     "zh-cn": "C的高塔",
+     "ja": "Cの塔",
+     "ko": "C의 탑"
+    }
+   },
+   {
+    "id": "explore_10",
+    "district": "bridge",
+    "one_source": true,
+    "anomaly": null,
+    "names": {
+     "en": "Inspiration Terminator",
+     "zh-tw": "靈感終結者",
+     "zh-cn": "灵感终结者",
+     "ja": "霊感喰い",
+     "ko": "영감 종결자"
+    }
+   },
+   {
+    "id": "explore_11",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "After School",
+     "zh-tw": "放學後",
+     "zh-cn": "放学后",
+     "ja": "放課後",
+     "ko": "하교 후"
+    }
+   },
+   {
+    "id": "explore_13",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Lightspeed Tagger",
+     "zh-tw": "超音速塗鴉",
+     "zh-cn": "超音速涂鸦",
+     "ja": "音速落書き",
+     "ko": "초음속 그래피티"
+    }
+   },
+   {
+    "id": "explore_8",
+    "district": "bridge",
+    "one_source": false,
+    "anomaly": "headless-rider",
+    "names": {
+     "en": "Ride Assault",
+     "zh-tw": "鐵馭強襲",
+     "zh-cn": "铁驭强袭",
+     "ja": "デュラハンの脅威",
+     "ko": "라이더의 습격"
+    }
+   },
+   {
+    "id": "explore_30",
+    "district": "unheard",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Invasion! Octopus Trailer!",
+     "zh-tw": "侵略！章魚拖車！",
+     "zh-cn": "侵略！章鱼拖车！",
+     "ja": "侵略！トレーラー蛸",
+     "ko": "습격이야! 문어 트럭이다!"
+    }
+   },
+   {
+    "id": "explore_4",
+    "district": "unheard",
+    "one_source": false,
+    "anomaly": "film-manish",
+    "names": {
+     "en": "Brand Anniversary",
+     "zh-tw": "品牌紀念日",
+     "zh-cn": "品牌纪念日",
+     "ja": "ブランド記念日",
+     "ko": "브랜드 기념일"
+    }
+   },
+   {
+    "id": "explore_5",
+    "district": "unheard",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "C's Cube",
+     "zh-tw": "C的魔方",
+     "zh-cn": "C的魔方",
+     "ja": "Cの魔方陣",
+     "ko": "C의 큐브"
+    }
+   },
+   {
+    "id": "explore_12",
+    "district": "illusion",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Prepare for Rain",
+     "zh-tw": "未雨綢繆",
+     "zh-cn": "未雨绸缪",
+     "ja": "転ばぬ先の杖",
+     "ko": "사전 대비"
+    }
+   },
+   {
+    "id": "explore_9",
+    "district": "illusion",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Video Cemetery",
+     "zh-tw": "影像幽宅",
+     "zh-cn": "影像幽宅",
+     "ja": "薄影カメラ",
+     "ko": "영상 묘지"
+    }
+   },
+   {
+    "id": "explore_14",
+    "district": "illusion",
+    "one_source": true,
+    "anomaly": null,
+    "names": {
+     "en": "Crimson Hexblade",
+     "zh-tw": "血染妖刀",
+     "zh-cn": "血染妖刀",
+     "ja": "血染めの妖刀",
+     "ko": "피로 물든 요도"
+    }
+   },
+   {
+    "id": "explore_33",
+    "district": "illusion",
+    "one_source": false,
+    "anomaly": "beat-king",
+    "names": {
+     "en": "Beat King",
+     "zh-tw": "音霸魔王",
+     "zh-cn": "音霸魔王",
+     "ja": "音ゲー魔王",
+     "ko": "비트 마왕"
+    }
+   },
+   {
+    "id": "explore_39",
+    "district": "illusion",
+    "one_source": true,
+    "anomaly": null,
+    "names": {
+     "en": "Wandering Puppets",
+     "zh-tw": "素徊偶",
+     "zh-cn": "素徊偶",
+     "ja": "徘徊偶",
+     "ko": "배회하는 스케치인형"
+    }
+   },
+   {
+    "id": "explore_45",
+    "district": "illusion",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Nightmare-Bound",
+     "zh-tw": "噩夢纏身",
+     "zh-cn": "噩梦缠身",
+     "ja": "悪夢の憑依",
+     "ko": "악몽의 속박"
+    }
+   },
+   {
+    "id": "explore_47",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": "rain-sweeping-maid",
+    "names": {
+     "en": "Prayers for Clear Skies",
+     "zh-tw": "消雨祈晴",
+     "zh-cn": "消雨祈晴",
+     "ja": "晴天を願う者",
+     "ko": "햇살을 바라는 기도"
+    }
+   },
+   {
+    "id": "explore_48",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": "rain-sweeping-maid",
+    "names": {
+     "en": "Clearing After Snowfall",
+     "zh-tw": "驟雪初霽",
+     "zh-cn": "骤雪初霁",
+     "ja": "雨上がりの蒼穹",
+     "ko": "소낙눈 뒤 첫 맑음"
+    }
+   },
+   {
+    "id": "explore_31",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Ghost of Whitetail Ridge",
+     "zh-tw": "白尾樹環山公路之影",
+     "zh-cn": "白尾树环山公路之影",
+     "ja": "白尾樹山路公道の影",
+     "ko": "흰꼬리 산악 도로의 그림자"
+    }
+   },
+   {
+    "id": "explore_35",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Power Saver",
+     "zh-tw": "省電俠",
+     "zh-cn": "省电侠",
+     "ja": "省エネヒーロー",
+     "ko": "절전맨"
+    }
+   },
+   {
+    "id": "explore_37",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Court Boxer",
+     "zh-tw": "球場拳王",
+     "zh-cn": "球场拳王",
+     "ja": "球場の拳王",
+     "ko": "코트 복서"
+    }
+   },
+   {
+    "id": "explore_43",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "This is not a painting",
+     "zh-tw": "這不是一幅畫",
+     "zh-cn": "这不是一幅画",
+     "ja": "これは絵画ではない",
+     "ko": "한 폭의 그림이 아니야"
+    }
+   },
+   {
+    "id": "explore_44",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Plot Hole Repair Project",
+     "zh-tw": "腦洞修復工程",
+     "zh-cn": "脑洞修复工程",
+     "ja": "脳内ホール修復工事",
+     "ko": "상상력 복구 프로젝트"
+    }
+   },
+   {
+    "id": "explore_42",
+    "district": "miguel",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Whose Leak Is This?",
+     "zh-tw": "誰家漏水",
+     "zh-cn": "谁家漏水",
+     "ja": "水漏れはどこの家",
+     "ko": "어디서 물이 샌 거야"
+    }
+   },
+   {
+    "id": "explore_38",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Heaven's Forsaken",
+     "zh-tw": "天棄之子",
+     "zh-cn": "天弃之子",
+     "ja": "見放された子",
+     "ko": "버려진 날씨의 아이"
+    }
+   },
+   {
+    "id": "explore_32",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Ghost Boulevard Wild Rally",
+     "zh-tw": "幽靈大道狂野拉力賽",
+     "zh-cn": "幽灵大道狂野拉力赛",
+     "ja": "幽霊通り狂乱ラリー",
+     "ko": "유령 거리 와일드 랠리 경주"
+    }
+   },
+   {
+    "id": "explore_34",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": "saddy-teddy",
+    "names": {
+     "en": "Sad Bears Don't Cry",
+     "zh-tw": "傷心的熊不流淚",
+     "zh-cn": "伤心的熊不流泪",
+     "ja": "悲しきクマは泣かず",
+     "ko": "슬퍼도 안 운다곰"
+    }
+   },
+   {
+    "id": "explore_36",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Party Boxer",
+     "zh-tw": "派對拳王",
+     "zh-cn": "派对拳王",
+     "ja": "パーティー拳王",
+     "ko": "파티 복서"
+    }
+   },
+   {
+    "id": "explore_40",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Change Your Perspective?",
+     "zh-tw": "換個角度？",
+     "zh-cn": "换个角度？",
+     "ja": "角度変えてみる？",
+     "ko": "다른 각도로?"
+    }
+   },
+   {
+    "id": "explore_49",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Kindness Hard to Refuse",
+     "zh-tw": "盛情難卻",
+     "zh-cn": "盛情难却",
+     "ja": "熱烈な歓迎",
+     "ko": "거절할 수 없는 호의"
+    }
+   },
+   {
+    "id": "explore_41",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": "sea-prisoner",
+    "names": {
+     "en": "Deep Blue Sorrow",
+     "zh-tw": "深藍之慟",
+     "zh-cn": "深蓝之恸",
+     "ja": "深藍の嘆き",
+     "ko": "깊은 비탄"
+    }
+   },
+   {
+    "id": "explore_46",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": "mammon",
+    "names": {
+     "en": "Yarn Ball or Fons?",
+     "zh-tw": "毛線球還是方斯？",
+     "zh-cn": "毛线球还是方斯？",
+     "ja": "毛糸玉、それともファンス？",
+     "ko": "털 뭉치 or 폰즈?"
+    }
+   },
+   {
+    "id": "explore_50",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": "nestbound-bird",
+    "names": {
+     "en": "Call of the Lost",
+     "zh-tw": "喚孤歸",
+     "zh-cn": "唤孤归",
+     "ja": "孤児を呼ぶ者",
+     "ko": "고독한 영혼 소환"
+    }
+   },
+   {
+    "id": "explore_51",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Let's Go See a Movie",
+     "zh-tw": "去看電影吧",
+     "zh-cn": "去看电影吧",
+     "ja": "映画を見に行こう",
+     "ko": "영화 보러 가자"
+    }
+   },
+   {
+    "id": "explore_54",
+    "district": "herland",
+    "one_source": false,
+    "anomaly": "black-tome",
+    "names": {
+     "en": "The Book of Post-Adolescence",
+     "zh-tw": "後青春期的書",
+     "zh-cn": "后青春期的书",
+     "ja": "ポスト・アドレセンスの書",
+     "ko": "어른이 되지 못한 책"
+    }
+   },
+   {
+    "id": "explore_57",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Twin Blooms",
+     "zh-tw": "雙花並蒂",
+     "zh-cn": "双花并蒂",
+     "ja": "ツイン・ブロッサム",
+     "ko": "쌍생화"
+    }
+   },
+   {
+    "id": "explore_58",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Lantern Parade",
+     "zh-tw": "提燈夜行",
+     "zh-cn": "提灯夜行",
+     "ja": "幻灯夜行",
+     "ko": "등불 야행"
+    }
+   },
+   {
+    "id": "explore_59",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Storybook Skirmish",
+     "zh-tw": "童話戰役",
+     "zh-cn": "童话战役",
+     "ja": "メルヘン戦役",
+     "ko": "동화 전쟁"
+    }
+   },
+   {
+    "id": "explore_60",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": "scarlet-phantom",
+    "names": {
+     "en": "Finale: Da Capo",
+     "zh-tw": "終幕：從頭反復",
+     "zh-cn": "终幕：从头反复",
+     "ja": "終焉のロンド",
+     "ko": "종막: 다시 처음으로"
+    }
+   },
+   {
+    "id": "explore_56",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Fawn Alone",
+     "zh-tw": "小鹿當家",
+     "zh-cn": "小鹿当家",
+     "ja": "子鹿の奮闘記",
+     "ko": "길 잃은 사슴"
+    }
+   },
+   {
+    "id": "explore_55",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Sunken Door",
+     "zh-tw": "沉水之扉",
+     "zh-cn": "沉水之扉",
+     "ja": "水葬の扉",
+     "ko": "침수된 문"
+    }
+   },
+   {
+    "id": "explore_61",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Last Bus Out",
+     "zh-tw": "末班公交之夜",
+     "zh-cn": "末班公交之夜",
+     "ja": "最終バスの夜",
+     "ko": "막차의 밤"
+    }
+   },
+   {
+    "id": "explore_63",
+    "district": "duskmoor",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Perfectly Ordinary Dreams",
+     "zh-tw": "平凡的美夢",
+     "zh-cn": "平凡的美梦",
+     "ja": "夢中エキストラ",
+     "ko": "소소한 꿈"
+    }
+   },
+   {
+    "id": "explore_62",
+    "district": "pukaland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "Lilliput in the Looking Glass",
+     "zh-tw": "鏡中世界的小人國",
+     "zh-cn": "镜中世界的小人国",
+     "ja": "鏡の国の小人たち",
+     "ko": "거울 너머의 소인국"
+    }
+   },
+   {
+    "id": "explore_64",
+    "district": "pukaland",
+    "one_source": false,
+    "anomaly": null,
+    "names": {
+     "en": "No Rest for the Cookies",
+     "zh-tw": "詭樂屋不打烊",
+     "zh-cn": "诡乐屋不打烊",
+     "ja": "鬼行便",
+     "ko": "스푸키 하우스는 오늘도 영업 중"
+    }
+   }
+  ],
+  "districts": {
+   "bridge": {
+    "en": "Bridge Crossings",
+    "zh-tw": "橋間地",
+    "zh-cn": "桥间地",
+    "ja": "橋間地",
+    "ko": "브릿지 구역"
+   },
+   "unheard": {
+    "en": "Unheard Shores",
+    "zh-tw": "未聞浦",
+    "zh-cn": "未闻浦",
+    "ja": "Unheard Shores",
+    "ko": "Unheard Shores"
+   },
+   "illusion": {
+    "en": "Illusion Town",
+    "zh-tw": "繪空町",
+    "zh-cn": "绘空町",
+    "ja": "絵空町",
+    "ko": "에소라마치"
+   },
+   "miguel": {
+    "en": "Miguel District",
+    "zh-tw": "米格爾區",
+    "zh-cn": "米格尔区",
+    "ja": "ミゲル区",
+    "ko": "미구엘 구역"
+   },
+   "herland": {
+    "en": "New Herland District",
+    "zh-tw": "新赫蘭德區",
+    "zh-cn": "新赫兰德区",
+    "ja": "ニューホランド",
+    "ko": "뉴 헤랜드 구역"
+   },
+   "duskmoor": {
+    "en": "Duskmoor",
+    "zh-tw": "泊暮區",
+    "zh-cn": "泊暮区",
+    "ja": "星暮保護区",
+    "ko": "어스름 구역"
+   },
+   "pukaland": {
+    "en": "Pukaland",
+    "zh-tw": "噗卡樂園",
+    "zh-cn": "噗卡乐园",
+    "ja": "プカランド",
+    "ko": "푸카 파라다이스"
+   }
+  },
+  "collect_achievements": [
+   {
+    "id": "explore_16",
+    "names": {
+     "en": {
+      "title": "Blackjack I",
+      "desc": "Open 1 \"21's Gift.\""
+     },
+     "zh-tw": {
+      "title": "黑傑克Ⅰ",
+      "desc": "累計打開1個「21的贈禮」。"
+     },
+     "zh-cn": {
+      "title": "黑杰克Ⅰ",
+      "desc": "累计打开1个「21的赠礼」。"
+     },
+     "ja": {
+      "title": "ブラックジャックⅠ",
+      "desc": "「21の贈り物」を累計1個開ける"
+     },
+     "ko": {
+      "title": "블랙잭Ⅰ",
+      "desc": "「21의 선물」 누적 1개 오픈"
+     }
+    }
+   },
+   {
+    "id": "explore_17",
+    "names": {
+     "en": {
+      "title": "Blackjack II",
+      "desc": "Open 10 \"21's Gifts.\""
+     },
+     "zh-tw": {
+      "title": "黑傑克Ⅱ",
+      "desc": "累計打開10個「21的贈禮」。"
+     },
+     "zh-cn": {
+      "title": "黑杰克Ⅱ",
+      "desc": "累计打开10个「21的赠礼」。"
+     },
+     "ja": {
+      "title": "ブラックジャックⅡ",
+      "desc": "「21の贈り物」を累計10個開ける"
+     },
+     "ko": {
+      "title": "블랙잭Ⅱ",
+      "desc": "「21의 선물」 누적 10개 오픈"
+     }
+    }
+   },
+   {
+    "id": "explore_18",
+    "names": {
+     "en": {
+      "title": "Blackjack III",
+      "desc": "Open 50 \"21's Gifts.\""
+     },
+     "zh-tw": {
+      "title": "黑傑克Ⅲ",
+      "desc": "累計打開50個「21的贈禮」。"
+     },
+     "zh-cn": {
+      "title": "黑杰克Ⅲ",
+      "desc": "累计打开50个「21的赠礼」。"
+     },
+     "ja": {
+      "title": "ブラックジャックⅢ",
+      "desc": "「21の贈り物」を累計50個開ける"
+     },
+     "ko": {
+      "title": "블랙잭Ⅲ",
+      "desc": "「21의 선물」 누적 50개 오픈"
+     }
+    }
+   },
+   {
+    "id": "explore_19",
+    "names": {
+     "en": {
+      "title": "33729 I",
+      "desc": "Unlock 1 \"ReroRero Phone Booth.\""
+     },
+     "zh-tw": {
+      "title": "33729Ⅰ",
+      "desc": "解鎖1個「ReroRero電話亭」。"
+     },
+     "zh-cn": {
+      "title": "33729Ⅰ",
+      "desc": "解锁1个「ReroRero电话亭」。"
+     },
+     "ja": {
+      "title": "33729Ⅰ",
+      "desc": "「ReroRero電話ボックス」を1個解放する"
+     },
+     "ko": {
+      "title": "33729Ⅰ",
+      "desc": "「레로레로 전화부스」 1개 해제"
+     }
+    }
+   },
+   {
+    "id": "explore_20",
+    "names": {
+     "en": {
+      "title": "33729 II",
+      "desc": "Unlock 5 \"ReroRero Phone Booths.\""
+     },
+     "zh-tw": {
+      "title": "33729Ⅱ",
+      "desc": "解鎖5個「ReroRero電話亭」。"
+     },
+     "zh-cn": {
+      "title": "33729Ⅱ",
+      "desc": "解锁5个「ReroRero电话亭」。"
+     },
+     "ja": {
+      "title": "33729Ⅱ",
+      "desc": "「ReroRero電話ボックス」を5個解放する"
+     },
+     "ko": {
+      "title": "33729Ⅱ",
+      "desc": "「레로레로 전화부스」 5개 해제"
+     }
+    }
+   },
+   {
+    "id": "explore_21",
+    "names": {
+     "en": {
+      "title": "33729 III",
+      "desc": "Unlock 10 \"ReroRero Phone Booths.\""
+     },
+     "zh-tw": {
+      "title": "33729Ⅲ",
+      "desc": "解鎖10個「ReroRero電話亭」。"
+     },
+     "zh-cn": {
+      "title": "33729Ⅲ",
+      "desc": "解锁10个「ReroRero电话亭」。"
+     },
+     "ja": {
+      "title": "33729Ⅲ",
+      "desc": "「ReroRero電話ボックス」を10個解放する"
+     },
+     "ko": {
+      "title": "33729Ⅲ",
+      "desc": "「레로레로 전화부스」 10개 해제"
+     }
+    }
+   },
+   {
+    "id": "interest_35",
+    "names": {
+     "en": {
+      "title": "365 Miles",
+      "desc": "Unlock the ReroRero Phone Booth on top of the Midas Arc Workshop."
+     },
+     "zh-tw": {
+      "title": "三百六十五里路",
+      "desc": "解鎖邁達斯弧盤工房頂部的Rerorero電話亭。"
+     },
+     "zh-cn": {
+      "title": "三百六十五里路",
+      "desc": "解锁迈达斯弧盘工房顶部的Rerorero电话亭。"
+     },
+     "ja": {
+      "title": "三百六十五里の道",
+      "desc": "マンダス弧盤工房の屋上にあるReroRero電話ボックスを解放する"
+     },
+     "ko": {
+      "title": "365리의 여정",
+      "desc": "미다스 아크 공방 꼭대기의 레로레로 전화부스 해제"
+     }
+    }
+   },
+   {
+    "id": "Play_51",
+    "names": {
+     "en": {
+      "title": "Chest Master",
+      "desc": "Open 100 chests."
+     },
+     "zh-tw": {
+      "title": "寶箱達人",
+      "desc": "累計開啟100次寶箱。"
+     },
+     "zh-cn": {
+      "title": "宝箱达人",
+      "desc": "累计开启100次宝箱。"
+     },
+     "ja": {
+      "title": "宝箱の達人",
+      "desc": "宝箱を累計100回開ける"
+     },
+     "ko": {
+      "title": "보물상자 마스터",
+      "desc": "보물상자 누적 100회 열기."
+     }
+    }
+   },
+   {
+    "id": "Life_79",
+    "names": {
+     "en": {
+      "title": "I Found The Fons by the Roadside",
+      "desc": "Turn in 10 Lost Items to the Security Office."
+     },
+     "zh-tw": {
+      "title": "我在馬路邊撿到一方斯",
+      "desc": "向治安所交付10個「遺失的物品」。"
+     },
+     "zh-cn": {
+      "title": "我在马路边捡到一方斯",
+      "desc": "向治安所交付10个「遗失的物品」。"
+     },
+     "ja": {
+      "title": "道端で拾った1ファンス",
+      "desc": "治安所に「落とし物」を10個届ける"
+     },
+     "ko": {
+      "title": "길 가다 주웠어, 1폰즈",
+      "desc": "치안소에 「분실물」 10개 전달"
+     }
+    }
+   },
+   {
+    "id": "Life_80",
+    "names": {
+     "en": {
+      "title": "Honest Finder",
+      "desc": "Turn in 50 Lost Items to the Security Office."
+     },
+     "zh-tw": {
+      "title": "拾金不昧",
+      "desc": "向治安所交付50個「遺失的物品」。"
+     },
+     "zh-cn": {
+      "title": "拾金不昧",
+      "desc": "向治安所交付50个「遗失的物品」。"
+     },
+     "ja": {
+      "title": "正直な拾い主",
+      "desc": "治安所に「落とし物」を50個届ける"
+     },
+     "ko": {
+      "title": "정직한 양심",
+      "desc": "치안소에 「분실물」 50개 전달"
+     }
+    }
+   },
+   {
+    "id": "Life_81",
+    "names": {
+     "en": {
+      "title": "The Beacon of Humanity",
+      "desc": "Turn in 100 Lost Items to the Security Office."
+     },
+     "zh-tw": {
+      "title": "人性的光輝",
+      "desc": "向治安所交付100個「遺失的物品」。"
+     },
+     "zh-cn": {
+      "title": "人性的光辉",
+      "desc": "向治安所交付100个「遗失的物品」。"
+     },
+     "ja": {
+      "title": "輝く人間性",
+      "desc": "治安所に「落とし物」を100個届ける"
+     },
+     "ko": {
+      "title": "빛나는 인성",
+      "desc": "치안소에 「분실물」 100개 전달"
+     }
+    }
+   }
+  ]
  },
  "bosses": {
   "hunts": [
@@ -7035,6 +8103,18 @@
    "CabinetKey_102": {
     "url": "https://everness.info/zh-Hant/items/CabinetKey_102",
     "read": "2026-12-09"
+   },
+   "OracleStone": {
+    "url": "https://everness.info/zh-Hant/items/OracleStone",
+    "read": "2026-12-10"
+   },
+   "Divination_Crystal": {
+    "url": "https://everness.info/zh-Hant/items/Divination_Crystal",
+    "read": "2026-12-10"
+   },
+   "Item_reduce_sin": {
+    "url": "https://everness.info/zh-Hant/items/Item_reduce_sin",
+    "read": "2026-12-10"
    }
   },
   "bosses": {

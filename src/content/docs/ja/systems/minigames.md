@@ -7,7 +7,7 @@ aliases:
   - 小游戏
   - 미니게임
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 effectiveDate: 2026-11-09
 caveat: バージョン1.3以降、にくきゅう大強盗、スターズ・バレーの「ウィークリーリーグ」、一撃落札の展示ケースのファンスは、ひとつの枠「プロジェクト・ミリオン」から支払われる。
 sources:
@@ -131,6 +131,10 @@ sources:
     url: https://www.theclick.gg/nte-flora-maze/
   - title: The Click、ホラー館ガイド（英語、2026-12-09閲覧）
     url: https://www.theclick.gg/nte-pukaland-haunted-house/
+  - title: 异环信息站、ページ「一咖舍」（簡体字中国語、2026-09-02版、2026-12-10閲覧）
+    url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
+  - title: NGA、カフェの人気値上限のスレッド（簡体字中国語、2026-05-01、返信を含め2026-12-10閲覧）
+    url: https://bbs.nga.cn/read.php?tid=46685510
   - title: Everness、アイテムのページ（繁体字中国語、例：ターボノヴァ、2026-12-09取得）
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -188,6 +192,16 @@ sources:
 | 店長スペシャル | 店のカウンターで遊ぶステージ制のゲームで、客の注文を作って出す。各ステージに売上目標が3つあり、星1つごとにシティスタミナを消費して2,000ファンス、累計星3つごとに円石20を得る[^8] |
 | 店員 | 最大3人のキャラクターがサポート店員となり、そのシティスキルが働く[^8] |
 | 変更 | 2026-05-13にステージ1-5、2-5、3-4の売上目標を緩和。バージョン1.1以降、結果画面から次のステージへ直接進める |
+
+| 店舗 | 価格[^14] | 経営レベル[^14] | 人気値の上限[^7] |
+| --- | --- | --- | --- |
+| Bluebeard Road | 5,000ファンス | 最初から | 150 |
+| Fiscus Avenue | 20,000ファンス | 5 | 500 |
+| Davidia Avenue | 40,000ファンス | 10 | 500 |
+| Moomin Street | 75,000ファンス | 17 | 750[^15] |
+| ハンカク街 | 100,000ファンス | 25 | 750[^15] |
+
+人気値は店舗ごとに別々で、店舗の上限を超えた人気値は売上を増やさない。
 
 ## ハイパーサウンド
 
@@ -250,6 +264,8 @@ sources:
 [^11]: [The Click、プカランドガイド（英語、2026-12-09閲覧）](https://www.theclick.gg/nte-pukaland/)
 [^12]: [The Click、フラワーメイズガイド（英語、2026-12-09閲覧）](https://www.theclick.gg/nte-flora-maze/)
 [^13]: [The Click、ホラー館ガイド（英語、2026-12-09閲覧）](https://www.theclick.gg/nte-pukaland-haunted-house/)
+[^14]: [异环信息站、ページ「一咖舍」（簡体字中国語）](https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D)
+[^15]: [NGA、カフェの人気値上限のスレッド（簡体字中国語）](https://bbs.nga.cn/read.php?tid=46685510)
 
 ## ミニゲームのアイテム
 

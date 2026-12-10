@@ -6,7 +6,7 @@ aliases:
   - 弧盤
   - 弧盘
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-lastVerified: 2026-11-19
+lastVerified: 2026-12-10
 caveat: 캐릭터는 자신의 아크 타입과 같은 아크만 장착할 수 있다. 중국어 텍스트는 결합(Condensate) 타입을 凝聚態가 아니라 聚合라고 부른다.
 sources:
   - title: nanoka.cc 게임 데이터 1.5.4, 아크 목록
@@ -25,6 +25,22 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen, 캐릭터 육성 가이드(아크 타입과 강화)
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活, 휴일 퀘스트 영상, Bilibili, 중국어 간체(2026-04-23, 2026-12-10 시청)
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋, 휴일 퀘스트 영상, Bilibili, 중국어 간체(2026-04-24, 2026-12-10 시청)
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests, 일식 퀘스트 영상, YouTube, 영어(2026-05-03, 2026-12-10 시청)
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
+  - title: nanoka.cc 게임 데이터 1.5.4, 영어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 중국어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 일본어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc 게임 데이터 1.5.4, 한국어 업적 목록
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: Everness, 업적 페이지(번체 중국어, 2026-11-26 열람)
+    url: https://everness.info/zh-Hant/achievements
   - title: 'Everness, 아크 페이지(번체 중국어, 예: 폭발 현장, 2026-11-23 확인)'
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +199,19 @@ sources:
 | 입문자 드라마 코어 계열 | 빛바랜 실루엣 계열 | 현실 도피처, 고래의 노래, 봄을 심는 바보 |
 | 입문자 드라마 코어 계열 | 흐릿한 숫자 부호 계열 | 동백꽃 모임, 뒤틀린 도시의 부름 |
 | 입문자 드라마 코어 계열 | 허황된 망상 계열 | 달의 대척점, 광란의 「전자음악」 |
+
+## 휴일 얻는 방법
+
+휴일은 이상 관리국에서 시작하는 퀘스트의 마지막에 일식이 건네준다. 일식은 대화할 때마다 떠나서 다음 장소에서 기다린다. 이 퀘스트들은 「일식의 형태」 시리즈 숨겨진 임무이며, 완료하면 업적 「하늘을 가리다」를 얻는다.
+
+| 단계 | 장소 | 할 일 |
+| --- | --- | --- |
+| 1 | 이상 관리국, 로비 오른쪽 | 아침에 일식과 대화하고, 다음 날 아침에 한 번 더 대화한다 |
+| 2 | 브릿지 구역 반각 거리 | Felicità Gelato 옆 사진관 옥상에 올라가 일식과 대화한다 |
+| 3 | 에소라마치 | 학교 근처 Oops! Chest 기프트숍의 바깥벽을 타고 옥상에 올라가 일식과 대화한다 |
+| 4 | 바닷가 | 바닷가에서 일식과 대화한다 |
+| 5 | Tikal Bridge | 다리의 첫 번째 주탑 꼭대기에 올라가(텔레포트 지점은 없다) 일식과 대화한다 |
+| 6 | 이상 관리국 | 일식과 대화하면 휴일을 건네준다 |
 
 ## 아크 설명
 

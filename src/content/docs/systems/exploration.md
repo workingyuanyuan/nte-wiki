@@ -1,13 +1,18 @@
 ---
 title: Exploration items
-description: Portable anomalies, Taygedo's battle items and the Lost Locker Keys that open "Griddy" storage lockers.
+description: Portable anomalies, battle items, Lost Locker Keys, Oracle Stones and the 48 Anomaly Commissions by district.
 aliases:
   - 探索道具
   - 探索アイテム
   - 탐색 아이템
+  - Anomaly Commissions
+  - 異象委託
+  - 异象委托
+  - 異象依頼
+  - 이상 의뢰
 appliesTo: Game data 1.5.4
 caveat: Each Lost Locker Key opens one locker compartment.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 sources:
   - title: nanoka.cc game data 1.5.4, items in English
     url: https://static.nanoka.cc/nte/1.5.4/en/item.json
@@ -17,6 +22,26 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc game data 1.5.4, items in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: nanoka.cc game data 1.5.4, achievements in English (Anomaly Commissions, collectibles)
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc game data 1.5.4, achievements in Chinese
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc game data 1.5.4, achievements in Japanese
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc game data 1.5.4, achievements in Korean
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: nanoka.cc game data 1.5.4, monster list (the commission of Beat King)
+    url: https://static.nanoka.cc/nte/1.5.4/monster.json
+  - title: Everness, achievements page in Traditional Chinese (read 2026-11-26)
+    url: https://everness.info/zh-Hant/achievements
+  - title: 异环信息站, page 异象委托 in Simplified Chinese (revision of 2026-11-26, read 2026-12-10)
+    url: https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98
+  - title: GameWith, All Anomaly Commissions list (read 2026-12-10)
+    url: https://gamewith.net/nte/74175
+  - title: Icy Veins, Anomaly Commissions guide (updated 2026-10-03, read 2026-12-10)
+    url: https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview
+  - title: The Click, Spooky Cookies guide (read 2026-12-10)
+    url: https://www.theclick.gg/nte-pukaland-haunted-house/
   - title: GameWith, Griddy Storage Locker guide (read 2026-12-09)
     url: https://gamewith.net/nte/75394
   - title: GameWith, Lost Items and Security Office guide (read 2026-12-09)
@@ -87,3 +112,52 @@ sources:
 [^2]: [Icy Veins, item page "Lost Locker Key - A102"](https://www.icy-veins.com/neverness-to-everness/items/cabinetkey-102)
 [^3]: [GameWith, how to get The Guide](https://gamewith.net/nte/75385)
 [^4]: [GameWith, all items list](https://gamewith.net/nte/74276)
+
+## Commissions by district
+
+| District | Commissions |
+| --- | --- |
+| Bridge Crossings | Dragon Gate Substitute, Backstreet Boxer, Rooftop Boxer, Case of Serial Explosion, Red Door[^5], C's Tower, Inspiration Terminator[^5], After School, Lightspeed Tagger, [Ride Assault](/anomalies/headless-rider/) |
+| Unheard Shores | Invasion! Octopus Trailer!, [Brand Anniversary](/anomalies/film-manish/), C's Cube |
+| Illusion Town | Prepare for Rain, Video Cemetery, Crimson Hexblade[^5], [Beat King](/anomalies/beat-king/), Wandering Puppets[^5], Nightmare-Bound |
+| Miguel District | [Prayers for Clear Skies](/anomalies/rain-sweeping-maid/), [Clearing After Snowfall](/anomalies/rain-sweeping-maid/), Ghost of Whitetail Ridge, Power Saver, Court Boxer, This is not a painting, Plot Hole Repair Project, Whose Leak Is This? |
+| New Herland District | Heaven's Forsaken, Ghost Boulevard Wild Rally, [Sad Bears Don't Cry](/anomalies/saddy-teddy/), Party Boxer, Change Your Perspective?, Kindness Hard to Refuse, [Deep Blue Sorrow](/anomalies/sea-prisoner/), [Yarn Ball or Fons?](/anomalies/mammon/), [Call of the Lost](/anomalies/nestbound-bird/), Let's Go See a Movie, [The Book of Post-Adolescence](/anomalies/black-tome/) |
+| Duskmoor | Twin Blooms, Lantern Parade, Storybook Skirmish, [Finale: Da Capo](/anomalies/scarlet-phantom/), Fawn Alone, Sunken Door, Last Bus Out, Perfectly Ordinary Dreams |
+| Pukaland | Lilliput in the Looking Glass, No Rest for the Cookies |
+
+## Finding and completing commissions
+
+- Commissions are opened from the Anomaly Commissions menu of the World Map. A commission's file shows the area where its anomaly appears, and the commission can be tracked from there.
+- In that area the minimap points an arrow at the anomaly; the arrow turns from blue to green to yellow as you close in, and the minimap frame turns red when you arrive.[^5]
+- Each district's Wertheimer Tower shows the district's commissions. The tower is red while any of them is unsolved and turns blue once all are solved.[^5]
+- A commission's rewards are given once.[^6] Some commissions give an Arc, such as Oraora! from the four Boxer commissions; others give Hunter Level EXP.[^7]
+- Four achievements name the anomaly instead of its commission: Red Door is the commission Old School Days, Inspiration Terminator is Reclaim Inspiration, Crimson Hexblade is Where Is Home and Wandering Puppets is Lonely Player.[^5] Beat King's commission is Rhythm Master.
+
+[^5]: [异环信息站, page 异象委托 in Simplified Chinese](https://www.ntestation.com/%E5%BC%82%E8%B1%A1%E5%A7%94%E6%89%98)
+[^6]: [Icy Veins, Anomaly Commissions guide](https://www.icy-veins.com/neverness-to-everness/anomaly-commissions-overview)
+[^7]: [GameWith, All Anomaly Commissions list](https://gamewith.net/nte/74175)
+
+## Collectibles
+
+| Item | Use | Description |
+| --- | --- | --- |
+| Oracle Stone | Collect enough Oracle Stones, then visit the Witch's House to claim rewards. | Gems, carried by blind, lost ravens that are unable to land, their origins unknown to all. Rumors say that those who pick up Oracle Stones will be struck by misfortune… Though, don't worry if you happen to find one; the mysterious lady from the Witch's House can dispel your misfortune. |
+| Oracle Crystal | Reveals all Oracle Stones within a certain range. A maximum of 3 can exist simultaneously. | These are tears shed from withered eye sockets, crystallized with regret and hatred among the ashes. Only through this can one see lost souls… |
+| Lost Wallet | A lost wallet found by chance. Opening it grants Fons, but turning it in to the Security Office without opening it reduces warrant. To take or to turn in, that is the question. | — |
+| Goodheart Crispy Mouse Cookie | A cookie that can divert Officer Whisker's attention. Consume to reduce warrant by 500, or use it to purchase commodities at the Security Office shop. | — |
+
+## Collectible achievements
+
+| Achievement | Condition |
+| --- | --- |
+| Blackjack I | Open 1 "21's Gift." |
+| Blackjack II | Open 10 "21's Gifts." |
+| Blackjack III | Open 50 "21's Gifts." |
+| 33729 I | Unlock 1 "ReroRero Phone Booth." |
+| 33729 II | Unlock 5 "ReroRero Phone Booths." |
+| 33729 III | Unlock 10 "ReroRero Phone Booths." |
+| 365 Miles | Unlock the ReroRero Phone Booth on top of the Midas Arc Workshop. |
+| Chest Master | Open 100 chests. |
+| I Found The Fons by the Roadside | Turn in 10 Lost Items to the Security Office. |
+| Honest Finder | Turn in 50 Lost Items to the Security Office. |
+| The Beacon of Humanity | Turn in 100 Lost Items to the Security Office. |

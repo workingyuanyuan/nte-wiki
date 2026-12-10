@@ -6,7 +6,7 @@ aliases:
   - 弧盘
   - 아크
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-lastVerified: 2026-11-19
+lastVerified: 2026-12-10
 caveat: キャラは自分の弧盤タイプの弧盤しか装備できない。中国語のテキストでは重合体タイプを凝聚態ではなく聚合と呼ぶ。
 sources:
   - title: nanoka.ccのゲームデータ1.5.4、弧盤一覧
@@ -25,6 +25,22 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen、キャラ育成ガイド（弧盤タイプと強化）
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活、休息日のクエスト動画、Bilibili、簡体字中国語（2026-04-23、2026-12-10視聴）
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋、休息日のクエスト動画、Bilibili、簡体字中国語（2026-04-24、2026-12-10視聴）
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests、日蝕のクエスト動画、YouTube、英語（2026-05-03、2026-12-10視聴）
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（英語）
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（中国語）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（日本語）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc ゲームデータ1.5.4、実績一覧（韓国語）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: Everness、実績ページ（繁体字中国語、2026-11-26閲覧）
+    url: https://everness.info/zh-Hant/achievements
   - title: Everness、弧盤のページ（繁体字中国語、例：熱狂の渦、2026-11-23取得）
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +199,19 @@ sources:
 | シアターチップ（入門）系 | 色褪せた姿系 | 現実の避難所、鯨の歌、愚者が春を蒔く |
 | シアターチップ（入門）系 | ぼやけた数字記号系 | 椿会、歪んだ城の呼び声 |
 | シアターチップ（入門）系 | 妄想ファントム系 | 月のB面、「電音」カーニバル |
+
+## 休息日の入手方法
+
+休息日は、異象管理局から始まるクエストの最後に日蝕から受け取る。日蝕は会話のたびに立ち去り、次の場所で待っている。これらは「日蝕の様子」シリーズのクエストで、完了すると実績「日程変更」を得る。
+
+| 手順 | 場所 | すること |
+| --- | --- | --- |
+| 1 | 異象管理局、ロビーの右手 | 朝に日蝕と話し、翌朝にもう一度話す |
+| 2 | 橋間地のハンカク街 | Felicità Gelatoの隣にある写真館の屋上に登り、日蝕と話す |
+| 3 | 絵空町 | 学校の近くにあるOops! Chestのギフトショップの外壁を登り、屋上で日蝕と話す |
+| 4 | 海辺 | 海辺で日蝕と話す |
+| 5 | Tikal Bridge | 橋の一つ目の主塔の頂上に登り（ワープポイントはない）、日蝕と話す |
+| 6 | 異象管理局 | 日蝕と話すと、休息日を渡される |
 
 ## 弧盤の説明
 

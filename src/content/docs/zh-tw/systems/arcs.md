@@ -6,7 +6,7 @@ aliases:
   - 弧盘
   - 아크
 appliesTo: 1.5 版，遊戲資料 1.5.4
-lastVerified: 2026-11-19
+lastVerified: 2026-12-10
 caveat: 角色只能裝備與自身弧盤類型相同的弧盤。中文遊戲文字把 Condensate 類型稱為「聚合」，不是「凝聚態」。
 sources:
   - title: nanoka.cc 遊戲資料 1.5.4，弧盤列表
@@ -25,6 +25,22 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen 的角色養成指南（英文，弧盤類型與升級）
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活，休息日任務影片，Bilibili（簡體中文，2026-04-23，2026-12-10 觀看）
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋，休息日任務影片，Bilibili（簡體中文，2026-04-24，2026-12-10 觀看）
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests，日蝕任務影片，YouTube（英文，2026-05-03，2026-12-10 觀看）
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（英文）
+    url: https://static.nanoka.cc/nte/1.5.4/en/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（中文）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（日文）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/achievement.json
+  - title: nanoka.cc 遊戲資料 1.5.4，成就列表（韓文）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
+  - title: Everness，成就頁面（繁體中文，2026-11-26 讀取）
+    url: https://everness.info/zh-Hant/achievements
   - title: Everness，弧盤頁面（繁體中文，例：引爆全場，2026-11-23 讀取）
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +199,19 @@ sources:
 | 入門級戲劇芯系列 | 褪色掠影系列 | 現實避難所、鯨之歌、愚者種春 |
 | 入門級戲劇芯系列 | 模糊數符系列 | 茶花會、扭曲之城的呼喚 |
 | 入門級戲劇芯系列 | 懸想幻妄系列 | 月的對蹠點、「電音」狂歡 |
+
+## 取得休息日
+
+休息日由日蝕在一段任務的最後交給玩家，任務從異象管理局開始。每次對話後日蝕會離開，到下一個地點等待。這些任務是「日蝕的樣子」系列彩蛋任務，完成後可得成就「改天換日」。
+
+| 步驟 | 地點 | 做法 |
+| --- | --- | --- |
+| 1 | 異象管理局，大廳右側 | 早上與日蝕對話，隔天早上再對話一次 |
+| 2 | 橋間地半角街 | 爬上 Felicità Gelato 旁照相館的屋頂，與日蝕對話 |
+| 3 | 繪空町 | 從學校附近 Oops！Chest 禮品店的外牆爬上屋頂，與日蝕對話 |
+| 4 | 海邊 | 在海邊與日蝕對話 |
+| 5 | 提卡爾大橋 | 爬上大橋第一座橋塔的塔頂（那裡沒有傳送點），與日蝕對話 |
+| 6 | 異象管理局 | 與日蝕對話，她會交出休息日 |
 
 ## 弧盤說明
 

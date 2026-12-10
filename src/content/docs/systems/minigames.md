@@ -7,7 +7,7 @@ aliases:
   - ミニゲーム
   - 미니게임
 appliesTo: Version 1.5, game data 1.5.4
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 effectiveDate: 2026-11-09
 caveat: Since Version 1.3, Fons from Pink Paws Heist, the Volley Star Weekly Match and the Going, Going, Gone! display cases all come out of one allowance, the Tycoon Incentive Fund.
 sources:
@@ -131,6 +131,10 @@ sources:
     url: https://www.theclick.gg/nte-flora-maze/
   - title: The Click, Spooky Cookies guide (read 2026-12-09)
     url: https://www.theclick.gg/nte-pukaland-haunted-house/
+  - title: 异环信息站, page 一咖舍 in Simplified Chinese (revision of 2026-09-02, read 2026-12-10)
+    url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
+  - title: NGA, thread on the café Popularity cap in Simplified Chinese (2026-05-01, read with replies 2026-12-10)
+    url: https://bbs.nga.cn/read.php?tid=46685510
   - title: 'Everness, item pages in Traditional Chinese (example: Turbo Nova, read 2026-12-09)'
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -188,6 +192,16 @@ The Cafe by Origen is the player's own cafe. Its menu sells dishes made from [in
 | Owner's Selection | A stage game at the shop counter: prepare and serve the customers' orders. Each stage has three sales targets; each star met spends City Stamina for 2,000 Fons, and every three stars in total give 20 Annulith[^8] |
 | Staff | Up to three characters as support staff, whose Life Skills apply[^8] |
 | Changes | Lower revenue targets for stages 1-5, 2-5 and 3-4 (2026-05-13); the results screen leads straight to the next stage (Version 1.1) |
+
+| Shop | Price[^14] | Management Level[^14] | Popularity cap[^7] |
+| --- | --- | --- | --- |
+| Bluebeard Road | 5,000 Fons | From the start | 150 |
+| Fiscus Avenue | 20,000 Fons | 5 | 500 |
+| Davidia Avenue | 40,000 Fons | 10 | 500 |
+| Moomin Street | 75,000 Fons | 17 | 750[^15] |
+| Hankaku Street | 100,000 Fons | 25 | 750[^15] |
+
+Each shop has its own Popularity; Popularity above a shop's cap adds no revenue.
 
 ## Super Sound
 
@@ -250,6 +264,8 @@ Pukaland is a theme park, open since Version 1.4. Its attractions pay Puka Stars
 [^11]: [The Click, Pukaland guide (read 2026-12-09)](https://www.theclick.gg/nte-pukaland/)
 [^12]: [The Click, Flora Maze guide (read 2026-12-09)](https://www.theclick.gg/nte-flora-maze/)
 [^13]: [The Click, Spooky Cookies guide (read 2026-12-09)](https://www.theclick.gg/nte-pukaland-haunted-house/)
+[^14]: [异环信息站, page 一咖舍 in Simplified Chinese](https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D)
+[^15]: [NGA, thread on the café Popularity cap](https://bbs.nga.cn/read.php?tid=46685510)
 
 ## Mini-game items
 

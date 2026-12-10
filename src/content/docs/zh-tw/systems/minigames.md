@@ -7,7 +7,7 @@ aliases:
   - ミニゲーム
   - 미니게임
 appliesTo: 1.5 版，遊戲資料 1.5.4
-lastVerified: 2026-12-09
+lastVerified: 2026-12-10
 effectiveDate: 2026-11-09
 caveat: 自 1.3 版起，粉爪大劫案、排球之星「週常聯賽」與即刻落槌展示櫃的方斯，都從同一筆額度「大亨計畫激勵金」支出。
 sources:
@@ -131,6 +131,10 @@ sources:
     url: https://www.theclick.gg/nte-flora-maze/
   - title: The Click 的趣奇詭樂屋指南（英文，2026-12-09 讀取）
     url: https://www.theclick.gg/nte-pukaland-haunted-house/
+  - title: 异环信息站的「一咖舍」頁面（簡體中文，2026-09-02 版本，2026-12-10 讀取）
+    url: https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D
+  - title: NGA 討論串：咖啡店人氣值上限（簡體中文，2026-05-01，連同回覆於 2026-12-10 讀取）
+    url: https://bbs.nga.cn/read.php?tid=46685510
   - title: Everness，道具頁面（繁體中文，例：渦輪新星，2026-12-09 讀取）
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
 ---
@@ -188,6 +192,16 @@ sources:
 | 店長特供 | 在店內櫃台進行的關卡小遊戲：依顧客點單製作並送餐。每關有三個營業額目標；每達成一星消耗都市活力換取 2,000 方斯，累計每三星可得 20 環石[^8] |
 | 店員 | 最多三名角色擔任支援店員，其都市特技會生效[^8] |
 | 調整 | 2026-05-13 降低 1-5、2-5 與 3-4 關的營業額要求；1.1 版起結算畫面可直接挑戰下一關 |
+
+| 店面 | 售價[^14] | 經營等級[^14] | 人氣值上限[^7] |
+| --- | --- | --- | --- |
+| 藍鬍子路店 | 5,000 方斯 | 一開始即解鎖 | 150 |
+| 卷葉榕大道店 | 20,000 方斯 | 5 | 500 |
+| 水梨子大道店 | 40,000 方斯 | 10 | 500 |
+| 咪姆街店 | 75,000 方斯 | 17 | 750[^15] |
+| 半角街店 | 100,000 方斯 | 25 | 750[^15] |
+
+每家店的人氣值各自計算；超過該店上限的人氣值不會再增加收益。
 
 ## 超強音
 
@@ -250,6 +264,8 @@ sources:
 [^11]: [The Click 的噗卡樂園指南（英文，2026-12-09 讀取）](https://www.theclick.gg/nte-pukaland/)
 [^12]: [The Click 的花籬秘密園指南（英文，2026-12-09 讀取）](https://www.theclick.gg/nte-flora-maze/)
 [^13]: [The Click 的趣奇詭樂屋指南（英文，2026-12-09 讀取）](https://www.theclick.gg/nte-pukaland-haunted-house/)
+[^14]: [异环信息站的「一咖舍」頁面（簡體中文）](https://www.ntestation.com/%E4%B8%80%E5%92%96%E8%88%8D)
+[^15]: [NGA 討論串：咖啡店人氣值上限（簡體中文）](https://bbs.nga.cn/read.php?tid=46685510)
 
 ## 小遊戲道具
 
