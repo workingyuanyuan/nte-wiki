@@ -39,6 +39,16 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
+  - title: Everness, Aurelia page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1070
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ## Profile
@@ -70,16 +80,24 @@ Aurelia is one of three A-Class characters that share a place on Limited Boards,
 
 ## Skills
 
-Aurelia fights by entering the Cadenza state with Cadenza Aria and riding a jellyfish in Staccato to trigger periodic jellyfish blasts, building Crescendo ATK stacks while grouping enemies with Canzon Chorus and dealing bonus Psyche DMG after Nova ends.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Cappella, Legato, Staccato, Portamento, Critical Riposte: Syncopation | Legato performs up to four Psyche attacks. Staccato rides a jellyfish by holding Dodge while moving, firing periodic jellyfish blasts until stamina runs low, with its Critical Riposte firing four blasts. Portamento plunges from mid-air, and Critical Riposte: Syncopation counters after a Critical Dodge to reduce Break. |
-| Skill | Cadenza Aria | Deals one instance of area Psyche DMG and enters the Cadenza state. |
-| Ultimate | Canzon Chorus | Gathers nearby jellyfish, dealing six instances of area Psyche DMG and slightly pulling targets together. |
-| Support Skill | Dissonance | Commands the jellyfish to strike, dealing one instance of area Psyche DMG on hit. |
-| Passive 1 | Harmonics | Nova Enhancement: Deals three instances of Psyche DMG to the target after their Nova status ends. |
-| Passive 2 | Crescendo | Increases Aurelia's ATK when a jellyfish blast hits a target, stacking up to ten times. |
+| Basic Attack | Legato | Deals Psyche DMG. |
+| Basic Attack | Staccato | Hold Dodge while moving to enter a special state. Generates a jellyfish blast at intervals, dealing Psyche DMG.<br>Performs a special Dodge in this state, and Syncopation automatically fires four jellyfish blasts.<br>Ends automatically when stamina drops low. |
+| Basic Attack | Portamento | Deals Psyche DMG. |
+| Basic Attack | Critical Riposte: Syncopation | Deals Psyche DMG. |
+| Skill | Cadenza Aria | Deals Psyche DMG and enters the Cadenza state. |
+| Ultimate | Canon Chorus | Deals Psyche DMG and pulls enemies together. |
+| Support Skill | Dissonance | Deals Psyche DMG. |
+| Passive Skill 1 | Harmonics | Nova Enhancement: Deals 3 instances of Psyche DMG to the target after their Nova status ends, each equal to 50% of ATK. |
+| Passive Skill 2 | Crescendo | Increases Aurelia's ATK by 1% for 5s when a jellyfish blast hits a target, up to 10 stacks. |
+| Character Traits | Boundless Sound | Aurelia rides a jellyfish, gliding effortlessly through the city's streets and alleys. She can't climb or vault over obstacles, but her jump is higher, and she gains special gliding and swimming abilities. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Cadenza | Deals an additional 70% damage with jellyfish blasts and inflicts AoE DMG to enemies around the target. |
 
 ## Growth
 
@@ -106,11 +124,33 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Universal Harmony | Increases the skill levels of Cappella, Cadenza Aria, and Canon Chorus by 1. |
 | Resonance 6: Shared Melody | Increases all allies' Psyche DMG by 8% for 15s when entering the Cadenza state or when its duration is extended. Resets the duration when reapplied. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Cappella
+
+<strong>Legato</strong>
+
+Sing smoothly and naturally! Wields her weapon and performs up to 4 consecutive attacks, dealing Psyche DMG.
+
+<strong>Staccato</strong>
+
+Sing loudly and fully! Hold Dodge while moving to ride a jellyfish, sprinting at high speed for the duration. Generates a jellyfish blast at intervals when targets are nearby, dealing Psyche DMG.
+
+Performs a special Dodge in this state, and "Critical Dodge Riposte: Syncopation" automatically fires four jellyfish blasts.
+
+Ends automatically when stamina drops below a certain amount.
+
+<strong>Portamento</strong>
+
+Sing clearly and beautifully! Wields the weapon mid-air and plunges, dealing 1 instance of Psyche DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Syncopation</strong>
+
+Triggers when casting Legato after a Critical Dodge.
+
+Think you can handle my rhythm? Wields her weapon to deal 1 instance of Psyche DMG to an area and reduces Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,11 +165,15 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Cadenza Aria
 
+Transform the everyday into a rainbow melody and let it roar across the skyline. Deals 1 instance of AoE Psyche DMG and enters the Cadenza state for 12s.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 100% | 108% | 116.6% | 126% | 136% | 146.9% | 158.7% | 171.4% | 185.1% | 199.9% | 215.9% | 233.2% | 251.8% |
 
 ### Ultimate: Canon Chorus
+
+Let's play the next verse together. Gathers nearby jellyfish, dealing 6 instances of AoE Psyche DMG and slightly pulling targets together.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,6 +182,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Dissonance
+
+True command means never mistaking the timing. Commands the jellyfish to strike, dealing 1 instance of AoE Psyche DMG on hit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

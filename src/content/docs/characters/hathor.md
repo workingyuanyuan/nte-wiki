@@ -46,6 +46,16 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1025.json
   - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: Everness, Hathor page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1025
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Hathor, official character art: a woman with long silver hair and white feathered wings in a white and black outfit](/art/characters/hathor.webp)
@@ -75,16 +85,25 @@ The box gives one of six characters of the player's choice: Sakiri, Baicang, Hat
 
 ## Skills
 
-Hathor builds Express Delivery Power stacks using her Skill, Critical Riposte: Zero-Error Operation, and Efficiency Boost passive. Casting her Ultimate enters Emergency Delivery state, granting an ATK bonus from those stacks and upgrading Aerial Command into Cyclone Strike, which consumes stacks for rapid combos.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Rapid Delivery, Final Dispatch, To The Skies, Critical Riposte: Zero-Error Operation | Rapid Delivery executes up to five Lakshana strikes, Final Dispatch plunges from midair, and holding Basic Attack performs To The Skies to knock up and plunge foes. Critical Riposte: Zero-Error Operation counters after a Critical Dodge, dealing area Lakshana DMG, reducing Break, and granting Express Delivery Power. |
-| Skill | Aerial Command, Cyclone Strike | Aerial Command slashes enemies ahead to gain two Express Delivery Power stacks, or can be held to charge, expanding its Lakshana AoE and applying Five-Star Tracking so enemy hits on allies grant three stacks. During Emergency Delivery, it becomes Cyclone Strike, consuming stacks for a rapid motorcycle combo. |
-| Ultimate | Rider Express | Summons a thorn motorcycle to circle and dive-bomb enemies for area Lakshana DMG, entering Emergency Delivery state. Stops gaining Express Delivery Power, upgrades Aerial Command to Cyclone Strike, increases Movement Speed, and grants an ATK bonus from stored stacks. Switching characters ends Emergency Delivery immediately. |
-| Support Skill | Impact Point Designation | Strikes from the air and kicks the target to trigger an impact, dealing two instances of area Lakshana DMG. |
-| Passive 1 | Delay Warning | Provides a Remora Enhancement that extends the target's Remora duration and increases Crit Rate when attacking targets affected by Remora. |
-| Passive 2 | Efficiency Boost | Grants one stack of Express Delivery Power after defeating a target. |
+| Basic Attack | Rapid Delivery | Deals Lakshana DMG. |
+| Basic Attack | Final Dispatch | Deals Lakshana DMG. |
+| Basic Attack | To The Skies | Knocks the target up and slams them down, dealing Lakshana DMG. If the target cannot be knocked up, Final Dispatch is triggered instead. |
+| Basic Attack | Critical Riposte: Zero-Error Operation | Triggers when using Basic Attack after a Critical Dodge. Deals 1 instance of Lakshana DMG. Grants Express Delivery Power on hit. Cooldown: 5s. |
+| Skill | Aerial Command | Casts to deal damage and grant 2 stacks of Express Delivery Power.<br>Hold to enter charge status, increasing the skill power and inflicting all targets within range with Five-Star Tracking effect. Charge lasts up to 5s. During this time, continuously deals Lakshana DMG while the skill range gradually expands. Release the button to end the charge.<br>Five-Star Tracking<br>Lasts for 5s. Grants 3 stacks of Express Delivery Power when the target attacks or hits Hathor or an ally during this time. |
+| Skill | Cyclone Strike | Consumes Express Delivery Power to cast this skill while in Emergency Delivery status, unleashing a combo on the target. Increases DEF. |
+| Ultimate | Rider Express | Summons a motorcycle and deals Lakshana DMG.<br>Enters  Emergency Delivery state after casting and stops gaining Express Delivery Power. Upgrades Aerial Command to Cyclone Strike in this state. Increases Movement Speed and grants ATK bonus. Removes Emergency Delivery state immediately when switching characters. |
+| Support Skill | Impact Point Designation | Performs an aerial dive kick on the target, dealing 2 instances of Lakshana DMG. |
+| Passive Skill 1 | Delay Warning | Remora Enhancement: Extends the target's Remora duration to 12s and increases Crit Rate by 10% when the whole team attack a target affected by Remora. |
+| Passive Skill 2 | Efficiency Boost | Grants 1 stack of Express Delivery Power after defeating a target. |
+| Character Traits | Excellent Rating Lock | Triggers Excellent Rating Lock when Hathor is in the team and enemies remain nearby for more than 5s.<br>Excellent Rating Lock: Lasts 5s after activation. If a target under this status attacks your team during this duration, Excellent Rating Lock is removed, and Hathor gains 1 stack of Express Delivery Power (up to 6 stacks). |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Express Delivery Power | The energy required for Hathor to cast Cyclone Strike can be obtained through various methods. Grants Hathor 5 Ultimate Energy for each stack gained. |
 
 ## Growth
 
@@ -111,11 +130,27 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Doubled Capacity | Increases the skill level of Rapid Delivery, Aerial Command, and Rider Express by 1. |
 | Resonance 6: Unhindered Passage | Ignores 10% of the target’s DEF while in Emergency Delivery state. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Rapid Delivery
+
+<strong>Rapid Delivery</strong>
+
+Displays superior martial arts, performing up to 5 consecutive attacks, dealing Lakshana DMG.
+
+<strong>Final Dispatch</strong>
+
+Plunges from the air, dealing 1 instance of Lakshana DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>To The Skies</strong>
+
+Hold Basic Attack to trigger. Sweeps around the target at high speed to knock them up, then restrains and plunges, dealing 1 instance of Lakshana DMG to an area on impact. Performs Final Dispatch if the target cannot be knocked up.
+
+<strong>Critical Riposte: Zero-Error Operation</strong>
+
+Triggers when using Rapid Delivery after a Critical Dodge. Launches a lightning-fast counterattack, dealing 1 instance of Lakshana DMG to an area, reducing Break, and gaining Express Delivery Power on hit (up to 1 stack every 5s).
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -132,6 +167,20 @@ Cycle Energy: 22 at every level.
 
 ### Skill: Aerial Command
 
+<strong>Aerial Command</strong>
+
+Target locked, time to wrap this up quickly. Leaps into the air and slashes the target in front with wings, gaining 2 stacks of Express Delivery Power.
+
+Hold to enter charge status, increasing the power of Aerial Command and inflicting targets in range with Five-Star Tracking effect. The charge lasts up to 5s, during which Hathor constantly deals AoE Lakshana DMG while the skill range gradually expands. The effect ends when the skill button is released, concluding the charging phase.
+
+Five-Star Tracking
+
+Lasts for 5s. Grants 3 stacks of Express Delivery Power when the target attacks or hits Hathor or an ally during this time.
+
+<strong>Cyclone Strike</strong>
+
+Consumes Express Delivery Power to cast this skill while in Emergency Delivery status. Summons a motorcycle of thorns and unleashes a rapid combo on the target. Increases DEF while the skill is active.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aerial Command Press Ratio | 100%×2+100% | 108%×2+108% | 116.6%×2+116.6% | 126%×2+126% | 136%×2+136% | 146.9%×2+146.9% | 158.7%×2+158.7% | 171.4%×2+171.4% | 185.1%×2+185.1% | 199.9%×2+199.9% | 215.9%×2+215.9% | 233.2%×2+233.2% | 251.8%×2+251.8% |
@@ -145,6 +194,10 @@ Max Charge Time: 4.5s at every level; CD: 20s at every level; Cycle Energy: 22 a
 
 ### Ultimate: Rider Express
 
+Get out of the way. Summons a motorcycle made of thorns and circles around targets, charging at enemies ahead with increased speed. Launches into the air and dive-bombs the ground, dealing 1 instance of Lakshana DMG to an area.
+
+Enters Emergency Delivery state for a period after skill activation and stops gaining Express Delivery Power. Upgrades Aerial Command to Cyclone Strike in this state. Increases Movement Speed and grants ATK bonus based on Express Delivery Power stacks. Ends Emergency Delivery state immediately when switching characters during this period.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 96.2%×2+507.6% | 103.9%×2+548.2% | 112.2%×2+592.1% | 121.2%×2+639.4% | 130.9%×2+690.6% | 141.3%×2+745.8% | 152.7%×2+805.5% | 164.9%×2+869.9% | 178.1%×2+939.5% | 192.3%×2+1014.7% | 207.7%×2+1095.9% | 224.3%×2+1183.5% | 242.2%×2+1278.2% |
@@ -152,6 +205,8 @@ Max Charge Time: 4.5s at every level; CD: 20s at every level; Cycle Energy: 22 a
 Emergency Delivery Duration: 5s at every level; CD: 20s at every level; Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Impact Point Designation
+
+The time has come. Strikes from the air, kicking the target to trigger an impact, dealing 2 instances of Lakshana DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

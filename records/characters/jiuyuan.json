@@ -181,5 +181,550 @@
     "text": "은은한 장미향이 감도는 드레스. 넓은 모자챙 아래로 한 쌍의 눈동자가 살짝 드러난다."
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1055"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: When Secrets Take Shape</>",
+       "zh-cn": "<Title>普通攻击：秘密成型时</>",
+       "ja": "<Title>通常攻撃：秘密形成の時</>",
+       "ko": "<Title>일반 공격: 비밀이 생겨날 때</>",
+       "zh-tw": "普通攻擊：秘密成型時"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Dual-wields to perform up to <NumGreen>5</> consecutive attacks, dealing <Ling>Anima DMG</>. Grants <NumGreen>2</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</>. Establishes a <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</> with the target when the final hit strikes.",
+       "zh-cn": "九原使用双枪进行至多<NumGreen>5</>段的连续攻击，造成<Ling>灵属性异能伤害</>。过程中可获得<NumGreen>2</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>，最后一击命中目标时与目标达成<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>。",
+       "ja": "九原は二丁拳銃で最大<NumGreen>5</>段の連続攻撃を行い、<Ling>霊異能ダメージ</>を与える。攻撃中に<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>2</>発獲得し、最後の一撃が命中した敵に<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を付与する。",
+       "ko": "구원이 쌍권총으로 최대 <NumGreen>5단</> 연속 공격을 가해 <Ling>령속성 이능력 피해</>를 준다. 그 과정에서 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 <NumGreen>2발</> 획득할 수 있고, 최후의 일격이 목표를 명중 시 목표와 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺는다.",
+       "zh-tw": "九原使用雙槍進行至多5段的連續攻擊，造成靈屬性異能傷害。過程中可獲得2顆「玫約子彈」，最後一擊命中目標時與目標達成「致命玫約」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "When Secrets Take Shape",
+       "zh-cn": "秘密成型时",
+       "ja": "秘密形成の時",
+       "ko": "비밀이 생겨날 때",
+       "zh-tw": "秘密成型時"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Bird's Eye View</>",
+       "zh-cn": "<Title>普通攻击：俯瞰全局</>",
+       "ja": "<Title>通常攻撃：全域俯瞰</>",
+       "ko": "<Title>일반 공격: 전장 조망</>",
+       "zh-tw": "普通攻擊：俯瞰全局"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields her weapon while airborne and plunges, dealing <NumGreen>1</> instance of <Ling>Anima DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "九原滞空时握持双枪，并迅速下落冲击地面，落地后造成<NumGreen>1</>次<Ling>灵属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "九原が滞空時に二丁拳銃を構えて急降下し、その衝撃で<Ling>霊異能ダメージ</>を<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "구원이 공중에서 쌍권총을 들고 빠르게 낙하해 지면에 충격을 가하는 동시에 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "九原滯空時握持雙槍，並迅速下落衝擊地面，落地後造成1次靈屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Bird's Eye View",
+       "zh-cn": "俯瞰全局",
+       "ja": "全域俯瞰",
+       "ko": "전장 조망",
+       "zh-tw": "俯瞰全局"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Info-Guided Arts</>",
+       "zh-cn": "<Title>普通攻击：信息导向型</>",
+       "ja": "<Title>通常攻撃：情報指向型</>",
+       "ko": "<Title>일반 공격: 정보 지향형</>",
+       "zh-tw": "普通攻擊：資訊導向型"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</> for continuous fire and prioritizes targets with <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。可自动消耗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>连续射击，并优先攻击带有<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>的目标。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。自動的に<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を消費して連続射撃を行い、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を持つターゲットを優先的に攻撃する。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다. 자동으로 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 소모해 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺은 목표를 우선적으로 연속 사격한다.",
+       "zh-tw": "造成靈屬性異能傷害。可自動消耗「玫約子彈」連續射擊，並優先攻擊帶有「致命玫約」的目標。"
+      },
+      "full": {
+       "en": "Hold Basic Attack to trigger. Auto-targets and fires a bullet, dealing <NumGreen>1</> instance of <Ling>Anima DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</> for continuous fire and prioritizes targets with <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</> when <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</> are available.",
+       "zh-cn": "长按普通攻击触发，九原将自动锁定目标射击单发子弹造成<NumGreen>1</>次<Ling>灵属性异能伤害</>。若九原持有<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>，则自动消耗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>进行连续射击，并优先攻击带有<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>的目标。",
+       "ja": "通常攻撃を長押しで発動。九原はターゲットを自動ロックオンして単発射撃を行い、<Ling>霊異能ダメージ</>を<NumGreen>1</>回与える。九原が<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を所持している場合、自動的に<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を消費して連続射撃を行い、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を持つターゲットを優先的に攻撃する。",
+       "ko": "일반 공격 버튼을 길게 누르면 발동되며, 구원이 자동으로 목표를 선택한 후, 단발 탄환을 발사해 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다. 구원이 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 보유 시, 자동으로 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 소모하여 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺은 목표를 우선적으로 연속 사격한다.",
+       "zh-tw": "長按普通攻擊觸發，九原將自動鎖定目標射擊單發子彈造成1次靈屬性異能傷害。若九原持有「玫約子彈」，則自動消耗「玫約子彈」進行連續射擊，並優先攻擊帶有「致命玫約」的目標。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Info-Guided Arts",
+       "zh-cn": "信息导向型",
+       "ja": "情報指向型",
+       "ko": "정보 지향형",
+       "zh-tw": "資訊導向型"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Opportunity Lock-On</>",
+       "zh-cn": "<Title>普通攻击：契机锁定</>",
+       "ja": "<Title>通常攻撃：好機捕捉</>",
+       "ko": "<Title>일반 공격: 기회 포착</>",
+       "zh-tw": "普通攻擊：契機鎖定"
+      },
+      "brief": {
+       "en": "Deals <NumGreen>1</> instance of <Ling>Anima DMG</>.",
+       "zh-cn": "造成<NumGreen>1</>次单体的<Ling>灵属性异能伤害</>",
+       "ja": "<Ling>霊異能</>の単体ダメージを<NumGreen>1</>回与える",
+       "ko": "단일 대상 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "造成1次單體的靈屬性異能傷害"
+      },
+      "full": {
+       "en": "Press Aim to enter Aim mode. Fires a bullet that deals <NumGreen>1</> instance of <Ling>Anima DMG</> to the enemy in the crosshair.",
+       "zh-cn": "按下瞄准键使九原进入瞄准状态，向准心方向射出一发子弹对敌人造成<NumGreen>1</>次单体的<Ling>灵属性异能伤害</>",
+       "ja": "照準キーを長押しすることで九原が照準状態に入る。照準方向へ1発弾丸を発射し、敵単体に<Ling>霊異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "조준 버튼을 누르면 구원이 조준 상태가 되며 조준선 방향으로 탄환을 1발 쏴 적에게 단일 대상 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "按下瞄準鍵使九原進入瞄準狀態，向準心方向射出一發子彈對敵人造成1次單體的靈屬性異能傷害"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Opportunity Lock-On",
+       "zh-cn": "契机锁定",
+       "ja": "好機捕捉",
+       "ko": "기회 포착",
+       "zh-tw": "契機鎖定"
+      }
+     },
+     {
+      "name": {
+       "en": "Critical Riposte: Turning the Tide",
+       "zh-cn": "极限反击：局势逆转",
+       "ja": "極限反撃：形勢逆転",
+       "ko": "극한 반격: 전세 역전",
+       "zh-tw": "極限反擊：局勢逆轉"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</> with Basic Attacks after a Critical Dodge. Grants <NumGreen>2</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</>.",
+       "zh-cn": "触发极限闪避后普通攻击，造成<Ling>灵属性异能伤害</>，并获得<NumGreen>2</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>",
+       "ja": "極限回避後に通常攻撃を行うと、<Ling>霊異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>2</>発獲得する。",
+       "ko": "극한 회피 발동 후 일반 공격으로 <Ling>령속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 <NumGreen>2발</> 획득한다.",
+       "zh-tw": "觸發極限閃避後普通攻擊，造成靈屬性異能傷害，並獲得2顆「玫約子彈」"
+      },
+      "full": {
+       "en": "Triggers when using When Secrets Take Shape after a Critical Dodge. Swings both arms and fires in a cross pattern at targets in front, binding them with <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</> while dealing <NumGreen>1</> instance of <Ling>Anima DMG</>, reducing Break, and granting <NumGreen>2</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</>.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：秘密成型时」触发，九原甩动双臂交叉射击前方范围目标，对当前目标缔结一次<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>同时造成<NumGreen>1</>次<Ling>灵属性异能伤害</>，并额外扣除一定倾陷值，并获得<NumGreen>2</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>。",
+       "ja": "極限回避後に「通常攻撃：秘密形成の時」を使用すると発動。両腕を振って前方の範囲内の敵に交差射撃を行い、現在のターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を付与すると同時に、<Ling>霊異能ダメージ</>を<NumGreen>1</>回与え、一定のブレイク耐性を削る。さらに<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>2</>発獲得する。",
+       "ko": "극한 회피 발동 후 「일반 공격: 비밀이 생겨날 때」 사용 시, 구원이 양팔을 휘둘러 전방 범위 내 목표를 사격한다. 현재 목표와 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 1회 맺는 동시에 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다. 또한 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</> <NumGreen>2발</>을 획득한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：秘密成型時」觸發，九原甩動雙臂交叉射擊前方範圍目標，對當前目標締結一次「致命玫約」同時造成1次靈屬性異能傷害，並額外扣除一定傾陷值，並獲得2顆「玫約子彈」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Turning the Tide",
+       "zh-cn": "极限反击：局势逆转",
+       "ja": "極限反撃：形勢逆転",
+       "ko": "극한 반격: 전세 역전",
+       "zh-tw": "極限反擊：局勢逆轉"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Intel Hunter",
+       "zh-cn": "情报猎手",
+       "ja": "情報ハンター",
+       "ko": "정보 사냥꾼",
+       "zh-tw": "情報獵手"
+      },
+      "brief": {
+       "en": "Gathers targets, deals damage, grants <NumGreen>4</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</>, and establishes a <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</>.",
+       "zh-cn": "聚拢目标，造成伤害,获得<NumGreen>4</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>并缔结<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>。",
+       "ja": "敵を引き寄せダメージを与え、さらに<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>4</>発獲得して<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を結ぶ。",
+       "ko": "목표를 집결시킨 뒤 피해를 주는 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</> <NumGreen>4발</>을 획득하고 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺는다.",
+       "zh-tw": "聚攏目標，造成傷害,獲得4顆「玫約子彈」並締結「致命玫約」。"
+      },
+      "full": {
+       "en": "Dashes across the battlefield, pulling the target into the range of control and attacking. Deals multiple instances of <Ling>Anima DMG</> and grants <NumGreen>4</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</> while establishing a <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</>.",
+       "zh-cn": "九原穿梭战场，对目标造成伤害同时将其强制拉入掌控范围后发起攻击，对敌人造成多段<Ling>灵属性异能伤害</>并获得<NumGreen>4</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>同时缔结<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>。",
+       "ja": "九原が戦場を駆け巡る。ターゲットにダメージを与えつつ、自身の制圧範囲内に強制的に引き寄せて追撃を行う。敵に多段の<Ling>霊異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>4</>発獲得すると同時に、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を付与する。",
+       "ko": "구원이 전장을 누비며 목표에게 피해를 입힘과 동시에, 강제로 컨트롤 범위 안으로 끌어당겨 공격해 적에게 다단 <Ling>령속성 이능력 피해</>를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</> <NumGreen>4발</>을 획득하는 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺는다.",
+       "zh-tw": "九原穿梭戰場，對目標造成傷害同時將其強制拉入掌控範圍後發起攻擊，對敵人造成多段靈屬性異能傷害並獲得4顆「玫約子彈」同時締結「致命玫約」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Intel Hunter",
+       "zh-cn": "情报猎手",
+       "ja": "情報ハンター",
+       "ko": "정보 사냥꾼",
+       "zh-tw": "情報獵手"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Final Reckoning",
+       "zh-cn": "终局清账",
+       "ja": "終局の清算",
+       "ko": "최종 결산",
+       "zh-tw": "終局清帳"
+      },
+      "brief": {
+       "en": "Deals large-scale <Ling>Anima DMG</> and causes all targets within range bound by <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</> to undergo <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">Pact Settlement</>.",
+       "zh-cn": "造成大范围<Ling>灵属性异能伤害</>，并对范围内所有已缔结<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>的目标进入发起<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">「致约清算」</>。",
+       "ja": "広範囲に<Ling>異能ダメージ</>を与える。さらに、範囲内の<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>が付与された全ての敵を、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">「誓約の清算」</>が可能な状態にする。",
+       "ko": "초광역 <Ling>령속성 이능력 피해</>를 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺은 범위 내 모든 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">「계약 청산」</>을 발동한다.",
+       "zh-tw": "造成大範圍靈屬性異能傷害，並對範圍內所有已締結「致命玫約」的目標進入發起「致約清算」。"
+      },
+      "full": {
+       "en": "Dashes across the battlefield at high speed, continuously firing on surrounding targets before ending with a large-scale explosion, dealing <Ling>Anima DMG</>.\nTriggers Final Reckoning, causing all <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Lethal Rose Pact</> targets within range to enter a stage where <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">Pact Settlement</> can be triggered, executing all settlements simultaneously on the final hit.",
+       "zh-cn": "九原高速穿梭战场，对周围目标展开连续射击，最终以大范围爆炸收束战局，造成<Ling>灵属性异能伤害</>。\n「极轨终结：终局清账」会令范围内所有已缔结<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>的目标进入可发起<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">「致约清算」</>的阶段，并在「极轨终结：终局清账」的最后一段伤害时统一清算",
+       "ja": "九原が戦場を縦横無尽に駆け、周囲の敵に連続射撃を浴びせる。フィニッシュに広範囲爆発を引き起こし、<Ling>霊異能ダメージ</>を与える。 \n 「EXレール終結：終局の清算」は、範囲内の<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>を付与された全ての敵を、強制的に<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">「誓約の清算」</>が可能な状態にし、スキルの最後の一撃で一斉に清算を行う。",
+       "ko": "구원이 전장을 빠르게 누비며 주위 목표에게 연속 사격을 발동하고 초광역 폭발로 전투를 끝맺으며 <Ling>령속성 이능력 피해</>를 준다.\n「울티메이트: 최종 결산」은 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺은 범위 내 모든 목표를 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaBudBoom\">「계약 청산」</> 발동이 가능한 단계로 진입시키고 「울티메이트: 최종 결산」의 마지막 단 피해 시 일괄 청산한다.",
+       "zh-tw": "九原高速穿梭戰場，對周圍目標展開連續射擊，最終以大範圍爆炸收束戰局，造成靈屬性異能傷害。\n「極軌終結：終局清帳」會令範圍內所有已締結「致命玫約」的目標進入可發起「致約清算」的階段，並在「極軌終結：終局清帳」的最後一段傷害時統一清算"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Final Reckoning",
+       "zh-cn": "终局清账",
+       "ja": "終局の清算",
+       "ko": "최종 결산",
+       "zh-tw": "終局清帳"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Intel Lock-On",
+       "zh-cn": "秘闻锁定",
+       "ja": "機密捕捉",
+       "ko": "시크릿 포착",
+       "zh-tw": "秘聞鎖定"
+      },
+      "brief": {
+       "en": "Deals <NumGreen>1</> instance of <Ling>Anima DMG</> and grants <NumGreen>2</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</>.",
+       "zh-cn": "造成<NumGreen>1</>次<Ling>灵属性异能伤害</>，并获得<NumGreen>2</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>。",
+       "ja": "<Ling>霊異能ダメージ</>を<NumGreen>1</>回与え、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>2</>発獲得する。",
+       "ko": "<Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 <NumGreen>2발</> 획득한다.",
+       "zh-tw": "造成1次靈屬性異能傷害，並獲得2顆「玫約子彈」。"
+      },
+      "full": {
+       "en": "Fires a curved bullet, dealing <NumGreen>1</> instance of <Ling>Anima DMG</> and granting <NumGreen>2</> <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">Rose Pact Bullets</> upon hit.",
+       "zh-cn": "九原甩射一枚曲线子弹，命中后造成<NumGreen>1</>次<Ling>灵属性异能伤害</>，并获得<NumGreen>2</>颗<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「玫约子弹」</>。",
+       "ja": "九原がカーブ弾を放ち、命中すると<Ling>霊異能ダメージ</>を<NumGreen>1</>回与え、<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「薔薇の弾丸」</>を<NumGreen>2</>発獲得する。",
+       "ko": "구원이 곡선 탄환 1발을 발사해 명중 시 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaPowerBullet\">「장미의 약속 탄환」</>을 <NumGreen>2발</> 획득한다.",
+       "zh-tw": "九原甩射一枚曲線子彈，命中後造成1次靈屬性異能傷害，並獲得2顆「玫約子彈」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Intel Lock-On",
+       "zh-cn": "秘闻锁定",
+       "ja": "機密捕捉",
+       "ko": "시크릿 포착",
+       "zh-tw": "秘聞鎖定"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Seize the Moment",
+       "zh-cn": "顺势而获",
+       "ja": "虎視眈々",
+       "ko": "굴러온 기회",
+       "zh-tw": "順勢而獲"
+      },
+      "brief": {
+       "en": "<TextHLT>Blossom Enhancement</>: Spawns 1 additional Vita Bud and increases Vita Bud limit on field to 6.",
+       "zh-cn": "<TextHLT>「创生」强化</>：额外生成1株创生株，场上创生株的存在上限提升至6株。",
+       "ja": "<TextHLT>「創生」強化</>：創生株を追加で1株生成し、フィールド上の創生株の存在上限が6株まで増加する。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 창조의 줄기를 1개 추가 생성하며, 필드 내 창조의 줄기 존재 상한이 6개로 상승한다.",
+       "zh-tw": "「創生」強化：額外生成1株創生株，場上創生株的存在上限提升至6株。"
+      },
+      "full": {
+       "en": "<TextHLT>Blossom Enhancement</>: Spawns 1 additional Vita Bud and increases Vita Bud limit on field to 6.",
+       "zh-cn": "<TextHLT>「创生」强化</>：额外生成1株创生株，场上创生株的存在上限提升至6株。",
+       "ja": "<TextHLT>「創生」強化</>：創生株を追加で1株生成し、フィールド上の創生株の存在上限が6株まで増加する。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 창조의 줄기를 1개 추가 생성하며, 필드 내 창조의 줄기 존재 상한이 6개로 상승한다.",
+       "zh-tw": "「創生」強化：額外生成1株創生株，場上創生株的存在上限提升至6株。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Seize the Moment",
+       "zh-cn": "顺势而获",
+       "ja": "虎視眈々",
+       "ko": "굴러온 기회",
+       "zh-tw": "順勢而獲"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Whispers at My Command",
+       "zh-cn": "风声为我所用",
+       "ja": "噂話の利用価値",
+       "ko": "풍문조차 나의 힘",
+       "zh-tw": "風聲為我所用"
+      },
+      "brief": {
+       "en": "Binds targets not affected by <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Fatal Rose Pact</> when Vita Pistils hit them. Triggers an additional settlement on targets already bound, causing them to take an extra <NumGreen>15%</> × <Ling>Anima DMG</>.",
+       "zh-cn": "创生花命中未缔结<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>的目标时，将强制缔结玫约。若命中的是已缔结目标，则会触发追加清算，使其承受额外 <NumGreen>15%</>倍率的<Ling>灵属性异能伤害</>。",
+       "ja": "創生花が<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>未付与のターゲットに命中時、強制的に誓約を付与する。既に付与されているターゲットに命中した場合は「追加清算」が発動し、追加で倍率<NumGreen>15％</>の<Ling>霊異能ダメージ</>を与える。",
+       "ko": "창조의 꽃이 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺지 않은 목표에 명중 시, 강제로 장미의 약속을 맺는다. 이미 약속을 맺은 목표에 명중 시 추가 청산을 발동해 <NumGreen>15%</> 배율의 <Ling>령속성 이능력 피해</>를 추가로 받게 한다.",
+       "zh-tw": "創生花命中未締結「致命玫約」的目標時，將強制締結玫約。若命中的是已締結目標，則會觸發追加清算，使其承受額外 15%倍率的靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Binds targets not affected by <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">Fatal Rose Pact</> when Vita Pistils hit them. Triggers an additional settlement on targets already bound, causing them to take an extra <NumGreen>15%</> × <Ling>Anima DMG</>.",
+       "zh-cn": "创生花命中未缔结<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命玫约」</>的目标时，将强制缔结玫约。若命中的是已缔结目标，则会触发追加清算，使其承受额外 <NumGreen>15%</>倍率的<Ling>灵属性异能伤害</>。",
+       "ja": "創生花が<hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「致命的な薔薇の誓約」</>未付与のターゲットに命中時、強制的に誓約を付与する。既に付与されているターゲットに命中した場合は「追加清算」が発動し、追加で倍率<NumGreen>15％</>の<Ling>霊異能ダメージ</>を与える。",
+       "ko": "창조의 꽃이 <hot textstyle=\"TextEXPL\" param=\"nouns&KuharaAttachment\">「위험한 장미의 약속」</>을 맺지 않은 목표에 명중 시, 강제로 장미의 약속을 맺는다. 이미 약속을 맺은 목표에 명중 시 추가 청산을 발동해 <NumGreen>15%</> 배율의 <Ling>령속성 이능력 피해</>를 추가로 받게 한다.",
+       "zh-tw": "創生花命中未締結「致命玫約」的目標時，將強制締結玫約。若命中的是已締結目標，則會觸發追加清算，使其承受額外 15%倍率的靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Whispers at My Command",
+       "zh-cn": "风声为我所用",
+       "ja": "噂話の利用価値",
+       "ko": "풍문조차 나의 힘",
+       "zh-tw": "風聲為我所用"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "KuharaPowerBullet",
+    "en": {
+     "title": "Rose Pact Bullet",
+     "desc": "Available when Jiuyuan uses When Secrets Take Shape, Intel Hunter, Turning the Tide, or Intel Lock-On. Fires via Info-Guided Arts to trigger Pact Settlement on Lethal Rose Pact targets.\nAccelerates Lethal Rose Pact into the settlement stage if the target cannot be settled."
+    },
+    "zh-cn": {
+     "title": "玫约子弹",
+     "desc": "九原释放「普通攻击：秘密成型时」、「变轨技能：情报猎手」、「极限反击：局势逆转」和「援护技：秘闻锁定」可获得，通过触发「普通攻击：信息导向型」发射使用，对缔结「致命玫约」的目标发起「致约清算」；\n若目标当前不可清算，则使「致命玫约」加快进入可清算阶段。"
+    },
+    "ja": {
+     "title": "薔薇の弾丸",
+     "desc": "九原が「通常攻撃：秘密形成の時」、「バイレールスキル：情報ハンター」、「極限反撃：形勢逆転」および「サポートスキル：機密捕捉」を発動すると獲得できる。「通常攻撃：情報指向型」をトリガーとして発射・使用し、「致命的な薔薇の誓約」を結んだターゲットに対して「誓約の清算」を発動する。\nターゲットが現在清算不可の場合、「致命的な薔薇の誓約」の清算可能な段階への移行を加速させる。"
+    },
+    "ko": {
+     "title": "장미의 약속 탄환",
+     "desc": "구원이 「일반 공격: 비밀이 생겨날 때」, 「바이레일 스킬: 정보 사냥꾼」, 「극한 반격: 전세 역전」, 「서포트 스킬: 시크릿 포착」을 시전 시 획득한다. 「일반 공격: 정보 지향형」을 시전해 발사할 수 있으며, 「위험한 장미의 약속」을 맺은 목표에게 「계약 청산」을 발동한다.\n만약 목표가 현재 청산 불가인 경우, 「위험한 장미의 약속」을 빠르게 청산 가능 단계로 진입시킬 수 있다."
+    },
+    "zh-tw": {
+     "title": "玫約子彈",
+     "desc": "九原釋放「普通攻擊：秘密成型時」、「變軌技能：情報獵手」、「極限反擊：局勢逆轉」和「援護技：秘聞鎖定」可獲得，通過觸發「普通攻擊：資訊導向型」發射使用，對締結「致命玫約」的目標發起「致約清算」；\n若目標當前不可清算，則使「致命玫約」加快進入可清算階段。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "KuharaAttachment",
+    "en": {
+     "title": "Lethal Rose Pact",
+     "desc": "A type of attachment. Devours the target's HP continuously while active. Forces the target into the stage where Pact Settlement can be triggered after <NumGreen>5</>s. Lasts for <NumGreen>25</>s."
+    },
+    "zh-cn": {
+     "title": "致命玫约",
+     "desc": "属于附着物。存在期间，会持续吞噬目标生命力，经过 <NumGreen>5</> 秒后，强制目标步入可发起「致约清算」的阶段，该阶段持续<NumGreen>25</>秒。"
+    },
+    "ja": {
+     "title": "致命的な薔薇の誓約",
+     "desc": "分類：敵に付与するマーカー。\n効果時間中、対象のHPを持続的に侵食する。<NumGreen>5</>秒経過後、強制的に対象を「誓約の清算」が可能な状態へ移行させる。この状態は<NumGreen>25</>秒間持続する。"
+    },
+    "ko": {
+     "title": "위험한 장미의 약속",
+     "desc": "부착물에 속한다. 존재하는 동안 목표의 HP를 지속적으로 차감하며, <NumGreen>5초</> 후 목표는 강제적으로 「계약 청산」을 발동할 수 있는 단계에 진입한다. (<NumGreen>25</>초간 지속)"
+    },
+    "zh-tw": {
+     "title": "致命玫約",
+     "desc": "屬於附著物。存在期間，會持續吞噬目標生命力，經過 5 秒後，強制目標步入可發起「致約清算」的階段，該階段持續25秒。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "KuharaBudBoom",
+    "en": {
+     "title": "Pact Settlement",
+     "desc": "Triggers Lethal Rose Pact Settlement stage when hit by Rose Pact Bullets or the last instance of Final Reckoning, dealing high attachment-type <Ling>Anima DMG</> and greatly increasing Settlement DMG from Final Reckoning, and granting Jiuyuan massive Ultimate Energy.\nAutomatically triggers Pact Settlement after timeout if Lethal Rose Pact is not activated, dealing attachment-type <Ling>Anima DMG</> to the target."
+    },
+    "zh-cn": {
+     "title": "致约清算",
+     "desc": "「致命玫约」进入可清算阶段后，被「玫约子弹」或「极轨终结：终局清账」最后一段伤害命中后触发，造成高额附着类<Ling>灵属性异能伤害</>，由「极轨终结：终局清账」触发造成的清算伤害将大幅提升且使九原获得大量终结能量；\n若「致命玫约」持续时间内未被触发，「致约清算」会在超时后自动清算，对目标造成伤害附着类<Ling>灵属性异能伤害</>。"
+    },
+    "ja": {
+     "title": "誓約の清算",
+     "desc": "「致命的な薔薇の誓約」が清算可能な段階に入った後、「薔薇の弾丸」または「EXレール終結：終局の清算」の最後の一撃が命中すると発動し、大量のマーカー系<Ling>霊異能ダメージ</>を与える。「EXレール終結：終局の清算」による清算ダメージが大幅に増加し、九原は大量の終結エネルギーを獲得する。\n「致命的な薔薇の誓約」の持続中に発動されなかった場合、「誓約の清算」は時間切れとなって自動清算され、ターゲットにマーカー系<Ling>霊異能ダメージ</>を与える。"
+    },
+    "ko": {
+     "title": "계약 청산",
+     "desc": "「위험한 장미의 약속」이 청산 가능 단계에 진입 후, 「장미의 약속 탄환」이나 「울티메이트: 최종 결산」의 마지막 단계에 적중되면 발동되고, 대량의 부착형 <Ling>령속성 이능력 피해</>를 주며, 「울티메이트: 최종 결산」 발동으로 인한 청산 피해가 대폭 증가하고, 구원은 대량의 울트에너지를 획득한다.\n지속 시간 동안 「위험한 장미의 약속」이 발동되지 않을 경우, 「계약 청산」은 시간 만료 후 자동으로 청산되어, 목표에게 부착형 <Ling>령속성 이능력 피해</>를 준다."
+    },
+    "zh-tw": {
+     "title": "致約清算",
+     "desc": "「致命玫約」進入可清算階段後，被「玫約子彈」或「極軌終結：終局清帳」最後一段傷害命中後觸發，造成高額附著類靈屬性異能傷害，由「極軌終結：終局清帳」觸發造成的清算傷害將大幅提升且使九原獲得大量終結能量；\n若「致命玫約」持續時間內未被觸發，「致約清算」會在超時後自動清算，對目標造成傷害附著類靈屬性異能傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Jiuyuan_01",
+    "name": {
+     "en": "Dealership VIP",
+     "zh-cn": "车行贵客",
+     "ja": "カーショップの常連",
+     "ko": "모터스 VIP",
+     "zh-tw": "車行貴客"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Reduces vehicle durability loss when damaged by <Green2>3%</>.",
+       "zh-cn": "载具受损时扣除的耐久度降低<Green2>3%</>。",
+       "ja": "乗り物損傷時の耐久度減少が<Green2>3％</>軽減する",
+       "ko": "탈것 손상 시 차감되는 내구성이 <Green2>3%</> 감소한다.",
+       "zh-tw": "載具受損時扣除的耐久度降低3%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Reduces Rampage Players vehicle modification labor fees by <Green2>10%</>.",
+       "zh-cn": "「暴走玩家」改车服务人工费减免<Green2>10%</>。",
+       "ja": "「暴走プレイヤー」の改造費用-<Green2>10％</>",
+       "ko": "「폭주 드라이버」 튜닝 서비스 공임비가 <Green2>10%</> 감면된다.",
+       "zh-tw": "「暴走玩家」改車服務人工費減免10%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Reduces vehicle durability loss when damaged by <Green2>3%</>.",
+       "zh-cn": "载具受损时扣除的耐久度降低<Green2>3%</>。",
+       "ja": "乗り物損傷時の耐久度減少が<Green2>3％</>軽減する",
+       "ko": "탈것 손상 시 차감되는 내구성이 <Green2>3%</> 감소한다.",
+       "zh-tw": "載具受損時扣除的耐久度降低3%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Reduces Rampage Players vehicle modification labor fees by <Green2>10%</>.",
+       "zh-cn": "「暴走玩家」改车服务人工费减免<Green2>10%</>。",
+       "ja": "「暴走プレイヤー」の改造費用-<Green2>10％</>",
+       "ko": "「폭주 드라이버」 튜닝 서비스 공임비가 <Green2>10%</> 감면된다.",
+       "zh-tw": "「暴走玩家」改車服務人工費減免10%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Reduces vehicle durability loss when damaged by <Green2>4%</>.",
+       "zh-cn": "载具受损时扣除的耐久度降低<Green2>4%</>。",
+       "ja": "乗り物損傷時の耐久度減少が<Green2>4％</>軽減する",
+       "ko": "탈것 손상 시 차감되는 내구성이 <Green2>4%</> 감소한다.",
+       "zh-tw": "載具受損時扣除的耐久度降低4%。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

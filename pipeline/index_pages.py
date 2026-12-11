@@ -13,7 +13,7 @@ from build_pages import DOCS, LANGS, PREFIX, TODAY, write_archive, yaml_str
 
 # The system pages in the order of the sidebar group "Systems and names" (astro.config.mjs).
 SYSTEMS = ['boards', 'esper-cycles', 'combat', 'arcs', 'consoles', 'progression', 'affection', 'exploration',
-           'bosses', 'endgame', 'minigames', 'vehicles', 'sea-angler-bagel', 'properties', 'platforms']
+           'bosses', 'endgame', 'minigames', 'life-skills', 'vehicles', 'sea-angler-bagel', 'properties', 'platforms']
 
 BASE = 'https://nte.perfectworld.com'
 NOTES = [('en', '/en/article/news/gamenews/20261109/264948.html'), ('jp', '/jp/article/news/gamenews/20261109/264951.html'),

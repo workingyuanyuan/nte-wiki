@@ -265,5 +265,496 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1010"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Colucci Secret Skill</>",
+       "zh-cn": "<Title>普通攻击：柯林斯秘传技法</>",
+       "ja": "<Title>通常攻撃：コリンスの秘伝技</>",
+       "ko": "<Title>일반 공격: 콜린스 가문 비전 기술</>",
+       "zh-tw": "普通攻擊：柯林斯秘傳技法"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Bares her fangs and brandishes her claws, performing up to <NumGreen>5</> consecutive attacks, dealing <Ling>Anima DMG</>. Dodging does not interrupt the combo.",
+       "zh-cn": "娜娜莉张牙舞爪，进行至多<NumGreen>5</>段的连续攻击，造成<Ling>灵属性异能伤害</>。连段过程中使用闪避不会中断当前连段。",
+       "ja": "ナナリが暴れ回り、最大<NumGreen>5</>段の連続攻撃を行い、<Ling>霊異能ダメージ</>を与える。連続攻撃中に回避を使用してもコンボは中断されない。",
+       "ko": "나나리가 이를 드러내고 발톱을 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Ling>령속성 이능력 피해</>를 준다. 연속 공격 중 회피를 사용해도 현재 연속 공격이 중단되지 않는다.",
+       "zh-tw": "娜娜莉張牙舞爪，進行至多5段的連續攻擊，造成靈屬性異能傷害。連段過程中使用閃避不會中斷當前連段。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Colucci Secret Skill",
+       "zh-cn": "柯林斯秘传技法",
+       "ja": "コリンスの秘伝技",
+       "ko": "콜린스 가문 비전 기술",
+       "zh-tw": "柯林斯秘傳技法"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Heavy Hitter!</>",
+       "zh-cn": "<Title>普通攻击：重拳出击！</>",
+       "ja": "<Title>通常攻撃：渾身の一撃！</>",
+       "ko": "<Title>일반 공격: 강펀치!</>",
+       "zh-tw": "普通攻擊：重拳出擊！"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers by holding Basic Attack. Performs up to 3 powerful attacks, dealing <Ling>Anima DMG</>. Chains after Critical Riposte and the 1st, 2nd, 3rd, and 5th attacks of Colucci Secret Skill. Dodging does not interrupt the combo.",
+       "zh-cn": "长按普攻触发，娜娜莉进行最多三段的强力攻击，造成<Ling>灵属性异能伤害</>，可在极限反击和「普通攻击：柯林斯秘传技法」第1、2、3、5段攻击之后派生。连段过程中使用闪避不会中断当前连段。",
+       "ja": "通常攻撃長押しで発動。ナナリは最大3段の強力な攻撃を行い、<Ling>霊異能ダメージ</>を与える。この攻撃は、極限反撃後、および「通常攻撃：コリンスの秘伝技」の1、2、3、5段目の後にも派生できる。連続攻撃中に回避を使用してもコンボは中断されない。",
+       "ko": "일반 공격을 길게 누르면 나나리가 최대 3단의 강화 공격을 가해 <Ling>령속성 이능력 피해</>를 준다. 극한 반격과 「일반 공격：콜린스 가문 비전 기술」 1, 2, 3, 5단계 공격 이후 파생된다. 연속 공격 중 회피를 사용해도 현재 연속 공격이 중단되지 않는다.",
+       "zh-tw": "長按普攻觸發，娜娜莉進行至多三段的強力攻擊，造成靈屬性異能傷害，可在極限反擊和「普通攻擊：柯林斯秘傳技法」第1、2、3、5段攻擊之後派生。連段過程中使用閃避不會中斷當前連段。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Heavy Hitter!",
+       "zh-cn": "重拳出击！",
+       "ja": "渾身の一撃！",
+       "ko": "강펀치!",
+       "zh-tw": "重拳出擊！"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Colucci Secret Gundo</>",
+       "zh-cn": "<Title>普通攻击：柯林斯秘传枪法</>",
+       "ja": "<Title>通常攻撃：コリンスの秘伝銃技</>",
+       "ko": "<Title>일반 공격: 콜린스 가문 비전 사격술</>",
+       "zh-tw": "普通攻擊：柯林斯秘傳槍法"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Enters aim mode, dealing <NumGreen>1</> instance of single-target <Ling>Anima DMG</> to the enemy in the crosshair.",
+       "zh-cn": "娜娜莉进入瞄准状态，并对准心范围内的敌人造成<NumGreen>1</>次单体的<Ling>灵属性异能伤害</>。",
+       "ja": "ナナリが照準状態に入り、照準内の敵単体に<Ling>霊異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "나나리가 조준 상태가 되어 조준선 범위 내 적에게 단일 대상 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "娜娜莉進入瞄準狀態，並對準心範圍內的敵人造成1次單體的靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Colucci Secret Gundo",
+       "zh-cn": "柯林斯秘传枪法",
+       "ja": "コリンスの秘伝銃技",
+       "ko": "콜린스 가문 비전 사격술",
+       "zh-tw": "柯林斯秘傳槍法"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Grand Entrance!</>",
+       "zh-cn": "<Title>普通攻击：主角登场！</>",
+       "ja": "<Title>通常攻撃：主役の登場！</>",
+       "ko": "<Title>일반 공격: 주인공 등장!</>",
+       "zh-tw": "普通攻擊：主角登場！"
+      },
+      "brief": {
+       "en": "Hold Basic Attack to deal <Ling>Anima DMG</>.",
+       "zh-cn": "长按普攻，造成<Ling>灵属性异能伤害</>。",
+       "ja": "通常攻撃を長押しすると、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "일반 공격 버튼을 길게 누르면 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "長按普攻，造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Swings her claws in the air and plunges, dealing <NumGreen>1</> instance of <Ling>Anima DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "娜娜莉在空中挥出爪子，并迅速下落冲击地面，落地时造成<NumGreen>1</>次范围性的<Ling>灵属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "ナナリは空中で爪を振るいながら急降下し、その衝撃で<Ling>霊異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "나나리가 공중에서 발톱을 휘두르며 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "娜娜莉在空中揮出爪子，並迅速下落衝擊地面，落地時造成1次範圍性的靈屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Grand Entrance!",
+       "zh-cn": "主角登场！",
+       "ja": "主役の登場！",
+       "ko": "주인공 등장!",
+       "zh-tw": "主角登場！"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Can't Touch This!</>",
+       "zh-cn": "<Title>极限反击：伤我没门！</>",
+       "ja": "<Title>極限反撃：傷一つつけさせないぞ！</>",
+       "ko": "<Title>극한 반격: 절대 맞을 리 없지!</>",
+       "zh-tw": "極限反擊：傷我沒門！"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when using Colucci Secret Skill after a Critical Dodge. Charges toward the target at full speed, planting one hand on the ground, delivering a roundhouse kick that deals <NumGreen>1</> instance of <Ling>Anima DMG</> to an area, and reducing Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：柯林斯秘传技法」触发。娜娜莉全速冲向目标，单手撑地回旋踢击目标造成<NumGreen>1</>次范围性的<Ling>灵属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：コリンスの秘伝技」を使用すると発動。ナナリは全速力でターゲットに向かって突進し、片手で地面を支えて回し蹴りを放ち、<Ling>霊異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 콜린스 가문 비전 기술」 시전 시 발동된다. 나나리가 전력으로 목표에게 돌진한 후, 한 손으로 땅을 짚고 회전 발차기를 가하여 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：柯林斯秘傳技法」觸發。娜娜莉全速衝向目標，單手撐地迴旋踢擊目標造成1次範圍性的靈屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Can't Touch This!",
+       "zh-cn": "极限反击：伤我没门！",
+       "ja": "極限反撃：傷一つつけさせないぞ！",
+       "ko": "극한 반격: 절대 맞을 리 없지!",
+       "zh-tw": "極限反擊：傷我沒門！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Colucci Howling Technique",
+       "zh-cn": "柯林斯·嗷呜术",
+       "ja": "コリンス・アウー術",
+       "ko": "콜린스·어흥술",
+       "zh-tw": "柯林斯·嗷嗚術"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</> and enters <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">Ichi-daime's Authority</> state.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>，进入<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目的权柄」</>状态。",
+       "ja": "<Ling>霊異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目の権限」</>状態に入る。",
+       "ko": "<Ling>령속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「초대 가주의 권능」</> 상태에 돌입한다.",
+       "zh-tw": "造成靈屬性異能傷害，進入「一代目的權柄」狀態。"
+      },
+      "full": {
+       "en": "Hehe, surprise time! Deals <NumGreen>5</> instances of <Ling>Anima DMG</> to surrounding enemies and wraps herself in Anima Esper Ability, gaining the <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">Ichi-daime's Authority</> effect.\nLasts <NumGreen>12s</> or until Nanally is switched out.\nEnds <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">Ichi-daime's Authority</> early when recast.",
+       "zh-cn": "哼哼，来点惊喜！娜娜莉立即对周围敌人造成<NumGreen>5</>次范围性的<Ling>灵属性异能伤害</>，并使用灵系异能包裹全身，进入<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目的权柄」</>状态。\n该状态将在娜娜莉退场时解除，至多持续<NumGreen>12</>秒。\n在<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目的权柄」</>持续期间再次释放将退出该状态。",
+       "ja": "ふふーん、サプライズっすよ！ナナリが周囲の敵に<Ling>霊異能</>の範囲ダメージを<NumGreen>5</>回与え、霊異能をその身に纏い<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目の権限」</>状態に入る。\n この状態はナナリが控えに戻ると共に解除される（最大<NumGreen>12</>秒持続）\nまた、<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目の権限」</>は、効果時間中にもう一度スキルを発動することでも解除できる。",
+       "ko": "후후, 서프라이즈! 나나리가 즉시 주변 적에게 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>5회</> 주고, 령속성 이능력으로 몸을 감싸 <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「초대 가주의 권능」</> 상태가 된다.\n해당 상태는 나나리 퇴장 시 해제된다. 최대 <NumGreen>12초</> 지속.\n<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「초대 가주의 권능」</> 상태에서 다시 발동하면 해당 상태가 해제된다.",
+       "zh-tw": "哼哼，來點驚喜！娜娜莉立即對周圍敵人造成5次範圍性的靈屬性異能傷害，並使用靈系異能包裹全身，進入「一代目的權柄」狀態。\n該狀態將在娜娜莉退場時解除，至多持續12秒。\n在「一代目的權柄」持續期間再次釋放將退出該狀態。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Colucci Howling Technique",
+       "zh-cn": "柯林斯·嗷呜术",
+       "ja": "コリンス・アウー術",
+       "ko": "콜린스·어흥술",
+       "zh-tw": "柯林斯·嗷嗚術"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Colucci Ultimate Technique",
+       "zh-cn": "柯林斯·终极术",
+       "ja": "コリンス・アルティメット",
+       "ko": "콜린스·궁극술",
+       "zh-tw": "柯林斯·終極術"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</> and summons an Underboss to fight alongside her. The Underboss deals <Ling>Anima DMG</> and counts as a <TextHLT>follow-up attack</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>，并召唤「副手」一同战斗。「副手」造成<Ling>灵属性异能伤害</>，并视为<TextHLT>追加攻击</>。",
+       "ja": "<Ling>霊異能</>の範囲ダメージを与え、「相棒」を召喚して共に戦う。「相棒」は<Ling>霊異能ダメージ</>を与える。このダメージは<TextHLT>追加攻撃</>として見なされる。",
+       "ko": "<Ling>령속성 이능력 피해</>를 주고, 「이인자」를 소환해 같이 싸운다. 「이인자」는 <Ling>령속성 이능력 피해</>를 주며, 이는 <TextHLT>추가 공격</>으로 간주된다.",
+       "zh-tw": "造成靈屬性異能傷害，並召喚「副手」一同戰鬥。「副手」造成靈屬性異能傷害，並視為追加攻擊。"
+      },
+      "full": {
+       "en": "I'm way stronger than them! Deals <NumGreen>7</> instances of <Ling>Anima DMG</> immediately to surrounding enemies and summons Underboss to fight alongside her.\nCreates a small pull effect on surrounding enemies with Nanally's attacks while Underboss is active, and coordinates with all of Nanally's attacks to launch strikes, dealing <Ling>Anima DMG</> that also counts as <TextHLT>follow-up attack</> damage.",
+       "zh-cn": "绝、绝对不是打不过！娜娜莉立刻对周围敌人造成<NumGreen>7</>次范围性的<Ling>灵属性异能伤害</>，并召唤「副手」一同战斗。\n「副手」在场时，娜娜莉的攻击将会对周围敌人造成小范围的牵引效果，且「副手」会配合娜娜莉的所有攻击发起攻势，造成<Ling>灵属性异能伤害</>，该伤害同时被视为<TextHLT>追加攻击</>伤害。",
+       "ja": "か、勝てるっす！ナナリが周囲の敵に<Ling>霊異能</>の範囲ダメージを<NumGreen>7</>回与え、「相棒」を召喚して共に戦う。\n「相棒」がフィールドにいる時、ナナリの攻撃は小範囲の敵を引き寄せ、かつ「相棒」はナナリの全ての攻撃に連携し、<Ling>霊異能ダメージ</>を与える。このダメージは<TextHLT>追加攻撃</>と見なされる。",
+       "ko": "못, 못 이길 리가 없잖아! 나나리가 즉시 주변 적에게 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>7회</> 주고, 「이인자」를 소환해 함께 싸운다.\n「이인자」가 필드에 있을 경우, 나나리의 공격이 주위 적을 일부 끌어들이고 「이인자」가 나나리의 모든 공격에 가담해 <Ling>령속성 이능력 피해</>를 준다. 동시에 이 피해는 <TextHLT>추가 공격</> 피해로 간주된다.",
+       "zh-tw": "絕、絕對不是打不過！娜娜莉立刻對周圍敵人造成7次範圍性的靈屬性異能傷害，並召喚「副手」一起戰鬥。\n「副手」在場時，娜娜莉的攻擊將會對周圍敵人造成小範圍的牽引效果，且「副手」會配合娜娜莉的所有攻擊發起攻勢，造成靈屬性異能傷害，該傷害同時被視為追加攻擊傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Colucci Ultimate Technique",
+       "zh-cn": "柯林斯·终极术",
+       "ja": "コリンス・アルティメット",
+       "ko": "콜린스·궁극술",
+       "zh-tw": "柯林斯·終極術"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Justice from Above",
+       "zh-cn": "天降正义",
+       "ja": "正義の降臨",
+       "ko": "정의 강림",
+       "zh-tw": "天降正義"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Time to get serious! Charges with a spinning motion, delivering a kick and dealing <NumGreen>1</> instance of <Ling>Anima DMG</> to an area.",
+       "zh-cn": "要动真格的了！娜娜莉回旋蓄力，使出必杀技踢向敌人，造成<NumGreen>1</>次范围性的<Ling>灵属性异能伤害</>。",
+       "ja": "本気で行くっすよ！ナナリは回転して力を溜め、必殺キックを敵に放ち、<Ling>霊異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "장난은 여기까지! 나나리가 몸을 회전해 차지 후 적에게 필살의 발차기를 날려 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "要動真格的了！娜娜莉迴旋蓄力，使出必殺技踢向敵人，造成1次範圍性的靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Justice from Above",
+       "zh-cn": "天降正义",
+       "ja": "正義の降臨",
+       "ko": "정의 강림",
+       "zh-tw": "天降正義"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "More Than Passionate",
+       "zh-cn": "不止「一腔」的热血",
+       "ja": "「満ちる」ことのない熱血",
+       "ko": "열정 한 그릇 「추가」요",
+       "zh-tw": "不止「一腔」的熱血"
+      },
+      "brief": {
+       "en": "<TextHLT>Blossom Enhancement</>: Fires 10 Vita Pistils with Vita Bud, reducing the interval between each shot to 1s.",
+       "zh-cn": "<TextHLT>「创生」强化</>：「创生株」发射的「创生花」数量提升至10朵，每次发射的时间间隔缩短至1秒。",
+       "ja": "<TextHLT>「創生」強化</>：「創生株」が発射する「創生花」の数が10輪に増加し、発射間隔が1秒に短縮される。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 「창조의 줄기」가 발사하는 「창조의 꽃」 수량이 10송이로 증가하며, 발사 간격이 1초로 단축된다.",
+       "zh-tw": "「創生」強化：「創生株」發射的「創生花」數量提升至10朵，每次發射的時間間隔縮短至1秒。"
+      },
+      "full": {
+       "en": "<TextHLT>Blossom Enhancement</>: Fires 10 Vita Pistils with Vita Bud, reducing the interval between each shot to 1s.",
+       "zh-cn": "<TextHLT>「创生」强化</>：「创生株」发射的「创生花」数量提升至10朵，每次发射的时间间隔缩短至1秒。",
+       "ja": "<TextHLT>「創生」強化</>：「創生株」が発射する「創生花」の数が10輪に増加し、発射間隔が1秒に短縮される。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 「창조의 줄기」가 발사하는 「창조의 꽃」 수량이 10송이로 증가하며, 발사 간격이 1초로 단축된다.",
+       "zh-tw": "「創生」強化：「創生株」發射的「創生花」數量提升至10朵，每次發射的時間間隔縮短至1秒。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "More Than Passionate",
+       "zh-cn": "不止「一腔」的热血",
+       "ja": "「満ちる」ことのない熱血",
+       "ko": "열정 한 그릇 「추가」요",
+       "zh-tw": "不止「一腔」的熱血"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Fair Duel",
+       "zh-cn": "绝对「公正」的决斗",
+       "ja": "絶対「公正」な決闘",
+       "ko": "절대 「공정」한 결투",
+       "zh-tw": "絕對「公正」的決鬥"
+      },
+      "brief": {
+       "en": "Performs a <TextHLT>follow-up attack</>, dealing <Ling>Anima DMG</> whenever the team triggers Esper Cycle DMG while Nanally is in <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">Ichi-daime's Authority</> state. Maintains a minimum trigger interval.",
+       "zh-cn": "在<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目的权柄」</>状态下，当队伍触发异能环合伤害，娜娜莉会<TextHLT>追加攻击</>,造成<Ling>灵属性异能伤害</>，存在最短触发间隔。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目の権限」</>状態中、チームの誰かが敵に異能連環ダメージを与えると、ナナリが<TextHLT>追加攻撃</>を行い、対象に<Ling>霊異能ダメージ</>を与える（クールダウンあり）",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「초대 가주의 권능」</> 상태에서, 파티원이 에스퍼 사이클 피해를 줄 때마다, 나나리가 <TextHLT>추가 공격</>을 가하며, <Ling>령속성 이능력 피해</>를 준다. 최단 발동 간격이 존재한다.",
+       "zh-tw": "在「一代目的權柄」狀態下，當隊伍觸發異能環合傷害，娜娜莉會追加攻擊，造成靈屬性異能傷害，存在最短觸發間隔。"
+      },
+      "full": {
+       "en": "Applies <NumGreen>1</> <TextHLT>follow-up attack</> to a single enemy, dealing <Ling>Anima DMG</> of <NumGreen>60%</> ATK whenever any ally deals <NumGreen>1</> instance of Esper Cycle DMG while Nanally is in <hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">Ichi-daime's Authority</> state. DMG Ratio scales with Basic Attack skill level, reaching <NumGreen>129.5%</> at Lvl 11.\nTriggers <NumGreen>once</> every <NumGreen>2s</>.",
+       "zh-cn": "在<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目的权柄」</>状态下，队伍中任意角色每对敌人造成<NumGreen>1</>次异能环合伤害，娜娜莉将额外对单体敌人施加<NumGreen>1</>次<TextHLT>追加攻击</>，造成<NumGreen>60%</>*攻击力的<Ling>灵属性异能伤害</>，倍率跟随普通攻击技能等级成长，11级成长至<NumGreen>129.5%</>。\n该效果每<NumGreen>2</>秒触发<NumGreen>1</>次。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「一代目の権限」</>状態中、チームの誰かが敵に異能連環ダメージを<NumGreen>1</>回与えるたびに、ナナリが<TextHLT>追加攻撃</>を<NumGreen>1</>回行い、対象の敵に攻撃力の<NumGreen>60％</>分の<Ling>霊異能ダメージ</>を与える。倍率は通常攻撃のスキルレベルに応じて増加し、レベル11で<NumGreen>129.5％</>まで増加する。\nこの効果は<NumGreen>2</>秒に<NumGreen>1</>回しか発動しない。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&NanallyWalkOnWall\">「초대 가주의 권능」</> 상태에 있는 동안, 파티원이 적에게 에스퍼 사이클 피해를 <NumGreen>1회</> 줄 때마다 나나리가 단일 적에게 <TextHLT>추가 공격</>을 <NumGreen>1회</> 추가로 시전하여, 공격력의 <NumGreen>60%</>만큼 <Ling>령속성 이능력 피해</>를 준다. 피해 배율은 일반 공격 스킬 레벨에 따라 증가하며, Lv.11에서 <NumGreen>129.5%</>까지 증가한다.\n(<NumGreen>2초</>당 최대 <NumGreen>1회</> 발동)",
+       "zh-tw": "在「一代目的權柄」狀態下，隊伍中任意角色每對敵人造成1次異能環合傷害，娜娜莉將額外對單體敵人施加1次追加攻擊，造成60%*攻擊力的靈屬性異能傷害，倍率跟隨普通攻擊技能等級成長，11級成長至129.5%。\n該效果每2秒觸發1次。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Fair Duel",
+       "zh-cn": "绝对「公正」的决斗",
+       "ja": "絶対「公正」な決闘",
+       "ko": "절대 「공정」한 결투",
+       "zh-tw": "絕對「公正」的決鬥"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "NanallyWalkOnWall",
+    "en": {
+     "title": "Ichi-daime's Authority",
+     "desc": "Increases Nanally's CRIT DMG by 30%.\nNanally can ignore gravity and walk on any surface."
+    },
+    "zh-cn": {
+     "title": "一代目的权柄",
+     "desc": "提高娜娜莉自身30%的暴击伤害。\n娜娜莉可无视重力限制，行走于一切物体表面。"
+    },
+    "ja": {
+     "title": "一代目の権限",
+     "desc": "ナナリ自身のクリティカルダメージ+30％\nナナリは重力の束縛を無視し、あらゆる物体の表面を歩くことができる。"
+    },
+    "ko": {
+     "title": "초대 가주의 권능",
+     "desc": "나나리의 치명 피해가 30% 증가한다.\n나나리가 중력의 제약을 무시하고 모든 물체의 표면에서 걸어 다닌다."
+    },
+    "zh-tw": {
+     "title": "一代目的權柄",
+     "desc": "提高娜娜莉自身30%的暴擊傷害。\n娜娜莉可無視重力限制，行走於一切物體表面。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_nanally_01",
+    "name": {
+     "en": "Family Business",
+     "zh-cn": "家族产业",
+     "ja": "ファミリー稼業",
+     "ko": "패밀리 비즈니스",
+     "zh-tw": "家族產業"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Nanally increases dish prices by <Green2>0.2</> Fons for each Main Dish tag on dishes.",
+       "zh-cn": "娜娜莉上阵店铺后上架菜品包含1个主食标签，该店的菜品售价额外增加<Green2>0.2</>方斯。",
+       "ja": "ナナリがいる店舗で陳列されたメニューに主食タグが1つ含まれる場合、その店のメニュー単価が追加で+<Green2>0.2</>ファンス",
+       "ko": "나나리가 배치된 가게의 진열된 메뉴에 메인 메뉴 태그가 1개 붙어있으면, 해당 가게의 메뉴 판매가가 추가로 <Green2>0.2폰즈</> 인상된다.",
+       "zh-tw": "娜娜莉上陣店鋪後上架餐點包含1個主餐標籤，該店的餐點售價額外增加0.2方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Nanally reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "娜娜莉上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ナナリがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "나나리가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "娜娜莉上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, hitting customers with the hammer grants <Green2>115%</> of the current dish price.",
+       "zh-cn": "「店长特供」中用锤子砸中客人，可获得当前菜品售价的<Green2>115%</>。",
+       "ja": "「店長スペシャル」で客をハンマーで叩くと、メニュー単価の<Green2>115%</>を獲得",
+       "ko": "「점장 특제」에서 망치로 손님을 때리면 현재 메뉴 판매가의 <Green2>115%</>를 획득할 수 있다.",
+       "zh-tw": "「店長精選」中用錘子砸中客人，可獲得當前餐點售價的115%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Nanally reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "娜娜莉上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ナナリがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "나나리가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "娜娜莉上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Nanally increases dish prices by <Green2>0.3</> Fons for every 2 Main Dish tags on dishes.",
+       "zh-cn": "娜娜莉上阵店铺后上架菜品包含2个主食标签，该店的菜品售价额外增加<Green2>0.3</>方斯。",
+       "ja": "ナナリがいる店舗で陳列されたメニューに主食タグが2つ含まれる場合、その店のメニュー単価が追加で+<Green2>0.3</>ファンス",
+       "ko": "나나리가 배치된 가게의 진열된 메뉴에 메인 메뉴 태그가 2개 붙어있으면, 해당 가게의 메뉴 판매가가 추가로 <Green2>0.3폰즈</> 인상된다.",
+       "zh-tw": "娜娜莉上陣店鋪後上架餐點包含2個主餐標籤，該店的餐點售價額外增加0.3方斯。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

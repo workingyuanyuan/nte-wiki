@@ -40,6 +40,16 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
+  - title: Everness, Adler page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1033
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ## Profile
@@ -71,16 +81,24 @@ Adler is one of three A-Class characters that share a place on Limited Boards, b
 
 ## Skills
 
-Adler builds Karma stacks through Basic Attacks and consumes them with his Skill, Evil's Bane, to deal area Incantation DMG over time and grant a Blessing shield, while his Ultimate deals multi-hit Incantation DMG and his Temperance passive debuffs Scorch-afflicted enemies.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Deliverance, Liberation, Ignorance, Critical Riposte: Revelation, Karma | Performs up to five consecutive Incantation attacks with Deliverance, aims a single-target shot with Liberation, or plunges with Ignorance. Casting Deliverance after a Critical Dodge triggers Critical Riposte: Revelation to reduce Break. Hits from Deliverance, Ignorance, and Liberation grant Karma up to 20 stacks. |
-| Skill | Evil's Bane | Summons Sunya phantoms to deal area Incantation DMG, inflict Incantation DMG over time, and grant active characters a shield with Blessing. Consumes all stacks of Karma on cast, increasing Skill DMG per stack consumed. |
-| Ultimate | Tranquility | Summons five Sunyas—Rupa, Vedana, Sanna, Vinnana, and Sankhara—to strike all enemies for five instances of Incantation DMG each. When only a single enemy remains on the field, the Sunyas strike a second time for ten total instances of Incantation DMG. |
-| Support Skill | Pristine Reflection | Aims and fires one Compressed Round at the enemy, dealing one instance of area Incantation DMG on hit. |
-| Passive 1 | Temperance | Scorch Enhancement: Whenever Scorch is inflicted on a target, applies one of three random debuffs that reduce ATK, reduce Esper RES, or increase Break Efficiency. The same debuff effect cannot stack. |
-| Passive 2 | Righteous Heart | Increases Adler's DEF. |
+| Basic Attack | Deliverance | Deals Incantation DMG. |
+| Basic Attack | Liberation | Deals Incantation DMG. |
+| Basic Attack | Ignorance | Deals Incantation DMG. |
+| Basic Attack | Critical Riposte: Revelation | Deals Incantation DMG. |
+| Basic Attack | Karma | Grants Karma when Deliverance, Ignorance, and Liberation hit enemies.<br>Consumes all Karma when casting Evil's Bane to increase damage. |
+| Skill | Evil's Bane | Deals Incantation DMG, granting active characters a shield with Blessing. |
+| Ultimate | Tranquility | Deals Incantation DMG. |
+| Support Skill | Pristine Reflection | Deals Incantation DMG. |
+| Passive Skill 1 | Temperance | Scorch Enhancement: Applies one of three random debuffs whenever Scorch is inflicted on a target: -20% ATK, -10% Esper Resistance, or +10% Break Efficiency, lasting for 15s. The same effect cannot stack. |
+| Passive Skill 2 | Righteous Heart | Adler DEF +20% |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Karma | Grants Karma when Deliverance, Ignorance, and Liberation hit enemies, up to 20 stacks.<br>Consumes all Karma on cast to increase Evil's Bane's damage by up to 40%. |
 
 ## Growth
 
@@ -107,11 +125,35 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Cleanse | Increases the skill level of Deliverance, Evil's Bane, and Tranquility by 1. |
 | Resonance 6: Enlightened Guardian | Increases team's Incantation DMG by 10% while protected by Blessing. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Deliverance
+
+<strong>Deliverance</strong>
+
+Wields his weapon and performs up to 5 consecutive attacks, dealing Incantation DMG.
+
+<strong>Liberation</strong>
+
+Enters aim mode, dealing 1 instance of single-target Incantation DMG to the enemy in the crosshair.
+
+<strong>Ignorance</strong>
+
+Plunges, dealing 1 instance of Incantation DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Revelation</strong>
+
+Triggers when casting Deliverance after a Critical Dodge. Dodges an attack with a quick dash, seizes the enemy's opening and swiftly swings his weapon, dealing 1 instance of Incantation DMG to an area, reducing their Break.
+
+<strong>Karma</strong>
+
+Grants Adler 1 stack of Karma when Deliverance or Ignorance hits an enemy.
+
+Grants Adler 2 stacks of Karma when Liberation hits an enemy.
+
+Max Karma stacks: 20.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -126,12 +168,18 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Evil's Bane
 
+Need help? Summons Sunya phantoms to strike enemies, dealing 1 instance of Incantation DMG to an area, then inflicting Incantation DMG over time on enemies and granting active characters a shield with Blessing.
+
+Consumes all stacks of Karma on skill cast. Each stack consumed grants Adler 2% Skill DMG.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1st Instance Ratio | 70% DEF×3 | 75.6% DEF×3 | 81.6% DEF×3 | 88.2% DEF×3 | 95.2% DEF×3 | 102.9% DEF×3 | 111.1% DEF×3 | 120% DEF×3 | 129.6% DEF×3 | 139.9% DEF×3 | 151.1% DEF×3 | 163.2% DEF×3 | 176.3% DEF×3 |
 | DoT Ratio | 20% DEF | 21.6% DEF | 23.3% DEF | 25.2% DEF | 27.2% DEF | 29.4% DEF | 31.7% DEF | 34.3% DEF | 37% DEF | 40% DEF | 43.2% DEF | 46.6% DEF | 50.4% DEF |
 
 ### Ultimate: Tranquility
+
+I wish not fight if possible. Summons Rupa, Vedana, Sanna, Vinnana, and Sankhara, 5 Sunyas in total, to strike all enemy targets. Each target takes 5 instances of Incantation DMG. When only a single enemy remains on the field, Sunyas will perform a second strike, dealing a total of 10 instances of Incantation DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -140,6 +188,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Pristine Reflection
+
+This fight shall not be prolonged any longer. Aims and fires 1 Compressed Round at the enemy, dealing 1 instance of Incantation DMG to an area on hit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

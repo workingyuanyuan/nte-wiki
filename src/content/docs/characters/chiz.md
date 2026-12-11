@@ -35,6 +35,16 @@ sources:
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被, Chiz guide video, Bilibili, in Simplified Chinese (2026-04-28)
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
+  - title: Everness, Chiz page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1073
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Chiz, official character art: a girl with pink hair in buns, in a pink and white uniform dress](/art/characters/chiz.webp)
@@ -60,16 +70,28 @@ She is obtained by raising the City Tycoon level;[^1] she and her extra copies a
 
 ## Skills
 
-Chiz generates Grain through Basic Attacks and spends it via stacked Redirect Skill casts, using her Ultimate's Grain Market and Surplus state to convert Grain Loans and fluctuating Grain Prices into Cosmos DMG.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Exiled Swordplay, Barren, Bountiful Grain, Critical Riposte: Minsky Moment | Exiled Swordplay strikes up to five times for Cosmos DMG and Grain. Barren taps or holds Blighted Vale for Cosmos DMG, Grain, and Fons (bonus on defeat). Bountiful Grain plunges midair for Grain, and Critical Dodge enables Critical Riposte: Minsky Moment, reducing Break and granting Grain. |
-| Skill | Pink Paws Priority Principle | Stores up to three Redirect Skill stacks. Consecutive presses cast No Grain, Half Grain, and Full Grain; holding spends two or three stacks, continuously draining Grains during Half Grain and spending all Grains and Debt-state Grain Loans for non-crit bonus Cosmos DMG, enhanced in Surplus. |
-| Ultimate | Zero-Sum Game | Throws Brown Sugar Boba for AoE Cosmos DMG, converts Grain Loans into Grains, enters Surplus and Grain Market, and invests all Grains. Guaranteed Crit on the first Grain Settlement DMG; pressing or holding Pink Paws Priority Principle triggers Grain Settlement via Grain Price, repaying Grain Loans afterward. |
-| Support Skill | Temporary Entry | Brown Sugar Boba carries Chiz and crashes into the target, dealing one instance of Cosmos DMG. |
-| Passive 1 | Hanahaki Disease | Charge Enhancement grants active characters additional Charge. |
-| Passive 2 | Hoarding | Increases Chiz's Charge Efficiency while she is on the field. |
+| Basic Attack | Exiled Swordplay | Deals Cosmos DMG. Grants Grain on hit. |
+| Basic Attack | Blighted Vale | Deals Cosmos DMG. Grants Grain on hit. Grants Fons on the first hit against the same target. Grants bonus Fons if this skill defeats the target.<br>Fons obtained through this method has a daily limit and a total limit. Increase acquisition limits by raising Tycoon Level. |
+| Basic Attack | Bountiful Grain | Deals Cosmos DMG. Grants Grain on hit. |
+| Basic Attack | Critical Riposte: Minsky Moment | Deals Cosmos DMG. Grants Grain on hit. |
+| Skill | Pink Paws Priority Principle | Redirect Skill can accumulate up to 3 charges.<br><br>Press consecutively to cast 3 instances of the skill, consuming corresponding skill charges and dealing additional Cosmos DMG to the target based on current Grain count. Cannot Crit.<br><br>Hold to consecutively cast 3 instances of the skill, consuming corresponding skill charges. During the second instance, Grain is continuously consumed, dealing consecutive bonus Cosmos DMG based on the Grain consumed. Cannot Crit. |
+| Ultimate | Zero-Sum Game | Deals Cosmos DMG and enters the Grain Market for 7s. During this time, the first Grain Settlement DMG is guaranteed to Crit. Immediately grants Grain Loan.<br><br>Press Redirect Skill to settle the current Grain amount based on the Grain Price on first activation. Triggers Grain Settlement when starting the next Redirect Skill<br><br>Hold Redirect Skill to settle the current Grain amount based on the Grain Price on first activation. Grain Settlement will not be triggered when starting the next Redirect Skill. |
+| Support Skill | Temporary Entry | Deals Cosmos DMG. |
+| Passive Skill 1 | Hanahaki Disease | Charge Enhancement: Grants active characters 4 additional Ultimate Energy. |
+| Passive Skill 2 | Hoarding | Increases Chiz's Charge Efficiency by 20% while on the field. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Grain | A special combat resource possessed by Chiz after joining the team. Generates Grain when using Exiled Swordplay, Blighted Vale, Bountiful Grain, Minsky Moment, or through interest. |
+| Surplus | Chiz enters this state when Grain is available. |
+| Debt | Chiz enters this state when Grain is not available. |
+| Grain Loan | A special combat resource possessed by Chiz after consuming all Grains. Deals DMG by consuming Grain Loan. |
+| Grain Price | Displays a fluctuating price chart upon entering the Grain Market, showing the current Grain price. The chart forecasts price trends every 0.5s for the next 3.5s.<br>While the chart is active, the Grain price randomly fluctuates within a range of −50% to +50% based on the previous price. |
+| Grain Settlement | Press Redirect Skill after entering the Grain Market to settle based on the current Grain price shown on the chart, gaining the corresponding amount of Grain. Hold Redirect Skill to settle all current Grain, dealing bonus Cosmos DMG based on the amount of Grain consumed.<br>Each press of Redirect Skill triggers one Grain Settlement. Holding Redirect Skill triggers only one Grain Settlement. |
 
 ## Growth
 
@@ -96,11 +118,33 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Friends and Family | Increases Grain acquisition efficiency by an extra 50% while in the Debt state. |
 | Resonance 6: Homecoming | Reduces the target's Cosmos Resistance by 10% upon Chiz dealing damage. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Exiled Swordplay
+
+<strong>Exiled Swordplay</strong>
+
+Swings the short staff to perform up to 5 consecutive attacks, dealing Cosmos DMG. Grants Grain on hit.
+
+<strong>Blighted Vale</strong>
+
+Press Blighted Vale to throw Brown Sugar Boba to devour the target, dealing 2 instance of Cosmos DMG, granting a certain amount of Grain and Fons. Triggers up to once every 2.5s.
+
+Hold Blighted Vale during any instance of Exiled Swordplay attacks to create a branch attack, dealing 2 instance of Cosmos DMG and granting a certain amount of Grain and Fons.
+
+Grants bonus Fons if this skill defeats the target.
+
+Up to 250,000 Fons can be earned this way. Increasing the Tycoon Level to 25 raises the cap to 500,000 Fons. Grants 1 Fons per use once the daily cap is reached. After reaching the total limit, no more Fons can be obtained this way.
+
+<strong>Bountiful Grain</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Cosmos DMG to an area upon impact, while granting a certain amount of Grain. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Minsky Moment</strong>
+
+Triggers when pressing Basic Attack after a Critical Dodge. Leaps to evade and swings the staff, sending Brown Sugar Boba crashing into the target, dealing 1 instance of Cosmos DMG, reducing Break, and granting Grain.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,6 +166,16 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Pink Paws Priority Principle
 
+The more, the merrier; the more, the better. Stacks Redirect Skill attempts, up to 3 stacks
+
+Press Redirect Skill to consume 1 stack and cast No Grain, dealing Cosmos DMG once. Press Redirect Skill consecutively to consume stacks and cast No Grain, Half Grain, and Full Grain in order, up to 3 times in a row.
+
+Press to cast Pink Paws Priority Principle while in the Surplus state, dealing bonus Cosmos DMG based on available Grains using Redirect Skills. Cannot Crit.
+
+Hold Redirect Skill to consume 2 stacks and cast No Grain and Half Grain. Continuously consumes Grains while Half Grain is active, dealing consecutive bonus Cosmos DMG based on available Grains. Cannot Crit. Consumes all available Grains (including all Grain Loans from the Debt state) when Half Grain ends. Press Redirect Skill again to consume 1 stack and end Half Grain early, allowing Full Grain to be cast without consuming Grains. Hold Redirect Skill to consume 3 stacks and use all available Grains (including all Grain Loans from the Debt state). Casts No Grain, Half Grain, and Full Grain in order.
+
+Hold to cast Pink Paws Priority Principle while Surplus is active, dealing bonus Cosmos DMG with No Grain based on remaining Grains. Cannot Crit.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio of No Grain | 19%+40% | 20.5%+43.2% | 22.2%+46.7% | 23.9%+50.4% | 25.8%+54.4% | 27.9%+58.8% | 30.2%+63.5% | 32.6%+68.6% | 35.2%+74% | 38%+80% | 41%+86.4% | 44.3%+93.3% | 47.8%+100.7% |
@@ -131,6 +185,14 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Ultimate: Zero-Sum Game
 
+No turning back, max the leverage. Throws Brown Sugar Boba to strike, dealing AoE Cosmos DMG once and entering Grain Market for 7s. During this time, the first Grain Settlement DMG is guaranteed to Crit.
+
+Converts all remaining Grain Loans into Grains and enters the Surplus state after casting Zero-Sum Game. Invests all Grains into the Grain Market. Afterward, press Pink Paws Priority Principle to gain Grains based on current Grain Price fluctuations during Grain Settlement. Hold Pink Paws Priority Principle to trigger Grain Settlement once based on the Grain Price on first activation.
+
+Leaves the Grain Market and prioritizes repaying Grain Loans with all available Grains when Grain Market duration ends.
+
+Grants access to the Grain Market while in Debt state and holding any Grain Loans.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 44.6%×4+44.7%+277.1% | 48.2%×4+48.3%+299.3% | 52%×4+52.1%+323.2% | 56.2%×4+56.3%+349.1% | 60.7%×4+60.8%+377% | 65.5%×4+65.7%+407.2% | 70.8%×4+70.9%+439.7% | 76.4%×4+76.6%+474.9% | 82.6%×4+82.7%+512.9% | 89.2%×4+89.4%+553.9% | 96.3%×4+96.5%+598.2% | 104%×4+104.2%+646.1% | 112.3%×4+112.6%+697.8% |
@@ -138,6 +200,10 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Temporary Entry
+
+Hope I can m-make it in time…
+
+Brown Sugar Boba carries Chiz and crashes into the target, dealing 1 instance of Cosmos DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -147,8 +213,7 @@ Ultimate Energy Cost: 100 at every level.
 
 - City Tycoon unlocks, free of charge, Chiz herself, six Mind Shard - Chiz items and five copies of the S-Class Arc Contemplative Cat.[^3]
 - Chiz herself comes at City Tycoon level 18.[^3]
-- Barren triggers at most once every 2.5 s.[^3]
-- Fons from Barren have a daily cap and a total cap, both raised by raising the Tycoon level: the daily cap reaches at most 50,000 and the total cap at most 500,000.[^3]
+- Fons from Blighted Vale have a daily cap and a total cap, both raised by raising the Tycoon level: the daily cap reaches at most 50,000 and the total cap at most 500,000.[^3]
 - Above the HP bar, the red bar is the Grain held and the green bar the Grain Loan that can be borrowed; casting the Ultimate turns the green bar red.[^3]
 - The Grain cap rises with character level: at level 80 the red bar holds up to 15,000 and the green bar the same, so up to 30,000 Grain during the Ultimate.[^3]
 - Grain fixed damage = Grain × 100% × DEF × RES × DMG Bonus × Crit (when it can crit); ATK bonuses do not affect it.[^3]

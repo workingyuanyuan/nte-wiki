@@ -181,5 +181,528 @@
     "text": "실루엣이 드러나는 관능적인 의상. 욕망은 가슴에서부터 피어오르니, 직시하지는 말자."
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1039"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Wordless Rejection</>",
+       "zh-cn": "<Title>普通攻击：话语中断的否定</>",
+       "ja": "<Title>通常攻撃：会話中断の否定</>",
+       "ko": "<Title>일반 공격: 무언의 부정</>",
+       "zh-tw": "普通攻擊：話語中斷的否定"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Swings her cross shield and performs up to <NumGreen>5</> consecutive attacks, dealing <Hun>Psyche DMG</>.",
+       "zh-cn": "法帝娅挥动化形的十字盾，进行至多<NumGreen>5</>段的连续攻击，造成<Hun>魂属性异能伤害</>。",
+       "ja": "ファルディーヤが十字型の盾を作り出し、最大<NumGreen>5</>段の連続攻撃を行い、<Hun>魂異能ダメージ</>を与える。",
+       "ko": "파디아가 변형 십자 방어막을 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "法帝婭揮動化形的十字盾，進行至多5段的連續攻擊，造成魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Wordless Rejection",
+       "zh-cn": "话语中断的否定",
+       "ja": "会話中断の否定",
+       "ko": "무언의 부정",
+       "zh-tw": "話語中斷的否定"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>All Eyes on Me</>",
+       "zh-cn": "<Title>普通攻击：观众目击的祭献</>",
+       "ja": "<Title>通常攻撃：目撃された犠牲</>",
+       "ko": "<Title>일반 공격: 시선 집중 제물</>",
+       "zh-tw": "普通攻擊：觀眾目擊的祭獻"
+      },
+      "brief": {
+       "en": "Shares damage with allies while Fadia's HP is above 1. Distributes incoming damage among surviving allies when Fadia's HP equals 1.",
+       "zh-cn": "法帝娅生命值大于1点时，能替队友分摊伤害；法帝娅生命值等于1点时，会把受到的伤害与存活的队友进行分摊。",
+       "ja": "ファルディーヤのHPが1を上回る場合、仲間のダメージを分担できる。ファルディーヤのHPが1の時、受けたダメージを生存している仲間と分担する。",
+       "ko": "파디아의 HP가 1보다 크면 팀원의 피해를 분담할 수 있다. 파디아의 HP가 1이면 받은 피해를 생존한 팀원과 분담한다.",
+       "zh-tw": "法帝婭生命值大於1點時，能替隊友分攤傷害；法帝婭生命值等於1點時，會把受到的傷害與存活的隊友進行分攤。"
+      },
+      "full": {
+       "en": "When Fadia's current HP is greater than <NumGreen>1</>, she redirects a portion of damage taken by her teammates to herself before any shield mitigation is applied. Redirected damage cannot be further redistributed.\nOnce Fadia's current HP drops to <NumGreen>1</>, she ceases to redirect damage. At this point, if Fadia receives damage, she will share it with surviving teammates before any shield mitigation, and will absorb the remaining damage herself.",
+       "zh-cn": "当法帝娅当前生命值大于<NumGreen>1</>点时，能利用异能替队友分摊护盾抵挡前的伤害，已被分摊的伤害无法再次被分摊。\n当法帝娅当前生命值等于<NumGreen>1</>点时，不再替队友分摊伤害。此时，若法帝娅受到伤害，优先将护盾抵挡之前的伤害与存活的队友进行分摊，分摊后的伤害自行承受。",
+       "ja": "ファルディーヤのHPが<NumGreen>1</>を上回っている場合、異能の力で仲間のダメージを分担する（シールド軽減前のダメージに限る）。すでに分担されたダメージは、再度分担できない。\nファルディーヤのHPが<NumGreen>1</>の場合は分担できず、ファルディーヤがダメージを受けると、生存中の仲間が優先的に分担してくれる（シールド軽減前のダメージに限る）。分担後の残りダメージは自分で受ける。",
+       "ko": "파디아의 현재 HP가 <NumGreen>1</>보다 크면 이능력을 사용해 팀원의 방어막 사용 전 피해를 분담할 수 있다.(이미 분담된 피해는 다시 분담 불가)\n파디아의 현재 HP가 <NumGreen>1</>이면 팀원의 피해를 분담하지 않는다. 이때, 파디아가 피해를 받으면 생존한 팀원과 방어막 사용 전 피해를 분담하고, 분담 후의 피해는 스스로 감당한다.",
+       "zh-tw": "當法帝婭當前生命值大於1點時，能利用異能替隊友分攤護盾抵擋前的傷害，已被分攤的傷害無法再次被分攤。\n當法帝婭當前生命值等於1點時，不再替隊友分攤傷害。此時，若法帝婭受到傷害，優先將護盾抵擋之前的傷害與存活的隊友進行分攤，分攤後的傷害自行承受。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "All Eyes on Me",
+       "zh-cn": "观众目击的祭献",
+       "ja": "目撃された犠牲",
+       "ko": "시선 집중 제물",
+       "zh-tw": "觀眾目擊的祭獻"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Falling Contempt</>",
+       "zh-cn": "<Title>普通攻击：拟造坠落的轻蔑</>",
+       "ja": "<Title>通常攻撃：墜落偽装の軽蔑</>",
+       "ko": "<Title>일반 공격: 추락의 경멸</>",
+       "zh-tw": "普通攻擊：擬造墜落的輕蔑"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Swings her cross shield in the air and plunges, dealing <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "法帝娅在空中挥动化形十字盾下砸，落地后造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "ファルディーヤが空中で具現化した十字盾を振り下ろし、その衝撃で<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "파디아가 공중에서 십자 방패를 휘둘러 내리치며 착지해 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "法帝婭在空中揮動化形十字盾砸下，落地後造成1次範圍性的魂屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Falling Contempt",
+       "zh-cn": "拟造坠落的轻蔑",
+       "ja": "墜落偽装の軽蔑",
+       "ko": "추락의 경멸",
+       "zh-tw": "擬造墜落的輕蔑"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Evasion Trigger</>",
+       "zh-cn": "<Title>极限反击：回避条件作用</>",
+       "ja": "<Title>極限反撃：回避条件作用</>",
+       "ko": "<Title>극한 반격: 회피 조건 발동</>",
+       "zh-tw": "極限反擊：迴避條件作用"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when casting Wordless Rejection after a Critical Dodge. Charges toward the target at high speed and deals <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area, reducing Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：话语中断的否定」触发。法帝娅高速冲撞向目标并造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：会話中断の否定」を使用すると発動。ファルディーヤはターゲットに高速で突進し、<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 무언의 부정」 시전 시 발동된다. 파디아가 목표에게 빠르게 돌진하여 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：話語中斷的否定」觸發。法帝婭高速衝撞向目標並造成1次範圍性的魂屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Evasion Trigger",
+       "zh-cn": "极限反击：回避条件作用",
+       "ja": "極限反撃：回避条件作用",
+       "ko": "극한 반격: 회피 조건 발동",
+       "zh-tw": "極限反擊：迴避條件作用"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Existence",
+       "zh-cn": "存在证明的体验",
+       "ja": "存在証明の体験",
+       "ko": "존재 증명의 체험",
+       "zh-tw": "存在證明的體驗"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> and inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">Destructive Experience</> on the enemy with the highest Max HP.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>，并对生命上限最高的敌方单位施加<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破灭体验」</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与え、最大HPが最も高い敵ユニットに<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破滅体験」</>を付与する。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 주고, HP 상한이 가장 높은 적 유닛에게 <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「파멸의 체험」</>을 부가한다.",
+       "zh-tw": "造成魂屬性異能傷害，並對生命上限最高的敵方單位施加「破滅體驗」。"
+      },
+      "full": {
+       "en": "Come, have a taste of this. Deals <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area and inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">Destructive Experience</> on the enemy with the highest Max HP in the area for a period.\nDuring the duration, when Fadia takes damage, the target shares a percentage of the damage taken.\n<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">Destructive Experience</> ends when the duration expires, when the Redirection DMG taken by the target reaches its cap, or when the target and Fadia leave combat.",
+       "zh-cn": "不如，让你们也体验一下吧~法帝娅对范围内全体目标造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>，并对范围内生命上限最高的敌方单位施加一段时间的<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破灭体验」</>。\n持续时间内，当法帝娅自身受到伤害时，目标将会以一定比例共享法帝娅所受伤害量。\n持续时间结束，目标通过<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破灭体验」</>受到的共享伤害达到最大值或目标和法帝娅脱离战斗状态时均会移除<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破灭体验」</>。",
+       "ja": "それなら、あなたたちにも体験させてあげる。ファルディーヤは範囲内のターゲット全員に<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、範囲内で最大HPが最も高い敵ユニットに<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破滅体験」</>を一定時間付与する。\nその間、ファルディーヤ自身がダメージを受けると、その被ダメージの一定割合が「破滅体験」状態のユニットと共有される。\n持続時間が終了するか、<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破滅体験」</>の共有ダメージが上限に達するか、戦闘状態が終了すると、<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「破滅体験」</>は解除される。",
+       "ko": "너희도 체험해 볼래? 파디아가 범위 내 모든 목표에게 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 주고, 범위 내 HP 상한이 가장 높은 적에게 일정 시간 동안 지속하는 <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「파멸의 체험」</>을 부여한다.\n지속 시간 동안 파디아가 피해를 받으면 목표에게 해당 피해량의 일정 비율만큼 공유된다.\n지속 시간 종료, <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「파멸의 체험」</>으로 받은 목표의 공유 피해가 최고치 도달, 목표와 파디아가 전투 상태 이탈 시 <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaSkill\">「파멸의 체험」</>이 제거된다.",
+       "zh-tw": "不如，讓你們也體驗一下吧~法帝婭對範圍內全體目標造成1次範圍性的魂屬性異能傷害，並對範圍內生命上限最高的敵方單位施加一段時間的「破滅體驗」。\n持續時間內，當法帝婭自身受到傷害時，目標將會以一定比例共享法帝婭所受傷害量。\n持續時間結束，目標通過「破滅體驗」受到的共享傷害達到最大值或目標和法帝婭脫離戰鬥狀態時均會移除「破滅體驗」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Existence",
+       "zh-cn": "存在证明的体验",
+       "ja": "存在証明の体験",
+       "ko": "존재 증명의 체험",
+       "zh-tw": "存在證明的體驗"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Agony to Euphoria",
+       "zh-cn": "痛苦让位于狂喜",
+       "ja": "痛みを狂喜に",
+       "ko": "고통을 넘어선 환희",
+       "zh-tw": "痛苦讓位於狂喜"
+      },
+      "brief": {
+       "en": "Enters <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">Lilith</> state, dealing 6 instances of Mental DMG and restoring HP. Performs up to 5 follow-up attacks while in <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">Lilith</> state, each dealing Mental DMG.\nFully restores the Ultimate's energy when lost HP reaches the <TextHLT>Destructive Threshold</>. Increases the damage and HP restored when casting the Ultimate with lost HP greater than or equal to the <TextHLT>Destructive Threshold</>.",
+       "zh-cn": "法帝娅进入<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敌神者」</>状态，并造成6段心灵伤害，同时回复生命值。<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敌神者」</>状态下可以释放5段追击造成心灵伤害。\n当已损失生命值到达<TextHLT>「破灭阈值」</>时，立刻使极轨终结恢复满能量；在已损失生命值大于等于<TextHLT>「破灭阈值」</>时释放极轨终结，极轨终结造成的伤害提升，回复生命值提升。",
+       "ja": "ファルディーヤは<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敵神者」</>状態に入り、6段の精神ダメージを与え、同時にHPを回復する。<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敵神者」</>状態の間は5段の追撃で精神ダメージを与えることができる。\nHP減少量が<TextHLT>「破滅しきい値」</>に達すると、即座にEXレール終結のエネルギーが最大までチャージされる。HP減少量が<TextHLT>「破滅しきい値」</>以上の時にEXレール終結を発動すると、その与ダメージが増加し、HP回復量が増加する。",
+       "ko": "파디아가 <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「신의 대적자」</> 상태에 돌입하여 6단 정신 피해를 주고 HP를 회복한다. <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「신의 대적자」</> 상태에서 5단 추격을 시전하여 정신 피해를 줄 수 있다.\n잃은 HP가 <TextHLT>「파멸의 임계점」</>에 도달 시 울트에너지가 완전히 회복된다. 잃은 HP가 <TextHLT>「파멸의 임계점」</> 이상인 상태에서 울티메이트로 주는 피해 및 HP 회복량이 증가한다.",
+       "zh-tw": "法帝婭進入「敵神者」狀態，並造成6段心靈傷害，同時恢復生命值。「敵神者」狀態下可以釋放5段追擊造成心靈傷害。\n當已損失生命值到達「破滅閾值」時，立刻使極軌終結恢復滿能量；在已損失生命值大於等於「破滅閾值」時釋放極軌終結，極軌終結造成的傷害提升，恢復生命值提升。"
+      },
+      "full": {
+       "en": "Without pain, life closes in on itself. Enters <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">Lilith</> state, dealing <NumGreen>6</> instances of Mental DMG and restoring HP. Recasts Wordless Rejection while in <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">Lilith</> state to perform up to <NumGreen>5</> follow-up attacks, each dealing Mental DMG.\nFully restores the energy of Agony to Euphoria when lost HP reaches the <TextHLT>Destructive Threshold</>. Increases the damage and HP restored by Agony to Euphoria when it is cast with lost HP greater than or equal to the <TextHLT>Destructive Threshold</>.\nExits <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">Lilith</> state when the duration ends, all 5 follow-up attacks are performed, characters are switched, or other skills of Fadia are used.",
+       "zh-cn": "倘若没有痛苦，生命就将封闭于自身。法帝娅进入<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敌神者」</>状态，并造成<NumGreen>6</>段心灵伤害，同时回复生命值。在<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敌神者」</>状态下，再次释放「普通攻击：话语中断的否定」可进行至多<NumGreen>5</>段追击，每次追击造成心灵伤害。\n当已损失生命值到达<TextHLT>「破灭阈值」</>时，立刻使「极轨终结：痛苦让位于狂喜」恢复满能量；在已损失生命值大于等于<TextHLT>「破灭阈值」</>时释放「极轨终结：痛苦让位于狂喜」，「极轨终结：痛苦让位于狂喜」造成的伤害提升，回复生命值提升。\n<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敌神者」</>持续时间结束、5段追击释放完毕、切换角色或使用法帝娅其他技能均会使法帝娅退出<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敌神者」</>状态。",
+       "ja": "痛みがないと、命って自分の殻に閉じこもってしまうの。ファルディーヤは<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敵神者」</>状態に入り、<NumGreen>6</>段の精神ダメージを与え、同時にHPを回復する。<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敵神者」</>状態の間、再度「通常攻撃：会話中断の否定」を発動すると、最大<NumGreen>5</>段の追撃を行い、各追撃で精神ダメージを与えることができる。\nHP減少量が<TextHLT>「破滅しきい値」</>に達すると、即座に「EXレール終結：痛みを狂喜に」のエネルギーが最大までチャージされる。HP減少量が<TextHLT>「破滅しきい値」</>以上の時に「EXレール終結：痛みを狂喜に」を発動すると、その与ダメージが増加し、HP回復量が増加する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敵神者」</>の持続時間が終了する、5段の追撃終了、キャラ切り替え、またはファルディーヤの別のスキルを使用すると、ファルディーヤは<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「敵神者」</>状態を解除する。",
+       "ko": "고통 없는 생명은 자아 속에 갇히는 법. 파디아가 <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「신의 대적자」</> 상태에 돌입하여 <NumGreen>6단</> 정신 피해를 주고 HP를 회복한다. <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「신의 대적자」</> 상태에서 다시 「일반 공격: 무언의 부정」을 시전하면 최대 <NumGreen>5단</> 추격을 가하고, 추격할 때마다 정신 피해를 준다.\n잃은 HP가 <TextHLT>「파멸의 임계점」</>에 도달 시 「울티메이트: 고통을 넘어선 환희」 에너지가 완전히 회복된다. 잃은 HP가 <TextHLT>「파멸의 임계점」</> 이상인 상태에서 「울티메이트: 고통을 넘어선 환희」로 주는 피해 및 HP 회복량이 증가한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「신의 대적자」</> 지속 시간 종료, 5단 추격 발동 완료, 캐릭터 전환 또는 파디아의 다른 스킬 사용 시 <hot textstyle=\"TextEXPL\" param=\"nouns&FadiaState\">「신의 대적자」</> 상태가 해제된다.",
+       "zh-tw": "倘若沒有痛苦，生命就將封閉於自身。法帝婭進入「敵神者」狀態，並造成6段心靈傷害，同時恢復生命值。在「敵神者」狀態下，再次釋放「普通攻擊：話語中斷的否定」可進行至多5段追擊，每次追擊造成心靈傷害。\n當已損失生命值到達「破滅閾值」時，立刻使「極軌終結：痛苦讓位於狂喜」恢復滿能量；在已損失生命值大於等於「破滅閾值」時釋放「極軌終結：痛苦讓位於狂喜」，「極軌終結：痛苦讓位於狂喜」造成的傷害提升，恢復生命值提升。\n「敵神者」持續時間結束、5段追擊釋放完畢、切換角色或使用法帝婭其他技能均會使法帝婭退出「敵神者」狀態。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Agony to Euphoria",
+       "zh-cn": "痛苦让位于狂喜",
+       "ja": "痛みを狂喜に",
+       "ko": "고통을 넘어선 환희",
+       "zh-tw": "痛苦讓位於狂喜"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Outsider",
+       "zh-cn": "脱格者的嘲弄",
+       "ja": "脱落者の嘲笑",
+       "ko": "이단자의 조롱",
+       "zh-tw": "脫格者的嘲弄"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Swings her cross shield, dealing <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area.",
+       "zh-cn": "法帝娅挥动化形十字盾，造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>。",
+       "ja": "ファルディーヤは十字型の盾を作り出して振るい、<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "파디아가 변형 십자 방어막을 휘둘러 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "法帝婭揮動化形十字盾，造成1次範圍性的魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Outsider",
+       "zh-cn": "脱格者的嘲弄",
+       "ja": "脱落者の嘲笑",
+       "ko": "이단자의 조롱",
+       "zh-tw": "脫格者的嘲弄"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Furnace of Guilt",
+       "zh-cn": "罪感熔炉",
+       "ja": "罪悪感のるつぼ",
+       "ko": "죄책감의 용광로",
+       "zh-tw": "罪感熔爐"
+      },
+      "brief": {
+       "en": "<TextHLT>Nova Enhancement</>: Allows all allies to drain Max HP from the target when Nova ends. The target loses Max HP equal to 200% of Fadia's base Max HP, and each ally gains Max HP equal to 10% of Fadia's base Max HP. Total drained cannot exceed 50% of Fadia's base Max HP. Restores both parties' stats upon exiting combat.",
+       "zh-cn": "<TextHLT>「黯星」强化</>：「黯星」状态结束时，全队角色从目标汲取生命上限。目标损失相当于法帝娅固有生命上限200%的生命上限，全队角色各获得法帝娅10%固有生命上限，累计汲取不超过法帝娅固有生命上限的50%。离开战斗状态时还原双方属性。",
+       "ja": "<TextHLT>「暗星」強化</>：ターゲットに付与された「暗星」が終了する時、チーム全員がターゲットから最大HPを吸収する。ターゲットはファルディーヤの基礎最大HPの200％にあたる最大HPを失い、チーム全員はそれぞれファルディーヤの10％分の基礎最大HPを獲得する。累計吸収量はファルディーヤの基礎最大HPの50％を超えない。戦闘状態から離脱すると双方のステータスは元に戻る。",
+       "ko": "<TextHLT>「노바」 강화</>: 「노바」 상태 종료 시, 전체 파티원은 목표에게서 HP 상한을 흡수한다. 목표의 HP 상한이 파디아 고유 HP 상한의 200%만큼 감소하며, 전체 파티원은 각기 파디아 고유 HP 상한의 10%를 획득한다. 단, 누적 흡수량은 파디아 고유 HP 상한의 50%를 초과할 수 없으며, 전투 이탈 시 양측의 속성이 복원된다.",
+       "zh-tw": "「黯星」強化：「黯星」狀態結束時，全隊角色從目標汲取生命上限。目標損失相當於法帝婭固有生命上限200%的生命上限，全隊角色各獲得法帝婭10%固有生命上限，累計汲取不超過法帝婭固有生命上限的50%。離開戰鬥狀態時還原雙方屬性。"
+      },
+      "full": {
+       "en": "<TextHLT>Nova Enhancement</>: Allows all allies to drain Max HP from the target when Nova ends. The target loses Max HP equal to 200% of Fadia's base Max HP, and each ally gains Max HP equal to 10% of Fadia's base Max HP. Total drained cannot exceed 50% of Fadia's base Max HP. Restores both parties' stats upon exiting combat.",
+       "zh-cn": "<TextHLT>「黯星」强化</>：「黯星」状态结束时，全队角色从目标汲取生命上限。目标损失相当于法帝娅固有生命上限200%的生命上限，全队角色各获得法帝娅10%固有生命上限，累计汲取不超过法帝娅固有生命上限的50%。离开战斗状态时还原双方属性。",
+       "ja": "<TextHLT>「暗星」強化</>：ターゲットに付与された「暗星」が終了する時、チーム全員がターゲットから最大HPを吸収する。ターゲットはファルディーヤの基礎最大HPの200％にあたる最大HPを失い、チーム全員はそれぞれファルディーヤの10％分の基礎最大HPを獲得する。累計吸収量はファルディーヤの基礎最大HPの50％を超えない。戦闘状態から離脱すると双方のステータスは元に戻る。",
+       "ko": "<TextHLT>「노바」 강화</>: 「노바」 상태 종료 시, 전체 파티원은 목표에게서 HP 상한을 흡수한다. 목표의 HP 상한이 파디아 고유 HP 상한의 200%만큼 감소하며, 전체 파티원은 각기 파디아 고유 HP 상한의 10%를 획득한다. 단, 누적 흡수량은 파디아 고유 HP 상한의 50%를 초과할 수 없으며, 전투 이탈 시 양측의 속성이 복원된다.",
+       "zh-tw": "「黯星」強化：「黯星」狀態結束時，全隊角色從目標汲取生命上限。目標損失相當於法帝婭固有生命上限200%的生命上限，全隊角色各獲得法帝婭10%固有生命上限，累計汲取不超過法帝婭固有生命上限的50%。離開戰鬥狀態時還原雙方屬性。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Furnace of Guilt",
+       "zh-cn": "罪感熔炉",
+       "ja": "罪悪感のるつぼ",
+       "ko": "죄책감의 용광로",
+       "zh-tw": "罪感熔爐"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Denial and Plunder",
+       "zh-cn": "拒斥与豪掠",
+       "ja": "拒絶と強奪",
+       "ko": "거부와 약탈",
+       "zh-tw": "拒斥與豪掠"
+      },
+      "brief": {
+       "en": "Like a baby yearning for nourishment from mommy. When Fadia is in the team, increases team max HP by <NumGreen>10%</>.",
+       "zh-cn": "如婴儿渴求母亲的奶水一般。法帝娅在队伍中时，全队获得<NumGreen>10%</>最大生命值提升。",
+       "ja": "まるで赤子が母乳を求めるが如く。ファルディーヤがチームにいる場合、チーム全員の最大HP+<NumGreen>10％</>",
+       "ko": "아기가 엄마의 젖을 갈구하는 거랑 같아. 파디아가 파티에 있을 때 파티 전체의 최대 HP가 <NumGreen>10%</> 상승한다.",
+       "zh-tw": "如嬰兒渴求母親的奶水一般。法帝婭在隊伍中時，全隊獲得10%最大生命值提升。"
+      },
+      "full": {
+       "en": "Like a baby yearning for nourishment from mommy. When Fadia is in the team, increases team max HP by <NumGreen>10%</>.",
+       "zh-cn": "如婴儿渴求母亲的奶水一般。法帝娅在队伍中时，全队获得<NumGreen>10%</>最大生命值提升。",
+       "ja": "まるで赤子が母乳を求めるが如く。ファルディーヤがチームにいる場合、チーム全員の最大HP+<NumGreen>10％</>",
+       "ko": "아기가 엄마의 젖을 갈구하는 거랑 같아. 파디아가 파티에 있을 때 파티 전체의 최대 HP가 <NumGreen>10%</> 상승한다.",
+       "zh-tw": "如嬰兒渴求母親的奶水一般。法帝婭在隊伍中時，全隊獲得10%最大生命值提升。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Denial and Plunder",
+       "zh-cn": "拒斥与豪掠",
+       "ja": "拒絶と強奪",
+       "ko": "거부와 약탈",
+       "zh-tw": "拒斥與豪掠"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Queen Charming",
+       "zh-cn": "投身损耗的迷狂",
+       "ja": "消耗献身の狂気",
+       "ko": "불나방 같은 광기",
+       "zh-tw": "投身損耗的迷狂"
+      },
+      "brief": {
+       "en": "Allows Fadia to receive special gifts from shopkeepers who take a liking to her while exploring the city.",
+       "zh-cn": "法帝娅在都市中会遇到对其有好感的店员，与这些店员对话后可获得特殊赠礼。",
+       "ja": "街中で自分に好意を抱く店員と遭遇し会話をすると、特別なプレゼントを入手できる。",
+       "ko": "파디아가 도시에서 자신에게 호감을 가진 점원과 대화하면 특별한 선물을 획득할 수 있다.",
+       "zh-tw": "法帝婭在都市中會遇到對其有好感的店員，與這些店員對話後可獲得特殊贈禮。"
+      },
+      "full": {
+       "en": "Allows Fadia to receive special gifts from shopkeepers who take a liking to her while exploring the city.",
+       "zh-cn": "法帝娅在都市中会遇到对其有好感的店员，与这些店员对话后可获得特殊赠礼。",
+       "ja": "街中で自分に好意を抱く店員と遭遇し会話をすると、特別なプレゼントを入手できる。",
+       "ko": "파디아가 도시에서 자신에게 호감을 가진 점원과 대화하면 특별한 선물을 획득할 수 있다.",
+       "zh-tw": "法帝婭在都市中會遇到對其有好感的店員，與這些店員對話後可獲得特殊贈禮。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Queen Charming",
+       "zh-cn": "投身损耗的迷狂",
+       "ja": "消耗献身の狂気",
+       "ko": "불나방 같은 광기",
+       "zh-tw": "投身損耗的迷狂"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "FadiaSkill",
+    "en": {
+     "title": "Destructive Experience",
+     "desc": "A special effect that Fadia attaches to the target. Causes the target to share a percentage of the damage Fadia takes during the duration."
+    },
+    "zh-cn": {
+     "title": "破灭体验",
+     "desc": "法帝娅附着在目标上的特殊效果。持续时间内，当法帝娅自身受到伤害时，目标将会以一定比例共享法帝娅所受伤害量。"
+    },
+    "ja": {
+     "title": "破滅体験",
+     "desc": "ファルディーヤがターゲットに付与する特殊効果。持続中、ファルディーヤが受けるダメージ量は一定割合でターゲットに共有される。"
+    },
+    "ko": {
+     "title": "파멸의 체험",
+     "desc": "파디아가 목표에 부착하는 특수 효과다. 지속 시간 동안 파디아가 피해를 받으면 목표에게 파디아가 받는 피해량이 일정 비율로 공유된다."
+    },
+    "zh-tw": {
+     "title": "破滅體驗",
+     "desc": "法帝婭附著在目標上的特殊效果。持續時間內，當法帝婭自身受到傷害時，目標將會以一定比例共享法帝婭所受傷害量。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "FadiaState",
+    "en": {
+     "title": "Lilith",
+     "desc": "Changes her Attack form and unleashes 5 hits that deal Mental DMG."
+    },
+    "zh-cn": {
+     "title": "敌神者",
+     "desc": "法帝娅替换攻击形式，可释放5段追击造成心灵伤害。"
+    },
+    "ja": {
+     "title": "敵神者",
+     "desc": "ファルディーヤは攻撃形態を切り替え、5段の追撃を行い精神ダメージを与えることができる。"
+    },
+    "ko": {
+     "title": "신의 대적자",
+     "desc": "파디아가 공격 형태를 바꿔 5단 추격을 발동해 정신 피해를 줄 수 있다."
+    },
+    "zh-tw": {
+     "title": "敵神者",
+     "desc": "法帝婭替換攻擊形式，可釋放5段追擊造成心靈傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_fadia_02",
+    "name": {
+     "en": "Good Driving",
+     "zh-cn": "车技不错",
+     "ja": "運転上手",
+     "ko": "베스트 드라이버",
+     "zh-tw": "車技不錯"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Grants an additional <Green2>1000</> Fons in tips for each order in Swift Cab.",
+       "zh-cn": "「雨燕出行」中每个订单会额外获得<Green2>1000</>方斯的小费。",
+       "ja": "「スイフトTAXI」の各注文の獲得チップが追加で+<Green2>1000</>ファンス",
+       "ko": "「스위프트」에서 주문 1건당 팁으로 <Green2>1000</> 폰즈를 추가 받을 수 있다.",
+       "zh-tw": "「雨燕出行」中每個訂單會額外獲得1000方斯的小費。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "In Swift Cab, final satisfaction for orders is increased by an additional <Green2>25</> points.",
+       "zh-cn": "「雨燕出行」中订单最终满意度额外增加<Green2>25</>点。",
+       "ja": "「スイフトTAXI」の注文最終顧客満足度が追加で+<Green2>25</>",
+       "ko": "「스위프트」에서 받는 콜택시 최종 만족도가 추가로 <Green2>25P</> 증가한다.",
+       "zh-tw": "「雨燕出行」中訂單最終滿意度額外增加25點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Grants an additional <Green2>1000</> Fons in tips for each order in Swift Cab.",
+       "zh-cn": "「雨燕出行」中每个订单会额外获得<Green2>1000</>方斯的小费。",
+       "ja": "「スイフトTAXI」の各注文の獲得チップが追加で+<Green2>1000</>ファンス",
+       "ko": "「스위프트」에서 주문 1건당 팁으로 <Green2>1000</> 폰즈를 추가 받을 수 있다.",
+       "zh-tw": "「雨燕出行」中每個訂單會額外獲得1000方斯的小費。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "In Swift Cab, final satisfaction for orders is increased by an additional <Green2>25</> points.",
+       "zh-cn": "「雨燕出行」中订单最终满意度额外增加<Green2>25</>点。",
+       "ja": "「スイフトTAXI」の注文最終顧客満足度が追加で+<Green2>25</>",
+       "ko": "「스위프트」에서 받는 콜택시 최종 만족도가 추가로 <Green2>25P</> 증가한다.",
+       "zh-tw": "「雨燕出行」中訂單最終滿意度額外增加25點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "In Swift Cab, the satisfaction cap for each customer is increased by <Green2>50</> points.",
+       "zh-cn": "「雨燕出行」中每位客人满意度上限增加<Green2>50</>点。",
+       "ja": "「スイフトTAXI」の客1人あたりの満足度上限+<Green2>50</>",
+       "ko": "「스위프트」에서 받는 손님의 만족도 상한이 <Green2>50P</> 증가한다.",
+       "zh-tw": "「雨燕出行」中每位客人滿意度上限增加50點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

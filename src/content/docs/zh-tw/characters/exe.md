@@ -67,8 +67,18 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc 遊戲資料 1.5.4，道具列表（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: NTE_Assets，遊戲介面文字（Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Everness，時裝頁面（繁體中文，例：不逝於雨，2026-12-09 讀取）
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1074_2
+  - title: NTE_Assets，遊戲介面文字（Localization/en，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets，遊戲介面文字（Localization/zh-Hans，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets，遊戲介面文字（Localization/ja，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets，遊戲介面文字（Localization/ko，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Exe 的官方角色圖：黑色長髮凌亂、淡藍色眼睛的青年，身穿敞開的白色外套，斜背黑色背帶，繫著藍色條紋領帶](/art/characters/exe.webp)
@@ -96,17 +106,15 @@ sources:
 
 ## 技能
 
-Exe 的攻擊命中時累積「幀數」，每消耗 10 點「幀數」導出 1 個「數字殘像」，與他一同攻擊的數字分身。「評分」由 B 升至 SSS，等級越高「幀數」累積越快；極軌終結開啟「方程構建」狀態，期間他的任何攻擊都能消耗「幀數」導出「數字殘像」。Exe 造成的所有傷害都屬於召喚物傷害。
-
-| 欄位 | 技能 | 效果 |
-| --- | --- | --- |
-| 普通攻擊 | 物理層侵入、垂直侵入、縱深侵入、極限反擊：零延遲響應、最速路徑、全域干擾 | 「物理層侵入」操控「Y之手」進行最多五段暗屬性攻擊，最後一段可消耗「幀數」導出 1 個「數字殘像」。攻擊中長按普攻施放「縱深侵入」，在「方程構建」狀態下鎖定生命值最低的非 BOSS 目標，目標生命值低於 15% 時直接斬殺，並延長「方程構建」2 秒。「垂直侵入」自空中下落攻擊，傷害隨下落高度最多提升 100%。極限閃避後觸發的「零延遲響應」造成兩次傷害、額外扣除傾陷值並獲得「幀數」，可消耗「幀數」導出 1 個「數字殘像」，「方程構建」期間最多 3 個。非戰鬥狀態下，「最速路徑」在瞄準時駭入兩塊電子螢幕並在其間穿梭，「全域干擾」（長按普攻）干擾周邊並駭入電子螢幕。 |
-| 技能 | 數據穿透 | 造成多段暗屬性傷害，消耗當前的「幀數」導出最多 5 個「數字殘像」，「方程構建」期間最多 10 個。 |
-| 極軌終結 | 失配拓撲 | 造成高額範圍暗屬性傷害，消耗當前的「幀數」導出最多 10 個「數字殘像」，並進入持續 15 秒的「方程構建」狀態。期間 Exe 抗打斷能力提升，普通攻擊、技能、支援技能與極軌終結都會消耗「幀數」導出「數字殘像」。 |
-| 支援技能 | 遠程控制 | 以數據流纏繞目標，入場時造成 1 次暗屬性傷害；可消耗「幀數」導出 1 個「數字殘像」，「方程構建」期間最多 3 個。 |
-| 被動 1 | 額外得分 | 「黯星」強化：隊伍觸發「黯星」時，若 Exe 的「評分」低於 SS，則直接升至 SS。 |
-| 被動 2 | 臨時超頻 | 「數字殘像」的攻擊每次造成傷害，技能冷卻減少 1 秒，剩餘冷卻低於 2 秒時不再觸發。隊伍的召喚物每次造成傷害，Exe 獲得 1 層 2.5% 增傷，每個召喚物最多提供 2 層，總共最多 4 層，持續至本次戰鬥結束。 |
-| 角色特性 | 量化算法 | 攻擊命中、極限閃避、承軌反擊，以及隊伍每次觸發異能環合，都會提升「評分」；「評分」分為 B、A、S、SS、SSS 五個等級，等級越高「幀數」累積越快。「評分」在 B 級以上會隨時間回落，Exe 受擊時也會下降。 |
+| 欄位 | 技能 |
+| --- | --- |
+| 普通攻擊 | 物理層侵入、垂直侵入、縱深侵入、極限反擊：零延遲響應、最速路徑、全域干擾 |
+| 變軌技能 | 數據穿透 |
+| 極軌終結 | 失配拓撲 |
+| 援護技 | 遠程控制 |
+| 被動技能 1 | 額外得分 |
+| 被動技能 2 | 臨時超頻 |
+| 角色特性 | 量化算法 |
 
 ## 養成
 

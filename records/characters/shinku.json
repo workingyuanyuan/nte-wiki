@@ -303,5 +303,864 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1076"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Special Combat Arts</>",
+       "zh-cn": "<Title>普通攻击：特种格斗术</>",
+       "ja": "<Title>通常攻撃：真紅流・格闘術</>",
+       "ko": "<Title>일반 공격: 특수 격투술</>",
+       "zh-tw": "普通攻擊：特種格鬥術"
+      },
+      "brief": {
+       "en": "Performs up to <NumGreen>5</> strikes, dealing <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</> on hit.",
+       "zh-cn": "进行至多<NumGreen>5</>段攻击，造成<Guang>光属性异能伤害</>。命中目标获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "最大<NumGreen>5</>段の攻撃を行い、<Guang>光異能ダメージ</>を与える。ターゲットに命中すると<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "최대 <NumGreen>5단</> 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다. 목표를 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "進行至多5段攻擊，造成光屬性異能傷害。命中目標獲得「桀驁鬥志」。"
+      },
+      "full": {
+       "en": "Performs up to <NumGreen>5</> consecutive attacks, dealing <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</> on hit.",
+       "zh-cn": "真红运用针对性特化的格斗术，进行至多<NumGreen>5</>段的连续攻击，造成<Guang>光属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "自身に特化した格闘術を駆使し、最大<NumGreen>5</>段の連続攻撃で<Guang>光異能ダメージ</>を与える。ターゲットに命中すると<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得できる。",
+       "ko": "신쿠가 맞춤형으로 설계된 격투술로 최대 <NumGreen>5단</> 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다. 목표를 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "真紅運用針對性特化的格鬥術，進行至多5段的連續攻擊，造成光屬性異能傷害。命中目標可獲得「桀驁鬥志」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Special Combat Arts",
+       "zh-cn": "特种格斗术",
+       "ja": "真紅流・格闘術",
+       "ko": "특수 격투술",
+       "zh-tw": "特種格鬥術"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Arrowfall</>",
+       "zh-cn": "<Title>普通攻击：空箭</>",
+       "ja": "<Title>通常攻撃：空穿ち</>",
+       "ko": "<Title>일반 공격: 내리꽂기</>",
+       "zh-tw": "普通攻擊：空箭"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "滞空时点按普攻，造成<Guang>光属性异能伤害</>。",
+       "ja": "滞空時に通常攻撃を押すと、<Guang>光異能ダメージ</>を与える。",
+       "ko": "체공 시 일반 공격을 누르면 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "滯空時點按普攻，造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "真红滞空时点按普通攻击，落地后造成<NumGreen>1</>次<Guang>光属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "真紅が滞空時に通常攻撃を押すと、着地時に<Guang>光異能ダメージ</>を<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100％まで増加する。",
+       "ko": "신쿠가 체공 중일 때 일반 공격을 누르면 착지하며 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다.",
+       "zh-tw": "真紅滯空時點按普通攻擊，落地後造成1次光屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Arrowfall",
+       "zh-cn": "空箭",
+       "ja": "空穿ち",
+       "ko": "내리꽂기",
+       "zh-tw": "空箭"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Special Combat Arts (Altered)</>",
+       "zh-cn": "<Title>普通攻击：特种格斗术—变式</>",
+       "ja": "<Title>通常攻撃：真紅流・格闘術【変】</>",
+       "ko": "<Title>일반 공격: 특수 격투술-변형</>",
+       "zh-tw": "普通攻擊：特種格鬥術—變式"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during the 3rd/4th/5th hit of a Basic Attack to deal <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "普攻第3/4/5段中长按普攻，造成<Guang>光属性异能伤害</>。获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "通常攻撃の3/4/5段目中に通常攻撃長押しで、<Guang>光異能ダメージ</>を与える。<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "일반 공격 3/4/5단계 도중 일반 공격을 길게 누르면 <Guang>빛속성 이능력 피해</>를 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "普攻第3/4/5段中長按普攻，造成光屬性異能傷害。獲得「桀驁鬥志」。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the 3rd/4th/5th hit of Special Combat Arts to trigger Special Combat Arts (Altered), dealing <Guang>Cosmos DMG</> and granting <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</> on hit.",
+       "zh-cn": "「普通攻击：特种格斗术」第3/4/5段中，长按普通攻击触发「普通攻击：特种格斗术—变式」，对目标造成<Guang>光属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "「通常攻撃：真紅流・格闘術」の3/4/5段目中に通常攻撃を長押しすると、「通常攻撃：真紅流・格闘術【変】」へと派生し、ターゲットに<Guang>光異能ダメージ</>を与える。命中時、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "「일반 공격: 특수 격투술」 3/4/5단계 도중 일반 공격을 길게 누르면 「일반 공격: 특수 격투술-변형」이 발동된다. 목표에게 <Guang>빛속성 이능력 피해</>를 주고, 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "「普通攻擊：特種格鬥術」第3/4/5段中，長按普通攻擊觸發「普通攻擊：特種格鬥術—變式」，對目標造成光屬性異能傷害。命中目標可獲得「桀驁鬥志」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Special Combat Arts (Altered)",
+       "zh-cn": "特种格斗术—变式",
+       "ja": "真紅流・格闘術【変】",
+       "ko": "특수 격투술-변형",
+       "zh-tw": "特種格鬥術—變式"
+      }
+     },
+     {
+      "name": {
+       "en": "Critical Riposte: Split-Second Victory",
+       "zh-cn": "极限反击：瞬时决胜",
+       "ja": "極限反撃：一閃",
+       "ko": "극한 반격: 섬격",
+       "zh-tw": "極限反擊：瞬時決勝"
+      },
+      "brief": {
+       "en": "Triggers when using Basic Attack after a Critical Dodge, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</>, reducing the target's Break, and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "触发极限闪避后使用普攻触发，造成<NumGreen>1</>次<Guang>光属性异能伤害</>，额外扣除一定倾陷值并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "極限回避後に通常攻撃を使用すると発動。<Guang>光異能ダメージ</>を<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削り、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "극한 회피 발동 후 일반 공격을 사용하면 발동한다. <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감하는 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "觸發極限閃避後使用普攻觸發，造成1次光屬性異能傷害，額外扣除一定傾陷值並獲得「桀驁鬥志」。"
+      },
+      "full": {
+       "en": "Triggers when using Special Combat Arts after a Critical Dodge. Retaliates against the target with a sharp kick, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</>, reducing their Break, and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：特种格斗术」触发，真红对目标回敬以凌厉的踢击，造成<NumGreen>1</>次<Guang>光属性异能伤害</>，额外扣除一定倾陷值并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "極限回避後に「通常攻撃：真紅流・格闘術」を使用すると発動。ターゲットに鋭い蹴りを見舞って<Guang>光異能ダメージ</>を<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削り、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "극한 회피 발동 후 「일반 공격: 특수 격투술」을 사용하면 발동한다. 신쿠가 강력한 발차기로 응수하며 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감하는 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：特種格鬥術」觸發，真紅對目標回敬以凌厲的踢擊，造成1次光屬性異能傷害，額外扣除一定傾陷值並獲得「桀驁鬥志」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Split-Second Victory",
+       "zh-cn": "极限反击：瞬时决胜",
+       "ja": "極限反撃：一閃",
+       "ko": "극한 반격: 섬격",
+       "zh-tw": "極限反擊：瞬時決勝"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Tidal Assault</>",
+       "zh-cn": "<Title>普通攻击：惊骇急袭</>",
+       "ja": "<Title>通常攻撃：瞬華</>",
+       "ko": "<Title>일반 공격: 공포의 급습</>",
+       "zh-tw": "普通攻擊：驚駭急襲"
+      },
+      "brief": {
+       "en": "Performs up to <NumGreen>5</> strikes, dealing <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>.",
+       "zh-cn": "至多<NumGreen>5</>段的连续攻击，造成<Guang>光属性异能伤害</>。获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "最大<NumGreen>5</>段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得する。",
+       "ko": "최대 <NumGreen>5단</> 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "至多5段的連續攻擊，造成光屬性異能傷害。獲得「清醒邊緣」。"
+      },
+      "full": {
+       "en": "Performs up to <NumGreen>5</> consecutive attacks, dealing <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</> on hit.",
+       "zh-cn": "完全解放了异能的真红带着慑人的气势，进行至多<NumGreen>5</>段的连续攻击，造成<Guang>光属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "異能を完全解放し、凄まじい気迫で最大<NumGreen>5</>段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。ターゲットに命中すると<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得できる。",
+       "ko": "이능력을 완전히 해방한 신쿠가 압도적인 기세로 최대 <NumGreen>5단</> 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 주고, 목표 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "完全解放了異能的真紅帶著懾人的氣勢，進行至多5段的連續攻擊，造成光屬性異能傷害。命中目標可獲得「清醒邊緣」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Tidal Assault",
+       "zh-cn": "惊骇急袭",
+       "ja": "瞬華",
+       "ko": "공포의 급습",
+       "zh-tw": "驚駭急襲"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Hammerfall</>",
+       "zh-cn": "<Title>普通攻击：落锤</>",
+       "ja": "<Title>通常攻撃：重墜</>",
+       "ko": "<Title>일반 공격: 파공의 일격</>",
+       "zh-tw": "普通攻擊：落錘"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne, dealing <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>.",
+       "zh-cn": "滞空时点按普攻，造成<Guang>光属性异能伤害</>。获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "滞空時に通常攻撃を押すと、<Guang>光異能ダメージ</>を与える。<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得する。",
+       "ko": "체공 시 일반 공격을 누르면 <Guang>빛속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "滯空時點按普攻，造成光屬性異能傷害。獲得「清醒邊緣」。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> upon impact. Increases DMG based on fall height, up to 100%. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</> on hit.",
+       "zh-cn": "真红滞空时点按普通攻击，落地后造成<NumGreen>1</>次<Guang>光属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "真紅が滞空時に通常攻撃を押すと、着地時に<Guang>光異能ダメージ</>を<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100％まで増加する。ターゲットに命中時、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得できる。",
+       "ko": "신쿠가 체공 중일 때 일반 공격을 누르면 착지하며 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다. 목표 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "真紅滯空時點按普通攻擊，落地後造成1次光屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。命中目標可獲得「清醒邊緣」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Hammerfall",
+       "zh-cn": "落锤",
+       "ja": "重墜",
+       "ko": "파공의 일격",
+       "zh-tw": "落錘"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Tidal Assault (Scorn)</>",
+       "zh-cn": "<Title>普通攻击：惊骇急袭—轻蔑</>",
+       "ja": "<Title>通常攻撃：瞬華-冷眼</>",
+       "ko": "<Title>일반 공격: 공포의 급습-경멸</>",
+       "zh-tw": "普通攻擊：驚駭急襲—輕蔑"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during the 3rd/4th/5th hit of a Basic Attack to deal <NumGreen>1</> instance of <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>.",
+       "zh-cn": "普攻第3/4/5段中长按普攻，造成<NumGreen>1</>次<Guang>光属性异能伤害</>。获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "通常攻撃の3/4/5段目中に通常攻撃長押しで、<Guang>光異能ダメージ</>を<NumGreen>1</>回与える。<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得する。",
+       "ko": "일반 공격 3/4/5단계 도중 일반 공격을 길게 누르면 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "普攻第3/4/5段中長按普攻，造成1次光屬性異能傷害。獲得「清醒邊緣」。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the 3rd/4th/5th hit of Tidal Assault to trigger Tidal Assault (Scorn), dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> and granting <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</> on hit.",
+       "zh-cn": "「普通攻击：惊骇急袭」第3/4/5段中，长按普通攻击触发「普通攻击：惊骇急袭—轻蔑」，将对目标造成<NumGreen>1</>次<Guang>光属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "「通常攻撃：瞬華」の3/4/5段目中に通常攻撃を長押しすると、「通常攻撃：瞬華 【冷眼】」へと派生し、ターゲットに<Guang>光異能ダメージ</>を<NumGreen>1</>回与える。命中時<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得する。",
+       "ko": "「일반 공격: 공포의 급습」 3/4/5단계 도중 일반 공격을 길게 누르면 「일반 공격: 공포의 급습-경멸」이 발동되어, 목표에게 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준다. 목표 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "「普通攻擊：驚駭急襲」第3/4/5段中，長按普通攻擊觸發「普通攻擊：驚駭急襲—輕蔑」，將對目標造成1次光屬性異能傷害。命中目標可獲得「清醒邊緣」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Tidal Assault (Scorn)",
+       "zh-cn": "惊骇急袭—轻蔑",
+       "ja": "瞬華-冷眼",
+       "ko": "공포의 급습-경멸",
+       "zh-tw": "驚駭急襲—輕蔑"
+      }
+     },
+     {
+      "name": {
+       "en": "Critical Riposte: No Respite",
+       "zh-cn": "极限反击：不容喘息",
+       "ja": "極限反撃：息根止め",
+       "ko": "극한 반격: 쉴 틈 없는 맹공",
+       "zh-tw": "極限反擊：不容喘息"
+      },
+      "brief": {
+       "en": "Triggers when using Basic Attack after a Critical Dodge, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</>, reducing the target's Break, and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>.",
+       "zh-cn": "触发极限闪避后使用普攻触发，造成<NumGreen>1</>次<Guang>光属性异能伤害</>，额外扣除倾陷值并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。",
+       "ja": "極限回避後に通常攻撃を使用すると発動。<Guang>光異能ダメージ</>を<NumGreen>1</>回与えるとともに、ブレイク耐性を削り、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得する。",
+       "ko": "극한 회피 발동 후 일반 공격을 사용하면 발동한다. <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감하고 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.",
+       "zh-tw": "觸發極限閃避後使用普攻觸發，造成1次光屬性異能傷害，額外扣除傾陷值並獲得「清醒邊緣」。"
+      },
+      "full": {
+       "en": "Triggers when using Tidal Assault after a Critical Dodge. Retaliates against the target with a sharp kick, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</>, reducing the target's Break, and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>.\nInflicts Forced Knockback and briefly stuns (not effective against Bosses) the target when Parry Attack or Critical Riposte hits while in the <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> state, then deals 1 additional instance of DMG to the target equal to <NumGreen>20%</> of Instant Strike.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：惊骇急袭」触发。真红对目标回敬以凌厉的踢击，造成<NumGreen>1</>次<Guang>光属性异能伤害</>，额外扣除一定倾陷值并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>。\n在<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>状态下释放「承轨反击」或「极限反击」命中可强制击退目标并使其短暂瘫痪（对Boss不生效），并对目标再造成一次相当于<NumGreen>20%</>「即瞬猛袭」的伤害。",
+       "ja": "極限回避後に「通常攻撃：瞬華」を使用すると発動。敵に鋭い蹴りを放ち、<Guang>光異能ダメージ</>を<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削り、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を獲得する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>中、「レール反撃」または「極限反撃」を命中させると、ターゲットを強制ノックバックさせて一時的に行動不能にし（ボスには無効）、さらに「刹那の猛撃」の<NumGreen>20％</>分のダメージを再度与える。",
+       "ko": "극한 회피 발동 후 「일반 공격: 공포의 급습」을 사용하면 발동한다. 신쿠가 강력한 발차기로 응수하며 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감하는 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 획득한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 상태에서 「반격기」 혹은 「극한 반격」을 발동해 명중 시 목표를 강제 넉백시키며 잠시 행동 불능으로 만들고(보스에게는 적용되지 않음), 추가로 「찰나의 맹습」의 <NumGreen>20%</>에 해당하는 피해를 1회 준다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：驚駭急襲」觸發。真紅對目標回敬以凌厲的踢擊，造成1次光屬性異能傷害，額外扣除一定傾陷值並獲得「清醒邊緣」。\n在「威懾凝視」狀態下釋放「承軌反擊」或「極限反擊」命中可強制擊退目標並使其短暫癱瘓（對Boss不生效），並對目標再造成一次相當於20%「即瞬猛襲」的傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: No Respite",
+       "zh-cn": "极限反击：不容喘息",
+       "ja": "極限反撃：息根止め",
+       "ko": "극한 반격: 쉴 틈 없는 맹공",
+       "zh-tw": "極限反擊：不容喘息"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Redirect Skill: High-Speed Breach</>",
+       "zh-cn": "<Title>变轨技能：高速突破</>",
+       "ja": "<Title>バイレールスキル：竜牙突</>",
+       "ko": "<Title>바이레일 스킬: 고속 돌파</>",
+       "zh-tw": "變軌技能：高速突破"
+      },
+      "brief": {
+       "en": "Charges toward the target, dealing multiple instances of <Guang>Cosmos DMG</> and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "真红疾速冲向目标造成多段<Guang>光属性异能伤害</>并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "ターゲットに突進し、多段の<Guang>光異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "신쿠가 목표를 향해 맹렬히 돌진해 다단 <Guang>빛속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "真紅疾速衝向目標造成多段光屬性異能傷害並獲得「桀驁鬥志」。"
+      },
+      "full": {
+       "en": "No time to catch your breath. Charges toward the target and launches a fierce assault, dealing multiple instances of <Guang>Cosmos DMG</> and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "别想有喘息的机会。真红疾速冲向目标，发起一轮迅猛的攻势，造成多段<Guang>光属性异能伤害</>并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "「息つく暇など与えない！」ターゲットに突進して多段の<Guang>光異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "숨 쉴 틈도 주지 않겠어. 신쿠가 목표를 향해 맹렬히 돌진해 거침없는 공세를 퍼부어 다단 <Guang>빛속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "別想有喘息的機會。真紅疾速衝向目標，發起一輪迅猛的攻勢，造成多段光屬性異能傷害並獲得「桀驁鬥志」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "High-Speed Breach",
+       "zh-cn": "高速突破",
+       "ja": "竜牙突",
+       "ko": "고속 돌파",
+       "zh-tw": "高速突破"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Redirect Skill: Scarlet Descent</>",
+       "zh-cn": "<Title>变轨技能：天降赤锋</>",
+       "ja": "<Title>バイレールスキル：紅蓮の急襲</>",
+       "ko": "<Title>바이레일 스킬: 적염 강림</>",
+       "zh-tw": "變軌技能：天降赤鋒"
+      },
+      "brief": {
+       "en": "Consumes all <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>. Leaps and unleashes a claw strike, dealing high <Guang>Cosmos DMG</>. Casts up to <NumGreen>5</> times during each <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> state.",
+       "zh-cn": "消耗所有<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>，真红跃释放爪击对目标造成高额<Guang>光属性异能伤害</>。每次<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续期间最多释放<NumGreen>5</>次。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を全て消費し、跳躍して強烈な爪撃を繰り出し、大量の<Guang>光異能ダメージ</>を与える。1回の<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>中に最大<NumGreen>5</>回まで発動可能。",
+       "ko": "모든 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 소모하여 강력한 발톱 공격을 날려 목표에게 고위력 <Guang>빛속성 이능력 피해</>를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 지속 기간마다 최대 <NumGreen>5회</> 발동할 수 있다.",
+       "zh-tw": "消耗所有「清醒邊緣」，真紅躍釋放爪擊對目標造成高額光屬性異能傷害。每次「升騰之赤」持續期間最多釋放5次。"
+      },
+      "full": {
+       "en": "Consumes all <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>. Leaps above the target into their blind spot and unleashes a powerful downward claw strike, dealing high <Guang>Cosmos DMG</>. Casts up to <NumGreen>5</> times during each <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> state.",
+       "zh-cn": "消耗所有<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>，真红跃向目标上方的视野盲区，向下释放威力强大的爪击，对目标造成高额<Guang>光属性异能伤害</>。每次<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续期间最多释放<NumGreen>5</>次。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>を全て消費し、ターゲットの頭上の死角へと跳躍して強烈な爪撃を繰り出し、大量の<Guang>光異能ダメージ</>を与える。1回の<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>中に最大<NumGreen>5</>回まで発動可能。",
+       "ko": "모든 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>을 소모하여 목표 위쪽 사각지대로 도약한 뒤, 아래를 향해 강력한 발톱 공격을 날려 목표에게 고위력 <Guang>빛속성 이능력 피해</>를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 지속 기간마다 최대 <NumGreen>5회</> 발동할 수 있다.",
+       "zh-tw": "消耗所有「清醒邊緣」，真紅躍向目標上方的視野盲區，向下釋放威力強大的爪擊，對目標造成高額光屬性異能傷害。每次「升騰之赤」持續期間最多釋放5次。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Scarlet Descent",
+       "zh-cn": "天降赤锋",
+       "ja": "紅蓮の急襲",
+       "ko": "적염 강림",
+       "zh-tw": "天降赤鋒"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Ultimate: Crimson Fury</>",
+       "zh-cn": "<Title>极轨终结：沸血赤红</>",
+       "ja": "<Title>EXレール終結：爆熱竜炎</>",
+       "ko": "<Title>울티메이트: 들끓는 적염</>",
+       "zh-tw": "極軌終結：沸血赤紅"
+      },
+      "brief": {
+       "en": "Consumes all <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</> to enter the <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> state and unleash multiple attacks, dealing high <Guang>Cosmos DMG</> to the target.\nReplaces Special Combat Arts with Tidal Assault and High-Speed Breach with Scarlet Descent while in Surging Crimson state. Increases DMG dealt and Resistance to Interruptions, boosts Movement, and lasts for <NumGreen>13</>s. Ends <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> when switching characters.\nHold Dodge while moving to partially release her Esper Ability and greatly boost Movement.",
+       "zh-cn": "真红消耗所有<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>进入<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>状态并发起多段攻击，对目标造成高额<Guang>光属性异能伤害</>。\n「升腾之赤」：「普通攻击：特种格斗术」替换为「普通攻击：惊骇急袭」，「变轨技能：高速突破」替换为「变轨技能：天降赤锋」，造成的伤害和抗打断能力提升，移动能力提升，持续<NumGreen>13</>秒，切换角色后退出<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>。\n真红在移动中长按闪避可部分解放异能，大幅提高移动能力。",
+       "ja": "全ての<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を消費して<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>状態に移行し、多段攻撃を仕掛けてターゲットに高威力の<Guang>光異能ダメージ</>を与える。\n「逆鱗解放」：「通常攻撃：真紅流・格闘術」が「通常攻撃：瞬華」へ、「バイレールスキル：竜牙突」が「バイレールスキル：紅蓮の急襲」へと変化する。与えるダメージとよろめき耐性が増加し、移動能力が向上する。<NumGreen>13</>秒持続。キャラを切り替えると<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>状態は解除される。\n真紅は移動中に回避を長押しすることで異能を部分的に解放し、移動能力を大幅に向上させることができる。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 전부 소모하여 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 상태로 돌입해, 다단 공격으로 목표에게 고위력 <Guang>빛속성 이능력 피해</>를 준다.\n「적염 해방」: 「일반 공격: 특수 격투술」이 「일반 공격: 공포의 급습」으로 대체된다. 「바이레일 스킬: 고속 돌파」가 「바이레일 스킬: 적염 강림」으로 대체된다. 주는 피해, 경직 저항력과 이동 능력이 상승한다. <NumGreen>13초</> 지속되며, 캐릭터를 전환하면 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 상태가 해제된다.\n신쿠가 이동 중에 회피를 길게 누르면 이능력의 일부를 해방해 이동 능력이 대폭 향상된다.",
+       "zh-tw": "真紅消耗所有「桀驁鬥志」進入「升騰之赤」狀態並發起多段攻擊，對目標造成高額光屬性異能傷害。\n「升騰之赤」：「普通攻擊：特種格鬥術」替換為「普通攻擊：驚駭急襲」，「變軌技能：高速突破」替換為「變軌技能：天降赤鋒」，造成的傷害和抗打斷能力提升，移動能力提升，持續13秒，切換角色後退出「升騰之赤」。\n真紅在移動中長按閃避可部分解放異能，大幅提高移動能力。"
+      },
+      "full": {
+       "en": "Don't think you can pull something like that and escape unscathed… Consumes all <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</> to enter the <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> state, then launches multiple attacks, dealing high <Guang>Cosmos DMG</> to the target.\nReplaces Special Combat Arts with Tidal Assault and High-Speed Breach with Scarlet Descent while in Surging Crimson state. Increases DMG dealt and Resistance to Interruptions, greatly boosts Movement, and lasts for <NumGreen>13</>s. Ends <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> when switching characters.\nHold Dodge while moving to partially release her Esper Ability and greatly boost Movement.",
+       "zh-cn": "别以为做了这种事之后还能全身而退……真红消耗所有<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>进入<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>状态，随后发起多段攻击，对目标造成高额<Guang>光属性异能伤害</>。\n「升腾之赤」：「普通攻击：特种格斗术」替换为「普通攻击：惊骇急袭」，「变轨技能：高速突破」替换为「变轨技能：天降赤锋」，造成的伤害和抗打断能力提升，移动能力大幅提升，持续<NumGreen>13</>秒，切换角色后退出<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>。\n真红在移动中长按闪避可部分解放异能，大幅提高移动能力。",
+       "ja": "「こんなことをして、タダで済むとでも…！」全ての<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を消費して<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>へ移行し、ターゲットに多段攻撃を仕掛け、高威力の<Guang>光異能ダメージ</>を与える。\n「逆鱗解放」：「通常攻撃：真紅流・格闘術」が「通常攻撃：瞬華」へ、「バイレールスキル：竜牙突」が「バイレールスキル：紅蓮の急襲」へと変化する。与ダメージとよろめき耐性が増加し、機動力が大幅に向上する（<NumGreen>13</>秒持続）。キャラを切り替えると<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>は解除される。\n移動中に回避を長押しすると異能を部分的に解放し、機動力を大幅に向上させることができる。",
+       "ko": "그 난리를 치고도 무사할 거라고 생각한 건가…? <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 전부 소모하여 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 상태로 돌입해, 다단 공격으로 목표에게 고위력 <Guang>빛속성 이능력 피해</>를 준다.\n「적염 해방」: 「일반 공격: 특수 격투술」이 「일반 공격: 공포의 급습」으로 대체된다. 「바이레일 스킬: 고속 돌파」가 「바이레일 스킬: 적염 강림」으로 대체된다. 주는 피해와 경직 저항력이 상승하고, 이동 능력이 대폭 상승한다. <NumGreen>13초</> 지속되며, 캐릭터를 전환하면 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 상태가 해제된다.\n신쿠가 이동 중에 회피를 길게 누르면 이능력의 일부를 해방해 이동 능력이 대폭 향상된다.",
+       "zh-tw": "別以為做了這種事之後還能全身而退……真紅消耗所有「桀驁鬥志」進入「升騰之赤」狀態，隨後發起多段攻擊，對目標造成高額光屬性異能傷害。\n「升騰之赤」：「普通攻擊：特種格鬥術」替換為「普通攻擊：驚駭急襲」，「變軌技能：高速突破」替換為「變軌技能：天降赤鋒」，造成的傷害和抗打斷能力提升，移動能力大幅提升，持續13秒，切換角色後退出「升騰之赤」。\n真紅在移動中長按閃避可部分解放異能，大幅提高移動能力。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Crimson Fury",
+       "zh-cn": "沸血赤红",
+       "ja": "爆熱竜炎",
+       "ko": "들끓는 적염",
+       "zh-tw": "沸血赤紅"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Ultimate: Crimson Judgment</>",
+       "zh-cn": "<Title>极轨终结：赤红的处决</>",
+       "ja": "<Title>EXレール終結：紅蓮断罪</>",
+       "ko": "<Title>울티메이트: 적염의 척결</>",
+       "zh-tw": "極軌終結：赤紅的處決"
+      },
+      "brief": {
+       "en": "Casts Crimson Judgment when <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> is about to end. Press Ultimate repeatedly to dash rapidly between targets, dealing high <Guang>Cosmos DMG</>.\nGrants <NumGreen>1</> additional instance of Crimson Judgment for <NumGreen>each</> use of Scarlet Descent during <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</>. Can be cast up to <NumGreen>3</> times during each <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> state.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>即将结束时可释放「极轨终结：赤红的处决」，连续点按「极轨终结」高速穿梭，造成高额<Guang>光属性异能伤害</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续期间，每释放过<NumGreen>1</>次「变轨技能：天降赤锋」，即可额外释放<NumGreen>1</>段「极轨终结：赤红的处决」，每次<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续期间最多释放<NumGreen>3</>次。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>の終了間際、「EXレール終結：紅蓮断罪」を発動できる。EXレール終結の連続入力で敵の間を高速で駆け抜け、大量の<Guang>光異能ダメージ</>を与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>の効果時間中、「バイレールスキル：紅蓮の急襲」を<NumGreen>1</>回使用するたび、追加で「EXレール終結：紅蓮断罪」を<NumGreen>1</>段発動できる。1回の<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>中に最大<NumGreen>3</>回まで発動可能。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 상태가 곧 종료될 때 「울티메이트: 적염의 척결」을 발동할 수 있다. 「울티메이트」를 연속으로 누르면 고속으로 돌진하며 고위력 <Guang>빛속성 이능력 피해</>를 준다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</>의 지속 기간 동안 「바이레일 스킬: 적염 강림」을 <NumGreen>1회</> 발동할 때마다 「울티메이트: 적염의 척결」을 추가로 <NumGreen>1단계</> 발동할 수 있다. <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 지속 기간마다 최대 <NumGreen>3회</> 발동할 수 있다.",
+       "zh-tw": "「升騰之赤」即將結束時可釋放「極軌終結：赤紅的處決」，連續點按「極軌終結」高速穿梭，造成高額光屬性異能傷害。\n「升騰之赤」持續期間，每釋放過1次「變軌技能：天降赤鋒」，即可額外釋放1段「極軌終結：赤紅的處決」，每次「升騰之赤」持續期間最多釋放3次。"
+      },
+      "full": {
+       "en": "Casts Crimson Judgment when <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> is about to end. Press Ultimate repeatedly to dash rapidly between targets, dealing high <Guang>Cosmos DMG</>.\nGrants <NumGreen>1</> additional instance of Crimson Judgment for <NumGreen>each</> use of Scarlet Descent during <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</>. Can be cast up to <NumGreen>3</> times during each <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> state.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>即将结束时，真红可释放「极轨终结：赤红的处决」，连续点按「极轨终结」以在目标之间高速位移穿梭，造成高额<Guang>光属性异能伤害</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续期间，真红每释放过<NumGreen>1</>次「变轨技能：天降赤锋」，即可额外释放<NumGreen>1</>段「极轨终结：赤红的处决」，每次<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续期间最多释放<NumGreen>3</>次。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>の終了間際、「EXレール終結：紅蓮断罪」を発動できる。EXレール終結の連続入力で敵の間を高速で駆け抜け、大量の<Guang>光異能ダメージ</>を与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>の効果時間中、「バイレールスキル：紅蓮の急襲」を<NumGreen>1</>回使用するたび、追加で「EXレール終結：紅蓮断罪」を<NumGreen>1</>段発動できる。1回の<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>中に最大<NumGreen>3</>回まで発動可能。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 상태가 곧 종료될 때, 신쿠는 「울티메이트: 적염의 척결」을 발동할 수 있다. 「울티메이트」를 연속으로 누르면 목표 사이에서 고속으로 돌진하며 고위력 <Guang>빛속성 이능력 피해</>를 준다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</>의 지속 기간 동안 신쿠는 「바이레일 스킬: 적염 강림」을 <NumGreen>1회</> 발동할 때마다 「울티메이트: 적염의 척결」을 추가로 <NumGreen>1단계</> 발동할 수 있다. <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</> 지속 기간마다 최대 <NumGreen>3회</> 발동할 수 있다.",
+       "zh-tw": "「升騰之赤」即將結束時，真紅可釋放「極軌終結：赤紅的處決」，連續點按「極軌終結」以在目標之間高速位移穿梭，造成高額光屬性異能傷害。\n「升騰之赤」持續期間，真紅每釋放過1次「變軌技能：天降赤鋒」，即可額外釋放1段「極軌終結：赤紅的處決」，每次「升騰之赤」持續期間最多釋放3次。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Crimson Judgment",
+       "zh-cn": "赤红的处决",
+       "ja": "紅蓮断罪",
+       "ko": "적염의 척결",
+       "zh-tw": "赤紅的處決"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Ultimate: Dragonflame Verdict</>",
+       "zh-cn": "<Title>极轨终结：处决的龙炎</>",
+       "ja": "<Title>EXレール終結：竜炎断罪</>",
+       "ko": "<Title>울티메이트: 척결의 용염</>",
+       "zh-tw": "極軌終結：處決的龍炎"
+      },
+      "brief": {
+       "en": "Press Ultimate again to cast Dragonflame Verdict after all uses of Crimson Judgment have been consumed or after <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> ends, dealing massive <Guang>Cosmos DMG</> to targets in a large area.",
+       "zh-cn": "当所有「极轨终结：赤红的处决」次数均被使用或<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续时间结束后，再次点按「极轨终结」释放「极轨终结：处决的龙炎」，对大范围目标造成高额<Guang>光属性异能伤害</>。",
+       "ja": "「EXレール終結：紅蓮断罪」の使用回数を全て消費、または<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>の効果時間終了後に、もう一度EXレール終結を押すと「EXレール終結：竜炎断罪」が発動し、広範囲の敵に高威力の<Guang>光異能ダメージ</>を与える。",
+       "ko": "「울티메이트: 적염의 척결」 횟수를 모두 사용하거나 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</>의 지속 시간이 종료되면, 「울티메이트」를 다시 눌러 「울티메이트: 척결의 용염」을 발동해 광역 목표에게 고위력 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "當所有「極軌終結：赤紅的處決」次數均被使用或「升騰之赤」持續時間結束後，再次點按「極軌終結」釋放「極軌終結：處決的龍炎」，對大範圍目標造成高額光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press Ultimate again to cast Dragonflame Verdict after all uses of Crimson Judgment have been consumed or after <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">Surging Crimson</> ends, dealing massive <Guang>Cosmos DMG</> to targets in a large area.",
+       "zh-cn": "当所有「极轨终结：赤红的处决」次数均被使用或<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「升腾之赤」</>持续时间结束后，再次点按「极轨终结」释放「极轨终结：处决的龙炎」，对大范围目标造成高额<Guang>光属性异能伤害</>。",
+       "ja": "「EXレール終結：紅蓮断罪」の使用回数を全て消費、または<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「逆鱗解放」</>の効果時間終了後に、もう一度EXレール終結を押すと「EXレール終結：竜炎断罪」が発動し、広範囲の敵に高威力の<Guang>光異能ダメージ</>を与える。",
+       "ko": "「울티메이트: 적염의 척결」 횟수를 모두 사용하거나 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRage\">「적염 해방」</>의 지속 시간이 종료되면, 「울티메이트」를 다시 눌러 「울티메이트: 척결의 용염」을 발동해 광역 목표에게 고위력 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "當所有「極軌終結：赤紅的處決」次數均被使用或「升騰之赤」持續時間結束後，再次點按「極軌終結」釋放「極軌終結：處決的龍炎」，對大範圍目標造成高額光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Dragonflame Verdict",
+       "zh-cn": "处决的龙炎",
+       "ja": "竜炎断罪",
+       "ko": "척결의 용염",
+       "zh-tw": "處決的龍炎"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Breaching Tactics",
+       "zh-cn": "破袭战术",
+       "ja": "突破戦術",
+       "ko": "돌파 전술",
+       "zh-tw": "破襲戰術"
+      },
+      "brief": {
+       "en": "Delivers a forceful knee strike, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "真红奋力膝击造成<NumGreen>1</>次<Guang>光属性异能伤害</>，并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "渾身の膝蹴りで<Guang>光異能ダメージ</>を<NumGreen>1</>回与え、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "신쿠가 니킥을 날려 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "真紅奮力膝擊造成1次光屬性異能傷害，並獲得「桀驁鬥志」。"
+      },
+      "full": {
+       "en": "Enough already! Delivers a forceful knee strike, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> and gaining <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>.",
+       "zh-cn": "闹够了没有！真红奋力膝击，造成<NumGreen>1</>次<Guang>光属性异能伤害</>，并获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>。",
+       "ja": "「いい加減にして！」渾身の膝蹴りを放ち、<Guang>光異能ダメージ</>を<NumGreen>1</>回与え、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>を獲得する。",
+       "ko": "그만 좀 해! 신쿠가 니킥을 날려 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>를 획득한다.",
+       "zh-tw": "鬧夠了沒有！真紅奮力膝擊，造成1次光屬性異能傷害，並獲得「桀驁鬥志」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Breaching Tactics",
+       "zh-cn": "破袭战术",
+       "ja": "突破戦術",
+       "ko": "돌파 전술",
+       "zh-tw": "破襲戰術"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Lone Stride",
+       "zh-cn": "独行",
+       "ja": "独歩",
+       "ko": "고독",
+       "zh-tw": "獨行"
+      },
+      "brief": {
+       "en": "<TextHLT>Charge Enhancement</>: Grants off-field characters the same amount of Charge when the active character gains Ultimate Energy. While Shinku is active and in Charge state, each trigger deals AoE DMG equal to 400% of ATK (scales with Basic Attack level, reaching <NumGreen>863.6%</> at level 11), and increases her ATK by 5% for 30s, up to 10 stacks. Cooldown: 1s.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：当场上角色获得终结能量时，后台角色将获得等量充能。真红位于前台且处于盈蓄期间时，每次触发都会造成 400%*攻击力 的范围伤害（倍率跟随普通攻击技能等级成长，11级成长至<NumGreen>863.6%</>），并使自身攻击力提升 5%，持续 30 秒，最多叠加 10 层。此效果有1秒冷却。",
+       "ja": "<TextHLT>「充蓄」強化</>：操作キャラが終結エネルギーを獲得する時、待機中のキャラも同量のチャージを獲得する。真紅を操作中で、かつ充蓄状態中の時、発動するたびに攻撃力の400％にあたる範囲ダメージを与え（倍率は通常攻撃のスキルレベルに応じて増加し、レベル11で<NumGreen>863.6％</>まで増加する）、自身の攻撃力+5％。30秒持続、最大10スタックまで、クールダウン1秒。",
+       "ko": "<TextHLT>「차지」 강화</>: 필드 내 캐릭터가 울트에너지를 획득할 시, 필드 밖 캐릭터도 같은 양의 충전을 획득한다. 신쿠가 필드에 있으며 차지 상태이면, 발동할 때마다 400%×공격력의 광역 피해를 주고 (배율은 일반 공격의 스킬 레벨에 따라 늘어나며 스킬 레벨이 11일 때 <NumGreen>863.6%</>까지 늘어난다), 자신의 공격력이 5% 증가한다.(30초 지속, 최대 10중첩, 쿨타임 1초)",
+       "zh-tw": "「盈蓄」強化：當場上角色獲得終結能量時，後台角色將獲得等量充能。真紅位於前台且處於盈蓄期間時，每次觸發都會造成 400%*攻擊力 的範圍傷害（倍率跟隨普通攻擊技能等級成長，11級成長至863.6%），並使自身攻擊力提升 5%，持續 30 秒，最多疊加 10 層。此效果有1秒冷卻。"
+      },
+      "full": {
+       "en": "<TextHLT>Charge Enhancement</>: Grants off-field characters the same amount of Charge when the active character gains Ultimate Energy. While Shinku is active and in Charge state, each trigger deals AoE DMG equal to 400% of ATK (scales with Basic Attack level, reaching <NumGreen>863.6%</> at level 11), and increases her ATK by 5% for 30s, up to 10 stacks. Cooldown: 1s.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：当场上角色获得终结能量时，后台角色将获得等量充能。真红位于前台且处于盈蓄期间时，每次触发都会造成 400%*攻击力 的范围伤害（倍率跟随普通攻击技能等级成长，11级成长至<NumGreen>863.6%</>），并使自身攻击力提升 5%，持续 30 秒，最多叠加 10 层。此效果有1秒冷却。",
+       "ja": "<TextHLT>「充蓄」強化</>：操作キャラが終結エネルギーを獲得する時、待機中のキャラも同量のチャージを獲得する。真紅を操作中で、かつ充蓄状態中の時、発動するたびに攻撃力の400％にあたる範囲ダメージを与え（倍率は通常攻撃のスキルレベルに応じて増加し、レベル11で<NumGreen>863.6％</>まで増加する）、自身の攻撃力+5％。30秒持続、最大10スタックまで、クールダウン1秒。",
+       "ko": "<TextHLT>「차지」 강화</>: 필드 내 캐릭터가 울트에너지를 획득할 시, 필드 밖 캐릭터도 같은 양의 충전을 획득한다. 신쿠가 필드에 있으며 차지 상태이면, 발동할 때마다 400%×공격력의 광역 피해를 주고 (배율은 일반 공격의 스킬 레벨에 따라 늘어나며 스킬 레벨이 11일 때 <NumGreen>863.6%</>까지 늘어난다), 자신의 공격력이 5% 증가한다.(30초 지속, 최대 10중첩, 쿨타임 1초)",
+       "zh-tw": "「盈蓄」強化：當場上角色獲得終結能量時，後台角色將獲得等量充能。真紅位於前台且處於盈蓄期間時，每次觸發都會造成 400%*攻擊力 的範圍傷害（倍率跟隨普通攻擊技能等級成長，11級成長至863.6%），並使自身攻擊力提升 5%，持續 30 秒，最多疊加 10 層。此效果有1秒冷卻。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Lone Stride",
+       "zh-cn": "独行",
+       "ja": "独歩",
+       "ko": "고독",
+       "zh-tw": "獨行"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Wrathscale",
+       "zh-cn": "逆鳞",
+       "ja": "逆鱗",
+       "ko": "역린",
+       "zh-tw": "逆鱗"
+      },
+      "brief": {
+       "en": "Increases Ultimate DMG against non-Boss enemies by <NumGreen>50%</>.",
+       "zh-cn": "真红的「极轨终结」对非Boss目标造成的伤害提升<NumGreen>50%</>。",
+       "ja": "真紅の「EXレール終結」がボス以外のターゲットに与えるダメージ+<NumGreen>50％</>。",
+       "ko": "신쿠가 「울티메이트」로 보스가 아닌 목표에게 주는 피해가 <NumGreen>50%</> 증가한다.",
+       "zh-tw": "真紅的「極軌終結」對非Boss目標造成的傷害提升50%。"
+      },
+      "full": {
+       "en": "Increases Ultimate DMG against non-Boss enemies by <NumGreen>50%</>.",
+       "zh-cn": "真红的「极轨终结」对非Boss目标造成的伤害提升<NumGreen>50%</>。",
+       "ja": "真紅の「EXレール終結」がボス以外のターゲットに与えるダメージ+<NumGreen>50％</>。",
+       "ko": "신쿠가 「울티메이트」로 보스가 아닌 목표에게 주는 피해가 <NumGreen>50%</> 증가한다.",
+       "zh-tw": "真紅的「極軌終結」對非Boss目標造成的傷害提升50%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Wrathscale",
+       "zh-cn": "逆鳞",
+       "ja": "逆鱗",
+       "ko": "역린",
+       "zh-tw": "逆鱗"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Menacing Gaze",
+       "zh-cn": "威慑凝视",
+       "ja": "見切り竜眼",
+       "ko": "위압적 응시",
+       "zh-tw": "威懾凝視"
+      },
+      "brief": {
+       "en": "Enters the <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> state when Shinku remains active in battle for more than 2s without actively initiating an attack, gaining stacks every second. Grants her <NumGreen>1</> additional stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> whenever Shinku successfully performs a Critical Dodge while this state is active.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> stacks up to <NumGreen>8</> times. Switching characters removes the state and all stacks.\nEnds <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> when Shinku initiates an attack and hits, causing her to perform Instant Strike and deal bonus DMG in addition to the original attack. Each stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> increases this bonus DMG by <NumGreen>100%</> (scales with Basic Attack level, reaching <NumGreen>215.9%</> at level 11) and grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>, and Cycle Energy.",
+       "zh-cn": "当真红在场上超过2秒未主动发动攻击时进入<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>状态，每秒叠加层数。状态期间，真红每次成功发动极限闪避额外获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>层数上限为<NumGreen>8</>，切换角色移除状态和层数。\n真红主动发动攻击命中时解除<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>状态，进行「即瞬猛袭」，在原本的攻击之外附带额外伤害。每有一层<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>，额外伤害增加<NumGreen>100%</>（倍率跟随普通攻击技能等级成长，11级成长至<NumGreen>215.9%</>），伴随获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>及环合值。",
+       "ja": "フィールド上で2秒間攻撃を行わないと、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>に入り、毎秒スタックする。効果時間中、極限回避を発動するたび、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>を追加+<NumGreen>1</>スタック獲得する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>は最大<NumGreen>8</>スタックまで。キャラを切り替えると解除され、スタック数はリセットされる。\n攻撃を行って命中すると、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>が解除され、「刹那の猛撃」が発動して本来の攻撃に追加ダメージを付与する。<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>1スタックあたり、追加ダメージ+<NumGreen>100％</>（倍率は通常攻撃のスキルレベルに応じて増加し、レベル11で<NumGreen>215.9％</>まで増加する）。同時に<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>および連環値を獲得する。",
+       "ko": "신쿠가 필드에 있는 상태에서 2초 이상 공격을 발동하지 않을 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 상태가 되고 매초마다 중첩을 축적한다. 해당 상태에 있는 동안, 신쿠는 극한 회피를 성공적으로 발동할 때마다 추가로 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</>를 <NumGreen>1중첩</> 획득한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</>의 중첩 상한은 <NumGreen>8중첩</>이며, 캐릭터 전환 시 상태와 중첩 모두 제거된다.\n신쿠가 공격을 발동하여 적을 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 상태가 해제되며, 「찰나의 맹습」으로 원래의 공격 외에 추가 피해를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 중첩당 추가 피해가 <NumGreen>100%</> 증가하고 (배율은 일반 공격의 스킬 레벨에 따라 늘어나며 스킬 레벨이 11일 때 <NumGreen>215.9%</>까지 늘어난다), <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>과 사이클 수치도 획득한다.",
+       "zh-tw": "當真紅在場上超過2秒未主動發動攻擊時進入「威懾凝視」狀態，每秒疊加層數。狀態期間，真紅每次成功發動極限閃避額外獲得1層「威懾凝視」。\n「威懾凝視」層數上限為8，切換角色移除狀態和層數。\n真紅主動發動攻擊命中時解除「威懾凝視」狀態，進行「即瞬猛襲」，在原本的攻擊之外附帶額外傷害。每有一層「威懾凝視」，額外傷害增加100%（倍率跟隨普通攻擊技能等級成長，11級成長至215.9%），伴隨獲得「桀驁鬥志」、「清醒邊緣」及環合值。"
+      },
+      "full": {
+       "en": "Enters the <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> state when Shinku remains active in battle for more than 2s without actively initiating an attack, gaining stacks every second. Grants her <NumGreen>1</> additional stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> whenever Shinku successfully performs a Critical Dodge while this state is active.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> stacks up to <NumGreen>8</> times. Switching characters removes the state and all stacks.\nEnds <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> when Shinku initiates an attack and hits, causing her to perform Instant Strike and deal bonus DMG in addition to the original attack. Each stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">Menacing Gaze</> increases this bonus DMG by <NumGreen>100%</> (scales with Basic Attack level, reaching <NumGreen>215.9%</> at level 11) and grants <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">Defiant Spirit</>, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">Fading Reason</>, and Cycle Energy.",
+       "zh-cn": "当真红在场上超过2秒未主动发动攻击时进入<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>状态，每秒叠加层数。状态期间，真红每次成功发动极限闪避额外获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>层数上限为<NumGreen>8</>，切换角色移除状态和层数。\n真红主动发动攻击命中时解除<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>状态，进行「即瞬猛袭」，在原本的攻击之外附带额外伤害。每有一层<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「威慑凝视」</>，额外伤害增加<NumGreen>100%</>（倍率跟随普通攻击技能等级成长，11级成长至<NumGreen>215.9%</>），伴随获得<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「桀骜斗志」</>、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「清醒边缘」</>及环合值。",
+       "ja": "フィールド上で2秒間攻撃を行わないと、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>に入り、毎秒スタックする。効果時間中、極限回避を発動するたび、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>を追加+<NumGreen>1</>スタック獲得する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>は最大<NumGreen>8</>スタックまで。キャラを切り替えると解除され、スタック数はリセットされる。\n攻撃を行って命中すると、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>が解除され、「刹那の猛撃」が発動して本来の攻撃に追加ダメージを付与する。<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「見切り竜眼」</>1スタックあたり、追加ダメージ+<NumGreen>100％</>（倍率は通常攻撃のスキルレベルに応じて増加し、レベル11で<NumGreen>215.9％</>まで増加する）。同時に<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「反逆の闘志」</>、<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「正気の境目」</>および連環値を獲得する。",
+       "ko": "신쿠가 필드에 있는 상태에서 2초 이상 공격을 발동하지 않을 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 상태가 되고 매초마다 중첩을 축적한다. 해당 상태에 있는 동안, 신쿠는 극한 회피를 성공적으로 발동할 때마다 추가로 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</>를 <NumGreen>1중첩</> 획득한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</>의 중첩 상한은 <NumGreen>8중첩</>이며, 캐릭터 전환 시 상태와 중첩 모두 제거된다.\n신쿠가 공격을 발동하여 적을 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 상태가 해제되며, 「찰나의 맹습」으로 원래의 공격 외에 추가 피해를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuWatch\">「위압적 응시」</> 중첩당 추가 피해가 <NumGreen>100%</> 증가하고 (배율은 일반 공격의 스킬 레벨에 따라 늘어나며 스킬 레벨이 11일 때 <NumGreen>215.9%</>까지 늘어난다), <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuQEnergy\">「야성의 투지」</>, <hot textstyle=\"TextEXPL\" param=\"nouns&ShinkuRageEEnergy\">「일말의 이성」</>과 사이클 수치도 획득한다.",
+       "zh-tw": "當真紅在場上超過2秒未主動發動攻擊時進入「威懾凝視」狀態，每秒疊加層數。狀態期間，真紅每次成功發動極限閃避額外獲得1層「威懾凝視」。\n「威懾凝視」層數上限為8，切換角色移除狀態和層數。\n真紅主動發動攻擊命中時解除「威懾凝視」狀態，進行「即瞬猛襲」，在原本的攻擊之外附帶額外傷害。每有一層「威懾凝視」，額外傷害增加100%（倍率跟隨普通攻擊技能等級成長，11級成長至215.9%），伴隨獲得「桀驁鬥志」、「清醒邊緣」及環合值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Menacing Gaze",
+       "zh-cn": "威慑凝视",
+       "ja": "見切り竜眼",
+       "ko": "위압적 응시",
+       "zh-tw": "威懾凝視"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "ShinkuQEnergy",
+    "en": {
+     "title": "Defiant Spirit",
+     "desc": "Special Energy required to cast Crimson Fury. Gained only when Shinku's attacks hit."
+    },
+    "zh-cn": {
+     "title": "桀骜斗志",
+     "desc": "释放「极轨终结：沸血赤红」所需的特殊充能，仅可真红攻击命中获得"
+    },
+    "ja": {
+     "title": "反逆の闘志",
+     "desc": "「EXレール終結：爆熱竜炎」の発動に必要な特殊エネルギー。真紅の攻撃命中時にのみ獲得できる。"
+    },
+    "ko": {
+     "title": "야성의 투지",
+     "desc": "「울티메이트: 들끓는 적염」 발동에 필요한 특수 충전, 오직 신쿠의 공격 명중을 통해서만 획득할 수 있다"
+    },
+    "zh-tw": {
+     "title": "桀驁鬥志",
+     "desc": "釋放「極軌終結：沸血赤紅」所需的特殊充能，僅可真紅攻擊命中獲得"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ShinkuRageEEnergy",
+    "en": {
+     "title": "Fading Reason",
+     "desc": "Energy required to cast Scarlet Descent. Gained when Shinku's attacks hit during Surging Crimson."
+    },
+    "zh-cn": {
+     "title": "清醒边缘",
+     "desc": "释放「变轨技能：天降赤锋」所需的能量，「升腾之赤」期间真红攻击命中获得"
+    },
+    "ja": {
+     "title": "正気の境目",
+     "desc": "「バイレールスキル：紅蓮の急襲」の発動に必要なエネルギー。「逆鱗解放」の効果時間中、攻撃が命中すると獲得できる。"
+    },
+    "ko": {
+     "title": "일말의 이성",
+     "desc": "「바이레일 스킬: 적염 강림」 발동에 필요한 에너지, 「적염 해방」 기간 동안 신쿠의 공격 명중 시 획득 가능"
+    },
+    "zh-tw": {
+     "title": "清醒邊緣",
+     "desc": "釋放「變軌技能：天降赤鋒」所需的能量，「升騰之赤」期間真紅攻擊命中獲得"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ShinkuWatch",
+    "en": {
+     "title": "Menacing Gaze",
+     "desc": "Enters the Menacing Gaze state when Shinku is active in battle for more than 2s without actively initiating an attack, gaining stacks every second. Grants her <NumGreen>1</> additional stack of Menacing Gaze whenever Shinku successfully performs a Critical Dodge while this state is active.\nEnds Menacing Gaze when Shinku initiates an attack and hits, causing her to perform Instant Strike and deal bonus DMG in addition to the original attack. Each stack of Menacing Gaze increases this bonus DMG by <NumGreen>100%</> (scales with Basic Attack level, reaching <NumGreen>215.9%</> at level 11) and grants Defiant Spirit, Fading Reason, and Cycle Energy."
+    },
+    "zh-cn": {
+     "title": "威慑凝视",
+     "desc": "当真红在场上超过2秒未主动发动攻击时可进入，每秒叠加层数。当处于「威慑凝视」状态下时，真红每次成功发动极限闪避额外获得<NumGreen>1</>层「威慑凝视」。\n真红主动发动攻击命中时解除「威慑凝视」状态，进行「即瞬猛袭」，在原本的攻击之外附带额外伤害。每有一层「威慑凝视」，额外伤害增加<NumGreen>100%</>（倍率跟随普通攻击技能等级成长，11级成长至<NumGreen>215.9%</>），伴随获得「桀骜斗志」、「清醒边缘」及环合值。"
+    },
+    "ja": {
+     "title": "見切り竜眼",
+     "desc": "フィールド上で2秒間攻撃を行わないと発動でき、毎秒スタックする。「見切り竜眼」の効果時間中、極限回避を発動するたび、「見切り竜眼」を追加+<NumGreen>1</>スタック獲得する。\n攻撃を行って命中すると、「見切り竜眼」が解除され、「刹那の猛撃」が発動して本来の攻撃に追加ダメージを付与する。「見切り竜眼」1スタックあたり、追加ダメージ+<NumGreen>100％</>（倍率は通常攻撃のスキルレベルに応じて増加し、レベル11で<NumGreen>215.9％</>まで増加する）。同時に「反逆の闘志」、「正気の境目」および連環値を獲得する。"
+    },
+    "ko": {
+     "title": "위압적 응시",
+     "desc": "신쿠가 필드에 있는 상태에서 2초 이상 공격을 발동하지 않을 시 이 상태가 되고 매초마다 중첩을 축적한다. 「위압적 응시」 상태에 있는 동안, 신쿠는 극한 회피를 성공적으로 발동할 때마다 추가로 「위압적 응시」를 <NumGreen>1중첩</> 획득한다.\n신쿠가 공격을 발동하여 적을 명중하면 「위압적 응시」 상태가 해제되며, 「찰나의 맹습」으로 원래의 공격 외에 추가 피해를 준다. 「위압적 응시」 중첩당 추가 피해가 <NumGreen>100%</> 증가하고 (배율은 일반 공격의 스킬 레벨에 따라 늘어나며 스킬 레벨이 11일 때 <NumGreen>215.9%</>까지 늘어난다), 「야성의 투지」, 「일말의 이성」과 사이클 수치도 획득한다."
+    },
+    "zh-tw": {
+     "title": "威懾凝視",
+     "desc": "當真紅在場上超過2秒未主動發動攻擊時可進入，每秒疊加層數。當處於「威懾凝視」狀態下時，真紅每次成功發動極限閃避額外獲得1層「威懾凝視」。\n真紅主動發動攻擊命中時解除「威懾凝視」狀態，進行「即瞬猛襲」，在原本的攻擊之外附帶額外傷害。每有一層「威懾凝視」，額外傷害增加100%（倍率跟隨普通攻擊技能等級成長，11級成長至215.9%），伴隨獲得「桀驁鬥志」、「清醒邊緣」及環合值。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ShinkuRage",
+    "en": {
+     "title": "Surging Crimson",
+     "desc": "Consumes all Defiant Spirit to enter this special state. Replaces Special Combat Arts with Tidal Assault and High-Speed Breach with Scarlet Descent while in Surging Crimson. Increases DMG dealt and Resistance to Interruptions, boosts Movement, and lasts for <NumGreen>13</>s. The state ends when switching characters."
+    },
+    "zh-cn": {
+     "title": "升腾之赤",
+     "desc": "真红消耗所有「桀骜斗志」进入的特殊状态，期间「普通攻击：特种格斗术」替换为「普通攻击：惊骇急袭」，「变轨技能：高速突破」替换为「变轨技能：天降赤锋」，造成的伤害和抗打断能力提升，移动能力大幅提升，持续<NumGreen>13</>秒，切换角色后退出。"
+    },
+    "ja": {
+     "title": "逆鱗解放",
+     "desc": "全ての「反逆の闘志」を消費して突入する特殊状態。この期間中、「通常攻撃：真紅流・格闘術」が「通常攻撃：瞬華」へ、「バイレールスキル：竜牙突」が「バイレールスキル：紅蓮の急襲」へと変化する。与ダメージとよろめき耐性が増加し、動力が大幅に向上する（<NumGreen>13</>秒持続）。キャラを切り替えると解除される。"
+    },
+    "ko": {
+     "title": "적염 해방",
+     "desc": "신쿠가 모든 「야성의 투지」를 소모해 진입하는 특수 상태. 해당 기간 동안 「일반 공격: 특수 격투술」이 「일반 공격: 공포의 급습」으로 대체된다. 「바이레일 스킬: 고속 돌파」가 「바이레일 스킬: 적염 강림」으로 대체된다. 주는 피해와 경직 저항력이 상승하고, 이동 능력이 대폭 상승한다. <NumGreen>13초</> 지속되며, 캐릭터를 전환하면 상태가 해제된다."
+    },
+    "zh-tw": {
+     "title": "升騰之赤",
+     "desc": "真紅消耗所有「桀驁鬥志」進入的特殊狀態，期間「普通攻擊：特種格鬥術」替換為「普通攻擊：驚駭急襲」，「變軌技能：高速突破」替換為「變軌技能：天降赤鋒」，造成的傷害和抗打斷能力提升，移動能力大幅提升，持續13秒，切換角色後退出。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Shinku_01",
+    "name": {
+     "en": "Sneaking a Break",
+     "zh-cn": "偶尔摸鱼",
+     "ja": "適度な息抜き",
+     "ko": "가끔씩 월급루팡",
+     "zh-tw": "偶爾摸魚"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Shinku increases dish prices by <Green2>0.3</> Fons for every 3 Beverage Tags on dishes.",
+       "zh-cn": "真红上阵店铺后上架菜品包含3个饮料标签，该店的菜品售价额外增加<Green2>0.3</>方斯。",
+       "ja": "真紅がいる店舗で陳列されたメニューにドリンクタグが3つ含まれる場合、その店のメニュー単価が追加で+<Green2>0.3</>ファンス",
+       "ko": "신쿠가 배치된 가게의 진열된 메뉴에 음료 태그가 3개 붙어있으면, 해당 가게의 메뉴 판매가가 추가로 <Green2>0.3폰즈</> 인상된다.",
+       "zh-tw": "真紅上陣店鋪後上架餐點包含3個飲料標籤，該店的餐點售價額外增加0.3方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Shinku reduces Ingredient Consumption Rate by <Green2>1%</>.",
+       "zh-cn": "真红上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "真紅がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "신쿠가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "真紅上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Shinku increases dish prices by <Green2>0.3</> Fons for every 3 Beverage Tags on dishes.",
+       "zh-cn": "真红上阵店铺后上架菜品包含3个饮料标签，该店的菜品售价额外增加<Green2>0.3</>方斯。",
+       "ja": "真紅がいる店舗で陳列されたメニューにドリンクタグが3つ含まれる場合、その店のメニュー単価が追加で+<Green2>0.3</>ファンス",
+       "ko": "신쿠가 배치된 가게의 진열된 메뉴에 음료 태그가 3개 붙어있으면, 해당 가게의 메뉴 판매가가 추가로 <Green2>0.3폰즈</> 인상된다.",
+       "zh-tw": "真紅上陣店鋪後上架餐點包含3個飲料標籤，該店的餐點售價額外增加0.3方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Shinku reduces Ingredient Consumption Rate by <Green2>1%</>.",
+       "zh-cn": "真红上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "真紅がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "신쿠가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "真紅上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Shinku increases dish prices by <Green2>3%</> for every 3 Beverage Tags on dishes.",
+       "zh-cn": "真红上阵店铺后上架菜品包含3个饮料标签，该店的菜品售价额外增加<Green2>3%</>。",
+       "ja": "真紅がいる店舗で陳列されたメニューにドリンクタグが3つ含まれる場合、その店のメニュー単価が追加で+<Green2>3％</>",
+       "ko": "신쿠가 배치된 가게의 진열된 메뉴에 음료 태그가 3개 붙어있으면, 해당 가게의 메뉴 판매가가 추가로 <Green2>3%</> 증가한다.",
+       "zh-tw": "真紅上陣店鋪後上架餐點包含3個飲料標籤，該店的餐點售價額外增加3%。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Shinku_02",
+    "name": {
+     "en": "Always Up for a Challenge",
+     "zh-cn": "处处好胜",
+     "ja": "負けず嫌い",
+     "ko": "불타는 승부욕",
+     "zh-tw": "處處好勝"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Spend an additional <Green2>2</> City Stamina in Little Sparrow: Mahjong Inferno mode, or an additional <Green2>6</> City Stamina in Little Sparrow: Riichi Mahjong mode, and receive corresponding rewards for spending more Stamina.",
+       "zh-cn": "「小小麻雀」中「血流麻将」模式将额外消耗<Green2>2</>点都市活力，「立直麻将」模式将额外消耗<Green2>6</>点都市活力，并获得对应奖励。",
+       "ja": "「雀荘ジャン」の「血流麻雀」モードではシティスタミナを追加で<Green2>2</>Pt消費し、「リーチ麻雀」モードではシティスタミナを追加で<Green2>6</>Pt消費して、対応する報酬を獲得する。",
+       "ko": "「마쨩」의 「혈류마작」 모드에서 도시 활력제를 추가로 <Green2>2P</>, 「리치마작」 모드에서 도시 활력제를 추가로 <Green2>6P</> 소모하고 상응하는 보상을 획득한다.",
+       "zh-tw": "「小小麻雀」中「血流麻將」模式將額外消耗2點都市活力，「立直麻將」模式將額外消耗6點都市活力，並獲得對應獎勵。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Spend an additional <Green2>1</> City Stamina in Little Sparrow: Mahjong Inferno mode, or an additional <Green2>3</> City Stamina in Little Sparrow: Riichi Mahjong mode, and receive corresponding rewards for spending more Stamina.",
+       "zh-cn": "「小小麻雀」中「血流麻将」模式将额外消耗<Green2>1</>点都市活力，「立直麻将」模式将额外消耗<Green2>3</>点都市活力，并获得对应奖励。",
+       "ja": "「雀荘ジャン」の「血流麻雀」モードではシティスタミナを追加で<Green2>1</>Pt消費し、「リーチ麻雀」モードではシティスタミナを追加で<Green2>3</>Pt消費して、対応する報酬を獲得する。",
+       "ko": "「마쨩」의 「혈류마작」 모드에서 도시 활력제를 추가로 <Green2>1P</>, 「리치마작」 모드에서 도시 활력제를 추가로 <Green2>3P</> 소모하고 상응하는 보상을 획득한다.",
+       "zh-tw": "「小小麻雀」中「血流麻將」模式將額外消耗1點都市活力，「立直麻將」模式將額外消耗3點都市活力，並獲得對應獎勵。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

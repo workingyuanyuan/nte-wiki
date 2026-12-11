@@ -9,7 +9,8 @@
 # Then run pipeline/build_pages.py, which puts the official Simplified game text into the
 # archive and voice line pages and the Outfits tables, and writes the lists of those pages
 # (characters/archives.md, characters/voices.md), the anomaly pages
-# (anomalies/) and the item and achievement lists (items/) from their records in every language.
+# (anomalies/), the item and achievement lists (items/) and systems/life-skills from their records
+# in every language.
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms (支援技能, 角色資料).
 
 import glob
@@ -146,7 +147,7 @@ if __name__ == '__main__':
     files = sorted(glob.glob(base + '/**/*.md', recursive=True))
     # Archive pages carry each language's own game text; pipeline/build_pages.py writes the
     # Simplified Chinese ones from the Simplified game data, so they are not converted here.
-    files = [f for f in files if not re.search(r'/characters/[^/]+/(archive|voice)\.md$|/characters/(archives|voices)\.md$|/anomalies/|/items/|/community/|/systems/index\.md$', f)]
+    files = [f for f in files if not re.search(r'/characters/[^/]+/(archive|voice)\.md$|/characters/(archives|voices)\.md$|/anomalies/|/items/|/community/|/systems/(index|life-skills)\.md$', f)]
     for f in files:
         page(f, os.path.relpath(f, base))
     print(len(files), 'pages written to', os.path.join(root, 'zh-cn'))

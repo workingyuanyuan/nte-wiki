@@ -52,6 +52,16 @@ sources:
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Cozy Velvet, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1057_1
+  - title: Everness, Akane Rin page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1057
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Akane Rin, official character art: a girl with long blonde hair in a side ponytail, in a white short-sleeved shirt and a blue tie](/art/characters/akane-rin.webp)
@@ -80,16 +90,26 @@ sources:
 
 ## Skills
 
-Akane Rin builds String Energy with Stringblade and sets either single-target Overtone or area Reverb Field via Rhythm Wave to relay Basic Attacks, then spends 30 String Energy on Synced Resonance while using Sonic Boom's two-stage Solo Cadenza window.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Stringblade, Stage Dive, Critical Riposte: Featherblade Reverb | Stringblade performs up to four Lakshana attacks, generating String Energy up to 30 whenever Akane Rin deals damage. Stage Dive plunges from mid-air for area Lakshana DMG. Critical Riposte: Featherblade Reverb triggers after a Critical Dodge, dealing Lakshana DMG and preserving Stringblade's combo stage. |
-| Skill | Rhythm Wave, Synced Resonance | Press Rhythm Wave to inflict Overtone on one target, or hold to deploy a Reverb Field; both relay Basic Attacks and Featherblade Reverb with bonus damage, and only one can exist. At 30 String Energy, cast Synced Resonance to consume it for massive damage while invincible. |
-| Ultimate | Sonic Boom | Deals multi-hit area Lakshana DMG and enters Solo Cadenza with increased interruption resistance, independent of Overtone and Reverb Field. Can be manually recast once before Solo Cadenza expires to deal area damage and end the state early. Generates Ultimate Energy while out of combat. |
-| Support Skill | Altered Chord | Strikes the strings with a powerful strum, dealing one instance of Lakshana DMG. |
-| Passive 1 | Perfect Pitch | Remora Enhancement: After the team first triggers Remora, periodically applies Remora to targets with Overtone or inside Reverb Field until leaving combat. Reapplying Remora triggers extra Lakshana DMG counting as Redirect Skill DMG, scaling up with each target's remaining Remora duration. |
-| Passive 2 | Starlit Anthem | Increases Akane Rin's ATK after casting Sonic Boom. This effect does not stack and resets its duration when triggered again. |
+| Basic Attack | Stringblade | Wields her weapon and performs up to 4 consecutive attacks, dealing Lakshana DMG and generating String Energy upon hitting a target. |
+| Basic Attack | Stage Dive | Press Basic Attack while airborne to plunge, dealing 1 instance of Lakshana DMG in an area upon impact. Increases DMG based on fall height, by up to 100%. |
+| Basic Attack | Critical Riposte: Featherblade Reverb | Triggers when pressing Basic Attack after a Critical Dodge, dealing Lakshana DMG. Preserves Stringblade's combo instance when Stringblade is used within a certain time after casting Featherblade Reverb. |
+| Skill | Rhythm Wave | Offers two casting methods for Akane Rin's Redirect Skill.<br>Inflicts Overtone on the target when pressed. Relays Akane Rin's Basic Attack DMG over long range to the target affected by Overtone.<br>Deploys Reverb Field when held. Relays Akane Rin's Basic Attack DMG to all targets within Reverb Field.<br>Allows only one Overtone or Reverb Field to exist on the field at a time. |
+| Ultimate | Sonic Boom | Casts the first instance of Sonic Boom, dealing massive Lakshana DMG to enemies within the target area and entering Solo Cadenza. Increases her Resistance to Interruptions while the state is active.<br>Allows the second instance to be cast by pressing Sonic Boom again at any time after Solo Cadenza has been active for 4s, ending Solo Cadenza early, dealing massive Lakshana DMG to enemies within the target area. Requires the second instance to be cast manually. Does not automatically cast the second instance when Solo Cadenza ends. The second instance becomes unavailable if not cast before Solo Cadenza ends.<br>Solo Cadenza functions independently of Overtone and Reverb Field and does not remove or replace either effect. |
+| Support Skill | Altered Chord | Deals Lakshana DMG. |
+| Passive Skill 1 | Perfect Pitch | Causes Overtone and Reverb Field to periodically apply Remora to their respective targets for the rest of combat after the team triggers Remora for the first time.<br>Deals additional Lakshana DMG when the team reapplies Remora to an affected target. Increases this DMG based on the target's remaining Remora duration, up to a set limit. Tracks the trigger interval separately for each target. |
+| Passive Skill 2 | Starlit Anthem | Increases Akane Rin's ATK by 20% for 20s after casting Ultimate. This effect does not stack. Resets the duration when triggered again. |
+| Character Traits | Play It by Ear | In the open world, Akane Rin can freely play the guitar. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| String Energy | Akane Rin's exclusive energy. Ranges from 0 to 30. Generated whenever she deals DMG to a target. Synced Resonance consumes 30 energy when it hits a target. |
+| Overtone | Attaches to a single enemy. Relays Basic Attack DMG to the marked target over long range. |
+| Reverb Field | A field deployed on the battlefield that relays Basic Attack DMG to enemies within range. |
+| Solo Cadenza | Casts the first instance of Sonic Boom and enters Solo Cadenza for 20s. Increases Resistance to Interruptions by 75% while the state is active. Allows the second instance to be cast by pressing Sonic Boom again at any time after Solo Cadenza has been active for 4s, ending Solo Cadenza early. Requires the second instance to be cast manually. Does not cast the second instance automatically when Solo Cadenza ends. The second instance becomes unavailable if not cast before Solo Cadenza ends.<br>Solo Cadenza functions independently of Overtone and Reverb Field and does not remove or replace either effect. |
 
 ## Growth
 
@@ -135,11 +155,23 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Off the Clock | Bond Lvl 10 with Akane Rin | "If it's not worth doing, don't bother. If it is, do the bare minimum." |
 | House Special | Pukaland Fest Special Gift Pack, sent by mail after the update of 2026-10-21 to players who created a character before Version 1.4 ended | "Ask away—but order a drink first." |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Stringblade
+
+<strong>Stringblade</strong>
+
+Performs up to 4 consecutive attacks using an electric guitar and Feathered Sound Blade, dealing Lakshana DMG. Generates String Energy whenever Akane Rin deals DMG to a target. String Energy has a cap of 30.
+
+<strong>Stage Dive</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Lakshana DMG in an area upon impact. Increases DMG based on fall height, by up to 100%.
+
+<strong>Critical Riposte: Featherblade Reverb</strong>
+
+Triggers when pressing Basic Attack after a Critical Dodge. Blasts the target with Feathered Sound Blade, dealing Lakshana DMG. Preserves Stringblade's combo stage when Stringblade is used within a certain time after casting Featherblade Reverb.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -152,6 +184,26 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Rhythm Wave
 
+Offers two casting methods for Akane Rin's Rhythm Wave.
+
+Press: Inflicts Overtone on the target for 25s and deals Lakshana DMG. Causes Overtone to resonate when Akane Rin launches a Basic Attack, relaying this attack over long range to the affected target and increasing the DMG Ratio of the relayed Stringblade or Featherblade Reverb by a certain amount.
+
+Hold: Deploys a Reverb Field for 25s and deals Lakshana DMG to enemies within range. Causes Reverb Field to resonate when Akane Rin performs a Basic Attack, relaying this attack through the field to deal 1 instance of Basic Attack DMG to all enemies within range and increasing the DMG of the relayed Stringblade or Featherblade Reverb by an additional amount.
+
+Allows only one Overtone or Reverb Field to exist at a time. Replaces the existing form when a new form is successfully established. Shares the same cooldown between both casting methods and allows either form to be selected again once the cooldown ends.
+
+Press Redirect Skill to cast Synced Resonance when String Energy reaches 30 and an active Overtone or Reverb Field is present. Triggers different enhanced effects based on the current form:
+
+Overtone: deals 1 instance of massive single-target Lakshana DMG to the affected target.
+
+Reverb Field: deals 1 instance of massive Lakshana DMG to enemies within range.
+
+Consumes 30 String Energy when Synced Resonance hits and consumes none if it misses. Preserves the existing Overtone or Reverb Field without refreshing its remaining duration. Grants Akane Rin invincibility and immunity to hitstun while casting Synced Resonance.
+
+Synced Resonance has no independent cooldown and does not affect Rhythm Wave's normal cooldown.
+
+Prevents Synced Resonance from being cast when neither Overtone nor Reverb Field is active, requiring pressing or holding Rhythm Wave to establish a form first.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Overtone DMG Ratio & String Energy Gained | 360%, 6 | 388.8%, 6 | 419.9%, 6 | 453.5%, 6 | 489.8%, 6 | 529%, 6 | 571.3%, 6 | 617%, 6 | 666.3%, 6 | 719.6%, 6 | 777.2%, 6 | 839.4%, 6 | 906.5%, 6 |
@@ -160,6 +212,14 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 | Reverb Field: Synced Resonance DMG Ratio | 1012.5% | 1093.5% | 1181% | 1275.5% | 1377.5% | 1487.7% | 1606.7% | 1735.2% | 1874.1% | 2024% | 2185.9% | 2360.8% | 2549.6% |
 
 ### Ultimate: Sonic Boom
+
+Casts the first instance of Sonic Boom, dealing multiple instances of massive Lakshana DMG to enemies within the target area and entering Solo Cadenza for 20s. Increases her Resistance to Interruptions while the state is active.
+
+Allows the second instance to be cast by pressing Sonic Boom again at any time after Solo Cadenza has been active for 4s, ending Solo Cadenza early, dealing 1 instance of massive Lakshana DMG to enemies within the target area. Requires the second instance to be cast manually. Does not automatically cast the second instance when Solo Cadenza ends. The second instance becomes unavailable if not cast before Solo Cadenza ends.
+
+Solo Cadenza functions independently of Overtone and Reverb Field and does not remove or replace either effect.
+
+Grants Akane Rin 3 Ultimate Energy per second while she is out of combat.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -170,9 +230,27 @@ Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Altered Chord
 
+Strikes the strings with a powerful strum, dealing 1 instance of Lakshana DMG.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio & String Energy Gained | 200%, 4 | 216%, 4 | 233.3%, 4 | 251.9%, 4 | 272.1%, 4 | 293.9%, 4 | 317.4%, 4 | 342.8%, 4 | 370.2%, 4 | 399.8%, 4 | 431.8%, 4 | 466.3%, 4 | 503.6%, 4 |
+
+### Passive Skill 1: Perfect Pitch
+
+Remora Enhancement: Grants Akane Rin an enhancement that lasts until she leaves combat after the team triggers Remora for the first time. Applies Remora to the target affected by Overtone and to all enemies within Reverb Field every 3s.
+
+Deals Lakshana DMG (counts as Redirect Skill DMG) equal to 150% of Akane Rin's ATK whenever the team reapplies Remora to an affected target. Increases this DMG by 20% for each 1s of Remora duration remaining on the target, up to 160%.
+
+Calculates each target's remaining Remora duration independently. Triggers this DMG no more than once per target every 1s.
+
+### Passive Skill 2: Starlit Anthem
+
+Increases Akane Rin's ATK by 20% for 20s after casting Sonic Boom. This effect does not stack. Resets the duration when triggered again.
+
+### Character Traits: Play It by Ear
+
+In the open world, Akane Rin can pick up her guitar at any time and play whatever melody comes to mind.
 
 ## Mechanics in detail
 
@@ -184,16 +262,11 @@ Ultimate Energy Cost: 100 at every level.
 - Overtone links Akane Rin and the enemy with a golden thread, and her Basic Attacks reach that enemy at any distance; in the open world they reach it from 100 meters away.[^1]
 - Synced Resonance in Overtone form damages only the enemy with Overtone; other enemies, however close, take none.[^1]
 - Inside a Reverb Field, every Basic Attack damages the enemies in the field whether Akane Rin stands inside or outside it.[^1]
-- Synced Resonance in Reverb Field form damages every enemy in the field.[^1]
-- Synced Resonance can be cast only while Overtone or a Reverb Field exists: once it has expired, full String Energy is not enough.[^1]
-- Overtone and Reverb Field last 25 seconds, and casting Synced Resonance any number of times does not end them.[^1]
 - Basic Attacks relayed through Overtone gain a 40% multiplier increase against the target; those relayed through a Reverb Field gain a 60% damage increase against enemies in it. The two count in different multipliers.[^1]
 - Starlit Anthem raises Akane Rin's ATK by 20% for 20 seconds after the Ultimate's first stage.[^1]
 - The second stage becomes available 4 seconds after the first. It ends the interruption resistance of Solo Cadenza but not the ATK bonus.[^1]
 - The time left for the second stage is shown on the guitar on the left of the screen; it can be cast until the strings run out.[^1]
 - After the first stage, attacks build Ultimate Energy again; the second stage does not hold it back.[^1]
-- Once the team has triggered Remora, Overtone or the Reverb Field applies Remora every 3 seconds.[^1]
-- Perfect Pitch's extra damage rises by 20% for each second of Remora the target has left, up to 8 seconds (160%).[^1]
 - Remora lasts 5 seconds, so a reapplication every 3 seconds finds 2 seconds left, worth 40%; with [Hathor](/characters/hathor/) on the team Remora lasts 12 seconds, 9 seconds are left, and the full 160% applies.[^1]
 - The pull of Shade Capsules on a held Rhythm Wave covers about a quarter of a Beyond the Rails arena.[^1]
 

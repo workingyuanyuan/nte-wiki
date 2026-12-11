@@ -4,10 +4,11 @@
 # pages cite (1.5.4). Used for the zh-tw text that everness.info lacks (../SOURCES.md, Game text);
 # only what neither source has is converted from the Simplified text (build_records.to_tw).
 #
-#   python3 pipeline/nte_assets.py     # fetch the two files below into pipeline/cache/nte-assets/<commit>/
+#   python3 pipeline/nte_assets.py     # fetch the files below into pipeline/cache/nte-assets/<commit>/
 #
-# Only two files are fetched, once: Localization/zh-Hant/game.json and Localization/zh-Hans/game.json
-# at COMMIT. Nothing else of the repository is read.
+# Only these files are fetched, once: Localization/<lang>/game.json for zh-Hant and zh-Hans (game text)
+# and for en, ja and ko (only the UI labels of the skill slots, `ui_labels`), at COMMIT. Nothing else of
+# the repository is read.
 #
 # Mapping (every rule must hold, else the string is not taken from here):
 #   - a key derived from the record's id first (ST_Achievement/<id>_Title, ST_Manual/ManualVision_<id>_des,
@@ -32,6 +33,9 @@ SOURCE_URL = f'{REPO}/blob/{COMMIT}/Localization/zh-Hant/game.json'
 RAW = 'https://raw.githubusercontent.com/Waifus-Grace/NTE_Assets/{commit}/Localization/{lang}/game.json'
 DIR = os.path.join(os.path.dirname(__file__), 'cache', 'nte-assets', COMMIT)
 LANGS = ('zh-Hans', 'zh-Hant')
+UI_LANGS = ('en', 'ja', 'ko')
+# The repository's file for each page language.
+UI_FILE = {'en': 'en', 'zh-tw': 'zh-Hant', 'zh-cn': 'zh-Hans', 'ja': 'ja', 'ko': 'ko'}
 
 # Source titles in each page language, for the pages whose Traditional Chinese text comes from here.
 TITLE = {
@@ -43,6 +47,21 @@ TITLE = {
 }
 
 
+# Source titles of the UI text files (the slot labels), in each page language.
+UI_TITLE = {
+    'en': 'NTE_Assets, game UI text (Localization/{f}, commit {c}, game version {v})',
+    'zh-tw': 'NTE_Assets，遊戲介面文字（Localization/{f}，commit {c}，遊戲版本 {v}）',
+    'zh-cn': 'NTE_Assets，游戏界面文字（Localization/{f}，commit {c}，游戏版本 {v}）',
+    'ja': 'NTE_Assets、ゲームUIテキスト（Localization/{f}、commit {c}、ゲームバージョン{v}）',
+    'ko': 'NTE_Assets, 게임 UI 텍스트(Localization/{f}, commit {c}, 게임 버전 {v})',
+}
+
+
+def ui_sources(lang):
+    # [(title, url)] of the five UI text files, in the page language; the zh-Hant file is SOURCE_URL.
+    return [(UI_TITLE[lang].format(f=f, c=COMMIT[:7], v=VERSION), ui_url(k)) for k, f in UI_FILE.items()]
+
+
 def source_title(lang):
     return TITLE[lang].format(c=COMMIT[:7], v=VERSION)
 
@@ -52,7 +71,7 @@ def path(lang):
 
 
 def fetch():
-    for lang in LANGS:
+    for lang in LANGS + UI_LANGS:
         dst = path(lang)
         if os.path.exists(dst):
             continue
@@ -65,6 +84,25 @@ def fetch():
         open(dst + '.part', 'wb').write(data)
         os.replace(dst + '.part', dst)
         print('fetched', url)
+
+
+def ui_url(lang):
+    # The file the UI labels of one page language come from, at the pinned commit.
+    return f'{REPO}/blob/{COMMIT}/Localization/{UI_FILE[lang]}/game.json'
+
+
+def ui_labels(keys):
+    # {key: {page language: text}} from the namespace ST_Ui; stops on a missing, empty or placeholder label.
+    files = {lang: json.load(open(path(f), encoding='utf-8'))['ST_Ui'] for lang, f in UI_FILE.items()}
+    out = {}
+    for k in keys:
+        out[k] = {}
+        for lang, ui in files.items():
+            t = norm(ui.get(k))
+            if PLACEHOLDER.search(t):
+                sys.exit(f'NTE_Assets {UI_FILE[lang]} ST_Ui/{k}: no label ({t!r})')
+            out[k][lang] = t
+    return out
 
 
 def norm(s):

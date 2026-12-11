@@ -242,5 +242,398 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1046"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Appraisal - Severance</>",
+       "zh-cn": "<Title>普通攻击：鉴痕·断</>",
+       "ja": "<Title>通常攻撃：鑑痕・断</>",
+       "ko": "<Title>일반 공격: 흔적 감정·단</>",
+       "zh-tw": "普通攻擊：鑒痕·斷"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>。",
+       "ja": "<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Channels energy through the weapon, performing up to <NumGreen>5</> consecutive attacks that deal <Guang>Cosmos DMG</>.",
+       "zh-cn": "零挥动武器牵引能量，进行至多<NumGreen>5</>段的连续攻击，造成<Guang>光属性异能伤害</>。",
+       "ja": "零が武器を振るいながらエネルギーを引き寄せ、最大<NumGreen>5</>段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。",
+       "ko": "제로가 무기를 휘둘러 에너지를 끌어모으고 최대 <NumGreen>5단</> 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "零揮動武器牽引能量，進行至多5段的連續攻擊，造成光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Appraisal - Severance",
+       "zh-cn": "鉴痕·断",
+       "ja": "鑑痕・断",
+       "ko": "흔적 감정·단",
+       "zh-tw": "鑒痕·斷"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Appraisal - Break</>",
+       "zh-cn": "<Title>普通攻击：鉴痕·破</>",
+       "ja": "<Title>通常攻撃：鑑痕・破</>",
+       "ko": "<Title>일반 공격: 흔적 감정·파</>",
+       "zh-tw": "普通攻擊：鑒痕·破"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>。",
+       "ja": "<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields the weapon mid-air and plunges, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "零在空中挥动武器，并迅速下落冲击地面，落地时造成<NumGreen>1</>次范围性的<Guang>光属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "零は空中で武器を振るいながら急降下し、その衝撃で<Guang>光異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "제로가 공중에서 무기를 휘두르며 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "零在空中揮動武器，並迅速落下衝擊地面，落地時造成1次範圍性的光屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Appraisal - Break",
+       "zh-cn": "鉴痕·破",
+       "ja": "鑑痕・破",
+       "ko": "흔적 감정·파",
+       "zh-tw": "鑒痕·破"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Flash of Inspiration</>",
+       "zh-cn": "<Title>极限反击：一瞬灵感</>",
+       "ja": "<Title>極限反撃：一瞬の霊感</>",
+       "ko": "<Title>극한 반격: 찰나의 영감</>",
+       "zh-tw": "極限反擊：一瞬靈感"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</> with Basic Attacks after a Critical Dodge.",
+       "zh-cn": "触发极限闪避后普通攻击，造成<Guang>光属性异能伤害</>。",
+       "ja": "極限回避の直後に通常攻撃を行うと、<Guang>光異能ダメージ</>を与える。",
+       "ko": "극한 회피 발동 후 일반 공격으로 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "觸發極限閃避後普通攻擊，造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when using Appraisal - Severance after a Critical Dodge. Seizes the opening from the enemy's missed attack and swings the weapon to counter, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> to an area and reducing Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：鉴痕·断」触发。零抓住敌人攻击落空的破绽挥动武器进行反击，造成<NumGreen>1</>次范围性的<Guang>光属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：鑑痕・断」を使用すると発動。零は敵の攻撃が外れた隙を突いて反撃し、<Guang>光異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 흔적 감정·단」을 시전 시 발동된다. 적이 공격 실패 후 드러내는 빈틈을 노렸다가 무기를 휘둘러 반격해 광역 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：鑒痕·斷」觸發。零抓住敵人攻擊落空的破綻揮動武器進行反擊，造成1次範圍性的光屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Flash of Inspiration",
+       "zh-cn": "极限反击：一瞬灵感",
+       "ja": "極限反撃：一瞬の霊感",
+       "ko": "극한 반격: 찰나의 영감",
+       "zh-tw": "極限反擊：一瞬靈感"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Appraise and Engrave",
+       "zh-cn": "铭隙鉴刻",
+       "ja": "鑑痕の極み",
+       "ko": "틈새 감정",
+       "zh-tw": "銘隙鑒刻"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>, dealing an additional instance of <Guang>Cosmos DMG</> to the first enemy hit that is not higher level than the caster.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>，对命中的第1个不高于自身等级的敌人造成额外1次<Guang>光属性异能伤害</>。",
+       "ja": "<Guang>光異能ダメージ</>を与える。自身よりレベルが高くない敵に命中した場合、追加でもう一度<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 주고, 명중된 적 중 자신의 레벨 이하인 첫 번째 적에게 추가 <Guang>빛속성 이능력 피해</>를 1회 준다.",
+       "zh-tw": "造成光屬性異能傷害，對命中的第1個不高於自身等級的敵人造成額外1次光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Opening, exposed! Performs <NumGreen>3</> consecutive weapon strikes. Leaps into the air to charge. Fires an Esper Cannon that deals <NumGreen>1</> instance of <Guang>Cosmos DMG</> to an area. Deals an additional <NumGreen>1</> instance of <Guang>Cosmos DMG</> to the first enemy hit whose level is below Zero's own level.",
+       "zh-cn": "破绽，于此揭露！零连续挥动武器造成<NumGreen>3</>段伤害并跃至空中蓄力，发射一枚「异能炮」，造成<NumGreen>1</>次范围性的<Guang>光属性异能伤害</>，并对命中的第一个等级低于零自身等级的敌人额外造成<NumGreen>1</>次<Guang>光属性异能伤害</>。",
+       "ja": "隙あり！零が連続で武器を振り、最大<NumGreen>3</>段の連続攻撃を行う。その後、空中に飛び上がり、力を溜めて「異能砲」を発射し、<Guang>光異能</>の範囲ダメージを<NumGreen>1</>回与える。さらに、最初に命中した自身よりレベルの低い敵に、追加で<Guang>光異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "빈틈을 파헤쳐 주지! 제로가 연속으로 무기를 휘두르며 <NumGreen>3단</> 피해를 주고, 공중 비상해 차지 후 「이능력 캐논」 1발을 발사하여 광역 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준 후, 처음으로 명중한 레벨이 제로보다 낮은 적에게 추가 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "破綻，於此揭露！零連續揮動武器造成3段傷害並躍至空中蓄力，發射一枚「異能炮」，造成1次範圍性的光屬性異能傷害，並對命中的第一個等級低於零自身等級的敵人額外造成1次光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Appraise and Engrave",
+       "zh-cn": "铭隙鉴刻",
+       "ja": "鑑痕の極み",
+       "ko": "틈새 감정",
+       "zh-tw": "銘隙鑒刻"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Divide by Zero",
+       "zh-cn": "奇零除尽",
+       "ja": "奇零退散",
+       "ko": "완벽 제거",
+       "zh-tw": "奇零除盡"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>。",
+       "ja": "<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Sweeps away the unseen lines that connect the Nexus in a dance of blades. Deals multiple instances of <Guang>Cosmos DMG</> to an area.",
+       "zh-cn": "将只有自己能看见的连结奇点之线——以舞动般的剑法一扫俱尽，造成多次范围性的<Guang>光属性异能伤害</>。",
+       "ja": "自分にしか見えない奇点を結ぶ線を剣で一掃し、<Guang>光異能</>の範囲ダメージを複数回与える。",
+       "ko": "나에게만 보이는 특이점을 잇는 선. 춤추는 듯한 검술로 모두 휩쓸어 광역 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "將只有自己能看見的連結奇點之線——以舞動般的劍法一掃俱盡，造成多次範圍性的光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Divide by Zero",
+       "zh-cn": "奇零除尽",
+       "ja": "奇零退散",
+       "ko": "완벽 제거",
+       "zh-tw": "奇零除盡"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Rift Blossom",
+       "zh-cn": "绽裂",
+       "ja": "裂断",
+       "ko": "파열",
+       "zh-tw": "綻裂"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>。",
+       "ja": "<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Slashes through space and detonates a rift, dealing <NumGreen>2</> instances of <Guang>Cosmos DMG</> to an area.",
+       "zh-cn": "以宛同切割空间之势发动斩击，引爆破绽的裂隙，造成<NumGreen>2</>次范围性的<Guang>光属性异能伤害</>。",
+       "ja": "空間への斬撃で亀裂を作り出し、<Guang>光異能</>の範囲ダメージを<NumGreen>2</>回与える。",
+       "ko": "공간을 가를 듯 베어내 빈틈이 드러난 균열을 폭발시킨다. 광역 <Guang>빛속성 이능력 피해</>를 <NumGreen>2회</> 준다.",
+       "zh-tw": "以宛同切割空間之勢發動斬擊，引爆破綻的裂隙，造成2次範圍性的光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Rift Blossom",
+       "zh-cn": "绽裂",
+       "ja": "裂断",
+       "ko": "파열",
+       "zh-tw": "綻裂"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Appraiser",
+       "zh-cn": "鉴定师",
+       "ja": "鑑定士",
+       "ko": "감정사",
+       "zh-tw": "鑒定師"
+      },
+      "brief": {
+       "en": "<TextHLT>Charge Enhancement</>: Restores HP equal to 50% of Zero's Base ATK when the active character gains Ultimate Energy.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：当前驻场角色获得终结能量时，基于零基础攻击力的50%回复生命。",
+       "ja": "<TextHLT>「充蓄」強化</>：出撃中のキャラが終結エネルギーを獲得した際、零の基礎攻撃力の50％相当分のHPを回復する。",
+       "ko": "<TextHLT>「차지」 강화</>: 현재 출전한 캐릭터가 울트에너지를 획득하면, 제로 기본 공격력의 50%만큼 HP를 회복한다.",
+       "zh-tw": "「盈蓄」強化：當前駐場角色獲得終結能量時，基於零基礎攻擊力的50%恢復生命。"
+      },
+      "full": {
+       "en": "<TextHLT>Charge Enhancement</>: Restores HP equal to 50% of Zero's Base ATK when the active character gains Ultimate Energy.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：当前驻场角色获得终结能量时，基于零基础攻击力的50%回复生命。",
+       "ja": "<TextHLT>「充蓄」強化</>：出撃中のキャラが終結エネルギーを獲得した際、零の基礎攻撃力の50％相当分のHPを回復する。",
+       "ko": "<TextHLT>「차지」 강화</>: 현재 출전한 캐릭터가 울트에너지를 획득하면, 제로 기본 공격력의 50%만큼 HP를 회복한다.",
+       "zh-tw": "「盈蓄」強化：當前駐場角色獲得終結能量時，基於零基礎攻擊力的50%恢復生命。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Appraiser",
+       "zh-cn": "鉴定师",
+       "ja": "鑑定士",
+       "ko": "감정사",
+       "zh-tw": "鑒定師"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Anomaly Perception",
+       "zh-cn": "异象感知力",
+       "ja": "異象感知能力",
+       "ko": "이상 감지력",
+       "zh-tw": "異象感知力"
+      },
+      "brief": {
+       "en": "Increases Divide by Zero's damage by <NumGreen>25%</>.",
+       "zh-cn": "「极轨终结：奇零除尽」造成的伤害提升<NumGreen>25%</>。",
+       "ja": "「EXレール終結：奇零退散」の与ダメージ+<NumGreen>25％</>",
+       "ko": "「울티메이트: 완벽 제거」로 주는 피해가 <NumGreen>25%</> 증가한다.",
+       "zh-tw": "「極軌終結：奇零除盡」造成的傷害提升25%。"
+      },
+      "full": {
+       "en": "Ultimate: Divide by Zero damage increases by <NumGreen>25%</>.",
+       "zh-cn": "「极轨终结：奇零除尽」造成的伤害提升<NumGreen>25%</>。",
+       "ja": "「EXレール終結：奇零退散」の与ダメージ+<NumGreen>25％</>",
+       "ko": "「울티메이트: 완벽 제거」로 주는 피해가 <NumGreen>25%</> 증가한다.",
+       "zh-tw": "「極軌終結：奇零除盡」造成的傷害提升25%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Anomaly Perception",
+       "zh-cn": "异象感知力",
+       "ja": "異象感知能力",
+       "ko": "이상 감지력",
+       "zh-tw": "異象感知力"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [],
+  "city": [
+   {
+    "id": "City_Ability_palyer_01",
+    "name": {
+     "en": "Five-Star Paragon",
+     "zh-cn": "五星好人",
+     "ja": "超イイやつ",
+     "ko": "미담의 주인공",
+     "zh-tw": "五星好人"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases Affection gained from Gifts by <Green2>5%</> when Bond Level is <Green2>4</> or below.",
+       "zh-cn": "当角色羁遇等级为<Green2>4</>级及以下时，赠送礼物增加的好感值提高<Green2>5%</>。",
+       "ja": "キャラの絆レベルが<Green2>4</>以下の場合、プレゼントで獲得する好感度+<Green2>5％</>",
+       "ko": "캐릭터 인연 레벨이 <Green2>Lv.4</> 이하일 경우, 선물하기로 얻는 호감도가 <Green2>5%</> 상승한다.",
+       "zh-tw": "當角色羈遇等級為4級及以下時，贈送禮物增加的好感值提高5%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases Affection gained from Gifts by <Green2>5%</> when Bond Level is <Green2>5</> or below.",
+       "zh-cn": "当角色羁遇等级为<Green2>5</>级及以下时，赠送礼物增加的好感值提高<Green2>5%</>。",
+       "ja": "キャラの絆レベルが<Green2>5</>以下の場合、プレゼントで獲得する好感度+<Green2>5％</>",
+       "ko": "캐릭터 인연 레벨이 <Green2>Lv.5</> 이하일 경우, 선물 증정을 통해 획득하는 호감도가 <Green2>5%</> 증가한다.",
+       "zh-tw": "當角色羈遇等級為5級及以下時，贈送禮物增加的好感值提高5%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Increases Affection gained from Gifts by <Green2>5%</> when Bond Level is <Green2>6</> or below.",
+       "zh-cn": "当角色羁遇等级为<Green2>6</>级及以下时，赠送礼物增加的好感值提高<Green2>5%</>。",
+       "ja": "キャラの絆レベルが<Green2>6</>以下の場合、プレゼントで獲得する好感度+<Green2>5％</>",
+       "ko": "캐릭터 인연 레벨이 <Green2>Lv.6</> 이하일 경우, 선물 증정을 통해 획득하는 호감도가 <Green2>5%</> 증가한다.",
+       "zh-tw": "當角色羈遇等級為6級及以下時，贈送禮物增加的好感值提高5%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Increases Affection gained from Gifts by <Green2>5%</> when Bond Level is <Green2>7</> or below.",
+       "zh-cn": "当角色羁遇等级为<Green2>7</>级及以下时，赠送礼物增加的好感值提高<Green2>5%</>。",
+       "ja": "キャラの絆レベルが<Green2>7</>以下の場合、プレゼントで獲得する好感度+<Green2>5％</>",
+       "ko": "캐릭터 인연 레벨이 <Green2>Lv.7</> 이하일 경우, 선물 증정을 통해 획득하는 호감도가 <Green2>5%</> 증가한다.",
+       "zh-tw": "當角色羈遇等級為7級及以下時，贈送禮物增加的好感值提高5%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Increases Affection gained from Gifts by <Green2>5%</> when Bond Level is <Green2>8</> or below.",
+       "zh-cn": "当角色羁遇等级为<Green2>8</>级及以下时，赠送礼物增加的好感值提高<Green2>5%</>。",
+       "ja": "キャラの絆レベルが<Green2>8</>以下の場合、プレゼントで獲得する好感度+<Green2>5％</>",
+       "ko": "캐릭터 인연 레벨이 <Green2>Lv.8</> 이하일 경우, 선물 증정을 통해 획득하는 호감도가 <Green2>5%</> 증가한다.",
+       "zh-tw": "當角色羈遇等級為8級及以下時，贈送禮物增加的好感值提高5%。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

@@ -8,7 +8,7 @@ aliases:
   - 시스템
 appliesTo: Version 1.5
 caveat: Dates and times follow the global official site in UTC+8; mainland China has its own schedule.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: -1
 sources:
@@ -33,6 +33,7 @@ sources:
 - [Bosses](/systems/bosses/)
 - [Endgame modes](/systems/endgame/)
 - [Mini-games](/systems/minigames/)
+- [Life Skills](/systems/life-skills/)
 - [Vehicles](/systems/vehicles/)
 - [Sea Angler and Bagel](/systems/sea-angler-bagel/)
 - [Properties and Anomaly Furniture](/systems/properties/)
