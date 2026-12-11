@@ -67,8 +67,18 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc game data 1.5.4, item list in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 'Everness, outfit pages in Traditional Chinese (example: Untouched by Rain, read 2026-12-09)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1074_2
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Exe, official character art: a young man with long, untidy black hair and pale blue eyes, in an open white coat with a black shoulder strap and a striped blue tie](/art/characters/exe.webp)
@@ -96,17 +106,15 @@ sources:
 
 ## Skills
 
-Exe gains Frames by landing hits and spends 10 Frames on each Digital Echo, a clone that attacks beside him. His Rating, from B up to SSS, speeds up Frame gain; his Ultimate opens Shader Compile, in which every attack of his can spend Frames on Echoes. All DMG Exe deals counts as Summon DMG.
-
-| Slot | Skills | What they do |
-| --- | --- | --- |
-| Basic Attack | Brute-Force Hacking, Vertical Breach, Network Penetration, Zero-Latency Response, Fast Track, Signal Jam | Brute-Force Hacking directs the Hand of Y in up to five hits of Chaos DMG; the last can spend Frames on 1 Digital Echo. Holding Basic Attack during it casts Network Penetration, which during Shader Compile locks onto the non-Boss enemy with the lowest HP, executes it below 15% HP and extends Shader Compile by 2s. Vertical Breach plunges from midair, with up to 100% more DMG from height. The Critical Riposte Zero-Latency Response hits twice, reduces Break, gains Frames and can spend them on 1 Digital Echo, up to 3 during Shader Compile. Out of combat, Fast Track travels between two electronic screens Exe hacks while aiming, and Signal Jam (hold Basic Attack) jams nearby signals and hacks screens. |
-| Skill | Data Exfiltration | Deals several hits of Chaos DMG and spends Exe's current Frames on up to 5 Digital Echoes, up to 10 during Shader Compile. |
-| Ultimate | Mesh Collision | Deals heavy area Chaos DMG, spends current Frames on up to 10 Digital Echoes and enters Shader Compile for 15s. During Shader Compile, Exe resists Interruptions better, and his Basic Attack, Skill, Support Skill and Ultimate all spend Frames on Digital Echoes. |
-| Support Skill | Remote Control | Binds the target with data streams and deals 1 hit of Chaos DMG on entering the field; can spend Frames on 1 Digital Echo, up to 3 during Shader Compile. |
-| Passive 1 | Extra Score | Nova Enhancement: when any team member triggers Nova, Exe's Rating rises straight to SS if it is lower. |
-| Passive 2 | Burst Overclock | Each Digital Echo hit that deals DMG cuts the Skill's cooldown by 1s, until less than 2s remain. Each time an allied summon deals DMG, Exe gains a stack of 2.5% DMG Bonus, at most 2 per summon and 4 in all, until the battle ends. |
-| Trait | Quantization Algorithm | Rating rises with hits, Critical Dodges, Parry Attacks and every Esper Cycle the team triggers, through five levels: B, A, S, SS and SSS. Higher levels gain Frames faster. From B up, Rating decays over time, and it drops whenever Exe is hit. |
+| Slot | Skills |
+| --- | --- |
+| Basic Attack | Brute-Force Hacking, Vertical Breach, Network Penetration, Zero-Latency Response, Fast Track, Signal Jam |
+| Skill | Data Exfiltration |
+| Ultimate | Mesh Collision |
+| Support Skill | Remote Control |
+| Passive Skill 1 | Extra Score |
+| Passive Skill 2 | Burst Overclock |
+| Character Traits | Quantization Algorithm |
 
 ## Growth
 

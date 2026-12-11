@@ -46,6 +46,16 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1039.json
   - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: Everness, Fadia page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1039
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Fadia, official character art: a woman with long purple hair in a dark dress](/art/characters/fadia.webp)
@@ -75,16 +85,25 @@ The box gives one of six characters of the player's choice: Sakiri, Baicang, Hat
 
 ## Skills
 
-Fadia redirects a portion of damage taken by teammates to herself while above 1 HP, sharing incoming damage if reduced to 1 HP. Her Skill links an enemy to share damage she takes, and losing enough HP charges and empowers her Ultimate.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Wordless Rejection, All Eyes on Me, Falling Contempt, Critical Riposte: Evasion Trigger | Wordless Rejection strikes up to five times, Falling Contempt plunges from midair, and Critical Riposte: Evasion Trigger counters after a Critical Dodge to reduce Break. All Eyes on Me redirects teammate damage to Fadia above 1 HP and shares damage taken at 1 HP. |
-| Skill | Existence | Deals area Psyche DMG and inflicts Destructive Experience on the enemy with the highest Max HP in range. While active, that target takes a share of the damage Fadia receives until the effect expires, its Redirection DMG cap is reached, or both leave combat. |
-| Ultimate | Agony to Euphoria | Enters Lilith state, dealing six Mental DMG hits and restoring HP; recasting Wordless Rejection performs up to five Mental DMG follow-up attacks. Losing HP to the Destructive Threshold refills its energy and boosts its damage and healing until Lilith state ends or another action interrupts it. |
-| Support Skill | Outsider | Swings her cross shield to deal one instance of Psyche DMG to an area. |
-| Passive 1 | Furnace of Guilt | Provides a Nova Enhancement that lets all allies drain Max HP from the target when Nova ends, up to a cap based on Fadia's base Max HP, restoring both parties' stats upon leaving combat. |
-| Passive 2 | Denial and Plunder | Increases the team's Max HP while Fadia is in the team. |
+| Basic Attack | Wordless Rejection | Deals Psyche DMG. |
+| Basic Attack | All Eyes on Me | Shares damage with allies while Fadia's HP is above 1. Distributes incoming damage among surviving allies when Fadia's HP equals 1. |
+| Basic Attack | Falling Contempt | Deals Psyche DMG. |
+| Basic Attack | Critical Riposte: Evasion Trigger | Deals Psyche DMG. |
+| Skill | Existence | Deals Psyche DMG and inflicts Destructive Experience on the enemy with the highest Max HP. |
+| Ultimate | Agony to Euphoria | Enters Lilith state, dealing 6 instances of Mental DMG and restoring HP. Performs up to 5 follow-up attacks while in Lilith state, each dealing Mental DMG.<br>Fully restores the Ultimate's energy when lost HP reaches the Destructive Threshold. Increases the damage and HP restored when casting the Ultimate with lost HP greater than or equal to the Destructive Threshold. |
+| Support Skill | Outsider | Deals Psyche DMG. |
+| Passive Skill 1 | Furnace of Guilt | Nova Enhancement: Allows all allies to drain Max HP from the target when Nova ends. The target loses Max HP equal to 200% of Fadia's base Max HP, and each ally gains Max HP equal to 10% of Fadia's base Max HP. Total drained cannot exceed 50% of Fadia's base Max HP. Restores both parties' stats upon exiting combat. |
+| Passive Skill 2 | Denial and Plunder | Like a baby yearning for nourishment from mommy. When Fadia is in the team, increases team max HP by 10%. |
+| Character Traits | Queen Charming | Allows Fadia to receive special gifts from shopkeepers who take a liking to her while exploring the city. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Destructive Experience | A special effect that Fadia attaches to the target. Causes the target to share a percentage of the damage Fadia takes during the duration. |
+| Lilith | Changes her Attack form and unleashes 5 hits that deal Mental DMG. |
 
 ## Growth
 
@@ -113,11 +132,29 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 
 The English game text of Resonance 6 says 10% ATK; the Chinese, Japanese and Korean game texts say 10% Max HP.
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Wordless Rejection
+
+<strong>Wordless Rejection</strong>
+
+Swings her cross shield and performs up to 5 consecutive attacks, dealing Psyche DMG.
+
+<strong>All Eyes on Me</strong>
+
+When Fadia's current HP is greater than 1, she redirects a portion of damage taken by her teammates to herself before any shield mitigation is applied. Redirected damage cannot be further redistributed.
+
+Once Fadia's current HP drops to 1, she ceases to redirect damage. At this point, if Fadia receives damage, she will share it with surviving teammates before any shield mitigation, and will absorb the remaining damage herself.
+
+<strong>Falling Contempt</strong>
+
+Swings her cross shield in the air and plunges, dealing 1 instance of Psyche DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Evasion Trigger</strong>
+
+Triggers when casting Wordless Rejection after a Critical Dodge. Charges toward the target at high speed and deals 1 instance of Psyche DMG to an area, reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -133,6 +170,12 @@ Cycle Energy: 44 at every level; Redirection DMG Ratio: 50% at every level.
 
 ### Skill: Existence
 
+Come, have a taste of this. Deals 1 instance of Psyche DMG to an area and inflicts Destructive Experience on the enemy with the highest Max HP in the area for a period.
+
+During the duration, when Fadia takes damage, the target shares a percentage of the damage taken.
+
+Destructive Experience ends when the duration expires, when the Redirection DMG taken by the target reaches its cap, or when the target and Fadia leave combat.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 1.6%+2.5%+2.5% Max HP | 1.7%+2.7%+2.7% Max HP | 1.9%+2.9%+2.9% Max HP | 2%+3.1%+3.1% Max HP | 2.2%+3.4%+3.4% Max HP | 2.4%+3.7%+3.7% Max HP | 2.5%+4%+4% Max HP | 2.7%+4.3%+4.3% Max HP | 3%+4.6%+4.6% Max HP | 3.2%+5%+5% Max HP | 3.5%+5.4%+5.4% Max HP | 3.7%+5.8%+5.8% Max HP | 4%+6.3%+6.3% Max HP |
@@ -140,6 +183,12 @@ Cycle Energy: 44 at every level; Redirection DMG Ratio: 50% at every level.
 Destructive Experience Duration: 15s at every level; Redirection DMG Ratio: 200% at every level; Redirection DMG Cap: 8% Max HP at every level.
 
 ### Ultimate: Agony to Euphoria
+
+Without pain, life closes in on itself. Enters Lilith state, dealing 6 instances of Mental DMG and restoring HP. Recasts Wordless Rejection while in Lilith state to perform up to 5 follow-up attacks, each dealing Mental DMG.
+
+Fully restores the energy of Agony to Euphoria when lost HP reaches the Destructive Threshold. Increases the damage and HP restored by Agony to Euphoria when it is cast with lost HP greater than or equal to the Destructive Threshold.
+
+Exits Lilith state when the duration ends, all 5 follow-up attacks are performed, characters are switched, or other skills of Fadia are used.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,6 +205,8 @@ Destructive Experience Duration: 15s at every level; Redirection DMG Ratio: 200%
 HP Recovery: 15% at every level; Lilith Duration: 5s at every level; Healing Increased To: 30% at every level; Damage Increase: 30% at every level; CD: 30s at every level; Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Outsider
+
+Swings her cross shield, dealing 1 instance of Psyche DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

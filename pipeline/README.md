@@ -1,6 +1,6 @@
 # The pipeline: game text from records, and writers' references
 
-Read this before running a script in this folder, translating a page into Japanese or Korean, or adding a portrait. `../AGENTS.md` holds the rules and the commands every change needs; `../SOURCES.md` the sources; each script's header says what it reads and writes.
+Read this before running a script in this folder, translating a page into Japanese or Korean, adding a portrait, or changing the skin. `../AGENTS.md` holds the rules and the commands every change needs; `../SOURCES.md` the sources; each script's header says what it reads and writes.
 
 ## Commands
 
@@ -15,8 +15,10 @@ pnpm scout read <BV id>   # a guide's description, tags, pinned comment with its
 # game text from records (after any zh-tw change, in this order; no slug = everything)
 python3 pipeline/fetch_nanoka.py                                              # nanoka.cc files to pipeline/cache/
 CHROMIUM=<chrome-headless-shell> node pipeline/fetch_everness.mjs $(python3 pipeline/everness_keys.py)   # Traditional Chinese
-python3 pipeline/nte_assets.py                                                # NTE_Assets zh-Hant and zh-Hans game.json at the pinned commit, once
-python3 pipeline/build_records.py [slug ...]                                  # records/
+CHROMIUM=<chrome-headless-shell> node pipeline/fetch_everness.mjs --skills <id ...>   # the skill tab of released characters' pages, one at a time
+python3 pipeline/nte_assets.py                                                # NTE_Assets game.json (zh-Hant, zh-Hans; en, ja, ko for UI labels) at the pinned commit, once
+uv run --with opencc-python-reimplemented pipeline/build_records.py [slug ...]   # records/ (skill text needs NTE_Assets, hence OpenCC)
+uv run --with opencc-python-reimplemented pipeline/build_records.py --skills [slug ...]   # only the `skills` of existing character records
 python3 pipeline/build_records.py --voices [slug ...]                         # records/voices/
 uv run --with opencc-python-reimplemented pipeline/build_records.py --monsters   # records/anomalies.json (after fetch_nanoka.py --monsters)
 uv run --with opencc-python-reimplemented pipeline/build_records.py --lists      # records/lists.json (after fetch_nanoka.py --lists and fetch_everness.mjs)
@@ -27,6 +29,7 @@ python3 pipeline/endgame_pages.py --records                                    #
 python3 pipeline/build_pages.py [slug ...]
 uv run --with opencc-python-reimplemented pipeline/build_community.py         # records/community/ -> community/ in every language (after to-zh-cn.py)
 uv run --with opencc-python-reimplemented pipeline/check_nte_hant.py          # every zh-tw string from NTE_Assets against the mapping rule; counts per kind
+uv run --with opencc-python-reimplemented pipeline/check_skill_text.py        # skill text of the character pages and systems/life-skills against the source files; PASS or each mismatch
 ```
 
 ## Traditional Chinese game text
@@ -56,6 +59,13 @@ uv run --with opencc-python-reimplemented pipeline/check_nte_hant.py          # 
 | `pipeline/`, `records/` | Game text: fetch (`pipeline/cache/`, not committed), records, and the scripts that write it into the pages |
 | `assets/fonts/`, `scripts/subset-font.mjs`, `pipeline/display_fonts.py` | Display font sources with their licences, the subsetter, and the script that makes the Han sources |
 
+## The skin
+
+- The skin is `src/styles/nte.css`. Text drawn with CSS `content` (section names, counters, footnote marks) needs a pattern in check 5 of `scripts/check-dist.mjs`.
+- Display type is Barlow Condensed and Noto Sans Black, cut before every build by `scripts/subset-font.mjs`, which names any heading character the sources lack; `pipeline/display_fonts.py` makes the sources. Body font stacks per script: Fonts, below.
+- Images sit on a rounded card. Screenshots need a wait of about half a second for the entrances, or reduced motion.
+- Overrides: `SiteTitle`, `MarkdownContent`, `ThemeSelect`. The header links the six sections in the sidebar's order, community guides last.
+
 ## Fonts
 
 - Display type (titles, headings, the header) is Barlow Condensed ExtraBold Italic for Latin and numerals and Noto Sans Black for Han, kana and Hangul: TC for English and Traditional Chinese pages, SC, JP and KR for the others (SIL OFL, licences in `assets/fonts/`). `pipeline/display_fonts.py` makes the Noto sources from google/fonts at a pinned revision; `scripts/subset-font.mjs` cuts every source to the characters of titles and headings before every build and writes `public/fonts/display-*.woff2`, which are not committed.
@@ -63,6 +73,7 @@ uv run --with opencc-python-reimplemented pipeline/check_nte_hant.py          # 
 
 ## Japanese and Korean
 
+- On character pages the Skills table (slot labels included), its Terms table, the slot part of the skill details headings and the full skill text are game text written by `build_pages.py` (`set_skills`), and `systems/life-skills` is written whole by `life_skills.py`: a translator leaves them as they are and translates only the rest.
 - Japanese and Korean pages: translated from the English page with the same facts, headings, tables and links; Japanese である調, Korean 한다체. Names come from the Japanese and Korean game data for in-game text and from the official `/jp/` and `/kr/` notices for versions, events, Boards and outfits; a name with neither stays in English. Those notices write UTC+9; the pages keep the UTC+8 times of the English pages. Every page lists the Japanese and Korean counterparts of the notices and data files it cites.
 
 ## What the list scripts leave out

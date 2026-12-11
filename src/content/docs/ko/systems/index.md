@@ -8,7 +8,7 @@ aliases:
   - システム
 appliesTo: 버전 1.5
 caveat: 날짜와 시간은 글로벌 공식 사이트의 UTC+8을 따른다. 중국 본토 서버는 일정이 따로 있다.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: -1
 sources:
@@ -33,6 +33,7 @@ sources:
 - [보스](/ko/systems/bosses/)
 - [엔드 콘텐츠](/ko/systems/endgame/)
 - [미니게임](/ko/systems/minigames/)
+- [도시 스킬](/ko/systems/life-skills/)
 - [탈것](/ko/systems/vehicles/)
 - [바다 낚시꾼과 베이글](/ko/systems/sea-angler-bagel/)
 - [부동산과 이상 가구](/ko/systems/properties/)

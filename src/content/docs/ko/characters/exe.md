@@ -67,8 +67,18 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/item.json
   - title: nanoka.cc 게임 데이터 1.5.4, 한국어 아이템 목록
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
+  - title: NTE_Assets, 게임 UI 텍스트(Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 'Everness, 코스튬 페이지(번체 중국어, 예: 빗속의 영원, 2026-12-09 확인)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1074_2
+  - title: NTE_Assets, 게임 UI 텍스트(Localization/en, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, 게임 UI 텍스트(Localization/zh-Hans, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, 게임 UI 텍스트(Localization/ja, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, 게임 UI 텍스트(Localization/ko, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Exe의 공식 캐릭터 아트: 헝클어진 긴 검은 머리에 옅은 파란 눈의 청년이 앞을 연 흰 코트에 검은 어깨끈을 메고 파란 줄무늬 넥타이를 맸다](/art/characters/exe.webp)
@@ -96,17 +106,15 @@ sources:
 
 ## 스킬
 
-Exe는 공격을 명중시켜 「프레임」을 모으고, 10씩 소모해 자신과 함께 공격하는 분신 「디지털 스펙트럼」을 하나씩 출력한다. 「랭크」는 B부터 SSS까지 오르며, 높을수록 「프레임」이 빨리 모인다. 울티메이트로 「포뮬러 구축」 상태에 들어가면 Exe의 모든 공격이 「프레임」을 소모해 디지털 스펙트럼을 출력할 수 있다. Exe가 주는 모든 피해는 소환체 피해에 속한다.
-
-| 슬롯 | 스킬 | 효과 |
-| --- | --- | --- |
-| 일반 공격 | 물리 계층 침투, 수직 침투, 심층 침투, 극한 반격: 제로 레이턴시, 최단 거리, 신호 교란 | 「물리 계층 침투」는 「Y의 손」을 조종해 최대 5단 암속성 피해를 주며, 마지막 단에서 「프레임」을 소모해 「디지털 스펙트럼」을 1개 출력할 수 있다. 공격 중 일반 공격을 길게 누르면 「심층 침투」가 되며, 「포뮬러 구축」 중에는 보스를 제외하고 HP가 가장 낮은 목표를 포착해 HP가 15% 미만이면 즉시 처치하고 「포뮬러 구축」을 2초 연장한다. 「수직 침투」는 공중에서 내리꽂으며, 낙하 높이에 따라 피해가 최대 100% 오른다. 극한 반격 「제로 레이턴시」는 2회 공격해 붕괴 수치를 깎고 「프레임」을 얻으며, 이를 소모해 「디지털 스펙트럼」을 1개, 「포뮬러 구축」 중에는 최대 3개 출력할 수 있다. 비전투 상태에서 「최단 거리」는 조준 중 해킹한 두 모니터 화면 사이를 이동하고, 「신호 교란」(일반 공격 길게 누르기)은 주변 신호를 교란하고 모니터 화면을 해킹한다. |
-| 바이레일 스킬 | 데이터 브리치 | 여러 번 암속성 피해를 주고, 현재 「프레임」을 소모해 「디지털 스펙트럼」을 최대 5개, 「포뮬러 구축」 중에는 최대 10개 출력한다. |
-| 울티메이트 | 토폴로지 에러 | 범위에 고위력 암속성 피해를 주고, 현재 「프레임」을 소모해 「디지털 스펙트럼」을 최대 10개 출력하며, 15초 동안 「포뮬러 구축」 상태에 들어간다. 이 상태에서는 경직 저항력이 오르고, 일반 공격, 바이레일 스킬, 서포트 스킬, 울티메이트가 모두 「프레임」을 소모해 「디지털 스펙트럼」을 출력한다. |
-| 서포트 스킬 | 원격 제어 | 데이터 흐름으로 목표를 휘감아 등장할 때 암속성 피해를 1회 준다. 「프레임」을 소모해 「디지털 스펙트럼」을 1개, 「포뮬러 구축」 중에는 최대 3개 출력할 수 있다. |
-| 패시브 1 | 보너스 점수 | 「노바」 강화: 파티원 누구든 「노바」를 발동하면, Exe의 「랭크」가 SS 미만일 때 곧바로 SS로 오른다. |
-| 패시브 2 | 임시 오버클럭 | 「디지털 스펙트럼」의 공격이 피해를 줄 때마다 바이레일 스킬 쿨타임이 1초 줄며, 남은 쿨타임이 2초 미만이면 발동하지 않는다. 아군 소환체가 피해를 줄 때마다 Exe는 피해 증가 2.5%를 1중첩 얻으며, 소환체 하나당 최대 2중첩, 합계 최대 4중첩으로 전투가 끝날 때까지 유지된다. |
-| 캐릭터 특성 | 양자화 알고리즘 | 「랭크」는 공격 명중, 극한 회피, 반격기, 그리고 파티가 에스퍼 사이클을 발동할 때마다 오르며, B, A, S, SS, SSS의 5개 등급이 있다. 등급이 높을수록 「프레임」이 빨리 모인다. B등급 이상에서는 시간에 따라 하락하고, Exe가 피격당하면 떨어진다. |
+| 슬롯 | 스킬 |
+| --- | --- |
+| 일반 공격 | 물리 계층 침투, 수직 침투, 심층 침투, 극한 반격: 제로 레이턴시, 최단 거리, 신호 교란 |
+| 바이레일 스킬 | 데이터 브리치 |
+| 울티메이트 | 토폴로지 에러 |
+| 서포트 스킬 | 원격 제어 |
+| 패시브 스킬 1 | 보너스 점수 |
+| 패시브 스킬 2 | 임시 오버클럭 |
+| 캐릭터 특성 | 양자화 알고리즘 |
 
 ## 육성
 

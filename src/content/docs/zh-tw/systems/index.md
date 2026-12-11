@@ -8,7 +8,7 @@ aliases:
   - 시스템
 appliesTo: 1.5 版
 caveat: 日期與時間皆依國際版官網的 UTC+8 為準；中國大陸伺服器另有排程。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: -1
 sources:
@@ -33,6 +33,7 @@ sources:
 - [首領](/zh-tw/systems/bosses/)
 - [終局玩法](/zh-tw/systems/endgame/)
 - [小遊戲](/zh-tw/systems/minigames/)
+- [都市特技](/zh-tw/systems/life-skills/)
 - [載具](/zh-tw/systems/vehicles/)
 - [海上釣客與唄果](/zh-tw/systems/sea-angler-bagel/)
 - [房產與異象家具](/zh-tw/systems/properties/)

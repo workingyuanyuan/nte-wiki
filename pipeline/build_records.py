@@ -1,5 +1,6 @@
 # Builds the game-text records from the cached game data, in each page language:
-#   records/characters/<slug>.json  archive entries (`profile_detail`) and outfit descriptions
+#   records/characters/<slug>.json  archive entries (`profile_detail`), outfit descriptions and the
+#                                   skill text (`abilities`, `nouns`; skills_record, pipeline/skill_text.py)
 #   records/voices/<slug>.json      voice lines (`voices`: daily and combat), when they were read
 #   records/arcs.json               the description of each Arc in the All Arcs table
 #   records/items.json              the description of each item on the progression page
@@ -16,6 +17,7 @@
 #
 #   python3 pipeline/build_records.py [slug ...]
 #   python3 pipeline/build_records.py --voices [slug ...]   (voice lines only)
+#   python3 pipeline/build_records.py --skills [slug ...]   (skill text only, into the existing records)
 #   uv run --with opencc-python-reimplemented pipeline/build_records.py --monsters
 #   uv run --with opencc-python-reimplemented pipeline/build_records.py --lists
 
@@ -288,7 +290,190 @@ def record(slug, cid):
         'reads': reads,
         'archive': archive,
         'outfits': outfits,
+        'skills': skills_record(slug, cid),
     }
+
+
+SKILL_MISMATCH = []  # (slug, what, everness text, NTE_Assets text): printed after each run
+
+
+def skills_record(slug, cid):
+    # The text of the four skills and the two passives, phase by phase: name, brief text
+    # (`simple_desc`, else `desc`) and full text (`desc`), and the terms (`nouns`) that text points to,
+    # in every language, with the game's markup (pipeline/skill_text.py). Traditional Chinese from the
+    # skill tab of everness.info (fetch_everness.mjs --skills), else from NTE_Assets zh-Hant; each
+    # everness.info string is compared with NTE_Assets and a difference is reported, not resolved.
+    # None for a character whose game data holds a placeholder (Exe in 1.5.4: untranslated text).
+    from skill_text import TYPES, clean as sclean, nouns, phase_name, shown
+    data = character_data(cid)
+    shown_all = {lang: [a for a in d['abilities'] if a['type'] in TYPES] for lang, d in data.items()}
+    if chinese(plain_first(shown_all['en']), 'en'):
+        return None
+    zh = shown_all['zh-cn']
+    for lang, ab in shown_all.items():
+        if [a['type'] for a in ab] != [a['type'] for a in zh] or [len(a['phases']) for a in ab] != [len(a['phases']) for a in zh]:
+            sys.exit(f"{slug}: the {lang} skills have other phases than the Simplified ones: "
+                     f"{[(a['type'], len(a['phases'])) for a in ab]} / {[(a['type'], len(a['phases'])) for a in zh]}")
+    p = os.path.join(EVERNESS, cid + '.skills.json')
+    ev = load(p) if os.path.exists(p) else None
+    cards = None
+    if ev:
+        allz = data['zh-cn']['abilities']
+        if len(ev['cards']) != len(allz):
+            sys.exit(f"{slug}: everness.info shows {len(ev['cards'])} skills, the game data {len(allz)}")
+        cards = [dict(c, phases=everness_phases(slug, c, a)) for c, a in zip(ev['cards'], allz) if a['type'] in TYPES]
+
+    def tw(field, raw, ev_text, ids=(), patterns=()):
+        # (text, origin): everness.info's text, else NTE_Assets; a difference between them is reported.
+        t, o = nte().get(raw, 'skills', ids, patterns)
+        if ev_text is not None:
+            if t is not None and shown(t) != shown(ev_text):
+                # everness.info showing the text of another phase (Chaos in 1.5.4: its brief texts are
+                # one phase off) is a misplaced text, not another wording: NTE_Assets's text, whose
+                # Simplified text is this phase's, is taken. Any other difference keeps everness.info's.
+                other = [k for k, v in nte().hant.items() if v and shown(v) == shown(ev_text) and nte().hans[k] != sclean(raw)]
+                SKILL_MISMATCH.append((slug, field + (' (everness.info shows the text of ' + other[0] + '; NTE_Assets taken)' if other else ''), sclean(ev_text), sclean(t)))
+                if other:
+                    return sclean(t), f"nte:{o['by']}:{o['key']}"
+            return sclean(ev_text), 'everness'
+        if t is not None:
+            return sclean(t), f"nte:{o['by']}:{o['key']}"
+        sys.exit(f'{slug}: no Traditional Chinese text for {field}: {sclean(raw)[:60]}')
+
+    abilities = []
+    for i, a in enumerate(zh):
+        ab = {'type': a['type'], 'phases': []}
+        for j, ph in enumerate(a['phases']):
+            out = {f: {} for f in ('name', 'brief', 'full')}
+            for lang, ablist in shown_all.items():
+                q = ablist[i]['phases'][j]
+                out['name'][lang] = sclean(q['name'])
+                out['full'][lang] = sclean(q['desc'])
+                out['brief'][lang] = sclean(q['simple_desc'] if q['simple_desc'] is not None else q['desc'])
+            e = cards[i]['phases'][j] if cards else None
+            raw = {'name': ph['name'], 'full': ph['desc'], 'brief': ph['simple_desc'] if ph['simple_desc'] is not None else ph['desc']}
+            out['tw_from'] = {}
+            for f in ('name', 'brief', 'full'):
+                out[f]['zh-tw'], out['tw_from'][f] = tw(f"{a['type']} {j + 1} {f}", raw[f], e and e[f])
+            # The name the Skills table shows (no slot prefix, no tags).
+            out['label'] = {lang: phase_name(n, out['name']['zh-cn'], a['type']) for lang, n in out['name'].items()}
+            ab['phases'].append(out)
+        abilities.append(ab)
+
+    # The terms the shown text points to, in the game data's order; each must be in every edition.
+    used = set()
+    for lang, ablist in shown_all.items():
+        for a in ablist:
+            for ph in a['phases']:
+                used.update(nouns(ph['desc'] or '') + nouns(ph['simple_desc'] or ''))
+    terms = []
+    by_title = {}
+    for c in cards or []:
+        for t in c['terms']:
+            by_title.setdefault(sclean(t['title']), t)
+    for n in (data['zh-cn'].get('nouns') or {}).values():
+        if n['id'] not in used:
+            continue
+        term = {'id': n['id']}
+        for lang, d in data.items():
+            m = next((x for x in (d.get('nouns') or {}).values() if x['id'] == n['id']), None)
+            if not m:
+                sys.exit(f"{slug}: term {n['id']} is not in the {lang} game data")
+            term[lang] = {'title': sclean(m['title']), 'desc': sclean(m['desc'])}
+        title_t, _ = nte().get(n['title'], 'skills', [n['id']], ['{id}_name'])
+        e = by_title.get(sclean(title_t)) if title_t else None
+        if cards and not e:
+            # everness.info lists a term under each skill whose text points to it.
+            SKILL_MISMATCH.append((slug, f"term {n['id']}", 'not on everness.info', sclean(title_t or '')))
+        title, o1 = tw(f"term {n['id']} title", n['title'], e and e['title'], [n['id']], ['{id}_name'])
+        desc, o2 = tw(f"term {n['id']} text", n['desc'], e and e['text'], [n['id']], ['{id}_des'])
+        term['zh-tw'], term['tw_from'] = {'title': title, 'desc': desc}, {'title': o1, 'desc': o2}
+        terms.append(term)
+    missing = used - {t['id'] for t in terms}
+    if missing:
+        sys.exit(f'{slug}: the skill text points to terms the game data lacks: {sorted(missing)}')
+    return {'sources': {'zh-tw': ev['url']} if ev else {}, 'reads': {'zh-tw': ev['read']} if ev else {},
+            'abilities': abilities, 'nouns': terms, 'city': city_record(slug, data, ev, tw)}
+
+
+CITY_LEFT_OUT = []  # (slug, skill id, level, why): levels not shown on systems/life-skills
+
+
+def city_record(slug, data, ev, tw):
+    # The Life Skills (abilities of type `city`): each skill's name and the text of each level
+    # (`desc`), in every language; Traditional Chinese from everness.info's 都市特技 card ("等級 N: text"
+    # per level), else NTE_Assets (ST_CityCharacterAbility/<id>_name, <id>_lv<N>). A level whose text is
+    # empty or a placeholder in any language is left out and listed in CITY_LEFT_OUT.
+    from nte_assets import PLACEHOLDER
+    from skill_text import clean as sclean, plain
+    allz = data['zh-cn']['abilities']
+    out = []
+    for i, a in enumerate(allz):
+        if a['type'] != 'city':
+            continue
+        per = {lang: next(x for x in d['abilities'] if x['id'] == a['id']) for lang, d in data.items()}
+        for lang, x in per.items():
+            if len(x['phases']) != len(a['phases']):
+                sys.exit(f"{slug}: Life Skill {a['id']} has {len(x['phases'])} levels in {lang}, {len(a['phases'])} in Simplified Chinese")
+        card = ev['cards'][i] if ev else None
+        levels_ev = {}
+        if card:
+            if card['slot'] != '都市特技':
+                sys.exit(f"{slug}: everness.info card {i + 1} is {card['slot']}, the game data a Life Skill")
+            for part in re.split(r'(?<!\r)\n\n', card['full']):
+                m = re.match(r'等級 (\d+): (.*)$', part, re.S)
+                if not m:
+                    sys.exit(f"{slug}: everness.info Life Skill {card['name']}: no level in {part[:40]!r}")
+                levels_ev[int(m.group(1))] = m.group(2)
+        skill = {'id': a['id'], 'name': {lang: sclean(x['name']) for lang, x in per.items()}, 'levels': [], 'tw_from': {}}
+        skill['name']['zh-tw'], skill['tw_from']['name'] = tw(f"city {a['id']} name", a['name'], card and card['name'], [a['id']], ['{id}_name'])
+        for j, ph in enumerate(a['phases']):
+            lv = int(re.sub(r'\D', '', ph['name']))
+            texts = {lang: sclean(x['phases'][j]['desc']) for lang, x in per.items()}
+            bad = [lang for lang, t in texts.items() if not plain(t).strip() or PLACEHOLDER.search(t)]
+            if bad:
+                CITY_LEFT_OUT.append((slug, a['id'], lv, 'empty or placeholder in ' + ', '.join(bad)))
+                continue
+            if any(sclean(x['phases'][j]['simple_desc'] or x['phases'][j]['desc']) != texts[lang] for lang, x in per.items()):
+                CITY_LEFT_OUT.append((slug, a['id'], lv, 'note: brief text differs from the full text; the full text is shown'))
+            level = {'lv': lv, 'text': texts}
+            level['text']['zh-tw'], level['tw_from'] = tw(f"city {a['id']} Lv.{lv}", ph['desc'], levels_ev.get(lv) if card else None, [f"{a['id']}_lv{lv}"], ['{id}'])
+            skill['levels'].append(level)
+        if skill['levels']:
+            out.append(skill)
+    return out
+
+
+def everness_phases(slug, card, ability):
+    # [{name, brief, full}] of one skill card of everness.info (fetch_everness.mjs --skills): a skill of
+    # several phases gives each as its name on a line, then its text, with an empty line between phases;
+    # the game's own line breaks are \r\n there, the page's \n. A skill of one phase has no name line,
+    # or one with the skill's name.
+    from skill_text import plain
+    n = len(ability['phases'])
+    expect = [plain(nte().get(p['name'], 'skills')[0] or '').strip() for p in ability['phases']]
+    out = []
+    for k in ('brief', 'full'):
+        text = card[k]
+        if n == 1:
+            first, *rest = re.split(r'(?<!\r)\n', text, maxsplit=1)
+            parts = [(first, rest[0])] if rest and first.strip() in (card['name'], expect[0]) else [(card['name'], text)]
+        else:
+            parts = [tuple(re.split(r'(?<!\r)\n', p, maxsplit=1) + [''])[:2] for p in re.split(r'(?<!\r)\n\n', text)]
+            if len(parts) != n:
+                sys.exit(f"{slug}: everness.info shows {len(parts)} phases of {card['name']} ({k}), the game data {n}")
+        for j, (name, body) in enumerate(parts):
+            if n > 1 and expect[j] and name.strip() != expect[j]:
+                sys.exit(f"{slug}: everness.info phase {j + 1} of {card['name']} is {name!r}, NTE_Assets {expect[j]!r}")
+            if k == 'brief':
+                out.append({'name': name.strip()})
+            out[j][k] = body
+    return out
+
+
+def plain_first(abilities):
+    from skill_text import plain
+    return plain(abilities[0]['phases'][0]['desc'] or '')
 
 
 def tw_names():
@@ -744,6 +929,23 @@ if __name__ == '__main__':
         save('records/arcs.json', arcs_record())
         save('records/items.json', items_record())
         print('records/arcs.json, records/items.json written')
+    if sys.argv[1:2] == ['--skills']:
+        # Skill text only: the rest of each record stays as it was read.
+        for slug in sys.argv[2:] or list(ids):
+            path = os.path.join(OUT, slug + '.json')
+            r = load(path)
+            r['skills'] = skills_record(slug, ids[slug])
+            save(path, r)
+            sk = r['skills']
+            print(slug, f"{sum(len(a['phases']) for a in sk['abilities'])} phases, {len(sk['nouns'])} terms, "
+                        f"{len(sk['city'])} Life Skills with {sum(len(c['levels']) for c in sk['city'])} levels" if sk else 'no skill text (placeholder)')
+        for slug, cid, lv, why in CITY_LEFT_OUT:
+            print(f'Life Skill {slug} {cid} Lv.{lv}: {why}')
+        for slug, what, ev, nt in SKILL_MISMATCH:
+            print(f'everness.info and NTE_Assets differ: {slug} {what}\n  everness: {ev}\n  NTE:      {nt}')
+        print(len(SKILL_MISMATCH), 'differences between everness.info and NTE_Assets')
+        print(nte().summary())
+        sys.exit()
     os.makedirs('records/voices', exist_ok=True)
     voices = '--voices' in sys.argv
     TW_NAMES.update(tw_names())

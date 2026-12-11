@@ -205,5 +205,496 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1003"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Ram</>",
+       "zh-cn": "<Title>普通攻击：猛撞</>",
+       "ja": "<Title>通常攻撃：ぶん回し</>",
+       "ko": "<Title>일반 공격: 돌진</>",
+       "zh-tw": "普通攻擊：猛撞"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Sakiri swings Kiroumaru and performs up to <NumGreen>5</> consecutive attacks, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "早雾挥动鬼郎丸，进行至多<NumGreen>5</>段的连续攻击，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "早霧は鬼郎丸を振り回し、最大<NumGreen>5</>段の連続攻撃を行い、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "사키리가 키로마루를 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "早霧揮動鬼郎丸，進行至多5段的連續攻擊，造成咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ram",
+       "zh-cn": "猛撞",
+       "ja": "ぶん回し",
+       "ko": "돌진",
+       "zh-tw": "猛撞"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Eating Mode</>",
+       "zh-cn": "<Title>普通攻击：摄食模式</>",
+       "ja": "<Title>通常攻撃：摂食モード</>",
+       "ko": "<Title>일반 공격: 섭식 모드</>",
+       "zh-tw": "普通攻擊：攝食模式"
+      },
+      "brief": {
+       "en": "Hold to activate <hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">Eating Mode</> with Kiroumaru. Mounts Sakiri onto Kiroumaru, allowing movement.",
+       "zh-cn": "长按使鬼郎丸进入<hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">「摄食模式」</>，早雾跃起坐到鬼郎丸上，期间可移动。",
+       "ja": "長押しで鬼郎丸を<hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">「摂食モード」</>にし、早霧は飛び上がって鬼郎丸に乗る。その間も移動可能。",
+       "ko": "길게 누르면 키로마루가<hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">「섭식 모드」</>에 들어가고, 사키리가 키로마루 위에 올라탄다. 지속 시간 동안 이동이 가능하다.",
+       "zh-tw": "長按使鬼郎丸進入「攝食模式」，早霧躍起坐到鬼郎丸上，期間可移動。"
+      },
+      "full": {
+       "en": "Hold to activate <hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">Eating Mode</> with Kiroumaru. Mounts Sakiri onto Kiroumaru, allowing movement.\nOpens its mouth to continuously pull nearby targets within a cone while Hungry. Destroys movable objects in the scene and devours weak enemies.\nTakes <NumGreen>180s</> to digest <NumGreen>each</> devoured enemy, with only <NumGreen>1</> target digested at a time.\nBecomes Full when the number of enemies being digested reaches the limit, remaining movable but unable to pull or devour enemies.\nRelease to exit the mode.",
+       "zh-cn": "长按使鬼郎丸进入<hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">「摄食模式」</>，早雾跃起坐到鬼郎丸上，期间可移动。\n饥饿状态时，鬼郎丸张口持续吸引扇形范围内的目标，可移动类场景道具会被鬼郎丸吸至身前并破坏，弱小的敌人会被吸至身前并吞噬。\n每吞噬<NumGreen>1</>个敌人，需要对其进行持续<NumGreen>180</>秒的消化。最多可同时消化<NumGreen>1</>个目标。\n当肚子里正在消化的目标数量达到上限时，鬼郎丸进入饱食状态，此状态下可移动，无法继续吸引和吞噬。\n松开长按解除该模式。",
+       "ja": "長押しで鬼郎丸を<hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">「摂食モード」</>にし、早霧は飛び上がって鬼郎丸に乗る。その間も移動可能。\n空腹状態の間、鬼郎丸は口を開けて扇形範囲内のターゲットを持続的に吸い込み、移動可能なフィールドオブジェクトを吸い込んで破壊し、弱い敵を吸い寄せて飲み込む。\n敵を<NumGreen>1</>体飲み込むたびに、<NumGreen>180</>秒間の消化が必要。同時に最大<NumGreen>1</>体のターゲットを消化可能。\nお腹の中で消化中のターゲット数が上限に達すると、鬼郎丸は満腹状態になる。この状態で移動は可能だが、吸い込みと飲み込みはできなくなる。\n長押しを離すとモードを解除する。",
+       "ko": "길게 누르면 키로마루가 <hot textstyle=\"TextEXPL\" param=\"nouns&SagiriEat\">「섭식 모드」</>에 들어가고, 사키리가 키로마루 위에 올라탄다. 지속 시간 동안 이동이 가능하다.\n배고픈 상태의 키로마루가 입을 벌려 부채꼴 범위 내 목표를 계속 흡입한다. 이동 가능한 필드 아이템은 키로마루 앞으로 끌려와 파괴되고 약한 적은 앞으로 끌려와 삼켜진다.\n적 <NumGreen>1명</>을 삼킬 때마다 <NumGreen>180초</>간 쉬지 않고 소화해야 한다.(동시에 소화할 수 있는 목표는 최대 <NumGreen>1명</>)\n소화 중인 목표 수가 상한에 도달하면 키로마루는 포식 상태가 되며, 이 상태에서는 흡입과 삼키기를 할 수 없고 이동만 가능하다.\n길게 누르기에서 손을 떼면 해당 모드는 해제된다.",
+       "zh-tw": "長按使鬼郎丸進入「攝食模式」，早霧躍起坐到鬼郎丸上，期間可移動。\n飢餓狀態時，鬼郎丸張口持續吸引扇形範圍內的目標，可移動類場景道具會被鬼郎丸吸至身前並破壞，弱小的敵人會被吸至身前並吞噬。\n每吞噬1個敵人，需要對其進行持續180秒的消化。最多可同時消化1個目標。\n當肚子裡正在消化的目標數量達到上限時，鬼郎丸進入飽食狀態，此狀態下可移動，無法繼續吸引和吞噬。\n鬆開長按解除該模式。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Eating Mode",
+       "zh-cn": "摄食模式",
+       "ja": "摂食モード",
+       "ko": "섭식 모드",
+       "zh-tw": "攝食模式"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Swallow</>",
+       "zh-cn": "<Title>普通攻击：下咽</>",
+       "ja": "<Title>通常攻撃：嚥下</>",
+       "ko": "<Title>일반 공격: 삼키기</>",
+       "zh-tw": "普通攻擊：下嚥"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields Kiroumaru in the air and plunges, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "早雾在空中挥动鬼郎丸，并迅速下落冲击地面，落地后造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "早霧は空中で鬼郎丸を振り回しながら急降下し、その衝撃で<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "사키리가 공중에서 키로마루를 휘두르며 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "早霧在空中揮動鬼郎丸，並迅速下落衝擊地面，落地後造成1次範圍性的咒屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Swallow",
+       "zh-cn": "下咽",
+       "ja": "嚥下",
+       "ko": "삼키기",
+       "zh-tw": "下嚥"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Mischief</>",
+       "zh-cn": "<Title>极限反击：恶作剧</>",
+       "ja": "<Title>極限反撃：イタズラ</>",
+       "ko": "<Title>극한 반격: 장난질</>",
+       "zh-tw": "極限反擊：惡作劇"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when using Ram after a Critical Dodge. Leaps high into the air and strikes down hard with Kiroumaru against enemies left vulnerable by their missed attacks. Deals <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area and reduces Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：猛撞」触发。早雾高高跃起，用起鬼郎丸狠狠砸向因为失手而露出破绽的敌人，造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：ぶん回し」を使用すると発動。早霧は高く飛び上がり、攻撃を外して隙を見せた敵に鬼郎丸を激しく叩きつけ、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 돌진」 시전 시 발동된다. 사키리가 높이 뛰어올라 적의 빈틈을 키로마루로 힘껏 내리쳐, 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：猛撞」觸發。早霧高高躍起，用起鬼郎丸狠狠砸向因為失手而露出破綻的敵人，造成1次範圍性的咒屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Mischief",
+       "zh-cn": "极限反击：恶作剧",
+       "ja": "極限反撃：イタズラ",
+       "ko": "극한 반격: 장난질",
+       "zh-tw": "極限反擊：惡作劇"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Burp</>",
+       "zh-cn": "<Title>变轨技能：打嗝</>",
+       "ja": "<Title>バイレールスキル：ゲップ</>",
+       "ko": "<Title>바이레일 스킬: 트림</>",
+       "zh-tw": "變軌技能：打嗝"
+      },
+      "brief": {
+       "en": "Pulls nearby enemies, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "吸附附近范围的敌人，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "周囲の敵を吸い寄せ、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "근처의 적들을 끌어당겨 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "吸附附近範圍的敵人，造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press to activate. Kiroumaru opens its mouth, pulling in nearby enemies. Kiroumaru then inflates and knocks down the enemy.",
+       "zh-cn": "点按发动。鬼郎丸张开大口，吸附附近范围内的敌人，然后膨胀起来并将敌人撞倒。",
+       "ja": "ボタン押下：鬼郎丸は大きく口を開け、一定範囲内の敵を吸い寄せてから大きくなり、敵に体当たりする。",
+       "ko": "누르면 발동한다. 키로마루가 입을 크게 벌려 근처 범위 내 적을 빨아당긴 후 몸을 부풀려 적을 넘어뜨린다.",
+       "zh-tw": "點按發動。鬼郎丸張開大口，吸附附近範圍內的敵人，然後膨脹起來並將敵人撞倒。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Burp",
+       "zh-cn": "打嗝",
+       "ja": "ゲップ",
+       "ko": "트림",
+       "zh-tw": "打嗝"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Gravity Eater</>",
+       "zh-cn": "<Title>变轨技能：噬重</>",
+       "ja": "<Title>バイレールスキル：重力喰い</>",
+       "ko": "<Title>바이레일 스킬: 중력 흡입</>",
+       "zh-tw": "變軌技能：噬重"
+      },
+      "brief": {
+       "en": "Pulls and levitates nearby enemies, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "吸附并浮空附近范围的敌人，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "周囲の敵を吸い寄せて打ち上げ、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "근처의 적들을 끌어당긴 뒤 공중에 띄워 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "吸附並浮空附近範圍的敵人，造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold to activate. Kiroumaru opens its mouth, pulling in nearby enemies. Kiroumaru then bites through the ground, devouring the gravity in that area, levitating enemies there (not effective against powerful enemies).",
+       "zh-cn": "长按发动。鬼郎丸张开大口，吸附附近范围内的敌人，然后一口咬穿地面。咬穿位置的重力被吞噬，位于此处的敌人会悬浮到空中（对强大的敌人不生效）。",
+       "ja": "長押しで発動。鬼郎丸は大きな口を開け、一定範囲内の敵を吸い寄せ、地面を噛み砕く。噛み砕かれた位置の重力は飲み込まれ、そこにいる敵は空中に浮遊する（強力な敵には無効）。",
+       "ko": "길게 누르면 발동한다. 키로마루가 입을 크게 벌려 근처 범위 내 적을 빨아당긴다. 그 후, 지면을 물어뜯고 중력을 씹어 삼켜 해당 위치의 적을 공중에 띄운다(강력한 적에게는 적용되지 않음).",
+       "zh-tw": "長按發動。鬼郎丸張開大口，吸附附近範圍內的敵人，然後一口咬穿地面。咬穿位置的重力被吞噬，位於此處的敵人會懸浮到空中（對強大的敵人不生效）。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Gravity Eater",
+       "zh-cn": "噬重",
+       "ja": "重力喰い",
+       "ko": "중력 흡입",
+       "zh-tw": "噬重"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Feast of Gluttony",
+       "zh-cn": "千钧隆重的饕餮宴",
+       "ja": "暴食の饗宴",
+       "ko": "폭식의 연회",
+       "zh-tw": "千鈞隆重的饕餮宴"
+      },
+      "brief": {
+       "en": "<TextHLT>Suppresses</> enemies, dealing <Zhou>Incantation DMG</>. Increases Team ATK (excluding Sakiri) based on her ATK.",
+       "zh-cn": "<TextHLT>压制</>敌人，造成<Zhou>咒属性异能伤害</>。释放后基于早雾攻击力提升全队（不包括早雾）攻击力。",
+       "ja": "敵を<TextHLT>制圧</>し、<Zhou>呪異能ダメージ</>を与える。発動すると、早霧以外のチーム全員の攻撃力が増加する。",
+       "ko": "적을 <TextHLT>제압</>해 <Zhou>주속성 이능력 피해</>를 주며, 시전 후 전체 파티원(사키리 제외)의 공격력이 사키리의 기본 공격력에 기반하여 증가한다.",
+       "zh-tw": "壓制敵人，造成咒屬性異能傷害。釋放後基於早霧攻擊力提升全隊（不包括早霧）攻擊力。"
+      },
+      "full": {
+       "en": "No escaping this time! Kiroumaru spits out a large amount of Gravity Slurry from above, dealing <NumGreen>6</> instances of <Zhou>Incantation DMG</> to an area. Applies strong gravity to hit enemies, pressing them heavily to the ground (not effective against Bosses). Prevents <TextHLT>Suppressed</> enemies from moving for a period. Increases Team ATK (excluding Sakiri) based on Sakiri's Base ATK.",
+       "zh-cn": "这下跑不掉了吧？鬼郎丸自上空吐出大量的重力沼液，造成<NumGreen>6</>次范围性的<Zhou>咒属性异能伤害</>。命中的敌人会受到强劲的重力影响，被重重压向地面（对boss不生效）。被<TextHLT>压制</>的敌人一段时间内无法移动。释放「极轨终结：千钧隆重的饕餮宴」后，基于早雾基础攻击力提升全队角色（不包括早雾）的攻击力。",
+       "ja": "これで逃げられないでしょ？鬼郎丸が上空から大量の重力瘴液を吐き出し、<Zhou>呪異能ダメージ</>を<NumGreen>6</>回与える。命中した敵は強力な重力の影響を受け、地面に強く押し付けられる（ボスには無効）。<TextHLT>制圧</>された敵は一定時間移動不能になる。「EXレール終結：暴食の饗宴」を発動すると、早霧以外のチーム全員の攻撃力が、早霧の基礎攻撃力に基づいて増加する。",
+       "ko": "어딜 도망가려고?! 키로마루가 대량의 중력 점액을 토해내어 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>6회</> 준다. 명중된 적은 강한 중력의 영향을 받아 지면으로 짓눌린다(보스에게는 적용되지 않음). <TextHLT>제압</>된 적은 일정 시간 동안 이동할 수 없다. 「울티메이트: 폭식의 연회」 시전 시, 전체 파티원(사키리 제외)의 공격력이 사키리의 기본 공격력에 기반하여 증가한다.",
+       "zh-tw": "這下跑不掉了吧？鬼郎丸自上空吐出大量的重力沼液，造成6次範圍性的咒屬性異能傷害。命中的敵人會受到強勁的重力影響，被重重壓向地面（對boss不生效）。被壓制的敵人一段時間內無法移動。釋放「極軌終結：千鈞隆重的饕餮宴」後，基於早霧基礎攻擊力提升全隊角色（不包括早霧）的攻擊力。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Feast of Gluttony",
+       "zh-cn": "千钧隆重的饕餮宴",
+       "ja": "暴食の饗宴",
+       "ko": "폭식의 연회",
+       "zh-tw": "千鈞隆重的饕餮宴"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Squash!",
+       "zh-cn": "砸扁你！",
+       "ja": "潰れちゃえ！",
+       "ko": "뭉개기!",
+       "zh-tw": "砸扁你！"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Let's see which unlucky soul is about to get squashed? Sakiri slams the enlarged Kiroumaru heavily onto the target, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area.",
+       "zh-cn": "看看哪个倒霉蛋要被砸扁了？早雾将膨大化的鬼郎丸重重砸向目标，造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>。",
+       "ja": "さて、誰が潰されちゃうかな？早霧は巨大化した鬼郎丸をターゲットに激しく叩きつけ、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "어떤 재수 없는 녀석을 뭉개버릴까나? 사키리가 비대해진 키로마루로 목표를 깔아뭉개 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "看看哪個倒楣鬼要被砸扁了？早霧將膨大化的鬼郎丸重重砸向目標，造成1次範圍性的咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Squash!",
+       "zh-cn": "砸扁你！",
+       "ja": "潰れちゃえ！",
+       "ko": "뭉개기!",
+       "zh-tw": "砸扁你！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Can I Eat This?",
+       "zh-cn": "可以吃吗？",
+       "ja": "食べていい？",
+       "ko": "먹어도 돼?",
+       "zh-tw": "可以吃嗎？"
+      },
+      "brief": {
+       "en": "<TextHLT>Scorch Enhancement</>: Increases DoT taken by the target by 25% for each type of DoT effect while in Scorch state, up to 100%.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：「浊燃」状态下，目标身上每有一种持续伤害状态，受到的持续伤害提升25%，上限提升100%。",
+       "ja": "<TextHLT>「濁燃」強化</>：ターゲットに「濁燃」が付与されている間、ターゲットは付与されている継続ダメージ1種類につき、受ける継続ダメージが+25％される（最大+100％まで）",
+       "ko": "<TextHLT>「스코치」 강화</>: 「스코치」 상태인 목표에게 적용된 지속 피해형 상태 1개당 목표가 받는 지속 피해가 25% 증가한다. (최대 100% 증가)",
+       "zh-tw": "「濁燃」強化：「濁燃」狀態下，目標身上每有一種持續傷害狀態，受到的持續傷害提升25%，上限提升100%。"
+      },
+      "full": {
+       "en": "<TextHLT>Scorch Enhancement</>: Increases DoT taken by the target by 25% for each type of DoT effect while in Scorch state, up to 100%.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：「浊燃」状态下，目标身上每有一种持续伤害状态，受到的持续伤害提升25%，上限提升100%。",
+       "ja": "<TextHLT>「濁燃」強化</>：ターゲットに「濁燃」が付与されている間、ターゲットは付与されている継続ダメージ1種類につき、受ける継続ダメージが+25％される（最大+100％まで）",
+       "ko": "<TextHLT>「스코치」 강화</>: 「스코치」 상태인 목표에게 적용된 지속 피해형 상태 1개당 목표가 받는 지속 피해가 25% 증가한다. (최대 100% 증가)",
+       "zh-tw": "「濁燃」強化：「濁燃」狀態下，目標身上每有一種持續傷害狀態，受到的持續傷害提升25%，上限提升100%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Can I Eat This?",
+       "zh-cn": "可以吃吗？",
+       "ja": "食べていい？",
+       "ko": "먹어도 돼?",
+       "zh-tw": "可以吃嗎？"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Impish Trick",
+       "zh-cn": "鬼把戏",
+       "ja": "悪だくみ",
+       "ko": "유령 장난",
+       "zh-tw": "鬼把戲"
+      },
+      "brief": {
+       "en": "Reduces enemies' DEF by 10% for 20s after inflicting Airborne or <TextHLT>Suppress</>.",
+       "zh-cn": "早雾成功对敌人施加「浮空」或「<TextHLT>压制</>」后，使敌人防御力下降10%，持续20秒。",
+       "ja": "早霧が敵に「浮遊」または「<TextHLT>制圧</>」の付与に成功すると、敵の防御力-10％。持続20秒。",
+       "ko": "사키리가 성공적으로 적에게 「에어본」 또는 「<TextHLT>제압</>」을 부여 시, 적의 방어력이 10% 감소한다. (20초간 지속)",
+       "zh-tw": "早霧成功對敵人施加「浮空」或「壓制」後，使敵人防禦力下降10%，持續20秒。"
+      },
+      "full": {
+       "en": "Reduces enemies' DEF by 10% for 20s after inflicting Airborne or <TextHLT>Suppress</>.",
+       "zh-cn": "早雾成功对敌人施加「浮空」或「<TextHLT>压制</>」后，使敌人防御力下降10%，持续20秒。",
+       "ja": "早霧が敵に「浮遊」または「<TextHLT>制圧</>」の付与に成功すると、敵の防御力-10％。持続20秒。",
+       "ko": "사키리가 성공적으로 적에게 「에어본」 또는 「<TextHLT>제압</>」을 부여 시, 적의 방어력이 10% 감소한다. (20초간 지속)",
+       "zh-tw": "早霧成功對敵人施加「浮空」或「壓制」後，使敵人防禦力下降10%，持續20秒。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Impish Trick",
+       "zh-cn": "鬼把戏",
+       "ja": "悪だくみ",
+       "ko": "유령 장난",
+       "zh-tw": "鬼把戲"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "SagiriEat",
+    "en": {
+     "title": "Eating Mode",
+     "desc": "Moves continuously while riding Kiroumaru. Pulls in and devours weak enemies during this time. Takes time to digest each devoured enemy."
+    },
+    "zh-cn": {
+     "title": "摄食模式",
+     "desc": "早雾可坐在鬼郎丸上持续移动，期间弱小的敌人会被吸至身前并吞噬，每次吞噬有消化时间。"
+    },
+    "ja": {
+     "title": "摂食モード",
+     "desc": "早霧は鬼郎丸に乗って移動し続けることができ、その間に弱い敵は吸い寄せられて飲み込まれる。飲み込むたびに消化時間が発生する。"
+    },
+    "ko": {
+     "title": "섭식 모드",
+     "desc": "사키리가 키로마루 위에 올라타 지속적으로 이동이 가능하며, 그동안 약한 적은 앞으로 끌려와 삼켜진다. 삼킬 때마다 소화 시간이 있다."
+    },
+    "zh-tw": {
+     "title": "攝食模式",
+     "desc": "早霧可坐在鬼郎丸上持續移動，期間弱小的敵人會被吸至身前並吞噬，每次吞噬有消化時間。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Sagiri_01",
+    "name": {
+     "en": "No Work, No Reward",
+     "zh-cn": "不劳不得食",
+     "ja": "働かざる者食うべからず",
+     "ko": "근면의 대가",
+     "zh-tw": "不勞不得食"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Sakiri increases dish prices by an additional <Green2>0.12</> Fons.",
+       "zh-cn": "早雾上阵店铺后菜品售价额外增加<Green2>0.12</>方斯。",
+       "ja": "早霧がいる店舗のメニュー単価が追加で+<Green2>0.12</>ファンス",
+       "ko": "사키리가 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.12폰즈</> 상승한다.",
+       "zh-tw": "早霧上陣店鋪後餐點售價額外增加0.12方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Sakiri reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "早雾上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "早霧がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "사키리가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "早霧上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, Kiroumaru actively attacks and drives away Danzaburou.",
+       "zh-cn": "「店长特供」中鬼郎丸会主动攻击驱赶团三郎顾客。",
+       "ja": "「店長スペシャル」中、鬼郎丸が客として現れた団三郎を攻撃し、追い払う",
+       "ko": "「점장 특제」에서 키로마루가 나서서 단자부로를 쫓아낸다.",
+       "zh-tw": "「店長精選」中鬼郎丸會主動攻擊驅趕團三郎顧客。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Sakiri reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "早雾上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "早霧がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "사키리가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "早霧上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Sakiri increases dish prices by <Green2>0.3</> Fons when a dish contains 3 identical tags.",
+       "zh-cn": "早雾上阵店铺后上架菜品包含任意3个相同标签，该店的菜品售价额外增加<Green2>0.3</>方斯。",
+       "ja": "早霧がいる店舗で陳列されたメニューに任意の同じタグが3つ含まれる場合、その店のメニュー単価が追加で+<Green2>0.3</>ファンス",
+       "ko": "사키리가 배치된 가게에 진열된 메뉴에 동일한 태그가 3개 붙어있는 경우, 해당 가게의 메뉴 판매가가 추가로 <Green2>0.3폰즈</> 인상된다.",
+       "zh-tw": "早霧上陣店鋪後上架餐點包含任意3個相同標籤，該店的餐點售價額外增加0.3方斯。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

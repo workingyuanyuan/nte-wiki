@@ -39,6 +39,16 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
+  - title: Everness, Skia page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1008
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ## Profile
@@ -68,16 +78,26 @@ Skia is one of three A-Class characters that share a place on Limited Boards, be
 
 ## Skills
 
-Skia attaches up to three Fang Thrust shadows per target via Arresting Art and Shadow Hound Chase. His skill activates Tailed to keep Fang Thrusts persistent and enters Shadow Hound Gnaw to trigger extra hits on contact, while The Pack buffs and adds control.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Arresting Art, Territory Control, Fang Thrust, Critical Riposte: Pen to Paper | Arresting Art performs up to five Lakshana attacks and splits Fang Thrust shadows that track and attach up to three per target, disappearing after dealing one Lakshana hit. Includes the Territory Control plunge and Critical Riposte: Pen to Paper counter after a Critical Dodge. |
-| Skill | Shadow Hound Chase, Tailed, Shadow Hound Gnaw | Enters Tailed, deals six area Lakshana hits, splits three Fang Thrusts per target, and enters Shadow Hound Gnaw. Tailed prevents Fang Thrusts from disappearing on hit. Shadow Hound Gnaw grants stealth movement, triggers extra Fang Thrust hits on contact, and deals area DMG upon exiting. |
-| Ultimate | The Pack | Spreads shadows outward for one area Lakshana hit, then converges them for three area hits. After casting, increases Fang Thrust damage, including Shadow Hound Gnaw collision damage, and inflicts a control effect with each attack. |
-| Support Skill | Arrest Warrant | Commands his shadow like a police canine to bite the target, dealing one instance of Lakshana DMG to an area. |
-| Passive 1 | Suppression | Applies Remora Enhancement, inflicting an additional Remora on a target when Fang Thrust locks onto them while in the Remora state. |
-| Passive 2 | Apprehension | Increases Fang Thrust damage, including collision damage in Shadow Hound Gnaw mode, after casting The Pack. |
+| Basic Attack | Arresting Art | Deals Lakshana DMG. Inflicts Fang Thrust on a target when hit, allowing up to 3 per target. |
+| Basic Attack | Territory Control | Deals Lakshana DMG. |
+| Basic Attack | Fang Thrust | Deals 1 instance of Lakshana DMG then disappears. |
+| Basic Attack | Critical Riposte: Pen to Paper | Deals Lakshana DMG. |
+| Skill | Shadow Hound Chase | Deals Lakshana DMG and enters Tailed state. Applies 3 Fang Thrusts to the target on hit, then enters Shadow Hound Gnaw.<br><br>Tailed<br>Prevents Fang Thrusts from disappearing after dealing damage to targets during the state.<br><br>Shadow Hound Gnaw<br>Removes this state when hit by ground damage. Launches 1 additional attack from Fang Thrusts when touching a target marked by them. Press Basic Attack or switch characters during the duration to exit this mode and deal 1 instance of Lakshana DMG. |
+| Ultimate | The Pack | Deals Lakshana DMG.<br><br>After casting, Fang Thrust's damage is increased, and applies a control effect on each hit. |
+| Support Skill | Arrest Warrant | The relentless shadows cannot be shaken off. Commands the shadow like a police canine to bite the target, dealing 1 instance of Lakshana DMG to an area. |
+| Passive Skill 1 | Suppression | Remora Enhancement: Inflicts an additional Remora on a target when Fang Thrust locks onto them in Remora state. |
+| Passive Skill 2 | Apprehension | Increases Fang Thrust damage by 10% for 15s after casting The Pack, including collision damage in Shadow Hound Gnaw mode. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Fang Thrust | A state applied to targets on hit, up to 3 stacks. Disappears after dealing damage to the target. |
+| Attach | Certain skills can apply Attachments to targets. Attachments automatically detach after dealing 1 instance of DMG to the target. |
+| Tailed | Enters this state when casting a Skill. Prevents Fang Thrust from disappearing after dealing damage to targets during the state. |
+| Shadow Hound Gnaw | Deals additional Lakshana DMG when touching targets marked by Fang Thrust. Deals Lakshana DMG to hit targets upon exiting. |
 
 ## Growth
 
@@ -104,11 +124,29 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Cubical Survival Manual | Increases the skill level of Arresting Art, Shadow Hound Chase, and The Pack by 1. |
 | Resonance 6: Employee of the Month | Reduces the locked-on target's Lakshana Resistance by 2% per Fang Thrust, up to 6%. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Arresting Art
+
+<strong>Arresting Art</strong>
+
+Performs up to 5 consecutive attacks using steady martial arts techniques, dealing Lakshana DMG.
+
+Splits 1 Fang Thrust from his shadow to pursue each target hit. Locks each target with up to 3 Fang Thrusts simultaneously.
+
+<strong>Territory Control</strong>
+
+Strikes in the air and plunges, dealing 1 instance of Lakshana DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Fang Thrust</strong>
+
+Splitting from Skia's shadow, these shattered shadows resemble the fangs of a giant beast. They automatically track and attach to targets, disappearing after dealing 1 instance of Lakshana DMG.
+
+<strong>Critical Riposte: Pen to Paper</strong>
+
+Triggers when using Arresting Art after a Critical Dodge. Strikes enemies with ink-splash shadows, dealing 1 instance of Lakshana DMG to an area and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,6 +163,28 @@ Cycle Energy: 33 at every level.
 
 ### Skill: Shadow Hound Chase
 
+A workflow designed for pursuit. Enters the Tailed state, leaps into own shadow, and deals 6 instances of Lakshana DMG to an area. Splits 3 Fang Thrusts from shadow for each target hit, then enters Shadow Hound Gnaw mode.
+
+Tailed
+
+Prevents Fang Thrusts from disappearing after dealing damage to targets during the state.
+
+Shadow Hound Gnaw
+
+Allows movement on ground or wall surfaces, similar to Shadow Hound mode.
+
+Remains undetected when approaching enemy targets.
+
+Grants immunity to certain attacks, but cancels the mode when hit by ground damage.
+
+Triggers additional attacks from Fang Thrusts whenever touching an enemy already marked by them.
+
+Press Basic Attack or switch characters to exit this mode during its duration.
+
+Moves forward at the edge of a high place to end this mode.
+
+Deals 1 instance of Lakshana DMG to an area upon exiting the mode.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Quad Strike DMG Ratio | 30%×4 | 32.4%×4 | 35%×4 | 37.8%×4 | 40.8%×4 | 44.1%×4 | 47.6%×4 | 51.4%×4 | 55.5%×4 | 60%×4 | 64.8%×4 | 69.9%×4 | 75.5%×4 |
@@ -134,6 +194,12 @@ Cycle Energy: 33 at every level.
 
 ### Ultimate: The Pack
 
+A workflow designed for suppression. Throws a spinning lighter, causing his shadow to spread across the ground in all directions, dealing 1 instance of Lakshana DMG to an area.
+
+Converges multiple shadows on a single location like well-trained canines, dealing 3 instances of Lakshana DMG to an area.
+
+Increases Fang Thrust's damage after casting The Pack (including collision damage in Shadow Hound Gnaw mode) and inflicts a control effect on targets with each attack.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spread DMG Ratio | 290.2% | 313.4% | 338.5% | 365.6% | 394.8% | 426.4% | 460.5% | 497.4% | 537.1% | 580.1% | 626.5% | 676.6% | 730.8% |
@@ -142,6 +208,8 @@ Cycle Energy: 33 at every level.
 CD: 15s at every level; Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Arrest Warrant
+
+The relentless shadows cannot be shaken off. Commands the shadow like a police canine to bite the target, dealing 1 instance of Lakshana DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

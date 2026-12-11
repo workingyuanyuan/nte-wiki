@@ -8,7 +8,7 @@ aliases:
   - 시스템
 appliesTo: バージョン1.5
 caveat: 日時はグローバル版公式サイトのUTC+8に従う。中国本土のサーバーは別のスケジュールである。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: -1
 sources:
@@ -33,6 +33,7 @@ sources:
 - [ボス](/ja/systems/bosses/)
 - [エンドコンテンツ](/ja/systems/endgame/)
 - [ミニゲーム](/ja/systems/minigames/)
+- [シティスキル](/ja/systems/life-skills/)
 - [乗り物](/ja/systems/vehicles/)
 - [海釣りとベーグル](/ja/systems/sea-angler-bagel/)
 - [物件と異象家具](/ja/systems/properties/)

@@ -239,5 +239,705 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1090"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Instant Glitch</>",
+       "zh-cn": "<Title>即时故障</>",
+       "ja": "<Title>瞬断ノイズ</>",
+       "ko": "<Title>일시적 오류</>",
+       "zh-tw": "即時故障"
+      },
+      "brief": {
+       "en": "Performs up to <NumGreen>5</> consecutive attacks when she is at the <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> level, dealing <Guang>Cosmos DMG</>. Allows Elyms to activate Intermittent Existence directly for a short time after performing the final instance of Instant Glitch.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>时进行最多<NumGreen>5</>段连续攻击，造成<Guang>光属性异能伤害</>。曳尔沐释放「普通攻击：即时故障」最后一段后，可在一定时间内直接激活「变轨技能：不连续的存在」。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>の時、最大<NumGreen>5</>段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。イェルムは「通常攻撃：瞬断ノイズ」の最終段を発動後、一定時間内に直接「バイレールスキル：不連続な存在」を解放できる。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태에서 최대 <NumGreen>5단</> 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다. 엘림이 「일반 공격: 일시적 오류」의 마지막 단계를 발동하면 일정 시간 내에 「바이레일 스킬: 비연속적 존재」를 바로 활성화활 수 있다.",
+       "zh-tw": "「弱信號」時進行最多5段連續攻擊，造成光屬性異能傷害。曳爾沐釋放「普通攻擊：即時故障」最後一段後，可在一定時間內直接啟動「變軌技能：不連續的存在」。"
+      },
+      "full": {
+       "en": "<Italic>A longing for an immediate response.</>\nElyms's connection has varying levels of <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</>. Controls the Dreamworn Terminal to perform up to five consecutive attacks when she is at the <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> level, dealing <Guang>Cosmos DMG</>.\nAllows Elyms to activate Intermittent Existence directly for a short time after performing the final instance of Instant Glitch.",
+       "zh-cn": "<Italic>即刻生效的奢望。</>\n曳尔沐的连接存在<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>的区别，信号强度为<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>时，曳尔沐操控「旧梦终端」，进行至多五段连续攻击，造成<Guang>光属性异能伤害</>。\n曳尔沐释放「普通攻击：即时故障」最后一段后，可在一定时间内直接激活「变轨技能：不连续的存在」。",
+       "ja": "<Italic>即効性の高望み。</>\nイェルムの接続状態には、3段階の<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>がある。電波強度が<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>の時、イェルムは「旧夢フォン」を操作して最大5段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。\nイェルムは「通常攻撃：瞬断ノイズ」の最終段を発動後、一定時間内に直接「バイレールスキル：不連続な存在」を解放できる。",
+       "ko": "<Italic>즉각적인 효과를 바라는 건 욕심이지.</>\n엘림의 연결 상태가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>에 따라 달라진다. <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태에서는 엘림이 「꿈의 단말」을 조작해 최대 5단 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다.\n엘림이 「일반 공격: 일시적 오류」의 마지막 단계를 발동하면 일정 시간 내에 「바이레일 스킬: 비연속적 존재」를 바로 활성화할 수 있다.",
+       "zh-tw": "<Italic>即刻生效的奢望。</>\n曳爾沐的連接存在「信號強度」的區別，信號強度為「弱信號」時，曳爾沐操控「舊夢終端」，進行至多五段連續攻擊，造成光屬性異能傷害。\n曳爾沐釋放「普通攻擊：即時故障」最後一段後，可在一定時間內直接啟動「變軌技能：不連續的存在」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Instant Glitch",
+       "zh-cn": "即时故障",
+       "ja": "瞬断ノイズ",
+       "ko": "일시적 오류",
+       "zh-tw": "即時故障"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Crosstalk</>",
+       "zh-cn": "<Title>错频故障</>",
+       "ja": "<Title>混線ノイズ</>",
+       "ko": "<Title>채널 오류</>",
+       "zh-tw": "錯頻故障"
+      },
+      "brief": {
+       "en": "Performs up to <NumGreen>3</> consecutive attacks when she is at the <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</> level, dealing <Guang>Cosmos DMG</>. Allows Goodbye to You to be activated directly for a limited time after Elyms performs the final instance, of Crosstalk while in <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</>.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>时进行最多<NumGreen>3</>段连续攻击，造成<Guang>光属性异能伤害</>。<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态下，曳尔沐释放「普通攻击：错频故障」最后一段后，可在一定时间内直接激活「变轨技能：对你说再见」。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>の時、最大<NumGreen>3</>段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態中、イェルムは「通常攻撃：混線ノイズ」の最終段を発動後、一定時間内に直接「バイレールスキル：またね」を解放できる。",
+       "ko": "신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>일 때 최대 <NumGreen>3단</> 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다. 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>일 때 엘림이 「일반 공격: 채널 오류」의 마지막 단계를 발동하면 일정 시간 내에 「바이레일 스킬: 너에게 안녕」을 바로 활성화활 수 있다.",
+       "zh-tw": "「中等信號」或「強信號」時進行最多3段連續攻擊，造成光屬性異能傷害。「中等信號」或「強信號」狀態下，曳爾沐釋放「普通攻擊：錯頻故障」最後一段後，可在一定時間內直接啟動「變軌技能：對你說再見」。"
+      },
+      "full": {
+       "en": "<Italic>A regret that time cannot fade.</>\nControls the Dreamworn Terminal to perform up to three consecutive attacks when she is at the <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</> level, dealing <Guang>Cosmos DMG</>.\nAllows Goodbye to You to be activated directly for a limited time after Elyms performs the final instance of Crosstalk while in <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</>.",
+       "zh-cn": "<Italic>历久弥新的遗憾。</>\n信号强度为<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>时，曳尔沐操控「旧梦终端」，进行至多三段连续攻击，造成<Guang>光属性异能伤害</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态下，曳尔沐释放「普通攻击：错频故障」最后一段后，可在一定时间内直接激活「变轨技能：对你说再见」。",
+       "ja": "<Italic>色褪せない心残り。</>\n電波強度が<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>の時、イェルムは「旧夢フォン」を操作して最大3段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態中、イェルムは「通常攻撃：混線ノイズ」の最終段を発動後、一定時間内に直接「バイレールスキル：またね」を解放できる。",
+       "ko": "<Italic>오래될수록 아쉬움은 선명해져.</>\n신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>일 때, 엘림이 「꿈의 단말」을 조작해 최대 3단 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 준다.\n신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>일 때 엘림이 「일반 공격: 채널 오류」의 마지막 단계를 발동하면 일정 시간 내에 「바이레일 스킬: 너에게 안녕」을 바로 활성화활 수 있다.",
+       "zh-tw": "<Italic>歷久彌新的遺憾。</>\n信號強度為「中等信號」或「強信號」時，曳爾沐操控「舊夢終端」，進行至多三段連續攻擊，造成光屬性異能傷害。\n「中等信號」或「強信號」狀態下，曳爾沐釋放「普通攻擊：錯頻故障」最後一段後，可在一定時間內直接啟動「變軌技能：對你說再見」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Crosstalk",
+       "zh-cn": "错频故障",
+       "ja": "混線ノイズ",
+       "ko": "채널 오류",
+       "zh-tw": "錯頻故障"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Interference</>",
+       "zh-cn": "<Title>干扰故障</>",
+       "ja": "<Title>干渉ノイズ</>",
+       "ko": "<Title>방해성 오류</>",
+       "zh-tw": "干擾故障"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during Instant Glitch while at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> to trigger a Branch Attack, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>时，在「普通攻击：即时故障」中长按普攻，触发分支攻击，造成<Guang>光属性异能伤害</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>の時、「通常攻撃：瞬断ノイズ」の最中に通常攻撃を長押しすることで、派生攻撃を発動し、<Guang>光異能ダメージ</>を与える。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</>일 때, 「일반 공격: 일시적 오류」 도중 일반 공격을 길게 누르면 파생 공격을 발동해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "「弱信號」時，在「普通攻擊：即時故障」中長按普攻，觸發分支攻擊，造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "<Italic>It's still a little blurry…</>\nHold Basic Attack during Instant Glitch while she is at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> level to trigger Interference, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "<Italic>还是有些模糊呢……</>\n曳尔沐处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态时，在「普通攻击：即时故障」中长按普通攻击，可触发「普通攻击：干扰故障」，造成<Guang>光属性异能伤害</>。",
+       "ja": "<Italic>まだぼんやりしてる…</>\nイェルムが<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の時、「通常攻撃：瞬断ノイズ」の最中に通常攻撃を長押しすることで、「通常攻撃：干渉ノイズ」を発動し、<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Italic>아직 좀 흐릿하네…</>\n신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태일 때, 「일반 공격: 일시적 오류」 도중 일반 공격을 길게 누르면 엘림이 「일반 공격: 방해성 오류」를 발동해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "<Italic>還是有些模糊呢……</>\n曳爾沐處於「弱信號」狀態時，在「普通攻擊：即時故障」中長按普通攻擊，可觸發「普通攻擊：干擾故障」，造成光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Interference",
+       "zh-cn": "干扰故障",
+       "ja": "干渉ノイズ",
+       "ko": "방해성 오류",
+       "zh-tw": "干擾故障"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Memory Anchor</>",
+       "zh-cn": "<Title>记忆锚点</>",
+       "ja": "<Title>記憶の錨</>",
+       "ko": "<Title>메모리 앵커</>",
+       "zh-tw": "記憶錨點"
+      },
+      "brief": {
+       "en": "Press Aim at any <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> level to launch an Aimed Attack, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "任意<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>下均可按瞄准键发动瞄准攻击，造成<Guang>光属性异能伤害</>。",
+       "ja": "いずれの<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>でも照準ボタンを押して照準攻撃を発動でき、<Guang>光異能ダメージ</>を与える。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>와 무관하게 조준 버튼을 눌러 조준 공격을 발동해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "任意「信號強度」下均可按瞄準鍵發動瞄準攻擊，造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "<Italic>Let's… remember it once more…</>\nPress Aim at any <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> level to cast Memory Anchor, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "<Italic>让我们……重新回忆一次……</>\n任意<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>下，曳尔沐均可通过瞄准键使用「瞄准攻击：记忆锚点」，造成<Guang>光属性异能伤害</>。",
+       "ja": "<Italic>もう一度…思い出してみて…</>\nイェルムがいずれかの<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>の時、照準ボタンで「照準攻撃：記憶の錨」を発動でき、<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Italic>다시 한번… 떠올리는 거야…</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>와 무관하게 엘림이 조준 버튼으로 「조준 공격: 메모리 앵커」를 사용해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "<Italic>讓我們……重新回憶一次……</>\n任意「信號強度」下，曳爾沐均可通過瞄準鍵使用「瞄準攻擊：記憶錨點」，造成光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Memory Anchor",
+       "zh-cn": "记忆锚点",
+       "ja": "記憶の錨",
+       "ko": "메모리 앵커",
+       "zh-tw": "記憶錨點"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Falling Dream</>",
+       "zh-cn": "<Title>坠落梦</>",
+       "ja": "<Title>落ちる夢</>",
+       "ko": "<Title>떨어지는 꿈</>",
+       "zh-tw": "墜落夢"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <Guang>Cosmos DMG</> to an area upon impact. Increases DMG based on fall height, by up to <NumGreen>100%</>.",
+       "zh-cn": "滞空时点按普攻，落地造成范围性<Guang>光属性异能伤害</>，伤害随下落高度提升，最高提升<NumGreen>1</>倍。",
+       "ja": "滞空時に通常攻撃を押すと、着地時に<Guang>光異能</>の範囲ダメージを与える。落下高度に応じて、ダメージが最大+<NumGreen>100</>％まで増加する。",
+       "ko": "체공 중일 때 일반 공격을 누르면 착지하며 광역 <Guang>빛속성 이능력 피해</>를 준다. 해당 피해는 낙하 높이에 정비례해 최대 <NumGreen>100%</> 증가한다.",
+       "zh-tw": "滯空時點按普攻，落地造成範圍性光屬性異能傷害，傷害隨下落高度提升，最高提升1倍。"
+      },
+      "full": {
+       "en": "<Italic>Falling in a dream once again.</>\nPress Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Guang>Cosmos DMG</> to an area upon impact. Increases DMG based on fall height, by up to <NumGreen>100%</>.",
+       "zh-cn": "<Italic>又一次在梦中坠落。</>\n曳尔沐滞空时点按普攻，落地后造成<NumGreen>1</>次范围性的<Guang>光属性异能伤害</>，伤害随下落高度升高而提升，最高提升<NumGreen>1</>倍。",
+       "ja": "<Italic>また夢の中で落ちていく。</>\nイェルムが滞空時に通常攻撃を押すと、着地時に<Guang>光異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+<NumGreen>100</>％まで増加する。",
+       "ko": "<Italic>또 꿈속에서 떨어지고 있어.</>\n엘림이 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Guang>빛속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 <NumGreen>100%</> 증가한다.",
+       "zh-tw": "<Italic>又一次在夢中墜落。</>\n曳爾沐滯空時點按普攻，落地後造成1次範圍性的光屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Falling Dream",
+       "zh-cn": "坠落梦",
+       "ja": "落ちる夢",
+       "ko": "떨어지는 꿈",
+       "zh-tw": "墜落夢"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Okay! Shake on It!</>",
+       "zh-cn": "<Title>好的！握手！</>",
+       "ja": "<Title>はい！握手！</>",
+       "ko": "<Title>좋아! 악수!</>",
+       "zh-tw": "好的！握手！"
+      },
+      "brief": {
+       "en": "Press Basic Attack after a Critical Dodge to launch a counterattack, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "极限闪避后点击普攻发动反击，造成<Guang>光属性异能伤害</>。",
+       "ja": "極限回避後に通常攻撃を押すと反撃し、<Guang>光異能ダメージ</>を与える。",
+       "ko": "극한 회피 발동 후 일반 공격을 누르면 반격해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "極限閃避後點擊普攻發動反擊，造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "<Italic>High five! Fist bump! Friends for life!</>\nTriggers when pressing Basic Attack after performing a Critical Dodge, dealing <Guang>Cosmos DMG</>.",
+       "zh-cn": "<Italic>敬个礼！握握手！你是我的好朋友！</>\n曳尔沐触发极限闪避后点击普攻发动反击，造成<Guang>光属性异能伤害</>。",
+       "ja": "<Italic>おじぎして！握手！これでお友達だね！</>\nイェルムが極限回避後に通常攻撃を押すと反撃し、<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Italic>인사! 악수! 이제 우린 친구야!</>\n엘림이 극한 회피 발동 후 일반 공격을 누르면 반격해 <Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "<Italic>敬個禮！握握手！你是我的好朋友！</>\n曳爾沐觸發極限閃避後點擊普攻發動反擊，造成光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Okay! Shake on It!",
+       "zh-cn": "好的！握手！",
+       "ja": "はい！握手！",
+       "ko": "좋아! 악수!",
+       "zh-tw": "好的！握手！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>The Ones Who Left</>",
+       "zh-cn": "<Title>离去的人们</>",
+       "ja": "<Title>去りゆく人々</>",
+       "ko": "<Title>떠나간 사람들</>",
+       "zh-tw": "離去的人們"
+      },
+      "brief": {
+       "en": "Deals AoE <Guang>Cosmos DMG</>. Allows Intermittent Existence to be used directly within a limited time after casting The Ones Who Left while in <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>.",
+       "zh-cn": "造成范围性<Guang>光属性异能伤害</>。<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态时，释放「变轨技能：离去的人们」后，可在一定时间内直接激活「变轨技能：不连续的存在」。",
+       "ja": "<Guang>光異能</>の範囲ダメージを与える。<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の時、「バイレールスキル：去りゆく人々」を発動後、一定時間内に直接「バイレールスキル：不連続な存在」を解放できる。",
+       "ko": "광역 <Guang>빛속성 이능력 피해</>를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태에서는 「바이레일 스킬: 떠나간 사람들」 발동 후, 일정 시간 내에 「바이레일 스킬: 비연속적 존재」를 바로 활성화할 수 있다.",
+       "zh-tw": "造成範圍性光屬性異能傷害。「弱信號」狀態時，釋放「變軌技能：離去的人們」後，可在一定時間內直接啟動「變軌技能：不連續的存在」。"
+      },
+      "full": {
+       "en": "<Italic>Like the one yet to arrive.</>\nControls the Dreamworn Terminal, dealing <Guang>Cosmos DMG</> to targets in an area.\nAllows Elyms to cast Intermittent Existence directly within a limited time after casting this skill while at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>.",
+       "zh-cn": "<Italic>亦如将要到来之人。</>\n曳尔沐操控「旧梦终端」对范围目标造成<Guang>光属性异能伤害</>。\n若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态，则可在释放该技能后一定时间内直接激活「变轨技能：不连续的存在」。",
+       "ja": "<Italic>やがて訪れる者のように。</>\nイェルムは「旧夢フォン」を操作して範囲内のターゲットに<Guang>光異能ダメージ</>を与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の場合は、このスキル発動後、一定時間内に直接「バイレールスキル：不連続な存在」を解放できる。",
+       "ko": "<Italic>머지않아 찾아올 사람처럼.</>\n엘림이 「꿈의 단말」을 조작해 범위 내 목표에게 <Guang>빛속성 이능력 피해</>를 준다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태라면 해당 스킬 발동 후 일정 시간 내에 「바이레일 스킬: 비연속적 존재」를 바로 활성화할 수 있다.",
+       "zh-tw": "<Italic>亦如將要到來之人。</>\n曳爾沐操控「舊夢終端」對範圍目標造成光屬性異能傷害。\n若處於「弱信號」狀態，則可在釋放該技能後一定時間內直接啟動「變軌技能：不連續的存在」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "The Ones Who Left",
+       "zh-cn": "离去的人们",
+       "ja": "去りゆく人々",
+       "ko": "떠나간 사람들",
+       "zh-tw": "離去的人們"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Intermittent Existence</>",
+       "zh-cn": "<Title>不连续的存在</>",
+       "ja": "<Title>不連続な存在</>",
+       "ko": "<Title>비연속적 존재</>",
+       "zh-tw": "不連續的存在"
+      },
+      "brief": {
+       "en": "Deals AoE <Guang>Cosmos DMG</>. Upgrades her Connection Strength from <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> after casting Intermittent Existence, granting <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">Optical Illusion</>. Scans nearby targets and automatically switches Do You Get Deja Vu between its single-target and AoE forms.",
+       "zh-cn": "造成范围性<Guang>光属性异能伤害</>。释放「变轨技能：不连续的存在」后，若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态，则增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>状态，并获得<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「错视幻觉」</>；同时检索目标，切换「极轨终结：一如昨日光景」的对单/对群形态。",
+       "ja": "<Guang>光異能</>の範囲ダメージを与える。「バイレールスキル：不連続な存在」を発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の場合は、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>状態に強化され、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「錯視」</>を獲得する。同時にターゲットを検索し、「EXレール終結：昨日と同じ景色」の単体/複数形態を切り替える。",
+       "ko": "광역 <Guang>빛속성 이능력 피해</>를 준다. 「바이레일 스킬: 비연속적 존재」 발동 후 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태라면 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</>로 강화된다. 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「착시적 환각」</>을 획득하고, 목표 수를 검색해 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드를 자동으로 전환한다.",
+       "zh-tw": "造成範圍性光屬性異能傷害。釋放「變軌技能：不連續的存在」後，若處於「弱信號」狀態，則增強至「中等信號」狀態，並獲得「錯視幻覺」；同時檢索目標，切換「極軌終結：一如昨日光景」的對單/對群形態。"
+      },
+      "full": {
+       "en": "<Italic>Continuity is the past pressing ever forward, slowly eroding the future.</>\nDeals <Guang>Cosmos DMG</> to targets in an area. Increases her Connection Strength from Weak Connection to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> after casting Intermittent Existence at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>. Automatically switches Do You Get Deja Vu between its AoE and single-target forms based on the number of targets within range.\nGrants <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">Optical Illusion</> for a limited time when her Connection Strength increases from <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</>.",
+       "zh-cn": "<Italic>绵延是过去的持续进展，它逐步地侵蚀着未来。</>\n曳尔沐对范围目标造成<Guang>光属性异能伤害</>。释放「变轨技能：不连续的存在」后，若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态，则增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>状态。同时自动检索一定范围内的目标数量，依此切换「极轨终结：一如昨日光景」的对群/对单形态。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>时，获得增益效果<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「错视幻觉」</>，持续一定时间。",
+       "ja": "<Italic>持続とは過去から続くプロセスであり、それはゆっくりと未来を侵食していく。</>\nイェルムが範囲内のターゲットに<Guang>光異能ダメージ</>を与える。「バイレールスキル：不連続な存在」を発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の場合は、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>状態に強化される。同時に一定範囲内のターゲット数を自動検索し、その結果に応じて「EXレール終結：昨日と同じ景色」の単体/複数形態を切り替える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>から<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>に強化された際、バフ効果<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「錯視」</>を獲得し、一定時間持続する。",
+       "ko": "<Italic>지속이란 미래를 서서히 잠식해 가는 과거의 끊임없는 진행이지.</>\n엘림이 범위 내 목표에게 <Guang>빛속성 이능력 피해</>를 준다. 「바이레일 스킬: 비연속적 존재」 발동 후, 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태라면 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</>로 강화된다. 동시에 일정 범위 안의 목표 수를 검색해 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드를 자동으로 전환한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</>가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</>로 강화될 때, 버프 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「착시적 환각」</>을 일정 시간 동안 획득한다.",
+       "zh-tw": "<Italic>綿延是過去的持續進展，它逐步地侵蝕著未來。</>\n曳爾沐對範圍目標造成光屬性異能傷害。釋放「變軌技能：不連續的存在」後，若處於「弱信號」狀態，則增強至「中等信號」狀態。同時自動檢索一定範圍內的目標數量，依此切換「極軌終結：一如昨日光景」的對群/對單形態。\n「弱信號」增強至「中等信號」時，獲得增益效果「錯視幻覺」，持續一定時間。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Intermittent Existence",
+       "zh-cn": "不连续的存在",
+       "ja": "不連続な存在",
+       "ko": "비연속적 존재",
+       "zh-tw": "不連續的存在"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Goodbye to You</>",
+       "zh-cn": "<Title>对你说再见</>",
+       "ja": "<Title>またね</>",
+       "ko": "<Title>너에게 안녕</>",
+       "zh-tw": "對你說再見"
+      },
+      "brief": {
+       "en": "Allows Elyms to activate Goodbye to You directly for a short time after performing the final instance of Crosstalk at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</>, dealing AoE <Guang>Cosmos DMG</>. Consumes all existing <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">Optical Illusion</> stacks when cast, increasing this skill's DMG Ratio based on the number consumed. After casting Goodbye to You, advances her Connection Strength to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</> if she is in <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</>. Automatically scans nearby targets and switches Do You Get Deja Vu between its AoE and single-target forms based on the number detected.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态下，曳尔沐释放「普通攻击：错频故障」最后一段后，可在一定时间内直接激活「变轨技能：对你说再见」。造成范围性<Guang>光属性异能伤害</>。释放时消耗所有<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「错视幻觉」</>，并依据消耗层数提高本次技能的伤害倍率；释放「变轨技能：对你说再见」后，若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>状态，则增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态；同时检索目标，切换「极轨终结：一如昨日光景」的对单/对群形态。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態中、イェルムは「通常攻撃：混線ノイズ」の最終段を発動後、一定時間内に直接「バイレールスキル：またね」を解放できる。<Guang>光異能</>の範囲ダメージを与える。発動時、全ての<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「錯視」</>を消費し、消費したスタック数に応じて今回のスキルダメージ倍率を増加させる。「バイレールスキル：またね」を発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>状態の場合は<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態へと強化される。同時にターゲットを検索し、「EXレール終結：昨日と同じ景色」の単体/複数形態を切り替える。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</> 상태에서 엘림이 「일반 공격: 채널 오류」의 마지막 단계를 발동하면, 일정 시간 내에 「바이레일 스킬: 너에게 안녕」을 바로 활성화할 수 있다. 광역 <Guang>빛속성 이능력 피해</>를 준다. 발동 시 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「착시적 환각」</>을 소모하며, 소모한 중첩에 따라 이번 스킬의 피해 배율이 증가한다. 「바이레일 스킬: 너에게 안녕」 발동 후 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 상태면 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>로 강화된다. 동시에 목표 수를 검색해 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드를 자동으로 전환한다.",
+       "zh-tw": "「中等信號」或「強信號」狀態下，曳爾沐釋放「普通攻擊：錯頻故障」最後一段後，可在一定時間內直接啟動「變軌技能：對你說再見」。造成範圍性光屬性異能傷害。釋放時消耗所有「錯視幻覺」，並依據消耗層數提高本次技能的傷害倍率；釋放「變軌技能：對你說再見」後，若處於「中等信號」狀態，則增強至「強信號」狀態；同時檢索目標，切換「極軌終結：一如昨日光景」的對單/對群形態。"
+      },
+      "full": {
+       "en": "<Italic>The unknown world is a midsummer mirage, and even you are a distant phantom.</>\nAllows Elyms to activate Goodbye to You directly for a short time after performing the final instance of Crosstalk at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</>.\nDeals <Guang>Cosmos DMG</> to targets in an area. Consumes all existing <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">Optical Illusion</> stacks when cast, increasing this skill's DMG Ratio based on the number consumed.\nAfter casting, advances her Connection Strength to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</> if she is in <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</>. Automatically scans nearby targets and switches her Ultimate between its AoE and single-target forms based on the number detected.",
+       "zh-cn": "<Italic>未知的世界如盛夏蜃景，连你也是遥远的幻影。</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态下，曳尔沐释放「普通攻击：错频故障」最后一段后，可在一定时间内直接激活「变轨技能：对你说再见」。\n曳尔沐对范围目标造成<Guang>光属性异能伤害</>。释放时消耗所有<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「错视幻觉」</>，并依据消耗层数提高本次技能的伤害倍率。\n释放后，若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>状态，则增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态；同时检索一定范围内的目标数量，自动切换「极轨终结：一如昨日光景」的对单/对群形态。",
+       "ja": "<Italic>未知の世界は真夏の蜃気楼のように揺らめき、あなたの姿さえ幻影のように霞ませる。</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態中、イェルムは「通常攻撃：混線ノイズ」の最終段を発動後、一定時間内に直接「バイレールスキル：またね」を解放できる。\nイェルムは範囲内のターゲットに<Guang>光異能ダメージ</>を与える。発動時、全ての<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「錯視」</>を消費し、消費したスタック数に応じて今回のスキルダメージ倍率を増加させる。\n発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>状態の場合は<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態へと強化される。同時に一定範囲内のターゲット数を検索し、「EXレール終結：昨日と同じ景色」の単体/複数形態を自動で切り替える。",
+       "ko": "<Italic>미지의 세상은 한여름 신기루 같아. 너마저도 아득한 환영일 뿐이지.</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</> 상태에서 엘림이 「일반 공격: 채널 오류」의 마지막 단계를 발동하면, 일정 시간 내에 「바이레일 스킬: 너에게 안녕」을 바로 활성화할 수 있다.\n엘림이 범위 내 목표에게 <Guang>빛속성 이능력 피해</>를 준다. 발동 시 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「착시적 환각」</>을 소모하며, 소모한 중첩에 따라 이번 스킬의 피해 배율이 증가한다.\n발동 후 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 상태면 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>로 강화된다. 동시에 일정 범위 안의 목표 수를 검색해 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드를 자동으로 전환한다.",
+       "zh-tw": "<Italic>未知的世界如盛夏蜃景，連你也是遙遠的幻影。</>\n「中等信號」或「強信號」狀態下，曳爾沐釋放「普通攻擊：錯頻故障」最後一段後，可在一定時間內直接啟動「變軌技能：對你說再見」。\n曳爾沐對範圍目標造成光屬性異能傷害。釋放時消耗所有「錯視幻覺」，並依據消耗層數提高本次技能的傷害倍率。\n釋放後，若處於「中等信號」狀態，則增強至「強信號」狀態；同時檢索一定範圍內的目標數量，自動切換「極軌終結：一如昨日光景」的對單/對群形態。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Goodbye to You",
+       "zh-cn": "对你说再见",
+       "ja": "またね",
+       "ko": "너에게 안녕",
+       "zh-tw": "對你說再見"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Do You Get Deja Vu",
+       "zh-cn": "一如昨日光景",
+       "ja": "昨日と同じ景色",
+       "ko": "어제와 같은 풍경",
+       "zh-tw": "一如昨日光景"
+      },
+      "brief": {
+       "en": "Casts the AoE form at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>. At <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</>, automatically switches Do You Get Deja Vu between the two forms based on the target-scan results of the Intermittent Existence, Goodbye to You, and I'm Here while she is active. The DMG Ratio of Do You Get Deja Vu is determined by her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> at the time of casting. After casting or leaving combat, her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> resets to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>. Deals <Guang>Cosmos DMG</>. Increases the whole team's ATK and Follow-up Attack DMG and gains On the Line buff after casting Do You Get Deja Vu. While this buff is active, <TextHLT>Remembrance</> automatically triggers as a coordinated attack if Elyms is off-field. <TextHLT>Remembrance</> takes the same single-target or AoE form as the preceding Do You Get Deja Vu, with its DMG Ratio determined by her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> when that skill was cast. The <TextHLT>On the Line</> ends when <TextHLT>Remembrance</> reaches its use limit.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>时释放对群形态的「极轨终结：一如昨日光景」；<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>时按「变轨技能：不连续的存在」、「变轨技能：对你说再见」或曳尔沐在场时释放的「援护技：我在」的检索结果选择形态。「极轨终结：一如昨日光景」的伤害倍率依据释放时的<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>确定。释放「极轨终结：一如昨日光景」或脱战后，<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>重置为<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>。曳尔沐对目标造成<Guang>光属性异能伤害</>。释放「极轨终结：一如昨日光景」后，提升全队角色的攻击力和造成的追加攻击伤害。曳尔沐获得<TextHLT>「后台连线」</>，状态持续期间，若曳尔沐处于后台，则自动触发协同攻击<TextHLT>「追忆」</>。协同攻击<TextHLT>「追忆」</>的对单/对群形态与此前释放的「极轨终结：一如昨日光景」相同，其伤害倍率依据该次「极轨终结：一如昨日光景」释放时的<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>确定。<TextHLT>「追忆」</>释放次数达到上限后，<TextHLT>「后台连线」</>状态结束。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態時は複数形態の「EXレール終結：昨日と同じ景色」を発動し、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態の時は「バイレールスキル：不連続な存在」、「バイレールスキル：またね」、およびイェルムがフィールド上にいる時に発動した「サポートスキル：ここにいるよ」のターゲット検索結果に応じて、単体/複数形態が選択される。「EXレール終結：昨日と同じ景色」のダメージ倍率は発動時の<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>に応じて決定される。「EXレール終結：昨日と同じ景色」を発動後または戦闘離脱後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>は<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>にリセットされる。イェルムはターゲットに<Guang>光異能ダメージ</>を与える。「EXレール終結：昨日と同じ景色」を発動後、チーム全員の攻撃力と追加攻撃ダメージが増加する。イェルムは<TextHLT>「通話中」</>を獲得し、状態持続中、イェルムが控えにいる場合、連携攻撃<TextHLT>「おもいで」</>が自動で発動する。連携攻撃<TextHLT>「おもいで」</>の単体/複数形態は直前に発動した「EXレール終結：昨日と同じ景色」と同じとなり、そのダメージ倍率はその時の「EXレール終結：昨日と同じ景色」発動時の<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>に応じて決定される。<TextHLT>「おもいで」</>の発動回数が上限に達すると、<TextHLT>「通話中」</>状態は終了する。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태일 때 광역 모드의 「울티메이트: 어제와 같은 풍경」이 발동된다. <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>일 때 「바이레일 스킬: 비연속적 존재」, 「바이레일 스킬: 너에게 안녕」과 엘림이 필드에 있을 때 발동하는 「서포트 스킬: 난 여기 있어」의 목표 수 검색 결과에 따라 모드를 선택한다. 「울티메이트: 어제와 같은 풍경」의 피해 배율은 발동 시의 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>에 따라 정해진다. 「울티메이트: 어제와 같은 풍경」 발동 또는 전투 이탈 후 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</>로 리셋된다. 엘림이 목표에게 <Guang>빛속성 이능력 피해</>를 준다. 「울티메이트: 어제와 같은 풍경」 발동 시 파티 전체 캐릭터의 공격력과 파티 전체 캐릭터가 주는 추가 공격 피해가 상승한다. 엘림은 버프 <TextHLT>「백그라운드 접속」</>을 획득하고, 상태가 지속되는 동안 엘림이 필드 밖에 있다면 협동 공격 <TextHLT>「추억」</>을 자동으로 발동한다. 협동 공격 <TextHLT>「추억」</>의 단일/광역 모드는 이전에 발동한 「울티메이트: 어제와 같은 풍경」과 동일하며, 피해 배율은 「울티메이트: 어제와 같은 풍경」 발동 시의 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>에 따라 결정된다. <TextHLT>「추억」</> 발동 횟수가 상한에 도달하면 <TextHLT>「백그라운드 접속」</>은 종료된다.",
+       "zh-tw": "「弱信號」時釋放對群形態的「極軌終結：一如昨日光景」；「中等信號」或「強信號」時按「變軌技能：不連續的存在」、「變軌技能：對你說再見」或曳爾沐在場時釋放的「援護技：我在」的檢索結果選擇形態。「極軌終結：一如昨日光景」的傷害倍率依據釋放時的「信號強度」確定。釋放「極軌終結：一如昨日光景」或脫戰後，「信號強度」重置為「弱信號」。曳爾沐對目標造成光屬性異能傷害。釋放「極軌終結：一如昨日光景」後，提升全隊角色的攻擊力和造成的追加攻擊傷害。曳爾沐獲得「後臺連線」，狀態持續期間，若曳爾沐處於後臺，則自動觸發協同攻擊「追憶」。協同攻擊「追憶」的對單/對群形態與此前釋放的「極軌終結：一如昨日光景」相同，其傷害倍率依據該次「極軌終結：一如昨日光景」釋放時的「信號強度」確定。「追憶」釋放次數達到上限後，「後臺連線」狀態結束。"
+      },
+      "full": {
+       "en": "<Italic>The ordinary moments of our lives may be miracles still unfolding.</>\n<Italic>Whose fleeting shadow will you glimpse in a scene from yesterday?</>\n\nFeatures both single-target and AoE forms.\nDefaults to the AoE form at <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>.\nAt <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> or <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Strong Connection</>, automatically switches between the two forms based on the target-scan results of the Intermittent Existence, Goodbye to You, and I'm Here while she is active.\nThe DMG Ratio of Do You Get Deja Vu is determined by her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> at the time of casting. After casting or leaving combat, her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> resets to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</>.\n\nGrants the whole team an ATK Bonus based on her Base ATK after casting Do You Get Deja Vu, increasing their Follow-up Attack DMG for a imited time.\nGrants the <TextHLT>On the Line</> buff. While this buff is active, <TextHLT>Remembrance</> automatically triggers as a coordinated attack if Elyms is off-field.\n<TextHLT>Remembrance</> takes the same single-target or AoE form as the preceding Do You Get Deja Vu, with its DMG Ratio determined by her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Connection Strength</> when that skill was cast.\n<TextHLT>DMG dealt by Remembrance</> counts as Follow-up Attack DMG.\n<TextHLT>The On the Line</> buff ends when <TextHLT>Remembrance</> reaches its use limit.",
+       "zh-cn": "<Italic>我们每天度过的日常，其实也许是奇迹的延续。</>\n<Italic>你，又会在昨日光景中看到谁的掠影？</>\n\n曳尔沐的「极轨终结：一如昨日光景」存在对单/对群两种形态。\n处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态时，「极轨终结：一如昨日光景」默认为对群形态；\n处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「强信号」</>状态时，「极轨终结：一如昨日光景」会依据「变轨技能：不连续的存在」、「变轨技能：对你说再见」以及曳尔沐在场时释放的「援护技：我在」的目标检索结果，自动切换对应的对单/对群形态。\n「极轨终结：一如昨日光景」的伤害倍率依据释放时的<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>确定。释放「极轨终结：一如昨日光景」或脱战后，<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>重置为<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>。\n\n释放「极轨终结：一如昨日光景」后，全队角色获得基于曳尔沐自身基础攻击力的攻击提升，同时全队角色造成的追加攻击伤害提升，持续一定时间。\n同时曳尔沐获得增益状态<TextHLT>「后台连线」</>，状态持续期间，若曳尔沐处于后台，则会自动触发协同攻击<TextHLT>「追忆」</>。\n协同攻击<TextHLT>「追忆」</>的对单/对群形态与此前释放的「极轨终结：一如昨日光景」相同，其伤害倍率依据该次「极轨终结：一如昨日光景」释放时的<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「信号强度」</>确定。\n<TextHLT>「追忆」</>造成的伤害视为追加攻击伤害。\n<TextHLT>「追忆」</>释放次数达到上限后，<TextHLT>「后台连线」</>状态结束。",
+       "ja": "<Italic>繰り返す日常は、実は奇跡の積み重ねなのかもしれない。</>\n<Italic>過ぎ去りし日々の景色の中に、あなたは誰の面影を見出すのだろうか？</>\n\nイェルムの「EXレール終結：昨日と同じ景色」には単体/複数の2種類の形態が存在する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の時、「EXレール終結：昨日と同じ景色」はデフォルトで複数形態となる。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：強」</>状態の時、「EXレール終結：昨日と同じ景色」は「バイレールスキル：不連続な存在」、「バイレールスキル：またね」、およびイェルムがフィールド上にいる時に発動した「サポートスキル：ここにいるよ」のターゲット検索結果に応じて、単体/複数形態へ自動的に切り替わる。\n「EXレール終結：昨日と同じ景色」のダメージ倍率は発動時の<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>に応じて決定される。「EXレール終結：昨日と同じ景色」を発動後または戦闘離脱後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>は<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>にリセットされる。\n\n「EXレール終結：昨日と同じ景色」を発動後、チーム全員がイェルム自身の基礎攻撃力に基づく攻撃力増加を獲得する。同時にチーム全員が与える追加攻撃ダメージが増加する。効果は一定時間持続する。\n同時にイェルムはバフ状態<TextHLT>「通話中」</>を獲得する。状態持続中、イェルムが控えにいる場合、連携攻撃<TextHLT>「おもいで」</>が自動で発動する。\n連携攻撃<TextHLT>「おもいで」</>は、直前に発動した「EXレール終結：昨日と同じ景色」と同じ単体/複数形態になる。ダメージ倍率は、その「EXレール終結：昨日と同じ景色」発動時の<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波強度」</>に応じて決定される。\n<TextHLT>「おもいで」</>の与ダメージは追加攻撃ダメージとみなされる。\n<TextHLT>「おもいで」</>の発動回数が上限に達すると、<TextHLT>「通話中」</>状態が終了する。",
+       "ko": "<Italic>우리가 매일 보내는 하루는 사실 기적의 연속일지도 몰라.</>\n<Italic>넌 어제의 풍경 속에서 누구의 모습을 스쳐 보게 될까?</>\n\n엘림의 「울티메이트: 어제와 같은 풍경」은 단일 모드와 광역 모드로 나뉜다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태일 때 「울티메이트: 어제와 같은 풍경」은 기본적으로 광역 모드로 발동된다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「강한 신호」</>일 때 「바이레일 스킬: 비연속적 존재」, 「바이레일 스킬: 너에게 안녕」과 엘림이 필드에 있을 때 발동하는 「서포트 스킬: 난 여기 있어」의 목표 수 검색 결과에 따라 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드가 자동으로 전환된다.\n「울티메이트: 어제와 같은 풍경」의 피해 배율은 발동 시의 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>에 따라 정해진다. 「울티메이트: 어제와 같은 풍경」 발동 또는 전투 이탈 후 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>는 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</>로 리셋된다.\n\n「울티메이트: 어제와 같은 풍경」 발동 시 파티 전체 캐릭터가 엘림의 기본 공격력에 기반한 공격력 상승 효과를 획득하고, 파티 전체 캐릭터가 주는 추가 공격 피해가 일정 시간 동안 상승한다.\n이와 동시에 엘림은 버프 <TextHLT>「백그라운드 접속」</>을 획득하고, 상태가 지속되는 동안 엘림이 필드 밖에 있다면 협동 공격 <TextHLT>「추억」</>을 자동으로 발동한다.\n협동 공격 <TextHLT>「추억」</>의 단일/광역 모드는 이전에 발동한 「울티메이트: 어제와 같은 풍경」과 동일하며, 피해 배율은 「울티메이트: 어제와 같은 풍경」 발동 시의 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「신호 세기」</>에 따라 결정된다.\n<TextHLT>「추억」</>의 피해는 추가 공격 피해로 간주한다.\n<TextHLT>「추억」</> 발동 횟수가 상한에 도달하면 <TextHLT>「백그라운드 접속」</>은 종료된다.",
+       "zh-tw": "<Italic>我們每天度過的日常，其實也許是奇跡的延續。</>\n<Italic>你，又會在昨日光景中看到誰的掠影？</>\n\n曳爾沐的「極軌終結：一如昨日光景」存在對單/對群兩種形態。\n處於「弱信號」狀態時，「極軌終結：一如昨日光景」默認為對群形態；\n處於「中等信號」或「強信號」狀態時，「極軌終結：一如昨日光景」會依據「變軌技能：不連續的存在」、「變軌技能：對你說再見」以及曳爾沐在場時釋放的「援護技：我在」的目標檢索結果，自動切換對應的對單/對群形態。\n「極軌終結：一如昨日光景」的傷害倍率依據釋放時的「信號強度」確定。釋放「極軌終結：一如昨日光景」或脫戰後，「信號強度」重置為「弱信號」。\n\n釋放「極軌終結：一如昨日光景」後，全隊角色獲得基於曳爾沐自身基礎攻擊力的攻擊提升，同時全隊角色造成的追加攻擊傷害提升，持續一定時間。\n同時曳爾沐獲得增益狀態「後臺連線」，狀態持續期間，若曳爾沐處於後臺，則會自動觸發協同攻擊「追憶」。\n協同攻擊「追憶」的對單/對群形態與此前釋放的「極軌終結：一如昨日光景」相同，其傷害倍率依據該次「極軌終結：一如昨日光景」釋放時的「信號強度」確定。\n「追憶」造成的傷害視為追加攻擊傷害。\n「追憶」釋放次數達到上限後，「後臺連線」狀態結束。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Do You Get Deja Vu",
+       "zh-cn": "一如昨日光景",
+       "ja": "昨日と同じ景色",
+       "ko": "어제와 같은 풍경",
+       "zh-tw": "一如昨日光景"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "I'm Here",
+       "zh-cn": "我在",
+       "ja": "ここにいるよ",
+       "ko": "난 여기 있어",
+       "zh-tw": "我在"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>. Upgrades her Connection Strength from <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> after casting I'm Here while she is active, granting <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">Optical Illusion</>. Scans nearby targets and automatically switches the Ultimate between its single-target and AoE forms.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>。曳尔沐在场时，释放「援护技：我在」后，若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态，则增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>状态，并获得<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「错视幻觉」</>；同时检索目标，切换「极轨终结：一如昨日光景」的对单/对群形态。",
+       "ja": "<Guang>光異能ダメージ</>を与える。イェルムがフィールドにいる時、「サポートスキル：ここにいるよ」を発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の場合は、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>状態に強化され、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「錯視」</>を獲得する。同時にターゲットを検索し、「EXレール終結：昨日と同じ景色」の単体/複数形態を切り替える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 준다. 엘림이 필드에 있을 때, 「서포트 스킬: 난 여기 있어」 발동 후 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태라면 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</>로 강화된다. 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「착시적 환각」</>을 획득하고, 목표 수를 검색해 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드를 자동으로 전환한다.",
+       "zh-tw": "造成光屬性異能傷害。曳爾沐在場時，釋放「援護技：我在」後，若處於「弱信號」狀態，則增強至「中等信號」狀態，並獲得「錯視幻覺」；同時檢索目標，切換「極軌終結：一如昨日光景」的對單/對群形態。"
+      },
+      "full": {
+       "en": "<Italic>Online!</> Controls the Dreamworn Terminal, dealing <Guang>Cosmos DMG</>.\nUpgrades her <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> state to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</> after casting I'm Here while she is active. Checks the number of targets within a certain range and automatically switches Do You Get Deja Vu between its single-target and AoE forms accordingly.\nGrants the <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">Optical Illusion</> for a limited time when <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Weak Connection</> is upgraded to <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">Medium Connection</>.",
+       "zh-cn": "<Italic>在线状态！</>曳尔沐操控「旧梦终端」，造成<Guang>光属性异能伤害</>。\n曳尔沐在场时，释放「援护技：我在」后，若处于<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>状态，则增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>状态；同时检索一定范围内的目标数量，自动切换「极轨终结：一如昨日光景」的对单/对群形态。\n「信号强度」从<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「弱信号」</>增强至<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「中等信号」</>时，获得增益效果<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「错视幻觉」</>，持续一定时间。",
+       "ja": "<Italic>オンライン！</>イェルムは「旧夢フォン」を操作し、<Guang>光異能ダメージ</>を与える。\nイェルムがフィールドにいる時、「サポートスキル：ここにいるよ」を発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>状態の場合は、<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>状態に強化される。同時に一定範囲内のターゲット数を検索し、「EXレール終結：昨日と同じ景色」の単体/複数形態を自動で切り替える。\n「電波強度」が<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：弱」</>から<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「電波：中」</>に強化された時、バフ効果<hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「錯視」</>を獲得し、一定時間持続する。",
+       "ko": "<Italic>접속 중!</> 엘림이 「꿈의 단말」을 조작해 <Guang>빛속성 이능력 피해</>를 준다.\n엘림이 필드에 있을 때, 「서포트 스킬: 난 여기 있어」 발동 후 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</> 상태라면 신호 세기가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</>로 강화된다. 동시에 일정 범위 안의 목표 수를 검색해 「울티메이트: 어제와 같은 풍경」의 단일/광역 모드를 자동으로 전환한다.\n「신호 세기」가 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「약한 신호」</>에서 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun1\">「보통 신호」</>로 강화될 때, 버프 <hot textstyle=\"TextEXPL\" param=\"nouns&Elyms_propNoun2\">「착시적 환각」</>을 일정 시간 동안 획득한다.",
+       "zh-tw": "<Italic>在線狀態！</>曳爾沐操控「舊夢終端」，造成光屬性異能傷害。\n曳爾沐在場時，釋放「援護技：我在」後，若處於「弱信號」狀態，則增強至「中等信號」狀態；同時檢索一定範圍內的目標數量，自動切換「極軌終結：一如昨日光景」的對單/對群形態。\n「信號強度」從「弱信號」增強至「中等信號」時，獲得增益效果「錯視幻覺」，持續一定時間。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "I'm Here",
+       "zh-cn": "我在",
+       "ja": "ここにいるよ",
+       "ko": "난 여기 있어",
+       "zh-tw": "我在"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Relay Node",
+       "zh-cn": "中继节点",
+       "ja": "中継ノード",
+       "ko": "릴레이 노드",
+       "zh-tw": "中繼節點"
+      },
+      "brief": {
+       "en": "<TextHLT>Charge Enhancement</>: Increases the whole team's <Guang>Cosmos DMG</> by <NumGreen>3.75%</> for <NumGreen>30</>s whenever the active character gains Ultimate Energy, up to <NumGreen>8</> stacks. Resets the duration when triggered again.\n<TextHLT>Remora Enhancement</>: Causes Elyms to reapply Remora to the same target after <NumGreen>7.5</>s whenever an ally applies Remora. Triggers at most once every <NumGreen>7</>s. Remora applied this way cannot trigger this effect again.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：当前驻场角色获得终结能量时，全队角色的<Guang>光属性异能伤害</>提高<NumGreen>3.75%</>，持续<NumGreen>30</>秒，最多叠加<NumGreen>8</>层，重复触发刷新持续时间。\n<TextHLT>「延滞」强化</>：队伍中任意角色对目标施加「延滞」时，曳尔沐会在<NumGreen>7.5</>秒后对该目标追加一次「延滞」。该效果每<NumGreen>7</>秒至多触发一次，且通过该效果施加的「延滞」不会再次触发该效果。",
+       "ja": "<TextHLT>「充蓄」強化</>：出撃中のキャラが終結エネルギーを獲得した時、チーム全員の<Guang>光異能ダメージ</>が<NumGreen>3.75％</>増加する。持続時間<NumGreen>30</>秒、最大<NumGreen>8</>スタック、スタック追加時に持続時間が更新される。\n<TextHLT>「延滞」強化</>：チーム内の任意のキャラがターゲットに「延滞」を付与した時、イェルムは<NumGreen>7.5</>秒後にそのターゲットへ追加で「延滞」を1回付与する。この効果は<NumGreen>7</>秒に1回しか発動しない。また、この効果によって付与された「延滞」は再度この効果を発生させない。",
+       "ko": "<TextHLT>「차지」 강화</>: 현재 출전한 캐릭터가 울트에너지를 획득하면, 파티 전체 캐릭터의 <Guang>빛속성 이능력 피해</>가 <NumGreen>3.75%</> 증가한다. (<NumGreen>30초</> 지속, 최대 <NumGreen>8중첩</>, 중복 발동 시 지속 시간 갱신) \n<TextHLT>「레모라」 강화</>: 파티 내 임의 캐릭터가 목표에게 「레모라」를 부여하면, 엘림이 <NumGreen>7.5초</> 후 해당 목표에게 「레모라」를 추가로 1회 부여한다. 이 효과는 <NumGreen>7초</>마다 최대 1회 발동하며, 이 효과를 통해 부여된 「레모라」는 해당 효과를 다시 발동하지 않는다.",
+       "zh-tw": "「盈蓄」強化：當前駐場角色獲得終結能量時，全隊角色的光屬性異能傷害提高3.75%，持續30秒，最多疊加8層，重複觸發刷新持續時間。\n「延滯」強化：隊伍中任意角色對目標施加「延滯」時，曳爾沐會在7.5秒後對該目標追加一次「延滯」。該效果每7秒至多觸發一次，且通過該效果施加的「延滯」不會再次觸發該效果。"
+      },
+      "full": {
+       "en": "<TextHLT>Charge Enhancement</>: Increases the whole team's <Guang>Cosmos DMG</> by <NumGreen>3.75%</> for <NumGreen>30</>s whenever the active character gains Ultimate Energy, up to <NumGreen>8</> stacks. Resets the duration when triggered again.\n<TextHLT>Remora Enhancement</>: Causes Elyms to reapply Remora to the same target after <NumGreen>7.5</>s whenever an ally applies Remora. Triggers at most once every <NumGreen>7</>s. Remora applied this way cannot trigger this effect again.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：当前驻场角色获得终结能量时，全队角色的<Guang>光属性异能伤害</>提高<NumGreen>3.75%</>，持续<NumGreen>30</>秒，最多叠加<NumGreen>8</>层，重复触发刷新持续时间。\n<TextHLT>「延滞」强化</>：队伍中任意角色对目标施加「延滞」时，曳尔沐会在<NumGreen>7.5</>秒后对该目标追加一次「延滞」。该效果每<NumGreen>7</>秒至多触发一次，且通过该效果施加的「延滞」不会再次触发该效果。",
+       "ja": "<TextHLT>「充蓄」強化</>：出撃中のキャラが終結エネルギーを獲得した時、チーム全員の<Guang>光異能ダメージ</>が<NumGreen>3.75％</>増加する。持続時間<NumGreen>30</>秒、最大<NumGreen>8</>スタック、スタック追加時に持続時間が更新される。\n<TextHLT>「延滞」強化</>：チーム内の任意のキャラがターゲットに「延滞」を付与した時、イェルムは<NumGreen>7.5</>秒後にそのターゲットへ追加で「延滞」を1回付与する。この効果は<NumGreen>7</>秒に1回しか発動しない。また、この効果によって付与された「延滞」は再度この効果を発生させない。",
+       "ko": "<TextHLT>「차지」 강화</>: 현재 출전한 캐릭터가 울트에너지를 획득하면, 파티 전체 캐릭터의 <Guang>빛속성 이능력 피해</>가 <NumGreen>3.75%</> 증가한다. (<NumGreen>30초</> 지속, 최대 <NumGreen>8중첩</>, 중복 발동 시 지속 시간 갱신) \n<TextHLT>「레모라」 강화</>: 파티 내 임의 캐릭터가 목표에게 「레모라」를 부여하면, 엘림이 <NumGreen>7.5초</> 후 해당 목표에게 「레모라」를 추가로 1회 부여한다. 이 효과는 <NumGreen>7초</>마다 최대 1회 발동하며, 이 효과를 통해 부여된 「레모라」는 해당 효과를 다시 발동하지 않는다.",
+       "zh-tw": "「盈蓄」強化：當前駐場角色獲得終結能量時，全隊角色的光屬性異能傷害提高3.75%，持續30秒，最多疊加8層，重複觸發刷新持續時間。\n「延滯」強化：隊伍中任意角色對目標施加「延滯」時，曳爾沐會在7.5秒後對該目標追加一次「延滯」。該效果每7秒至多觸發一次，且通過該效果施加的「延滯」不會再次觸發該效果。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Relay Node",
+       "zh-cn": "中继节点",
+       "ja": "中継ノード",
+       "ko": "릴레이 노드",
+       "zh-tw": "中繼節點"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Pity System",
+       "zh-cn": "保底机制",
+       "ja": "保証機構",
+       "ko": "유비무환",
+       "zh-tw": "保底機制"
+      },
+      "brief": {
+       "en": "Increases her Crit DMG by <NumGreen>10%</>.",
+       "zh-cn": "曳尔沐的暴击伤害提高<NumGreen>10%</>。",
+       "ja": "イェルムのクリティカルダメージ<NumGreen>+10％</>。",
+       "ko": "엘림의 치명 피해가 <NumGreen>10%</> 증가한다.",
+       "zh-tw": "曳爾沐的暴擊傷害提高10%。"
+      },
+      "full": {
+       "en": "Increases her Crit DMG by <NumGreen>10%</>.",
+       "zh-cn": "曳尔沐的暴击伤害提高<NumGreen>10%</>。",
+       "ja": "イェルムのクリティカルダメージ<NumGreen>+10％</>。",
+       "ko": "엘림의 치명 피해가 <NumGreen>10%</> 증가한다.",
+       "zh-tw": "曳爾沐的暴擊傷害提高10%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Pity System",
+       "zh-cn": "保底机制",
+       "ja": "保証機構",
+       "ko": "유비무환",
+       "zh-tw": "保底機制"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "You There?",
+       "zh-cn": "在吗在吗",
+       "ja": "ねぇねぇ",
+       "ko": "뭐 해, 뭐 해",
+       "zh-tw": "在嗎在嗎"
+      },
+      "brief": {
+       "en": "Has a chance to trigger \"You There?\" while Elyms is idle, prompting her to greet you and give you a small gift she prepared. Just one a day!",
+       "zh-cn": "若曳尔沐处于待机状态，有一定概率触发「在吗在吗」。曳尔沐会主动向你打招呼，送上准备好的小礼物，每天一份哦~！",
+       "ja": "イェルムが待機中、一定の確率で「ねぇねぇ」が発動する。イェルムが挨拶をして、プレゼントを渡してくれる。毎日1個届けてくれるよ~！",
+       "ko": "엘림이 대기 상태일 때 일정 확률로 「뭐 해, 뭐 해」가 발동된다. 하루 한 번, 엘림이 먼저 인사를 건네며 준비해 둔 소소한 선물을 준다.",
+       "zh-tw": "若曳爾沐處於待機狀態，有一定機率觸發「在嗎在嗎」。曳爾沐會主動向你打招呼，送上準備好的小禮物，每天一份哦~！"
+      },
+      "full": {
+       "en": "Has a chance to trigger \"You There?\" while Elyms is idle, prompting her to greet you and give you a small gift she prepared. Just one a day!",
+       "zh-cn": "若曳尔沐处于待机状态，有一定概率触发「在吗在吗」。曳尔沐会主动向你打招呼，送上准备好的小礼物，每天一份哦~！",
+       "ja": "イェルムが待機中、一定の確率で「ねぇねぇ」が発動する。イェルムが挨拶をして、プレゼントを渡してくれる。毎日1個届けてくれるよ~！",
+       "ko": "엘림이 대기 상태일 때 일정 확률로 「뭐 해, 뭐 해」가 발동된다. 하루 한 번, 엘림이 먼저 인사를 건네며 준비해 둔 소소한 선물을 준다.",
+       "zh-tw": "若曳爾沐處於待機狀態，有一定機率觸發「在嗎在嗎」。曳爾沐會主動向你打招呼，送上準備好的小禮物，每天一份哦~！"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "You There?",
+       "zh-cn": "在吗在吗",
+       "ja": "ねぇねぇ",
+       "ko": "뭐 해, 뭐 해",
+       "zh-tw": "在嗎在嗎"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "Elyms_propNoun1",
+    "en": {
+     "title": "Connection Strength",
+     "desc": "As a being from the electronic world, Elyms's connection to reality is measured by <TextHLT>Connection Strength</>, which has three levels: <TextHLT>Weak Connection</>, <TextHLT>Medium Connection</>, and <TextHLT>Strong Connection</>.\nIncreases Connection Strength from Weak Connection to <TextHLT>Medium Connection</> after casting I'm Here or Intermittent Existence while at <TextHLT>Weak Connection</>.\nIncreases Connection Strength from Medium Connection to <TextHLT>Strong Connection</> after casting Goodbye to You while at <TextHLT>Medium Connection</>.\nResets <TextHLT>Connection Strength</> to <TextHLT>Weak Connection</> after casting Do You Get Deja Vu or leaving combat.\nElyms cannot increase <TextHLT>Connection Strength</> while off-field.\n\n<TextHLT>At Weak Connection</>, performing the final instance of Instant Glitch or casting The Ones Who Left allows Elyms to cast Intermittent Existence directly wihin a limited time. This opportunity ends when she casts Intermittent Existence or leaves <TextHLT>Weak Connection</>.\n<TextHLT>At Medium Connection</> or <TextHLT>Strong Connection</>, performing the final hit of Crosstalk allows Elyms to cast Goodbye to You directly within a limited time. This opportunity ends when she casts Goodbye to You or Connection Strength drops to <TextHLT>Weak Connection</>."
+    },
+    "zh-cn": {
+     "title": "信号强度",
+     "desc": "作为电子世界的存在，曳尔沐与现实的连接存在<TextHLT>「信号强度」</>的区别，分为<TextHLT>「弱信号」</>、<TextHLT>「中等信号」</>、<TextHLT>「强信号」</>三个级别。\n释放「援护技：我在」或「变轨技能：不连续的存在」后，若处于<TextHLT>「弱信号」</>状态，则增强至<TextHLT>「中等信号」</>状态。\n释放「变轨技能：对你说再见」后，若处于<TextHLT>「中等信号」</>状态，则增强至<TextHLT>「强信号」</>状态。\n释放「极轨终结：一如昨日光景」或脱战后，<TextHLT>「信号强度」</>重置为<TextHLT>「弱信号」</>。\n曳尔沐处于后台时，不可增强<TextHLT>「信号强度」</>。\n\n<TextHLT>「弱信号」</>状态下释放「普通攻击：即时故障」最后一段或「变轨技能：离去的人们」后，可在一定时间内直接激活「变轨技能：不连续的存在」；释放该技能或不再处于<TextHLT>「弱信号」</>状态时，取消该激活状态。\n<TextHLT>「中等信号」</>或<TextHLT>「强信号」</>状态下释放「普通攻击：错频故障」最后一段后，可在一定时间内直接激活「变轨技能：对你说再见」；释放该技能或信号强度降为<TextHLT>「弱信号」</>时，取消该激活状态。"
+    },
+    "ja": {
+     "title": "電波強度",
+     "desc": "電子世界の存在として、イェルムと現実世界との接続には<TextHLT>「電波強度」</>の違いが存在し、<TextHLT>「電波：弱」</>、<TextHLT>「電波：中」</>、<TextHLT>「電波：強」</>の3段階に分かれている。\n「サポートスキル：ここにいるよ」または「バイレールスキル：不連続な存在」を発動後、<TextHLT>「電波：弱」</>状態であれば、<TextHLT>「電波：中」</>状態に強化される。\n「バイレールスキル：またね」を発動後、<TextHLT>「電波：中」</>状態であれば、<TextHLT>「電波：強」</>状態に強化される。\n「EXレール終結：昨日と同じ景色」の発動後または戦闘離脱後、<TextHLT>「電波強度」</>は<TextHLT>「電波：弱」</>にリセットされる。\nイェルムが控えにいる場合、<TextHLT>「電波強度」</>を強化することはできない。\n\n<TextHLT>「電波：弱」</>状態中、「通常攻撃：瞬断ノイズ」の最終段または「バイレールスキル：去りゆく人々」を発動後、一定時間「バイレールスキル：不連続な存在」を直接解放できる。該当スキルを発動するか、<TextHLT>「電波：弱」</>状態ではなくなった時、この解放状態は解除される。\n<TextHLT>「電波：中」</>または<TextHLT>「電波：強」</>状態中、「通常攻撃：混線ノイズ」の最終段を発動後、一定時間「バイレールスキル：またね」を直接解放できる。該当スキルを発動するか、電波強度が<TextHLT>「電波：弱」</>に下がった時、この解放状態は解除される。"
+    },
+    "ko": {
+     "title": "신호 세기",
+     "desc": "디지털 세계에 존재하는 엘림은 현실과의 연결 상태에 따라 <TextHLT>「신호 세기」</> 차이가 있으며, 이는 <TextHLT>「약한 신호」</>, <TextHLT>「보통 신호」</>, <TextHLT>「강한 신호」</> 세 단계로 구분된다. \n「서포트 스킬: 난 여기 있어」 또는 「바이레일 스킬: 비연속적 존재」 발동 후 <TextHLT>「약한 신호」</> 상태라면 <TextHLT>「보통 신호」</>로 신호 세기가 강화된다.\n「바이레일 스킬: 너에게 안녕」 발동 후 <TextHLT>「보통 신호」</> 상태라면 <TextHLT>「강한 신호」</>로 신호 세기가 강화된다.\n「울티메이트: 어제와 같은 풍경」 발동 또는 전투 이탈 후에는 <TextHLT>「신호 세기」</>가 <TextHLT>「약한 신호」</>로 리셋된다.\n엘림이 필드 밖에 있을 때는 <TextHLT>「신호 세기」</>를 강화할 수 없다.\n\n<TextHLT>「약한 신호」</> 상태에서 「일반 공격: 일시적 오류」의 마지막 단 또는 「바이레일 스킬: 떠나간 사람들」을 발동하면, 일정 시간 내에 「바이레일 스킬: 비연속적 존재」를 바로 활성화할 수 있다. 해당 스킬을 발동하거나 더 이상 <TextHLT>「약한 신호」</> 상태가 아니게 되면, 활성화 상태가 해제된다. \n<TextHLT>「보통 신호」</> 또는 <TextHLT>「강한 신호」</> 상태에서 「일반 공격: 채널 오류」의 마지막 단계를 발동하면, 일정 시간 내에 「바이레일 스킬: 너에게 안녕」을 바로 활성화할 수 있다. 해당 스킬을 발동하거나 신호 세기가 <TextHLT>「약한 신호」</>로 떨어지면, 활성화 상태가 해제된다."
+    },
+    "zh-tw": {
+     "title": "信號強度",
+     "desc": "作為電子世界的存在，曳爾沐與現實的連接存在「信號強度」的區別，分為「弱信號」、「中等信號」、「強信號」三個級別。\n釋放「援護技：我在」或「變軌技能：不連續的存在」後，若處於「弱信號」狀態，則增強至「中等信號」狀態。\n釋放「變軌技能：對你說再見」後，若處於「中等信號」狀態，則增強至「強信號」狀態。\n釋放「極軌終結：一如昨日光景」或脫戰後，「信號強度」重置為「弱信號」。\n曳爾沐處於後臺時，不可增強「信號強度」。\n\n「弱信號」狀態下釋放「普通攻擊：即時故障」最後一段或「變軌技能：離去的人們」後，可在一定時間內直接啟動「變軌技能：不連續的存在」；釋放該技能或不再處於「弱信號」狀態時，取消該啟動狀態。\n「中等信號」或「強信號」狀態下釋放「普通攻擊：錯頻故障」最後一段後，可在一定時間內直接啟動「變軌技能：對你說再見」；釋放該技能或信號強度降為「弱信號」時，取消該啟動狀態。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "Elyms_propNoun2",
+    "en": {
+     "title": "Optical Illusion",
+     "desc": "<Italic>Even if hope is only an illusion layered upon another…</>\nGrants the time-limited <TextHLT>Optical Illusion</> buff when Connection Strength increases from <TextHLT>Weak Connection</> to <TextHLT>Medium Connection</>.\nConsumes all <TextHLT>Optical Illusions</> to increase the skill's DMG Ratio based on the number of stacks when casting Goodbye to You."
+    },
+    "zh-cn": {
+     "title": "错视幻觉",
+     "desc": "<Italic>哪怕希望只是重叠的错觉……</>\n信号强度从<TextHLT>「弱信号」</>增强至<TextHLT>「中等信号」</>后，获得增益效果<TextHLT>「错视幻觉」</>，持续一定时间。\n释放「变轨技能：对你说再见」时，消耗所有<TextHLT>「错视幻觉」</>，并依据消耗层数提高本次技能的伤害倍率。"
+    },
+    "ja": {
+     "title": "錯視",
+     "desc": "<Italic>たとえ希望が重なり合う錯覚に過ぎないとしても…</>\n電波強度が<TextHLT>「電波：弱」</>から<TextHLT>「電波：中」</>に強化された際、バフ効果<TextHLT>「錯視」</>を獲得し、一定時間持続する。\n「バイレールスキル：またね」を発動する時、全ての<TextHLT>「錯視」</>を消費し、消費したスタック数に応じて今回のスキルのダメージ倍率を増加させる。"
+    },
+    "ko": {
+     "title": "착시적 환각",
+     "desc": "<Italic>희망이란 게 그저 겹쳐진 착각일지라도…</>\n신호 세기가 <TextHLT>「약한 신호」</>에서 <TextHLT>「보통 신호」</>로 강화되면, 일정 시간 동안 버프 효과 <TextHLT>「착시적 환각」</>을 획득한다.\n「바이레일 스킬: 너에게 안녕」 발동 시, <TextHLT>「착시적 환각」</>을 모두 소모하며, 소모한 중첩 수에 따라 해당 스킬의 피해 배율이 증가한다."
+    },
+    "zh-tw": {
+     "title": "錯視幻覺",
+     "desc": "<Italic>哪怕希望只是重疊的錯覺……</>\n信號強度從「弱信號」增強至「中等信號」後，獲得增益效果「錯視幻覺」，持續一定時間。\n釋放「變軌技能：對你說再見」時，消耗所有「錯視幻覺」，並依據消耗層數提高本次技能的傷害倍率。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Elyms_01",
+    "name": {
+     "en": "Social Network",
+     "zh-cn": "社会网络",
+     "ja": "ソーシャルリンク",
+     "ko": "소셜 네트워크",
+     "zh-tw": "社會網路"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases the satisfaction rating for driver-delivered orders by <Green2>5</> while Elyms is assigned as a Logistics Assistant at the Logistics Hub.",
+       "zh-cn": "曳尔沐作为物流助理派驻物流中心时，司机派送订单满意度增加<Green2>5</>点。",
+       "ja": "イェルムが物流アシスタントとして物流センターに配置されている時、ドライバー配達の注文満足度+<Green2>5</>",
+       "ko": "엘림이 물류 보조원으로 물류 센터에 파견되면, 운전기사 배송 의뢰 만족도가 <Green2>5P</> 증가한다.",
+       "zh-tw": "曳爾沐作為物流助理派駐物流中心時，司機派送訂單滿意度增加5點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases the maximum number of partner drivers by <Green2>1</> while Elyms is assigned as a Logistics Assistant at the Logistics Hub.",
+       "zh-cn": "曳尔沐作为物流助理派驻物流中心时，可合作司机上限增加<Green2>1</>位。",
+       "ja": "イェルムが物流アシスタントとして物流センターに配置されている時、提携可能ドライバー上限+<Green2>1</>",
+       "ko": "엘림이 물류 보조원으로 물류 센터에 파견되면, 협력 가능한 운전기사의 상한이 <Green2>1명</> 증가한다.",
+       "zh-tw": "曳爾沐作為物流助理派駐物流中心時，可合作司機上限增加1位。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Increases the satisfaction rating for driver-delivered orders by <Green2>5</> while Elyms is assigned as a Logistics Assistant at the Logistics Hub.",
+       "zh-cn": "曳尔沐作为物流助理派驻物流中心时，司机派送订单满意度增加<Green2>5</>点。",
+       "ja": "イェルムが物流アシスタントとして物流センターに配置されている時、ドライバー配達の注文満足度+<Green2>5</>",
+       "ko": "엘림이 물류 보조원으로 물류 센터에 파견되면, 운전기사 배송 의뢰 만족도가 <Green2>5P</> 증가한다.",
+       "zh-tw": "曳爾沐作為物流助理派駐物流中心時，司機派送訂單滿意度增加5點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Increases the maximum number of partner drivers by <Green2>1</> while Elyms is assigned as a Logistics Assistant at the Logistics Hub.",
+       "zh-cn": "曳尔沐作为物流助理派驻物流中心时，可合作司机上限增加<Green2>1</>位。",
+       "ja": "イェルムが物流アシスタントとして物流センターに配置されている時、提携可能ドライバー上限+<Green2>1</>",
+       "ko": "엘림이 물류 보조원으로 물류 센터에 파견되면, 협력 가능한 운전기사의 상한이 <Green2>1명</> 증가한다.",
+       "zh-tw": "曳爾沐作為物流助理派駐物流中心時，可合作司機上限增加1位。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Increases the number of drivers you can dispatch at once by <Green2>1</> while Elyms is assigned as a Logistics Assistant at the Logistics Hub.",
+       "zh-cn": "曳尔沐作为物流助理派驻物流中心时，可同时派遣司机数量增加<Green2>1</>位。",
+       "ja": "イェルムが物流アシスタントとして物流センターに配置されている時、同時に派遣できるドライバー数+<Green2>1</>。",
+       "ko": "엘림이 물류 보조원으로 물류 센터에 파견되면, 동시에 파견 가능한 운전기사 수가 <Green2>1명</> 증가한다.",
+       "zh-tw": "曳爾沐作為物流助理派駐物流中心時，可同時派遣司機數量增加1位。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Elyms_02",
+    "name": {
+     "en": "Social Connections",
+     "zh-cn": "人脉关系",
+     "ja": "人脈",
+     "ko": "인맥 관리",
+     "zh-tw": "人脈關係"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Going, Going, Gone!: Reduces the collectible cost of the <Green2>1</>st furniture exchange at the Collection Showcase by <Green2>1</>. (Resets each exchange cycle.)",
+       "zh-cn": "「即刻落槌」第<Green2>1</>次在收藏展柜中用藏品兑换家具时，所需藏品的数量减少<Green2>1</>个（每个兑换周期重置）",
+       "ja": "「一撃落札」のコレクション展示ケースで所蔵品を家具と交換する際、最初の<Green2>1</>回は必要な所蔵品の数が<Green2>1</>個減少する（交換周期ごとにリセット）",
+       "ko": "「땅땅땅」에서 진열장의 소장품을 가구로 교환하면, 최초 <Green2>1회</>는 필요한 소장품이 <Green2>1개</> 감소한다. (교환 시즌마다 초기화)",
+       "zh-tw": "「即刻落槌」第1次在收藏展櫃中用藏品兌換家具時，所需藏品的數量減少1個（每個兌換週期重置）"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Effect Changes - Going, Going, Gone!: Reduces the collectible cost of the first <Green2>2</> furniture exchanges at the Collection Showcase by <Green2>1</>. (Resets each exchange cycle.)",
+       "zh-cn": "效果变更为：「即刻落槌」前<Green2>2</>次在收藏展柜中用藏品兑换家具时，所需藏品的数量减少<Green2>1</>个（每个兑换周期重置）",
+       "ja": "効果変更：「一撃落札」のコレクション展示ケースで所蔵品を家具と交換する際、最初の<Green2>2</>回は必要な所蔵品の数が<Green2>1</>個減少する（交換周期ごとにリセット）",
+       "ko": "변경 후 효과: 「땅땅땅」에서 진열장의 소장품을 가구로 교환하면, 최초 <Green2>2회</>까지 필요한 소장품이 <Green2>1개</> 감소한다. (교환 시즌마다 초기화)",
+       "zh-tw": "效果變更為：「即刻落槌」前2次在收藏展櫃中用藏品兌換家具時，所需藏品的數量減少1個（每個兌換週期重置）"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

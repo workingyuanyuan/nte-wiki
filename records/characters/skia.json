@@ -163,5 +163,542 @@
     "text": "정장의 양식을 유지하면서도 어느 정도 활동성을 더한 복장. 이전 직장을 떠난 지 오래지만, 스키아는 여전히 이런 옷차림을 고수한다."
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1008"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Arresting Art</>",
+       "zh-cn": "<Title>普通攻击：拘管格斗术</>",
+       "ja": "<Title>通常攻撃：拘束格闘術</>",
+       "ko": "<Title>일반 공격: 구속 격투술</>",
+       "zh-tw": "普通攻擊：拘管格鬥術"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>. Inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</> on a target when hit, allowing up to 3 per target.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>，命中目标时给目标添加<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>，每个目标最多3个。",
+       "ja": "<Xiang>相異能ダメージ</>を与え、ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>をロックオンさせる（ターゲット1体につき最大3体）",
+       "ko": "<Xiang>상속성 이능력 피해</>를 주고 목표 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>를 추가한다.(한 목표 당 최대 3개)",
+       "zh-tw": "造成相屬性異能傷害，命中目標時給目標添加「獸牙影刺」，每個目標最多3個。"
+      },
+      "full": {
+       "en": "Performs up to <NumGreen>5</> consecutive attacks using steady martial arts techniques, dealing <Xiang>Lakshana DMG</>.\nSplits <NumGreen>1</> <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</> from his shadow to pursue <NumGreen>each</> target hit. Locks each target with up to <NumGreen>3</> <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> simultaneously.",
+       "zh-cn": "翳以稳健的格斗技法，进行至多<NumGreen>5</>段的连续攻击，造成<Xiang>相属性异能伤害</>。\n每当命中<NumGreen>1</>个目标，便从自己的影子中分裂出<NumGreen>1</>个 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>对其追击，每个目标最多可同时被<NumGreen>3</>个 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>锁定。",
+       "ja": "翳は研ぎ澄まされた体術で、最大<NumGreen>5</>段の連続攻撃を行い、<Xiang>相異能ダメージ</>を与える。\nターゲット<NumGreen>1</>体に命中するたびに、自身の影から<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>を<NumGreen>1</>体生成し、その敵を追撃させる。各々のターゲットは、最大<NumGreen>3</>体の<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>にロックオンされる。",
+       "ko": "스키아가 안정적인 격투 기술로 최대 <NumGreen>5단</> 연속 공격을 가하며 <Xiang>상속성 이능력 피해</>를 준다.\n목표 <NumGreen>1명</>을 명중시킬 때마다 자신의 그림자에서 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</> <NumGreen>1개</>를 분열해 목표를 추격하고 각 목표는 동시에 최대 <NumGreen>3개</>의 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>에게 록온될 수 있다.",
+       "zh-tw": "翳以穩健的格鬥技法，進行至多5段的連續攻擊，造成相屬性異能傷害。\n每當命中1個目標，便從自己的影子中分裂出1個 「獸牙影刺」對其追擊，每個目標最多可同時被3個 「獸牙影刺」鎖定。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Arresting Art",
+       "zh-cn": "拘管格斗术",
+       "ja": "拘束格闘術",
+       "ko": "구속 격투술",
+       "zh-tw": "拘管格鬥術"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Territory Control</>",
+       "zh-cn": "<Title>普通攻击：就地执管</>",
+       "ja": "<Title>通常攻撃：現場執行</>",
+       "ko": "<Title>일반 공격: 영역 장악</>",
+       "zh-tw": "普通攻擊：就地執管"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>。",
+       "ja": "<Xiang>相異能ダメージ</>を与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成相屬性異能傷害。"
+      },
+      "full": {
+       "en": "Strikes in the air and plunges, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "翳在空中挥舞拳脚，并迅速下落冲击地面，落地后造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "翳は空中で拳脚を振るいながら急降下し、その衝撃で<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "스키아가 공중에서 격투술을 선보인 후, 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "翳在空中揮舞拳腳，並迅速下落衝擊地面，落地後造成1次範圍性的相屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Territory Control",
+       "zh-cn": "就地执管",
+       "ja": "現場執行",
+       "ko": "영역 장악",
+       "zh-tw": "就地執管"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Fang Thrust</>",
+       "zh-cn": "<Title>「兽牙影刺」</>",
+       "ja": "<Title>「影獣牙突」</>",
+       "ko": "<Title>「그림자 송곳니」</>",
+       "zh-tw": "「獸牙影刺」"
+      },
+      "brief": {
+       "en": "Deals 1 instance of <Xiang>Lakshana DMG</> then disappears.",
+       "zh-cn": "造成1次<Xiang>相属性异能伤害</>后消失。",
+       "ja": "<Xiang>相異能ダメージ</>を1回与えた後に消失する。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 1회 주고 사라진다.",
+       "zh-tw": "造成1次相屬性異能傷害後消失。"
+      },
+      "full": {
+       "en": "Splitting from Skia's shadow, these shattered shadows resemble the fangs of a giant beast. They automatically track and <hot textstyle=\"TextEXPL\" param=\"nouns&attach\">attach</> to targets, disappearing after dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</>.",
+       "zh-cn": "从翳的影子中分裂而出，如巨兽利牙般的破碎阴影。会自动追踪并<hot textstyle=\"TextEXPL\" param=\"nouns&attach\">附着</>在目标身上，造成<NumGreen>1</>次<Xiang>相属性异能伤害</>后消失。",
+       "ja": "翳の影から分裂した鋭い牙のような砕けた影が、ロックしたターゲットを自動で追尾し、<hot textstyle=\"TextEXPL\" param=\"nouns&attach\">マーカー</>を付与する。この影は、<Xiang>相異能ダメージ</>を<NumGreen>1</>回与えると消失する。",
+       "ko": "스키아의 그림자에서 분열돼 나온 야수의 송곳니처럼 날카로운 잔영. 자동으로 목표를 추적하고 목표에 <hot textstyle=\"TextEXPL\" param=\"nouns&attach\">부착</>돼 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 주고 사라진다.",
+       "zh-tw": "從翳的影子中分裂而出，如巨獸利牙般的破碎陰影。會自動追蹤並附著在目標身上，造成1次相屬性異能傷害後消失。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Fang Thrust",
+       "zh-cn": "兽牙影刺",
+       "ja": "影獣牙突",
+       "ko": "그림자 송곳니",
+       "zh-tw": "獸牙影刺"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Pen to Paper</>",
+       "zh-cn": "<Title>极限反击：顿笔签字</>",
+       "ja": "<Title>極限反撃：揮毫サイン</>",
+       "ko": "<Title>극한 반격: 회심의 일획</>",
+       "zh-tw": "極限反擊：頓筆簽字"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>。",
+       "ja": "<Xiang>相異能ダメージ</>を与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成相屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when using Arresting Art after a Critical Dodge. Strikes enemies with ink-splash shadows, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area and reducing Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：拘管格斗术」触发。翳使用以泼墨般的暗影重击对手，造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：拘束格闘術」を使用すると発動。翳は墨を散らしたような暗影で相手を強打し、<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 구속 격투술」 시전 시 발동된다. 스키아가 어둠의 그림자로 상대를 강타하여 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：拘管格鬥術」觸發。翳使用以潑墨般的暗影重擊對手，造成1次範圍性的相屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Pen to Paper",
+       "zh-cn": "极限反击：顿笔签字",
+       "ja": "極限反撃：揮毫サイン",
+       "ko": "극한 반격: 회심의 일획",
+       "zh-tw": "極限反擊：頓筆簽字"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Shadow Hound Chase",
+       "zh-cn": "潜影追击",
+       "ja": "潜影追撃",
+       "ko": "잠영 추격",
+       "zh-tw": "潛影追擊"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</> and enters <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">Tailed</> state. Applies 3 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> to the target on hit, then enters <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</>.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">Tailed</>\nPrevents <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> from disappearing after dealing damage to targets during the state.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</>\nRemoves this state when hit by ground damage. Launches 1 additional attack from <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> when touching a target marked by <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">them</>. Press Basic Attack or switch characters during the duration to exit this mode and deal 1 instance of <Xiang>Lakshana DMG</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>并进入<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「尾追」</>状态，命中给目标添加3个 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>，随后进入 <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「尾追」</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>对目标造成伤害后不会消失。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>\n该状态会被地面伤害命中并解除；触碰到 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>锁定的目标时，<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>发动1次额外攻击；持续期间点按普通攻击或切换角色将退出该模式，并造成1次<Xiang>相属性异能伤害</>。",
+       "ja": "<Xiang>相異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「追尾」</>状態に入る。命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>を3体付与し、<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>モードに移行する。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「追尾」</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">状態中、「影獣牙突」はダメージを与えても消滅しない。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>\n地面からのダメージを受けると解除される。<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>にロックオンされている敵に接触すると、「影獣牙突」が追加攻撃を1回行う。効果時間中に通常攻撃、またはキャラを切り替えるとモードを終了し、<Xiang>相異能ダメージ</>を1回与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「미행」</> 상태가 된다. 명중하면 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</> 3개를 추가하고 <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</> 상태가 된다.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「미행」</>\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 목표에게 피해를 줘도 사라지지 않는다.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</>\n해당 상태는 지면 피해에 명중되면 해제된다. <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>에 록온된 적 목표와 접촉하면 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 추가 공격을 1회 가한다. 지속 시간 동안 일반 공격 또는 캐릭터 전환을 누르면 모드가 해제되고 <Xiang>상속성 이능력 피해</>를 1회 준다.",
+       "zh-tw": "造成相屬性異能傷害並進入「尾追」狀態，命中給目標添加3個 「獸牙影刺」，隨後進入 「齧逐潛影」。\n\n「尾追」\n「獸牙影刺」對目標造成傷害後不會消失。\n\n「齧逐潛影」\n該狀態會被地面傷害命中並解除；觸碰到 「獸牙影刺」鎖定的目標時，「獸牙影刺」發動1次額外攻擊；持續期間點按普通攻擊或切換角色將退出該模式，並造成1次相屬性異能傷害。"
+      },
+      "full": {
+       "en": "A workflow designed for pursuit. Enters the <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">Tailed</> state, leaps into own shadow, and deals <NumGreen>6</> instances of <Xiang>Lakshana DMG</> to an area. Splits 3 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> from shadow for each target hit, then enters <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</> mode.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">Tailed</>\nPrevents <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> from disappearing after dealing damage to targets during the state.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</>\nAllows movement on ground or wall surfaces, similar to Shadow Hound mode.\nRemains undetected when approaching enemy targets.\nGrants immunity to certain attacks, but cancels the mode when hit by ground damage.\nTriggers additional attacks from <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrusts</> whenever touching an enemy already marked by <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">them</>.\nPress Basic Attack or switch characters to exit this mode during its duration.\nMoves forward at the edge of a high place to end this mode.\nDeals <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area upon exiting the mode.",
+       "zh-cn": "适合追击行动的工作方式。翳获得 <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「尾追」</>状态，随后跃入自身影子之中，造成<NumGreen>6</>次范围性的<Xiang>相属性异能伤害</>，对于本轮伤害命中的每个目标，从自己的影子中分裂出3个 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>分别对其追击，随后进入 <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>模式。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「尾追」</>\n状态期间， <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>对目标造成伤害后不会消失。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>\n与「潜影」模式类似，可在地面或墙面上移动。\n靠近敌方目标时不会被发现。\n该模式下可免疫部分形式的攻击，但被地面伤害命中时会解除模式。\n每当触碰已被<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>锁定的敌方目标时，使锁定该目标的 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>发动额外攻击。\n在持续期间点按普通攻击或切换角色将退出该模式。\n潜行至高处边缘位置若继续向前会解除该模式。\n退出该模式时，造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>。",
+       "ja": "追撃に特化したモード。翳が<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「追尾」</>状態に入り、自身の影に飛び込んで<Xiang>相異能</>の範囲ダメージを<NumGreen>6</>回与える。この攻撃が命中した各々の敵に対し、影から<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>を3体生成して追撃させ、その後<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>モードに移行する。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「追尾」</>\nこの状態中、<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>は敵にダメージを与えても消滅しなくなる。\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>\n「潜影」モードと同様に、地面や壁を移動できる。\nまた、敵に接近しても気づかれない。\nモード中、一部の攻撃を無効化するが、地面からダメージを受けると解除される。\n「影獣牙突」にロックオンされている敵に接触すると、その敵をロックオンしている全ての<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>が追加攻撃を行う。\n効果時間中に通常攻撃、またはキャラを切り替えるとモードを終了する。\n高所の縁をはみ出ると、モードは解除される。\nモード終了時、<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "추적에 최적화된 업무 수행 방식. 스키아가 <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「미행」</> 상태가 되어 자신의 그림자로 뛰어들고 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>6회</> 준다. 이번 피해에 명중된 모든 목표를 자신의 그림자에서 분열된 3개의 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>로 추격하고 <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</> 모드에 들어간다.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill1\">「미행」</>\n상태가 지속되는 동안 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 목표에게 피해를 줘도 사라지지 않는다.\n\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</>\n「잠영」 모드와 유사하게 지면 또는 벽면으로 이동할 수 있다.\n적 목표에게 다가가도 발견되지 않는다.\n해당 모드에서는 일부 공격에 면역된다. 하지만 지면 피해에 명중되면 해제된다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>에 록온된 적 목표와 접촉할 때마다 그 목표를 록온한 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 추가 공격을 발동한다.\n지속 시간 동안 일반 공격 또는 캐릭터 전환을 누르면 모드가 해제된다.\n높은 곳 가장자리에서 계속 전진하면 모드가 해제된다.\n해당 모드가 해제될 때 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "適合追擊行動的工作方式。翳獲得 「尾追」狀態，隨後躍入自身影子之中，造成6次範圍性的相屬性異能傷害，對於本輪傷害命中的每個目標，從自己的影子中分裂出3個 「獸牙影刺」分別對其追擊，隨後進入 「齧逐潛影」模式。\n\n「尾追」\n狀態期間， 「獸牙影刺」對目標造成傷害後不會消失。\n\n「齧逐潛影」\n與「潛影」模式類似，可在地面或牆面上移動。\n靠近敵方目標時不會被發現。\n該模式下可免疫部分形式的攻擊，但被地面傷害命中時會解除模式。\n每當觸碰已被「獸牙影刺」鎖定的敵方目標時，使鎖定該目標的 「獸牙影刺」發動額外攻擊。\n在持續期間點按普通攻擊或切換角色將退出該模式。\n潛行至高處邊緣位置若繼續向前會解除該模式。\n退出該模式時，造成1次範圍性的相屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Shadow Hound Chase",
+       "zh-cn": "潜影追击",
+       "ja": "潜影追撃",
+       "ko": "잠영 추격",
+       "zh-tw": "潛影追擊"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "The Pack",
+       "zh-cn": "群犬吠形",
+       "ja": "犬群の遠吠え",
+       "ko": "울부짖는 개떼",
+       "zh-tw": "群犬吠形"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.\n\nAfter casting, <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</>'s damage is increased, and applies a control effect on each hit.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>。\n\n释放后，<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>造成的伤害提升，每次命中施加控制效果。",
+       "ja": "<Xiang>相異能ダメージ</>を与える。\n\n発動後、<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>が与えるダメージが増加し、命中するたびに行動阻害効果を与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 준다.\n\n발동 시 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>의 주는 피해가 증가하고, 명중할 때마다 제어 효과를 부가한다.",
+       "zh-tw": "造成相屬性異能傷害。\n\n釋放後，「獸牙影刺」造成的傷害提升，每次命中施加控制效果。"
+      },
+      "full": {
+       "en": "A workflow designed for suppression. Throws a spinning lighter, causing his shadow to spread across the ground in all directions, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area.\nConverges multiple shadows on a single location like well-trained canines, dealing <NumGreen>3</> instances of <Xiang>Lakshana DMG</> to an area.\nIncreases <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</>'s damage after casting The Pack (including collision damage in <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</> mode) and inflicts a control effect on targets with each attack.",
+       "zh-cn": "适合镇压行动的工作方式。翳抛出旋转的打火机，使自身的影子朝地面各方向扩散，造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>。\n随后，多重黑影如训练有素的犬只同时奔袭一处，再造成<NumGreen>3</>次范围性的<Xiang>相属性异能伤害</>。\n释放「极轨终结：群犬吠形」后，<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>造成的伤害（包括<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>模式下的触碰伤害）提升，每次发动攻击时对目标施加控制效果。",
+       "ja": "制圧任務に特化した戦闘モード。翳が回転させたライターを投げると、その影が全方位に拡散し、<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。\nその後、無数の影が訓練された猟犬の群れのように一斉に襲いかかり、再び<Xiang>相異能</>の範囲ダメージを<NumGreen>3</>回与える。\n「EXレール終結：犬群の遠吠え」を発動すると、<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>が与える全てのダメージ（<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>モード中の接触ダメージを含む）が増加し、攻撃のたびに妨害効果を与える。",
+       "ko": "진압에 최적화된 업무 수행 방식. 스키아가 회전하는 라이터를 던져 그림자를 바닥 여러 방향으로 퍼뜨리며 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.\n이어서 잘 훈련된 사냥개 같은 여러 겹의 그림자가 한 지점을 향해 돌진해 다시 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>3회</> 준다.\n「울티메이트: 울부짖는 개떼」 발동 시, <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>의 주는 피해(<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</> 모드의 접촉 피해 포함)가 증가하고 공격을 가할 때마다 목표에게 제어 효과를 부가한다.",
+       "zh-tw": "適合鎮壓行動的工作方式。翳拋出旋轉的打火機，使自身的影子朝地面各方向擴散，造成1次範圍性的相屬性異能傷害。\n隨後，多重黑影如訓練有素的犬隻同時奔襲一處，再造成3次範圍性的相屬性異能傷害。\n釋放「極軌終結：群犬吠形」後，「獸牙影刺」造成的傷害（包括「齧逐潛影」模式下的觸碰傷害）提升，每次發動攻擊時對目標施加控制效果。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "The Pack",
+       "zh-cn": "群犬吠形",
+       "ja": "犬群の遠吠え",
+       "ko": "울부짖는 개떼",
+       "zh-tw": "群犬吠形"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Arrest Warrant",
+       "zh-cn": "缉令",
+       "ja": "逮捕令",
+       "ko": "수배령",
+       "zh-tw": "緝令"
+      },
+      "brief": {
+       "en": "The relentless shadows cannot be shaken off. Commands the shadow like a police canine to bite the target, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area.",
+       "zh-cn": "穷追不舍的影子无法被甩开。翳以指挥警犬的方式指示影子撕咬目标，造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>。",
+       "ja": "迫る影からは逃げきれない。翳は警察犬を指揮するように影を操って噛みつかせ、<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "집요한 그림자는 절대 따돌릴 수 없지. 스키아가 경찰견을 지휘하듯 그림자로 목표를 물어뜯어 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "窮追不捨的影子無法被甩開。翳以指揮警犬的方式指示影子撕咬目標，造成1次範圍性的相屬性異能傷害。"
+      },
+      "full": {
+       "en": "The relentless shadows cannot be shaken off. Commands the shadow like a police canine to bite the target, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area.",
+       "zh-cn": "穷追不舍的影子无法被甩开。翳以指挥警犬的方式指示影子撕咬目标，造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>。",
+       "ja": "迫る影からは逃げきれない。翳は警察犬を指揮するように影を操って噛みつかせ、<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "집요한 그림자는 절대 따돌릴 수 없지. 스키아가 경찰견을 지휘하듯 그림자로 목표를 물어뜯어 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "窮追不捨的影子無法被甩開。翳以指揮警犬的方式指示影子撕咬目標，造成1次範圍性的相屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Arrest Warrant",
+       "zh-cn": "缉令",
+       "ja": "逮捕令",
+       "ko": "수배령",
+       "zh-tw": "緝令"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Suppression",
+       "zh-cn": "现场控制",
+       "ja": "現場制御",
+       "ko": "현장 진압",
+       "zh-tw": "現場控制"
+      },
+      "brief": {
+       "en": "<TextHLT>Remora Enhancement</>: Inflicts an additional Remora on a target when <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</> locks onto them in Remora state.",
+       "zh-cn": "<TextHLT>「延滞」强化</>：<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>锁定「延滞」中目标时，对其额外施加一次「延滞」。",
+       "ja": "<TextHLT>「延滞」強化</>：<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>が「延滞」中のターゲットをロックオンした時、そのターゲットに追加で「延滞」を1回付与する。",
+       "ko": "<TextHLT>「레모라」 강화</>: <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 「레모라」 상태의 목표를 선택 시, 「레모라」를 1회 추가 부여한다.",
+       "zh-tw": "「延滯」強化：「獸牙影刺」鎖定「延滯」中目標時，對其額外施加一次「延滯」。"
+      },
+      "full": {
+       "en": "<TextHLT>Remora Enhancement</>: Inflicts an additional Remora on a target when <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</> locks onto them in Remora state.",
+       "zh-cn": "<TextHLT>「延滞」强化</>：<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>锁定「延滞」中目标时，对其额外施加一次「延滞」。",
+       "ja": "<TextHLT>「延滞」強化</>：<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>が「延滞」中のターゲットをロックオンした時、そのターゲットに追加で「延滞」を1回付与する。",
+       "ko": "<TextHLT>「레모라」 강화</>: <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 「레모라」 상태의 목표를 선택 시, 「레모라」를 1회 추가 부여한다.",
+       "zh-tw": "「延滯」強化：「獸牙影刺」鎖定「延滯」中目標時，對其額外施加一次「延滯」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Suppression",
+       "zh-cn": "现场控制",
+       "ja": "現場制御",
+       "ko": "현장 진압",
+       "zh-tw": "現場控制"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Apprehension",
+       "zh-cn": "捉拿归案",
+       "ja": "捕獲落着",
+       "ko": "검거 완료",
+       "zh-tw": "捉拿歸案"
+      },
+      "brief": {
+       "en": "Increases <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</> damage by <NumGreen>10%</> for <NumGreen>15s</> after casting The Pack, including collision damage in <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</> mode.",
+       "zh-cn": "释放「群犬吠形」后的<NumGreen>15</>秒，<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>造成的伤害（包括<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>模式下的触碰伤害）提升<NumGreen>10%</>。",
+       "ja": "「犬群の遠吠え」を発動後、<NumGreen>15</>秒間、<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>によるダメージ（<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>モードの接触ダメージを含む）+<NumGreen>10％</>",
+       "ko": "「울부짖는 개떼」 발동 후 <NumGreen>15초</> 동안 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 주는 피해(<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</> 모드의 접촉 피해 포함)가 <NumGreen>10%</> 상승한다.",
+       "zh-tw": "釋放「群犬吠形」後的15秒，「獸牙影刺」造成的傷害（包括「齧逐潛影」模式下的觸碰傷害）提升10%。"
+      },
+      "full": {
+       "en": "Increases <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">Fang Thrust</> damage by <NumGreen>10%</> for <NumGreen>15s</> after casting The Pack, including collision damage in <hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">Shadow Hound Gnaw</> mode.",
+       "zh-cn": "释放「群犬吠形」后的<NumGreen>15</>秒，<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「兽牙影刺」</>造成的伤害（包括<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「啮逐潜影」</>模式下的触碰伤害）提升<NumGreen>10%</>。",
+       "ja": "「犬群の遠吠え」を発動後、<NumGreen>15</>秒間、<hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「影獣牙突」</>によるダメージ（<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「咬牙潜影」</>モードの接触ダメージを含む）+<NumGreen>10％</>",
+       "ko": "「울부짖는 개떼」 발동 후 <NumGreen>15초</> 동안 <hot textstyle=\"TextEXPL\" param=\"nouns&skiamelee1\">「그림자 송곳니」</>가 주는 피해(<hot textstyle=\"TextEXPL\" param=\"nouns&skiaskill2\">「은신 잠영」</> 모드의 접촉 피해 포함)가 <NumGreen>10%</> 상승한다.",
+       "zh-tw": "釋放「群犬吠形」後的15秒，「獸牙影刺」造成的傷害（包括「齧逐潛影」模式下的觸碰傷害）提升10%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Apprehension",
+       "zh-cn": "捉拿归案",
+       "ja": "捕獲落着",
+       "ko": "검거 완료",
+       "zh-tw": "捉拿歸案"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "skiamelee1",
+    "en": {
+     "title": "Fang Thrust",
+     "desc": "A state applied to targets on hit, up to 3 stacks. Disappears after dealing damage to the target."
+    },
+    "zh-cn": {
+     "title": "兽牙影刺",
+     "desc": "命中目标给目标添加的状态，最多叠加3个；对目标造成伤害后消失。"
+    },
+    "ja": {
+     "title": "影獣牙突",
+     "desc": "敵に命中した際に付与されるマーカー（最大3スタックまで）。このマーカーを持つ敵にダメージを与えると消滅する。"
+    },
+    "ko": {
+     "title": "그림자 송곳니",
+     "desc": "명중 시 목표에게 부여된다. 최대 3중첩. 목표에게 피해를 주면 사라진다."
+    },
+    "zh-tw": {
+     "title": "獸牙影刺",
+     "desc": "命中目標給目標添加的狀態，最多疊加3個；對目標造成傷害後消失。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "attach",
+    "en": {
+     "title": "Attach",
+     "desc": "Certain skills can apply Attachments to targets. Attachments automatically detach after dealing 1 instance of DMG to the target."
+    },
+    "zh-cn": {
+     "title": "附着",
+     "desc": "部分技能可以对目标施加「附着物」，附着物对目标造成1次伤害后自动脱落。"
+    },
+    "ja": {
+     "title": "マーカー",
+     "desc": "一部のスキルはターゲットに「マーカー」を付与する。マーカーは、ターゲットに1回ダメージを与えると自動的に消滅する。"
+    },
+    "ko": {
+     "title": "부착",
+     "desc": "일부 스킬은 목표에게 「부착물」을 부가할 수 있다. 부착물은 목표에게 피해를 1회 입힌 후 자동으로 떨어진다."
+    },
+    "zh-tw": {
+     "title": "附著",
+     "desc": "部分技能可以對目標施加「附著物」，附著物對目標造成1次傷害後自動脫落。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "skiaskill1",
+    "en": {
+     "title": "Tailed",
+     "desc": "Enters this state when casting a Skill. Prevents <TextEXPL>Fang Thrust</> from disappearing after dealing damage to targets during the state."
+    },
+    "zh-cn": {
+     "title": "尾追",
+     "desc": "释放变轨技能可进入该状态；状态期间，<TextEXPL>「兽牙影刺」</>对目标造成伤害后不会消失。"
+    },
+    "ja": {
+     "title": "追尾",
+     "desc": "バイレールスキルを発動すると「追尾」状態に入る。この状態の間、<TextEXPL>「影獣牙突」</>は敵にダメージを与えても消滅しなくなる。"
+    },
+    "ko": {
+     "title": "미행",
+     "desc": "바이레일 스킬을 발동하면 해당 상태가 된다. 상태 지속 시간 동안 <TextEXPL>「그림자 송곳니」</>는 목표에게 피해를 줘도 사라지지 않는다."
+    },
+    "zh-tw": {
+     "title": "尾追",
+     "desc": "釋放變軌技能可進入該狀態；狀態期間，「獸牙影刺」對目標造成傷害後不會消失。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "skiaskill2",
+    "en": {
+     "title": "Shadow Hound Gnaw",
+     "desc": "Deals additional <Xiang>Lakshana DMG</> when touching targets marked by <TextEXPL>Fang Thrust</>. Deals <Xiang>Lakshana DMG</> to hit targets upon exiting."
+    },
+    "zh-cn": {
+     "title": "啮逐潜影",
+     "desc": "触碰被<TextEXPL>「兽牙影刺」</>锁定的目标造成额外的<Xiang>相属性异能伤害</>；退出时对命中的目标造成<Xiang>相属性异能伤害</>。"
+    },
+    "ja": {
+     "title": "咬牙潜影",
+     "desc": "<TextEXPL>「影獣牙突」</>にロックオンされたターゲットに触れると追加の<Xiang>相異能ダメージ</>を与える。終了時に命中したターゲットに<Xiang>相異能ダメージ</>を与える。"
+    },
+    "ko": {
+     "title": "은신 잠영",
+     "desc": "<TextEXPL>「그림자 송곳니」</>에 선택된 목표와 접촉 시 목표에게 추가 <Xiang>상속성 이능력 피해</>를 준다. 상태가 해제될 때 명중한 목표에게 <Xiang>상속성 이능력 피해</>를 준다."
+    },
+    "zh-tw": {
+     "title": "齧逐潛影",
+     "desc": "觸碰被「獸牙影刺」鎖定的目標造成額外的相屬性異能傷害；退出時對命中的目標造成相屬性異能傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_skia_01",
+    "name": {
+     "en": "Middle Manager",
+     "zh-cn": "中层主管",
+     "ja": "中間管理職",
+     "ko": "중간 관리자",
+     "zh-tw": "中層主管"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Skia increases traffic by <Green2>18</>.",
+       "zh-cn": "翳上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "翳がいる店舗の集客数+<Green2>18</>",
+       "ko": "스키아가 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "翳上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Skia reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "翳上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "翳がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "스키아가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "翳上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, customer patience is boosted by <Green2>50%</>.",
+       "zh-cn": "「店长特供」中客人的耐心度额外提高<Green2>50%</>。",
+       "ja": "「店長スペシャル」における客の忍耐値+<Green2>50%</>",
+       "ko": "「점장 특제」에서 손님의 인내심이 추가로 <Green2>50%</> 상승한다.",
+       "zh-tw": "「店長精選」中客人的耐心度額外提高50%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Skia reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "翳上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "翳がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "스키아가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "翳上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Skia increases traffic by <Green2>27</>.",
+       "zh-cn": "翳上阵店铺后人流量增加<Green2>27</>点。",
+       "ja": "翳がいる店舗の集客数+<Green2>27</>",
+       "ko": "스키아가 배치된 가게의 유동인구가 <Green2>27P</> 증가한다.",
+       "zh-tw": "翳上陣店鋪後人流量增加27點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

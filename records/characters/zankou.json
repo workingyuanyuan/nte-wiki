@@ -343,5 +343,724 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1036"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Wildfire</>",
+       "zh-cn": "<Title>普通攻击：燎原</>",
+       "ja": "<Title>通常攻撃：燎原</>",
+       "ko": "<Title>일반 공격: 들불</>",
+       "zh-tw": "普通攻擊：燎原"
+      },
+      "brief": {
+       "en": "Performs up to <NumGreen>5</> consecutive attacks while in Reality Form, dealing <Zhou>Incantation DMG</> and pulling in targets within range on the 5th attack. Gains the <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">Hunt</> buff.",
+       "zh-cn": "现实形态下进行至多<NumGreen>5</>段连续攻击，造成<Zhou>咒属性异能伤害</>，其中普攻第5段可以吸附范围内的敌人。拥有增益效果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狩」</>。",
+       "ja": "現実形態で最大<NumGreen>5</>段の連続攻撃を行って<Zhou>呪異能ダメージ</>を与える。通常攻撃の5段目は範囲内の敵を吸い寄せる。この間、バフ効果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狂狩」</>を獲得する。",
+       "ko": "현실 상태에서 잔홍이 최대 <NumGreen>5단</> 연속 공격을 가해 <Zhou>주속성 이능력 피해</>를 준다. 이때 일반 공격 5단계로 범위 내의 적을 끌어당길 수 있다. <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「사냥」</> 버프를 얻는다.",
+       "zh-tw": "現實形態下進行至多5段連續攻擊，造成咒屬性異能傷害，其中普攻第5段可以吸附範圍內的敵人。擁有增益效果「狩」。"
+      },
+      "full": {
+       "en": "Wields her blade and performs up to <NumGreen>5</> consecutive attacks while in Reality Form, dealing <Zhou>Incantation DMG</>. Pulls in targets within range on the 5th instance of Basic Attack. Gains the <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">Hunt</> buff for the attack's duration.",
+       "zh-cn": "现实形态下，残虹挥动妖刀进行至多<NumGreen>5</>段的连续攻击，造成<Zhou>咒属性异能伤害</>，其中普攻第5段可以吸附范围内的敌人。期间残虹拥有增益效果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狩」</>。",
+       "ja": "現実形態で妖刀を振るい、最大<NumGreen>5</>段の連続攻撃を行って<Zhou>呪異能ダメージ</>を与える。通常攻撃の5段目は範囲内の敵を吸い寄せる。この間、バフ効果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狂狩」</>を獲得する。",
+       "ko": "현실 상태에서 잔홍이 요도를 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Zhou>주속성 이능력 피해</>를 준다. 이때 일반 공격 5단계로 범위 내의 적을 끌어당길 수 있다. 해당 기간에 잔홍은 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「사냥」</> 버프를 얻는다.",
+       "zh-tw": "現實形態下，殘虹揮動妖刀進行至多5段的連續攻擊，造成咒屬性異能傷害，其中普攻第5段可以吸附範圍內的敵人。期間殘虹擁有增益效果「狩」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Wildfire",
+       "zh-cn": "燎原",
+       "ja": "燎原",
+       "ko": "들불",
+       "zh-tw": "燎原"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Nightmare Waltz</>",
+       "zh-cn": "<Title>普通攻击：魇舞</>",
+       "ja": "<Title>通常攻撃：夢魔の舞</>",
+       "ko": "<Title>일반 공격: 악몽의 춤</>",
+       "zh-tw": "普通攻擊：魘舞"
+      },
+      "brief": {
+       "en": "Performs up to <NumGreen>4</> consecutive attacks while in Illusion Form, dealing <Zhou>Incantation DMG</>. Pulls in targets within range on the 3rd instance of Basic Attack. Inflicts <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on hit. Each attack spreads the target's DoT effects to all enemies in the area, including the original target. Gains the <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">Delusion</> buff. The DMG dealt by Nightmare Waltz counts as Follow-up Attack DMG.",
+       "zh-cn": "幻境形态下进行至多<NumGreen>4</>段连续攻击，造成<Zhou>咒属性异能伤害</>，其中普攻第3段可以吸附范围内的敌人。命中时对目标施加<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>，每段攻击释放时，残虹能将目标身上的持续伤害扩散至一定范围内的目标，包括原目标。拥有增益效果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「惑」</>。此外，「普通攻击：魇舞」造成的伤害视为追加攻击。",
+       "ja": "幻境形態で最大<NumGreen>4</>段の連続攻撃を行って<Zhou>呪異能ダメージ</>を与える。通常攻撃の3段目は範囲内の敵を吸い寄せる。命中時にターゲットへ<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を<NumGreen>1</>スタック付与する。各段の発動時、ターゲットに付与されている継続ダメージを、ターゲットおよび周囲一定範囲の敵に拡散する。この間、バフ効果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「魅惑」</>を獲得する。また、「通常攻撃：夢魔の舞」によるダメージは追加攻撃とみなされる。",
+       "ko": "환상 상태에서 최대 <NumGreen>4단</> 연속 공격을 가해 <Zhou>주속성 이능력 피해</>를 준다. 이때 일반 공격 3단계로 범위 내의 적을 끌어당길 수 있다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 <NumGreen>1중첩</> 부여한다. 공격이 1단 발동될 때마다, 잔홍은 목표에게 부여된 지속 피해 효과를 일정 범위 내의 목표에게 확산시킨다. (기존 목표 포함) <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「현혹」</> 버프를 얻는다. 「일반 공격: 악몽의 춤」으로 주는 피해는 추가 공격으로 간주된다.",
+       "zh-tw": "幻境形態下進行至多4段連續攻擊，造成咒屬性異能傷害，其中普攻第3段可以吸附範圍內的敵人。命中時對目標施加1層「蝕心」，每段攻擊釋放時，殘虹能將目標身上的持續傷害擴散至一定範圍內的目標，包括原目標。擁有增益效果「惑」。此外，「普通攻擊：魘舞」造成的傷害視為追加攻擊。"
+      },
+      "full": {
+       "en": "Wields her blade to pull the silk and performs up to <NumGreen>4</> consecutive attacks while in Illusion Form, dealing <Zhou>Incantation DMG</> and inflicting <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on hit. Pulls in targets within range on the 3rd instance of Basic Attack. Each Nightmare Waltz attack spreads up to <NumGreen>4</> DoT effects from the target to all enemies in the area, including the original target. Gains the <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">Delusion</> buff for the attack's duration. The DMG dealt by Nightmare Waltz counts as Follow-up Attack DMG.",
+       "zh-cn": "幻境形态下，残虹驱动妖刀和缎带进行至多<NumGreen>4</>段的连续攻击，攻击命中时对目标施加<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>，并造成<Zhou>咒属性异能伤害</>，其中普攻第3段可以吸附范围内的敌人。每段「普通攻击：魇舞」释放时，残虹能将目标身上最多<NumGreen>4</>种持续伤害效果扩散至一定范围内的目标，包括原目标。期间残虹拥有增益效果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「惑」</>。此外，「普通攻击：魇舞」造成的伤害视为追加攻击。",
+       "ja": "幻境形態で妖刀と幻色の緒を操り、最大<NumGreen>4</>段の連続攻撃を行って<Zhou>呪異能ダメージ</>を与える。命中時にターゲットへ<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を<NumGreen>1</>スタック付与する。通常攻撃の3段目は範囲内の敵を吸い寄せる。「通常攻撃：夢魔の舞」の各段の発動時、ターゲットに付与されている最大<NumGreen>4</>種の継続ダメージ効果を、ターゲットおよび周囲一定範囲の敵に拡散する。この間、バフ効果<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「魅惑」</>を獲得する。また、「通常攻撃：夢魔の舞」によるダメージは追加攻撃とみなされる。",
+       "ko": "환상 상태에서 잔홍은 요도와 비단으로 최대 <NumGreen>4단</> 연속 공격을 가해, 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 <NumGreen>1중첩</> 부여하고 <Zhou>주속성 이능력 피해</>를 준다. 이때 일반 공격 3단계로 범위 내의 적을 끌어당길 수 있다. 「일반 공격: 악몽의 춤」 공격이 1단 발동될 때마다, 잔홍은 목표에게 부여된 최대 <NumGreen>4종류</>의 지속 피해 효과를 일정 범위 내의 목표에게 확산시킨다. (기존 목표 포함) 해당 기간에 잔홍은 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「현혹」</> 버프를 얻는다. 「일반 공격: 악몽의 춤」으로 주는 피해는 추가 공격으로 간주된다.",
+       "zh-tw": "幻境形態下，殘虹驅動妖刀和緞帶進行至多4段的連續攻擊，攻擊命中時對目標施加1層「蝕心」，並造成咒屬性異能傷害，其中普攻第3段可以吸附範圍內的敵人。每段「普通攻擊：魘舞」釋放時，殘虹能將目標身上最多4種持續傷害效果擴散至一定範圍內的目標，包括原目標。期間殘虹擁有增益效果「惑」。此外，「普通攻擊：魘舞」造成的傷害視為追加攻擊。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Nightmare Waltz",
+       "zh-cn": "魇舞",
+       "ja": "夢魔の舞",
+       "ko": "악몽의 춤",
+       "zh-tw": "魘舞"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Flickering Shadow</>",
+       "zh-cn": "<Title>普通攻击：绰影</>",
+       "ja": "<Title>通常攻撃：残影</>",
+       "ko": "<Title>일반 공격: 아른거리는 그림자</>",
+       "zh-tw": "普通攻擊：綽影"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during the <NumGreen>1st</> or <NumGreen>2nd</> stage of a Basic Attack while in Reality Form to deal <Zhou>Incantation DMG</>.",
+       "zh-cn": "现实形态下，普攻第<NumGreen>1</>/<NumGreen>2</>段中长按普攻，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "現実形態で通常攻撃の第<NumGreen>1</>、<NumGreen>2</>段目に通常攻撃を長押しすると、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "현실 상태에서 일반 공격의 <NumGreen>1단계</>/<NumGreen>2단계</> 공격 도중 일반 공격을 길게 누르면 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "現實形態下，普攻第1/2段中長按普攻，造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the <NumGreen>1st</> or <NumGreen>2nd</> stage of Wildfire while in Reality Form to trigger Flickering Shadow, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "残虹在现实形态下，「普通攻击：燎原」第<NumGreen>1</>/<NumGreen>2</>段中，长按普通攻击触发「普通攻击：绰影」，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "現実形態で「通常攻撃：燎原」の第<NumGreen>1</>、<NumGreen>2</>段目に通常攻撃を長押しすると、「通常攻撃：残影」が発動し、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "잔홍이 현실 상태에 있는 동안 「일반 공격: 들불」의 <NumGreen>1단계</>/<NumGreen>2단계</> 공격 도중 일반 공격을 길게 누르면, 「일반 공격: 아른거리는 그림자」를 발동해 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "殘虹在現實形態下，「普通攻擊：燎原」第1/2段中，長按普通攻擊觸發「普通攻擊：綽影」，造成咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Flickering Shadow",
+       "zh-cn": "绰影",
+       "ja": "残影",
+       "ko": "아른거리는 그림자",
+       "zh-tw": "綽影"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Moonfall</>",
+       "zh-cn": "<Title>普通攻击：落月</>",
+       "ja": "<Title>通常攻撃：落月</>",
+       "ko": "<Title>일반 공격: 낙월</>",
+       "zh-tw": "普通攻擊：落月"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during the <NumGreen>1st</> or <NumGreen>2nd</> stage of a Basic Attack while in Illusion Form to deal <Zhou>Incantation DMG</>. Inflicts <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on hit. The DMG dealt by Moonfall counts as Follow-up Attack DMG.",
+       "zh-cn": "幻境形态下，普攻第<NumGreen>1</>/<NumGreen>2</>段中长按普攻，造成<Zhou>咒属性异能伤害</>。命中时对目标施加<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>。「普通攻击：落月」造成的伤害视为追加攻击。",
+       "ja": "幻境形態で通常攻撃の第<NumGreen>1</>、<NumGreen>2</>段目に通常攻撃を長押しすると、<Zhou>呪異能ダメージ</>を与える。命中時にターゲットへ<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を<NumGreen>1</>スタック付与する。「通常攻撃：落月」によるダメージは追加攻撃とみなされる。",
+       "ko": "환상 상태에서 일반 공격의 <NumGreen>1단계</>/<NumGreen>2단계</> 도중 일반 공격을 길게 누르면 <Zhou>주속성 이능력 피해</>를 준다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 <NumGreen>1중첩</> 부여한다. 「일반 공격: 낙월」로 주는 피해는 추가 공격으로 간주된다.",
+       "zh-tw": "幻境形態下，普攻第1/2段中長按普攻，造成咒屬性異能傷害。命中時對目標施加1層「蝕心」。「普通攻擊：落月」造成的傷害視為追加攻擊。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the <NumGreen>1st</> or <NumGreen>2nd</> stage of Nightmare Waltz while in Illusion Form to trigger Moonfall, dealing <Zhou>Incantation DMG</>. Inflicts <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on hit. The DMG dealt by Moonfall counts as Follow-up Attack DMG.",
+       "zh-cn": "残虹在幻境形态下，「普通攻击：魇舞」第<NumGreen>1</>/<NumGreen>2</>段中，长按普通攻击触发「普通攻击：落月」，造成<Zhou>咒属性异能伤害</>。命中时对目标施加<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>。「普通攻击：落月」造成的伤害视为追加攻击。",
+       "ja": "幻境形態で「通常攻撃：夢魔の舞」の第<NumGreen>1</>、<NumGreen>2</>段目に通常攻撃を長押しすると、「通常攻撃：落月」が発動し、<Zhou>呪異能ダメージ</>を与える。命中時にターゲットへ<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を<NumGreen>1</>スタック付与する。「通常攻撃：落月」によるダメージは追加攻撃とみなされる。",
+       "ko": "잔홍이 환상 상태에 있는 동안 「일반 공격: 악몽의 춤」의 <NumGreen>1단계</>/<NumGreen>2단계</> 공격 도중 일반 공격을 길게 누르면, 「일반 공격: 낙월」을 발동해 <Zhou>주속성 이능력 피해</>를 준다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 <NumGreen>1중첩</> 부여한다. 「일반 공격: 낙월」로 주는 피해는 추가 공격으로 간주된다.",
+       "zh-tw": "殘虹在幻境形態下，「普通攻擊：魘舞」第1/2段中，長按普通攻擊觸發「普通攻擊：落月」，造成咒屬性異能傷害。命中時對目標施加1層「蝕心」。「普通攻擊：落月」造成的傷害視為追加攻擊。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Moonfall",
+       "zh-cn": "落月",
+       "ja": "落月",
+       "ko": "낙월",
+       "zh-tw": "落月"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Broken Twigs</>",
+       "zh-cn": "<Title>普通攻击：折枝</>",
+       "ja": "<Title>通常攻撃：折華</>",
+       "ko": "<Title>일반 공격: 부러진 가지</>",
+       "zh-tw": "普通攻擊：折枝"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "滞空时点按普攻，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "滞空時に通常攻撃を押すと、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "체공 시 일반 공격을 누르면 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "滯空時點按普攻，造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> in an area upon impact. Increases DMG based on fall height by up to 100%.",
+       "zh-cn": "残虹滞空时点按普通攻击，落地后造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "滞空時に通常攻撃を押すと、着地時に<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じてダメージが最大+100％まで増加する。",
+       "ko": "잔홍이 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다.",
+       "zh-tw": "殘虹滯空時點按普通攻擊，落地後造成1次範圍性的咒屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Broken Twigs",
+       "zh-cn": "折枝",
+       "ja": "折華",
+       "ko": "부러진 가지",
+       "zh-tw": "折枝"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Voidstep</>",
+       "zh-cn": "<Title>极限反击：虚徊</>",
+       "ja": "<Title>極限反撃：影渡り</>",
+       "ko": "<Title>극한 반격: 허영의 선회</>",
+       "zh-tw": "極限反擊：虛徊"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press Basic Attack after a Critical Dodge to deal <Zhou>Incantation DMG</> and reduce Break.",
+       "zh-cn": "触发极限闪避后点击普通攻击触发，造成<Zhou>咒属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避後に通常攻撃を押すと発動。<Zhou>呪異能ダメージ</>を与え、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 일반 공격을 누르면 발동한다. 목표에게 <Zhou>주속성 이능력 피해</>를 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後點擊普通攻擊觸發，造成咒屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Voidstep",
+       "zh-cn": "极限反击：虚徊",
+       "ja": "極限反撃：影渡り",
+       "ko": "극한 반격: 허영의 선회",
+       "zh-tw": "極限反擊：虛徊"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Redirect Skill: Sanguine Dash</>",
+       "zh-cn": "<Title>变轨技能：绯影闪</>",
+       "ja": "<Title>バイレールスキル：緋影閃</>",
+       "ko": "<Title>바이레일 스킬: 진홍빛 잔영</>",
+       "zh-tw": "變軌技能：緋影閃"
+      },
+      "brief": {
+       "en": "Switches to Illusion Form after successfully casting Redirect Skill while in Reality Form. Delays the removal of <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">Hunt</>. Inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on targets hit and triggers <TextHLT>Disarray</> when casting an enhanced Redirect Skill after certain attacks while in Reality Form, reducing massive Break of enemies in a large area. Prevents the form switch if the skill is interrupted before it is complete.",
+       "zh-cn": "现实形态下成功释放变轨技能后切换为幻境形态，同时<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狩」</>延迟清除。在现实形态下特定攻击后释放强化变轨技能，可对命中的目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>，并触发<TextHLT>「乱」</>：扣除大范围目标高额倾陷值。技能在完成形态切换前被打断时，形态不会改变。",
+       "ja": "現実形態でバイレールスキルを発動すると幻境形態に切り替わり、同時に<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狂狩」</>が遅れて解除される。現実形態における特定の攻撃の後、強化バイレールスキルを発動して命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を付与し、<TextHLT>「乱」</>を発動して広範囲のターゲットのブレイク耐性を大きく削る。形態の切り替えが完了する前にスキルが中断された場合、形態は変化しない。",
+       "ko": "현실 상태에서 바이레일 스킬을 성공적으로 발동하면 환상 상태로 전환되고, <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「사냥」</>이 잠시 지속 후 제거된다. 현실 상태에서 특정 공격 발동 이후, 강화된 바이레일 스킬을 발동할 수 있다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 부여하고 <TextHLT>「난」</>을 발동한다.(「난」: 초광역 목표의 붕괴 수치를 대폭 차감한다) 상태 전환 중에 스킬이 차단되면 상태가 바뀌지 않는다.",
+       "zh-tw": "現實形態下成功釋放變軌技能後切換為幻境形態，同時「狩」延遲清除。在現實形態下特定攻擊後釋放強化變軌技能，可對命中的目標施加「蝕心」，並觸發「亂」：扣除大範圍目標高額傾陷值。技能在完成形態切換前被打斷時，形態不會改變。"
+      },
+      "full": {
+       "en": "Switches to Illusion Form after successfully casting Sanguine Dash while in Reality Form. Enables an enhanced Sanguine Dash for a set time after the <NumGreen>4th</> or <NumGreen>5th</> stage of Wildfire, Flickering Shadow, or Voidstep. Inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on targets hit and triggers <TextHLT>Disarray</>, reducing massive Break of enemies in a large area. Delays the removal of the Reality Form <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">Hunt</> effect when switching to Illusion Form with Sanguine Dash. Prevents the form switch if the skill is interrupted before it is complete.",
+       "zh-cn": "残虹在现实形态下，成功释放「变轨技能：绯影闪」后切换为幻境形态。在释放「普通攻击：燎原」<NumGreen>4</>/<NumGreen>5</>段、「普通攻击：绰影」、「极限反击：虚徊」后一定时间内，可释放强化「变轨技能：绯影闪」，对命中的目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>，并触发<TextHLT>「乱」</>：扣除大范围目标高额倾陷值。释放「变轨技能：绯影闪」切换为幻境形态时，现实形态的<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狩」</>延迟清除。技能在完成形态切换前被打断时，形态不会改变。",
+       "ja": "現実形態で「バイレールスキル：緋影閃」を発動すると幻境形態に切り替わる。「通常攻撃：燎原」の第<NumGreen>4</>、<NumGreen>5</>段目、「通常攻撃：残影」、「極限反撃：影渡り」の発動後一定時間内に、強化「バイレールスキル：緋影閃」を発動して命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を付与し、<TextHLT>「乱」</>を発動して広範囲のターゲットのブレイク耐性を大きく削る。「バイレールスキル：緋影閃」を発動して幻境形態に切り替わる時、現実形態の<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「狂狩」</>は遅れて解除される。形態の切り替えが完了する前にスキルが中断された場合、形態は変化しない。",
+       "ko": "현실 상태에서 잔홍이 「바이레일 스킬: 진홍빛 잔영」을 성공적으로 발동하면 환상 상태로 전환된다. 「일반 공격: 들불」 <NumGreen>4단계</>/<NumGreen>5단계</> 공격, 「일반 공격: 아른거리는 그림자」, 「극한 반격: 허영의 선회」 발동 이후 일정 기간 동안 강화된 「바이레일 스킬: 진홍빛 잔영」을 발동할 수 있다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 부여하고 <TextHLT>「난」</>을 발동한다.(「난」: 초광역 목표의 붕괴 수치를 대폭 차감한다) 「바이레일 스킬: 진홍빛 잔영」을 발동하고 환상 상태로 전환하면, 현실 상태의 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouShou\">「사냥」</>이 잠시 지속 후 제거된다. 상태 전환 중에 스킬이 차단되면 상태가 바뀌지 않는다.",
+       "zh-tw": "殘虹在現實形態下，成功釋放「變軌技能：緋影閃」後切換為幻境形態。在釋放「普通攻擊：燎原」4/5段、「普通攻擊：綽影」、「極限反擊：虛徊」後一定時間內，可釋放強化「變軌技能：緋影閃」，對命中的目標施加「蝕心」，並觸發「亂」：扣除大範圍目標高額傾陷值。釋放「變軌技能：緋影閃」切換為幻境形態時，現實形態的「狩」延遲清除。技能在完成形態切換前被打斷時，形態不會改變。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Sanguine Dash",
+       "zh-cn": "绯影闪",
+       "ja": "緋影閃",
+       "ko": "진홍빛 잔영",
+       "zh-tw": "緋影閃"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Redirect Skill: Soulcross</>",
+       "zh-cn": "<Title>变轨技能：离魂错</>",
+       "ja": "<Title>バイレールスキル：離魂錯</>",
+       "ko": "<Title>바이레일 스킬: 갈라진 영혼</>",
+       "zh-tw": "變軌技能：離魂錯"
+      },
+      "brief": {
+       "en": "Switches to Reality Form after successfully casting Redirect Skill while in Illusion Form. Delays the removal of <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">Delusion</>. Inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on targets hit and triggers <TextHLT>Oblivion</> when casting an enhanced Redirect Skill shortly before Illusion Form ends, dealing massive DMG to enemies in a large area, activating Bloodfeast Reverie. Grants Illusion Form for a set duration. Returns Zankou to Reality Form when Redirect Skill or Bloodfeast Reverie is successfully cast, when its duration expires, or when Zankou leaves the field. Counts all DMG dealt by the Illusion Form Redirect Skill and its enhanced version as Follow-up Attack DMG. Prevents the form switch if the skill is interrupted before it is complete.",
+       "zh-cn": "幻境形态下成功释放变轨技能后切换为现实形态，同时<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「惑」</>延迟清除。幻境状态即将结束时释放强化变轨技能，可对命中的目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>，并触发<TextHLT>「灭」</>：对大范围目标造成高额伤害，同时激活「极轨终结：血宴入梦时」。幻境状态持续一段时间；成功释放变轨技能或「极轨终结：血宴入梦时」、持续时间结束或残虹离场时，幻境状态解除，残虹回到现实形态。幻境形态下的变轨技能及其强化版本造成的伤害均视为追加攻击。技能在完成形态切换前被打断时，形态不会改变。",
+       "ja": "幻境形態でバイレールスキルを発動すると現実形態に切り替わり、同時に<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「魅惑」</>が遅れて解除される。幻境形態が終了する間際、強化バイレールスキルを発動して広範囲のターゲットに大ダメージを与える。命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を付与し、<TextHLT>「滅」</>を発動して「EXレール終結：血宴の夢路」を解放する。幻境形態は一定時間持続する。バイレールスキルまたは「EXレール終結：血宴の夢路」を発動した時、効果時間が終了した時、または待機中に切り替わった時、幻境形態は解除され、現実形態に戻る。幻境形態におけるバイレールスキルおよびその強化版によるダメージは、いずれも追加攻撃とみなされる。形態の切り替えが完了する前にスキルが中断された場合、形態は変化しない。",
+       "ko": "환상 상태에서 바이레일 스킬을 성공적으로 발동하면 현실 상태로 전환하고 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「현혹」</>이 제거 유예 시간을 획득한다. 환상 상태가 곧 종료될 때 강화된 바이레일 스킬을 발동할 수 있다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 부여하고 <TextHLT>「멸」</>을 발동한다. (「멸」: 초광역 목표에게 고위력 피해를 주고, 「울티메이트: 핏기 어린 꿈」을 활성화한다) 환상 상태는 일정 기간 지속되며, 바이레일 스킬 또는 「울티메이트: 핏기 어린 꿈」을 성공적으로 발동하거나, 지속 시간이 종료되거나, 잔홍이 필드 이탈 시 환상 상태가 해제되고 현실 상태로 복귀한다. 환상 상태의 일반 또는 강화된 바이레일 스킬로 주는 피해는 추가 공격으로 간주된다. 상태 전환 중에 스킬이 차단되면 상태가 바뀌지 않는다.",
+       "zh-tw": "幻境形態下成功釋放變軌技能後切換為現實形態，同時「惑」延遲清除。幻境狀態即將結束時釋放強化變軌技能，可對命中的目標施加「蝕心」，並觸發「滅」：對大範圍目標造成高額傷害，同時啟動「極軌終結：血宴入夢時」。幻境狀態持續一段時間；成功釋放變軌技能或「極軌終結：血宴入夢時」、持續時間結束或殘虹離場時，幻境狀態解除，殘虹回到現實形態。幻境形態下的變軌技能及其強化版本造成的傷害均視為追加攻擊。技能在完成形態切換前被打斷時，形態不會改變。"
+      },
+      "full": {
+       "en": "Switches to Reality Form after successfully casting Soulcross while in Illusion Form. Enables an enhanced Soulcross shortly before Illusion Form ends. Deals massive DMG to enemies in a large area, inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">Heartwrench</> on targets hit, and triggers <TextHLT>Oblivion</>, activating Bloodfeast Reverie.\nGrants Illusion Form for a set duration. Ends Illusion Form and returns Zankou to Reality Form when Soulcross or Bloodfeast Reverie is successfully cast, when its duration expires, or when Zankou leaves the field. Delays the removal of the Illusion Form <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">Delusion</> effect when switching to Reality Form with Soulcross. Counts all DMG dealt by Soulcross and its enhanced version as Follow-up Attack DMG. Prevents the form switch if the skill is interrupted before it is complete.",
+       "zh-cn": "残虹在幻境形态下，成功释放「变轨技能：离魂错」后切换为现实形态。幻境状态即将结束时，可释放强化「变轨技能：离魂错」对大范围目标造成高额伤害，对命中的目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「蚀心」</>，并触发<TextHLT>「灭」</>：激活「极轨终结：血宴入梦时」。\n幻境状态持续一段时间；成功释放「变轨技能：离魂错」或「极轨终结：血宴入梦时」、持续时间结束或残虹离场时，幻境状态解除，残虹回到现实形态。释放「变轨技能：离魂错」切换为现实形态时，幻境形态的<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「惑」</>延迟清除。「变轨技能：离魂错」及其强化版本造成的伤害均视为追加攻击。技能在完成形态切换前被打断时，形态不会改变。",
+       "ja": "幻境形態で「バイレールスキル：離魂錯」を発動すると現実形態に切り替わる。幻境形態が終了する間際、強化「バイレールスキル：離魂錯」を発動でき、広範囲のターゲットに大ダメージを与える。命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「心蝕」</>を付与し、<TextHLT>「滅」</>を発動して「EXレール終結：血宴の夢路」を解放する。\n幻境形態は一定時間持続する。「バイレールスキル：離魂錯」または「EXレール終結：血宴の夢路」を発動した時、効果時間が終了した時、または待機中に切り替わった時、幻境形態は解除され、現実形態に戻る。「バイレールスキル：離魂錯」を発動して現実形態に切り替わる時、幻境形態の<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「魅惑」</>は遅れて解除される。「バイレールスキル：離魂錯」およびその強化版によるダメージは、いずれも追加攻撃とみなされる。形態の切り替えが完了する前にスキルが中断された場合、形態は変化しない。",
+       "ko": "환상 상태에서 잔홍이 「바이레일 스킬: 갈라진 영혼」을 성공적으로 발동하면 현실 상태로 전환한다. 환상 상태가 곧 종료될 때 강화된 「바이레일 스킬: 갈라진 영혼」을 발동해 초광역 목표에게 고위력 피해를 준다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouDot\">「잠식」</>을 부여하고 <TextHLT>「멸」</>을 발동한다. (「멸」: 「울티메이트: 핏기 어린 꿈」을 활성화한다)\n환상 상태는 일정 기간 지속되며 「바이레일 스킬: 갈라진 영혼」 또는 「울티메이트: 핏기 어린 꿈」을 성공적으로 발동하거나, 지속 시간이 종료되거나, 잔홍이 필드 이탈 시 환상 상태가 해제되고 현실 상태로 복귀한다. 「바이레일 스킬: 갈라진 영혼」을 발동하고 현실 상태로 전환하면, 환상 상태의 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouHuo\">「현혹」</>이 제거 유예 시간을 획득한다. 일반 또는 강화된 「바이레일 스킬: 갈라진 영혼」으로 주는 피해는 추가 공격으로 간주된다. 상태 전환 중에 스킬이 차단되면 상태가 바뀌지 않는다.",
+       "zh-tw": "殘虹在幻境形態下，成功釋放「變軌技能：離魂錯」後切換為現實形態。幻境狀態即將結束時，可釋放強化「變軌技能：離魂錯」對大範圍目標造成高額傷害，對命中的目標施加「蝕心」，並觸發「滅」：啟動「極軌終結：血宴入夢時」。\n幻境狀態持續一段時間；成功釋放「變軌技能：離魂錯」或「極軌終結：血宴入夢時」、持續時間結束或殘虹離場時，幻境狀態解除，殘虹回到現實形態。釋放「變軌技能：離魂錯」切換為現實形態時，幻境形態的「惑」延遲清除。「變軌技能：離魂錯」及其強化版本造成的傷害均視為追加攻擊。技能在完成形態切換前被打斷時，形態不會改變。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Soulcross",
+       "zh-cn": "离魂错",
+       "ja": "離魂錯",
+       "ko": "갈라진 영혼",
+       "zh-tw": "離魂錯"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Inferno Flamenco",
+       "zh-cn": "焚天烬灭舞",
+       "ja": "灰燼の狂舞",
+       "ko": "타버린 종말의 춤",
+       "zh-tw": "焚天燼滅舞"
+      },
+      "brief": {
+       "en": "Press to cast the Ultimate when Ultimate Energy is full. Has <NumGreen>2</> Ultimates: Inferno Flamenco and Bloodfeast Reverie.\nCasts Inferno Flamenco if Bloodfeast Reverie is inactive.\nPrioritizes Bloodfeast Reverie if it is active. Counts DMG dealt by Bloodfeast Reverie as Follow-up Attack DMG and inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">Vile Ash</> on enemies in a large area. Enables one enhanced Inferno Flamenco to be cast without consuming Ultimate Energy within a limited time after successfully casting Bloodfeast Reverie. Removes this cast opportunity when the time limit expires.",
+       "zh-cn": "终结能量蓄满后，点按即可释放极轨终结技能。残虹拥有「极轨终结：焚天烬灭舞」和「极轨终结：血宴入梦时」<NumGreen>2</>种极轨终结技能。\n如果「极轨终结：血宴入梦时」处于未激活状态，则直接释放「极轨终结：焚天烬灭舞」；\n如果「极轨终结：血宴入梦时」处于激活状态，将会优先释放「极轨终结：血宴入梦时」。「极轨终结：血宴入梦时」造成的伤害视为追加攻击，并为大范围目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">「鸩火」</>。成功释放「极轨终结：血宴入梦时」后，在限定时间内再次点按，可释放一次不消耗终结能量且获得强化的「极轨终结：焚天烬灭舞」。如果超过限定时间，则此次释放机会消失。",
+       "ja": "終結エネルギーが満タンの時、ボタンを押すとEXレール終結を発動できる。「EXレール終結：灰燼の狂舞」と「EXレール終結：血宴の夢路」の<NumGreen>2</>種を持つ。\n「EXレール終結：血宴の夢路」が未解放の場合、直接「EXレール終結：灰燼の狂舞」を発動する。\n「EXレール終結：血宴の夢路」が解放されている場合、優先的に「EXレール終結：血宴の夢路」を発動する。「EXレール終結：血宴の夢路」によるダメージは追加攻撃とみなされ、広範囲のターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">「毒炎」</>を付与する。「EXレール終結：血宴の夢路」の発動後、制限時間内に再度ボタンを押すと、終結エネルギーを消費せずに強化「EXレール終結：灰燼の狂舞」を1回発動できる。制限時間を超えた場合、この発動機会は失われる。",
+       "ko": "울트에너지가 가득 찼을 때 눌러서 울티메이트를 발동한다. 잔홍은 「울티메이트: 타버린 종말의 춤」과 「울티메이트: 핏기 어린 꿈」 <NumGreen>2가지</> 울티메이트를 사용할 수 있다.\n만약 「울티메이트: 핏기 어린 꿈」이 비활성화 상태면, 「울티메이트: 타버린 종말의 춤」을 바로 발동한다.\n만약 「울티메이트: 핏기 어린 꿈」이 활성화 상태면, 「울티메이트: 핏기 어린 꿈」을 우선 발동한다. 「울티메이트: 핏기 어린 꿈」으로 주는 피해는 추가 공격으로 간주되고, 초광역 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">「독염」</>을 부여한다. 「울티메이트: 핏기 어린 꿈」을 성공적으로 발동한 후, 제한 시간 안에 다시 누르면 울트에너지 소모 없이 강화된 「울티메이트: 타버린 종말의 춤」을 1회 발동한다. 제한 시간을 초과하면 해당 발동 기회는 사라진다.",
+       "zh-tw": "終結能量蓄滿後，點按即可釋放極軌終結技能。殘虹擁有「極軌終結：焚天燼滅舞」和「極軌終結：血宴入夢時」2種極軌終結技能。\n如果「極軌終結：血宴入夢時」處於未啟動狀態，則直接釋放「極軌終結：焚天燼滅舞」；\n如果「極軌終結：血宴入夢時」處於啟動狀態，將會優先釋放「極軌終結：血宴入夢時」。「極軌終結：血宴入夢時」造成的傷害視為追加攻擊，並為大範圍目標施加「鴆火」。成功釋放「極軌終結：血宴入夢時」後，在限定時間內再次點按，可釋放一次不消耗終結能量且獲得強化的「極軌終結：焚天燼滅舞」。如果超過限定時間，則此次釋放機會消失。"
+      },
+      "full": {
+       "en": "Press to cast the Ultimate when Ultimate Energy is full. Has <NumGreen>2</> Ultimates: Inferno Flamenco and Bloodfeast Reverie.\nCasts Inferno Flamenco if Bloodfeast Reverie is inactive.\nPrioritizes Bloodfeast Reverie if it is active. Counts DMG dealt by Bloodfeast Reverie as Follow-up Attack DMG and inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">Vile Ash</> on enemies in a large area. Enables one enhanced Inferno Flamenco to be cast without consuming Ultimate Energy within a limited time after successfully casting Bloodfeast Reverie. Removes this cast opportunity when the time limit expires.",
+       "zh-cn": "终结能量蓄满后，点按即可释放极轨终结技能。残虹拥有「极轨终结：焚天烬灭舞」和「极轨终结：血宴入梦时」<NumGreen>2</>种极轨终结技能。\n如果「极轨终结：血宴入梦时」处于未激活状态，则直接释放「极轨终结：焚天烬灭舞」；\n如果「极轨终结：血宴入梦时」处于激活状态，将会优先释放「极轨终结：血宴入梦时」。「极轨终结：血宴入梦时」造成的伤害视为追加攻击，并为大范围目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">「鸩火」</>。成功释放「极轨终结：血宴入梦时」后，在限定时间内再次点按，可释放一次不消耗终结能量且获得强化的「极轨终结：焚天烬灭舞」。如果超过限定时间，则此次释放机会消失。",
+       "ja": "終結エネルギーが満タンの時、ボタンを押すとEXレール終結を発動できる。「EXレール終結：灰燼の狂舞」と「EXレール終結：血宴の夢路」の<NumGreen>2</>種を持つ。\n「EXレール終結：血宴の夢路」が未解放の場合、直接「EXレール終結：灰燼の狂舞」を発動する。\n「EXレール終結：血宴の夢路」が解放されている場合、優先的に「EXレール終結：血宴の夢路」を発動する。「EXレール終結：血宴の夢路」によるダメージは追加攻撃とみなされ、広範囲のターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">「毒炎」</>を付与する。「EXレール終結：血宴の夢路」の発動後、制限時間内に再度ボタンを押すと、終結エネルギーを消費せずに強化「EXレール終結：灰燼の狂舞」を1回発動できる。制限時間を超えた場合、この発動機会は失われる。",
+       "ko": "울트에너지가 가득 찼을 때 눌러서 울티메이트를 발동한다. 잔홍은 「울티메이트: 타버린 종말의 춤」과 「울티메이트: 핏기 어린 꿈」 <NumGreen>2가지</> 울티메이트를 사용할 수 있다.\n만약 「울티메이트: 핏기 어린 꿈」이 비활성화 상태면, 「울티메이트: 타버린 종말의 춤」을 바로 발동한다.\n만약 「울티메이트: 핏기 어린 꿈」이 활성화 상태면, 「울티메이트: 핏기 어린 꿈」을 우선 발동한다. 「울티메이트: 핏기 어린 꿈」으로 주는 피해는 추가 공격으로 간주되고, 초광역 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ZankouUltraDot\">「독염」</>을 부여한다. 「울티메이트: 핏기 어린 꿈」을 성공적으로 발동한 후, 제한 시간 안에 다시 누르면 울트에너지 소모 없이 강화된 「울티메이트: 타버린 종말의 춤」을 1회 발동한다. 제한 시간을 초과하면 해당 발동 기회는 사라진다.",
+       "zh-tw": "終結能量蓄滿後，點按即可釋放極軌終結技能。殘虹擁有「極軌終結：焚天燼滅舞」和「極軌終結：血宴入夢時」2種極軌終結技能。\n如果「極軌終結：血宴入夢時」處於未啟動狀態，則直接釋放「極軌終結：焚天燼滅舞」；\n如果「極軌終結：血宴入夢時」處於啟動狀態，將會優先釋放「極軌終結：血宴入夢時」。「極軌終結：血宴入夢時」造成的傷害視為追加攻擊，並為大範圍目標施加「鴆火」。成功釋放「極軌終結：血宴入夢時」後，在限定時間內再次點按，可釋放一次不消耗終結能量且獲得強化的「極軌終結：焚天燼滅舞」。如果超過限定時間，則此次釋放機會消失。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Inferno Flamenco",
+       "zh-cn": "焚天烬灭舞",
+       "ja": "灰燼の狂舞",
+       "ko": "타버린 종말의 춤",
+       "zh-tw": "焚天燼滅舞"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Stoked Flame",
+       "zh-cn": "饲火",
+       "ja": "喰炎",
+       "ko": "불멸의 화염",
+       "zh-tw": "飼火"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields her blade to attack, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</>.",
+       "zh-cn": "残虹挥动妖刀发动攻击，造成<NumGreen>1</>次<Zhou>咒属性异能伤害</>。",
+       "ja": "妖刀を振るい、<Zhou>呪異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "잔홍이 요도를 휘둘러 공격을 가해 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "殘虹揮動妖刀發動攻擊，造成1次咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Stoked Flame",
+       "zh-cn": "饲火",
+       "ja": "喰炎",
+       "ko": "불멸의 화염",
+       "zh-tw": "飼火"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Silent Sunset",
+       "zh-cn": "暮落残阳",
+       "ja": "暮れゆく残陽",
+       "ko": "스러지는 석양",
+       "zh-tw": "暮落殘陽"
+      },
+      "brief": {
+       "en": "<TextHLT>Scorch Enhancement</>: Scorch can be stacked up to <NumGreen>3</> times. For <NumGreen>each</> DoT effect allies inflict on a target afflicted with Scorch, Zankou inflicts <NumGreen>1</> stack of Scorch on them, replacing the DMG, type, and duration of existing Scorch on the target with those of the newly inflicted effect. Scorch inflicted by this effect cannot trigger it again.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：「浊燃」效果可叠加，上限<NumGreen>3</>层。全队对「浊燃」状态下的目标施加持续伤害效果时，每施加<NumGreen>1</>层持续伤害效果，就由残虹为其施加<NumGreen>1</>层「浊燃」，已有「浊燃」的伤害、元素类型、持续时间刷新为本次施加的「浊燃」的效果。施加「浊燃」不重复触发此效果。",
+       "ja": "<TextHLT>「濁燃」強化</>：「濁燃」効果はスタック可能で、最大<NumGreen>3</>スタックまで。チーム全員が「濁燃」中のターゲットに継続ダメージ効果を付与する時、<NumGreen>1</>スタック付与するごとに、残虹が「濁燃」を<NumGreen>1</>スタック付与する。すでに付与されている「濁燃」のダメージ、属性タイプ、効果時間は今回付与された「濁燃」の効果に上書きされる。この効果による「濁燃」の付与では、本効果は再発動しない。",
+       "ko": "<TextHLT>「스코치」 강화:</> 「스코치」효과가 중첩되며, 최대 <NumGreen>3중첩</> 적용된다. 파티 전체가 「스코치」 상태의 목표에게 지속 피해 효과를 부여할 때, 지속 피해를 <NumGreen>1중첩</> 부여할 때마다 잔홍도 그 목표에게 「스코치」를 <NumGreen>1중첩</> 부여한다. 목표에 적용 중인 「스코치」 피해, 속성, 지속 시간은 새로 부여한 「스코치」 효과로 갱신된다. 「스코치」를 부여할 때 해당 효과가 중복 발동하지는 않는다.",
+       "zh-tw": "「濁燃」強化：「濁燃」效果可疊加，上限3層。全隊對「濁燃」狀態下的目標施加持續傷害效果時，每施加1層持續傷害效果，就由殘虹為其施加1層「濁燃」，已有「濁燃」的傷害、元素類型、持續時間刷新為本次施加的「濁燃」的效果。施加「濁燃」不重複觸發此效果。"
+      },
+      "full": {
+       "en": "<TextHLT>Scorch Enhancement</>: Scorch can be stacked up to <NumGreen>3</> times. For <NumGreen>each</> DoT effect allies inflict on a target afflicted with Scorch, Zankou inflicts <NumGreen>1</> stack of Scorch on them, replacing the DMG, type, and duration of existing Scorch on the target with those of the newly inflicted effect. Scorch inflicted by this effect cannot trigger it again.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：「浊燃」效果可叠加，上限<NumGreen>3</>层。全队对「浊燃」状态下的目标施加持续伤害效果时，每施加<NumGreen>1</>层持续伤害效果，就由残虹为其施加<NumGreen>1</>层「浊燃」，已有「浊燃」的伤害、元素类型、持续时间刷新为本次施加的「浊燃」的效果。施加「浊燃」不重复触发此效果。",
+       "ja": "<TextHLT>「濁燃」強化</>：「濁燃」効果はスタック可能で、最大<NumGreen>3</>スタックまで。チーム全員が「濁燃」中のターゲットに継続ダメージ効果を付与する時、<NumGreen>1</>スタック付与するごとに、残虹が「濁燃」を<NumGreen>1</>スタック付与する。すでに付与されている「濁燃」のダメージ、属性タイプ、効果時間は今回付与された「濁燃」の効果に上書きされる。この効果による「濁燃」の付与では、本効果は再発動しない。",
+       "ko": "<TextHLT>「스코치」 강화:</> 「스코치」효과가 중첩되며, 최대 <NumGreen>3중첩</> 적용된다. 파티 전체가 「스코치」 상태의 목표에게 지속 피해 효과를 부여할 때, 지속 피해를 <NumGreen>1중첩</> 부여할 때마다 잔홍도 그 목표에게 「스코치」를 <NumGreen>1중첩</> 부여한다. 목표에 적용 중인 「스코치」 피해, 속성, 지속 시간은 새로 부여한 「스코치」 효과로 갱신된다. 「스코치」를 부여할 때 해당 효과가 중복 발동하지는 않는다.",
+       "zh-tw": "「濁燃」強化：「濁燃」效果可疊加，上限3層。全隊對「濁燃」狀態下的目標施加持續傷害效果時，每施加1層持續傷害效果，就由殘虹為其施加1層「濁燃」，已有「濁燃」的傷害、元素類型、持續時間刷新為本次施加的「濁燃」的效果。施加「濁燃」不重複觸發此效果。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Silent Sunset",
+       "zh-cn": "暮落残阳",
+       "ja": "暮れゆく残陽",
+       "ko": "스러지는 석양",
+       "zh-tw": "暮落殘陽"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Crimson Reverie",
+       "zh-cn": "殷红幻景",
+       "ja": "深紅の幻景",
+       "ko": "검붉은 환영",
+       "zh-tw": "殷紅幻景"
+      },
+      "brief": {
+       "en": "Sets Zankou's Cycle Energy to <NumGreen>100</> upon entering battle. Cooldown: <NumGreen>30</>s. Triggers only <NumGreen>once</> per battle. Increases Zankou's Cycle Intensity by <NumGreen>100</> while she is on the team.",
+       "zh-cn": "进入战斗时，残虹的「环合值」为<NumGreen>100</>点，此效果有<NumGreen>30</>秒冷却且单场战斗中最多生效<NumGreen>1</>次。此外，残虹在队伍时，自身「环合强度」提升<NumGreen>100</>点。",
+       "ja": "戦闘に入る時、残虹の「連環値」が<NumGreen>100</>になる。1回の戦闘につき最大<NumGreen>1</>回のみ発動する（クールダウン<NumGreen>30</>秒）。また、残虹がチームにいる時、自身の「連環パワー」+<NumGreen>100</>。",
+       "ko": "전투 진입 시, 잔홍의 「사이클 수치」는 <NumGreen>100P</>가 된다. (해당 효과는 쿨타임 <NumGreen>30초</>, 전투당 <NumGreen>1회</>만 적용 가능) 또한 잔홍이 파티에 있을 때, 자신의 「사이클 강도」가 <NumGreen>100P</> 증가한다.",
+       "zh-tw": "進入戰鬥時，殘虹的「環合值」為100點，此效果有30秒冷卻且單場戰鬥中最多生效1次。此外，殘虹在隊伍時，自身「環合強度」提升100點。"
+      },
+      "full": {
+       "en": "Sets Zankou's Cycle Energy to <NumGreen>100</> upon entering battle. Cooldown: <NumGreen>30</>s. Triggers only <NumGreen>once</> per battle. Increases Zankou's Cycle Intensity by <NumGreen>100</> while she is on the team.",
+       "zh-cn": "进入战斗时，残虹的「环合值」为<NumGreen>100</>点，此效果有<NumGreen>30</>秒冷却且单场战斗中最多生效<NumGreen>1</>次。此外，残虹在队伍时，自身「环合强度」提升<NumGreen>100</>点。",
+       "ja": "戦闘に入る時、残虹の「連環値」が<NumGreen>100</>になる。1回の戦闘につき最大<NumGreen>1</>回のみ発動する（クールダウン<NumGreen>30</>秒）。また、残虹がチームにいる時、自身の「連環パワー」+<NumGreen>100</>。",
+       "ko": "전투 진입 시, 잔홍의 「사이클 수치」는 <NumGreen>100P</>가 된다. (해당 효과는 쿨타임 <NumGreen>30초</>, 전투당 <NumGreen>1회</>만 적용 가능) 또한 잔홍이 파티에 있을 때, 자신의 「사이클 강도」가 <NumGreen>100P</> 증가한다.",
+       "zh-tw": "進入戰鬥時，殘虹的「環合值」為100點，此效果有30秒冷卻且單場戰鬥中最多生效1次。此外，殘虹在隊伍時，自身「環合強度」提升100點。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Crimson Reverie",
+       "zh-cn": "殷红幻景",
+       "ja": "深紅の幻景",
+       "ko": "검붉은 환영",
+       "zh-tw": "殷紅幻景"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Lost Focus",
+       "zh-cn": "谲影迷踪",
+       "ja": "幻影の足跡",
+       "ko": "사라지는 그림자",
+       "zh-tw": "譎影迷蹤"
+      },
+      "brief": {
+       "en": "\"Beyond sight. Beyond reach.\"\nEnters Invisible state for <NumGreen>20</>s upon using the special skill Lost Focus while out of combat. Increases Movement Speed by <NumGreen>50%</> while in Invisible state and prevents enemies from detecting Zankou.",
+       "zh-cn": "「无影无形。」\n非战斗状态下可使用特殊技能「谲影迷踪」，使残虹进入隐身状态，持续<NumGreen>20</>秒。隐身期间移动速度提升<NumGreen>50%</>，不会被目标发现。",
+       "ja": "「影も形もなし」\n非戦闘時、特殊スキル「幻影の足跡」を使用でき、ステルス状態に入る（<NumGreen>20</>秒持続）。ステルス中は移動速度+<NumGreen>50％</>、敵に探知されなくなる。",
+       "ko": "「그림자도, 형체도 없이.」\n비전투 상태에서 특수 스킬 「사라지는 그림자」를 사용할 수 있다. 잔홍이 은신 상태로 전환한다. <NumGreen>20초</> 지속. 은신 상태에서 이동 속도가 <NumGreen>50%</> 증가하고 목표에게 발각되지 않는다.",
+       "zh-tw": "「無影無形。」\n非戰鬥狀態下可使用特殊技能「譎影迷蹤」，使殘虹進入隱身狀態，持續20秒。隱身期間移動速度提升50%，不會被目標發現。"
+      },
+      "full": {
+       "en": "\"Beyond sight. Beyond reach.\"\nEnters Invisible state for <NumGreen>20</>s upon using the special skill Lost Focus while out of combat. Increases Movement Speed by <NumGreen>50%</> while in Invisible state and prevents enemies from detecting Zankou.",
+       "zh-cn": "「无影无形。」\n非战斗状态下可使用特殊技能「谲影迷踪」，使残虹进入隐身状态，持续<NumGreen>20</>秒。隐身期间移动速度提升<NumGreen>50%</>，不会被目标发现。",
+       "ja": "「影も形もなし」\n非戦闘時、特殊スキル「幻影の足跡」を使用でき、ステルス状態に入る（<NumGreen>20</>秒持続）。ステルス中は移動速度+<NumGreen>50％</>、敵に探知されなくなる。",
+       "ko": "「그림자도, 형체도 없이.」\n비전투 상태에서 특수 스킬 「사라지는 그림자」를 사용할 수 있다. 잔홍이 은신 상태로 전환한다. <NumGreen>20초</> 지속. 은신 상태에서 이동 속도가 <NumGreen>50%</> 증가하고 목표에게 발각되지 않는다.",
+       "zh-tw": "「無影無形。」\n非戰鬥狀態下可使用特殊技能「譎影迷蹤」，使殘虹進入隱身狀態，持續20秒。隱身期間移動速度提升50%，不會被目標發現。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Lost Focus",
+       "zh-cn": "谲影迷踪",
+       "ja": "幻影の足跡",
+       "ko": "사라지는 그림자",
+       "zh-tw": "譎影迷蹤"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "ZankouShou",
+    "en": {
+     "title": "Hunt",
+     "desc": "A Reality Form enhancement that increases the DMG dealt by Zankou."
+    },
+    "zh-cn": {
+     "title": "狩",
+     "desc": "现实形态的强化效果，残虹自身造成的伤害提升。"
+    },
+    "ja": {
+     "title": "狂狩",
+     "desc": "現実形態の強化効果。残虹自身の与ダメージを増加させる。"
+    },
+    "ko": {
+     "title": "사냥",
+     "desc": "현실 상태의 강화 효과. 잔홍 자신이 주는 피해가 증가한다."
+    },
+    "zh-tw": {
+     "title": "狩",
+     "desc": "現實形態的強化效果，殘虹自身造成的傷害提升。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ZankouDot",
+    "en": {
+     "title": "Heartwrench",
+     "desc": "Deals 1 instance of <Zhou>Incantation DMG</> to the target per second for 30s, up to 10 stacks."
+    },
+    "zh-cn": {
+     "title": "蚀心",
+     "desc": "每秒对目标造成1次<Zhou>咒属性异能伤害</>，持续30秒，上限可叠10层。"
+    },
+    "ja": {
+     "title": "心蝕",
+     "desc": "毎秒ターゲットに<Zhou>呪異能ダメージ</>を1回与える（30秒持続）。最大10スタックまで。"
+    },
+    "ko": {
+     "title": "잠식",
+     "desc": "1초마다 목표에게 <Zhou>주속성 이능력 피해</>를 1회 준다. (30초 지속, 최대 10중첩)"
+    },
+    "zh-tw": {
+     "title": "蝕心",
+     "desc": "每秒對目標造成1次咒屬性異能傷害，持續30秒，上限可疊10層。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ZankouHuo",
+    "en": {
+     "title": "Delusion",
+     "desc": "An Illusion Form enhancement that increases the Crit DMG of DoTs dealt by the team."
+    },
+    "zh-cn": {
+     "title": "惑",
+     "desc": "幻境形态的强化效果，全队造成的持续伤害的暴击伤害提升。"
+    },
+    "ja": {
+     "title": "魅惑",
+     "desc": "幻境形態の強化効果。チーム全員の継続クリティカルダメージを増加させる。"
+    },
+    "ko": {
+     "title": "현혹",
+     "desc": "환상 상태에서의 강화 효과. 파티 전체가 부여하는 지속 피해의 치명 피해를 증가시킨다."
+    },
+    "zh-tw": {
+     "title": "惑",
+     "desc": "幻境形態的強化效果，全隊造成的持續傷害的暴擊傷害提升。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ZankouUltraDot",
+    "en": {
+     "title": "Vile Ash",
+     "desc": "Deals 1 instance of <Zhou>Incantation DMG</> to the target per second for 30s, up to 10 stacks."
+    },
+    "zh-cn": {
+     "title": "鸩火",
+     "desc": "每秒对目标造成1次<Zhou>咒属性异能伤害</>，持续30秒，上限可叠10层。"
+    },
+    "ja": {
+     "title": "毒炎",
+     "desc": "毎秒ターゲットに<Zhou>呪異能ダメージ</>を1回与える（30秒持続）。最大10スタックまで。"
+    },
+    "ko": {
+     "title": "독염",
+     "desc": "1초마다 목표에게 <Zhou>주속성 이능력 피해</>를 1회 준다. (30초 지속, 최대 10중첩)"
+    },
+    "zh-tw": {
+     "title": "鴆火",
+     "desc": "每秒對目標造成1次咒屬性異能傷害，持續30秒，上限可疊10層。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Zankou_01",
+    "name": {
+     "en": "Competitive Edge",
+     "zh-cn": "争强好胜",
+     "ja": "負けず嫌い",
+     "ko": "승리를 향한 집착",
+     "zh-tw": "爭強好勝"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases all Volley Star characters' Serve by <Green2>10</>.",
+       "zh-cn": "「排球之星」中所有角色的发球属性增加<Green2>10</>点。",
+       "ja": "「スターズ・バレー」の全キャラのサーブ能力+<Green2>10</>",
+       "ko": "「배구 스타」에서 모든 캐릭터의 서브 능력치가 <Green2>10P</> 증가한다.",
+       "zh-tw": "「排球之星」中所有角色的發球屬性增加10點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases Tycoon Incentive Fund earnings from Volley Star Weekly Matches by <Green2>10%</>. (Up to the Tycoon Incentive Fund limit.)",
+       "zh-cn": "「排球之星-周常联赛」获得的大亨计划激励金额外增加<Green2>10%</>。（不能超过激励金上限）",
+       "ja": "「スターズ・バレー-ウィークリーリーグ」で獲得するプロジェクト・ミリオンが追加で+<Green2>10%</>（獲得上限を超えることはできない）",
+       "ko": "「배구 스타-주간 리그」에서 획득하는 타이쿤 프로젝트 지원금이 추가로 <Green2>10%</> 증가한다.(지원금 상한 초과 불가)",
+       "zh-tw": "「排球之星-週常聯賽」獲得的大亨計畫激勵金額外增加10%。（不能超過激勵金上限）"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Increases all Volley Star characters' Spike by <Green2>10</>.",
+       "zh-cn": "「排球之星」中所有角色的扣球属性增加<Green2>10</>点。",
+       "ja": "「スターズ・バレー」の全キャラのスパイク能力+<Green2>10</>",
+       "ko": "「배구 스타」에서 모든 캐릭터의 스파이크 능력치가 <Green2>10P</> 증가한다.",
+       "zh-tw": "「排球之星」中所有角色的扣球屬性增加10點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Increases Tycoon Incentive Fund earnings from Volley Star Weekly Matches by <Green2>10%</>. (Up to the Tycoon Incentive Fund limit.)",
+       "zh-cn": "「排球之星-周常联赛」获得的大亨计划激励金额外增加<Green2>10%</>。（不能超过激励金上限）",
+       "ja": "「スターズ・バレー-ウィークリーリーグ」で獲得するプロジェクト・ミリオンが追加で+<Green2>10%</>（獲得上限を超えることはできない）",
+       "ko": "「배구 스타-주간 리그」에서 획득하는 타이쿤 프로젝트 지원금이 추가로 <Green2>10%</> 증가한다.(지원금 상한 초과 불가)",
+       "zh-tw": "「排球之星-週常聯賽」獲得的大亨計畫激勵金額外增加10%。（不能超過激勵金上限）"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Increases all Volley Star characters' Receive by <Green2>10</>.",
+       "zh-cn": "「排球之星」中所有角色的接球属性增加<Green2>10</>点。",
+       "ja": "「スターズ・バレー」の全キャラのレシーブ能力+<Green2>10</>",
+       "ko": "「배구 스타」에서 모든 캐릭터의 리시브 능력치가 <Green2>10P</> 증가한다.",
+       "zh-tw": "「排球之星」中所有角色的接球屬性增加10點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Zankou_02",
+    "name": {
+     "en": "All In",
+     "zh-cn": "全力以赴",
+     "ja": "全力投球",
+     "ko": "전력을 다해",
+     "zh-tw": "全力以赴"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Costs <Green2>1</> additional City Stamina per Fight Club match to claim the corresponding rewards.",
+       "zh-cn": "「格斗俱乐部」每局将额外消耗<Green2>1</>点都市活力，并获得对应奖励。",
+       "ja": "「ファイトクラブ」を1回プレイするたび、追加でシティスタミナを<Green2>1</>Pt消費し、報酬を獲得できる。",
+       "ko": "「파이트 클럽」에서 라운드마다 도시 활력제를 <Green2>1P</> 추가로 소모하고 상응하는 보상을 획득한다.",
+       "zh-tw": "「格鬥俱樂部」每局將額外消耗1點都市活力，並獲得對應獎勵。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Costs <Green2>1</> additional City Stamina per Fight Club match to claim the corresponding rewards.",
+       "zh-cn": "「格斗俱乐部」每局将额外消耗<Green2>1</>点都市活力，并获得对应奖励。",
+       "ja": "「ファイトクラブ」でプレイごとに、追加でシティスタミナを<Green2>1</>Pt消費して、報酬を獲得する。",
+       "ko": "「파이트 클럽」에서 라운드마다 도시 활력제를 <Green2>1P</> 추가로 소모하고 상응하는 보상을 획득한다.",
+       "zh-tw": "「格鬥俱樂部」每局將額外消耗1點都市活力，並獲得對應獎勵。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

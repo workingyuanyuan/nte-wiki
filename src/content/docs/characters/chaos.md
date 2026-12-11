@@ -53,6 +53,16 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Clear Skies, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1071_1
+  - title: Everness, Chaos page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1071
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Chaos, official character art: a man with short dark hair in a blue jacket over a black top](/art/characters/chaos.webp)
@@ -86,16 +96,26 @@ A rerun of "Forsaken Path" and of the Arc "What's Desired" runs in the second ha
 
 ## Skills
 
-Chaos builds Crime with attacks and rapidly generates it during his Ultimate's Dread Echo state, consuming capped Crime with Final Verdict for heavy Settlement DMG while applying Warrant and empowering Remora.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Pursuit, Final Verdict, Overturn, Intuition / Instinct | Pursuit performs up to five Lakshana DMG strikes. Holding Basic Attack triggers Final Verdict, consuming capped Crime for a second heavy Settlement DMG hit, or landing one hit if uncapped. Overturn plunges midair for height-scaled area Lakshana DMG, while Pursuit after Critical Dodge triggers Intuition / Instinct, reducing Break. |
-| Skill | Doubtmark | Fires ahead and summons his hound to pounce and bite the target back and forth twice, inflicting Warrant on up to two enemies on hit and increasing damage dealt against targets with Warrant. |
-| Ultimate | Retribution | Summons his hound to suppress nearby enemies, inflicting Warrant on all enemies in range and entering Dread Echo. While Dread Echo is active, Crime increases rapidly over time so Final Verdict can be cast more frequently for heavy Settlement DMG. |
-| Support Skill | Onslaught | Swings his scythe upward to deal one instance of Lakshana DMG. |
-| Passive 1 | Justice in Time | Remora Enhancement deals ATK-scaled Lakshana DMG to the target when Remora ends, increasing total DMG for time elapsed beyond Remora's base duration and resetting Remora's duration when reapplied. |
-| Passive 2 | Prime Target | Increases the damage bonus gained when attacking enemies inflicted with Warrant. |
+| Basic Attack | Pursuit | Deals Lakshana DMG. |
+| Basic Attack | Final Verdict | Hold Basic Attack to deal Lakshana DMG. Consumes all Crimes to perform an additional 2nd strike if current Crime is at its cap (1000). Otherwise, performs only the 1st strike. |
+| Basic Attack | Overturn | Press Basic Attack while airborne to plunge, dealing 1 instance of Lakshana DMG to an area upon impact. Increases DMG based on fall height, up to 1×. Focuses his mind and awakens a hunter's perception, sensing nearby enemies for a short time. Sensed targets are highlighted with a special outline. |
+| Basic Attack | Critical Riposte: Intuition / Instinct | Deals Lakshana DMG. |
+| Skill | Doubtmark | Deals Lakshana DMG and inflicts Warrant on the target. Deals bonus damage to targets with Warrant. |
+| Ultimate | Retribution | Enters the Dread Echo state. Rapidly increases Crime over time while Dread Echo is active and Chaos is on the field, and inflicts Warrant on all enemies within range. |
+| Support Skill | Onslaught | Deals Lakshana DMG. |
+| Passive Skill 1 | Justice in Time | Remora Enhancement: Deals Lakshana DMG equal to 800% of ATK to the target when Remora ends, based on Remora's duration. Each second beyond the base 5s duration increases total DMG by 45%, up to 300%. Resets Remora's duration when reapplied. |
+| Passive Skill 2 | Prime Target | Increases the damage bonus from Warrant to 30%. |
+| Character Traits | Ashen Shade | Hold Aim in the open world to leave his hound behind as a teleport anchor. When teleporting from the map, the hound tears open a doorway through space, allowing Chaos to return to the anchor’s location. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Crime | Chaos builds up Crime by performing certain combat actions. |
+| Warrant | Deals increased damage to marked targets. |
+| Dread Echo | Enters an enhanced state after casting Retribution. While active, Crime stacks rapidly over time. |
 
 ## Growth
 
@@ -139,11 +159,27 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Never Skip | Bond Lvl 10 with Chaos | Even on days off, training never stops! |
 | Chartered Waves | Shop, Riftcrystal ×2,480, added in Version 1.3; permanent | A dark figure races across the waves, carving out a route of his own. Where does it lead? Eh, he'll figure it out. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Pursuit
+
+<strong>Pursuit</strong>
+
+Wields his weapon and performs up to 5 consecutive attacks, dealing Lakshana DMG and building up Crime.
+
+<strong>Final Verdict</strong>
+
+Your guilt is plain to see. Hold Basic Attack to trigger Final Verdict. Consumes all Crime to add a 2nd hit to Final Verdict and deal heavy Settlement DMG if current Crime is at its cap (1000). Performs only the 1st hit of Final Verdict, dealing 2 instances of damage, if Crime has not reached its cap.
+
+<strong>Overturn</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Lakshana DMG to an area upon impact. Increases DMG based on fall height, up to 1×. Focuses his mind and awakens a hunter's perception, sensing nearby enemies for a short time. Sensed targets are highlighted with a special outline.
+
+<strong>Critical Riposte: Intuition / Instinct</strong>
+
+Triggers when using Pursuit after performing a Critical Dodge. Swings his hatchet at the target, dealing 1 instance of Lakshana DMG and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -159,11 +195,15 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Doubtmark
 
+Target traits confirmed. Fires at enemies ahead and summons his hound to pounce on the target. The hound bites the target back and forth twice. Inflicts Warrant on up to 2 enemies for 15s when the skill hits. Increases damage dealt by 20% when attacking targets with Warrant.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bite DMG Ratio | 82.5%+217.5% | 89.1%+234.9% | 96.2%+253.7% | 103.9%+274% | 112.2%+295.9% | 121.2%+319.6% | 130.9%+345.1% | 141.4%+372.8% | 152.7%+402.6% | 164.9%+434.8% | 178.1%+469.6% | 192.4%+507.1% | 207.7%+547.7% |
 
 ### Ultimate: Retribution
+
+Summons his hound to suppress nearby enemies, inflicting Warrant on all enemies within range and entering the Dread Echo state. Rapidly increases Crime over time while Chaos and Dread Echo are active, allowing Final Verdict to be cast more often and deal heavy Settlement DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -172,6 +212,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Costs Ultimate Energy: 100 at every level.
 
 ### Support Skill: Onslaught
+
+Don't even think about running! Swings his scythe upward, dealing 1 instance of Lakshana DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,13 +231,11 @@ Costs Ultimate Energy: 100 at every level.
 - Holding Basic Attack without full Crime gives an ordinary heavy attack that neither uses nor gives Crime.[^2]
 - The heavy attack cannot be swap-cancelled. After a hold has released an ordinary heavy attack, it does not chain into the full-Crime Final Verdict even once Crime is full; holding Basic Attack keeps releasing ordinary heavy attacks.[^2]
 - Warrant shows as a claw mark on the enemy's model.[^2]
-- With Prime Target, Chaos deals 30% more damage to enemies with Warrant, 10 percentage points more than without it.[^2]
 - The Warrant bonus appears to be an ordinary DMG bonus that adds to Chaos's other DMG bonuses: in a test with a Chaos who already had DMG bonuses, a Basic Attack hit for 262 rose to 292 after Warrant, an 11.45% increase.[^2]
 - Chaos can apply Warrant twice every 15 seconds.[^2]
 - During Dread Echo, Crime grows by 150 a second.[^2]
 - Dread Echo needs Chaos on the field: switching him out loses a large share of its Crime.[^2]
 - Crime gained automatically during Dread Echo does not receive Piercing Insight's extra 40%.[^2]
-- Justice in Time has an 800% ATK multiplier for a 5-second Remora; each further second raises it by 45%, up to +300%, which is 3,200% (a 12-second Remora).[^2]
 - In a test, the Remora damage from Chaos and [Esper Zero](/characters/zero/) was 33,454 on a crit, still 33,454 with [Skia](/characters/skia/) added, and 133,819 with [Hathor](/characters/hathor/) in Skia's place: the +300% is a separate multiplier, and only Hathor reaches it.[^2]
 - Two ATK-buffing supports raised that Remora damage to 53,038 (+56%), and buffing after Remora had started gave the same 53,038: the damage is not snapshotted but uses Chaos's stats at the time it lands.[^2]
 - Teleport anchors are placed by holding G at the spot, up to 2 with his city ability, and stay usable when Chaos is not in the party.[^2]

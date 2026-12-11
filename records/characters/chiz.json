@@ -199,5 +199,622 @@
     "text": "어느 해 핑크퍼스 은행 송년회의 공연 의상, 당시 조반니 씨는 이런 흑백 생물에 유난히 빠져 있었다.\n「저, 저희 은행, 혹시 판다 훠궈랑 컬래버라도 하는 건가요…」"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1073"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Exiled Swordplay</>",
+       "zh-cn": "<Title>普通攻击：失乡剑术</>",
+       "ja": "<Title>通常攻撃：失郷剣術</>",
+       "ko": "<Title>일반 공격: 실향 검술</>",
+       "zh-tw": "普通攻擊：失鄉劍術"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</> on hit.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>，命中可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>。",
+       "ja": "<Guang>光異能ダメージ</>を与え、命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得する。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 주며 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득할 수 있다.",
+       "zh-tw": "造成光屬性異能傷害，命中可獲得「金谷」。"
+      },
+      "full": {
+       "en": "Swings the short staff to perform up to 5 consecutive attacks, dealing <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</> on hit.",
+       "zh-cn": "小吱挥动短杖，进行至多五段的连续攻击，造成<Guang>光属性异能伤害</>，命中可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>。",
+       "ja": "ちぃちゃんは短杖を振るい、最大5段の連続攻撃を行い、<Guang>光異能ダメージ</>を与える。命中すると<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得できる。",
+       "ko": "치즈가 완드를 휘둘러 최대 5단 연속 공격을 가해 <Guang>빛속성 이능력 피해</>를 주며 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득할 수 있다.",
+       "zh-tw": "小吱揮動短杖，進行至多五段的連續攻擊，造成光屬性異能傷害，命中可獲得「金谷」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Exiled Swordplay",
+       "zh-cn": "失乡剑术",
+       "ja": "失郷剣術",
+       "ko": "실향 검술",
+       "zh-tw": "失鄉劍術"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Blighted Vale</>",
+       "zh-cn": "<Title>普通攻击：荒谷</>",
+       "ja": "<Title>通常攻撃：粗穀</>",
+       "ko": "<Title>일반 공격: 흉년의 곡식</>",
+       "zh-tw": "普通攻擊：荒谷"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</> on hit. Grants Fons on the first hit against the same target. Grants bonus Fons if this skill defeats the target.\nFons obtained through this method has a daily limit and a total limit. Increase acquisition limits by raising Tycoon Level.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>，命中可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>，对同一目标造成的首次伤害可获得方斯，若使用该技能击杀目标获得额外方斯。\n通过这种方式获得的方斯存在每日上限和总额上限，可通过提升「大亨等级」提高获取上限。",
+       "ja": "<Guang>光異能ダメージ</>を与え、命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得する。同一ターゲットへの初回ダメージでファンスを獲得でき、撃破時には追加報酬を得る。\nこの方法によるファンス獲得には上限があり、「名声レベル」を上げることで上限が増加する。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 주며, 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득한다. 동일 목표에게 처음 피해를 주면 폰즈를 획득하며, 해당 스킬로 목표를 처치하면 추가 폰즈를 획득한다.\n해당 방식으로 획득하는 폰즈에는 일일 상한 및 총액 상한이 존재하며, 「타이쿤 레벨」을 올려 획득 상한을 높일 수 있다.",
+       "zh-tw": "造成光屬性異能傷害，命中可獲得「金谷」，對同一目標造成的首次傷害可獲得方斯，若使用該技能擊殺目標獲得額外方斯。\n通過這種方式獲得的方斯存在每日上限和總額上限，可通過提升「大亨等級」提高獲取上限。"
+      },
+      "full": {
+       "en": "Press Blighted Vale to throw Brown Sugar Boba to devour the target, dealing 2 instance of Cosmos DMG, granting a certain amount of Grain and Fons. Triggers up to once every 2.5s.\nHold Blighted Vale during any instance of Exiled Swordplay attacks to create a branch attack, dealing 2 instance of Cosmos DMG and granting a certain amount of Grain and Fons.\nGrants bonus Fons if this skill defeats the target.\nUp to 250,000 Fons can be earned this way. Increasing the Tycoon Level to 25 raises the cap to 500,000 Fons. Grants 1 Fons per use once the daily cap is reached. After reaching the total limit, no more Fons can be obtained this way.",
+       "zh-cn": "小吱长按「普通攻击：荒谷」投出「黑糖波波」吞噬目标，对目标造成2次光属性异能伤害，并获得一定数量的「金谷」和方斯，每2.5秒最多触发一次。\n「普通攻击：荒谷」可在任意一段「普通攻击：失乡剑术」攻击时长按进行派生，对目标造成2次光属性异能伤害，并获得一定数量的「金谷」和方斯。\n若本次伤害成功击杀目标，则可以额外获得方斯。\n达到当日高效收益方斯上限时，每次通过这种方式可获得1方斯。通过这种方式最多获得25万方斯，「大亨等级」提升至25级后，获取总上限提升至50万方斯。达到总上限后，无法通过该方式继续获得方斯。",
+       "ja": "ちぃちゃんで「通常攻撃：粗穀」を長押しすると、「黒糖ボボ」を投げてターゲットを飲み込み、光異能ダメージを2回与える。同時に一定量の「金穀」とファンスを獲得する。2.5秒に1回しか発動しない。\n「通常攻撃：粗穀」は「通常攻撃：失郷剣術」の攻撃中に長押しで派生可能で、ターゲットに光異能ダメージを2回与える。同時に一定量の「金穀」とファンスを獲得する。\nこのダメージでターゲットを撃破した場合、追加でファンスを獲得できる。\n当日の高効率収益ファンス上限に達している場合、この方法での獲得量は1回につき1ファンスとなる。この方法で最大25万ファンスを獲得できる。「名声レベル」が25に達すると、獲得総上限が50万まで増加する。総上限に達すると、この方法ではファンスを獲得できなくなる。",
+       "ko": "「일반 공격: 흉년의 곡식」 버튼을 길게 누르면, 치즈가 「흑당 버블」을 투척하여 목표를 삼켜서, 목표에게 빛속성 이능력 피해를 2회 주고, 일정량의 「황금 곡식」과 폰즈를 획득한다. (2.5초마다 최대 1회 발동)\n「일반 공격: 흉년의 곡식」은 「일반 공격: 실향 검술」의 공격 단계와 무관하게 길게 눌러 파생시킬 수 있으며, 명중 시 목표에게 빛속성 이능력 피해를 2회 주고, 일정 수량의 「황금 곡식」과 폰즈를 획득한다.\n해당 피해로 목표 처치 시, 추가로 폰즈를 획득할 수 있다.\n고효율 폰즈 수익 일일 상한에 도달하면, 매번 해당 방식으로 1폰즈만 획득할 수 있다. 해당 방식을 통해 최대 25만 폰즈를 획득할 수 있으며, 「타이쿤 레벨」이 Lv.25 달성 후 총 획득 상한이 50만 폰즈로 상승한다. 총액 상한 도달 시, 더 이상 해당 방식으로 폰즈를 획득할 수 없다.",
+       "zh-tw": "小吱長按「普通攻擊：荒谷」投出「黑糖波波」吞噬目標，對目標造成2次光屬性異能傷害，並獲得一定數量的「金谷」和方斯，每2.5秒最多觸發一次。\n「普通攻擊：荒谷」可在任意一段「普通攻擊：失鄉劍術」攻擊時長按進行派生，對目標造成2次光屬性異能傷害，並獲得一定數量的「金谷」和方斯。\n若本次傷害成功擊殺目標，則可以額外獲得方斯。\n達到當日高效率收益方斯上限時，每次通過這種方式可獲得1方斯。通過這種方式最多獲得25萬方斯，「大亨等級」提升至25級後，獲取總上限提升至50萬方斯。達到總上限後，無法通過該方式繼續獲得方斯。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Blighted Vale",
+       "zh-cn": "荒谷",
+       "ja": "粗穀",
+       "ko": "흉년의 곡식",
+       "zh-tw": "荒谷"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Bountiful Grain</>",
+       "zh-cn": "<Title>普通攻击：丰玉</>",
+       "ja": "<Title>通常攻撃：豊玉</>",
+       "ko": "<Title>일반 공격: 풍년의 옥</>",
+       "zh-tw": "普通攻擊：豐玉"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</> on hit.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>，命中可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>。",
+       "ja": "<Guang>光異能ダメージ</>を与え、命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得する。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 주며 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득할 수 있다.",
+       "zh-tw": "造成光屬性異能傷害，命中可獲得「金谷」。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing 1 instance of <Guang>Cosmos DMG</> to an area upon impact, while granting a certain amount of <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</>. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "小吱滞空时点按普攻，落地后造成1次范围性的<Guang>光属性异能伤害</>，并获得一定数量的<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>。伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "ちぃちゃんが滞空時に通常攻撃を押すと、着地時に<Guang>光異能</>の範囲ダメージを1回与え、一定数の<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得する。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "치즈가 체공 중일 때 일반 공격 버튼을 누르면 착지하며 광역 <Guang>빛속성 이능력 피해</>를 1회 주고, 일정량의 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득한다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "小吱滯空時點按普攻，落地後造成1次範圍性的光屬性異能傷害，並獲得一定數量的「金谷」。傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Bountiful Grain",
+       "zh-cn": "丰玉",
+       "ja": "豊玉",
+       "ko": "풍년의 옥",
+       "zh-tw": "豐玉"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Minsky Moment</>",
+       "zh-cn": "<Title>极限反击：明斯基时刻</>",
+       "ja": "<Title>極限反撃：ミンスキー・モーメント</>",
+       "ko": "<Title>극한 반격: 민스키 모멘트</>",
+       "zh-tw": "極限反擊：明斯基時刻"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>. Grants <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</> on hit.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>，命中可获得<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>。",
+       "ja": "<Guang>光異能ダメージ</>を与え、命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得する。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 주며 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득할 수 있다.",
+       "zh-tw": "造成光屬性異能傷害，命中可獲得「金谷」。"
+      },
+      "full": {
+       "en": "Triggers when pressing Basic Attack after a Critical Dodge. Leaps to evade and swings the staff, sending Brown Sugar Boba crashing into the target, dealing 1 instance of <Guang>Cosmos DMG</>, reducing Break, and granting <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</>.",
+       "zh-cn": "触发极限闪避后点按普通攻击触发。小吱跃身躲开敌人攻击，挥动短杖，使「黑糖波波」撞向目标，造成1次<Guang>光属性异能伤害</>，并额外扣除一定倾陷值，并获得一定的<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>。",
+       "ja": "極限回避の直後に通常攻撃を使用すると発動。ちぃちゃんは跳躍して敵の攻撃をかわし、短杖を振るって「黒糖ボボ」をターゲットにぶつけ、<Guang>光異能ダメージ</>を1回与えるとともに、一定のブレイク耐性を削る。また一定量の<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を獲得する。",
+       "ko": "극한 회피 후 일반 공격 버튼을 누르면 발동된다. 치즈가 뛰어올라 적의 공격을 피하고, 완드를 휘둘러 「흑당 버블」을 시전해 <Guang>빛속성 이능력 피해</>를 1회 주고, 추가로 붕괴 수치를 차감한다. 그리고 일정량의 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 획득한다.",
+       "zh-tw": "觸發極限閃避後點按普通攻擊觸發。小吱躍身躲開敵人攻擊，揮動短杖，使「黑糖波波」撞向目標，造成1次光屬性異能傷害，並額外扣除一定傾陷值，並獲得一定的「金谷」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Minsky Moment",
+       "zh-cn": "极限反击：明斯基时刻",
+       "ja": "極限反撃：ミンスキー・モーメント",
+       "ko": "극한 반격: 민스키 모멘트",
+       "zh-tw": "極限反擊：明斯基時刻"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Pink Paws Priority Principle",
+       "zh-cn": "粉爪在上原则",
+       "ja": "にくきゅうの原則",
+       "ko": "핑크퍼스 우선 원칙",
+       "zh-tw": "粉爪在上原則"
+      },
+      "brief": {
+       "en": "Redirect Skill can accumulate up to 3 charges.\n\nPress consecutively to cast 3 instances of the skill, consuming corresponding skill charges and dealing additional <Guang>Cosmos DMG</> to the target based on current Grain count. Cannot Crit.\n\nHold to consecutively cast 3 instances of the skill, consuming corresponding skill charges. During the second instance, <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grain</> is continuously consumed, dealing consecutive bonus <Guang>Cosmos DMG</> based on the Grain consumed. Cannot Crit.",
+       "zh-cn": "变轨技能最多可累积使用3次。\n\n点按时，可连续释放3段技能并消耗对应的技能次数，对目标造成基于当前金谷数的额外<Guang>光属性异能伤害</>，伤害不可暴击。\n\n长按时，可连续释放3段技能并消耗对应的技能次数，并在第二段时持续消耗<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>，依据消耗的「金谷」数对目标造成额外的连续<Guang>光属性异能伤害</>，伤害不可暴击。",
+       "ja": "バイレールスキルは使用回数を最大3回までストック可能。\n\nタップすると、使用回数を消費して3段のスキルを連続発動し、現在の「金穀」数に応じてターゲットに追加で<Guang>光異能ダメージ</>を与える。クリティカル不可。\n\n長押しすると、使用回数を消費して3段のスキルを連続発動し、2段目で継続的に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を消費して、消費した「金穀」数に応じてターゲットに追加で<Guang>光異能ダメージ</>を連続で与える。クリティカル不可。",
+       "ko": "바이레일 스킬은 최대 3회까지 누적하여 사용할 수 있다.\n\n누르면 3단 스킬을 연속 시전하며, 해당하는 스킬 횟수를 소모하고, 현재 보유한 황금 곡식에 비례하여 목표에게 추가 <Guang>빛속성 이능력 피해</>를 준다(단, 치명타 발동 불가).\n\n길게 누르면 3단 스킬을 연속 시전하고, 해당하는 스킬 횟수를 소모한다. 또한 2단계 공격에서 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>을 지속적으로 소모하여, 소모된 「황금 곡식」에 비례하여 목표에게 추가 <Guang>빛속성 이능력 피해</>를 연속적으로 준다(단, 치명타 발동 불가).",
+       "zh-tw": "變軌技能最多可累積使用3次。\n\n點按時，可連續釋放3段技能並消耗對應的技能次數，對目標造成基於當前金谷數的額外光屬性異能傷害，傷害不可暴擊。\n\n長按時，可連續釋放3段技能並消耗對應的技能次數，並在第二段時持續消耗「金谷」，依據消耗的「金谷」數對目標造成額外的連續光屬性異能傷害，傷害不可暴擊。"
+      },
+      "full": {
+       "en": "The more, the merrier; the more, the better. Stacks Redirect Skill attempts, up to 3 stacks\n\nPress Redirect Skill to consume 1 stack and cast No Grain, dealing Cosmos DMG once. Press Redirect Skill consecutively to consume stacks and cast No Grain, Half Grain, and Full Grain in order, up to 3 times in a row.\nPress to cast Pink Paws Priority Principle while in the <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">Surplus</> state, dealing bonus <Guang>Cosmos DMG</> based on available <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grains</> using Redirect Skills. Cannot Crit.\n\nHold Redirect Skill to consume 2 stacks and cast No Grain and Half Grain. Continuously consumes <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grains</> while Half Grain is active, dealing consecutive bonus <Guang>Cosmos DMG</> based on available Grains. Cannot Crit. Consumes all available Grains (including all <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">Grain Loans</> from the <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">Debt</> state) when Half Grain ends. Press Redirect Skill again to consume 1 stack and end Half Grain early, allowing Full Grain to be cast without consuming Grains. Hold Redirect Skill to consume 3 stacks and use all available Grains (including all Grain Loans from the Debt state). Casts No Grain, Half Grain, and Full Grain in order.\nHold to cast Pink Paws Priority Principle while Surplus is active, dealing bonus <Guang>Cosmos DMG</> with No Grain based on remaining Grains. Cannot Crit.",
+       "zh-cn": "多、多多、多多多益善。小吱的变轨技能可累积使用次数，至多可累积3次。\n\n点按变轨技能时，将消耗1次技能使用次数，释放「变轨技能：空仓」，对目标造成1次光属性异能伤害。连续点按变轨技能时，将依据点按次数消耗对应的技能使用次数，并依次释放「变轨技能：空仓」、「变轨技能：半仓」、「变轨技能：满仓」，至多可连续释放3次。\n当小吱处于<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">「盈余」</>状态时，点按释放「变轨技能：粉爪在上原则」，每段变轨技能将依据小吱持有的<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>数对目标额外造成<Guang>光属性异能伤害</>，伤害不可暴击。\n\n长按变轨技能时，将消耗2次技能使用次数，释放「变轨技能：空仓」和「变轨技能：半仓」。「变轨技能：半仓」攻击期间将持续消耗<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>，并依据消耗的「金谷」数对目标造成额外的连续<Guang>光属性异能伤害</>，伤害不可暴击。「变轨技能：半仓」攻击持续时间结束时，将消耗小吱持有的全部「金谷」（包含<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">「负债」</>状态下的全部<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「金谷贷款」</>）。可再次点按变轨技能，消耗1次技能使用次数，提前结束「变轨技能：半仓」，不再消耗「金谷」并释放「变轨技能：满仓」。持续长按变轨技能时，将消耗3次技能使用次数，消耗小吱持有的全部「金谷」（包含「负债」状态下的全部「金谷贷款」），并依次释放「变轨技能：空仓」、「变轨技能：半仓」、「变轨技能：满仓」。\n当小吱处于「盈余」状态时，长按释放「变轨技能：粉爪在上原则」，将依据小吱持有的「金谷」数使得「变轨技能：空仓」对目标额外造成<Guang>光属性异能伤害</>，伤害不可暴击。",
+       "ja": "お、おお、多ければ多いほどいいんです。ちぃちゃんのバイレールスキルは使用回数を最大3回までストック可能。\n\nバイレールスキルをタップすると、使用回数を1回消費して「バイレールスキル：空倉」を発動し、ターゲットに光異能ダメージを1回与える。連続でタップすると、回数に応じて使用回数を消費し、順に「バイレールスキル：空倉」、「バイレールスキル：半倉」、「バイレールスキル：満倉」を発動する。最大3回まで連続発動可能。\nちぃちゃんが<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">「黒字」</>状態で「バイレールスキル：にくきゅうの原則」を発動すると、各段階の攻撃はちぃちゃんが所持している<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>数に応じてターゲットに追加で<Guang>光異能ダメージ</>を与える。クリティカル不可。\n\nバイレールスキルを長押しすると、使用回数を2回消費して「バイレールスキル：空倉」と「バイレールスキル：半倉」を発動する。「バイレールスキル：半倉」の攻撃中は継続的に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>を消費し、消費した「金穀」数に応じてターゲットに追加で<Guang>光異能ダメージ</>を連続で与える。クリティカル不可。「バイレールスキル：半倉」の攻撃が終了すると、ちぃちゃんが所持している全ての「金穀」（<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">「赤字」</>状態中の全ての<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「金穀ローン」</>を含む）を消費する。再度バイレールスキルをタップすると、使用回数を1回消費して「バイレールスキル：半倉」を中断し、「金穀」を消費せずに「バイレールスキル：満倉」を発動できる。そのまま長押しし続けると、使用回数を3回消費し、ちぃちゃんが所持している全ての「金穀」（「赤字」状態中の全ての「金穀ローン」を含む）を消費して、順に「バイレールスキル：空倉」、「バイレールスキル：半倉」、「バイレールスキル：満倉」を発動する。\nちぃちゃんが「黒字」状態で「バイレールスキル：にくきゅうの原則」を長押しすると、所持している「金穀」数に応じて「バイレールスキル：空倉」がターゲットに追加で<Guang>光異能ダメージ</>を与える。クリティカル不可。",
+       "ko": "다, 다다, 다다다익선이죠. 치즈의 바이레일 스킬 사용 횟수는 최대 3회까지 누적 가능하다.\n\n바이레일 스킬 버튼을 누르면 스킬 사용 횟수가 1회 소모된다. 「바이레일 스킬: 무포지션」 시전 시 목표에게 빛속성 이능력 피해를 1회 준다. 바이레일 스킬 버튼을 연속적으로 누르면, 누른 횟수만큼 스킬 사용 횟수가 소모되며, 「바이레일 스킬: 무포지션」, 「바이레일 스킬: 반절 매수」, 「바이레일 스킬: 풀 매수」를 차례로 시전한다. (최대 3회 연속 발동 가능)\n치즈가 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">「흑자」</>에 있을 때 「바이레일 스킬: 핑크퍼스 우선 원칙」 버튼을 눌러서 시전하면, 바이레일 스킬 1단마다 목표에게 치즈가 보유한 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>에 비례하여 추가 <Guang>빛속성 이능력 피해</>를 준다(단, 치명타 발동 불가).\n\n바이레일 스킬 버튼을 길게 누르면, 스킬 사용 횟수를 2회 소모하여 「바이레일 스킬: 무포지션」과 「바이레일 스킬: 반절 매수」를 시전한다. 「바이레일 스킬: 반절 매수」 공격 중 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>이 지속적으로 소모되며, 소모된 「황금 곡식」에 비례하여 목표에게 추가 <Guang>빛속성 이능력 피해</>를 연속적으로 준다(단, 치명타 발동 불가). 「바이레일 스킬: 반절 매수」 공격이 종료될 시, 치즈가 보유한 모든 「황금 곡식」(<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">「적자」</> 상태의 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「황금 곡식 대출」</> 포함)이 소모된다. 이때 다시 바이레일 스킬 버튼을 눌러 스킬 사용 횟수를 1회 소모하면, 「바이레일 스킬: 반절 매수」가 조기 종료된다. 이후 「황금 곡식」을 더 이상 소모하지 않으며, 「바이레일 스킬: 풀 매수」를 시전한다. 바이레일 스킬 버튼을 계속하여 길게 누르면 스킬 사용 횟수 3회와 치즈가 보유한 모든 「황금 곡식」(「적자」 상태의 모든 「황금 곡식 대출」 포함)이 소모되며, 「바이레일 스킬: 무포지션」, 「바이레일 스킬: 반절 매수」, 「바이레일 스킬: 풀 매수」를 차례로 시전한다.\n치즈가 「흑자」 상태에 있을 때 「바이레일 스킬: 핑크퍼스 우선 원칙」 버튼을 길게 눌러 시전하면, 치즈가 보유한 「황금 곡식」에 비례하여 「바이레일 스킬: 무포지션」으로 목표에게 추가 <Guang>빛속성 이능력 피해</>를 준다(단, 치명타 발동 불가).",
+       "zh-tw": "多、多多、多多多益善。小吱的變軌技能可累積使用次數，至多可累積3次。\n\n點按變軌技能時，將消耗1次技能使用次數，釋放「變軌技能：空倉」，對目標造成1次光屬性異能傷害。連續點按變軌技能時，將依據點按次數消耗對應的技能使用次數，並依次釋放「變軌技能：空倉」、「變軌技能：半倉」、「變軌技能：滿倉」，至多可連續釋放3次。\n當小吱處於「盈餘」狀態時，點按釋放「變軌技能：粉爪在上原則」，每段變軌技能將依據小吱持有的「金谷」數對目標額外造成光屬性異能傷害，傷害不可暴擊。\n\n長按變軌技能時，將消耗2次技能使用次數，釋放「變軌技能：空倉」和「變軌技能：半倉」。「變軌技能：半倉」攻擊期間將持續消耗「金谷」，並依據消耗的「金谷」數對目標造成額外的連續光屬性異能傷害，傷害不可暴擊。「變軌技能：半倉」攻擊持續時間結束時，將消耗小吱持有的全部「金谷」（包含「負債」狀態下的全部「金谷貸款」）。可再次點按變軌技能，消耗1次技能使用次數，提前結束「變軌技能：半倉」，不再消耗「金谷」並釋放「變軌技能：滿倉」。持續長按變軌技能時，將消耗3次技能使用次數，消耗小吱持有的全部「金谷」（包含「負債」狀態下的全部「金谷貸款」），並依次釋放「變軌技能：空倉」、「變軌技能：半倉」、「變軌技能：滿倉」。\n當小吱處於「盈餘」狀態時，長按釋放「變軌技能：粉爪在上原則」，將依據小吱持有的「金谷」數使得「變軌技能：空倉」對目標額外造成光屬性異能傷害，傷害不可暴擊。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Pink Paws Priority Principle",
+       "zh-cn": "粉爪在上原则",
+       "ja": "にくきゅうの原則",
+       "ko": "핑크퍼스 우선 원칙",
+       "zh-tw": "粉爪在上原則"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Zero-Sum Game",
+       "zh-cn": "零和博弈",
+       "ja": "ゼロサムゲーム",
+       "ko": "제로섬 게임",
+       "zh-tw": "零和博弈"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</> and enters the Grain Market for 7s. During this time, the first Grain Settlement DMG is guaranteed to Crit. Immediately grants <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">Grain Loan</>.\n\nPress Redirect Skill to settle the current Grain amount based on the <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">Grain Price</> on first activation. Triggers <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">Grain Settlement</> when starting the next Redirect Skill \n\nHold Redirect Skill to settle the current Grain amount based on the Grain Price on first activation. Grain Settlement will not be triggered when starting the next Redirect Skill.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>，并进入「金谷市场」，持续7秒，期间第1次「谷价结算」的伤害必定暴击。立刻获得<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「金谷贷款」</>。\n\n点按变轨技能，根据按下时的<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">「金谷K线」</>值，结算当前金谷数量，并在变轨技能进入下一段后，可再次点按变轨技能进行<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">「谷价结算」</>。\n\n长按变轨技能，根据按下时的金谷K线值，结算当前金谷数量，并在变轨技能进入下一段时，不进行谷价结算。",
+       "ja": "<Guang>光異能ダメージ</>を与え、「金穀市場」に入る（7秒持続）。その間の「穀価決済」の初回ダメージは必ずクリティカルとなり、即座に<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「金穀ローン」</>を獲得する。\n\nバイレールスキルをタップすると、入力時の<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">「金穀チャート」</>の価格に基づいて現在の「金穀」を決済する。また、スキルが次の段階へ移行した後、再度タップすることで<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">「穀価決済」</>を行える。\n\nバイレールスキルを長押しすると、入力時のチャート価格に基づいて現在の「金穀」を決済する。ただし、スキルが次の段階へ移行する際、「穀価決済」は行われない。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 주고, 즉시 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「황금 곡식 대출」</>을 획득한다. 또한, 7초간 「황금 곡식 시장」에 들어가며, 해당 기간 첫 번재 「곡식 정산」 피해는 반드시 치명타가 발동된다.\n\n바이레일 스킬 버튼을 누르면, 누른 시점의 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">「황금 곡식 캔들 차트」</> 수치에 따라 현재 황금 곡식을 정산하고, 바이레일 스킬이 다음 단계에 진입한 후, 다시 바이레일 스킬 버튼을 눌러 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">「곡식 정산」</>을 진행할 수 있다.\n\n바이레일 스킬 버튼을 길게 누르면, 누른 시점의 황금 곡식 캔들 차트 수치에 따라 현재 황금 곡식을 정산하고, 바이레일 스킬이 다음 단계에 진입할 때 곡식 정산을 진행하지 않는다.",
+       "zh-tw": "造成光屬性異能傷害，並進入「金谷市場」，持續7秒，期間第1次「谷價結算」的傷害必定暴擊。立刻獲得「金谷貸款」。\n\n點按變軌技能，根據按下時的「金谷K線」值，結算當前金谷數量，並在變軌技能進入下一段後，可再次點按變軌技能進行「谷價結算」。\n\n長按變軌技能，根據按下時的金谷K線值，結算當前金谷數量，並在變軌技能進入下一段時，不進行谷價結算。"
+      },
+      "full": {
+       "en": "No turning back, max the leverage. Throws Brown Sugar Boba to strike, dealing AoE <Guang>Cosmos DMG</> once and entering Grain Market for 7s. During this time, the first Grain Settlement DMG is guaranteed to Crit.\nConverts all remaining <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">Grain Loans</> into <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">Grains</> and enters the <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">Surplus</> state after casting Zero-Sum Game. Invests all Grains into the Grain Market. Afterward, press Pink Paws Priority Principle to gain Grains based on current <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">Grain Price</> fluctuations during <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">Grain Settlement</>. Hold Pink Paws Priority Principle to trigger Grain Settlement once based on the Grain Price on first activation.\nLeaves the Grain Market and prioritizes repaying Grain Loans with all available Grains when Grain Market duration ends.\nGrants access to the Grain Market while in <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">Debt</> state and holding any Grain Loans.",
+       "zh-cn": "事已至此，拉满杠杆吧！小吱投出「黑糖波波」撞击敌人，立刻造成1次范围性的<Guang>光属性异能伤害</>，并进入「金谷市场」，持续7秒，期间第1次「谷价结算」的伤害必定暴击。\n释放「极轨终结：零和博弈」后，剩余的全部<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「金谷贷款」</>都将转化成<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金谷」</>，并进入<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">「盈余」</>状态。小吱将全部的「金谷」投入「金谷市场」，并在点按使用「变轨技能：粉爪至上原则」时，根据当前的<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">「金谷K线」</>波动参与<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">「谷价结算」</>，获得对应的「金谷」数；若长按使用「变轨技能：粉爪至上原则」，则仅根据按下时的「金谷K线」值进行一次「谷价结算」。\n当「金谷市场」持续时间结束时，小吱将退出「金谷市场」，当前持有全部的「金谷」将优先偿还「金谷贷款」。\n小吱处于<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">「负债」</>状态且「金谷贷款」不为0时，也可进入「金谷市场」。",
+       "ja": "こうなった以上、フルレバレッジです！ちぃちゃんが「黒糖ボボ」を投げて敵にぶつけ、即座に<Guang>光異能</>の範囲ダメージを1回与え、「金穀市場」に入る（7秒持続）。その間の「穀価決済」の初回ダメージは必ずクリティカルとなる。\n「EXレール終結：ゼロサムゲーム」を発動すると、残りの全ての<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「金穀ローン」</>が<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「金穀」</>に変換され、<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">「黒字」</>状態になる。ちぃちゃんは全ての「金穀」を「金穀市場」に投入する。「バイレールスキル：にくきゅうの原則」を使用した場合は、現在の<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">「金穀チャート」</>の変動に基づいて<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">「穀価決済」</>を行い、対応する「金穀」を獲得する。長押しした場合は、入力時の「金穀チャート」の価格に基づいて1回のみ「穀価決済」を行う。\n「金穀市場」の終了時、「金穀市場」から退出し、所持している全ての「金穀」は優先的に「金穀ローン」の返済に充てられる。\n<hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">「赤字」</>状態で、かつ「金穀ローン」がある場合でも、「金穀市場」に入れる。",
+       "ko": "기왕 이렇게 된 거, 레버리지를 끝까지 당겨보죠! 치즈가 「흑당 버블」로 적을 공격해 즉시 광역 <Guang>빛속성 이능력 피해</>를 1회 주고 7초간 「황금 곡식 시장」에 들어가며, 해당 기간 첫 번째 「곡식 정산」 피해는 반드시 치명타가 발동된다.\n「울티메이트: 제로섬 게임」 시전 시 남은 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes4\">「황금 곡식 대출」</>은 전부 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes1\">「황금 곡식」</>으로 전환되며, 치즈는 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes2\">「흑자」</> 상태에 돌입한다. 치즈는 모든 「황금 곡식」을 「황금 곡식 시장」에 투입한 후, 「바이레일 스킬: 핑크퍼스 우선 원칙」 버튼을 터치해 시전 시, 현재의 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes5\">「황금 곡식 캔들 차트」</> 파동에 따라 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes6\">「곡식 정산」</>에 참여해 상응하는 「황금 곡식」을 획득한다. 「바이레일 스킬: 핑크퍼스 우선 원칙」 버튼을 길게 누를 경우, 누른 시점의 「황금 곡식 캔들 차트」 수치에 따라 「곡식 정산」을 1회 진행한다.\n「황금 곡식 시장」 지속 시간이 종료될 시, 치즈는 「황금 곡식 시장」에서 퇴장하며, 현재 보유한 모든 「황금 곡식」은 「황금 곡식 대출」을 상환하는 데 우선 사용된다.\n치즈가 <hot textstyle=\"TextEXPL\" param=\"nouns&ChiichanRes3\">「적자」</> 상태이고 「황금 곡식 대출」이 0이 아닌 경우에도 「황금 곡식 시장」에 들어갈 수 있다.",
+       "zh-tw": "事已至此，歐印吧！小吱投出「黑糖波波」撞擊敵人，立刻造成1次範圍性的光屬性異能傷害，並進入「金谷市場」，持續7秒，期間第1次「谷價結算」的傷害必定暴擊。\n釋放「極軌終結：零和博弈」後，剩餘的全部「金谷貸款」都將轉化成「金谷」，並進入「盈餘」狀態。小吱將全部的「金谷」投入「金谷市場」，並在點按使用「變軌技能：粉爪至上原則」時，根據當前的「金谷K線」波動參與「谷價結算」，獲得對應的「金谷」數；若長按使用「變軌技能：粉爪至上原則」，則僅根據按下時的「金谷K線」值進行一次「谷價結算」。\n當「金谷市場」持續時間結束時，小吱將退出「金谷市場」，當前持有全部的「金谷」將優先償還「金谷貸款」。\n小吱處於「負債」狀態且「金谷貸款」不為0時，也可進入「金谷市場」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Zero-Sum Game",
+       "zh-cn": "零和博弈",
+       "ja": "ゼロサムゲーム",
+       "ko": "제로섬 게임",
+       "zh-tw": "零和博弈"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Temporary Entry",
+       "zh-cn": "临时入场",
+       "ja": "臨時入場",
+       "ko": "임시 입장",
+       "zh-tw": "臨時入場"
+      },
+      "brief": {
+       "en": "Deals <Guang>Cosmos DMG</>.",
+       "zh-cn": "造成<Guang>光属性异能伤害</>。",
+       "ja": "<Guang>光異能ダメージ</>を与える。",
+       "ko": "<Guang>빛속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成光屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hope I can m-make it in time…\nBrown Sugar Boba carries Chiz and crashes into the target, dealing 1 instance of <Guang>Cosmos DMG</>.",
+       "zh-cn": "希望赶、赶得上。\n「黑糖波波」载着小吱撞击目标，造成1次<Guang>光属性异能伤害</>。",
+       "ja": "「ま、間に合うといいんですけど…！」\n「黒糖ボボ」に乗ってターゲットに体当たりし、<Guang>光異能ダメージ</>を1回与える。",
+       "ko": "제발 늦, 늦지 않아야 되는데.\n「흑당 버블」이 치즈를 태운 채 목표로 돌진하여 <Guang>빛속성 이능력 피해</>를 1회 준다.",
+       "zh-tw": "希望趕、趕得上。\n「黑糖波波」載著小吱撞擊目標，造成1次光屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Temporary Entry",
+       "zh-cn": "临时入场",
+       "ja": "臨時入場",
+       "ko": "임시 입장",
+       "zh-tw": "臨時入場"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Hanahaki Disease",
+       "zh-cn": "飞鸟症候群",
+       "ja": "飛鳥症候群",
+       "ko": "날아가는 새 증후군",
+       "zh-tw": "飛鳥症候群"
+      },
+      "brief": {
+       "en": "<TextHLT>Charge Enhancement</>: Grants active characters 4 additional Ultimate Energy.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：前台角色获得的终结能量提升4点。",
+       "ja": "<TextHLT>「充蓄」強化</>：出撃中のキャラが獲得する終結エネルギー+4。",
+       "ko": "<TextHLT>「차지」 강화</>: 필드 위 캐릭터가 획득하는 울트에너지 4P 증가.",
+       "zh-tw": "「盈蓄」強化：前臺角色獲得的終結能量提升4點。"
+      },
+      "full": {
+       "en": "<TextHLT>Charge Enhancement</>: Grants active characters 4 additional Ultimate Energy.",
+       "zh-cn": "<TextHLT>「盈蓄」强化</>：前台角色获得的终结能量提升4点。",
+       "ja": "<TextHLT>「充蓄」強化</>：出撃中のキャラが獲得する終結エネルギー+4。",
+       "ko": "<TextHLT>「차지」 강화</>: 필드 위 캐릭터가 획득하는 울트에너지 4P 증가.",
+       "zh-tw": "「盈蓄」強化：前臺角色獲得的終結能量提升4點。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Hanahaki Disease",
+       "zh-cn": "飞鸟症候群",
+       "ja": "飛鳥症候群",
+       "ko": "날아가는 새 증후군",
+       "zh-tw": "飛鳥症候群"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Hoarding",
+       "zh-cn": "囤积癖",
+       "ja": "収集癖",
+       "ko": "수집벽",
+       "zh-tw": "囤積癖"
+      },
+      "brief": {
+       "en": "Increases Chiz's Charge Efficiency by 20% while on the field.",
+       "zh-cn": "小吱在前台时，自身充能效率提升20%。",
+       "ja": "ちぃちゃんが出撃中、自身のチャージ率+20％。",
+       "ko": "치즈가 필드에 있을 경우, 자신의 에너지 충전 효율이 20% 증가한다.",
+       "zh-tw": "小吱在前臺時，自身充能效率提升20%。"
+      },
+      "full": {
+       "en": "Increases Chiz's Charge Efficiency by 20% while on the field.",
+       "zh-cn": "小吱在前台时，自身充能效率提升20%。",
+       "ja": "ちぃちゃんが出撃中、自身のチャージ率+20％。",
+       "ko": "치즈가 필드에 있을 경우, 자신의 에너지 충전 효율이 20% 증가한다.",
+       "zh-tw": "小吱在前臺時，自身充能效率提升20%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Hoarding",
+       "zh-cn": "囤积癖",
+       "ja": "収集癖",
+       "ko": "수집벽",
+       "zh-tw": "囤積癖"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "ChiichanRes1",
+    "en": {
+     "title": "Grain",
+     "desc": "A special combat resource possessed by Chiz after joining the team. Generates Grain when using Exiled Swordplay, Blighted Vale, Bountiful Grain, Minsky Moment, or through interest."
+    },
+    "zh-cn": {
+     "title": "金谷",
+     "desc": "小吱入队后自身持有的特殊战斗资源，通过释放「普通攻击：失乡剑术」、「普通攻击：荒谷」、「普通攻击：丰玉」、「极限闪避：明斯基时刻」、利息均可获得「金谷」。"
+    },
+    "ja": {
+     "title": "金穀",
+     "desc": "ちぃちゃん専用の特殊な戦闘リソース。「通常攻撃：失郷剣術」、「通常攻撃：粗穀」、「通常攻撃：豊玉」、「極限回避：ミンスキー・モーメント」、および利息によって「金穀」を獲得する。"
+    },
+    "ko": {
+     "title": "황금 곡식",
+     "desc": "치즈가 파티에 합류한 후 소지하게 되는 특수 전투 자원이다. 「일반 공격: 실향 검술」, 「일반 공격: 흉년의 곡식」, 「일반 공격: 풍년의 옥」, 「극한 회피: 민스키 모멘트」를 시전하거나 이자를 통해 「황금 곡식」을 획득할 수 있다."
+    },
+    "zh-tw": {
+     "title": "金谷",
+     "desc": "小吱入隊後自身持有的特殊戰鬥資源，通過釋放「普通攻擊：失鄉劍術」、「普通攻擊：荒谷」、「普通攻擊：豐玉」、「極限閃避：明斯基時刻」、利息均可獲得「金谷」。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChiichanRes2",
+    "en": {
+     "title": "Surplus",
+     "desc": "Chiz enters this state when Grain is available."
+    },
+    "zh-cn": {
+     "title": "盈余",
+     "desc": "小吱持有「金谷」时，即处于该状态。"
+    },
+    "ja": {
+     "title": "黒字",
+     "desc": "「金穀」を所持している間の状態。"
+    },
+    "ko": {
+     "title": "흑자",
+     "desc": "치즈가 「황금 곡식」 보유 시 해당 상태가 적용된다."
+    },
+    "zh-tw": {
+     "title": "盈餘",
+     "desc": "小吱持有「金谷」時，即處於該狀態。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChiichanRes3",
+    "en": {
+     "title": "Debt",
+     "desc": "Chiz enters this state when Grain is not available."
+    },
+    "zh-cn": {
+     "title": "负债",
+     "desc": "小吱不持有「金谷」时，进入该状态。"
+    },
+    "ja": {
+     "title": "赤字",
+     "desc": "「金穀」を所持していない間の状態。"
+    },
+    "ko": {
+     "title": "적자",
+     "desc": "치즈가 「황금 곡식」을 보유하고 있지 않을 때 이 상태에 진입한다."
+    },
+    "zh-tw": {
+     "title": "負債",
+     "desc": "小吱不持有「金谷」時，進入該狀態。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChiichanRes4",
+    "en": {
+     "title": "Grain Loan",
+     "desc": "A special combat resource possessed by Chiz after consuming all Grains. Deals DMG by consuming Grain Loan."
+    },
+    "zh-cn": {
+     "title": "金谷贷款",
+     "desc": "小吱消耗完全部「金谷」后持有的特殊战斗资源，可通过消耗「金谷贷款」造成伤害。"
+    },
+    "ja": {
+     "title": "金穀ローン",
+     "desc": "「金穀」を全て消費した後に使用可能になる特殊な戦闘リソース。「金穀ローン」を消費することで、与ダメージ上昇効果を得られる。"
+    },
+    "ko": {
+     "title": "황금 곡식 대출",
+     "desc": "치즈가 「황금 곡식」을 전부 소모한 후 소지하게 되는 특수 전투 자원이다. 「황금 곡식 대출」을 소모해 피해를 줄 수 있다."
+    },
+    "zh-tw": {
+     "title": "金谷貸款",
+     "desc": "小吱消耗完全部「金谷」後持有的特殊戰鬥資源，可通過消耗「金谷貸款」造成傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChiichanRes5",
+    "en": {
+     "title": "Grain Price",
+     "desc": "Displays a fluctuating price chart upon entering the Grain Market, showing the current Grain price. The chart forecasts price trends every 0.5s for the next 3.5s.\nWhile the chart is active, the Grain price randomly fluctuates within a range of −50% to +50% based on the previous price."
+    },
+    "zh-cn": {
+     "title": "金谷K线",
+     "desc": "进入「金谷市场」后，界面上将出现波动的「金谷」K线图，显示当前「金谷」价格，可预见3.5秒内的「金谷」价格走势，每0.5秒生成一次。\nK线图存在期间，生成的「金谷」价格将基于上次的价格在[﹣50%,﹢50%]范围内随机波动。"
+    },
+    "ja": {
+     "title": "金穀チャート",
+     "desc": "「金穀市場」に入ると、画面に「金穀チャート」が表示される。現在の「金穀」価格と、向こう3.5秒間の価格推移が予測表示され、0.5秒ごとに更新される。 \n チャート表示中、生成される価格は前回の価格を基準に[-50％, +50％]の範囲でランダムに変動する。"
+    },
+    "ko": {
+     "title": "황금 곡식 캔들 차트",
+     "desc": "「황금 곡식 시장」에 진입하면 화면에 변동하는 「황금 곡식」 캔들 차트가 나타나 현재 「황금 곡식」 가격과 향후 3.5초간의 「황금 곡식」 가격 추이를 확인할 수 있다. 0.5초마다 새로운 수치가 생성된다.\n캔들 차트가 나타나 있는 동안 생성되는 「황금 곡식」 가격은 직전 가격을 기준으로 [-50%, +50%] 범위에서 무작위로 변동한다."
+    },
+    "zh-tw": {
+     "title": "金谷K線",
+     "desc": "進入「金谷市場」後，介面上將出現波動的「金谷」K線圖，顯示當前「金谷」價格，可預見3.5秒內的「金谷」價格走勢，每0.5秒生成一次。\nK線圖存在期間，生成的「金谷」價格將基於上次的價格在[﹣50%,﹢50%]範圍內隨機波動。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChiichanRes6",
+    "en": {
+     "title": "Grain Settlement",
+     "desc": "Press Redirect Skill after entering the Grain Market to settle based on the current Grain price shown on the chart, gaining the corresponding amount of Grain. Hold Redirect Skill to settle all current Grain, dealing bonus Cosmos DMG based on the amount of Grain consumed.\nEach press of Redirect Skill triggers one Grain Settlement. Holding Redirect Skill triggers only one Grain Settlement."
+    },
+    "zh-cn": {
+     "title": "谷价结算",
+     "desc": "进入「金谷市场」后，点按变轨技能可依据当前「金谷K线」所示的「金谷」价格进行结算，并获得对应「金谷」。长按变轨技能时，将先结算当前「金谷」，再依据技能所消耗的「金谷」造成额外光属性异能伤害。\n每次点按变轨技能时均可进行「谷价结算」；长按变轨技能时，只进行1次「谷价结算」。"
+    },
+    "ja": {
+     "title": "穀価決済",
+     "desc": "「金穀市場」に入った後、バイレールスキルを使用すると、現在の「金穀チャート」の価格に基づいて「穀価決済」を行い、「金穀」を獲得する。バイレールスキルを長押しすると、1回のみ「穀価決済」を行った後、消費した「金穀」に応じて追加の光異能ダメージを与える。\nバイレールスキルをタップするたびに「穀価決済」を行えるが、長押しの場合は1回のみ「穀価決済」を行う。"
+    },
+    "ko": {
+     "title": "곡식 정산",
+     "desc": "「황금 곡식 시장」 진입 후, 바이레일 스킬 버튼을 누르면, 현재 「황금 곡식 캔들 차트」에 표시된 「황금 곡식」 가격에 따라 정산이 진행되며, 해당하는 수량의 「황금 곡식」을 획득한다. 바이레일 스킬 버튼을 길게 누르면, 현재 보유한 「황금 곡식」을 먼저 정산한 뒤, 스킬에 소요되는 「황금 곡식」에 비례하여 추가 빛속성 이능력 피해를 준다.\n바이레일 스킬 버튼을 누를 때마다 「곡식 정산」이 가능하며, 길게 눌러도 「곡식 정산」은 1회만 진행된다."
+    },
+    "zh-tw": {
+     "title": "谷價結算",
+     "desc": "進入「金谷市場」後，點按變軌技能可依據當前「金谷K線」所示的「金谷」價格進行結算，並獲得對應「金谷」。長按變軌技能時，將先結算當前「金谷」，再依據技能所消耗的「金谷」造成額外光屬性異能傷害。\n每次點按變軌技能時均可進行「谷價結算」；長按變軌技能時，只進行1次「谷價結算」。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Xiaozhi_01",
+    "name": {
+     "en": "Lobby Manager",
+     "zh-cn": "大堂经理",
+     "ja": "接客マネージャー",
+     "ko": "홀 매니저",
+     "zh-tw": "大廳經理"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Chiz increases traffic by <Green2>18</>.",
+       "zh-cn": "小吱上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "ちぃちゃんがいる店舗の集客数+<Green2>18</>",
+       "ko": "치즈가 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "小吱上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Chiz reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "小吱上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ちぃちゃんがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "치즈가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "小吱上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, each correct dish (excluding Danzaburou) raises prices. Up to <Green2>15</> times per round.",
+       "zh-cn": "「店长特供」中每次正确提交菜品（非团三郎顾客），本局内菜品售价额外提高，最多可提高<Green2>15</>次。",
+       "ja": "「店長スペシャル」中、メニューを正確に提供するたび（団三郎を除く）、そのメニューの単価が上昇する（最大<Green2>15</>回）",
+       "ko": "「점장 특제」에서 손님(단자부로 제외)에게 메뉴를 정확히 제공할 때마다 해당 라운드의 메뉴 판매가가 추가 상승한다(최대 <Green2>15회</>).",
+       "zh-tw": "「店長精選」中每次正確提交餐點（非團三郎顧客），本局內餐點售價額外提高，最多可提高15次。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Chiz reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "小吱上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ちぃちゃんがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "치즈가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "小吱上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Chiz increases traffic by <Green2>27</>.",
+       "zh-cn": "小吱上阵店铺后人流量增加<Green2>27</>点。",
+       "ja": "ちぃちゃんがいる店舗の集客数+<Green2>27</>",
+       "ko": "치즈가 배치된 가게의 유동인구가 <Green2>27P</> 증가한다.",
+       "zh-tw": "小吱上陣店鋪後人流量增加27點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Xiaozhi_sp01",
+    "name": {
+     "en": "Nocturnal Animal",
+     "zh-cn": "夜游动物",
+     "ja": "夜行動物",
+     "ko": "야행성 동물",
+     "zh-tw": "夜遊動物"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Highlights global collectibles in Pink Paws Heist.",
+       "zh-cn": "「粉爪大劫案」全局藏品将高亮显示。",
+       "ja": "「にくきゅう大強盗」の全ての所蔵品がハイライト表示される。",
+       "ko": "「핑크퍼스를 털어라」의 모든 소장품이 강조 표시됩니다.",
+       "zh-tw": "「粉爪大劫案」全域藏品將Highlight顯示。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

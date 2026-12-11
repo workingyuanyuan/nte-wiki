@@ -47,6 +47,16 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1054.json
   - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: Everness, Daffodill page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1054
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Daffodill, official character art: a woman with short black hair streaked with blue, in a black coat and white gloves](/art/characters/daffodill.webp)
@@ -78,16 +88,27 @@ The box gives one of six characters of the player's choice: Sakiri, Baicang, Hat
 
 ## Skills
 
-Daffodill focuses on Break Damage and quick-swapping: ally Support Skills stack Resonance to transform it into Echoes, her Ultimate inflicts Insight and unlocks Phantom Step charges, and her Discord Enhancement reduces enemy Break caps.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Still Waters, Light Prism, Mirror on Water, Displaced Edge, Crosshair Lock, Critical Riposte: Close Call | Still Waters performs up to five Chaos DMG strikes, while Light Prism boosts Break Damage contribution. Holding triggers Mirror on Water's whirlwind dash and marks; dodging mid-combo triggers invincible Displaced Edge without interrupting Still Waters. Crosshair Lock plunges midair, and Critical Dodge enables Critical Riposte: Close Call, reducing Break. |
-| Skill | Resonance, Echoes | Resonance damages the target and gains Resonance stacks when any teammate casts a Support Skill, boosting Resonance's DMG and Break up to two stacks. At max stacks, Resonance is enhanced and replaced by Echoes, shifting stance to swing her blade with a rope for Chaos DMG. |
-| Ultimate | Finale | Deals area Chaos DMG, unseals her left eye to increase damage, and inflicts Insight on nearby enemies. Also unlocks Phantom Step for up to two uses and resets Phantom Step charges upon casting. |
-| Support Skill | Crossed Blades | Swings her blade in a slashing motion to deal one instance of Chaos DMG to the target. |
-| Passive 1 | Blade Draw | Discord Enhancement reduces the target's Break cap while affected by Discord, stacking up to a cap of its initial Break cap and restoring it upon leaving combat. |
-| Passive 2 | Cicada Shell | Increases the damage dealt by Phantom Step. |
+| Basic Attack | Still Waters | Deals Chaos DMG. |
+| Basic Attack | Light Prism | Increases Daffodill's Break Damage. |
+| Basic Attack | Mirror on Water | Deals Chaos DMG. |
+| Basic Attack | Displaced Edge | Press dodge to trigger a special dodge action during basic attacks. Grants invincibility during the action and does not interrupt the current combo. |
+| Basic Attack | Crosshair Lock | Deals Chaos DMG. |
+| Basic Attack | Critical Riposte: Close Call | Deals Chaos DMG. |
+| Skill | Resonance | Deals Chaos DMG. Grants Resonance stacks and increases damage when any team member casts a Support Skill, up to 2 stacks. Enhances Resonance and replaces it with Echoes when stacks reach the maximum. |
+| Skill | Echoes | Deals Chaos DMG. |
+| Ultimate | Finale | Deals Chaos DMG and unseals the left eye, increasing damage and inflicting Insight on nearby enemies for the duration. Unlocks the skill Phantom Step, which can be used up to 2 times. Casting Finale resets Phantom Step charges. |
+| Support Skill | Crossed Blades | Deals Chaos DMG. |
+| Passive Skill 1 | Blade Draw | Discord Enhancement: Further reduces the target's Break cap by 10% for 30s while affected by Discord and restores it to normal upon leaving combat. Stacks Discord Enhancement effects up to a maximum reduction of 20% of the target's initial Break cap. |
+| Passive Skill 2 | Cicada Shell | Increases Phantom Step DMG by 80%. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Insight | Deals additional Break Damage and removes the Insight effect if the target enters Break while affected by Insight. |
+| Phantom Step | Automatically casts Phantom Step when switching to Daffodill from another character during battle while targets are present. Deals high damage and Break and instantly charges Finale to full if Phantom Step successfully performs a Parry Attack on a target. Casts Crossed Blades first when it is present upon switching to Daffodill, then automatically casts Phantom Step. Treats a successful Parry Attack from Crossed Blades as a successful Phantom Step Parry Attack in this case. |
 
 ## Growth
 
@@ -114,11 +135,35 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Covert Operation | Increases the skill level of Still Waters, Resonance, and Witness This Finale by 1. |
 | Resonance 6: Sunlight and Sanctuary | Reduces a target's Chaos Resistance by 15% when they enter Break. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Still Waters
+
+<strong>Still Waters</strong>
+
+Her heart is as calm as still waters, long accustomed to battle. Wields her twin blades to perform up to 5 consecutive attacks, dealing Chaos DMG.
+
+<strong>Light Prism</strong>
+
+Light and shadow exist in separate realms. Daffodill's Break Damage contribution is increased by 20%.
+
+<strong>Mirror on Water</strong>
+
+I am here. Hold Basic Attack to trigger. Dashes forward, performing a whirlwind slash and leaving behind marks, dealing Chaos DMG.
+
+<strong>Displaced Edge</strong>
+
+Press dodge to trigger the special dodge action Displaced Edge during Still Waters. Grants invincibility during the action and does not interrupt the current combo.
+
+<strong>Crosshair Lock</strong>
+
+Wields her weapon while airborne and plunges, dealing 1 instance of Chaos DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Close Call</strong>
+
+Triggers when using Still Waters after performing a Critical Dodge. Instantly lifts her foot, pulling the rope to swing her blade toward the target, dealing 1 instance of Chaos DMG and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -134,12 +179,22 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Resonance
 
+<strong>Resonance</strong>
+
+Resonating with the blade. Deals damage to the target. Grants Resonance stacks and increases damage when any team member casts a Support Skill. Increases Resonance's DMG and Break per Support Skill cast, up to 2 stacks. Enhances Resonance and replaces it with Echoes when stacks reach the maximum.
+
+<strong>Echoes</strong>
+
+Resonance carries sound, echo responds in kind. Swiftly shifts her stance, swinging her blade with the rope to deal Chaos DMG to the target.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Skill Ratio | 40.9%×2+33.7%×5+49.8% | 44.2%×2+36.4%×5+53.8% | 47.7%×2+39.3%×5+58.1% | 51.5%×2+42.5%×5+62.7% | 55.6%×2+45.8%×5+67.8% | 60.1%×2+49.5%×5+73.2% | 64.9%×2+53.5%×5+79% | 70.1%×2+57.8%×5+85.3% | 75.7%×2+62.4%×5+92.2% | 81.8%×2+67.4%×5+99.6% | 88.3%×2+72.8%×5+107.5% | 95.4%×2+78.6%×5+116.1% | 103%×2+84.9%×5+125.4% |
 | Enhanced Skill Ratio | 34.8%×6+91.1% | 37.6%×6+98.4% | 40.6%×6+106.3% | 43.8%×6+114.8% | 47.3%×6+123.9% | 51.1%×6+133.9% | 55.2%×6+144.6% | 59.6%×6+156.1% | 64.4%×6+168.6% | 69.6%×6+182.1% | 75.1%×6+196.7% | 81.1%×6+212.4% | 87.6%×6+229.4% |
 
 ### Ultimate: Finale
+
+Casts Finale, dealing Chaos DMG to enemies in an area. Unseals her left eye, increasing damage and inflicting Insight on nearby enemies for the duration. Unlocks the skill Phantom Step, which can be used up to 2 times. Casting Finale resets Phantom Step charges.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -149,6 +204,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Crossed Blades
+
+Leave the rest to me. Swings her blade in a slashing motion, dealing 1 instance of Chaos DMG to the target.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

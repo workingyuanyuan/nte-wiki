@@ -71,6 +71,16 @@ sources:
     url: https://everness.info/zh-Hant/espers/1051
   - title: 'Everness, outfit pages in Traditional Chinese (example: Perfect Partners, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1046_7
+  - title: Everness, Esper Zero page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1046
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Esper Zero in the male form, official character art: a young man with short silver hair in a black jacket, a white shirt and a purple tie](/art/characters/zero.webp) ![Esper Zero in the female form, official character art: a young woman with short silver hair and a black hairband in a cropped black jacket, a white shirt, a purple tie and a black pleated skirt](/art/characters/zero-female.webp)
@@ -95,16 +105,16 @@ Zero is the character every player starts with.
 
 ## Skills
 
-Zero deals Cosmos DMG with Appraisal combos, fires an Esper Cannon via Appraise and Engrave that adds a hit against lower-level targets, and bursts with Divide by Zero. Appraiser restores ally HP via Charge Enhancement whenever the active character gains Ultimate Energy.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Appraisal, Appraisal - Severance, Appraisal - Break, Critical Riposte: Flash of Inspiration | Appraisal - Severance performs up to five consecutive Cosmos attacks. Appraisal - Break plunges from mid-air for area Cosmos DMG scaling with fall height. Critical Riposte: Flash of Inspiration counters after a Critical Dodge for area Cosmos DMG and reduces Break. |
-| Skill | Appraise and Engrave | Performs three consecutive weapon strikes, leaps into the air to charge, and fires an Esper Cannon dealing area Cosmos DMG, plus an extra Cosmos hit to the first target below Zero's level. |
-| Ultimate | Divide by Zero | Sweeps away unseen lines in a dance of blades, dealing multiple instances of Cosmos DMG to an area. |
-| Support Skill | Rift Blossom | Slashes through space and detonates a rift, dealing two instances of Cosmos DMG to an area. |
-| Passive 1 | Appraiser | Applies Charge Enhancement, restoring HP based on Zero's Base ATK whenever the active character gains Ultimate Energy. |
-| Passive 2 | Anomaly Perception | Increases the damage dealt by Ultimate: Divide by Zero. |
+| Basic Attack | Appraisal - Severance | Deals Cosmos DMG. |
+| Basic Attack | Appraisal - Break | Deals Cosmos DMG. |
+| Basic Attack | Critical Riposte: Flash of Inspiration | Deals Cosmos DMG with Basic Attacks after a Critical Dodge. |
+| Skill | Appraise and Engrave | Deals Cosmos DMG, dealing an additional instance of Cosmos DMG to the first enemy hit that is not higher level than the caster. |
+| Ultimate | Divide by Zero | Deals Cosmos DMG. |
+| Support Skill | Rift Blossom | Deals Cosmos DMG. |
+| Passive Skill 1 | Appraiser | Charge Enhancement: Restores HP equal to 50% of Zero's Base ATK when the active character gains Ultimate Energy. |
+| Passive Skill 2 | Anomaly Perception | Increases Divide by Zero's damage by 25%. |
 
 ## Growth
 
@@ -142,11 +152,23 @@ The English game text of Blooming Gaze says enemies of lower level; the Chinese,
 | Cloudless Summer | "Lucent Tides" Mystery Boxes, 2026-08-19 to 2026-09-30 05:59 (UTC+8) | A paper plane rides the sea breeze toward distant shores. What will this summer leave behind? |
 | Unassuming Warrior, The Blademaster | "999 Nights" Button Shop | Unassuming Warrior: Fasten the last button, straighten the collar. Those setting out for the first time must learn such things before all else. The Blademaster: The wind shall remember the swordsman's path. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Appraisal
+
+<strong>Appraisal - Severance</strong>
+
+Channels energy through the weapon, performing up to 5 consecutive attacks that deal Cosmos DMG.
+
+<strong>Appraisal - Break</strong>
+
+Wields the weapon mid-air and plunges, dealing 1 instance of Cosmos DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Flash of Inspiration</strong>
+
+Triggers when using Appraisal - Severance after a Critical Dodge. Seizes the opening from the enemy's missed attack and swings the weapon to counter, dealing 1 instance of Cosmos DMG to an area and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,6 +187,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Appraise and Engrave
 
+Opening, exposed! Performs 3 consecutive weapon strikes. Leaps into the air to charge. Fires an Esper Cannon that deals 1 instance of Cosmos DMG to an area. Deals an additional 1 instance of Cosmos DMG to the first enemy hit whose level is below Zero's own level.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Weapon Strike Ratio | 20%+20%+125.6%+134.4% | 21.6%+21.6%+135.6%+145.2% | 23.3%+23.3%+146.5%+156.8% | 25.2%+25.2%+158.2%+169.3% | 27.2%+27.2%+170.9%+182.8% | 29.4%+29.4%+184.5%+197.5% | 31.7%+31.7%+199.3%+213.3% | 34.3%+34.3%+215.3%+230.3% | 37%+37%+232.5%+248.8% | 40%+40%+251.1%+268.7% | 43.2%+43.2%+271.2%+290.2% | 46.6%+46.6%+292.9%+313.4% | 50.4%+50.4%+316.3%+338.4% |
@@ -173,6 +197,8 @@ Extra DMG Ratio: 200% at every level.
 
 ### Ultimate: Divide by Zero
 
+Sweeps away the unseen lines that connect the Nexus in a dance of blades. Deals multiple instances of Cosmos DMG to an area.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 132.7%+5.3%×4+177.5%+168.6% | 143.3%+5.7%×4+191.7%+182.1% | 154.8%+6.2%×4+207%+196.7% | 167.2%+6.7%×4+223.6%+212.4% | 180.5%+7.2%×4+241.5%+229.4% | 195%+7.8%×4+260.8%+247.7% | 210.6%+8.4%×4+281.7%+267.5% | 227.4%+9.1%×4+304.2%+289% | 245.6%+9.8%×4+328.5%+312.1% | 265.3%+10.6%×4+354.8%+337% | 286.5%+11.4%×4+383.2%+364% | 309.4%+12.4%×4+413.9%+393.1% | 334.2%+13.3%×4+447%+424.6% |
@@ -180,6 +206,8 @@ Extra DMG Ratio: 200% at every level.
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Rift Blossom
+
+Slashes through space and detonates a rift, dealing 2 instances of Cosmos DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

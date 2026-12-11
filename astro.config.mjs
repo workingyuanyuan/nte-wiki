@@ -70,6 +70,7 @@ export default defineConfig({
 						{ slug: 'systems/bosses' },
 						{ slug: 'systems/endgame' },
 						{ slug: 'systems/minigames' },
+						{ slug: 'systems/life-skills' },
 						{ slug: 'systems/vehicles' },
 						{ slug: 'systems/sea-angler-bagel' },
 						{ slug: 'systems/properties' },

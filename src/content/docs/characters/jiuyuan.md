@@ -44,6 +44,16 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1055.json
   - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: Everness, Jiuyuan page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1055
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Jiuyuan, official character art: a woman with long pale hair in a wide purple hat and a black and purple dress](/art/characters/jiuyuan.webp)
@@ -73,16 +83,26 @@ The box gives one of six characters of the player's choice: Sakiri, Baicang, Hat
 
 ## Skills
 
-Jiuyuan generates Rose Pact Bullets and binds enemies with Lethal Rose Pact through attacks and Vita Pistils, spending bullets for auto-targeted fire. Her Ultimate triggers Final Reckoning to execute Pact Settlement on all bound targets simultaneously, while expanding Vita Bud capacity.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | When Secrets Take Shape, Bird's Eye View, Info-Guided Arts, Opportunity Lock-On, Turning the Tide | Up to five Anima attacks grant Rose Pact Bullets and apply Lethal Rose Pact on the final hit, alongside plunge and Aim shots. Holding Basic Attack spends Rose Pact Bullets to auto-fire, prioritizing bound targets. After Critical Dodge, Turning the Tide binds, reduces Break, and grants bullets. |
-| Skill | Intel Hunter | Dashes across the battlefield, pulling targets into control range and dealing multiple instances of Anima DMG. Grants Rose Pact Bullets and establishes Lethal Rose Pact on the targets. |
-| Ultimate | Final Reckoning | Dashes at high speed while firing on surrounding targets before ending with a large Anima explosion. Triggers Final Reckoning, putting all nearby Lethal Rose Pact targets into a Pact Settlement stage and executing every settlement simultaneously on the final hit. |
-| Support Skill | Intel Lock-On | Fires a curved bullet that deals one instance of Anima DMG and grants Rose Pact Bullets on hit. |
-| Passive 1 | Seize the Moment | Blossom Enhancement spawns one additional Vita Bud and raises the on-field Vita Bud limit to six. |
-| Passive 2 | Whispers at My Command | When Vita Pistils hit enemies, binds unbound targets with Lethal Rose Pact and triggers an additional settlement dealing extra Anima DMG on targets already bound. |
+| Basic Attack | When Secrets Take Shape | Deals Anima DMG. |
+| Basic Attack | Bird's Eye View | Deals Anima DMG. |
+| Basic Attack | Info-Guided Arts | Deals Anima DMG. Consumes Rose Pact Bullets for continuous fire and prioritizes targets with Lethal Rose Pact. |
+| Basic Attack | Opportunity Lock-On | Deals 1 instance of Anima DMG. |
+| Basic Attack | Critical Riposte: Turning the Tide | Deals Anima DMG with Basic Attacks after a Critical Dodge. Grants 2 Rose Pact Bullets. |
+| Skill | Intel Hunter | Gathers targets, deals damage, grants 4 Rose Pact Bullets, and establishes a Lethal Rose Pact. |
+| Ultimate | Final Reckoning | Deals large-scale Anima DMG and causes all targets within range bound by Lethal Rose Pact to undergo Pact Settlement. |
+| Support Skill | Intel Lock-On | Deals 1 instance of Anima DMG and grants 2 Rose Pact Bullets. |
+| Passive Skill 1 | Seize the Moment | Blossom Enhancement: Spawns 1 additional Vita Bud and increases Vita Bud limit on field to 6. |
+| Passive Skill 2 | Whispers at My Command | Binds targets not affected by Fatal Rose Pact when Vita Pistils hit them. Triggers an additional settlement on targets already bound, causing them to take an extra 15% × Anima DMG. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Rose Pact Bullet | Available when Jiuyuan uses When Secrets Take Shape, Intel Hunter, Turning the Tide, or Intel Lock-On. Fires via Info-Guided Arts to trigger Pact Settlement on Lethal Rose Pact targets.<br>Accelerates Lethal Rose Pact into the settlement stage if the target cannot be settled. |
+| Lethal Rose Pact | A type of attachment. Devours the target's HP continuously while active. Forces the target into the stage where Pact Settlement can be triggered after 5s. Lasts for 25s. |
+| Pact Settlement | Triggers Lethal Rose Pact Settlement stage when hit by Rose Pact Bullets or the last instance of Final Reckoning, dealing high attachment-type Anima DMG and greatly increasing Settlement DMG from Final Reckoning, and granting Jiuyuan massive Ultimate Energy.<br>Automatically triggers Pact Settlement after timeout if Lethal Rose Pact is not activated, dealing attachment-type Anima DMG to the target. |
 
 ## Growth
 
@@ -109,11 +129,31 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Doubled Capacity | Increases the skill level of When Secrets Take Shape, Intel Hunter, and Final Reckoning by 1. |
 | Resonance 6: Unhindered Passage | Reduces Anima Resistance of targets bound by Lethal Rose Pact by 10%. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: When Secrets Take Shape
+
+<strong>When Secrets Take Shape</strong>
+
+Dual-wields to perform up to 5 consecutive attacks, dealing Anima DMG. Grants 2 Rose Pact Bullets. Establishes a Lethal Rose Pact with the target when the final hit strikes.
+
+<strong>Bird's Eye View</strong>
+
+Wields her weapon while airborne and plunges, dealing 1 instance of Anima DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Info-Guided Arts</strong>
+
+Hold Basic Attack to trigger. Auto-targets and fires a bullet, dealing 1 instance of Anima DMG. Consumes Rose Pact Bullets for continuous fire and prioritizes targets with Lethal Rose Pact when Rose Pact Bullets are available.
+
+<strong>Opportunity Lock-On</strong>
+
+Press Aim to enter Aim mode. Fires a bullet that deals 1 instance of Anima DMG to the enemy in the crosshair.
+
+<strong>Critical Riposte: Turning the Tide</strong>
+
+Triggers when using When Secrets Take Shape after a Critical Dodge. Swings both arms and fires in a cross pattern at targets in front, binding them with Lethal Rose Pact while dealing 1 instance of Anima DMG, reducing Break, and granting 2 Rose Pact Bullets.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -133,11 +173,17 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Intel Hunter
 
+Dashes across the battlefield, pulling the target into the range of control and attacking. Deals multiple instances of Anima DMG and grants 4 Rose Pact Bullets while establishing a Lethal Rose Pact.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 36%+38.2%×4+111.4% | 38.9%+41.3%×4+120.3% | 42%+44.6%×4+129.9% | 45.3%+48.1%×4+140.3% | 49%+52%×4+151.6% | 52.9%+56.1%×4+163.7% | 57.1%+60.6%×4+176.8% | 61.7%+65.5%×4+190.9% | 66.6%+70.7%×4+206.2% | 72%+76.4%×4+222.7% | 77.7%+82.5%×4+240.5% | 83.9%+89.1%×4+259.7% | 90.7%+96.2%×4+280.5% |
 
 ### Ultimate: Final Reckoning
+
+Dashes across the battlefield at high speed, continuously firing on surrounding targets before ending with a large-scale explosion, dealing Anima DMG.
+
+Triggers Final Reckoning, causing all Lethal Rose Pact targets within range to enter a stage where Pact Settlement can be triggered, executing all settlements simultaneously on the final hit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -146,6 +192,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Intel Lock-On
+
+Fires a curved bullet, dealing 1 instance of Anima DMG and granting 2 Rose Pact Bullets upon hit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

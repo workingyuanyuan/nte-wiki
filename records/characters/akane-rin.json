@@ -283,5 +283,584 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1057"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Stringblade</>",
+       "zh-cn": "<Title>普通攻击：弦刃</>",
+       "ja": "<Title>通常攻撃：ストブレ</>",
+       "ko": "<Title>일반 공격: 현의 칼날</>",
+       "zh-tw": "普通攻擊：弦刃"
+      },
+      "brief": {
+       "en": "Wields her weapon and performs up to <NumGreen>4</> consecutive attacks, dealing <Xiang>Lakshana DMG</> and generating <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">String Energy</> upon hitting a target.",
+       "zh-cn": "明音凛进行至多<NumGreen>4</>段的连续攻击，造成<Xiang>相属性异能伤害</>，命中目标时可获得<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦能」</>。",
+       "ja": "明音凛が最大<NumGreen>4</>段の連続攻撃を行い、<Xiang>相異能ダメージ</>を与える。ターゲットに命中した時、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦音」</>を獲得する。",
+       "ko": "아카네 린이 최대 <NumGreen>4단</> 연속 공격을 가해 <Xiang>상속성 이능력 피해</>를 주고, 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「파워 코드」</>를 획득한다.",
+       "zh-tw": "明音凜進行至多4段的連續攻擊，造成相屬性異能傷害，命中目標時可獲得「弦能」。"
+      },
+      "full": {
+       "en": "Performs up to <NumGreen>4</> consecutive attacks using an electric guitar and Feathered Sound Blade, dealing <Xiang>Lakshana DMG</>. Generates <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">String Energy</> whenever Akane Rin deals DMG to a target. String Energy has a cap of <NumGreen>30</>.",
+       "zh-cn": "明音凛使用电吉他与音刃进行至多<NumGreen>4</>段连续攻击，造成<Xiang>相属性异能伤害</>。明音凛的各类伤害命中目标时，可获得<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦能」</>，上限为<NumGreen>30</>点。",
+       "ja": "明音凛がエレキギターと音の刃で最大<NumGreen>4</>段の連続攻撃を行い、<Xiang>相異能ダメージ</>を与える。明音凛の各種ダメージがターゲットに命中した時、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦音」</>を獲得する。上限は<NumGreen>30</>。",
+       "ko": "아카네 린이 일렉 기타와 음파 깃날을 사용해 최대 <NumGreen>4단</>의 연속 공격을 가해 <Xiang>상속성 이능력 피해</>를 준다. 아카네 린의 각종 피해가 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「파워 코드」</>를 획득할 수 있다. (「파워 코드」 최대치: <NumGreen>30P</>)",
+       "zh-tw": "明音凜使用電吉他與音刃進行至多4段連續攻擊，造成相屬性異能傷害。明音凜的各類傷害命中目標時，可獲得「弦能」，上限為30點。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Stringblade",
+       "zh-cn": "弦刃",
+       "ja": "ストブレ",
+       "ko": "현의 칼날",
+       "zh-tw": "弦刃"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Stage Dive</>",
+       "zh-cn": "<Title>普通攻击：舞台跳水</>",
+       "ja": "<Title>通常攻撃：ステージダイブ</>",
+       "ko": "<Title>일반 공격: 스테이지 다이빙</>",
+       "zh-tw": "普通攻擊：舞台跳水"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> in an area upon impact. Increases DMG based on fall height, by up to 100%.",
+       "zh-cn": "明音凛滞空时点按普通攻击，落地后造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "明音凛が滞空時に通常攻撃を押すと、着地時に<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100％まで増加する。",
+       "ko": "아카네 린이 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다.",
+       "zh-tw": "明音凜滯空時點按普通攻擊，落地後造成1次範圍性的相屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> in an area upon impact. Increases DMG based on fall height, by up to 100%.",
+       "zh-cn": "明音凛滞空时点按普通攻击，落地后造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "明音凛が滞空時に通常攻撃を押すと、着地時に<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100％まで増加する。",
+       "ko": "아카네 린이 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다.",
+       "zh-tw": "明音凜滯空時點按普通攻擊，落地後造成1次範圍性的相屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Stage Dive",
+       "zh-cn": "舞台跳水",
+       "ja": "ステージダイブ",
+       "ko": "스테이지 다이빙",
+       "zh-tw": "舞台跳水"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Featherblade Reverb</>",
+       "zh-cn": "<Title>极限反击：羽刃回响</>",
+       "ja": "<Title>極限反撃：リバーブ</>",
+       "ko": "<Title>극한 반격: 깃날 리버브</>",
+       "zh-tw": "極限反擊：羽刃迴響"
+      },
+      "brief": {
+       "en": "Triggers when pressing Basic Attack after a Critical Dodge, dealing <Xiang>Lakshana DMG</>. Preserves Stringblade's combo instance when Stringblade is used within a certain time after casting Featherblade Reverb.",
+       "zh-cn": "触发极限闪避后点按普通攻击，造成<Xiang>相属性异能伤害</>。释放「极限反击：羽刃回响」后一定时间内释放「普通攻击：弦刃」不会重置其段数。",
+       "ja": "極限回避後に通常攻撃を行うと、<Xiang>相異能ダメージ</>を与える。「極限反撃：リバーブ」を発動後、一定時間内に「通常攻撃：ストブレ」を発動しても段数はリセットされない。",
+       "ko": "극한 회피 발동 후 일반 공격을 누르면 <Xiang>상속성 이능력 피해</>를 준다. 「극한 반격: 깃날 리버브」 발동 시, 일정 시간 안에 「일반 공격: 현의 칼날」을 발동하면 공격 단계가 유지된다.",
+       "zh-tw": "觸發極限閃避後點按普通攻擊，造成相屬性異能傷害。釋放「極限反擊：羽刃迴響」後一定時間內釋放「普通攻擊：弦刃」不會重置其段數。"
+      },
+      "full": {
+       "en": "Triggers when pressing Basic Attack after a Critical Dodge. Blasts the target with Feathered Sound Blade, dealing <Xiang>Lakshana DMG</>. Preserves Stringblade's combo stage when Stringblade is used within a certain time after casting Featherblade Reverb.",
+       "zh-cn": "触发极限闪避后点按普通攻击，明音凛使用音刃羽片轰击目标，造成<Xiang>相属性异能伤害</>。释放「极限反击：羽刃回响」后一定时间内释放「普通攻击：弦刃」不会重置其段数。",
+       "ja": "極限回避後に通常攻撃を行うと、明音凛は音の刃でターゲットを攻撃し、<Xiang>相異能ダメージ</>を与える。「極限反撃：リバーブ」を発動後、一定時間内に「通常攻撃：ストブレ」を発動しても段数はリセットされない。",
+       "ko": "극한 회피 발동 후 일반 공격을 누르면 아카네 린이 음파 깃날로 목표를 폭격해 <Xiang>상속성 이능력 피해</>를 준다. 「극한 반격: 깃날 리버브」 발동 시, 일정 시간 안에 「일반 공격: 현의 칼날」을 발동하면 공격 단계가 유지된다.",
+       "zh-tw": "觸發極限閃避後點按普通攻擊，明音凜使用音刃羽片轟擊目標，造成相屬性異能傷害。釋放「極限反擊：羽刃迴響」後一定時間內釋放「普通攻擊：弦刃」不會重置其段數。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Featherblade Reverb",
+       "zh-cn": "极限反击：羽刃回响",
+       "ja": "極限反撃：リバーブ",
+       "ko": "극한 반격: 깃날 리버브",
+       "zh-tw": "極限反擊：羽刃迴響"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Redirect Skill: Rhythm Wave</>",
+       "zh-cn": "<Title>变轨技能：律动音浪</>",
+       "ja": "<Title>バイレールスキル：リズムウエーブ</>",
+       "ko": "<Title>바이레일 스킬: 그루브 사운드</>",
+       "zh-tw": "變軌技能：律動音浪"
+      },
+      "brief": {
+       "en": "Offers two casting methods for Akane Rin's Redirect Skill.\nInflicts <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> on the target when pressed. Relays Akane Rin's Basic Attack DMG over long range to the target affected by <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</>.\nDeploys <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> when held. Relays Akane Rin's Basic Attack DMG to all targets within <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</>.\nAllows only one <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> or <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> to exist on the field at a time.",
+       "zh-cn": "明音凛的变轨技能具有两种释放方式。\n点按技能：给目标附着<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>。明音凛进行普通攻击时，将本次攻击的伤害远距离传导至带有<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>的目标。\n长按技能：展开<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>。明音凛进行普通攻击时，将本次攻击的伤害传导至<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>内的所有敌人。\n场上的<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>和<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>只能同时存在一个。",
+       "ja": "明音凛のバイレールスキルには2種類の発動方法がある。\n短押し：ターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>のマーカーを付与する。明音凛が通常攻撃を行うと、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>が付与されているターゲットに攻撃が伝導する。\n長押し：<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>を展開する。明音凛が通常攻撃を行うと、攻撃が<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>内の全ての敵に伝導する。\nフィールド上には<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>と<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>のどちらか一方しか存在できない。",
+       "ko": "아카네 린의 바이레일 스킬은 두 가지 형태로 발동할 수 있다.\n짧게 누르기: 스킬을 짧게 누르면 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>을 부여한다. 아카네 린이 일반 공격을 가하면 해당 공격의 피해는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>이 부여된 원거리 목표에게 전달된다.\n길게 누르기: 스킬을 길게 누르면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>이 펼쳐진다. 아카네 린이 일반 공격을 가하면 해당 공격의 피해가 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</> 내의 모든 적에게 전달된다.\n필드에는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>과 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</> 중 하나만 존재할 수 있다.",
+       "zh-tw": "明音凜的變軌技能具有兩種釋放方式。\n點按技能：給目標附著「泛音列」。明音凜進行普通攻擊時，將本次攻擊的傷害遠距離傳導至帶有「泛音列」的目標。\n長按技能：展開「音域」。明音凜進行普通攻擊時，將本次攻擊的傷害傳導至「音域」內的所有敵人。\n場上的「泛音列」和「音域」只能同時存在一個。"
+      },
+      "full": {
+       "en": "Offers two casting methods for Akane Rin's Rhythm Wave.\nPress: Inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> on the target for <NumGreen>25</>s and deals <Xiang>Lakshana DMG</>. Causes <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> to resonate when Akane Rin launches a Basic Attack, relaying this attack over long range to the affected target and increasing the DMG Ratio of the relayed Stringblade or Featherblade Reverb by a certain amount.\nHold: Deploys a <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> for <NumGreen>25</>s and deals <Xiang>Lakshana DMG</> to enemies within range. Causes <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> to resonate when Akane Rin performs a Basic Attack, relaying this attack through the <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">field</> to deal <NumGreen>1</> instance of Basic Attack DMG to all enemies within range and increasing the DMG of the relayed Stringblade or Featherblade Reverb by an additional amount.\nAllows only one <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> or <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> to exist at a time. Replaces the existing form when a new form is successfully established. Shares the same cooldown between both casting methods and allows either form to be selected again once the cooldown ends.\nPress Redirect Skill to cast Synced Resonance when <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">String Energy</> reaches <NumGreen>30</> and an active <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> or <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> is present. Triggers different enhanced effects based on the current form:\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</>: deals <NumGreen>1</> instance of massive single-target <Xiang>Lakshana DMG</> to the affected target.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</>: deals <NumGreen>1</> instance of massive <Xiang>Lakshana DMG</> to enemies within range.\nConsumes <NumGreen>30</> <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">String Energy</> when Synced Resonance hits and consumes none if it misses. Preserves the existing <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> or <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> without refreshing its remaining duration. Grants Akane Rin invincibility and immunity to hitstun while casting Synced Resonance.\nSynced Resonance has no independent cooldown and does not affect Rhythm Wave's normal cooldown.\nPrevents Synced Resonance from being cast when neither <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> nor <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> is active, requiring pressing or holding Rhythm Wave to establish a form first.",
+       "zh-cn": "明音凛的「变轨技能：律动音浪」具有两种释放方式。\n点按技能：给目标附着持续<NumGreen>25</>秒的<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>，并造成<Xiang>相属性异能伤害</>。明音凛进行普通攻击时，<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>发出共鸣，将本次普通攻击远距离传导至其附着的目标，并使本次传导的「普通攻击：弦刃」或「极限反击：羽刃回响」倍率按一定比例提升。\n长按技能：展开持续<NumGreen>25</>秒的<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>，对范围内的敌人造成<Xiang>相属性异能伤害</>。明音凛进行普通攻击时，<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>发出共鸣，将本次普通攻击传导至<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>，对范围内所有敌人造成<NumGreen>1</>次普通攻击伤害，并使本次传导的「普通攻击：弦刃」或「极限反击：羽刃回响」获得额外的伤害提升。\n场上只能存在<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>中的一个，新形态成功建立后取代旧形态。两种释放方式共享同一冷却时间，冷却结束后可重新选择形态。\n当<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦能」</>达到<NumGreen>30</>且场上存在有效<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>时，点按变轨技能可释放强化变轨技能「同调共振」，根据当前形态产生对应效果：\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>：对其附着的目标造成<NumGreen>1</>次高额单体<Xiang>相属性异能伤害</>；\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>：对范围内所有敌人造成<NumGreen>1</>次高额<Xiang>相属性异能伤害</>。\n「同调共振」命中后消耗<NumGreen>30</>点<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦能」</>，未命中则不消耗。原本的<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>继续存在，剩余持续时间不刷新。释放「同调共振」期间，明音凛无敌且免疫硬直。\n「同调共振」没有独立冷却时间，也不会影响「变轨技能：律动音浪」的冷却时间。\n场上没有<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>时，无法释放「同调共振」，需要先点按或长按「变轨技能：律动音浪」建立形态。",
+       "ja": "明音凛の「バイレールスキル：リズムウエーブ」には2種類の発動方法がある。\n短押し：ターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>のマーカーを付与し（<NumGreen>25</>秒持続）、<Xiang>相異能ダメージ</>を与える。明音凛が通常攻撃を行うと、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>が共鳴し、マーカーが付与されているターゲットに攻撃が伝導する。伝導された「通常攻撃：ストブレ」または「極限反撃：リバーブ」のダメージ倍率は一定割合増加する。\n長押し：<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>を展開し（<NumGreen>25</>秒持続）、範囲内の敵に<Xiang>相異能ダメージ</>を与える。明音凛が通常攻撃を行うと、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>が共鳴し、攻撃が<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>に伝導して範囲内の全ての敵に通常攻撃ダメージを<NumGreen>1</>回与える。伝導された「通常攻撃：ストブレ」または「極限反撃：リバーブ」はダメージ増加を獲得する。\nフィールド上には<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>と<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>のどちらか一方しか存在できず、一方を発動するともう一方は上書きされる。また、2種類の発動方法はクールダウンを共有しており、クールダウン終了後に再びどちらかを発動できる。\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦音」</>が<NumGreen>30</>に達し、かつフィールド上に有効な<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>が存在する場合、バイレールスキルを押して強化バイレールスキル「オーバードライブ」を発動でき、対応する効果を発揮する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>：マーカーが付与されているターゲットに<Xiang>相異能</>の高威力単体ダメージを<NumGreen>1</>回与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>：範囲内の全ての敵に<Xiang>相異能</>の高威力ダメージを<NumGreen>1</>回与える。\n「オーバードライブ」が命中すると<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「弦音」</>が<NumGreen>30</>消費され、命中しなかった場合は消費されない。元の<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>は存在し続け、残り持続時間は更新されない。「オーバードライブ」の発動中、明音凛は無敵となり硬直無効化を獲得する。\n「オーバードライブ」には個別のクールダウンはなく、「バイレールスキル：リズムウエーブ」のクールダウンにも影響を与えない。\nフィールド上に<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>が存在しない場合、「オーバードライブ」を発動できない。先に「バイレールスキル：リズムウエーブ」を短押しまたは長押しして、どちらかを有効化しておく必要がある。",
+       "ko": "아카네 린의 「바이레일 스킬: 그루브 사운드」는 두 가지 형태로 발동할 수 있다.\n짧게 누르기: 스킬을 짧게 누르면 목표에게 <NumGreen>25초</> 동안 지속되는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>을 부여하고 <Xiang>상속성 이능력 피해</>를 준다. 아카네 린이 일반 공격을 가하면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>이 공명하여 해당 일반 공격 피해가 오버톤이 부여된 원거리 목표에게 전달된다. 이번에 전달된 「일반 공격: 현의 칼날」 또는 「극한 반격: 깃날 리버브」의 배율은 일정 비율 증가한다.\n길게 누르기: 스킬을 길게 누르면 <NumGreen>25초</> 동안 지속되는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>이 펼쳐지고, 범위 내 적에게 <Xiang>상속성 이능력 피해</>를 준다. 아카네 린이 일반 공격을 가하면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>이 공명하여 해당 일반 공격이 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>으로 전달된다. 범위 내 모든 적에게 일반 공격 피해를 <NumGreen>1회</> 주고, 이번에 전달된 「일반 공격: 현의 칼날」 또는 「극한 반격: 깃날 리버브」 피해가 추가로 증가한다.\n필드에는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</> 중 하나만 존재할 수 있으며, 새로운 형태가 기존 형태를 대체한다. 두 가지 형태는 동일한 쿨타임을 공유하고, 쿨타임이 끝나면 다시 형태를 선택할 수 있다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「파워 코드」</>가 <NumGreen>30P</>에 도달하고 필드에 유효한 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>이 존재할 때 바이레일 스킬을 눌러 강화 바이레일 스킬 「레조넌스」를 사용할 수 있다. 이때 형태에 따라 다른 효과가 적용된다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>: 오버톤이 부여된 목표에게 고위력 단일 대상 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>: 범위 내 모든 적에게 고위력 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.\n「레조넌스」가 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneChordEnergy\">「파워 코드」</>를 <NumGreen>30P</> 소모하고, 명중하지 못하면 소모하지 않는다. 기존의 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>은 계속 유지되며 남은 지속 시간은 갱신되지 않는다. 「레조넌스」 발동 중 아카네 린은 무적 상태가 되며 경직에 면역된다.\n「레조넌스」는 별도의 쿨타임이 없으며 「바이레일 스킬: 그루브 사운드」의 쿨타임에도 영향을 주지 않는다.\n필드에 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>이 존재하지 않으면 「레조넌스」를 발동할 수 없고, 먼저 「바이레일 스킬: 그루브 사운드」를 짧게 또는 길게 눌러 형태를 생성해야 한다.",
+       "zh-tw": "明音凜的「變軌技能：律動音浪」具有兩種釋放方式。\n點按技能：給目標附著持續25秒的「泛音列」，並造成相屬性異能傷害。明音凜進行普通攻擊時，「泛音列」發出共鳴，將本次普通攻擊遠距離傳導至其附著的目標，並使本次傳導的「普通攻擊：弦刃」或「極限反擊：羽刃迴響」倍率按一定比例提升。\n長按技能：展開持續25秒的「音域」，對範圍內的敵人造成相屬性異能傷害。明音凜進行普通攻擊時，「音域」發出共鳴，將本次普通攻擊傳導至「音域」，對範圍內所有敵人造成1次普通攻擊傷害，並使本次傳導的「普通攻擊：弦刃」或「極限反擊：羽刃迴響」獲得額外的傷害提升。\n場上只能存在「泛音列」或「音域」中的一個，新形態成功建立後取代舊形態。兩種釋放方式共用同一冷卻時間，冷卻結束後可重新選擇形態。\n當「弦能」達到30且場上存在有效「泛音列」或「音域」時，點按變軌技能可釋放強化變軌技能「同調共振」，根據當前形態產生對應效果：\n「泛音列」：對其附著的目標造成1次高額單體相屬性異能傷害；\n「音域」：對範圍內所有敵人造成1次高額相屬性異能傷害。\n「同調共振」命中後消耗30點「弦能」，未命中則不消耗。原本的「泛音列」或「音域」繼續存在，剩餘持續時間不刷新。釋放「同調共振」期間，明音凜無敵且免疫硬直。\n「同調共振」沒有獨立冷卻時間，也不會影響「變軌技能：律動音浪」的冷卻時間。\n場上沒有「泛音列」或「音域」時，無法釋放「同調共振」，需要先點按或長按「變軌技能：律動音浪」建立形態。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Rhythm Wave",
+       "zh-cn": "律动音浪",
+       "ja": "リズムウエーブ",
+       "ko": "그루브 사운드",
+       "zh-tw": "律動音浪"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Sonic Boom",
+       "zh-cn": "音障爆鸣",
+       "ja": "サウンドブラスト",
+       "ko": "클라이맥스 임팩트",
+       "zh-tw": "音障爆鳴"
+      },
+      "brief": {
+       "en": "Casts the first instance of Sonic Boom, dealing massive <Xiang>Lakshana DMG</> to enemies within the target area and entering <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">Solo Cadenza</>. Increases her Resistance to Interruptions while the state is active.\nAllows the second instance to be cast by pressing Sonic Boom again at any time after Solo Cadenza has been active for 4s, ending <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">Solo Cadenza</> early, dealing massive <Xiang>Lakshana DMG</> to enemies within the target area. Requires the second instance to be cast manually. Does not automatically cast the second instance when Solo Cadenza ends. The second instance becomes unavailable if not cast before Solo Cadenza ends.\nSolo Cadenza functions independently of <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> and <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> and does not remove or replace either effect.",
+       "zh-cn": "释放极轨终结第一段，对目标范围内的敌人造成高额<Xiang>相属性异能伤害</>，并进入<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「华彩连段」</>状态，期间明音凛的抗打断能力提升。\n状态持续4秒后，可随时再次点按极轨终结释放第二段并提前结束<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「华彩连段」</>状态，再次对目标范围内的敌人造成高额<Xiang>相属性异能伤害</>。第二段需手动释放，不会在状态结束时自动触发。状态结束时仍未释放，第二段将失效。\n该状态不会移除或替代当前生效的<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>效果。",
+       "ja": "EXレール終結の1段目を発動し、ターゲット範囲内の敵に高威力の<Xiang>相異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「ソロ・パート」</>状態に入る。持続中、明音凛のよろめき耐性が増加する。\n状態が4秒持続した後、いつでも再度EXレール終結を押して2段目を発動し、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「ソロ・パート」</>状態を終了させて、再度ターゲット範囲内の敵に高威力の<Xiang>相異能ダメージ</>を与えることができる。2段目は手動で発動する必要があり、状態の終了時に自動で発動することはない。状態の終了時に未発動の場合、2段目は無効となる。\nこの状態は、現在発動中の<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>または<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>の効果を解除または上書きすることはない。",
+       "ko": "울티메이트 1단계를 발동하면 목표 범위 내의 적에게 고위력 <Xiang>상속성 이능력 피해</>를 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「화려한 독주」</> 상태에 진입한다. 해당 상태에서 아카네 린의 경직 저항력이 증가한다.\n화려한 독주 상태에서 4초 경과 후에, 언제든 울티메이트를 다시 눌러 2단계를 발동하고 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「화려한 독주」</> 상태를 미리 종료할 수 있으며, 목표 범위 내의 적에게 다시 고위력 <Xiang>상속성 이능력 피해</>를 준다. 2단계는 수동으로 발동해야 하며, 상태 종료 시 자동 발동되지 않는다. 상태 종료 시까지 발동하지 않으면 2단계 발동 기회는 사라진다.\n화려한 독주는 현재 적용 중인 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</> 또는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</> 효과를 제거하거나 대체하지 않는다.",
+       "zh-tw": "釋放極軌終結第一段，對目標範圍內的敵人造成高額相屬性異能傷害，並進入「華彩連段」狀態，期間明音凜的抗打斷能力提升。\n狀態持續4秒後，可隨時再次點按極軌終結釋放第二段並提前結束「華彩連段」狀態，再次對目標範圍內的敵人造成高額相屬性異能傷害。第二段需手動釋放，不會在狀態結束時自動觸發。狀態結束時仍未釋放，第二段將失效。\n該狀態不會移除或替代當前生效的「泛音列」或「音域」效果。"
+      },
+      "full": {
+       "en": "Casts the first instance of Sonic Boom, dealing multiple instances of massive <Xiang>Lakshana DMG</> to enemies within the target area and entering <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">Solo Cadenza</> for <NumGreen>20</>s. Increases her Resistance to Interruptions while the state is active.\nAllows the second instance to be cast by pressing Sonic Boom again at any time after <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">Solo Cadenza</> has been active for 4s, ending <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">Solo Cadenza</> early, dealing <NumGreen>1</> instance of massive <Xiang>Lakshana DMG</> to enemies within the target area. Requires the second instance to be cast manually. Does not automatically cast the second instance when Solo Cadenza ends. The second instance becomes unavailable if not cast before Solo Cadenza ends.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">Solo Cadenza</> functions independently of <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> and <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> and does not remove or replace either effect.\nGrants Akane Rin <NumGreen>3</> Ultimate Energy per second while she is out of combat.",
+       "zh-cn": "释放「极轨终结：音障爆鸣」第一段时，明音凛对目标范围内的敌人造成多次高额<Xiang>相属性异能伤害</>，并进入持续<NumGreen>20</>秒的<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「华彩连段」</>状态，期间明音凛的抗打断能力提升。\n在<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「华彩连段」</>持续4秒后，可随时再次点按极轨终结，释放第二段并提前结束<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「华彩连段」</>状态，对目标范围内的敌人造成<NumGreen>1</>次高额<Xiang>相属性异能伤害</>。第二段需手动释放，不会在状态结束时自动触发。状态结束时仍未释放，第二段将失效。\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「华彩连段」</>状态独立于<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>和<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>，不会移除或替代当前生效的效果。\n明音凛处于脱离战斗状态时，每秒获得<NumGreen>3</>点终结能量。",
+       "ja": "「EXレール終結：サウンドブラスト」の1段目発動時、明音凛はターゲット範囲内の敵に高威力の<Xiang>相異能ダメージ</>を複数回与え、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「ソロ・パート」</>状態に入る（<NumGreen>20</>秒持続）。持続中、明音凛のよろめき耐性が増加する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「ソロ・パート」</>が4秒持続した後、いつでも再度EXレール終結を押して2段目を発動し、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「ソロ・パート」</>状態を終了させて、ターゲット範囲内の敵に高威力の<Xiang>相異能ダメージ</>を<NumGreen>1</>回与えることができる。2段目は手動で発動する必要があり、状態の終了時に自動で発動することはない。状態の終了時に未発動の場合、2段目は無効となる。\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「ソロ・パート」</>状態は<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>および<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>とは独立しており、それらの効果を解除または上書きすることはない。\n明音凛は非戦闘状態の時、終結エネルギーを毎秒<NumGreen>3</>獲得する。",
+       "ko": "「울티메이트: 클라이맥스 임팩트」 1단계 발동 시, 아카네 린이 목표 범위 내의 적에게 고위력 <Xiang>상속성 이능력 피해</>를 여러 번 주고, <NumGreen>20초</> 동안 지속되는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「화려한 독주」</> 상태에 진입한다. 해당 상태에서 아카네 린의 경직 저항력이 증가한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「화려한 독주」</>에서 4초 경과 후에, 언제든 울티메이트를 다시 눌러 2단계를 발동하고 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「화려한 독주」</> 상태를 미리 종료할 수 있으며, 목표 범위 내의 적에게 고위력 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다. 2단계는 수동으로 발동해야 하며, 상태 종료 시 자동 발동되지 않는다. 상태 종료 시까지 발동하지 않으면 2단계 발동 기회는 사라진다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneCadenza\">「화려한 독주」</> 상태는 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</> 및 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>과 별개이며 현재 효과를 제거하거나 대체하지 않는다.\n아카네 린이 전투 이탈 상태일 때, 1초마다 울트에너지를 <NumGreen>3P</> 획득한다.",
+       "zh-tw": "釋放「極軌終結：音障爆鳴」第一段時，明音凜對目標範圍內的敵人造成多次高額相屬性異能傷害，並進入持續20秒的「華彩連段」狀態，期間明音凜的抗打斷能力提升。\n在「華彩連段」持續4秒後，可隨時再次點按極軌終結，釋放第二段並提前結束「華彩連段」狀態，對目標範圍內的敵人造成1次高額相屬性異能傷害。第二段需手動釋放，不會在狀態結束時自動觸發。狀態結束時仍未釋放，第二段將失效。\n「華彩連段」狀態獨立於「泛音列」和「音域」，不會移除或替代當前生效的效果。\n明音凜處於脫離戰鬥狀態時，每秒獲得3點終結能量。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Sonic Boom",
+       "zh-cn": "音障爆鸣",
+       "ja": "サウンドブラスト",
+       "ko": "클라이맥스 임팩트",
+       "zh-tw": "音障爆鳴"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Altered Chord</>",
+       "zh-cn": "<Title>变奏和弦</>",
+       "ja": "<Title>キーチェンジ</>",
+       "ko": "<Title>변주 코드</>",
+       "zh-tw": "變奏和絃"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.",
+       "zh-cn": "对目标造成<Xiang>相属性异能伤害</>。",
+       "ja": "ターゲットに<Xiang>相異能ダメージ</>を与える。",
+       "ko": "목표에게 <Xiang>상속성 이능력 피해</>를 준다.",
+       "zh-tw": "對目標造成相屬性異能傷害。"
+      },
+      "full": {
+       "en": "Strikes the strings with a powerful strum, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</>.",
+       "zh-cn": "明音凛重扫琴弦，对目标造成<NumGreen>1</>次<Xiang>相属性异能伤害</>。",
+       "ja": "明音凛が激しく弦をかき鳴らし、ターゲットに<Xiang>相異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "아카네 린이 줄을 강하게 스트로크해 목표에게 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "明音凜重掃琴弦，對目標造成1次相屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Altered Chord",
+       "zh-cn": "变奏和弦",
+       "ja": "キーチェンジ",
+       "ko": "변주 코드",
+       "zh-tw": "變奏和絃"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Perfect Pitch",
+       "zh-cn": "绝对音准",
+       "ja": "絶対音感",
+       "ko": "절대음감",
+       "zh-tw": "絕對音準"
+      },
+      "brief": {
+       "en": "Causes <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> and <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> to periodically apply Remora to their respective targets for the rest of combat after the team triggers Remora for the first time.\nDeals additional <Xiang>Lakshana DMG</> when the team reapplies Remora to an affected target. Increases this DMG based on the target's remaining Remora duration, up to a set limit. Tracks the trigger interval separately for each target.",
+       "zh-cn": "全队首次触发「延滞」后，<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>和<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>会定期向各自目标施加「延滞」，持续至脱离战斗。\n全队对延滞目标再次施加「延滞」时，明音凛造成额外<Xiang>相属性异能伤害</>；各目标剩余延滞时间越长，增伤越高，增伤有上限，同一目标的触发存在间隔。",
+       "ja": "チーム全員が初めて「延滞」を発動すると、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>と<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>は定期的にそれぞれのターゲットに「延滞」を付与する。これは戦闘離脱まで持続する。\nチーム全員が延滞状態のターゲットに再度「延滞」を付与した時、明音凛は追加で<Xiang>相異能ダメージ</>を与える。各ターゲットの残りの延滞時間が長いほどダメージが増加するが、ダメージ増加には上限がある。同一ターゲットに対しては発動間隔が存在する。",
+       "ko": "파티 전체가 처음으로 「레모라」를 발동하면 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>과 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</>이 각각 목표에게 일정 시간마다 「레모라」를 부여하며, 전투 이탈 시까지 지속된다.\n파티 전체가 레모라 상태인 목표에게 「레모라」를 다시 부여하면 아카네 린이 추가로 <Xiang>상속성 이능력 피해</>를 준다. 각 목표의 남은 레모라 시간이 길수록 피해 증가가 상승하며, 피해 증가에는 상한이 있다. 동일 목표에 대한 발동은 쿨타임이 있다.",
+       "zh-tw": "全隊首次觸發「延滯」後，「泛音列」和「音域」會定期向各自目標施加「延滯」，持續至脫離戰鬥。\n全隊對延滯目標再次施加「延滯」時，明音凜造成額外相屬性異能傷害；各目標剩餘延滯時間越長，增傷越高，增傷有上限，同一目標的觸發存在間隔。"
+      },
+      "full": {
+       "en": "<TextHLT>Remora Enhancement</>: Grants Akane Rin an enhancement that lasts until she leaves combat after the team triggers Remora for the first time. Applies Remora to the target affected by <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">Overtone</> and to all enemies within <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">Reverb Field</> every <NumGreen>3</>s.\nDeals <Xiang>Lakshana DMG</> (counts as Redirect Skill DMG) equal to <NumGreen>150%</> of Akane Rin's ATK whenever the team reapplies Remora to an affected target. Increases this DMG by <NumGreen>20%</> for each <NumGreen>1</>s of Remora duration remaining on the target, up to <NumGreen>160%</>.\nCalculates each target's remaining Remora duration independently. Triggers this DMG no more than <NumGreen>once</> per target every <NumGreen>1</>s.",
+       "zh-cn": "<TextHLT>「延滞」强化</>：全队首次触发「延滞」后，明音凛获得持续至脱离战斗的强化：每隔<NumGreen>3</>秒，<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「泛音列」</>为其附着的目标施加「延滞」，<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「音域」</>为范围内所有敌人施加「延滞」。\n全队每次对处于「延滞」状态的目标重新施加「延滞」时，明音凛根据目标剩余的「延滞」时间，对其造成相当于明音凛<NumGreen>150%</>攻击力的<Xiang>相属性异能伤害</>，该伤害视为「变轨技能」伤害。每剩余<NumGreen>1</>秒，该次伤害整体提升<NumGreen>20%</>，最多提升<NumGreen>160%</>。\n每个目标的剩余「延滞」时间独立计算；同一目标每<NumGreen>1</>秒至多触发<NumGreen>1</>次该伤害。",
+       "ja": "<TextHLT>「延滞」強化</>：チームの誰かが初めて「延滞」を発動すると、明音凛は戦闘離脱まで持続する強化を獲得する。<NumGreen>3</>秒ごとに、<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「ハーモナイズ」</>はマーカーが付与されたターゲットに「延滞」を付与する。<hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「ライブエリア」</>は範囲内の全ての敵に「延滞」を付与する。\nチームの誰かが「延滞」状態のターゲットに再度「延滞」を付与するたびに、明音凛はターゲットの残りの「延滞」時間に応じて、そのターゲットに明音凛の攻撃力の<NumGreen>150％</>に相当する<Xiang>相異能ダメージ</>を与える。このダメージは「バイレールスキル」ダメージとみなされる。残り時間<NumGreen>1</>秒につき、このダメージ全体が<NumGreen>20％</>増加し、最大<NumGreen>160％</>まで増加する。\n各ターゲットの残りの「延滞」時間は独立して計算される。同一ターゲットに対するこのダメージの発動は<NumGreen>1</>秒につき最大<NumGreen>1</>回まで。",
+       "ko": "<TextHLT>「레모라」 강화</>: 파티 전체가 처음으로 「레모라」를 발동하면 아카네 린이 전투에서 이탈할 때까지 지속되는 강화 효과를 획득한다: <NumGreen>3초</>마다 <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneHarmonicMark\">「오버톤」</>이 부여된 목표에게 「레모라」를 부여하고, <hot textstyle=\"TextEXPL\" param=\"nouns&AkaneSoundField\">「음역」</> 범위 내 모든 적에게 「레모라」를 부여한다.\n파티 전체가 「레모라」 상태의 목표에게 「레모라」를 다시 부여할 때마다, 아카네 린이 목표에게 남아있는 「레모라」 시간에 따라 자신의 공격력 <NumGreen>150%</>에 해당하는 <Xiang>상속성 이능력 피해</>를 준다. 해당 피해는 「바이레일 스킬」 피해로 간주한다. 남은 시간 <NumGreen>1초</>마다 해당 피해가 <NumGreen>20%</>씩 증가하며 최대 <NumGreen>160%</> 증가한다.\n각 목표의 남은 「레모라」 시간은 개별적으로 계산된다. 동일 목표에게는 해당 피해가 <NumGreen>1초</>에 최대 <NumGreen>1회</> 발동된다.",
+       "zh-tw": "「延滯」強化：全隊首次觸發「延滯」後，明音凜獲得持續至脫離戰鬥的強化：每隔3秒，「泛音列」為其附著的目標施加「延滯」，「音域」為範圍內所有敵人施加「延滯」。\n全隊每次對處於「延滯」狀態的目標重新施加「延滯」時，明音凜根據目標剩餘的「延滯」時間，對其造成相當於明音凜150%攻擊力的相屬性異能傷害，該傷害視為「變軌技能」傷害。每剩餘1秒，該次傷害整體提升20%，最多提升160%。\n每個目標的剩餘「延滯」時間獨立計算；同一目標每1秒至多觸發1次該傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Perfect Pitch",
+       "zh-cn": "绝对音准",
+       "ja": "絶対音感",
+       "ko": "절대음감",
+       "zh-tw": "絕對音準"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Starlit Anthem",
+       "zh-cn": "烁星激昂",
+       "ja": "ステラ・パッション",
+       "ko": "별빛의 격정",
+       "zh-tw": "爍星激昂"
+      },
+      "brief": {
+       "en": "Increases Akane Rin's ATK by <NumGreen>20%</> for <NumGreen>20</>s after casting Ultimate. This effect does not stack. Resets the duration when triggered again.",
+       "zh-cn": "释放极轨终结后，明音凛攻击力提升<NumGreen>20%</>，持续<NumGreen>20</>秒，不可叠加；重复触发刷新持续时间。",
+       "ja": "EXレール終結を発動後、明音凛の攻撃力+<NumGreen>20％</>、<NumGreen>20</>秒持続。この効果はスタックしない。重複して発動した時に持続時間が更新される。",
+       "ko": "울티메이트를 발동하면 아카네 린의 공격력이 <NumGreen>20%</> 증가한다. (<NumGreen>20초</> 지속, 중첩 불가, 중복 발동 시 지속 시간 갱신)",
+       "zh-tw": "釋放極軌終結後，明音凜攻擊力提升20%，持續20秒，不可疊加；重複觸發刷新持續時間。"
+      },
+      "full": {
+       "en": "Increases Akane Rin's ATK by <NumGreen>20%</> for <NumGreen>20</>s after casting Sonic Boom. This effect does not stack. Resets the duration when triggered again.",
+       "zh-cn": "释放「极轨终结：音障爆鸣」后，明音凛自身攻击力提升<NumGreen>20%</>，持续<NumGreen>20</>秒，不可叠加；重复触发时刷新持续时间。",
+       "ja": "「EXレール終結：サウンドブラスト」を発動後、明音凛自身の攻撃力+<NumGreen>20％</>、<NumGreen>20</>秒持続。この効果はスタックしない。重複して発動した時に持続時間が更新される。",
+       "ko": "「울티메이트: 클라이맥스 임팩트」를 발동하면 아카네 린 자신의 공격력이 <NumGreen>20%</> 증가한다. (<NumGreen>20초</> 지속, 중첩 불가, 중복 발동 시 지속 시간 갱신)",
+       "zh-tw": "釋放「極軌終結：音障爆鳴」後，明音凜自身攻擊力提升20%，持續20秒，不可疊加；重複觸發時刷新持續時間。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Starlit Anthem",
+       "zh-cn": "烁星激昂",
+       "ja": "ステラ・パッション",
+       "ko": "별빛의 격정",
+       "zh-tw": "爍星激昂"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Play It by Ear",
+       "zh-cn": "随心拨弦",
+       "ja": "フリーストローク",
+       "ko": "즉흥 연주",
+       "zh-tw": "隨心撥弦"
+      },
+      "brief": {
+       "en": "In the open world, Akane Rin can freely play the guitar.",
+       "zh-cn": "在大世界中，明音凛可以自由弹奏吉他。",
+       "ja": "ワールド内で、明音凛はギターを自由に演奏できる。",
+       "ko": "월드에서 아카네 린은 기타를 들고 자유롭게 연주할 수 있다.",
+       "zh-tw": "在大世界中，明音凜可以自由彈奏吉他。"
+      },
+      "full": {
+       "en": "In the open world, Akane Rin can pick up her guitar at any time and play whatever melody comes to mind.",
+       "zh-cn": "在大世界中，明音凛可以拿起吉他自由弹奏，随心奏响自己的旋律。",
+       "ja": "ワールド内で、明音凛はギターを手にとって自由に演奏し、気の向くままに自分だけの旋律を奏でることができる。",
+       "ko": "월드에서 아카네 린은 기타를 들고 자유롭게 연주하며, 마음 가는 대로 자신의 선율을 선보인다.",
+       "zh-tw": "在大世界中，明音凜可以拿起吉他自由彈奏，隨心奏響自己的旋律。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Play It by Ear",
+       "zh-cn": "随心拨弦",
+       "ja": "フリーストローク",
+       "ko": "즉흥 연주",
+       "zh-tw": "隨心撥弦"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "AkaneChordEnergy",
+    "en": {
+     "title": "String Energy",
+     "desc": "Akane Rin's exclusive energy. Ranges from <NumGreen>0</> to <NumGreen>30</>. Generated whenever she deals DMG to a target. Synced Resonance consumes <NumGreen>30</> energy when it hits a target."
+    },
+    "zh-cn": {
+     "title": "弦能",
+     "desc": "明音凛专属资源，范围<NumGreen>0</>～<NumGreen>30</>；明音凛的各类伤害命中目标时获得，强化变轨技能「同调共振」命中后消耗<NumGreen>30</>点。"
+    },
+    "ja": {
+     "title": "弦音",
+     "desc": "明音凛専用リソース、範囲は<NumGreen>0</>~<NumGreen>30</>。明音凛の各種ダメージがターゲットに命中した時に獲得し、強化バイレールスキル「オーバードライブ」が命中すると<NumGreen>30</>消費する。"
+    },
+    "ko": {
+     "title": "파워 코드",
+     "desc": "아카네 린 전용 자원. (범위: <NumGreen>0</>~<NumGreen>30</>) 아카네 린의 각종 피해가 목표에 명중하면 획득하며, 강화 바이레일 스킬 「레조넌스」 명중 시 <NumGreen>30P</>를 소모한다."
+    },
+    "zh-tw": {
+     "title": "弦能",
+     "desc": "明音凜專屬資源，範圍0～30；明音凜的各類傷害命中目標時獲得，強化變軌技能「同調共振」命中後消耗30點。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "AkaneHarmonicMark",
+    "en": {
+     "title": "Overtone",
+     "desc": "Attaches to a single enemy. Relays Basic Attack DMG to the marked target over long range."
+    },
+    "zh-cn": {
+     "title": "泛音列",
+     "desc": "附着于单个敌人的标记，普通攻击可远距离传导至该目标。"
+    },
+    "ja": {
+     "title": "ハーモナイズ",
+     "desc": "敵単体に付与されるマーク。通常攻撃はそのターゲットへ遠距離で伝導する。"
+    },
+    "ko": {
+     "title": "오버톤",
+     "desc": "단일 적에게 부여되는 표식. 일반 공격이 멀리서도 해당 목표에게 전달된다."
+    },
+    "zh-tw": {
+     "title": "泛音列",
+     "desc": "附著於單個敵人的標記，普通攻擊可遠距離傳導至該目標。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "AkaneSoundField",
+    "en": {
+     "title": "Reverb Field",
+     "desc": "A field deployed on the battlefield that relays Basic Attack DMG to enemies within range."
+    },
+    "zh-cn": {
+     "title": "音域",
+     "desc": "部署在场地中的领域，可将普通攻击传导给范围内敌人。"
+    },
+    "ja": {
+     "title": "ライブエリア",
+     "desc": "フィールド上に設置する領域。通常攻撃を範囲内の敵に伝導できる。"
+    },
+    "ko": {
+     "title": "음역",
+     "desc": "필드에 배치된 영역. 범위 내 적에게 일반 공격을 전달할 수 있다."
+    },
+    "zh-tw": {
+     "title": "音域",
+     "desc": "部署在場地中的領域，可將普通攻擊傳導給範圍內敵人。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "AkaneCadenza",
+    "en": {
+     "title": "Solo Cadenza",
+     "desc": "Casts the first instance of Sonic Boom and enters <TextEXPL>Solo Cadenza</> for <NumGreen>20</>s. Increases Resistance to Interruptions by <NumGreen>75%</> while the state is active. Allows the second instance to be cast by pressing Sonic Boom again at any time after Solo Cadenza has been active for 4s, ending <TextEXPL>Solo Cadenza</> early. Requires the second instance to be cast manually. Does not cast the second instance automatically when Solo Cadenza ends. The second instance becomes unavailable if not cast before Solo Cadenza ends.\nSolo Cadenza functions independently of <TextEXPL>Overtone</> and <TextEXPL>Reverb Field</> and does not remove or replace either effect."
+    },
+    "zh-cn": {
+     "title": "华彩连段",
+     "desc": "释放「极轨终结：音障爆鸣」第一段后，进入持续<NumGreen>20</>秒的<TextEXPL>「华彩连段」</>状态。状态持续期间，抗打断能力提升<NumGreen>75%</>。状态持续4秒后，可随时再次点按极轨终结释放第二段并提前结束<TextEXPL>「华彩连段」</>状态。第二段需手动释放，不会在状态结束时自动触发。状态结束时仍未释放，第二段将失效。\n该状态独立于<TextEXPL>「泛音列」</>和<TextEXPL>「音域」</>，不会移除或替代当前生效的效果。"
+    },
+    "ja": {
+     "title": "ソロ・パート",
+     "desc": "「EXレール終結：サウンドブラスト」の1段目を発動後、<TextEXPL>「ソロ・パート」</>状態に入る（<NumGreen>20</>秒持続）。状態持続中、よろめき耐性+<NumGreen>75％</>。状態が4秒持続した後、いつでも再度EXレール終結を押して2段目を発動し、<TextEXPL>「ソロ・パート」</>状態を終了できる。2段目は手動で発動する必要があり、状態の終了時に自動で発動することはない。状態の終了時に未発動の場合、2段目は無効となる。\nこの状態は<TextEXPL>「ハーモナイズ」</>および<TextEXPL>「ライブエリア」</>とは独立しており、それらの効果を解除または上書きすることはない。"
+    },
+    "ko": {
+     "title": "화려한 독주",
+     "desc": "「울티메이트: 클라이맥스 임팩트」 1단계 발동 시, <NumGreen>20초</> 동안 지속되는 <TextEXPL>「화려한 독주」</> 상태에 진입한다. 해당 상태 지속 시간 동안 경직 저항력이 <NumGreen>75%</> 증가한다. 화려한 독주 상태에서 4초 경과 후에, 언제든 울티메이트를 다시 눌러 2단계를 발동하고 <TextEXPL>「화려한 독주」</> 상태를 미리 종료할 수 있다. 2단계는 직접 발동해야 하며, 상태 종료 시 자동 발동되지 않는다. 상태 종료 시까지 발동하지 않으면 2단계 발동 기회는 사라진다.\n화려한 독주 상태는 <TextEXPL>「오버톤」</> 및 <TextEXPL>「음역」</>과 별개이며 현재 효과를 제거하거나 대체하지 않는다."
+    },
+    "zh-tw": {
+     "title": "華彩連段",
+     "desc": "釋放「極軌終結：音障爆鳴」第一段後，進入持續20秒的「華彩連段」狀態。狀態持續期間，抗打斷能力提升75%。狀態持續4秒後，可隨時再次點按極軌終結釋放第二段並提前結束「華彩連段」狀態。第二段需手動釋放，不會在狀態結束時自動觸發。狀態結束時仍未釋放，第二段將失效。\n該狀態獨立於「泛音列」和「音域」，不會移除或替代當前生效的效果。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Akane_01",
+    "name": {
+     "en": "House Special",
+     "zh-cn": "吧台特调",
+     "ja": "ナイトシフト",
+     "ko": "바텐더 스페셜",
+     "zh-tw": "吧台特調"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Akane Rin increases traffic by <Green2>18</>.",
+       "zh-cn": "明音凛上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "明音凛がいる店舗の集客数+<Green2>18</>",
+       "ko": "아카네 린이 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "明音凜上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Akane Rin reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "明音凛上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "明音凛がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "아카네 린이 배치된 가게의 식재료 소모속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "明音凜上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Akane Rin increases traffic by <Green2>18</>.",
+       "zh-cn": "明音凛上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "明音凛がいる店舗の集客数+<Green2>18</>",
+       "ko": "아카네 린이 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "明音凜上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Akane Rin reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "明音凛上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "明音凛がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "아카네 린이 배치된 가게의 식재료 소모속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "明音凜上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Akane Rin increases traffic by <Green2>27</>.",
+       "zh-cn": "明音凛上阵店铺后人流量增加<Green2>27</>点。",
+       "ja": "明音凛がいる店舗の集客数+<Green2>27</>",
+       "ko": "아카네 린이 배치된 가게의 유동인구가 <Green2>27P</> 증가한다.",
+       "zh-tw": "明音凜上陣店鋪後人流量增加27點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Akane_02",
+    "name": {
+     "en": "Shining Idol",
+     "zh-cn": "舞台之星",
+     "ja": "ステージスター",
+     "ko": "슈퍼스타",
+     "zh-tw": "舞台之星"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Super Sound costs an extra <Green2>1</> City Stamina per run.",
+       "zh-cn": "「 超强音」每局会额外消耗<Green2>1</>点都市活力。",
+       "ja": "「ハイパーサウンド」でプレイごとに、追加でシティスタミナを<Green2>1</>Pt消費する。",
+       "ko": "「파워코드」에서 라운드마다 도시 활력제를 <Green2>1P</> 추가로 소모한다.",
+       "zh-tw": "「 超強音」每局會額外消耗1點都市活力。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Super Sound costs an extra <Green2>1</> City Stamina per run.",
+       "zh-cn": "「 超强音」每局会额外消耗<Green2>1</>点都市活力。",
+       "ja": "「ハイパーサウンド」でプレイごとに、追加でシティスタミナを<Green2>1</>Pt消費する。",
+       "ko": "「파워코드」에서 라운드마다 도시 활력제를 <Green2>1P</> 추가로 소모한다.",
+       "zh-tw": "「 超強音」每局會額外消耗1點都市活力。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }
