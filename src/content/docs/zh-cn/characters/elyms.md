@@ -62,7 +62,7 @@ sources:
 | 官网标示的定位 | 既瞬环合、输出增益、爆发输出 |
 | 职务 | 异象管理局 E.T.D 六队副队长 |
 | 加入版本 | 1.5 版，2026-11-11 |
-| 配音员 | 中文：陈章；英文：Crystal Lee；日文：雨宫天；韩文：손선영 |
+| 配音员 | 中文：陈章；英文：Crystal Lee；日文：雨宮天；韩文：손선영 |
 | 个人档案 | [曳尔沐个人档案](/zh-cn/characters/elyms/archive/) |
 | 语音 | [曳尔沐语音](/zh-cn/characters/elyms/voice/) |
 

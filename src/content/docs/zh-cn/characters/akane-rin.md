@@ -62,7 +62,7 @@ sources:
 | 属性 | 相 |
 | 弧盘类型 | 液态 (Liquid) |
 | 加入版本 | 1.4 版下半期，2026-10-21 |
-| 配音员 | 中文：陈怡萱；英文：Cristina Vee；日文：长谷川育美；韩文：김하루 |
+| 配音员 | 中文：陈怡萱；英文：Cristina Vee；日文：長谷川育美；韩文：김하루 |
 | 个人档案 | [明音凛个人档案](/zh-cn/characters/akane-rin/archive/) |
 | 语音 | [明音凛语音](/zh-cn/characters/akane-rin/voice/) |
 

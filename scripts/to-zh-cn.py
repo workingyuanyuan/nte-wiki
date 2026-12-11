@@ -53,6 +53,22 @@ NAMES_FIX = [
 ]
 
 
+# Japanese in a zh-tw table is written in Japanese script and never converted: a cell segment
+# "日文：..." (the Japanese voice actors of the Profile table, 長縄まりあ, 長谷川育美), and the
+# language's own name 日本語. KANA_RUN finds the Japanese runs that the check in page() looks for.
+JA_SEGMENT = re.compile(r'日文：[^；|]+|日本語')
+KANA_RUN = re.compile(r'[\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*[\u3041-\u3096\u30a1-\u30fa\u30fc][\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*')
+
+
+def conv_keep_ja(s):
+    """conv(), except for the Japanese segments of the line."""
+    out, at = [], 0
+    for m in JA_SEGMENT.finditer(s):
+        out += [conv(s[at:m.start()]), m.group(0)]
+        at = m.end()
+    return ''.join(out) + conv(s[at:])
+
+
 def conv(s):
     for a, b in VOC:
         s = s.replace(a, b)
@@ -107,8 +123,13 @@ def page(src, rel):
     else:
         if '```' in body:
             sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
-        body = conv(body)
+        body = '\n'.join(conv_keep_ja(l) if l.startswith('|') else conv(l) for l in body.split('\n'))
     body = body.replace('/zh-tw/', '/zh-cn/')
+    # Every Japanese run of the zh-tw page (kana with the kanji around it; not the middle dot ・,
+    # which Chinese names use too) is still in the output.
+    for run in sorted(set(KANA_RUN.findall(text.split('\n---\n', 1)[1]))):
+        if run not in body:
+            sys.exit(f'{rel}: the Japanese text "{run}" was converted; keep it with JA_SEGMENT')
 
     dst = os.path.join(root, 'zh-cn', rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)

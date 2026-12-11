@@ -63,7 +63,7 @@ sources:
 | 属性 | 魂 |
 | 弧盘类型 | 固态 (Solid) |
 | 加入版本 | 1.0 版 |
-| 配音员 | 中文：苏子芜；英文：Alexis Tipton；日文：石见舞菜香；韩文：김가령 |
+| 配音员 | 中文：苏子芜；英文：Alexis Tipton；日文：石見舞菜香；韩文：김가령 |
 | 个人档案 | [哈尼娅个人档案](/zh-cn/characters/haniel/archive/) |
 | 语音 | [哈尼娅语音](/zh-cn/characters/haniel/voice/) |
 

@@ -60,7 +60,7 @@ sources:
 | 弧盘类型 | 等离子 (Plasma) |
 | 加入版本 | 1.0 版，2026-04-29 上线时加入 |
 | 身份 | 伊波恩古董店；自称「柯林斯家族」的「一代目」 |
-| 配音员 | 中文：宋媛媛；英文：Brittany Lauda；日文：竹达彩奈；韩文：강새봄 |
+| 配音员 | 中文：宋媛媛；英文：Brittany Lauda；日文：竹達彩奈；韩文：강새봄 |
 | 个人档案 | [娜娜莉个人档案](/zh-cn/characters/nanally/archive/) |
 | 语音 | [娜娜莉语音](/zh-cn/characters/nanally/voice/) |
 

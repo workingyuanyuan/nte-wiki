@@ -60,7 +60,7 @@ sources:
 | 弧盘类型 | 液态 (Liquid) |
 | 加入版本 | 1.1 版，2026-06-03 |
 | 身份 | E.T.D 四队成员 |
-| 配音员 | 中文：宴宁；英文：Baraka May；日文：长縄まりあ；韩文：김보나 |
+| 配音员 | 中文：宴宁；英文：Baraka May；日文：長縄まりあ；韩文：김보나 |
 | 个人档案 | [安魂曲个人档案](/zh-cn/characters/lacrimosa/archive/) |
 | 语音 | [安魂曲语音](/zh-cn/characters/lacrimosa/voice/) |
 

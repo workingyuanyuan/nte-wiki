@@ -47,7 +47,7 @@ sources:
 | 属性 | 魂 |
 | 弧盘类型 | 等离子 (Plasma) |
 | 加入版本 | 1.0 版 |
-| 配音员 | 中文：葛子瑞；英文：Kira Buckland；日文：高桥花林；韩文：정해은 |
+| 配音员 | 中文：葛子瑞；英文：Kira Buckland；日文：高橋花林；韩文：정해은 |
 | 个人档案 | [海月个人档案](/zh-cn/characters/aurelia/archive/) |
 | 语音 | [海月语音](/zh-cn/characters/aurelia/voice/) |
 
