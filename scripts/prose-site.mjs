@@ -14,9 +14,16 @@
 //   with either form allowed, and the page's own spelling of it is returned.
 
 import { readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { JSDOM, VirtualConsole } from 'jsdom';
+import { filesHash } from './check-pool.mjs';
 
-const json = (rel) => JSON.parse(readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8'));
+// Each record is read once: skip() runs for every page of every language.
+const records = new Map();
+const json = (rel) => {
+	if (!records.has(rel)) records.set(rel, JSON.parse(readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8')));
+	return records.get(rel);
+};
 const squash = (text) => text.replace(/\s+/g, ' ').trim();
 // Records key languages as en, zh-tw, zh-cn, ja, ko; index.json writes zh-TW and zh-CN.
 const key = (lang) => lang.toLowerCase();
@@ -54,8 +61,16 @@ function found(path, list) {
 
 const named = (obj, lang) => Object.values(obj).flatMap((o) => (o[key(lang)] ? [o[key(lang)].name, o[key(lang)].text] : []));
 
+// skip() parses the page; prose-review.mjs keys its cache on the page's HTML and on what skipKey()
+// names instead: every record skip() can read.
+let recordsHash;
+
 export default {
 	derived: ['zh-cn'],
+	skipKey() {
+		recordsHash ??= filesHash(fileURLToPath(new URL('../', import.meta.url)), ['records/', 'records/voices/', 'records/characters/']);
+		return recordsHash;
+	},
 	skip(path, lang) {
 		const bare = path.replace(/^(zh-tw|zh-cn|ja|ko)\//, '');
 		const vo = /^characters\/([a-z0-9-]+)\/voice\/$/.exec(bare);
