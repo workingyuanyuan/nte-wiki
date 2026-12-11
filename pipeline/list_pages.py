@@ -15,13 +15,14 @@
 #                             for it or whose use line names it. Such furniture also stays on the
 #                             furniture page, in the section of what it is (café seats: Café seating).
 # English, Simplified Chinese, Japanese and Korean are the game's own editions. Traditional Chinese
-# is everness.info's Taiwan text where it has the entry, else the record's conversion of the
-# Simplified text.
+# is everness.info's Taiwan text where it has the entry, else the game's zh-Hant text from NTE_Assets,
+# else the record's conversion of the Simplified text (build_records.tw_text); a page that shows text
+# from NTE_Assets cites it in every language.
 
 import json
 import os
 
-from build_pages import DOCS, LANGS, PREFIX, TODAY, L, characters, md_escape, write_archive, yaml_str
+from build_pages import DOCS, LANGS, PREFIX, TODAY, L, align_dates, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
 
 LL = {
     'en': dict(
@@ -113,7 +114,7 @@ def frontmatter(lang, kind, desc, rec, src, taiwan):
     return '\n'.join(fm + ['---'])
 
 
-def sources(lang, rec, kind, rows):
+def sources(lang, rec, kind, rows, extra=()):
     lab, base = LL[lang], 'https://static.nanoka.cc/nte/' + rec['version']
     v, langs = rec['version'], L[lang]['langs']
     if kind == 'achievements':
@@ -121,6 +122,8 @@ def sources(lang, rec, kind, rows):
         page = rec['achievements_page']
         if page and page['matched']:
             out.append((lab['src_evach'].format(read=page['read']), page['url']))
+        if tw_origins(rec['achievements'])['nte']:
+            out.append(nte_source(lang))
         return out
     out = [(lab['src_items'].format(v=v, lang=langs[k]), f'{base}/{SRC[k]}/item.json') for k in SRC]
     if kind == 'gifts':
@@ -134,6 +137,8 @@ def sources(lang, rec, kind, rows):
     if ex:
         e = rec['everness'][ex['id']]
         out.append((L[lang]['evx'].format(kind=L[lang]['kinds']['item'], name=ex[lang]['name'], read=e['read']), e['url']))
+    if tw_origins(rows, *extra)['nte']:
+        out.append(nte_source(lang))
     return out
 
 
@@ -150,8 +155,8 @@ def item_page(rec, kind, lang):
         desc = lab['desc'][kind].format(n=len(rows), p=sum(1 for r in rows if r['fans']))
     else:
         desc = lab['desc'][kind].format(n=len(rows))
-    # Share of rows whose text is everness.info's Taiwan text; the Source column is always converted.
-    taiwan = sum(1 for r in rows if r['id'] in rec['everness']) / len(rows) * (0.99 if kind == 'figurines' else 1)
+    # Share of the Traditional Chinese strings that are the game's Taiwan text, for the caveat.
+    taiwan = taiwan_share(rows)
     fm = frontmatter(lang, kind, desc, rec, sources(lang, rec, kind, rows), taiwan)
     # Columns: the name, then what the list is looked up by, then the game's description.
     cols = {'gliders': [], 'mod-parts': ['use'], 'figurines': ['sources'], 'gifts': ['fans', 'favor']}[kind]
@@ -235,7 +240,7 @@ def achievements_page(rec, lang):
     n = sum(len(c['achievements']) for c in cats)
     h = sum(1 for c in cats for a in c['achievements'] if a['hidden'])
     desc = lab['desc']['achievements'].format(n=n, c=len(cats), h=h)
-    taiwan = len((rec['achievements_page'] or {}).get('matched', [])) / n
+    taiwan = taiwan_share(cats)
     fm = frontmatter(lang, 'achievements', desc, rec, sources(lang, rec, 'achievements', None), taiwan)
     body = []
     for c in cats:
@@ -261,6 +266,8 @@ def build_lists():
         for kind in SECTIONED:
             if all(k in rec for k, _ in SECTIONED[kind]):
                 write_archive(f'{d}/{kind}.md', sectioned_page(rec, kind, lang))
+    for kind in [*ORDER[:4], 'achievements', *SECTIONED]:
+        align_dates(f'items/{kind}.md')
     print(len(ORDER), 'item and achievement lists written per language')
 
 
@@ -363,9 +370,11 @@ def sectioned_page(rec, kind, lang):
     lists = SECTIONED[kind]
     rows = [r for k, _ in lists for r in rec[k]]
     desc = lab['desc'][kind].format(**{k: len(rec[k]) for k, _ in lists})
-    # Share of rows whose text is everness.info's Taiwan text; sources are always converted.
-    taiwan = sum(1 for r in rows if r['id'] in rec['everness']) / len(rows) * (0.99 if any(r['zh-tw']['sources'] for r in rows) else 1)
-    fm = frontmatter(lang, kind, desc, rec, sources(lang, rec, kind, rows), taiwan)
+    # Share of the Traditional Chinese strings that are the game's Taiwan text, for the caveat; the
+    # food page heads a section with the café's name.
+    extra = [{'tw_from': rec['cafe_from']}] if kind == 'food' else []
+    taiwan = taiwan_share(rows, *extra)
+    fm = frontmatter(lang, kind, desc, rec, sources(lang, rec, kind, rows, extra), taiwan)
     parts = []
     for k, cols in lists:
         if k == 'furniture':

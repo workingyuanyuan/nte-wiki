@@ -31,6 +31,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1073.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1073.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被，小吱攻略影片，Bilibili（簡體中文，2026-04-28）
     url: https://www.bilibili.com/video/BV1yXokBKEj4/
 ---
@@ -86,7 +88,7 @@ Game8 將她的技能拼為「Pink Paws Priority Principe」，Prydwen 則拼為
 | 覺醒 | 效果 |
 | --- | --- |
 | 太陽太陽請回答 | 「金谷」和「金谷貸款」的存儲上限提升10%。 |
-| 煙花，悄然無聲 | 當小吱處於「盈餘」狀態時，每秒可獲得當前「金谷」10%的利息。 |
+| 煙火，悄然無聲 | 當小吱處於「盈餘」狀態時，每秒可獲得當前「金谷」10%的利息。 |
 | 倘若沒有雨天 | 「金谷K線」中「金谷」價格上漲的概率提高50%。 |
 | 致飯糰·繃帶·方斯 | 「金谷」的獲取速率提升20%。 |
 | 日記的空白頁 | 小吱入戰後立刻獲得當前「金谷」存儲上限100%的「金谷」。 |

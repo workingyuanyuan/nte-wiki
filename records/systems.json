@@ -111,6 +111,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1033",
       "en": {
        "name": "Acquainted: Adler",
        "use": "Unlocks Adler's passenger seat feature. Used to invite Adler to compete in Little Sparrow."
@@ -130,9 +131,14 @@
       "ko": {
        "name": "인연의 시작: 아들러",
        "use": "아들러의 조수석 탑승 기능이 해제된다. 아들러를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1033",
       "en": {
        "name": "Familiar: Adler",
        "use": "Unlocks Adler's basic interaction actions. Used to invite Adler to visit your home."
@@ -152,9 +158,14 @@
       "ko": {
        "name": "의기투합: 아들러",
        "use": "아들러의 기본 상호작용 동작 해제, 아들러를 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1033",
       "en": {
        "name": "Close Friends: Adler",
        "use": "Unlocks Adler's special interaction actions."
@@ -174,9 +185,14 @@
       "ko": {
        "name": "깊은 우정: 아들러",
        "use": "아들러의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1033",
       "en": {
        "name": "Bike Pass: Adler",
        "use": "Unlocks bike rides with Adler."
@@ -196,6 +212,10 @@
       "ko": {
        "name": "자전거 승차권: 아들러",
        "use": "아들러의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -214,6 +234,7 @@
     },
     "stages": {
      "bike": {
+      "id": "Friendship_bike_1057",
       "en": {
        "name": "Bike Pass: Akane Rin",
        "use": "Unlocks bike rides with Akane Rin."
@@ -233,9 +254,14 @@
       "ko": {
        "name": "자전거 승차권: 아카네 린",
        "use": "아카네 린의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "1": {
+      "id": "Friendship_1_1057",
       "en": {
        "name": "Acquainted: Akane Rin",
        "use": "Unlocks Akane Rin's passenger seat feature. Used to invite Akane Rin to compete in Little Sparrow."
@@ -255,9 +281,14 @@
       "ko": {
        "name": "인연의 시작: 아카네 린",
        "use": "아카네 린의 조수석 탑승 기능이 해제된다. 아카네 린을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1057",
       "en": {
        "name": "Familiar: Akane Rin",
        "use": "Unlocks Akane Rin's basic interaction actions. Used to invite Akane Rin to visit your home."
@@ -277,9 +308,14 @@
       "ko": {
        "name": "의기투합: 아카네 린",
        "use": "아카네 린의 기본 상호작용 모션 해제, 아카네 린을 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1057",
       "en": {
        "name": "Close Friends: Akane Rin",
        "use": "Unlocks Akane Rin's special interaction actions. Unlocks the City Hangouts event."
@@ -299,9 +335,14 @@
       "ko": {
        "name": "깊은 우정: 아카네 린",
        "use": "아카네 린의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1057",
       "en": {
        "name": "Heartbond: Akane Rin",
        "use": "Unlocks Akane Rin's special City Hangouts event."
@@ -321,6 +362,10 @@
       "ko": {
        "name": "각별한 사이: 아카네 린",
        "use": "아카네 린의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -339,6 +384,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1070",
       "en": {
        "name": "Acquainted: Aurelia",
        "use": "Unlocks Aurelia's passenger seat feature. Used to invite Aurelia to compete in Little Sparrow."
@@ -358,9 +404,14 @@
       "ko": {
        "name": "인연의 시작: 우미츠키",
        "use": "우미츠키의 조수석 탑승 기능이 해제된다. 우미츠키를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1070",
       "en": {
        "name": "Bike Pass: Aurelia",
        "use": "Unlocks bike rides with Aurelia."
@@ -380,6 +431,10 @@
       "ko": {
        "name": "자전거 승차권: 우미츠키",
        "use": "우미츠키의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -398,6 +453,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1023",
       "en": {
        "name": "Acquainted: Baicang",
        "use": "Unlocks Baicang's passenger seat feature. Used to invite Baicang to compete in Little Sparrow."
@@ -417,9 +473,14 @@
       "ko": {
        "name": "인연의 시작: 백장",
        "use": "백장의 조수석 탑승 기능이 해제된다. 백장을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1023",
       "en": {
        "name": "Familiar: Baicang",
        "use": "Unlocks Baicang's basic interaction actions. Used to invite Baicang to visit your home."
@@ -439,9 +500,14 @@
       "ko": {
        "name": "의기투합: 백장",
        "use": "백장의 기본 상호작용 동작 해제, 백장을 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1023",
       "en": {
        "name": "Close Friends: Baicang",
        "use": "Unlocks Baicang's special interaction actions."
@@ -461,9 +527,14 @@
       "ko": {
        "name": "깊은 우정: 백장",
        "use": "백장의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1023",
       "en": {
        "name": "Bike Pass: Baicang",
        "use": "Unlocks bike rides with Baicang."
@@ -483,6 +554,10 @@
       "ko": {
        "name": "자전거 승차권: 백장",
        "use": "백장의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -501,6 +576,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1042",
       "en": {
        "name": "Acquainted: Blackbird",
        "use": "Unlocks Blackbird's passenger seat feature. Used to invite Blackbird to compete in Little Sparrow."
@@ -520,9 +596,14 @@
       "ko": {
        "name": "인연의 시작: 레이븐",
        "use": "레이븐의 조수석 탑승 기능이 해제된다. 레이븐을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1042",
       "en": {
        "name": "Familiar: Blackbird",
        "use": "Unlocks Blackbird's basic interaction actions. Used to invite Blackbird to visit your home. Unlocks the City Hangouts event."
@@ -542,9 +623,14 @@
       "ko": {
        "name": "의기투합: 레이븐",
        "use": "레이븐의 기본 상호작용 모션 해제, 레이븐을 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1042",
       "en": {
        "name": "Close Friends: Blackbird",
        "use": "Unlocks Blackbird's special interaction actions. Unlocks the City Hangouts event."
@@ -564,9 +650,14 @@
       "ko": {
        "name": "깊은 우정: 레이븐",
        "use": "레이븐의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1042",
       "en": {
        "name": "Heartbond: Blackbird",
        "use": "Unlocks Blackbird's special City Hangouts event."
@@ -586,6 +677,10 @@
       "ko": {
        "name": "각별한 사이: 레이븐",
        "use": "레이븐의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -604,6 +699,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1071",
       "en": {
        "name": "Acquainted: Chaos",
        "use": "Unlocks Chaos's passenger seat feature. Used to invite Chaos to compete in Little Sparrow."
@@ -623,9 +719,14 @@
       "ko": {
        "name": "인연의 시작: 카오스",
        "use": "카오스의 조수석 탑승 기능이 해제된다. 카오스를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1071",
       "en": {
        "name": "Familiar: Chaos",
        "use": "Unlocks Chaos's basic interaction actions. Used to invite Chaos to visit your home. Unlocks the City Hangouts event."
@@ -645,9 +746,14 @@
       "ko": {
        "name": "의기투합: 카오스",
        "use": "카오스의 기본 상호작용 모션 해제, 카오스를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1071",
       "en": {
        "name": "Close Friends: Chaos",
        "use": "Unlocks Chaos's special interaction actions. Unlocks the City Hangouts event."
@@ -667,9 +773,14 @@
       "ko": {
        "name": "깊은 우정: 카오스",
        "use": "카오스의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1071",
       "en": {
        "name": "Heartbond: Chaos",
        "use": "Unlocks Chaos's special City Hangouts event."
@@ -689,9 +800,14 @@
       "ko": {
        "name": "각별한 사이: 카오스",
        "use": "카오스의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1071",
       "en": {
        "name": "Bike Pass: Chaos",
        "use": "Unlocks bike rides with Chaos."
@@ -711,6 +827,10 @@
       "ko": {
        "name": "자전거 승차권: 카오스",
        "use": "카오스의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -729,6 +849,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1073",
       "en": {
        "name": "Acquainted: Chiz",
        "use": "Unlocks Chiz's passenger seat feature. Used to invite Chiz to compete in Little Sparrow."
@@ -748,9 +869,14 @@
       "ko": {
        "name": "인연의 시작: 치즈",
        "use": "치즈의 조수석 탑승 기능이 해제된다. 치즈를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1073",
       "en": {
        "name": "Familiar: Chiz",
        "use": "Unlocks Chiz's basic interaction actions. Used to invite Chiz to visit your home. Unlocks the City Hangouts event."
@@ -770,9 +896,14 @@
       "ko": {
        "name": "의기투합: 치즈",
        "use": "치즈의 기본 상호작용 모션 해제, 치즈를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1073",
       "en": {
        "name": "Close Friends: Chiz",
        "use": "Unlocks Chiz's special interaction actions. Unlocks the City Hangouts event."
@@ -792,9 +923,14 @@
       "ko": {
        "name": "깊은 우정: 치즈",
        "use": "치즈의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1073",
       "en": {
        "name": "Bike Pass: Chiz",
        "use": "Unlocks bike rides with Chiz."
@@ -814,6 +950,10 @@
       "ko": {
        "name": "자전거 승차권: 치즈",
        "use": "치즈의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -833,6 +973,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1005",
       "en": {
        "name": "Acquainted: Daffodill",
        "use": "Unlocks Daffodill's passenger seat feature. Used to invite Daffodill to compete in Little Sparrow."
@@ -852,9 +993,14 @@
       "ko": {
        "name": "인연의 시작: 다포딜",
        "use": "다포딜의 조수석 탑승 기능이 해제된다. 다포딜을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1005",
       "en": {
        "name": "Familiar: Daffodill",
        "use": "Unlocks Daffodill's basic interaction actions. Used to invite Daffodill to visit your home."
@@ -874,9 +1020,14 @@
       "ko": {
        "name": "의기투합: 다포딜",
        "use": "다포딜의 기본 상호작용 동작 해제, 다포딜을 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1005",
       "en": {
        "name": "Close Friends: Daffodill",
        "use": "Unlocks Daffodill's special interaction actions."
@@ -896,9 +1047,14 @@
       "ko": {
        "name": "깊은 우정: 다포딜",
        "use": "다포딜의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1054",
       "en": {
        "name": "Bike Pass: Daffodill",
        "use": "Unlocks bike rides with Daffodill."
@@ -918,6 +1074,10 @@
       "ko": {
        "name": "자전거 승차권: 다포딜",
        "use": "다포딜의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -936,6 +1096,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1021",
       "en": {
        "name": "Acquainted: Edgar",
        "use": "Unlocks Edgar's passenger seat feature. Used to invite Edgar to compete in Little Sparrow."
@@ -955,9 +1116,14 @@
       "ko": {
        "name": "인연의 시작: 에드가",
        "use": "에드가의 조수석 탑승 기능이 해제된다. 에드가를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1021",
       "en": {
        "name": "Familiar: Edgar",
        "use": "Unlocks Edgar's basic interaction actions. Used to invite Edgar to visit your home."
@@ -977,9 +1143,14 @@
       "ko": {
        "name": "의기투합: 에드가",
        "use": "에드가의 기본 상호작용 동작 해제, 에드가를 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1021",
       "en": {
        "name": "Close Friends: Edgar",
        "use": "Unlocks Edgar's special interaction actions."
@@ -999,9 +1170,14 @@
       "ko": {
        "name": "깊은 우정: 에드가",
        "use": "에드가의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1021",
       "en": {
        "name": "Bike Pass: Edgar",
        "use": "Unlocks bike rides with Edgar."
@@ -1021,6 +1197,10 @@
       "ko": {
        "name": "자전거 승차권: 에드가",
        "use": "에드가의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1039,6 +1219,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1090",
       "en": {
        "name": "Acquainted: Elyms",
        "use": "Unlocks Elyms's passenger seat feature. Used to invite Elyms to compete in Little Sparrow."
@@ -1058,9 +1239,14 @@
       "ko": {
        "name": "인연의 시작: 엘림",
        "use": "엘림의 조수석 탑승 기능이 해제된다. 엘림을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1090",
       "en": {
        "name": "Familiar: Elyms",
        "use": "Unlocks Elyms's basic interaction actions. Used to invite Elyms to visit your home. Unlocks the City Hangouts event."
@@ -1080,9 +1266,14 @@
       "ko": {
        "name": "의기투합: 엘림",
        "use": "엘림의 기본 상호작용 모션 해제, 엘림을 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1090",
       "en": {
        "name": "Close Friends: Elyms",
        "use": "Unlocks Elyms's special interaction actions. Unlocks the City Hangouts event."
@@ -1102,9 +1293,14 @@
       "ko": {
        "name": "깊은 우정: 엘림",
        "use": "엘림의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1090",
       "en": {
        "name": "Heartbond: Elyms",
        "use": "Unlocks Elyms's special City Hangouts event."
@@ -1124,6 +1320,10 @@
       "ko": {
        "name": "각별한 사이: 엘림",
        "use": "엘림의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1142,6 +1342,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1074",
       "en": {
        "name": "Acquainted: Exe",
        "use": "Unlocks Exe's passenger seat feature. Used to invite Exe to compete in Little Sparrow."
@@ -1161,9 +1362,14 @@
       "ko": {
        "name": "인연의 시작: Exe",
        "use": "Exe의 조수석 탑승 기능이 해제된다. Exe를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1074",
       "en": {
        "name": "Familiar: Exe",
        "use": "Unlocks Exe's basic interaction actions. Used to invite Exe to visit your home. Unlocks the City Hangouts event."
@@ -1183,9 +1389,14 @@
       "ko": {
        "name": "의기투합: Exe",
        "use": "Exe의 기본 상호작용 모션 해제, Exe를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1074",
       "en": {
        "name": "Close Friends: Exe",
        "use": "Unlocks Exe's special interaction actions. Unlocks the City Hangouts event."
@@ -1205,9 +1416,14 @@
       "ko": {
        "name": "깊은 우정: Exe",
        "use": "Exe의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1074",
       "en": {
        "name": "Heartbond: Exe",
        "use": "Unlocks Exe's special City Hangouts event."
@@ -1227,6 +1443,10 @@
       "ko": {
        "name": "각별한 사이: Exe",
        "use": "Exe의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1245,6 +1465,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1039",
       "en": {
        "name": "Acquainted: Fadia",
        "use": "Unlocks Fadia's passenger seat feature. Used to invite Fadia to compete in Little Sparrow."
@@ -1264,9 +1485,14 @@
       "ko": {
        "name": "인연의 시작: 파디아",
        "use": "파디아의 조수석 탑승 기능이 해제된다. 파디아를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1039",
       "en": {
        "name": "Familiar: Fadia",
        "use": "Unlocks Fadia's basic interaction actions. Used to invite Fadia to visit your home. Unlocks the City Hangouts event."
@@ -1286,9 +1512,14 @@
       "ko": {
        "name": "의기투합: 파디아",
        "use": "파디아의 기본 상호작용 모션 해제, 파디아를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1039",
       "en": {
        "name": "Close Friends: Fadia",
        "use": "Unlocks Fadia's special interaction actions. Unlocks the City Hangouts event."
@@ -1308,9 +1539,14 @@
       "ko": {
        "name": "깊은 우정: 파디아",
        "use": "파디아의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1039",
       "en": {
        "name": "Bike Pass: Fadia",
        "use": "Unlocks bike rides with Fadia."
@@ -1330,6 +1566,10 @@
       "ko": {
        "name": "자전거 승차권: 파디아",
        "use": "파디아의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1348,6 +1588,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1020",
       "en": {
        "name": "Acquainted: Haniel",
        "use": "Unlocks Haniel's passenger seat feature. Used to invite Haniel to compete in Little Sparrow."
@@ -1367,9 +1608,14 @@
       "ko": {
        "name": "인연의 시작: 하니엘",
        "use": "하니엘의 조수석 탑승 기능이 해제된다. 하니엘을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1020",
       "en": {
        "name": "Familiar: Haniel",
        "use": "Unlocks Haniel's basic interaction actions. Used to invite Haniel to visit your home."
@@ -1389,9 +1635,14 @@
       "ko": {
        "name": "의기투합: 하니엘",
        "use": "하니엘의 기본 상호작용 동작 해제, 하니엘을 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1020",
       "en": {
        "name": "Close Friends: Haniel",
        "use": "Unlocks Haniel's special interaction actions."
@@ -1411,9 +1662,14 @@
       "ko": {
        "name": "깊은 우정: 하니엘",
        "use": "하니엘의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1020",
       "en": {
        "name": "Bike Pass: Haniel",
        "use": "Unlocks bike rides with Haniel."
@@ -1433,6 +1689,10 @@
       "ko": {
        "name": "자전거 승차권: 하니엘",
        "use": "하니엘의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1451,6 +1711,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1025",
       "en": {
        "name": "Acquainted: Hathor",
        "use": "Unlocks Hathor's passenger seat feature. Used to invite Hathor to compete in Little Sparrow."
@@ -1470,9 +1731,14 @@
       "ko": {
        "name": "인연의 시작: 하토르",
        "use": "하토르의 조수석 탑승 기능이 해제된다. 하토르를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1025",
       "en": {
        "name": "Familiar: Hathor",
        "use": "Unlocks Hathor's basic interaction actions. Used to invite Hathor to visit your home."
@@ -1492,9 +1758,14 @@
       "ko": {
        "name": "의기투합: 하토르",
        "use": "하토르의 기본 상호작용 동작 해제, 하토르를 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1025",
       "en": {
        "name": "Close Friends: Hathor",
        "use": "Unlocks Hathor's special interaction actions."
@@ -1514,9 +1785,14 @@
       "ko": {
        "name": "깊은 우정: 하토르",
        "use": "하토르의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1025",
       "en": {
        "name": "Bike Pass: Hathor",
        "use": "Unlocks bike rides with Hathor."
@@ -1536,6 +1812,10 @@
       "ko": {
        "name": "자전거 승차권: 하토르",
        "use": "하토르의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1555,6 +1835,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1029",
       "en": {
        "name": "Acquainted: Hotori",
        "use": "Unlocks Hotori's passenger seat feature. Used to invite Hotori to compete in Little Sparrow."
@@ -1574,9 +1855,14 @@
       "ko": {
        "name": "인연의 시작: 호토리",
        "use": "호토리의 조수석 탑승 기능이 해제된다. 호토리를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1029",
       "en": {
        "name": "Familiar: Hotori",
        "use": "Unlocks Hotori's basic interaction actions. Used to invite Hotori to visit your home. Unlocks the City Hangouts event."
@@ -1596,9 +1882,14 @@
       "ko": {
        "name": "의기투합: 호토리",
        "use": "호토리의 기본 상호작용 모션 해제, 호토리를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1029",
       "en": {
        "name": "Close Friends: Hotori",
        "use": "Unlocks Hotori's special interaction actions. Unlocks the City Hangouts event."
@@ -1618,9 +1909,14 @@
       "ko": {
        "name": "깊은 우정: 호토리",
        "use": "호토리의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1029",
       "en": {
        "name": "Heartbond: Hotori",
        "use": "Unlocks Hotori's special City Hangouts event."
@@ -1640,9 +1936,14 @@
       "ko": {
        "name": "각별한 사이: 호토리",
        "use": "호토리의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1052",
       "en": {
        "name": "Bike Pass: Hotori",
        "use": "Unlocks bike rides with Hotori."
@@ -1662,6 +1963,10 @@
       "ko": {
        "name": "자전거 승차권: 호토리",
        "use": "호토리의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1680,6 +1985,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1075",
       "en": {
        "name": "Acquainted: Iroi",
        "use": "Unlocks Iroi's passenger seat feature. Used to invite Iroi to compete in Little Sparrow."
@@ -1699,9 +2005,14 @@
       "ko": {
        "name": "인연의 시작: 일로이",
        "use": "일로이의 조수석 탑승 기능이 해제된다. 일로이를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1075",
       "en": {
        "name": "Familiar: Iroi",
        "use": "Unlocks Iroi's basic interaction actions. Used to invite Iroi to visit your home. Unlocks the City Hangouts event."
@@ -1721,9 +2032,14 @@
       "ko": {
        "name": "의기투합: 일로이",
        "use": "일로이의 기본 상호작용 모션 해제, 일로이를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1075",
       "en": {
        "name": "Close Friends: Iroi",
        "use": "Unlocks Iroi's special interaction actions. Unlocks the City Hangouts event."
@@ -1743,9 +2059,14 @@
       "ko": {
        "name": "깊은 우정: 일로이",
        "use": "일로이의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1075",
       "en": {
        "name": "Heartbond: Iroi",
        "use": "Unlocks Iroi's special City Hangouts event."
@@ -1765,9 +2086,14 @@
       "ko": {
        "name": "각별한 사이: 일로이",
        "use": "일로이의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1075",
       "en": {
        "name": "Bike Pass: Iroi",
        "use": "Unlocks bike rides with Iroi."
@@ -1787,6 +2113,10 @@
       "ko": {
        "name": "자전거 승차권: 일로이",
        "use": "일로이의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1806,6 +2136,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1014",
       "en": {
        "name": "Acquainted: Jiuyuan",
        "use": "Unlocks Jiuyuan's passenger seat feature. Used to invite Jiuyuan to compete in Little Sparrow."
@@ -1825,9 +2156,14 @@
       "ko": {
        "name": "인연의 시작: 구원",
        "use": "구원의 조수석 탑승 기능이 해제된다. 구원을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1014",
       "en": {
        "name": "Familiar: Jiuyuan",
        "use": "Unlocks Jiuyuan's basic interaction actions. Used to invite Jiuyuan to visit your home. Unlocks the City Hangouts event."
@@ -1847,9 +2183,14 @@
       "ko": {
        "name": "의기투합: 구원",
        "use": "구원의 기본 상호작용 모션 해제, 구원을 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1014",
       "en": {
        "name": "Close Friends: Jiuyuan",
        "use": "Unlocks Jiuyuan's special interaction actions. Unlocks the City Hangouts event."
@@ -1869,9 +2210,14 @@
       "ko": {
        "name": "깊은 우정: 구원",
        "use": "구원의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1055",
       "en": {
        "name": "Bike Pass: Jiuyuan",
        "use": "Unlocks bike rides with Jiuyuan."
@@ -1891,6 +2237,10 @@
       "ko": {
        "name": "자전거 승차권: 구원",
        "use": "구원의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -1909,6 +2259,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1004",
       "en": {
        "name": "Acquainted: Lacrimosa",
        "use": "Unlocks Lacrimosa's passenger seat feature. Used to invite Lacrimosa to compete in Little Sparrow."
@@ -1928,9 +2279,14 @@
       "ko": {
        "name": "인연의 시작: 라크리모사",
        "use": "라크리모사의 조수석 탑승 기능이 해제된다. 라크리모사를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1004",
       "en": {
        "name": "Familiar: Lacrimosa",
        "use": "Unlocks Lacrimosa's basic interaction actions. Used to invite Lacrimosa to visit your home. Unlocks the City Hangouts event."
@@ -1950,9 +2306,14 @@
       "ko": {
        "name": "의기투합: 라크리모사",
        "use": "라크리모사의 기본 상호작용 모션 해제, 라크리모사를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1004",
       "en": {
        "name": "Close Friends: Lacrimosa",
        "use": "Unlocks Lacrimosa's special interaction actions. Unlocks the City Hangouts event."
@@ -1972,9 +2333,14 @@
       "ko": {
        "name": "깊은 우정: 라크리모사",
        "use": "라크리모사의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1004",
       "en": {
        "name": "Heartbond: Lacrimosa",
        "use": "Unlocks Lacrimosa's special City Hangouts event."
@@ -1994,9 +2360,14 @@
       "ko": {
        "name": "각별한 사이: 라크리모사",
        "use": "라크리모사의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1004",
       "en": {
        "name": "Bike Pass: Lacrimosa",
        "use": "Unlocks bike rides with Lacrimosa."
@@ -2016,6 +2387,10 @@
       "ko": {
        "name": "자전거 승차권: 라크리모사",
        "use": "라크리모사의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2034,6 +2409,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1072",
       "en": {
        "name": "Acquainted: Linko",
        "use": "Unlocks Linko's passenger seat feature. Used to invite Linko to compete in Little Sparrow."
@@ -2053,9 +2429,14 @@
       "ko": {
        "name": "인연의 시작: 링코",
        "use": "링코의 조수석 탑승 기능이 해제된다. 링코를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1072",
       "en": {
        "name": "Familiar: Linko",
        "use": "Unlocks Linko's basic interaction actions. Used to invite Linko to visit your home. Unlocks the City Hangouts event."
@@ -2075,9 +2456,14 @@
       "ko": {
        "name": "의기투합: 링코",
        "use": "링코의 기본 상호작용 모션 해제, 링코를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1072",
       "en": {
        "name": "Close Friends: Linko",
        "use": "Unlocks Linko's special interaction actions. Unlocks the City Hangouts event."
@@ -2097,9 +2483,14 @@
       "ko": {
        "name": "깊은 우정: 링코",
        "use": "링코의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1072",
       "en": {
        "name": "Heartbond: Linko",
        "use": "Unlocks Linko's special City Hangouts event."
@@ -2119,9 +2510,14 @@
       "ko": {
        "name": "각별한 사이: 링코",
        "use": "링코의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1072",
       "en": {
        "name": "Bike Pass: Linko",
        "use": "Unlocks bike rides with Linko."
@@ -2141,6 +2537,10 @@
       "ko": {
        "name": "자전거 승차권: 링코",
        "use": "링코의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2159,6 +2559,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1019",
       "en": {
        "name": "Acquainted: Mint",
        "use": "Unlocks Mint's passenger seat feature. Used to invite Mint to compete in Little Sparrow."
@@ -2178,9 +2579,14 @@
       "ko": {
        "name": "인연의 시작: 민트",
        "use": "민트의 조수석 탑승 기능이 해제된다. 민트를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1019",
       "en": {
        "name": "Familiar: Mint",
        "use": "Unlocks Mint's basic interaction actions. Used to invite Mint to visit your home. Unlocks the City Hangouts event."
@@ -2200,9 +2606,14 @@
       "ko": {
        "name": "의기투합: 민트",
        "use": "민트의 기본 상호작용 모션 해제, 민트를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1019",
       "en": {
        "name": "Close Friends: Mint",
        "use": "Unlocks Mint's special interaction actions. Unlocks the City Hangouts event."
@@ -2222,9 +2633,14 @@
       "ko": {
        "name": "깊은 우정: 민트",
        "use": "민트의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1019",
       "en": {
        "name": "Heartbond: Mint",
        "use": "Unlocks Mint's special City Hangouts event."
@@ -2244,9 +2660,14 @@
       "ko": {
        "name": "각별한 사이: 민트",
        "use": "민트의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1019",
       "en": {
        "name": "Bike Pass: Mint",
        "use": "Unlocks bike rides with Mint."
@@ -2266,6 +2687,10 @@
       "ko": {
        "name": "자전거 승차권: 민트",
        "use": "민트의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2284,6 +2709,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1010",
       "en": {
        "name": "Acquainted: Nanally",
        "use": "Unlocks Nanally's passenger seat feature. Used to invite Nanally to compete in Little Sparrow."
@@ -2303,9 +2729,14 @@
       "ko": {
        "name": "인연의 시작: 나나리",
        "use": "나나리의 조수석 탑승 기능이 해제된다. 나나리를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1010",
       "en": {
        "name": "Familiar: Nanally",
        "use": "Unlocks Nanally's basic interaction actions. Used to invite Nanally to visit your home. Unlocks the City Hangouts event."
@@ -2325,9 +2756,14 @@
       "ko": {
        "name": "의기투합: 나나리",
        "use": "나나리의 기본 상호작용 모션 해제, 나나리를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1010",
       "en": {
        "name": "Close Friends: Nanally",
        "use": "Unlocks Nanally's special interaction actions. Unlocks the City Hangouts event."
@@ -2347,9 +2783,14 @@
       "ko": {
        "name": "깊은 우정: 나나리",
        "use": "나나리의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1010",
       "en": {
        "name": "Heartbond: Nanally",
        "use": "Unlocks Nanally's special City Hangouts event."
@@ -2369,9 +2810,14 @@
       "ko": {
        "name": "각별한 사이: 나나리",
        "use": "나나리의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1010",
       "en": {
        "name": "Bike Pass: Nanally",
        "use": "Unlocks bike rides with Nanally."
@@ -2391,6 +2837,10 @@
       "ko": {
        "name": "자전거 승차권: 나나리",
        "use": "나나리의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2409,6 +2859,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1003",
       "en": {
        "name": "Acquainted: Sakiri",
        "use": "Unlocks Sakiri's passenger seat feature. Used to invite Sakiri to compete in Little Sparrow."
@@ -2428,9 +2879,14 @@
       "ko": {
        "name": "인연의 시작: 사키리",
        "use": "사키리의 조수석 탑승 기능이 해제된다. 사키리를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1003",
       "en": {
        "name": "Familiar: Sakiri",
        "use": "Unlocks Sakiri's basic interaction actions. Used to invite Sakiri to visit your home."
@@ -2450,9 +2906,14 @@
       "ko": {
        "name": "의기투합: 사키리",
        "use": "사키리의 기본 상호작용 동작 해제, 사키리를 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1003",
       "en": {
        "name": "Close Friends: Sakiri",
        "use": "Unlocks Sakiri's special interaction actions."
@@ -2472,9 +2933,14 @@
       "ko": {
        "name": "깊은 우정: 사키리",
        "use": "사키리의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1003",
       "en": {
        "name": "Bike Pass: Sakiri",
        "use": "Unlocks bike rides with Sakiri."
@@ -2494,6 +2960,10 @@
       "ko": {
        "name": "자전거 승차권: 사키리",
        "use": "사키리의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2512,6 +2982,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1076",
       "en": {
        "name": "Acquainted: Shinku",
        "use": "Unlocks Shinku's passenger seat feature. Used to invite Shinku to compete in Little Sparrow."
@@ -2531,9 +3002,14 @@
       "ko": {
        "name": "인연의 시작: 신쿠",
        "use": "신쿠의 조수석 탑승 기능이 해제된다. 신쿠를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1076",
       "en": {
        "name": "Familiar: Shinku",
        "use": "Unlocks Shinku's basic interaction actions. Used to invite Shinku to visit your home. Unlocks the City Hangouts event."
@@ -2553,9 +3029,14 @@
       "ko": {
        "name": "의기투합: 신쿠",
        "use": "신쿠의 기본 상호작용 모션 해제, 신쿠를 집으로 초대할 수 있으며, 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1076",
       "en": {
        "name": "Close Friends: Shinku",
        "use": "Unlocks Shinku's special interaction actions. Unlocks the City Hangouts event."
@@ -2575,9 +3056,14 @@
       "ko": {
        "name": "깊은 우정: 신쿠",
        "use": "신쿠의 특수 상호작용 모션과 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1076",
       "en": {
        "name": "Heartbond: Shinku",
        "use": "Unlocks Shinku's special City Hangouts event."
@@ -2597,9 +3083,14 @@
       "ko": {
        "name": "각별한 사이: 신쿠",
        "use": "신쿠의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1076",
       "en": {
        "name": "Bike Pass: Shinku",
        "use": "Unlocks bike rides with Shinku."
@@ -2619,6 +3110,10 @@
       "ko": {
        "name": "자전거 승차권: 신쿠",
        "use": "신쿠의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2637,6 +3132,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1008",
       "en": {
        "name": "Acquainted: Skia",
        "use": "Used to invite Skia to compete in Little Sparrow."
@@ -2656,9 +3152,14 @@
       "ko": {
        "name": "인연의 시작: 스키아",
        "use": "스키아를 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1008",
       "en": {
        "name": "Familiar: Skia",
        "use": "Unlocks Skia's basic interaction actions. Used to invite Skia to visit your home."
@@ -2678,9 +3179,14 @@
       "ko": {
        "name": "의기투합: 스키아",
        "use": "스키아의 기본 상호작용 동작 해제, 스키아를 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1008",
       "en": {
        "name": "Close Friends: Skia",
        "use": "Unlocks Skia's special interaction actions."
@@ -2700,9 +3206,14 @@
       "ko": {
        "name": "깊은 우정: 스키아",
        "use": "스키아의 특수 상호작용 동작이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1008",
       "en": {
        "name": "Bike Pass: Skia",
        "use": "Unlocks bike rides with Skia."
@@ -2722,6 +3233,10 @@
       "ko": {
        "name": "자전거 승차권: 스키아",
        "use": "스키아의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2740,6 +3255,7 @@
     },
     "stages": {
      "1": {
+      "id": "Friendship_1_1036",
       "en": {
        "name": "Acquainted: Zankou",
        "use": "Unlocks Zankou's passenger seat feature. Used to invite Zankou to compete in Little Sparrow."
@@ -2759,9 +3275,14 @@
       "ko": {
        "name": "인연의 시작: 잔홍",
        "use": "잔홍의 조수석 탑승 기능이 해제된다. 잔홍을 「마쨩」에 초대해 대결할 수 있다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "2": {
+      "id": "Friendship_2_1036",
       "en": {
        "name": "Familiar: Zankou",
        "use": "Unlocks Zankou's basic interaction actions. Used to invite Zankou to visit your home."
@@ -2781,9 +3302,14 @@
       "ko": {
        "name": "의기투합: 잔홍",
        "use": "잔홍의 기본 상호작용 모션 해제, 잔홍을 집으로 초대할 수 있게 된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "3": {
+      "id": "Friendship_3_1036",
       "en": {
        "name": "Close Friends: Zankou",
        "use": "Unlocks Zankou's special interaction actions."
@@ -2803,9 +3329,14 @@
       "ko": {
        "name": "깊은 우정: 잔홍",
        "use": "잔홍의 특수 상호작용 모션이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "4": {
+      "id": "Friendship_4_1036",
       "en": {
        "name": "Heartbond: Zankou",
        "use": "Unlocks Zankou's special City Hangouts event."
@@ -2825,9 +3356,14 @@
       "ko": {
        "name": "각별한 사이: 잔홍",
        "use": "잔홍의 특별 도시 산책 이벤트가 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      },
      "bike": {
+      "id": "Friendship_bike_1036",
       "en": {
        "name": "Bike Pass: Zankou",
        "use": "Unlocks bike rides with Zankou."
@@ -2847,6 +3383,10 @@
       "ko": {
        "name": "자전거 승차권: 잔홍",
        "use": "잔홍의 자전거 탑승 기능이 해제된다."
+      },
+      "tw_from": {
+       "name": "everness",
+       "use": "everness"
       }
      }
     }
@@ -2881,6 +3421,11 @@
      "name": "가이드",
      "use": "사용 시 「가이드」를 소환한다. 「가이드」는 근처의 마음에 드는 물건의 위치를 알려준다. 가이드를 따라가면 보물을 얻을 수 있을 것이다.",
      "text": "「가이드」는 한 구조 사건에서 처음 발견되었다. 어두운 숲에서 길을 잃은 이상 헌터가 둥실둥실 떠다니는 동그란 고리 모양 연기를 처음 발견했는데, 고리가 조용히 모양을 바꾸어가며 방향을 알려주었고, 절체절명의 위기에서 그를 구해냈다고 한다. 현재 고리 모양의 「가이드」는 어디서나 쉽게 볼 수 있으며, 대형 쇼핑몰과 관광지에 투입되어 기존의 구매 상담원 역할을 대신하고 있다. 누군가 길을 물으면 가이드는 항상 가장 빠른 길을 알려주는데… 항상 안전한 건 아니다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -2909,6 +3454,11 @@
      "name": "몽글몽글",
      "use": "사용 시 「몽글몽글」을 소환한다. 맷집이 전혀 없어 공격에 맞는 즉시 근육 토끼로 변신하며, 사랑의 훅으로 반격한다.",
      "text": "「몽글몽글」은 하얀 토끼를 닮은 온순한 이상 생물로 면직물에 붙어 산다. 「몽글~ 몽글~」하는 소리를 내며 햇살이 나른한 오후에는 무리를 지어 나타나기도 한다. 몽글몽글을 가공해서 만든 이불은 포근하고 따뜻해 깊은 잠을 자게 해준다. 평상시 몽글몽글은 위협적이지 않지만, 불에 극도로 민감해 불을 만나면 「광폭화」한다. 온순하던 모습은 자취를 감추고 끝없는 분노와 폭력이 그 자리를 채운다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -2937,6 +3487,11 @@
      "name": "치즈",
      "use": "사용 시 「치즈」를 소환한다. 셔터가 눌리면 모든 것이 스톱 상태가 되고, 시간이 멈추며 고요해진다. 하지만 세상을 정지된 사진처럼 스톱시키는 효과는 단 한 번 뿐, 재촬영의 기회는 없다.",
      "text": "「치즈」의 외형은 카메라와 비슷하다. 셔터를 누르면 촬영 범위 내에 있는 모든 생물이 순간 「시간 정지」 상태에 빠져 몸을 움직일 수 없게 되며, 의식도 멈춰 정지 화면에 갇힌 듯한 느낌을 받는다. 치즈는 일회용 이상으로, 사용 즉시 소멸한다. 일반인은 「치즈」의 영향을 심하게 받아 스톱 시간이 길게는 수십 시간 지속되며 완전히 기억을 잃고 눈부신 플래시 빛만 희미하게 기억한다. 일부 이능력자는 몇 분 동안만 스톱 상태에 머물고, 카메라 소유자의 정체 등 촬영 직전의 모든 세부 사항을 선명하게 기억할 수 있다. 암살, 탈출, 협박 등 악용 위험이 있어 일반인은 접하기 쉽지 않으며, 주로 암시장에서 현상금 거래를 통해 유통된다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -2965,6 +3520,11 @@
      "name": "비명 송출기",
      "use": "사용 시 「비명 송출기」를 소환한다. 음성에 레트로한 느낌을 입힐 수 있다. 전파의 손길을 받은 모든 소리는 시간에 관한 이야기를 전하고 있다.",
      "text": "구식 진공관과 주파수 도약의 불꽃으로 뒤엉킨 이상 제품 라디오. 영원히 「덜 레트로한」음악을 찾아 헤맨다. 우울한 선율을 포착하면 녹슨 노브가 미친 듯이 회전하며 레코드판 특유의 레트로 노이즈를 넣어 곡을 바꿔버린다. 오래된 음악 팬들이 열광하는 「콩 볶는 소리」는 왜곡된 낭만을 위해 라디오가 남겨둔 주파수이며, 시간의 흐름 속에서도 녹슬지 않은 세월이다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -2993,6 +3553,11 @@
      "name": "빼꼼빼꼼의 선글라스",
      "use": "렌즈에 희미한 빛을 띠는 신비로운 선글라스. 「빼꼼빼꼼」이 정성스레 소장 중이다.",
      "text": "아무도 눈길을 주지 않는 벽의 틈새에 「빼꼼빼꼼」이라는 이상이 서식하고 있다. 완전한 형태가 없으며 그 모습을 설명할 수 있는 사람도 없다. 목격자들이 확인할 수 있는 것은 벽 틈 뒤에 숨어 있는 눈 하나뿐이다. 「빼꼼빼꼼」은 인간의 삶 구석구석을 관찰하는 데 푹 빠져 있다. 아침 노점에서 피어오르는 연기, 가로등 아래 연인들의 머뭇대는 손끝, 쓰레기통에 앞에서 욕설을 중얼거리는 취객… 생생한 일상을 지켜보며 따뜻하고 간질간질한 기분을 느낀다. 그러나 안타깝게도 이런 조심스러운 관찰은 언제나 침범으로 여겨지며, 비명과 분노를 자아낸다. 이제… 「빼꼼빼꼼」은 한층 더 똑똑해졌다. 잔뜩 모아둔은 선글라스를 완벽한 위장 수단이라 확신하며, 선글라스를 끼고 북적이는 사람들 속에 자연스럽게 녹아들길 꿈꾼다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3021,6 +3586,11 @@
      "name": "역지사지 점안액",
      "use": "눈에 점안액을 넣으면 잠시 동안 「타인의 시점」으로 세상을 볼 수 있다.",
      "text": "왼쪽 눈에 넣으면 그의 족쇄가 보이고, 오른쪽 눈에 넣으면 그녀의 외로움을 이해할 수 있다. 이상 제품 점안액은 사용 시 잠시 「타인의 시점」이 되어 세상을 새롭게 바라볼 수 있다. 공원 벤치에 앉아 있던 사람이 점안액을 넣자, 자신이 네발로 서 있는 것을 발견했다. 자신이 키우는 개의 시점으로 본 세상은 흐릿하고 희미했으며, 온통 회색빛뿐이었다. 이게 개의 시점이구나… 신호등 색깔도 구분할 수 없구나 싶었다. 하지만 신기하게도 벤치에 앉은 「자신」만은 밝은 노란색으로 환하게 빛나고 있었다. 개의 눈에는… 주인이 빛나 보이는 모양이다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3049,6 +3619,11 @@
      "name": "투영 도면",
      "use": "혁신적인 건축 디자이너의 손에서 나온 폐기된 도면. 사용자와 주변 공간을 2차원 평면으로 투영할 수 있다.",
      "text": "「건축이란 평면과 공간이 결합된 예술이다… 이해하기 어려울 땐 다른 각도에서 바라봐 보자.」"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3077,6 +3652,11 @@
      "name": "차원 변환 도면",
      "use": "혁신적인 건축 디자이너의 손에서 나온 폐기된 도면. 2차원 평면으로 투영한 사용자의 시점을 회전시킬 수 있다.",
      "text": "「이게 예술이 아니라고? 시점을 바꿔서 봐봐!」"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3105,6 +3685,11 @@
      "name": "붐붐 안개",
      "use": "활성화 시 시야를 가리는 연기가 생성되었다가 이내 사라진다.",
      "text": "「붐붐 구름」의 이상 제품인 듯하다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    }
   ],
@@ -3135,6 +3720,11 @@
      "name": "탕탕 뿅망치",
      "use": "타기도의 특제 뿅망치. 전투 시에 사용하며 목표 공격을 지원한다.",
      "text": "한 번에, 전부, 부숴버리자!"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3163,6 +3753,11 @@
      "name": "뿌뿌 미니 나팔",
      "use": "타기도의 음파 강화 나팔. 전투 시에 사용하며 목표 위치에 발사해 전투를 지원한다.",
      "text": "아아, 다들, 내 말 좀 들어봐!"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3191,6 +3786,11 @@
      "name": "칙칙 살충제",
      "use": "타기도의 강화 살충제. 전투 시에 사용하며 목표 위치에 분사해 전투를 지원한다.",
      "text": "1급 경보! 1급 경보! 해충 제거 시작!"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3219,6 +3819,11 @@
      "name": "빵빵 미니 트럭",
      "use": "타기도의 장난감 자동차 시제품. 전투 시에 사용하며 전방으로 돌진해 공격을 지원한다.",
      "text": "운이 「빵빵」 터지려나~"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    }
   ],
@@ -3311,6 +3916,11 @@
      "use": "주인 없는 캐비닛 열쇠. 사용 시 도시의 「1칸」 캐비닛을 열 수 있다.",
      "text": "열쇠 1개로 칸 1개를 열 수 있다. 열쇠를 갖게 되면 해당 칸을 소유할 수 있다."
     }
+   },
+   "tw_from": {
+    "name": "everness",
+    "use": "everness",
+    "text": "everness"
    }
   },
   "collectibles": [
@@ -3340,6 +3950,11 @@
      "name": "신탁석",
      "use": "신탁석을 충분히 모으면 마녀의 집에 가서 상응하는 보상으로 교환할 수 있다.",
      "text": "어디로 가야 할지, 어떻게 착지해야 할지 모르는 눈먼 까마귀가 물고 있던 보석. 이들이 어디서 왔는지 아무도 모른다. 소문에 따르면, 「신탁석」을 주운 사람에겐 불행의 손길이 드리운다고 하는데, 혹여나 실수로 주웠다고 해도 너무 걱정하진 말자. 세계 각지에 있는 마녀의 집 「마녀」 아가씨가 나쁜 운을 몰아내줄 테니."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3368,6 +3983,11 @@
      "name": "신탁 수정",
      "use": "일정 범위 안의 모든 신탁석이 표시되며, 동시에 최대 3개 존재 가능하다.",
      "text": "메마른 눈에서 흘러내린 눈물에 후회와 증오가 더해져 잿더미 속에서 굳어진 수정. 오직 이를 통해서만 방황하는 영혼을 들여다볼 수 있다."
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
     }
    },
    {
@@ -3379,7 +3999,7 @@
     },
     "zh-tw": {
      "name": "遺失的錢包",
-     "use": "偶然撿到的遺失錢包，開啟使用後獲得方斯，不使用並上交治安所後能夠降低通緝值。\n拿走還是上交，這是個問題。",
+     "use": "偶然撿到的遺失錢包，打開使用後獲得方斯，不使用並上交治安所後能夠降低通緝值。\n拿走還是上交，這是個問題。",
      "text": ""
     },
     "zh-cn": {
@@ -3396,6 +4016,11 @@
      "name": "잃어버린 지갑",
      "use": "우연히 주운 분실 지갑. 열어서 사용하면 폰즈를 얻고, 사용하지 않고 치안소에 신고하면 수배도를 낮출 수 있다.\n가져가느냐, 신고하느냐, 그것이 문제로다.",
      "text": ""
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Item/Lost_wallet_name",
+     "use": "nte:id:ST_Item/Lost_wallet_desc",
+     "text": null
     }
    },
    {
@@ -3424,6 +4049,11 @@
      "name": "착한 찍찍이 쿠키",
      "use": "순찰쥐의 주의를 딴 데로 돌리는 간식. 수배 중에 먹으면 수배도를 500 낮춰준다. 치안소 상점에서 상품을 구매하는 데 사용할 수도 있다.",
      "text": ""
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": null
     }
    }
   ],
@@ -3439,6 +4069,9 @@
      "zh-cn": "替班龙门",
      "ja": "滝鯉の試練",
      "ko": "용문 대용"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3452,6 +4085,9 @@
      "zh-cn": "后街拳王",
      "ja": "裏通りの拳王",
      "ko": "뒷골목 복서"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3465,6 +4101,9 @@
      "zh-cn": "天台拳王",
      "ja": "屋上の拳王",
      "ko": "루프탑 복서"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3478,6 +4117,9 @@
      "zh-cn": "连环爆炸案",
      "ja": "連続爆発事件",
      "ko": "연쇄 폭발 사건"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3491,6 +4133,9 @@
      "zh-cn": "赤门",
      "ja": "レッドゲート",
      "ko": "붉은 문"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3504,6 +4149,9 @@
      "zh-cn": "C的高塔",
      "ja": "Cの塔",
      "ko": "C의 탑"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3517,6 +4165,9 @@
      "zh-cn": "灵感终结者",
      "ja": "霊感喰い",
      "ko": "영감 종결자"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3530,6 +4181,9 @@
      "zh-cn": "放学后",
      "ja": "放課後",
      "ko": "하교 후"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3543,6 +4197,9 @@
      "zh-cn": "超音速涂鸦",
      "ja": "音速落書き",
      "ko": "초음속 그래피티"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3556,6 +4213,9 @@
      "zh-cn": "铁驭强袭",
      "ja": "デュラハンの脅威",
      "ko": "라이더의 습격"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3569,6 +4229,9 @@
      "zh-cn": "侵略！章鱼拖车！",
      "ja": "侵略！トレーラー蛸",
      "ko": "습격이야! 문어 트럭이다!"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_30_Content"
     }
    },
    {
@@ -3582,6 +4245,9 @@
      "zh-cn": "品牌纪念日",
      "ja": "ブランド記念日",
      "ko": "브랜드 기념일"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3595,6 +4261,9 @@
      "zh-cn": "C的魔方",
      "ja": "Cの魔方陣",
      "ko": "C의 큐브"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3608,6 +4277,9 @@
      "zh-cn": "未雨绸缪",
      "ja": "転ばぬ先の杖",
      "ko": "사전 대비"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3621,6 +4293,9 @@
      "zh-cn": "影像幽宅",
      "ja": "薄影カメラ",
      "ko": "영상 묘지"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3634,6 +4309,9 @@
      "zh-cn": "血染妖刀",
      "ja": "血染めの妖刀",
      "ko": "피로 물든 요도"
+    },
+    "tw_from": {
+     "name": "everness"
     }
    },
    {
@@ -3647,6 +4325,9 @@
      "zh-cn": "音霸魔王",
      "ja": "音ゲー魔王",
      "ko": "비트 마왕"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_33_Content"
     }
    },
    {
@@ -3660,6 +4341,9 @@
      "zh-cn": "素徊偶",
      "ja": "徘徊偶",
      "ko": "배회하는 스케치인형"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_39_Content"
     }
    },
    {
@@ -3669,10 +4353,13 @@
     "anomaly": null,
     "names": {
      "en": "Nightmare-Bound",
-     "zh-tw": "噩夢纏身",
+     "zh-tw": "惡夢纏身",
      "zh-cn": "噩梦缠身",
      "ja": "悪夢の憑依",
      "ko": "악몽의 속박"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_45_Content"
     }
    },
    {
@@ -3682,10 +4369,13 @@
     "anomaly": "rain-sweeping-maid",
     "names": {
      "en": "Prayers for Clear Skies",
-     "zh-tw": "消雨祈晴",
+     "zh-tw": "驅雨祈晴",
      "zh-cn": "消雨祈晴",
      "ja": "晴天を願う者",
      "ko": "햇살을 바라는 기도"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_47_Content"
     }
    },
    {
@@ -3699,6 +4389,9 @@
      "zh-cn": "骤雪初霁",
      "ja": "雨上がりの蒼穹",
      "ko": "소낙눈 뒤 첫 맑음"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_48_Content"
     }
    },
    {
@@ -3712,6 +4405,9 @@
      "zh-cn": "白尾树环山公路之影",
      "ja": "白尾樹山路公道の影",
      "ko": "흰꼬리 산악 도로의 그림자"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_31_Content"
     }
    },
    {
@@ -3725,6 +4421,9 @@
      "zh-cn": "省电侠",
      "ja": "省エネヒーロー",
      "ko": "절전맨"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_35_Content"
     }
    },
    {
@@ -3738,6 +4437,9 @@
      "zh-cn": "球场拳王",
      "ja": "球場の拳王",
      "ko": "코트 복서"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_37_Content"
     }
    },
    {
@@ -3751,6 +4453,9 @@
      "zh-cn": "这不是一幅画",
      "ja": "これは絵画ではない",
      "ko": "한 폭의 그림이 아니야"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_43_Content"
     }
    },
    {
@@ -3760,10 +4465,13 @@
     "anomaly": null,
     "names": {
      "en": "Plot Hole Repair Project",
-     "zh-tw": "腦洞修復工程",
+     "zh-tw": "腦洞補完計畫",
      "zh-cn": "脑洞修复工程",
      "ja": "脳内ホール修復工事",
      "ko": "상상력 복구 프로젝트"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_44_Content"
     }
    },
    {
@@ -3777,6 +4485,9 @@
      "zh-cn": "谁家漏水",
      "ja": "水漏れはどこの家",
      "ko": "어디서 물이 샌 거야"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_42_Content"
     }
    },
    {
@@ -3790,6 +4501,9 @@
      "zh-cn": "天弃之子",
      "ja": "見放された子",
      "ko": "버려진 날씨의 아이"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_38_Content"
     }
    },
    {
@@ -3803,6 +4517,9 @@
      "zh-cn": "幽灵大道狂野拉力赛",
      "ja": "幽霊通り狂乱ラリー",
      "ko": "유령 거리 와일드 랠리 경주"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_32_Content"
     }
    },
    {
@@ -3816,6 +4533,9 @@
      "zh-cn": "伤心的熊不流泪",
      "ja": "悲しきクマは泣かず",
      "ko": "슬퍼도 안 운다곰"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_34_Content"
     }
    },
    {
@@ -3829,6 +4549,9 @@
      "zh-cn": "派对拳王",
      "ja": "パーティー拳王",
      "ko": "파티 복서"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_36_Content"
     }
    },
    {
@@ -3842,6 +4565,9 @@
      "zh-cn": "换个角度？",
      "ja": "角度変えてみる？",
      "ko": "다른 각도로?"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_40_Content"
     }
    },
    {
@@ -3855,6 +4581,9 @@
      "zh-cn": "盛情难却",
      "ja": "熱烈な歓迎",
      "ko": "거절할 수 없는 호의"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_49_Content"
     }
    },
    {
@@ -3868,6 +4597,9 @@
      "zh-cn": "深蓝之恸",
      "ja": "深藍の嘆き",
      "ko": "깊은 비탄"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_41_Content"
     }
    },
    {
@@ -3881,6 +4613,9 @@
      "zh-cn": "毛线球还是方斯？",
      "ja": "毛糸玉、それともファンス？",
      "ko": "털 뭉치 or 폰즈?"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_46_Content"
     }
    },
    {
@@ -3894,6 +4629,9 @@
      "zh-cn": "唤孤归",
      "ja": "孤児を呼ぶ者",
      "ko": "고독한 영혼 소환"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_50_Content"
     }
    },
    {
@@ -3907,6 +4645,9 @@
      "zh-cn": "去看电影吧",
      "ja": "映画を見に行こう",
      "ko": "영화 보러 가자"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_51_Content"
     }
    },
    {
@@ -3920,6 +4661,9 @@
      "zh-cn": "后青春期的书",
      "ja": "ポスト・アドレセンスの書",
      "ko": "어른이 되지 못한 책"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_54_Content"
     }
    },
    {
@@ -3933,6 +4677,9 @@
      "zh-cn": "双花并蒂",
      "ja": "ツイン・ブロッサム",
      "ko": "쌍생화"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_57_Content"
     }
    },
    {
@@ -3946,6 +4693,9 @@
      "zh-cn": "提灯夜行",
      "ja": "幻灯夜行",
      "ko": "등불 야행"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_58_Content"
     }
    },
    {
@@ -3959,6 +4709,9 @@
      "zh-cn": "童话战役",
      "ja": "メルヘン戦役",
      "ko": "동화 전쟁"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_59_Content"
     }
    },
    {
@@ -3968,10 +4721,13 @@
     "anomaly": "scarlet-phantom",
     "names": {
      "en": "Finale: Da Capo",
-     "zh-tw": "終幕：從頭反復",
+     "zh-tw": "終幕：從頭反覆",
      "zh-cn": "终幕：从头反复",
      "ja": "終焉のロンド",
      "ko": "종막: 다시 처음으로"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_60_Content"
     }
    },
    {
@@ -3985,6 +4741,9 @@
      "zh-cn": "小鹿当家",
      "ja": "子鹿の奮闘記",
      "ko": "길 잃은 사슴"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_56_Content"
     }
    },
    {
@@ -3998,6 +4757,9 @@
      "zh-cn": "沉水之扉",
      "ja": "水葬の扉",
      "ko": "침수된 문"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_55_Content"
     }
    },
    {
@@ -4007,10 +4769,13 @@
     "anomaly": null,
     "names": {
      "en": "Last Bus Out",
-     "zh-tw": "末班公交之夜",
+     "zh-tw": "末班公車之夜",
      "zh-cn": "末班公交之夜",
      "ja": "最終バスの夜",
      "ko": "막차의 밤"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_61_Content"
     }
    },
    {
@@ -4024,6 +4789,9 @@
      "zh-cn": "平凡的美梦",
      "ja": "夢中エキストラ",
      "ko": "소소한 꿈"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_63_Content"
     }
    },
    {
@@ -4037,6 +4805,9 @@
      "zh-cn": "镜中世界的小人国",
      "ja": "鏡の国の小人たち",
      "ko": "거울 너머의 소인국"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_62_Content"
     }
    },
    {
@@ -4050,6 +4821,9 @@
      "zh-cn": "诡乐屋不打烊",
      "ja": "鬼行便",
      "ko": "스푸키 하우스는 오늘도 영업 중"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Achievement/explore_64_Content"
     }
    }
   ],
@@ -4127,6 +4901,10 @@
      "ko": {
       "title": "블랙잭Ⅰ",
       "desc": "「21의 선물」 누적 1개 오픈"
+     },
+     "tw_from": {
+      "title": "everness",
+      "desc": "everness"
      }
     }
    },
@@ -4152,6 +4930,10 @@
      "ko": {
       "title": "블랙잭Ⅱ",
       "desc": "「21의 선물」 누적 10개 오픈"
+     },
+     "tw_from": {
+      "title": "everness",
+      "desc": "everness"
      }
     }
    },
@@ -4177,6 +4959,10 @@
      "ko": {
       "title": "블랙잭Ⅲ",
       "desc": "「21의 선물」 누적 50개 오픈"
+     },
+     "tw_from": {
+      "title": "everness",
+      "desc": "everness"
      }
     }
    },
@@ -4202,6 +4988,10 @@
      "ko": {
       "title": "33729Ⅰ",
       "desc": "「레로레로 전화부스」 1개 해제"
+     },
+     "tw_from": {
+      "title": "everness",
+      "desc": "everness"
      }
     }
    },
@@ -4227,6 +5017,10 @@
      "ko": {
       "title": "33729Ⅱ",
       "desc": "「레로레로 전화부스」 5개 해제"
+     },
+     "tw_from": {
+      "title": "nte:id:ST_Achievement/explore_20_Title",
+      "desc": "nte:id:ST_Achievement/explore_20_Content"
      }
     }
    },
@@ -4252,6 +5046,10 @@
      "ko": {
       "title": "33729Ⅲ",
       "desc": "「레로레로 전화부스」 10개 해제"
+     },
+     "tw_from": {
+      "title": "everness",
+      "desc": "everness"
      }
     }
    },
@@ -4277,6 +5075,10 @@
      "ko": {
       "title": "365리의 여정",
       "desc": "미다스 아크 공방 꼭대기의 레로레로 전화부스 해제"
+     },
+     "tw_from": {
+      "title": "nte:id:ST_Achievement/interest_35_Title",
+      "desc": "nte:id:ST_Achievement/interest_35_Content"
      }
     }
    },
@@ -4302,6 +5104,10 @@
      "ko": {
       "title": "보물상자 마스터",
       "desc": "보물상자 누적 100회 열기."
+     },
+     "tw_from": {
+      "title": "nte:id:ST_Achievement/Play_51_Title",
+      "desc": "nte:id:ST_Achievement/Play_51_Content"
      }
     }
    },
@@ -4327,6 +5133,10 @@
      "ko": {
       "title": "길 가다 주웠어, 1폰즈",
       "desc": "치안소에 「분실물」 10개 전달"
+     },
+     "tw_from": {
+      "title": "nte:id:ST_Achievement/Life_79_Title",
+      "desc": "nte:id:ST_Achievement/Life_79_Content"
      }
     }
    },
@@ -4352,6 +5162,10 @@
      "ko": {
       "title": "정직한 양심",
       "desc": "치안소에 「분실물」 50개 전달"
+     },
+     "tw_from": {
+      "title": "nte:id:ST_Achievement/Life_80_Title",
+      "desc": "nte:id:ST_Achievement/Life_80_Content"
      }
     }
    },
@@ -4377,6 +5191,10 @@
      "ko": {
       "title": "빛나는 인성",
       "desc": "치안소에 「분실물」 100개 전달"
+     },
+     "tw_from": {
+      "title": "nte:id:ST_Achievement/Life_81_Title",
+      "desc": "nte:id:ST_Achievement/Life_81_Content"
      }
     }
    }
@@ -4401,6 +5219,10 @@
      "ja": "ヘテロシティ",
      "ko": "헤테로 시티"
     },
+    "tw_from": {
+     "name": "nte:id:ST_AbyssBattle/boss_09_BP",
+     "place": "nte:text:ST_Item/city_01_name"
+    },
     "anomaly": "black-tome",
     "weakness": "CHAOS",
     "pixels": 60,
@@ -4411,7 +5233,8 @@
       "zh-tw": "妄想彼端的一頁",
       "zh-cn": "妄想彼端的一页",
       "ja": "妄想の向こうのワンページ",
-      "ko": "망상 저편의 한 페이지"
+      "ko": "망상 저편의 한 페이지",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -4485,6 +5308,10 @@
      "ja": "ヘテロシティ",
      "ko": "헤테로 시티"
     },
+    "tw_from": {
+     "name": "nte:id:ST_AbyssBattle/Boss_07_BP",
+     "place": "nte:text:ST_Item/city_01_name"
+    },
     "anomaly": null,
     "weakness": "INCANTATION",
     "pixels": 60,
@@ -4495,7 +5322,8 @@
       "zh-tw": "傾訴花種",
       "zh-cn": "倾诉花种",
       "ja": "語らいの花種",
-      "ko": "고백의 꽃씨"
+      "ko": "고백의 꽃씨",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -4579,6 +5407,10 @@
      "ja": "ヘテロシティ",
      "ko": "헤테로 시티"
     },
+    "tw_from": {
+     "name": "nte:id:ST_AbyssBattle/Boss_15_BP",
+     "place": "nte:text:ST_Item/city_01_name"
+    },
     "anomaly": "beat-king",
     "weakness": "PSYCHE",
     "pixels": 60,
@@ -4589,7 +5421,8 @@
       "zh-tw": "水月色Pick",
       "zh-cn": "水月色拨片",
       "ja": "水月色のピック",
-      "ko": "워터문 피크"
+      "ko": "워터문 피크",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -4663,6 +5496,10 @@
      "ja": "オウム貝トンネル",
      "ko": "노틸러스 터널"
     },
+    "tw_from": {
+     "name": "nte:text:ST_ActorName/boss_19_Name",
+     "place": "nte:text:ST_MapAreaDetails/Map_Area00506"
+    },
     "anomaly": "sea-prisoner",
     "weakness": "NATURE",
     "pixels": 60,
@@ -4673,7 +5510,8 @@
       "zh-tw": "海之淚",
       "zh-cn": "海之泪",
       "ja": "海の涙",
-      "ko": "바다의 눈물"
+      "ko": "바다의 눈물",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -4757,6 +5595,10 @@
      "ja": "ヘテロシティ",
      "ko": "헤테로 시티"
     },
+    "tw_from": {
+     "name": "nte:id:ST_AbyssBattle/Boss_08_BP",
+     "place": "nte:text:ST_Item/city_01_name"
+    },
     "anomaly": null,
     "weakness": "NATURE",
     "pixels": 60,
@@ -4767,7 +5609,8 @@
       "zh-tw": "斑斕的票根",
       "zh-cn": "斑斓的票根",
       "ja": "色鮮やかな半券",
-      "ko": "알록달록 티켓 조각"
+      "ko": "알록달록 티켓 조각",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -4841,6 +5684,10 @@
      "ja": "ヘテロシティ",
      "ko": "헤테로 시티"
     },
+    "tw_from": {
+     "name": "nte:id:ST_AbyssBattle/boss_33_BP",
+     "place": "nte:text:ST_Item/city_01_name"
+    },
     "anomaly": "nestbound-bird",
     "weakness": "COSMOS",
     "pixels": 60,
@@ -4851,7 +5698,8 @@
       "zh-tw": "護巢殘片",
       "zh-cn": "护巢残片",
       "ja": "巣籠りの残片",
-      "ko": "둥지 수호 조각"
+      "ko": "둥지 수호 조각",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -4935,6 +5783,10 @@
      "ja": "ヘテロシティ",
      "ko": "헤테로 시티"
     },
+    "tw_from": {
+     "name": "nte:text:ST_ActorName/boss_13_Name",
+     "place": "nte:text:ST_Item/city_01_name"
+    },
     "anomaly": "headless-rider",
     "weakness": "PSYCHE",
     "pixels": 60,
@@ -4945,7 +5797,8 @@
       "zh-tw": "上膛騎士火星塞",
       "zh-cn": "上膛骑士火花塞",
       "ja": "ナイトプラグ装填",
-      "ko": "장전한 기사의 점화 플러그"
+      "ko": "장전한 기사의 점화 플러그",
+      "tw_from": "everness"
      }
     },
     "characters": [
@@ -5041,6 +5894,10 @@
      "ko": "초록 벽 언덕"
     },
     "pixels": 60,
+    "tw_from": {
+     "name": "page",
+     "place": "nte:text:ST_MapAreaDetails/Map_SubArea00101"
+    },
     "materials": [
      {
       "id": "weeklycloneboss_a01_01",
@@ -5049,7 +5906,8 @@
        "zh-tw": "好狗狗印章",
        "zh-cn": "好狗狗印章",
        "ja": "ワンワンスタンプ",
-       "ko": "착한 강아지 도장"
+       "ko": "착한 강아지 도장",
+       "tw_from": "everness"
       },
       "characters": [
        {
@@ -5171,7 +6029,8 @@
        "zh-tw": "好狗狗的毛茸茸",
        "zh-cn": "好狗狗的毛茸茸",
        "ja": "ワンワンのモフ毛",
-       "ko": "착한 강아지의 솜털"
+       "ko": "착한 강아지의 솜털",
+       "tw_from": "everness"
       },
       "characters": []
      },
@@ -5182,7 +6041,8 @@
        "zh-tw": "蒲公英的通行證",
        "zh-cn": "蒲公英的通行证",
        "ja": "タンポポの通行証",
-       "ko": "단델리온 통행증"
+       "ko": "단델리온 통행증",
+       "tw_from": "everness"
       },
       "characters": []
      }
@@ -5205,6 +6065,10 @@
      "ko": "탈린 거리"
     },
     "pixels": 60,
+    "tw_from": {
+     "name": "page",
+     "place": "nte:text:ST_MapAreaDetails/Map_Area00502"
+    },
     "materials": [
      {
       "id": "weeklycloneboss_a02_01",
@@ -5213,7 +6077,8 @@
        "zh-tw": "名為炫耀的裙擺",
        "zh-cn": "名为炫耀的裙袂",
        "ja": "誇らしげな裳裾",
-       "ko": "휘날리는 드레스 자락"
+       "ko": "휘날리는 드레스 자락",
+       "tw_from": "everness"
       },
       "characters": [
        {
@@ -5325,7 +6190,8 @@
        "zh-tw": "名為尊貴的冠冕",
        "zh-cn": "名为尊贵的冠冕",
        "ja": "高貴な王冠",
-       "ko": "존귀한 크라운"
+       "ko": "존귀한 크라운",
+       "tw_from": "everness"
       },
       "characters": []
      },
@@ -5336,7 +6202,8 @@
        "zh-tw": "名為顯赫的權杖",
        "zh-cn": "名为显赫的权杖",
        "ja": "輝かしい王杖",
-       "ko": "명망의 지팡이"
+       "ko": "명망의 지팡이",
+       "tw_from": "everness"
       },
       "characters": []
      }
@@ -5359,6 +6226,10 @@
      "ko": "흰꼬리 산악 도로"
     },
     "pixels": 60,
+    "tw_from": {
+     "name": "page",
+     "place": "nte:text:ST_MapAreaDetails/Map_Area00307"
+    },
     "materials": [
      {
       "id": "weeklycloneboss_a03_01",
@@ -5367,7 +6238,8 @@
        "zh-tw": "記憶的永恆",
        "zh-cn": "记忆的永恒",
        "ja": "記憶の固執",
-       "ko": "기억의 영속성"
+       "ko": "기억의 영속성",
+       "tw_from": "everness"
       },
       "characters": [
        {
@@ -5415,6 +6287,10 @@
     },
     "place": null,
     "pixels": null,
+    "tw_from": {
+     "name": "page",
+     "place": null
+    },
     "materials": [
      {
       "id": "weeklycloneboss_a04_01",
@@ -5423,7 +6299,8 @@
        "zh-tw": "空心花籽",
        "zh-cn": "空心花籽",
        "ja": "ココロのタネ",
-       "ko": "속 빈 꽃씨"
+       "ko": "속 빈 꽃씨",
+       "tw_from": "everness"
       },
       "characters": [
        {
@@ -5519,11 +6396,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -5616,6 +6493,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/BObⅡM-3412_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_pinpaijinianri1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
+     ]
     }
    },
    {
@@ -5685,11 +6574,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -5781,6 +6670,18 @@
        "difficulty": 6,
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
+     ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/Boss33_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_youchaoniao1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
      ]
     }
    },
@@ -5948,6 +6849,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/RainLiyuuQi_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_tianqizhizi1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon"
+     ]
     }
    },
    {
@@ -6114,6 +7027,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/PaperCastle_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_PaperCastle01",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon"
+     ]
     }
    },
    {
@@ -6183,11 +7108,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -6279,6 +7204,18 @@
        "difficulty": 6,
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
+     ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/Boss08_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_bandie1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
      ]
     }
    },
@@ -6446,6 +7383,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/PObⅡS-39_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_chaoyinsutuya1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon"
+     ]
     }
    },
    {
@@ -6612,6 +7561,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/HeheBear_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_miwuzuizong1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon"
+     ]
     }
    },
    {
@@ -6681,11 +7642,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，減少1層「追獵」並增加3層「COMBO」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，減少1層「追獵」並增加3層「COMBO」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，減少1層「追獵」並增加3層「COMBO」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，減少1層「追獵」並增加3層「COMBO」。"
       }
      ]
     },
@@ -6778,6 +7739,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소하며, 「콤보」를 3중첩 획득한다."
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/Boombox_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_lvdongdashi1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss_BoomBox",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss_BoomBox"
+     ]
     }
    },
    {
@@ -6847,11 +7820,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -6944,6 +7917,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/Anomaly0118_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_tieyuqiangxi1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
+     ]
     }
    },
    {
@@ -7013,11 +7998,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -7110,6 +8095,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:/buff_fork_jingmotingyuan_name",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_jingmotingyuan1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
+     ]
     }
    },
    {
@@ -7179,11 +8176,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -7275,6 +8272,18 @@
        "difficulty": 6,
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
+     ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/C-7111Ob_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_heizhishu1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
      ]
     }
    },
@@ -7442,6 +8451,18 @@
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승한다(최대 100%).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)"
       }
      ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/PObⅡS-1113_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_hechushiguixiang1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon",
+      "nte:text:ST_Ui/AdvVisionDesc_Mon"
+     ]
     }
    },
    {
@@ -7511,11 +8532,11 @@
       },
       {
        "difficulty": 5,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       },
       {
        "difficulty": 6,
-       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊回覆20%生命值，並減少1層「追獵」。"
+       "text": "「超限」：戰鬥開始3分鐘後：敵方攻擊力每10秒提升10%；全隊角色攻擊力每10秒提升10%，最多100%；全隊每2秒損失5%最大生命值，最低降至最大生命值的20%。\n「瞬華」：每次觸發極限閃避後當前角色攻擊力提升20%，持續10秒。\n「獵眸」：敵方每次攻擊命中後獲得1層「追獵」，每層「追獵」提高敵方10%攻擊力。\n「完美律動」：承軌反擊成功時全隊恢復20%生命值，並減少1層「追獵」。"
       }
      ]
     },
@@ -7607,6 +8628,18 @@
        "difficulty": 6,
        "text": "「초월」: 전투 시작 3분 후, 적의 공격력이 10초마다 10%씩 상승, 전체 파티원의 공격력이 10초마다 10%씩 상승(최대 100%), 전체 파티원의 HP가 2초마다 최대 HP의 5%씩 감소한다(최대 HP의 20%까지만 감소).\n「찰나의 시간」: 극한 회피 발동 시 현재 캐릭터의 공격력이 20% 상승한다. (10초 지속)\n「헌터의 눈」: 적의 공격이 명중할 때마다 해당 적은 「추적」 1중첩 획득되며, 「추적」 1중첩당 적의 공격력이 10% 증가한다.\n「완벽한 리듬」: 반격기 시전 성공 시 전체 파티원은 HP를 20% 회복하고, 「추적」이 1중첩 감소한다."
       }
+     ]
+    },
+    "tw_from": {
+     "name": "nte:text:ST_VisionArchives/Mammon_NickName",
+     "enemy": "nte:text:ST_Ui/DT_AdvVision_mamen1",
+     "rules": [
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/DT_AdvVision_wuyixiangjizhi",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss",
+      "nte:text:ST_Ui/AdvVisionDesc_Boss"
      ]
     }
    }

@@ -48,6 +48,8 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/594529
   - title: 'Everness, 아이템 페이지(번체 중국어, 예: 고백의 꽃씨, 2026-12-09 확인)'
     url: https://everness.info/zh-Hant/items/Worldboss_material_01
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 이상 추적

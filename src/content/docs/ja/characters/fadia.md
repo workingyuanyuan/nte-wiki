@@ -44,6 +44,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1039.json
   - title: nanoka.cc ゲームデータ1.5.4、キャラクターファイル（韓国語）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1039.json
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![ファルディーヤの公式キャラクターアート：長い紫の髪に暗い色のドレスを着た女性](/art/characters/fadia.webp)

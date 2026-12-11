@@ -6,7 +6,7 @@ aliases:
   - 가구
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: 6
 sources:
@@ -20,6 +20,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
   - title: 'Everness, item pages in Traditional Chinese (example: Rosen Intent, read 2026-12-09)'
     url: https://everness.info/zh-Hant/items/Flower_001
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## Seating

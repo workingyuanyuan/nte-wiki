@@ -15,21 +15,28 @@ pnpm scout read <BV id>   # a guide's description, tags, pinned comment with its
 # game text from records (after any zh-tw change, in this order; no slug = everything)
 python3 pipeline/fetch_nanoka.py                                              # nanoka.cc files to pipeline/cache/
 CHROMIUM=<chrome-headless-shell> node pipeline/fetch_everness.mjs $(python3 pipeline/everness_keys.py)   # Traditional Chinese
+python3 pipeline/nte_assets.py                                                # NTE_Assets zh-Hant and zh-Hans game.json at the pinned commit, once
 python3 pipeline/build_records.py [slug ...]                                  # records/
 python3 pipeline/build_records.py --voices [slug ...]                         # records/voices/
 uv run --with opencc-python-reimplemented pipeline/build_records.py --monsters   # records/anomalies.json (after fetch_nanoka.py --monsters)
 uv run --with opencc-python-reimplemented pipeline/build_records.py --lists      # records/lists.json (after fetch_nanoka.py --lists and fetch_everness.mjs)
 uv run --with opencc-python-reimplemented scripts/to-zh-cn.py
 uv run --with opencc-python-reimplemented pipeline/build_records.py --systems    # records/systems.json (system_pages.py --fetch first fetches the DT_AdvVision files)
-python3 pipeline/minigame_pages.py --record                                    # records/minigames.json (--keys: its item keys, already in everness_keys.py)
+uv run --with opencc-python-reimplemented pipeline/minigame_pages.py --record   # records/minigames.json (--keys: its item keys, already in everness_keys.py)
 python3 pipeline/endgame_pages.py --records                                    # records/endgame.json
 python3 pipeline/build_pages.py [slug ...]
 uv run --with opencc-python-reimplemented pipeline/build_community.py         # records/community/ -> community/ in every language (after to-zh-cn.py)
+uv run --with opencc-python-reimplemented pipeline/check_nte_hant.py          # every zh-tw string from NTE_Assets against the mapping rule; counts per kind
 ```
+
+## Traditional Chinese game text
+
+- Each string comes from the first of: everness.info's page (`fetch_everness.mjs`), the `zh-Hant` text of NTE_Assets at the commit in `nte_assets.py` (`COMMIT`, whose message is the game data version), the Simplified text converted with OpenCC `s2twp` and the Taiwan names of the pages (`build_records.to_tw`). `build_records.tw_text` picks it and writes where from in the record's `tw_from` (`everness`, `nte:<id|text>:<key>`, `page`, `opencc`); each run prints the strings NTE_Assets refused and why. A page that shows NTE_Assets text cites the file in every language, and the zh-tw caveat names converted text only where some is.
+- A new game data version: move `COMMIT` and `VERSION` in `nte_assets.py` to the NTE_Assets commit whose message is that version, if there is one; otherwise strings whose Simplified text changed fall back to conversion.
 
 ## Hand-written sections inside script pages
 
-- `systems/exploration`: `system_pages.py` writes the commissions by district (from `achievement.json`; `DISTRICT_OF` gives each one's district and an assertion fails for a commission without one), the collectibles (`COLLECT`) and the collectible achievements (`COLLECT_ACH`). The hand-written section on finding and completing commissions sits between the district table and the collectibles and defines the notes the table cites (`NTS_NOTE`), so those notes stay defined. `Lost_wallet` is in `NO_EVERNESS`: everness.info's page under that key holds a later item, so its Traditional Chinese is converted from Simplified.
+- `systems/exploration`: `system_pages.py` writes the commissions by district (from `achievement.json`; `DISTRICT_OF` gives each one's district and an assertion fails for a commission without one), the collectibles (`COLLECT`) and the collectible achievements (`COLLECT_ACH`). The hand-written section on finding and completing commissions sits between the district table and the collectibles and defines the notes the table cites (`NTS_NOTE`), so those notes stay defined. `Lost_wallet` is in `NO_EVERNESS`: everness.info's page under that key holds a later item, so its Traditional Chinese is taken as for an item without an everness.info page.
 - `systems/progression`: the Hunter Level section (label `hunter_h`) is hand-written; `set_desc_section` keeps it after the item-description table and `item_names` skips it.
 - `everness_keys.py` needs `pipeline/cache/1.5.4/weapon.json`, which `fetch_nanoka.py` does not fetch at present.
 

@@ -42,6 +42,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1055.json
   - title: nanoka.cc 游戏资料 1.5.4，角色档案（韩文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1055.json
+  - title: NTE_Assets，游戏文字（繁体中文，Localization/zh-Hant，commit c457cb6，游戏版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![九原的官方角色图：留着浅色长发、戴着紫色宽檐帽并身穿黑紫色连衣裙的女子](/art/characters/jiuyuan.webp)

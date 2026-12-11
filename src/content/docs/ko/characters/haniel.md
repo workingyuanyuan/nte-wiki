@@ -47,6 +47,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1020.json
   - title: nanoka.cc 게임 데이터 1.5.4, 한국어 캐릭터 파일
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1020.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8, 캐릭터 목록(상시 보드와 한정 보드)
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, 배너 페이지(상시 배너)

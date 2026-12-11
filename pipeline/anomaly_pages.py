@@ -3,15 +3,17 @@
 #   - anomalies/index.md       the anomaly commissions of the monster list, with code, difficulty and anomaly
 #   - anomalies/<slug>.md      one page per anomaly file: its facts, the quotation and every part of the file
 #   - anomalies/enemies.md     the enemy manual: every entry, by kind
-# Traditional Chinese is the record's conversion of the Simplified text; every other language
-# is the game's own edition.
+# Traditional Chinese is the game's zh-Hant text from NTE_Assets where the record took it from there,
+# else the record's conversion of the Simplified text (build_records.tw_text); every other language
+# is the game's own edition. A page that shows text from NTE_Assets cites it in every language, and its
+# Traditional Chinese caveat says that the text is converted only when some of it is.
 
 import json
 import os
 import re
 import sys
 
-from build_pages import DOCS, LANGS, PREFIX, TODAY, L, cells, md_escape, paragraphs, table_rows, write_archive, yaml_str
+from build_pages import DOCS, LANGS, align_dates, PREFIX, TODAY, L, cells, md_escape, nte_source, paragraphs, table_rows, taiwan_share, tw_origins, write_archive, yaml_str
 
 AL = {
     'en': dict(
@@ -111,8 +113,11 @@ def sources(lang, files, rec):
     return out
 
 
-def frontmatter(lang, titles, desc, rec, src, order, hide=False):
+def frontmatter(lang, titles, desc, rec, src, order, objs, hide=False):
+    # objs: the record objects whose Traditional Chinese text the page shows.
     lab = {**L[lang], **AL[lang]}
+    if tw_origins(*objs)['nte']:
+        src = src + [nte_source(lang)]
     fm = ['---', 'title: ' + yaml_str(titles[lang]), 'description: ' + yaml_str(desc), 'aliases:']
     seen = {titles[lang]}
     for k in LANGS:
@@ -120,7 +125,7 @@ def frontmatter(lang, titles, desc, rec, src, order, hide=False):
             fm.append('  - ' + yaml_str(titles[k]))
             seen.add(titles[k])
     fm += ['appliesTo: ' + yaml_str(lab['applies'].format(v=rec['version'])),
-           'caveat: ' + yaml_str(AL['zh-tw']['caveat'] if lang == 'zh-tw' else L[lang]['caveat']),
+           'caveat: ' + yaml_str(AL['zh-tw']['caveat'] if lang == 'zh-tw' and taiwan_share(*objs) < 1 else L[lang]['caveat']),
            f'lastVerified: {TODAY}']
     if hide:
         fm.append('hideAnswer: true')
@@ -137,8 +142,9 @@ def index_page(rec, lang):
     ex = rec['anomalies'][0]
     src = [(lab['src_list'].format(v=rec['version']), f'{base}/monster.json')]
     src += [(lab['src_ax'].format(v=rec['version'], lang=L[lang]['langs'][k], name=ex[lang]['name']), f"{base}/{SRC[k]}/monster/{ex['file']}.json") for k in ['en', 'zh-cn', 'ja', 'ko']]
-    fm = frontmatter(lang, titles, lab['index_desc'].format(n=len(rec['commissions']), a=len(rec['anomalies'])), rec, src, 0)
     enemies = {e['id']: e for e in rec['enemies']}
+    shown = [x for c in rec['commissions'] for x in (c, rec['by_id'].get(c['anomaly']) or enemies.get(c['enemy']) or {})]
+    fm = frontmatter(lang, titles, lab['index_desc'].format(n=len(rec['commissions']), a=len(rec['anomalies'])), rec, src, 0, shown)
     rows = [f"| {lab['code']} | {lab['commission']} | {lab['difficulty']} | {lab['anomaly']} |", '| --- | --- | --- | --- |']
     for c in rec['commissions']:
         # The anomaly: its file's page, else its enemy manual entry, else none in the game data.
@@ -154,7 +160,8 @@ def anomaly_page(rec, a, lang, enemy, drop):
     titles = {k: a[k]['name'] for k in LANGS}
     cs = [c for c in rec['commissions'] if c['anomaly'] == a['id']]
     files = [(a[lang]['name'], a['file'])] + [(c[lang]['name'], c['file']) for c in cs if c['file'] != a['file']]
-    fm = frontmatter(lang, titles, lab['page_desc'].format(name=a[lang]['name'], code=a[lang]['code']), rec, sources(lang, files, rec), 2, hide=True)
+    fm = frontmatter(lang, titles, lab['page_desc'].format(name=a[lang]['name'], code=a[lang]['code']), rec, sources(lang, files, rec), 2,
+                     [a, *cs, enemy or {}], hide=True)
     rows = [f"| {lab['fact']} | {lab['value']} |", '| --- | --- |',
             f"| {lab['code']} | {md_escape(a[lang]['code'])} |",
             f"| {lab['permission']} | {md_escape(a[lang]['permission'])} |",
@@ -188,7 +195,7 @@ def manual_page(rec, lang, anomaly_of, drop):
     src = [(lab['src_list'].format(v=rec['version']), f'{base}/monster.json')]
     src += [(lab['src_ex'].format(v=rec['version'], lang=L[lang]['langs'][k], name=ex[lang]['name']), f"{base}/{SRC[k]}/monster/{ex['id']}.json") for k in ['en', 'zh-cn', 'ja', 'ko']]
     desc = lab['manual_desc'].format(n=len(es), b=n['WeeklyBoss'] + n['Boss'], e=n['Elite'], c=n['Normal'])
-    fm = frontmatter(lang, titles, desc, rec, src, 1)
+    fm = frontmatter(lang, titles, desc, rec, src, 1, [*es, *(rec['by_id'].get(anomaly_of(e)) or {} for e in es)])
     heads = dict(lab['kinds'])
     for k, name in ACTIVITY.items():
         heads[k] = next(d[lang][0] for d in drop.values() if d['activity'] == name)
@@ -243,4 +250,6 @@ def build_anomalies():
         write_archive(f'{d}/enemies.md', manual_page(rec, lang, anomaly_of, drop))
         for a in rec['anomalies']:
             write_archive(f"{d}/{a['slug']}.md", anomaly_page(rec, a, lang, enemy_of.get(a['id']), drop.get(a['en']['name'])))
+    for f in ['index.md', 'enemies.md', *(a['slug'] + '.md' for a in rec['anomalies'])]:
+        align_dates(f'anomalies/{f}')
     print(len(rec['anomalies']), 'anomaly pages and the enemy manual written per language')

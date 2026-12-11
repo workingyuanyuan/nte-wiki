@@ -1,8 +1,8 @@
 # The items of the mini-games on systems/minigames: their names, uses and descriptions as the game
 # writes them, one table per mini-game under the page's last section, in each language.
 # English, Simplified Chinese, Japanese and Korean come from the nanoka.cc item files; Traditional
-# Chinese from everness.info's item pages (pipeline/fetch_everness.mjs), else converted from the
-# Simplified text as for the item lists (pipeline/build_records.py --lists).
+# Chinese from everness.info's item pages (pipeline/fetch_everness.mjs), else from NTE_Assets, else
+# converted from the Simplified text, as for the item lists (build_records.tw_text).
 #
 #   python3 pipeline/minigame_pages.py --keys     # item ids, for fetch_everness.mjs --items
 #   uv run --with opencc-python-reimplemented pipeline/minigame_pages.py --record   # records/minigames.json
@@ -23,7 +23,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, example, md_escape, section, set_source  # noqa: E402
+from build_pages import DOCS, LANGS, PREFIX, example, md_escape, section, set_nte_source, set_source, tw_origins  # noqa: E402
 
 PAGE = 'systems/minigames.md'
 RECORD = 'records/minigames.json'
@@ -90,7 +90,7 @@ def keys():
 
 def record():
     from opencc import OpenCC
-    from build_records import BASE, CACHE, EVERNESS, NANOKA, VERSION, clean, load, to_tw, tw_glossary
+    from build_records import BASE, CACHE, EVERNESS, NANOKA, VERSION, clean, everness_item, item_tw, load, tw_glossary
     cc, gloss = OpenCC('s2twp'), tw_glossary()
     data = {lang: {i['id']: i for i in load(os.path.join(CACHE, src, 'item.json')).values()} for lang, src in NANOKA.items()}
     groups, read = {}, {}
@@ -102,20 +102,16 @@ def record():
                 d = data[lang][key]
                 o[lang] = {'name': clean(d['name']), 'use': clean(d['context'] or ''), 'text': clean(d['description'] or '')}
             z = o['zh-cn']
-            tw = {f: to_tw(z[f], cc, gloss) for f in ('name', 'use', 'text')}
             ep = os.path.join(EVERNESS, key + '.json')
+            have = None
             if os.path.exists(ep):
                 # As for the item lists: the page's first text line is the use when the item has one.
                 e = load(ep)
-                if e.get('noUse'):
-                    tw.update(name=e['name'], text=e['description'] or tw['text'])
-                else:
-                    body = [x for x in [e['use'], *e['description'].split('\n')] if x]
-                    use, text = (body[0], body[1:]) if z['use'] else ('', body)
-                    tw.update(name=e['name'], use=use, text='\n'.join(text))
-                tw.update(url=e['url'], read=e['read'])
+                have = everness_item(e, z)
                 read[key] = {'url': e['url'], 'read': e['read']}
-            o['zh-tw'] = tw
+            o['zh-tw'], o['tw_from'] = item_tw(z, data['zh-cn'][key], key, cc, gloss, 'minigames', have)
+            if have:
+                o['zh-tw'].update(url=e['url'], read=e['read'])
             rows.append(o)
         groups[g] = rows
     return {'version': VERSION, 'sources': {lang: f'{BASE}/{src}/item.json' for lang, src in NANOKA.items()},
@@ -155,6 +151,7 @@ def build_minigames():
         md = md.rstrip('\n') + f"\n\n## {lab['h']}\n\n" + '\n\n'.join(parts) + '\n'
         ex = next((example(r, lang) for rows in rec['groups'].values() for r in rows if 'url' in r['zh-tw']), None)
         md = set_source(md, lang, 'item', ex, drop='items/')
+        md = set_nte_source(md, lang, tw_origins(rec['groups'])['nte'])
         open(path, 'w', encoding='utf-8').write(md)
     print('mini-game items written,', sum(len(r) for r in rec['groups'].values()), 'per language')
 
@@ -166,5 +163,7 @@ if __name__ == '__main__':
         r = record()
         json.dump(r, open(RECORD, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(RECORD + ':', ', '.join(f'{len(v)} {k}' for k, v in r['groups'].items()), '|', len(r['everness']), 'with Traditional Chinese from everness.info')
+        from build_records import nte
+        print(nte().summary())
     else:
         sys.exit('usage: minigame_pages.py --keys | --record')

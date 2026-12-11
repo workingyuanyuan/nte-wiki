@@ -65,6 +65,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1051.json
   - title: nanoka.cc ゲームデータ 1.5.4、女性の姿のキャラクターファイル（韓国語）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1051.json
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Everness、異能者・零の女性の姿のページ（繁体字中国語、声優、2026-11-29 閲覧）
     url: https://everness.info/zh-Hant/espers/1051
   - title: Everness、コスチュームのページ（繁体字中国語、例：プライム・パートナー、2026-11-23取得）

@@ -45,6 +45,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1054.json
   - title: nanoka.cc 게임 데이터 1.5.4, 한국어 캐릭터 파일
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1054.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![다포딜의 공식 캐릭터 일러스트. 파란 브릿지가 들어간 짧은 검은 머리의 여성이 검은 코트를 입고 흰 장갑을 끼고 있다](/art/characters/daffodill.webp)

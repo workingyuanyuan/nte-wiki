@@ -6,7 +6,7 @@ aliases:
   - 가구
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: 6
 sources:
@@ -20,6 +20,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
   - title: Everness、アイテムのページ（繁体字中国語、例：バラ色の気持ち、2026-12-09取得）
     url: https://everness.info/zh-Hant/items/Flower_001
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 椅子・ソファ

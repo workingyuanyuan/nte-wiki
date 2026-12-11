@@ -54,6 +54,8 @@ sources:
     url: https://www.icy-veins.com/neverness-to-everness/items/cabinetkey-102
   - title: Everness，道具頁面（繁體中文，例：嚮導，2026-12-09 讀取）
     url: https://everness.info/zh-Hant/items/PortableVision_Anomaly_058
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 便攜異象
@@ -119,10 +121,10 @@ sources:
 | --- | --- |
 | 橋間地 | 替班龍門、後街拳王、天台拳王、連環爆炸案、赤門[^5]、C的高塔、靈感終結者[^5]、放學後、超音速塗鴉、[鐵馭強襲](/zh-tw/anomalies/headless-rider/) |
 | 未聞浦 | 侵略！章魚拖車！、[品牌紀念日](/zh-tw/anomalies/film-manish/)、C的魔方 |
-| 繪空町 | 未雨綢繆、影像幽宅、血染妖刀[^5]、[音霸魔王](/zh-tw/anomalies/beat-king/)、素徊偶[^5]、噩夢纏身 |
-| 米格爾區 | [消雨祈晴](/zh-tw/anomalies/rain-sweeping-maid/)、[驟雪初霽](/zh-tw/anomalies/rain-sweeping-maid/)、白尾樹環山公路之影、省電俠、球場拳王、這不是一幅畫、腦洞修復工程、誰家漏水 |
+| 繪空町 | 未雨綢繆、影像幽宅、血染妖刀[^5]、[音霸魔王](/zh-tw/anomalies/beat-king/)、素徊偶[^5]、惡夢纏身 |
+| 米格爾區 | [驅雨祈晴](/zh-tw/anomalies/rain-sweeping-maid/)、[驟雪初霽](/zh-tw/anomalies/rain-sweeping-maid/)、白尾樹環山公路之影、省電俠、球場拳王、這不是一幅畫、腦洞補完計畫、誰家漏水 |
 | 新赫蘭德區 | 天棄之子、幽靈大道狂野拉力賽、[傷心的熊不流淚](/zh-tw/anomalies/saddy-teddy/)、派對拳王、換個角度？、盛情難卻、[深藍之慟](/zh-tw/anomalies/sea-prisoner/)、[毛線球還是方斯？](/zh-tw/anomalies/mammon/)、[喚孤歸](/zh-tw/anomalies/nestbound-bird/)、去看電影吧、[後青春期的書](/zh-tw/anomalies/black-tome/) |
-| 泊暮區 | 雙花並蒂、提燈夜行、童話戰役、[終幕：從頭反復](/zh-tw/anomalies/scarlet-phantom/)、小鹿當家、沉水之扉、末班公交之夜、平凡的美夢 |
+| 泊暮區 | 雙花並蒂、提燈夜行、童話戰役、[終幕：從頭反覆](/zh-tw/anomalies/scarlet-phantom/)、小鹿當家、沉水之扉、末班公車之夜、平凡的美夢 |
 | 噗卡樂園 | 鏡中世界的小人國、詭樂屋不打烊 |
 
 ## 尋找與完成委託
@@ -143,7 +145,7 @@ sources:
 | --- | --- | --- |
 | 諭石 | 收集足夠的諭石，可前往魔女之家兌換對應的獎勵。 | 不知前路、難以落地的盲目烏鴉銜著的寶石，無人知曉它們來自何方。有傳言說撿到「諭石」的人會被厄運纏身，倘若不小心撿到也不用在意，位於各地的魔女之家中的「魔女」小姐能夠消弭這份厄運。 |
 | 聆諭水晶 | 可顯示一定範圍內的所有諭石，最多可同時存在3個。 | 那是乾枯眼眶中流下的淚水，加上悔和恨在灰燼中凝聚而成水晶，只有這樣才能看見迷茫的靈魂。 |
-| 遺失的錢包 | 偶然撿到的遺失錢包，開啟使用後獲得方斯，不使用並上交治安所後能夠降低通緝值。 拿走還是上交，這是個問題。 | — |
+| 遺失的錢包 | 偶然撿到的遺失錢包，打開使用後獲得方斯，不使用並上交治安所後能夠降低通緝值。 拿走還是上交，這是個問題。 | — |
 | 善良脆鼠餅 | 能夠轉移巡哨鼠鼠注意力的餅乾，在被通緝時食用，可降低500點通緝值，或可用於治安所商店購買商品。 | — |
 
 ## 收集成就

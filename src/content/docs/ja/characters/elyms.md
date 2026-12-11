@@ -42,6 +42,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1090.json
   - title: nanoka.cc ゲームデータ1.5.4、キャラクターファイル（韓国語）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1090.json
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被・零号攻略组、イェルム攻略動画、Bilibili、簡体字中国語（2026-11-05）
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: Everness、コスチュームのページ（繁体字中国語、例：Y2Kミステリー、2026-11-23取得）
