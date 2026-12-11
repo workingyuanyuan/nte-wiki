@@ -44,6 +44,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1039.json
   - title: nanoka.cc 게임 데이터 1.5.4, 한국어 캐릭터 파일
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1039.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![파디아의 공식 캐릭터 일러스트. 긴 보라색 머리의 여성이 어두운 드레스를 입고 있다](/art/characters/fadia.webp)

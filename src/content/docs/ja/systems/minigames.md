@@ -145,6 +145,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: Everness、アイテムのページ（繁体字中国語、例：ターボノヴァ、2026-12-09取得）
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## シティライフ

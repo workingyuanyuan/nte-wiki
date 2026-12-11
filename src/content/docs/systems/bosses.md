@@ -48,6 +48,8 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/594529
   - title: 'Everness, item pages in Traditional Chinese (example: Confessional Flower Seed, read 2026-12-09)'
     url: https://everness.info/zh-Hant/items/Worldboss_material_01
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## Anomaly Hunts

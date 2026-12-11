@@ -45,6 +45,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1054.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1054.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![達芙蒂爾的官方角色圖：黑色短髮帶有藍色挑染、身穿黑色大衣與白色手套的女子](/art/characters/daffodill.webp)

@@ -37,6 +37,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1036.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1036.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被、零號攻略組，殘虹攻略影片，Bilibili（簡體中文，2026-08-13）
     url: https://www.bilibili.com/video/BV1ksg76LETE/
   - title: Everness，時裝頁面（繁體中文，例：堇色流火，2026-11-23 讀取）
@@ -180,7 +182,7 @@ sources:
 - 「燎原」打到第 4 或第 5 段後，或施放「綽影」後（直接長按普通攻擊，或在「燎原」第 1、2 段後長按），即可施放強化「緋影閃」。[^1]
 - 「綽影」打完可直接銜接「燎原」第 5 段。[^1]「燎原」第 1 段、「綽影」、第 5 段這一套共約 0.7 秒。[^1]
 - 「幻境形態」下每段「魘舞」都會施加 1 層持續傷害，並把目標身上的持續傷害擴散 1 層給附近所有敵人（包含原目標），因此原目標每段獲得 2 層。[^1]
-- 擴散不改變持續傷害原本的疊層機制：[安魂曲](/zh-tw/characters/lacrimosa/)的「噩夢」每層獨立計時，擴散新增的層數不會影響原有層數與其計時。[^1]
+- 擴散不改變持續傷害原本的疊層機制：[安魂曲](/zh-tw/characters/lacrimosa/)的「惡夢」每層獨立計時，擴散新增的層數不會影響原有層數與其計時。[^1]
 - 強化「緋影閃」會額外對敵人施加 5 層持續傷害。[^1]
 - 無論一般或強化「緋影閃」，施放後都會進入「幻境形態」，並把「現實形態」的 25% 增傷帶入「幻境形態」。[^1]
 - 施放「緋影閃」後技能進入 5 秒冷卻；在「幻境形態」下冷卻結束時，技能即為強化「離魂錯」。[^1]

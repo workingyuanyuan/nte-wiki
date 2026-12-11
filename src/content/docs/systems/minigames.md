@@ -145,6 +145,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
   - title: 'Everness, item pages in Traditional Chinese (example: Turbo Nova, read 2026-12-09)'
     url: https://everness.info/zh-Hant/items/Title_RacingRank_001
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## Hethereau Hobbies

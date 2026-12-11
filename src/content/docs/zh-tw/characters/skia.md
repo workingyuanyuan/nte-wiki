@@ -33,6 +33,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1008.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1008.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8，角色列表（常駐棋盤與限定棋盤）
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen，卡池頁面（常駐卡池）
@@ -94,7 +96,7 @@ sources:
 | 覺醒 | 效果 |
 | --- | --- |
 | 排斥變節的規程 | 「獸牙影刺」自動攻擊的傷害倍率提升60%。 |
-| 秩序井然的待辦 | 翳在釋放「變軌技能：潛影追擊」後，使自身的暴擊率提升10%，抗打斷能力提升50%，持續15秒。 |
+| 井然有序的待辦 | 翳在釋放「變軌技能：潛影追擊」後，使自身的暴擊率提升10%，抗打斷能力提升50%，持續15秒。 |
 | 異類處理的草案 | 翳對已被「獸牙影刺」鎖定的目標造成的傷害提升4%。 如果場上僅有一個被「獸牙影刺」鎖定的目標，翳對其造成的傷害額外提升4%。 |
 | 劃定常規的決議 | 「尾追」狀態的持續時間延長至12秒。目標每被附著1秒，受到的附著傷害提高2%，最高提升至40%。 |
 | 社會適應的重任 | 目標每被1個「獸牙影刺」鎖定，質量提升50點，移動速度降低20%。 |

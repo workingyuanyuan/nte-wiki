@@ -6,7 +6,7 @@ aliases:
   - 家具
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-11
 sidebar:
   order: 6
 sources:
@@ -20,6 +20,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
   - title: 'Everness, 아이템 페이지(번체 중국어, 예: 장밋빛 마음, 2026-12-09 확인)'
     url: https://everness.info/zh-Hant/items/Flower_001
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 의자·소파

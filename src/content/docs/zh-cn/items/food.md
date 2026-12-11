@@ -22,6 +22,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
   - title: Everness，道具页面（繁体中文，例：绢豆腐，2026-12-09 读取）
     url: https://everness.info/zh-Hant/items/food_material_0001
+  - title: NTE_Assets，游戏文字（繁体中文，Localization/zh-Hant，commit c457cb6，游戏版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 食材

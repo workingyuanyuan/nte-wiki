@@ -44,6 +44,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1039.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1039.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![法帝婭的官方角色圖：留著紫色長髮、身穿深色洋裝的女子](/art/characters/fadia.webp)

@@ -47,6 +47,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1020.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1020.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8，角色列表（常駐棋盤與限定棋盤）
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen，卡池頁面（常駐卡池）
@@ -113,7 +115,7 @@ Game8 將她的普通攻擊命名為「Genesse Technique」，Prydwen 則命名�
 
 | 覺醒 | 效果 |
 | --- | --- |
-| 新人！天才轉校生報道 | 「主角光環」的累積上限提升至6層，使得「超異科魔法炮」最多可彈射6次。 |
+| 新人！天才轉校生報到 | 「主角光環」的累積上限提升至6層，使得「超異科魔法炮」最多可彈射6次。 |
 | 傳說！後排靠窗的故鄉 | 「咕咕子」的持續時間增加4秒。 |
 | 集結！主角團正式成立 | 處於「超異科王牌」狀態時，使得哈尼婭自身的暴擊率提升20%。 |
 | 海邊！永恆的七八定律 | 處於「超異科王牌」狀態時，若由哈尼婭觸發「合奏」，則哈尼婭下次攻擊附加的額外傷害提升100%。 |

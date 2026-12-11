@@ -15,8 +15,9 @@
 # replaces only the sections whose headings it writes (or adds them at the end).
 # English, Simplified Chinese, Japanese and Korean are the game's own editions (nanoka.cc).
 # Traditional Chinese is everness.info's Taiwan text where it has the entry
-# (pipeline/fetch_everness.mjs --items), else the Simplified text converted as for the anomaly
-# pages (build_records.to_tw).
+# (pipeline/fetch_everness.mjs --items), else the game's zh-Hant text from NTE_Assets, else the
+# Simplified text converted (build_records.tw_text); `tw_from` in the record says which. A page that
+# shows text from NTE_Assets cites it in every language.
 #
 #   python3 pipeline/system_pages.py --fetch      # the High-Risk Commission files (DT_AdvVision) from nanoka.cc
 #   uv run --with opencc-python-reimplemented pipeline/build_records.py --systems   # records/systems.json
@@ -34,7 +35,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, cells, characters, md_escape, section, set_source, table_rows  # noqa: E402
+from build_pages import DOCS, LANGS, PREFIX, cells, characters, md_escape, section, set_nte_source, set_source, table_rows, tw_origins  # noqa: E402
 from fetch_nanoka import BASE, CACHE, LANGS as NLANGS, VERSION, character_ids, get  # noqa: E402
 
 NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
@@ -57,7 +58,7 @@ BATTLE = ['PortableVision_Hammer', 'PortableVision_Speaker', 'PortableVision_Spr
 # Collectibles on the exploration page: Oracle Stones and the crystal that shows them, Lost Wallets
 # and the cookie that lowers the warrant. everness.info's Taiwan page for Lost_wallet names a later
 # item ("團三郎的惡作劇", Danzaburou's Mischief) that game data 1.5.4 lacks, so its Traditional Chinese
-# text is converted from the Simplified text like the other text without a Taiwan source.
+# text is taken as for the other text without an everness.info page (NTE_Assets, else converted).
 COLLECT = ['OracleStone', 'Divination_Crystal', 'Lost_wallet', 'Item_reduce_sin']
 NO_EVERNESS = {'Lost_wallet'}
 # Achievements whose conditions name the collectibles, in this order (21's Gifts, ReroRero Phone
@@ -154,9 +155,10 @@ def han_original(text, lang, zh=None):
     return (han > 0 and text == zh) or (len(text) >= 20 and han > 0.3 and own < 0.02)
 
 
-def item_text(data, key, cc, gloss, read, everness=True):
-    # {lang: {name, use, text}} of an item; Traditional Chinese from everness.info where it has the page.
-    from build_records import to_tw
+def item_text(data, key, cc, gloss, read, everness=True, kind='systems'):
+    # {lang: {name, use, text}} of an item, and 'tw_from' (where each Traditional Chinese text is from):
+    # everness.info where it has the page, else NTE_Assets, else converted (build_records.tw_text).
+    from build_records import item_tw
     o = {}
     for lang in NANOKA:
         d = data[lang][key]
@@ -164,16 +166,16 @@ def item_text(data, key, cc, gloss, read, everness=True):
         if any(han_original(o[lang][f], lang, strip_tags(data['zh-cn'][key][f2])) for f, f2 in (('name', 'name'), ('use', 'context'), ('text', 'description'))):
             return None
     z = o['zh-cn']
-    tw = {f: to_tw(z[f], cc, gloss) for f in ('name', 'use', 'text')}
+    have = None
     p = os.path.join(EVERNESS, key + '.json')
     if everness and os.path.exists(p):
         e = load(p)
         if e.get('noUse'):
-            tw.update(name=e['name'], text=e['description'] or tw['text'])
+            have = {'name': e['name'], **({'text': e['description']} if e['description'] else {})}
         else:
-            tw.update(name=e['name'], use=e['use'] or tw['use'], text=e['description'] if z['text'] else '')
+            have = {'name': e['name'], 'text': e['description'] if z['text'] else '', **({'use': e['use']} if e['use'] else {})}
         read[key] = {'url': e['url'], 'read': e['read']}
-    o['zh-tw'] = tw
+    o['zh-tw'], o['tw_from'] = item_tw(z, data['zh-cn'][key], key, cc, gloss, kind, have, strip_tags)
     return o
 
 
@@ -212,7 +214,8 @@ def bond_record(data, cc, gloss, read):
         if t is None:
             continue
         cid = m.group(2)
-        people.setdefault(cid, {})[m.group(1)] = {lang: {'name': t[lang]['name'], 'use': t[lang]['use']} for lang in LANGS}
+        people.setdefault(cid, {})[m.group(1)] = {'id': key, **{lang: {'name': t[lang]['name'], 'use': t[lang]['use']} for lang in LANGS},
+                                                  'tw_from': {f: t['tw_from'][f] for f in ('name', 'use')}}
     # One row per character: Hotori, Daffodill and Jiuyuan have stage items under two ids.
     merged = {}
     for cid, st in people.items():
@@ -244,7 +247,7 @@ def exploration_record(data, cc, gloss, read):
                 sys.exit(f'{key}: placeholder text')
             t = item_text(data, key, cc, gloss, read)
             if t:
-                out[kind].append({'id': key, **{lang: t[lang] for lang in LANGS}})
+                out[kind].append({'id': key, **{lang: t[lang] for lang in LANGS}, 'tw_from': t['tw_from']})
     keys = sorted((k for k in data['en'] if k.startswith('CabinetKey_')), key=lambda k: int(k.split('_')[1]))
     codes = [re.search(r'[A-Z]\d+$', clean(data['en'][k]['name'])).group(0) for k in keys]
     blocks = {}
@@ -252,13 +255,14 @@ def exploration_record(data, cc, gloss, read):
         blocks.setdefault(c[0], []).append(c)
     sample = item_text(data, keys[0], cc, gloss, read)
     out['keys'] = {'count': len(codes), 'blocks': blocks, 'sample': keys[0],
-                   'text': {lang: {'name': re.sub(r'\s*-\s*[A-Z]\d+$|-[A-Z]\d+$', '', sample[lang]['name']), 'use': sample[lang]['use'], 'text': sample[lang]['text']} for lang in LANGS}}
+                   'text': {lang: {'name': re.sub(r'\s*-\s*[A-Z]\d+$|-[A-Z]\d+$', '', sample[lang]['name']), 'use': sample[lang]['use'], 'text': sample[lang]['text']} for lang in LANGS},
+                   'tw_from': sample['tw_from']}
     out['collectibles'] = []
     for key in COLLECT:
         t = item_text(data, key, cc, gloss, read, everness=key not in NO_EVERNESS)
         if t is None:
             sys.exit(f'{key}: untranslated text')
-        out['collectibles'].append({'id': key, **{lang: t[lang] for lang in LANGS}})
+        out['collectibles'].append({'id': key, **{lang: t[lang] for lang in LANGS}, 'tw_from': t['tw_from']})
     out.update(commissions_record())
     return out
 
@@ -267,7 +271,7 @@ def achievement_texts():
     # {achievement id: {lang: {title, desc}}} from records/lists.json (Traditional Chinese there is
     # everness.info's text or the converted Simplified text).
     lists = load('records/lists.json')
-    return {a['id']: {lang: a[lang] for lang in LANGS} for c in lists['achievements'] for a in c['achievements']}
+    return {a['id']: {**{lang: a[lang] for lang in LANGS}, 'tw_from': a['tw_from']} for c in lists['achievements'] for a in c['achievements']}
 
 
 def commission_name(desc, lang):
@@ -297,7 +301,9 @@ def commissions_record():
     for district, ks in DISTRICT_OF.items():
         for k in ks:
             names = {lang: commission_name(ach[k][lang]['desc'], lang) for lang in LANGS}
-            rows.append({'id': k, 'district': district, 'one_source': k in NTS_ONLY, 'anomaly': page.get(names['zh-cn']), 'names': names})
+            # The Traditional Chinese name is quoted in the achievement's condition: it is from where that is.
+            rows.append({'id': k, 'district': district, 'one_source': k in NTS_ONLY, 'anomaly': page.get(names['zh-cn']), 'names': names,
+                         'tw_from': {'name': ach[k]['tw_from']['desc']}})
     extra = [{'id': k, 'names': ach[k]} for k in COLLECT_ACH]
     return {'commissions': rows, 'districts': DISTRICTS, 'collect_achievements': extra}
 
@@ -342,7 +348,7 @@ def mode_boss(source, lang):
 
 
 def bosses_record(data, cc, gloss, read):
-    from build_records import to_tw
+    from build_records import tw_text
     chars, by_name, by_cid = char_maps()
     use = users(data)
     anomalies = load('records/anomalies.json')
@@ -352,7 +358,7 @@ def bosses_record(data, cc, gloss, read):
 
     def material(key):
         t = item_text(data, key, cc, gloss, read)
-        return {lang: t[lang]['name'] for lang in LANGS}
+        return {**{lang: t[lang]['name'] for lang in LANGS}, 'tw_from': t['tw_from']['name']}
 
     hunts = []
     for key, v in index.items():
@@ -372,6 +378,7 @@ def bosses_record(data, cc, gloss, read):
         res = {k: st['DamageResist' + RES_KEY[k] + 'Base'] for k in RES_KEY}
         others = sorted(set(v for k, v in res.items() if k != weak))
         hunts.append({'id': key, 'sort': en['Sort'], 'names': {lang: e[lang]['name'] for lang in LANGS}, 'place': {lang: e[lang]['place'] for lang in LANGS},
+                      'tw_from': {f: e['tw_from'][f] for f in ('name', 'place')},
                       'anomaly': slug_of.get(e['anomaly']),
                       'weakness': weak, 'pixels': en['StaminaNum'], 'material': {'id': mat, 'names': material(mat)},
                       'characters': char_cells(use.get(mat, []), chars, by_cid),
@@ -402,11 +409,12 @@ def bosses_record(data, cc, gloss, read):
             for lang in NANOKA:
                 s = [x for x in data[lang][key]['sources'] if not re.search(r'Box|自选箱|選択箱|선택상자', x)]
                 names[lang] = mode_boss(s[0], lang)
-            names['zh-tw'] = tw_boss.get(names['en']) or to_tw(names['zh-cn'], cc, gloss)
+            # The Taiwan name the progression page gives, else the name as tw_text gives it.
+            names['zh-tw'], origin = (tw_boss[names['en']], 'page') if names['en'] in tw_boss else tw_text(names['zh-cn'], names['zh-cn'], cc, gloss, 'bosses')
             manual = next((k for k, v in index.items() if v.get('en') == names['en'] and v['source_type'] == 'DT_MonsterManualConfig'), None)
             place = {lang: enemies[manual][lang]['place'] for lang in LANGS} if manual else None
             pilg[boss] = {'id': boss, 'names': names, 'place': place, 'pixels': monster('en', manual)['StaminaNum'] if manual else None,
-                          'materials': []}
+                          'tw_from': {'name': origin, 'place': enemies[manual]['tw_from']['place'] if manual else None}, 'materials': []}
         pilg[boss]['materials'].append({'id': key, 'names': material(key), 'characters': char_cells(use.get(key, []), chars, by_cid)})
 
     # High-Risk Commissions (DT_AdvVision), in the order of their codes.
@@ -414,10 +422,10 @@ def bosses_record(data, cc, gloss, read):
     for key, v in index.items():
         if v['source_type'] != 'DT_AdvVision':
             continue
-        per = {}
+        per, raws = {}, {}
         for lang in NANOKA:
             d = monster(lang, key)
-            a = d['AdvVision'][0] if isinstance(d['AdvVision'], list) else d['AdvVision']
+            a = raws[lang] = d['AdvVision'][0] if isinstance(d['AdvVision'], list) else d['AdvVision']
             target = a['TargetDescriptions'][0]['Value']
             m = re.search(r'「([^」]+)」', target) if lang != 'en' else re.match(r'Defeat (.+?) - Difficulty', target)
             rules = [{'difficulty': int(x['Key']), 'text': strip_tags(x['Value'])} for x in a['DetailDescriptions']]
@@ -431,10 +439,14 @@ def bosses_record(data, cc, gloss, read):
         for lang in ('en', 'ja', 'ko'):
             if han_original(per[lang]['name'], lang, per['zh-cn']['name']) or any(han_original(r['text'], lang, z['text']) for r, z in zip(per[lang]['rules'], per['zh-cn']['rules'])):
                 sys.exit(f'{key}: {lang} text is the Simplified original')
-        z = per['zh-cn']
-        per['zh-tw'] = {'name': to_tw(z['name'], cc, gloss), 'enemy': to_tw(z['enemy'], cc, gloss),
-                        'rules': [{'difficulty': r['difficulty'], 'text': to_tw(r['text'], cc, gloss)} for r in z['rules']]}
-        risk.append({'id': key, **info, **{lang: per[lang] for lang in LANGS}})
+        z, raw = per['zh-cn'], raws['zh-cn']
+        name, o_name = tw_text(raw['VisionName'], z['name'], cc, gloss, 'bosses', f=lambda t: re.sub(r'^「(.*)」$', r'\1', t))
+        # The enemy as the target line names it (击败「X」·难度1), as for the other languages.
+        enemy, o_enemy = tw_text(raw['TargetDescriptions'][0]['Value'], z['enemy'], cc, gloss, 'bosses', f=lambda t: re.search(r'「([^」]+)」', t).group(1))
+        rules = [tw_text(x['Value'], r['text'], cc, gloss, 'bosses', f=strip_tags) for x, r in zip(raw['DetailDescriptions'], z['rules'])]
+        per['zh-tw'] = {'name': name, 'enemy': enemy, 'rules': [{'difficulty': r['difficulty'], 'text': t} for r, (t, _) in zip(z['rules'], rules)]}
+        risk.append({'id': key, **info, **{lang: per[lang] for lang in LANGS},
+                     'tw_from': {'name': o_name, 'enemy': o_enemy, 'rules': [o for _, o in rules]}})
     risk.sort(key=lambda r: r['en']['name'])
     return {'hunts': hunts, 'pilgrimages': list(pilg.values()), 'high_risk': risk}
 
@@ -636,6 +648,9 @@ def bosses_parts(rec, lang):
 PAGES = {'affection': affection_parts, 'exploration': exploration_parts, 'bosses': bosses_parts}
 
 
+RECORD_OF = {'affection': 'bond', 'exploration': 'exploration', 'bosses': 'bosses'}
+
+
 def build_systems():
     if not os.path.exists(OUT):
         print(OUT, 'missing: run pipeline/build_records.py --systems')
@@ -654,6 +669,7 @@ def build_systems():
                 # One Everness source per page, naming its first item page as the example.
                 key = next(iter(ev))
                 md = set_source(md, lang, 'item', {'name': example_name(key, lang), **ev[key]}, drop='items/')
+            md = set_nte_source(md, lang, tw_origins(rec[RECORD_OF[page]])['nte'])
             open(path, 'w', encoding='utf-8').write(md)
     print('system pages written: affection, exploration, bosses')
 

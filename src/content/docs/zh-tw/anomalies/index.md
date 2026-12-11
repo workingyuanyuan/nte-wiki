@@ -7,8 +7,8 @@ aliases:
   - 異象一覧
   - 이상 목록
 appliesTo: 遊戲資料 1.5.4
-caveat: 文字為遊戲簡體中文版的內容，以繁體字和台灣用詞寫出；台港澳版的用詞可能不同。
-lastVerified: 2026-11-26
+caveat: 遊戲各語言版本的用字與細節可能不同。
+lastVerified: 2026-12-11
 sidebar:
   order: 0
 sources:
@@ -22,6 +22,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/Boss_017_BP_Vision.json
   - title: nanoka.cc 遊戲資料 1.5.4，異象檔案（韓文，例：瑪門）
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/Boss_017_BP_Vision.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | 編號 | 異象委託 | 難度 | 異象 |
@@ -43,7 +45,7 @@ sources:
 | R-7799\[Or\] | 喚孤歸 | Ⅳ | [囿巢鳥](/zh-tw/anomalies/nestbound-bird/) |
 | R-7848\[Ob\] | 何處是歸鄉 | Ⅱ | — |
 | R-8998\[Ob\] | 律動大師 | Ⅳ | [音霸魔王](/zh-tw/anomalies/beat-king/) |
-| T-1291\[Or\] | 消雨祈晴 | Ⅰ | [掃晴娘](/zh-tw/anomalies/rain-sweeping-maid/) |
+| T-1291\[Or\] | 驅雨祈晴 | Ⅰ | [掃晴娘](/zh-tw/anomalies/rain-sweeping-maid/) |
 | T-1291\[Or\] | 驟雪初霽 | Ⅰ | [掃晴娘](/zh-tw/anomalies/rain-sweeping-maid/) |
-| T-1881\[Ob\] | 終幕：從頭反復 | Ⅱ | [瑰夜魅影](/zh-tw/anomalies/scarlet-phantom/) |
+| T-1881\[Ob\] | 終幕：從頭反覆 | Ⅱ | [瑰夜魅影](/zh-tw/anomalies/scarlet-phantom/) |
 | T-8467\[Or\] | 鐵馭強襲 | Ⅳ | [無首鐵馭](/zh-tw/anomalies/headless-rider/) |

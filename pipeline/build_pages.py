@@ -156,6 +156,19 @@ def write_archive(path, md):
     open(path, 'w', encoding='utf-8').write(md)
 
 
+def align_dates(rel):
+    # One lastVerified per page in every language (the build compares them): when the game text of one
+    # language was read again (Traditional Chinese from a new source), every language takes its date.
+    date = re.compile(r'^lastVerified: (.*)$', re.M)
+    paths = [f'{DOCS}/{PREFIX[lang]}{rel}' for lang in LANGS]
+    mds = [open(p, encoding='utf-8').read() for p in paths if os.path.exists(p)]
+    dates = [date.search(md).group(1) for md in mds if date.search(md)]
+    if len(set(dates)) > 1:
+        for p in paths:
+            md = open(p, encoding='utf-8').read()
+            open(p, 'w', encoding='utf-8').write(date.sub(f'lastVerified: {max(dates)}', md, count=1))
+
+
 def archive_page(rec, chars, lang):
     lab, slug, v = L[lang], rec['slug'], rec['version']
     name = chars[slug][lang]
@@ -378,6 +391,64 @@ def set_source(md, lang, kind, example, drop=None):
         cut = min(m.end(), len(front))
         front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {example['url']}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
     return front + rest
+
+
+def tw_origins(*objs):
+    # Counter of where the Traditional Chinese strings of these record objects come from (their
+    # `tw_from`, pipeline/build_records.tw_text): everness, nte, page, opencc.
+    from collections import Counter
+    out = Counter()
+
+    def walk(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == 'tw_from':
+                    for x in (v.values() if isinstance(v, dict) else [v]):
+                        for y in (x if isinstance(x, list) else [x]):
+                            if y:
+                                out[y.split(':')[0]] += 1
+                else:
+                    walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    for o in objs:
+        walk(o)
+    return out
+
+
+def taiwan_share(*objs):
+    # Share of the Traditional Chinese strings that are the game's Taiwan text (not converted).
+    c = tw_origins(*objs)
+    n = sum(c.values())
+    return 1 if not n else 1 - c['opencc'] / n
+
+
+def nte_source(lang):
+    from nte_assets import SOURCE_URL, source_title
+    return source_title(lang), SOURCE_URL
+
+
+def set_nte_source(md, lang, used):
+    # The NTE_Assets source entry, after the other sources, when the page shows text from it.
+    from nte_assets import REPO
+    end = md.index('\n---\n', 4)
+    lines, out, i = md[:end].split('\n'), [], 0
+    while i < len(lines):
+        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1].startswith('    url: ' + REPO):
+            i += 2
+            continue
+        out.append(lines[i])
+        i += 1
+    front = '\n'.join(out)
+    if used:
+        title, url = nte_source(lang)
+        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
+        if not m:
+            sys.exit(f'{lang}: no sources in the frontmatter')
+        cut = min(m.end(), len(front))
+        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
+    return front + md[end:]
 
 
 def example(o, lang):

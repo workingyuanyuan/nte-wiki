@@ -65,6 +65,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1051.json
   - title: nanoka.cc 게임 데이터 1.5.4, 여성형 캐릭터 파일(한국어)
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1051.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Everness, 이능력자·제로 여성형 페이지(중국어 번체, 성우, 2026-11-29 열람)
     url: https://everness.info/zh-Hant/espers/1051
   - title: 'Everness, 코스튬 페이지(번체 중국어, 예: 환상의 콤비, 2026-11-23 확인)'

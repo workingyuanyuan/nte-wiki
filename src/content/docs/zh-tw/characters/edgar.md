@@ -34,6 +34,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1021.json
   - title: nanoka.cc 遊戲資料 1.5.4，角色檔案（韓文）
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1021.json
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8，角色列表（常駐棋盤與限定棋盤）
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen，卡池頁面（常駐卡池）
@@ -99,7 +101,7 @@ sources:
 | 熱愛異象的觀察員 | 任意隊友釋放「援護技」時，埃德嘉獲得一把「真理之匙」。 |
 | 尚在實習的異象獵人 | 持續使用「變軌技能：狂流」導致的冷卻延長最多3秒 |
 | 伊波恩偵探之一 | 「變軌技能：狂流」對當前生命低於30%的隊友治療效果提高15% |
-| 熟練的計劃制定家 | 「變軌技能：狂流」傷害提高50% |
+| 熟練的計畫制定家 | 「變軌技能：狂流」傷害提高50% |
 | 古董店燈火的守望者 | 埃德嘉生命上限提高20% |
 | 好奇星球的來客 | 「極軌終結：芬尼根守靈夜」範圍內全體隊友防禦提高15% |
 | 共鳴 3：熱忱求知 | 「變軌技能：狂流」「極軌終結：芬尼根守靈夜」「援護技：知識的重量」的技能等級提升1級 |

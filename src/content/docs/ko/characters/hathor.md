@@ -44,6 +44,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1025.json
   - title: nanoka.cc 게임 데이터 1.5.4, 한국어 캐릭터 파일
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1025.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ![하토르의 공식 캐릭터 일러스트. 긴 은발에 흰 깃털 날개를 단 여성이 흰색과 검은색 옷을 입고 있다](/art/characters/hathor.webp)
