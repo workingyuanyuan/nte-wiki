@@ -61,6 +61,6 @@ Game text from records: after any `zh-tw` change run the scripts in the order `p
 | Path | Role |
 | --- | --- |
 | `src/lib/site.mjs` | Site URL and sub-path, locales, URL rules, `llms.txt` notes, labels |
-| `src/lib/hast-base.mjs` | Sätteri plugin that adds the sub-path to links and images and the class `rows-scroll` to table bodies |
+| `src/lib/hast-base.mjs` | Sätteri plugin that adds the sub-path to links and images, `rows-scroll` to table bodies, `keep-line` to short columns |
 | `src/routeData.ts` | Markdown alternate link, JSON-LD, the archive row in the sidebar |
 | `scripts/prose-site.mjs` | Prose ledger settings: `zh-cn` is written by a script; game text is not read |

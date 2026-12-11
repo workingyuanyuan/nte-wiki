@@ -6,7 +6,7 @@ import starlightLinksValidator from 'starlight-links-validator';
 import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
-import { hastBase, hastTableBody, hastFootnotes } from './src/lib/hast-base.mjs';
+import { hastBase, hastTableBody, hastShortColumns, hastFootnotes } from './src/lib/hast-base.mjs';
 import { readFileSync } from 'node:fs';
 import { anchorLabel } from './src/lib/anchor-label.mjs';
 
@@ -18,7 +18,7 @@ export default defineConfig({
 	base: BASE || undefined,
 	trailingSlash: 'always',
 	// Content links are written without the sub-path; this adds it in the HTML.
-	markdown: { processor: satteri({ hastPlugins: [hastBase, hastTableBody, hastFootnotes] }) },
+	markdown: { processor: satteri({ hastPlugins: [hastBase, hastTableBody, hastShortColumns, hastFootnotes] }) },
 	integrations: [
 		// Added here so that it takes options; Starlight then leaves its own copy out.
 		sitemap(sitemapOptions()),

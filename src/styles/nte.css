@@ -599,6 +599,11 @@ site-search button[data-open-modal] kbd {
 	color: var(--sl-color-white);
 	font-weight: 600;
 }
+/* Columns of short labels beside a column of long text stay on one line
+   (`keep-line`, from src/lib/hast-base.mjs). */
+.sl-markdown-content td.keep-line:not(:where(.not-content *)) {
+	white-space: nowrap;
+}
 @media (max-width: 50rem) {
 	.sl-markdown-content table:not(:where(.not-content *)) {
 		display: block;
