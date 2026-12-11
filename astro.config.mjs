@@ -8,6 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastTableBody, hastFootnotes } from './src/lib/hast-base.mjs';
 import { readFileSync } from 'node:fs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 // The character guide pages of the community section, in the character list's order (pipeline/build_community.py writes it).
 const GUIDES = JSON.parse(readFileSync(new URL('./src/community-guides.json', import.meta.url), 'utf-8'));
@@ -106,5 +107,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });
