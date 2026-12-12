@@ -5,10 +5,16 @@ aliases:
   - Aurelia
   - 우미츠키
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: バージョン1.5の限定ボードはどちらも海月を含まず、どちらもミント、エドガー、アドレーを含む。海月が登場した最後のボードは2026-11-11 05:59 (UTC+8) に終了した。
-effectiveDate: 2026-10-19
-lastVerified: 2026-11-22
+caveat: 海月は2026-12-02から2026-12-23 05:59 (UTC+8) まで開催される2つの限定ボード、Exeの「圏外の数式」とカオスの「還らざる路」の両方に登場する。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-09-08のメンテナンスのお知らせ（バージョン1.3後半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260908/263947.html
   - title: 2026-09-08のメンテナンスのお知らせ（バージョン1.3後半、日本語）
@@ -77,6 +83,8 @@ sources:
 | 「独り酔い朧月流」 | [潯](/ja/characters/hotori/) | 2026-09-09のメンテナンス終了後から2026-09-30 05:59 (UTC+8) まで |
 | 「全帯域ローミング中」 | [リンコ](/ja/characters/linko/) | 2026-09-09のメンテナンス終了後から2026-09-30 05:59 (UTC+8) まで |
 | 「一番星」 | [明音凛](/ja/characters/akane-rin/) | 2026-10-21のメンテナンス終了後から2026-11-11 05:59 (UTC+8) まで |
+| 「還らざる路」 | [カオス](/ja/characters/chaos/) | 2026-12-02のメンテナンス終了後から2026-12-23 05:59 (UTC+8) まで |
+| 「圏外の数式」 | Exe | 2026-12-02のメンテナンス終了後から2026-12-23 05:59 (UTC+8) まで |
 
 ## スキル
 

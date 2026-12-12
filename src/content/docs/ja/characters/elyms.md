@@ -7,13 +7,19 @@ aliases:
   - 曳尔沐
   - 엘림
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: イェルムは限定キャラで、「電脳の夢」ボードの開催中にのみ入手できる。現在の開催は2026-12-02 05:59 (UTC+8) に終了する。
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: イェルムは限定キャラで、「電脳の夢」ボードの開催中にのみ入手できる。直近の開催は2026-12-02 05:59 (UTC+8) に終了した。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: キャラクター紹介
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Ver1.5アップデートのお知らせ、2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: Ver1.5アップデートのお知らせ、2026-11-09（日本語）
@@ -83,7 +89,7 @@ sources:
 | 項目 | 内容 |
 | --- | --- |
 | ボード | スカボロー市場の限定ボード「電脳の夢」 |
-| 開催期間 | 2026-11-11のメンテナンス終了後から2026-12-02 05:59 (UTC+8) まで |
+| 初回開催 | 2026-11-11のメンテナンス終了後から2026-12-02 05:59 (UTC+8) まで |
 | 開放条件 | 本編クエスト「序章 - 新たな目的地 - 『骨董品屋エイボン』へ」をクリア |
 | ボードのAランクキャラ | [ミント](/ja/characters/mint/)、[エドガー](/ja/characters/edgar/)、[アドレー](/ja/characters/adler/) |
 | サイコロ報酬 | グライダースキン「おでかけブイ」、シンエツA001の乗り物スキン「+フレンドレスキュー+」、コスチューム「花の海の追想」。「ダイヤルギフト」画面で累計50、120、200回で受け取れるほか、マスに止まって先に手に入ることもある |

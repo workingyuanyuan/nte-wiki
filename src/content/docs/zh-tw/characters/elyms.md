@@ -7,13 +7,19 @@ aliases:
   - イェルム
   - 엘림
 appliesTo: Version 1.5, game data 1.5.4
-caveat: '曳爾沐是限定角色：僅可在「電子人之夢」棋盤開放期間取得。當期棋盤將於 2026-12-02 05:59 (UTC+8) 結束。'
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: '曳爾沐是限定角色：僅可在「電子人之夢」棋盤開放期間取得。該棋盤上一次開放已於 2026-12-02 05:59 (UTC+8) 結束。'
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: 官方角色介紹
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 2026-11-30 停服維護公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服維護公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服維護公告（1.5 版下半，韓文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.5 版更新公告（英文），2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: 1.5 版更新公告（日文），2026-11-09
@@ -83,7 +89,7 @@ sources:
 | 項目 | 內容 |
 | --- | --- |
 | 棋盤 | 位於「斯卡布羅集市」的限定棋盤「電子人之夢」 |
-| 開放時間 | 2026-11-11 維護後至 2026-12-02 05:59 (UTC+8) |
+| 首次開放 | 2026-11-11 維護後至 2026-12-02 05:59 (UTC+8) |
 | 開放條件 | 完成正篇任務「序章 - 全新的目的地 - 前往『伊波恩古董店』」 |
 | 同棋盤 A 級角色 | [薄荷](/zh-tw/characters/mint/)、[埃德嘉](/zh-tw/characters/edgar/)與[阿德勒](/zh-tw/characters/adler/) |
 | 擲骰獎勵 | 滑翔翼「出遊浮標」、新越A001塗裝「+友情急救中心+」、時裝「花海追想」：累計擲骰 50、120、200 次可在「撥號禮遇」介面領取，也可能提前擲到對應格子獲得 |

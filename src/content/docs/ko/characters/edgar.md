@@ -6,10 +6,16 @@ aliases:
   - 埃德嘉
   - エドガー
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 에드가는 1.5 버전의 한정 보드 두 곳 모두에 등장하며, 두 보드는 2026-12-02 05:59 (UTC+8)에 닫힌다.
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 2026-12-02에 열린 두 한정 보드에는 에드가가 없고, 둘 다 하니엘, 우미츠키, 스키아가 등장한다. 에드가가 있던 마지막 보드는 2026-12-02 05:59 (UTC+8)에 닫혔다.
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: 2026-11-30 점검 공지(1.5 버전 후반)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.4 버전 업데이트 공지, 2026-09-29
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260929/264409.html
   - title: 1.4 버전 업데이트 공지, 2026-09-29(일본어)

@@ -7,13 +7,19 @@ aliases:
   - イェルム
   - 엘림
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Elyms is limited: obtainable only while the "Android Dreams" Board is open. The current run closes on 2026-12-02 at 05:59 (UTC+8).'
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 'Elyms is limited: obtainable only while the "Android Dreams" Board is open. It last closed on 2026-12-02 at 05:59 (UTC+8).'
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Version 1.5 patch notes, 2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: Version 1.5 patch notes, 2026-11-09 (Japanese)
@@ -83,7 +89,7 @@ sources:
 | Fact | Value |
 | --- | --- |
 | Board | Limited Board "Android Dreams" in Scarborough Fair |
-| Open | 2026-11-11, after maintenance, to 2026-12-02 05:59 (UTC+8) |
+| First run | 2026-11-11, after maintenance, to 2026-12-02 05:59 (UTC+8) |
 | Requirement | Main story quest "Prologue - A New Destination - Head to Eibon Antique Shop" completed |
 | A-Class characters on the Board | [Mint](/characters/mint/), [Edgar](/characters/edgar/) and [Adler](/characters/adler/) |
 | Roll rewards | "Joy Buoy" glider, "+Friend & Rescue+" Novus A001 livery, outfit "Drifting Petals": claimed on the Dialing Perks page at 50, 120 and 200 total rolls, or landed on earlier by chance |
