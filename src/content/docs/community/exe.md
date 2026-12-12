@@ -193,12 +193,12 @@ sources:
 
 | Item | Gain (梦轩dada) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | a steady +10% or so in practice | the fourth Awakening, after 2, 3 and 4: 20% Chaos DMG bonus at rating SS or above, and SS is held nearly all the time |
-| Awakening 2 | about +11% on average | the third Awakening: ATK +10%/12%/15%/20%/30% at rating B/A/S/SS/SSS |
-| Awakening 3 | about +18.75% in practice | the first Awakening to unlock: the Skill pulls enemies in and lowers their Chaos RES by 15% for 12 s, a rare multiplier |
-| Awakening 4 | about +14.1–15.3% in practice | with two Awakenings, 3 plus 4: summons on the field deal 10% more, clones another 30% on top; RES shred plus DMG bonus |
-| Resonance 3 | about +8% from the skill levels; about +14.35% in the ideal case | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration, which smooths the rotation; the rating does not drop until the battle is left, so Awakening 2's ATK bonus is higher and steadier |
-| Resonance 6 | about +18% overall | rating gain and interruption resistance +50%, so the rating fills faster; a sixth rating, with Awakening 2's top ATK bonus raised from 30% to 50%; during the Ultimate, bosses below 5% HP can be executed; may work well in speedrun teams |
+| Awakening 1 (print Hello, My World!) | a steady +10% or so in practice | the fourth Awakening, after 2, 3 and 4: 20% Chaos DMG bonus at rating SS or above, and SS is held nearly all the time |
+| Awakening 2 (define X/Y) | about +11% on average | the third Awakening: ATK +10%/12%/15%/20%/30% at rating B/A/S/SS/SSS |
+| Awakening 3 (for Playing Together Forever) | about +18.75% in practice | the first Awakening to unlock: the Skill pulls enemies in and lowers their Chaos RES by 15% for 12 s, a rare multiplier |
+| Awakening 4 (kill Process) | about +14.1–15.3% in practice | with two Awakenings, 3 plus 4: summons on the field deal 10% more, clones another 30% on top; RES shred plus DMG bonus |
+| Resonance 3: save A Future We Never Imagined | about +8% from the skill levels; about +14.35% in the ideal case | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration, which smooths the rotation; the rating does not drop until the battle is left, so Awakening 2's ATK bonus is higher and steadier |
+| Resonance 6: load The Unprovable Treasure | about +18% overall | rating gain and interruption resistance +50%, so the rating fills faster; a sixth rating, with Awakening 2's top ATK bonus raised from 30% to 50%; during the Ultimate, bosses below 5% HP can be executed; may work well in speedrun teams |
 
 ## Teams and rotations
 

@@ -103,7 +103,7 @@ sources:
 
 | [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | メンバー |
 | --- | --- |
-| チーム | [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + Exe |
+| チーム | [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) |
 
 ## 真紅
 
@@ -156,7 +156,7 @@ sources:
 
 | [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | メンバー |
 | --- | --- |
-| チーム | [ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + Exe |
+| チーム | [ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) |
 
 ## ダフォディール
 

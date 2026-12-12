@@ -103,7 +103,7 @@ sources:
 
 | [夢軒dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 成員 |
 | --- | --- |
-| 隊伍 | [伊洛伊](/zh-tw/characters/iroi/) + [早霧](/zh-tw/characters/sakiri/) + [黑羽](/zh-tw/characters/blackbird/) + Exe |
+| 隊伍 | [伊洛伊](/zh-tw/characters/iroi/) + [早霧](/zh-tw/characters/sakiri/) + [黑羽](/zh-tw/characters/blackbird/) + [Exe](/zh-tw/characters/exe/) |
 
 ## 真紅
 
@@ -156,7 +156,7 @@ sources:
 
 | [夢軒dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 成員 |
 | --- | --- |
-| 隊伍 | [哈尼婭](/zh-tw/characters/haniel/) + [早霧](/zh-tw/characters/sakiri/) + [黑羽](/zh-tw/characters/blackbird/) + Exe |
+| 隊伍 | [哈尼婭](/zh-tw/characters/haniel/) + [早霧](/zh-tw/characters/sakiri/) + [黑羽](/zh-tw/characters/blackbird/) + [Exe](/zh-tw/characters/exe/) |
 
 ## 達芙蒂爾
 

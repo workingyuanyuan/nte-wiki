@@ -103,7 +103,7 @@ sources:
 
 | [梦轩dada, Exe guide](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | Members |
 | --- | --- |
-| Team | [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + Exe |
+| Team | [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + [Exe](/characters/exe/) |
 
 ## Shinku
 
@@ -156,7 +156,7 @@ sources:
 
 | [梦轩dada, Exe guide](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | Members |
 | --- | --- |
-| Team | [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + Exe |
+| Team | [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + [Exe](/characters/exe/) |
 
 ## Daffodill
 

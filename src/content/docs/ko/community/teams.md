@@ -103,7 +103,7 @@ sources:
 
 | [梦轩dada, Exe 공략](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 멤버 |
 | --- | --- |
-| 파티 | [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + Exe |
+| 파티 | [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) |
 
 ## 신쿠
 
@@ -156,7 +156,7 @@ sources:
 
 | [梦轩dada, Exe 공략](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 멤버 |
 | --- | --- |
-| 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + Exe |
+| 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) |
 
 ## 다포딜
 
