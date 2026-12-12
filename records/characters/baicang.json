@@ -187,5 +187,655 @@
     "text": "이상 관리국에서 E.T.D 대원들을 위해 만든 제복. 다만, 백장 대장을 제외하고는 아무도 입지 않는다."
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1023"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Walk the Talk</>",
+       "zh-cn": "<Title>普通攻击：言行合一</>",
+       "ja": "<Title>通常攻撃：形名参同</>",
+       "ko": "<Title>일반 공격: 언행일치</>",
+       "zh-tw": "普通攻擊：言行合一"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Uses martial arts to perform up to 5 consecutive attacks, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "白藏使用体术，进行至多五段的连续攻击，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "白蔵が体術を使用して最大5段の連続攻撃を行い、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "백장이 체술을 사용해 최대 5단 연속 공격을 가해 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "白藏使用體術，進行至多五段的連續攻擊，造成咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Walk the Talk",
+       "zh-cn": "言行合一",
+       "ja": "形名参同",
+       "ko": "언행일치",
+       "zh-tw": "言行合一"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Formless Words</>",
+       "zh-cn": "<Title>普通攻击：无状之言</>",
+       "ja": "<Title>通常攻撃：形状無き言の葉</>",
+       "ko": "<Title>일반 공격: 꾸밈 없는 말</>",
+       "zh-tw": "普通攻擊：無狀之言"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold Basic Attack to trigger Formless Words after the <NumGreen>1st</> and <NumGreen>2nd</> hits of Walk the Talk.\nRelease the stick and hold Dodge to trigger Formless Words during battle.\nFires <NumGreen>3</> incantation commands horizontally. After a brief delay, the commands detonate, with each dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area.",
+       "zh-cn": "在「言行合一」第<NumGreen>1</>段、第<NumGreen>2</>段攻击后长按「普通攻击」，可触发「无状之言」。\n在战斗状态下松开操作杆并长按闪避，可触发「无状之言」。\n白藏横向飞射出<NumGreen>3</>枚咒令，短暂延迟后引爆咒令，每枚咒令对目标造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>。",
+       "ja": "「形名参同」の<NumGreen>1</>段目、および<NumGreen>2</>段目の攻撃後に「通常攻撃」を長押しすると、「形状無き言の葉」を発動できる。\nまた戦闘中、移動操作を中断した状態で「回避」を長押しすることでも、発動可能。\n白蔵が横方向に<NumGreen>3</>枚の呪令を放つ。短時間後、呪令が起爆し、それぞれターゲットに<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "「언행일치」 <NumGreen>1단계</>, <NumGreen>2단계</> 공격 후 「일반 공격」을 길게 누르면 「꾸밈 없는 말」이 발동된다.\n전투 상태에서 스틱에서 손을 떼고 회피를 길게 누르면 「꾸밈 없는 말」이 발동된다.\n백장이 가로로 저주 명령 <NumGreen>3발</>을 발사하면 짧은 딜레이 후 저주 명령이 터지면서 각각 목표에게 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "在「言行合一」第1段、第2段攻擊後長按「普通攻擊」，可觸發「無狀之言」。\n在戰鬥狀態下鬆開操作桿並長按閃避，可觸發「無狀之言」。\n白藏橫向飛射出3枚咒令，短暫延遲後引爆咒令，每枚咒令對目標造成1次範圍性的咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Formless Words",
+       "zh-cn": "无状之言",
+       "ja": "形状無き言の葉",
+       "ko": "꾸밈 없는 말",
+       "zh-tw": "無狀之言"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Unrestrained Words</>",
+       "zh-cn": "<Title>普通攻击：无讳之语</>",
+       "ja": "<Title>通常攻撃：忌無き言の葉</>",
+       "ko": "<Title>일반 공격: 거짓 없는 말</>",
+       "zh-tw": "普通攻擊：無諱之語"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold Basic Attack to trigger Unrestrained Words after the <NumGreen>3rd</> hit of Walk the Talk.\nHold down the stick and hold Dodge to trigger Unrestrained Words during battle.\nFires <NumGreen>3</> incantation commands vertically. After a brief delay, the commands detonate, with each dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area.",
+       "zh-cn": "在「言行合一」第<NumGreen>3</>段攻击后长按「普通攻击」，可触发「无讳之语」。\n在战斗状态下按住操作杆并长按闪避，可触发「无讳之语」。\n白藏纵向飞射出<NumGreen>3</>枚咒令，短暂延迟后引爆咒令，每枚咒令对目标造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>。",
+       "ja": "「形名参同」の<NumGreen>3</>段目の攻撃後に「通常攻撃」を長押しすると、「忌無き言の葉」を発動できる。\nまた戦闘中、移動キーを入力しながら「回避」を長押しすることでも、発動可能。\n白蔵が縦方向に<NumGreen>3</>枚の呪令を放つ。短時間後、呪令が起爆し、それぞれターゲットに<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "「언행일치」 <NumGreen>3단계</> 공격 후 「일반 공격」을 길게 누르면 「거짓 없는 말」이 발동된다.\n전투 상태에서 스틱을 누른 채 회피를 길게 누르면 「거짓 없는 말」이 발동된다.\n백장이 세로로 저주 명령 <NumGreen>3발</>을 발사하면 짧은 딜레이 후 저주 명령이 터지면서 각각 목표에게 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "在「言行合一」第3段攻擊後長按「普通攻擊」，可觸發「無諱之語」。\n在戰鬥狀態下按住操作桿並長按閃避，可觸發「無諱之語」。\n白藏縱向飛射出3枚咒令，短暫延遲後引爆咒令，每枚咒令對目標造成1次範圍性的咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Unrestrained Words",
+       "zh-cn": "无讳之语",
+       "ja": "忌無き言の葉",
+       "ko": "거짓 없는 말",
+       "zh-tw": "無諱之語"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: In the Wind</>",
+       "zh-cn": "<Title>普通攻击：于风中</>",
+       "ja": "<Title>通常攻撃：風中一閃</>",
+       "ko": "<Title>일반 공격: 질풍의 일격</>",
+       "zh-tw": "普通攻擊：於風中"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Leaps in the wind and strikes, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "白藏跃起于风中施展拳脚，落地后对目标造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "白蔵が空中に跳び上がり、風の中で拳脚を繰り出し、着地後にターゲットに<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "백장이 질풍 속으로 날아올라 격투술을 선보인 후, 착지해 목표에 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "白藏躍起於風中施展拳腳，落地後對目標造成1次範圍性的咒屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "In the Wind",
+       "zh-cn": "于风中",
+       "ja": "風中一閃",
+       "ko": "질풍의 일격",
+       "zh-tw": "於風中"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Truth Exposed</>",
+       "zh-cn": "<Title>极限反击：避实击虚</>",
+       "ja": "<Title>極限反撃：虚実反転</>",
+       "ko": "<Title>극한 반격: 허실지계</>",
+       "zh-tw": "極限反擊：避實擊虛"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when casting Walk the Talk after a Critical Dodge. Performs a knee strike on the target, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area, reducing their Break. Generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">Bless</> on the target when hit.",
+       "zh-cn": "触发极限闪避后使用「言行合一」触发。白藏膝顶攻击目标，造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，并额外扣除一定倾陷值。命中时，目标身上将生成<NumGreen>1</>个<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>字。",
+       "ja": "極限回避の直後に「形名参同」を使用すると発動。白蔵は膝蹴りでターゲットを攻撃し、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。命中時、ターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>の文字が<NumGreen>1</>つ生成される。",
+       "ko": "극한 회피 후 「언행일치」를 시전 시 발동된다. 백장이 무릎으로 목표를 공격해 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다. 명중 시 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「축」</> <NumGreen>1개</>가 생성된다.",
+       "zh-tw": "觸發極限閃避後使用「言行合一」觸發。白藏膝頂攻擊目標，造成1次範圍性的咒屬性異能傷害，並額外扣除一定傾陷值。命中時，目標身上將生成1個「祝」字。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Truth Exposed",
+       "zh-cn": "极限反击：避实击虚",
+       "ja": "極限反撃：虚実反転",
+       "ko": "극한 반격: 허실지계",
+       "zh-tw": "極限反擊：避實擊虛"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Shadow Follows</>",
+       "zh-cn": "<Title>普通攻击：如影随形</>",
+       "ja": "<Title>通常攻撃：離れぬ影</>",
+       "ko": "<Title>일반 공격: 그림자 밟기</>",
+       "zh-tw": "普通攻擊：如影隨形"
+      },
+      "brief": {
+       "en": "Generates Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">Bless</> while consuming Baicang's HP.",
+       "zh-cn": "生成言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>，同时消耗白藏生命值。",
+       "ja": "白蔵はHPを消費して言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>を生成する。",
+       "ko": "언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「축」</>을 생성하는 동시에 백장의 HP를 소모한다.",
+       "zh-tw": "生成言靈字「祝」，同時消耗白藏生命值。"
+      },
+      "full": {
+       "en": "Generates a Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">Bless</> on the enemy for every <NumGreen>3</> Walk the Talk hits. This word lasts for <NumGreen>15s</>, and a maximum of <NumGreen>3</> can be generated.\nConsumes <NumGreen>3%</> of Baicang's current HP whenever any Power Word is summoned. When Baicang's HP is below <NumGreen>50%</>, the amount consumed is halved.",
+       "zh-cn": "当「言行合一」每<NumGreen>3</>次命中目标时，敌方身上将生成言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>，该字存在<NumGreen>15</>秒且最多生成<NumGreen>3</>个。\n出现任意言灵字时，白藏消耗<NumGreen>3%</>当前生命值。当白藏的生命值低于<NumGreen>50%</>时，该消耗减半。",
+       "ja": "「形名参同」が<NumGreen>3</>回ターゲットに命中するたびに、敵に言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>が生成される。この文字は<NumGreen>15</>秒間存在し、最大<NumGreen>3</>つまで生成される。\n言霊文字が出現すると、白蔵の現在のHPが<NumGreen>3％</>消費される。白蔵のHPが<NumGreen>50%</>未満の場合、この消費量は半減する。",
+       "ko": "「언행일치」로 목표를 <NumGreen>3회</> 명중할 때마다 적에게 언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「축」</>이 생성된다. (최대 <NumGreen>3개</> 생성, <NumGreen>15초</>간 지속)\n임의 언령 문자가 생성될 때 백장은 현재 HP의 <NumGreen>3%</>를 소모하며, 백장의 HP가 <NumGreen>50%</> 미만이면 소모가 절반으로 줄어든다.",
+       "zh-tw": "當「言行合一」每3次命中目標時，敵方身上將生成言靈字「祝」，該字存在15秒且最多生成3個。\n出現任意言靈字時，白藏消耗3%當前生命值。當白藏的生命值低於50%時，該消耗減半。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Shadow Follows",
+       "zh-cn": "如影随形",
+       "ja": "離れぬ影",
+       "ko": "그림자 밟기",
+       "zh-tw": "如影隨形"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Heart of Heaven and Earth</>",
+       "zh-cn": "<Title>天地之心</>",
+       "ja": "<Title>天地の心</>",
+       "ko": "<Title>공평한 마음</>",
+       "zh-tw": "天地之心"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Words and text emerge from the ley lines, converge at the target location, and unleash an attack.",
+       "zh-cn": "言与文自地脉而生，向目标位置汇聚并释放攻击。",
+       "ja": "言と文が地脈から生まれ、目標地点へと集まり攻撃を解き放つ。",
+       "ko": "지맥에서 생성된 말과 문자가 목표에 집중되어 공격을 가한다.",
+       "zh-tw": "言與文自地脈而生，向目標位置匯聚並釋放攻擊。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Heart of Heaven and Earth",
+       "zh-cn": "天地之心",
+       "ja": "天地の心",
+       "ko": "공평한 마음",
+       "zh-tw": "天地之心"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Silenced Thought</>",
+       "zh-cn": "<Title>噤念</>",
+       "ja": "<Title>黙念</>",
+       "ko": "<Title>억눌린 생각</>",
+       "zh-tw": "噤念"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>. Generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>，生成<NumGreen>1</>个<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>字。",
+       "ja": "<Zhou>呪異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>の文字を<NumGreen>1</>つ生成する。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 <NumGreen>1개</> 생성한다.",
+       "zh-tw": "造成咒屬性異能傷害，生成1個「噤」字。"
+      },
+      "full": {
+       "en": "Press Redirect Skill after triggering a dodge.\nAttacks a single target, dealing <Zhou>Incantation DMG</> to them on hit. Generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> on the target when attacks hit.",
+       "zh-cn": "触发闪避后点击「变轨技能」触发。\n对单体目标释放攻击，命中造成单体<Zhou>咒属性异能伤害</>，攻击命中后在目标身上生成<NumGreen>1</>个<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>字。",
+       "ja": "回避の直後に「バイレールスキル」を使用すると発動。\n単体ターゲットに攻撃を放ち、命中すると単体<Zhou>呪異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>の文字を<NumGreen>1</>つ生成する。",
+       "ko": "회피 발동 후 「바이레일 스킬」을 터치하면 발동한다.\n단일 목표에게 공격을 시전해 명중 시 단일 대상 <Zhou>주속성 이능력 피해</>를 주고, 공격 명중 시, 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</> <NumGreen>1개</>를 생성한다.",
+       "zh-tw": "觸發閃避後點擊「變軌技能」觸發。\n對單體目標釋放攻擊，命中造成單體咒屬性異能傷害，攻擊命中後在目標身上生成1個「噤」字。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Silenced Thought",
+       "zh-cn": "噤念",
+       "ja": "黙念",
+       "ko": "억눌린 생각",
+       "zh-tw": "噤念"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Such Crime</>",
+       "zh-cn": "<Title>如此罪状</>",
+       "ja": "<Title>この罪状にて</>",
+       "ko": "<Title>정죄의 일격</>",
+       "zh-tw": "如此罪狀"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</> Generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">Objurgate</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>，生成<NumGreen>1</>个<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>字。",
+       "ja": "<Zhou>呪異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>の文字を<NumGreen>1</>つ生成する。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「죄」</>를 <NumGreen>1개</> 생성한다.",
+       "zh-tw": "造成咒屬性異能傷害，生成1個「詈」字。"
+      },
+      "full": {
+       "en": "Press Redirect Skill after triggering Formless Words or Unrestrained Words.\nExpanded the damage range, dealing AoE <Zhou>Incantation DMG</> on hit. Generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">Objurgate</> on the ground near the target when attacks hit.",
+       "zh-cn": "触发「普通攻击：无状之言」或「普通攻击：无讳之语」后点击「变轨技能」触发。\n伤害范围扩大，命中造成范围<Zhou>咒属性异能伤害</>，攻击命中后在目标附近地面生成<NumGreen>1</>个<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>字。",
+       "ja": "「通常攻撃：形状無き言の葉」または「通常攻撃：忌無き言の葉」発動後に「バイレールスキル」を使用すると発動。\nダメージ範囲が拡大し、命中すると<Zhou>呪異能</>の範囲ダメージを与え、ターゲット付近の地面に<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>の文字を<NumGreen>1</>つ生成する。",
+       "ko": "「일반 공격: 꾸밈 없는 말」 또는 「일반 공격: 거짓 없는 말」이 발동된 뒤 「바이레일 스킬」을 터치하면 발동한다.\n피해 범위가 확대되며 명중 시 광역 <Zhou>주속성 이능력 피해</>를 주고, 공격 명중 시 목표 근처 지면에 <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「죄」</> <NumGreen>1개</>를 생성한다.",
+       "zh-tw": "觸發「普通攻擊：無狀之言」或「普通攻擊：無諱之語」後點擊「變軌技能」觸發。\n傷害範圍擴大，命中造成範圍咒屬性異能傷害，攻擊命中後在目標附近地面生成1個「詈」字。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Such Crime",
+       "zh-cn": "如此罪状",
+       "ja": "この罪状にて",
+       "ko": "정죄의 일격",
+       "zh-tw": "如此罪狀"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Judgment of Autumn",
+       "zh-cn": "判予秋",
+       "ja": "判決と秋",
+       "ko": "가을 심판",
+       "zh-tw": "判予秋"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.\nExecutes low HP targets.\nBlocks one fatal hit.\nTriggers Power Words <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</>, <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">Objurgate</>, and <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">Bless</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。\n斩杀低血量目标。\n免疫一次致命伤害。\n触发<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>、<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>、<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>字。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。\n低HPのターゲットを斬殺する。\n致死ダメージを1回無効化する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</><hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</><hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>の言霊文字の効果が発動する。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.\nHP가 낮은 목표를 처단한다.\n치명적 피해에 1회 면역된다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>, <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「죄」</>, <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「축」</> 효과가 발동한다.",
+       "zh-tw": "造成咒屬性異能傷害。\n斬殺低血量目標。\n免疫一次致命傷害。\n觸發「噤」、「詈」、「祝」字。"
+      },
+      "full": {
+       "en": "Look up, and fall into the polar abyss. Releases a domain and enters Power Word state, dealing <Zhou>Incantation DMG</> over time to targets.\nExecutes the target when their HP is below <NumGreen>10%</> (Boss HP below <NumGreen>5%</>).\nBecomes immune to one fatal hit temporarily during Judgment of Autumn and records its value. Ends the domain automatically <NumGreen>3</>s after triggering the immunity effect and takes the recorded damage slowly over <NumGreen>10</>s after ending.\nDeals high single-target damage within the domain when <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> is triggered; Deals AoE DMG when <hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">Objurgate</> is triggered; Deals damage to a single target and restores <NumGreen>5%</> of Baicang's Max HP when <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">Bless</> is triggered.",
+       "zh-cn": "抬头，坠入两极深渊。白藏释放领域，进入言灵状态，对目标造成持续<Zhou>咒属性异能伤害</>。\n当目标生命值低于<NumGreen>10%</>时（BOSS生命值低于<NumGreen>5%</>），白藏发动「即刻斩杀」击败目标。\n在「判予秋」期间，白藏可暂时免疫一次致命伤害，并记录数值。触发免疫效果后，领域将在<NumGreen>3</>秒后自动结束，并在结束后的<NumGreen>10</>秒内，缓慢扣除记录的伤害值。\n在领域内，可触发<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>字造成单体高伤害；可触发<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>字造成群体伤害；可触发<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>字造成单体伤害，并回复白藏<NumGreen>5%</>最大生命值。",
+       "ja": "両極の深淵に堕ちながら、見上げるがいい。白蔵が領域を展開して言霊状態となり、ターゲットに持続的な<Zhou>呪異能ダメージ</>を与える。\nターゲットのHPが<NumGreen>10％</>（ボスの場合は<NumGreen>5％</>）未満になると、白蔵が「即刻斬殺」を発動し、ターゲットを撃破する。\n「判決と秋」の持続中、白蔵は一時的に致死ダメージを1回無効化でき、そのダメージ量を記録する。無効化が発動すると、領域は<NumGreen>3</>秒後に自動終了し、その後<NumGreen>10</>秒間かけて、記録されたダメージを受ける。\n領域内では、言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を発生させると大きな単体ダメージを与える。<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「詈」</>を発生させると範囲ダメージを与える。<hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「祝」</>を発生させると単体ダメージを与えるとともに、白蔵のHPを最大HPの<NumGreen>5％</>分回復する。",
+       "ko": "고개를 드는 순간, 양극의 심연으로 빠져든다. 백장이 영역을 시전해 언령 상태에 돌입한 후, 목표에게 지속적으로 <Zhou>주속성 이능력 피해</>를 준다.\n목표의 HP가 <NumGreen>10%</> 미만일 경우(보스는 HP <NumGreen>5%</> 미만), 백장은 「즉결처형」을 발동해 목표를 처치한다.\n「가을 심판」 지속 기간 동안, 백장은 잠시 치명적 피해에 1회 면역되고 수치를 기록한다. 면역 효과 발동 후, 영역은 <NumGreen>3초</> 후 자동으로 종료되고, 다음 <NumGreen>10초</> 동안 서서히 기록한 피해량을 차감한다.\n영역에서 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</> 발동 시 단일 대상에게 대량의 피해를 준다.<hot textstyle=\"TextEXPL\" param=\"nouns&CangLi\">「죄」</> 발동 시 광역 피해를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&CangZhu\">「축」</> 발동 시 단일 대상에게 피해를 주고, 백장은 최대 HP의 <NumGreen>5%</>를 회복한다.",
+       "zh-tw": "抬頭，墜入兩極深淵。白藏釋放領域，進入言靈狀態，對目標造成持續咒屬性異能傷害。\n當目標生命值低於10%時（BOSS生命值低於5%），白藏發動「即刻斬殺」擊敗目標。\n在「判予秋」期間，白藏可暫時免疫一次致命傷害，並記錄數值。觸發免疫效果後，領域將在3秒後自動結束，並在結束後的10秒內，緩慢扣除記錄的傷害值。\n在領域內，可觸發「噤」字造成單體高傷害；可觸發「詈」字造成群體傷害；可觸發「祝」字造成單體傷害，並恢復白藏5%最大生命值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Judgment of Autumn",
+       "zh-cn": "判予秋",
+       "ja": "判決と秋",
+       "ko": "가을 심판",
+       "zh-tw": "判予秋"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Break Time Over",
+       "zh-cn": "摸鱼结束",
+       "ja": "サボり終了",
+       "ko": "농땡이 끝",
+       "zh-tw": "摸魚結束"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.\nGenerates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。\n生成<NumGreen>1</>个言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与え、\n言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を<NumGreen>1</>つ生成する。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.\n언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 <NumGreen>1개</> 생성한다.",
+       "zh-tw": "造成咒屬性異能傷害。\n生成1個言靈字「噤」。"
+      },
+      "full": {
+       "en": "Witness the power that words bestow. Charges briefly and writes incantation commands, targeting enemies and dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area. Generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> on target when attacks hit.",
+       "zh-cn": "见识一下文字所赋予的。白藏短暂蓄力书写咒令，指向目标并造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>。攻击命中时，在目标身上生成<NumGreen>1</>个言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>。",
+       "ja": "文字の力、見せてやる。白蔵が短く力を溜め、呪令を描き出してターゲットを指し、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。攻撃が命中すると、ターゲットに言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を<NumGreen>1</>つ生成する。",
+       "ko": "문자의 힘을 보여주지. 백장이 잠시 차지 후 저주 명령을 써내려 목표에게 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다. 공격 명중 시, 목표에게 언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 <NumGreen>1개</> 생성한다.",
+       "zh-tw": "見識一下文字所賦予的。白藏短暫蓄力書寫咒令，指向目標並造成1次範圍性的咒屬性異能傷害。攻擊命中時，在目標身上生成1個言靈字「噤」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Break Time Over",
+       "zh-cn": "摸鱼结束",
+       "ja": "サボり終了",
+       "ko": "농땡이 끝",
+       "zh-tw": "摸魚結束"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Moderate Mischief",
+       "zh-cn": "适度恶趣味",
+       "ja": "適度な悪趣味",
+       "ko": "적당한 악취미",
+       "zh-tw": "適當惡趣味"
+      },
+      "brief": {
+       "en": "<TextHLT>Scorch Enhancement</>: Inflicts another instance of Scorch with the same effect as the existing one when a Power Word is generated on a target affected by Scorch.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：处于「浊燃」状态下的目标被生成言灵字时，对目标再施加一次与已有效果相同的「浊燃」。",
+       "ja": "<TextHLT>「濁燃」強化</>：濁燃状態のターゲットに言霊文字が付与した際、ターゲットに既存効果と同等の濁燃を追加で付与する。",
+       "ko": "<TextHLT>「스코치」 강화</>: 「스코치」 상태에 처한 목표에게 언령 문자가 생성될 시, 목표에게 동일한 효과의 「스코치」를 1회 추가 부여한다.",
+       "zh-tw": "「濁燃」強化：處於「濁燃」狀態下的目標被生成言靈字時，對目標再施加一次與已有效果相同的「濁燃」。"
+      },
+      "full": {
+       "en": "<TextHLT>Scorch Enhancement</>: Inflicts another instance of Scorch with the same effect as the existing one when a Power Word is generated on a target affected by Scorch.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：处于「浊燃」状态下的目标被生成言灵字时，对目标再施加一次与已有效果相同的「浊燃」。",
+       "ja": "<TextHLT>「濁燃」強化</>：濁燃状態のターゲットに言霊文字が付与した際、ターゲットに既存効果と同等の濁燃を追加で付与する。",
+       "ko": "<TextHLT>「스코치」 강화</>: 「스코치」 상태에 처한 목표에게 언령 문자가 생성될 시, 목표에게 동일한 효과의 「스코치」를 1회 추가 부여한다.",
+       "zh-tw": "「濁燃」強化：處於「濁燃」狀態下的目標被生成言靈字時，對目標再施加一次與已有效果相同的「濁燃」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Moderate Mischief",
+       "zh-cn": "适度恶趣味",
+       "ja": "適度な悪趣味",
+       "ko": "적당한 악취미",
+       "zh-tw": "適當惡趣味"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Moderate Working",
+       "zh-cn": "适度上工",
+       "ja": "適度出勤",
+       "ko": "적절한 타이밍",
+       "zh-tw": "適度上班"
+      },
+      "brief": {
+       "en": "Increases Baicang's ATK by <NumGreen>20%</>.\nLaunches coordinate attacks with the allies when there are ETD-4 members in the Team.\nIn combat, switching to Baicang while Skia is in stealth to immediately attack with Baicang and generate 1 Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> on target. Cooldown: <NumGreen>30s</>.\nIn combat, when Fadia's HP drops below <NumGreen>20%</>, Baicang attacks the enemy <NumGreen>1</> time, heals Fadia <NumGreen>1</> time, and generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> on target. Cooldown: <NumGreen>30s</>.\nSwitching to Baicang while Lacrimosa is in bat form can trigger <NumGreen>1</> super jump for Baicang.",
+       "zh-cn": "白藏攻击力提升<NumGreen>20%</>；\n当队伍中有禁制机动队四队成员时，白藏可与队员们协同作战。\n战斗状态下，翳在潜行期间切换白藏，可直接触发白藏的一次攻击并在目标身上生成1个言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>，冷却<NumGreen>30</>秒。\n战斗状态下，法帝娅的生命值低于<NumGreen>20%</>时，白藏会上场攻击敌方<NumGreen>1</>次，治疗法帝娅<NumGreen>1</>次，并在目标身上生成<NumGreen>1</>个言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>，冷却<NumGreen>30</>秒。\n安魂曲在蝙蝠状态期间切换白藏，可触发<NumGreen>1</>次白藏的超级跳跃。",
+       "ja": "白蔵の攻撃力+<NumGreen>20％</>。\nチームにE.T.D第4小隊の隊員がいる場合、白蔵は隊員たちと連携して戦うことができる。\n戦闘中、翳がステルス状態で白蔵に切り替えると、白蔵が即座に1回攻撃を繰り出し、ターゲットに言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を1つ生成する（クールダウン<NumGreen>30</>秒）。\n戦闘中、ファルディーヤのHPが<NumGreen>20％</>未満になると、白蔵が登場して敵を<NumGreen>1</>回攻撃し、ファルディーヤを<NumGreen>1</>回治療、さらにターゲットに言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を<NumGreen>1</>つ生成する（クールダウン<NumGreen>30</>秒）。\nレクイエムがコウモリ状態で白蔵に切り替えると、白蔵がスーパージャンプを<NumGreen>1</>回発動する。",
+       "ko": "백장의 공격력이 <NumGreen>20%</> 상승한다.\n파티에 E.T.D 4팀 멤버가 있을 때, 백장은 파티원과 협동 작전을 펼칠 수 있다.\n전투 상태에서 스키아가 잠행하는 동안 백장으로 전환되어 백장의 공격을 1회 발동하고 목표에게 언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 1개 생성할 수 있다. 쿨타임 <NumGreen>30초</>.\n전투 상태에서 파디아의 HP가 <NumGreen>20%</>보다 낮으면, 백장이 적을 <NumGreen>1회</> 공격하고 파디아를 <NumGreen>1회</> 치료하며 목표에게 언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 <NumGreen>1개</> 생성한다. 쿨타임 <NumGreen>30초</>.\n라크리모사가 박쥐 상태인 동안 백장으로 전환되어 백장의 슈퍼 점프를 <NumGreen>1회</> 발동한다.",
+       "zh-tw": "白藏攻擊力提升20%；\n當隊伍中有禁制機動隊四隊成員時，白藏可與隊員們協同作戰。\n戰鬥狀態下，翳在潛行期間切換白藏，可直接觸發白藏的一次攻擊並在目標身上生成1個言靈字「噤」，冷卻30秒。\n戰鬥狀態下，法帝婭的生命值低於20%時，白藏會上場攻擊敵方1次，治療法帝婭1次，並在目標身上生成1個言靈字「噤」，冷卻30秒。\n安魂曲在蝙蝠狀態期間切換白藏，可觸發1次白藏的超級跳躍。"
+      },
+      "full": {
+       "en": "Increases Baicang's ATK by <NumGreen>20%</>.\nLaunches coordinate attacks with the allies when there are ETD-4 members in the Team.\nIn combat, switching to Baicang while Skia is in stealth to immediately attack with Baicang and generate 1 Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> on target. Cooldown: <NumGreen>30s</>.\nIn combat, when Fadia's HP drops below <NumGreen>20%</>, Baicang attacks the enemy <NumGreen>1</> time, heals Fadia <NumGreen>1</> time, and generates <NumGreen>1</> Power Word <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">Silence</> on target. Cooldown: <NumGreen>30s</>.\nSwitching to Baicang while Lacrimosa is in bat form can trigger <NumGreen>1</> super jump for Baicang.",
+       "zh-cn": "白藏攻击力提升<NumGreen>20%</>；\n当队伍中有禁制机动队四队成员时，白藏可与队员们协同作战。\n战斗状态下，翳在潜行期间切换白藏，可直接触发白藏的一次攻击并在目标身上生成1个言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>，冷却<NumGreen>30</>秒。\n战斗状态下，法帝娅的生命值低于<NumGreen>20%</>时，白藏会上场攻击敌方<NumGreen>1</>次，治疗法帝娅<NumGreen>1</>次，并在目标身上生成<NumGreen>1</>个言灵字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「噤」</>，冷却<NumGreen>30</>秒。\n安魂曲在蝙蝠状态期间切换白藏，可触发<NumGreen>1</>次白藏的超级跳跃。",
+       "ja": "白蔵の攻撃力+<NumGreen>20％</>。\nチームにE.T.D第4小隊の隊員がいる場合、白蔵は隊員たちと連携して戦うことができる。\n戦闘中、翳がステルス状態で白蔵に切り替えると、白蔵が即座に1回攻撃を繰り出し、ターゲットに言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を1つ生成する（クールダウン<NumGreen>30</>秒）。\n戦闘中、ファルディーヤのHPが<NumGreen>20％</>未満になると、白蔵が登場して敵を<NumGreen>1</>回攻撃し、ファルディーヤを<NumGreen>1</>回治療、さらにターゲットに言霊文字<hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「黙」</>を<NumGreen>1</>つ生成する（クールダウン<NumGreen>30</>秒）。\nレクイエムがコウモリ状態で白蔵に切り替えると、白蔵がスーパージャンプを<NumGreen>1</>回発動する。",
+       "ko": "백장의 공격력이 <NumGreen>20%</> 상승한다.\n파티에 E.T.D 4팀 멤버가 있을 때, 백장은 파티원과 협동 작전을 펼칠 수 있다.\n전투 상태에서 스키아가 잠행하는 동안 백장으로 전환되어 백장의 공격을 1회 발동하고 목표에게 언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 1개 생성할 수 있다. 쿨타임 <NumGreen>30초</>.\n전투 상태에서 파디아의 HP가 <NumGreen>20%</>보다 낮으면, 백장이 적을 <NumGreen>1회</> 공격하고 파디아를 <NumGreen>1회</> 치료하며 목표에게 언령 문자 <hot textstyle=\"TextEXPL\" param=\"nouns&CangJin\">「금」</>을 <NumGreen>1개</> 생성한다. 쿨타임 <NumGreen>30초</>.\n라크리모사가 박쥐 상태인 동안 백장으로 전환되어 백장의 슈퍼 점프를 <NumGreen>1회</> 발동한다.",
+       "zh-tw": "白藏攻擊力提升20%；\n當隊伍中有禁制機動隊四隊成員時，白藏可與隊員們協同作戰。\n戰鬥狀態下，翳在潛行期間切換白藏，可直接觸發白藏的一次攻擊並在目標身上生成1個言靈字「噤」，冷卻30秒。\n戰鬥狀態下，法帝婭的生命值低於20%時，白藏會上場攻擊敵方1次，治療法帝婭1次，並在目標身上生成1個言靈字「噤」，冷卻30秒。\n安魂曲在蝙蝠狀態期間切換白藏，可觸發1次白藏的超級跳躍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Moderate Working",
+       "zh-cn": "适度上工",
+       "ja": "適度出勤",
+       "ko": "적절한 타이밍",
+       "zh-tw": "適度上班"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "CangZhu",
+    "en": {
+     "title": "Bless",
+     "desc": "Triggers after 3 Basic Attack hits.\nDeals damage and restores Baicang's HP when activated during Judgment of Autumn."
+    },
+    "zh-cn": {
+     "title": "祝",
+     "desc": "普通攻击命中3次生成。\n极轨终结：「判予秋」内触发后对目标造成伤害并回复白藏生命值。"
+    },
+    "ja": {
+     "title": "祝",
+     "desc": "通常攻撃が3回命中すると生成される。\nEXレール終結「判決と秋」中に発動すると、ターゲットにダメージを与え、白蔵のHPを回復する。"
+    },
+    "ko": {
+     "title": "축",
+     "desc": "일반 공격 3차례 명중 시 생성된다.\n울티메이트: 「가을 심판」 도중 발동 시 목표 대상에게 피해를 주고 백장의 HP를 회복한다."
+    },
+    "zh-tw": {
+     "title": "祝",
+     "desc": "普通攻擊命中3次生成。\n極軌終結：「判予秋」內觸發後對目標造成傷害並恢復白藏生命值。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "CangJin",
+    "en": {
+     "title": "Silence",
+     "desc": "Triggers after Silenced Thought hits.\nDeals high single-target damage when activated during Judgment of Autumn."
+    },
+    "zh-cn": {
+     "title": "噤",
+     "desc": "变轨技能：「噤念」命中后生成。\n极轨终结：「判予秋」内触发可造成单体高伤害"
+    },
+    "ja": {
+     "title": "黙",
+     "desc": "バイレールスキル「黙念」命中後に生成される。\nEXレール終結「判決と秋」中に発動すると、単体に高いダメージを与えられる。"
+    },
+    "ko": {
+     "title": "금",
+     "desc": "바이레일 스킬: 「억눌린 생각」이 명중 시 생성된다.\n울티메이트: 「가을 심판」 도중 발동 시 단일 대상에게 큰 피해를 준다."
+    },
+    "zh-tw": {
+     "title": "噤",
+     "desc": "變軌技能：「噤念」命中後生成。\n極軌終結：「判予秋」內觸發可造成單體高傷害"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "CangLi",
+    "en": {
+     "title": "Objurgate",
+     "desc": "Triggers after Such Crime hits.\nDeals AoE DMG when activated during Judgment of Autumn."
+    },
+    "zh-cn": {
+     "title": "詈",
+     "desc": "变轨技能：「如此罪状」命中后生成。\n极轨终结：「判予秋」内触发后可造成群体伤害。"
+    },
+    "ja": {
+     "title": "詈",
+     "desc": "バイレールスキル「この罪状にて」命中後に生成される。\nEXレール終結「判決と秋」中に発動すると、範囲ダメージを与える。"
+    },
+    "ko": {
+     "title": "죄",
+     "desc": "바이레일 스킬: 「정죄의 일격」이 명중 시 생성된다.\n울티메이트: 「가을 심판」 도중 발동 시 다수 대상에게 피해를 준다."
+    },
+    "zh-tw": {
+     "title": "詈",
+     "desc": "變軌技能：「如此罪狀」命中後生成。\n極軌終結：「判予秋」內觸發後可造成群體傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_cang_01",
+    "name": {
+     "en": "Thriving Daily",
+     "zh-cn": "蒸蒸日上",
+     "ja": "日進月歩",
+     "ko": "승승장구",
+     "zh-tw": "蒸蒸日上"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Baicang increases traffic by <Green2>18</>.",
+       "zh-cn": "白藏上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "白蔵がいる店舗の集客数+<Green2>18</>",
+       "ko": "백장이 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "白藏上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Baicang reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "白藏上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "白蔵がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "백장이 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "白藏上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, combos persist when customers lose patience or get hit by hammers.",
+       "zh-cn": "「店长特供」中客人的耐心度耗尽或被锤子砸中时仍可以连击。",
+       "ja": "「店長スペシャル」中、客の忍耐が尽きたり、ハンマーで叩かれた場合でも、コンボが途切れなくなる",
+       "ko": "「점장 특제」에서 손님의 인내심이 바닥나거나 망치에 맞아도 콤보가 유지된다.",
+       "zh-tw": "「店長精選」中客人的耐心度耗盡或被錘子砸中時仍可以連擊。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Baicang reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "白藏上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "白蔵がいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "백장이 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "白藏上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Baicang increases traffic by <Green2>27</>.",
+       "zh-cn": "白藏上阵店铺后人流量增加<Green2>27</>点。",
+       "ja": "白蔵がいる店舗の集客数+<Green2>27</>",
+       "ko": "백장이 배치된 가게의 유동인구가 <Green2>27P</> 증가한다.",
+       "zh-tw": "白藏上陣店鋪後人流量增加27點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

@@ -68,10 +68,10 @@ STAT_WORDS = {  # the guides' words -> STATS keys
 }
 SLOTS = {  # the guides' words for the four skill slots -> the slot labels of the character pages
     'basic': {'en': 'Basic Attack', 'zh-tw': '普通攻擊', 'zh-cn': '普通攻击', 'ja': '通常攻撃', 'ko': '일반 공격'},
-    'skill': {'en': 'Skill', 'zh-tw': '技能', 'zh-cn': '技能', 'ja': 'バイレールスキル', 'ko': '바이레일 스킬'},
+    'skill': {'en': 'Skill', 'zh-tw': '變軌技能', 'zh-cn': '变轨技能', 'ja': 'バイレールスキル', 'ko': '바이레일 스킬'},
     'ult': {'en': 'Ultimate', 'zh-tw': '極軌終結', 'zh-cn': '极轨终结', 'ja': 'EXレール終結', 'ko': '울티메이트'},
     'rest': {'en': 'the others', 'zh-tw': '其他', 'zh-cn': '其他', 'ja': 'その他', 'ko': '나머지'},
-    'support': {'en': 'Support Skill', 'zh-tw': '支援技能', 'zh-cn': '支援技能', 'ja': 'サポートスキル', 'ko': '서포트 스킬'},
+    'support': {'en': 'Support Skill', 'zh-tw': '援護技', 'zh-cn': '援护技', 'ja': 'サポートスキル', 'ko': '서포트 스킬'},
 }
 SLOT_WORDS = {'普攻': 'basic', '技能': 'skill', '小技能': 'skill', '大招': 'ult', '援护技': 'support', '援护攻击': 'support', '其他': 'rest'}
 CONDITIONS = {  # the guides' conditions on a skill order: with or without swap combos (合轴)
@@ -254,12 +254,15 @@ def page_title(path):
 
 
 def passives(path):
-    """The two passive names from a character page's skill table (rows 'Passive 1', 'Passive 2')."""
+    """The two passive names from a character page's skill table (rows 'Passive Skill 1', 'Passive Skill 2':
+    the game's slot label, numbered; pipeline/build_pages.py slot_labels)."""
     out = {}
     for line in open(path, encoding='utf-8'):
-        m = re.match(r'\| (?:Passive|被動|被动|パッシブ|패시브) ([12]) \| ([^|]+) \|', line)
+        m = re.match(r'\| (?:Passive Skill|被動技能|被动技能|パッシブスキル|패시브 스킬) ([12]) \| ([^|]+) \|', line)
         if m:
             out[int(m.group(1))] = m.group(2).strip()
+    if sorted(out) != [1, 2]:
+        raise SystemExit(f'{path}: no rows for the two passives in the skill table')
     return out
 
 

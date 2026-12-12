@@ -1,16 +1,23 @@
 ---
 title: 角色列表
-description: 《異環》1.5 版共有 25 位可遊玩角色，其中 S 級 19 位、A 級 6 位。
+description: 《異環》1.5 版共有 26 位可遊玩角色，其中 S 級 20 位、A 級 6 位。
 aliases:
   - Characters
   - キャラクター一覧
   - 캐릭터 목록
 appliesTo: 1.5 版，遊戲資料 1.5.4
 caveat: 異能者·零是每位玩家一開始就擁有的角色。
-lastVerified: 2026-11-18
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sidebar:
   order: 0
 sources:
+  - title: 2026-11-30 停服維護公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服維護公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服維護公告（1.5 版下半，韓文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 1.5 版更新公告，2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: 1.5 版更新公告，2026-11-09（日文）
@@ -25,6 +32,7 @@ sources:
 
 | 角色 | 等級 | 屬性 |
 | --- | --- | --- |
+| [Exe](/zh-tw/characters/exe/) | S 級，限定 | 暗 |
 | [曳爾沐](/zh-tw/characters/elyms/) | S 級，限定 | 光 |
 | [明音凜](/zh-tw/characters/akane-rin/) | S 級，限定 | 相 |
 | [黑羽](/zh-tw/characters/blackbird/) | S 級，限定 | 魂 |

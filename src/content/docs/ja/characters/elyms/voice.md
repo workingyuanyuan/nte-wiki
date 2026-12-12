@@ -8,7 +8,7 @@ aliases:
   - 엘림 보이스
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | キャラクター | ボイス |
 | --- | --- |
+| [Exe](/ja/characters/exe/) | Exeについて、特殊切替Ⅰ・Exe、特殊切替Ⅱ・Exe、仲間気絶・EXE |
 | [カオス](/ja/characters/chaos/) | カオスについて、特殊切替Ⅰ・カオス、特殊切替Ⅱ・カオス、仲間気絶・カオス |
 | [リンコ](/ja/characters/linko/) | リンコについて、特殊切替Ⅰ・リンコ、特殊切替Ⅱ・リンコ、仲間気絶・リンコ |
 | [異能者・零](/ja/characters/zero/) | 特殊切替Ⅰ・零、特殊切替Ⅱ・零、仲間気絶・零 |

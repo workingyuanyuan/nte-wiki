@@ -1,0 +1,3047 @@
+{
+ "version": "1.5.4",
+ "sources": {
+  "en": "https://static.nanoka.cc/nte/1.5.4/en/item.json",
+  "zh-cn": "https://static.nanoka.cc/nte/1.5.4/zh/item.json",
+  "ja": "https://static.nanoka.cc/nte/1.5.4/ja/item.json",
+  "ko": "https://static.nanoka.cc/nte/1.5.4/ko/item.json"
+ },
+ "everness": {
+  "Title_RacingRank_001": {
+   "url": "https://everness.info/zh-Hant/items/Title_RacingRank_001",
+   "read": "2026-12-09"
+  },
+  "Title_RacingRank_002": {
+   "url": "https://everness.info/zh-Hant/items/Title_RacingRank_002",
+   "read": "2026-12-09"
+  },
+  "Title_RacingRank_003": {
+   "url": "https://everness.info/zh-Hant/items/Title_RacingRank_003",
+   "read": "2026-12-09"
+  },
+  "Title_RacingRank_004": {
+   "url": "https://everness.info/zh-Hant/items/Title_RacingRank_004",
+   "read": "2026-12-09"
+  },
+  "RobBankLvExp": {
+   "url": "https://everness.info/zh-Hant/items/RobBankLvExp",
+   "read": "2026-12-09"
+  },
+  "steal_gold": {
+   "url": "https://everness.info/zh-Hant/items/steal_gold",
+   "read": "2026-12-09"
+  },
+  "DefaultBack_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaultBack_1",
+   "read": "2026-12-09"
+  },
+  "DefaulTable_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaulTable_1",
+   "read": "2026-12-09"
+  },
+  "DefaulTips_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaulTips_1",
+   "read": "2026-12-09"
+  },
+  "DefaulTips_2": {
+   "url": "https://everness.info/zh-Hant/items/DefaulTips_2",
+   "read": "2026-12-09"
+  },
+  "DefaultEffect_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaultEffect_1",
+   "read": "2026-12-09"
+  },
+  "DefaultEffect_2": {
+   "url": "https://everness.info/zh-Hant/items/DefaultEffect_2",
+   "read": "2026-12-09"
+  },
+  "DefaultCard_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaultCard_1",
+   "read": "2026-12-09"
+  },
+  "DefaulTable_2": {
+   "url": "https://everness.info/zh-Hant/items/DefaulTable_2",
+   "read": "2026-12-09"
+  },
+  "DefaultRiichiStick_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaultRiichiStick_1",
+   "read": "2026-12-09"
+  },
+  "DefaultRiichiEffect_1": {
+   "url": "https://everness.info/zh-Hant/items/DefaultRiichiEffect_1",
+   "read": "2026-12-09"
+  },
+  "DefaultRiichiEffect_2": {
+   "url": "https://everness.info/zh-Hant/items/DefaultRiichiEffect_2",
+   "read": "2026-12-09"
+  },
+  "Store_dianzan": {
+   "url": "https://everness.info/zh-Hant/items/Store_dianzan",
+   "read": "2026-12-09"
+  },
+  "Store_Table4_01": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table4_01",
+   "read": "2026-12-09"
+  },
+  "Store_Table4_02": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table4_02",
+   "read": "2026-12-09"
+  },
+  "Store_Table4_03": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table4_03",
+   "read": "2026-12-09"
+  },
+  "Store_Table4_04": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table4_04",
+   "read": "2026-12-09"
+  },
+  "Store_Table2_01": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table2_01",
+   "read": "2026-12-09"
+  },
+  "Store_Table2_02": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table2_02",
+   "read": "2026-12-09"
+  },
+  "Store_Table2_03": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table2_03",
+   "read": "2026-12-09"
+  },
+  "Store_Table2_04": {
+   "url": "https://everness.info/zh-Hant/items/Store_Table2_04",
+   "read": "2026-12-09"
+  },
+  "MemoryBread": {
+   "url": "https://everness.info/zh-Hant/items/MemoryBread",
+   "read": "2026-12-09"
+  },
+  "Volleyball_Default": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_Default",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1051": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1051",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1019": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1019",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1010": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1010",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1076": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1076",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1075": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1075",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1036": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1036",
+   "read": "2026-12-09"
+  },
+  "Volleyball_1071": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_1071",
+   "read": "2026-12-09"
+  },
+  "Volleyball_gold": {
+   "url": "https://everness.info/zh-Hant/items/Volleyball_gold",
+   "read": "2026-12-09"
+  },
+  "BidkingCoin_100000": {
+   "url": "https://everness.info/zh-Hant/items/BidkingCoin_100000",
+   "read": "2026-12-09"
+  },
+  "bidding_cabinet_level2": {
+   "url": "https://everness.info/zh-Hant/items/bidding_cabinet_level2",
+   "read": "2026-12-09"
+  },
+  "Title_FinalTower_001": {
+   "url": "https://everness.info/zh-Hant/items/Title_FinalTower_001",
+   "read": "2026-12-09"
+  },
+  "Title_FinalTower_002": {
+   "url": "https://everness.info/zh-Hant/items/Title_FinalTower_002",
+   "read": "2026-12-09"
+  },
+  "Title_FinalTower_003": {
+   "url": "https://everness.info/zh-Hant/items/Title_FinalTower_003",
+   "read": "2026-12-09"
+  },
+  "PukalandDiscountCard": {
+   "url": "https://everness.info/zh-Hant/items/PukalandDiscountCard",
+   "read": "2026-12-09"
+  },
+  "Transformer_Pukaland_01": {
+   "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_01",
+   "read": "2026-12-09"
+  },
+  "Transformer_Pukaland_02": {
+   "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_02",
+   "read": "2026-12-09"
+  },
+  "Transformer_Pukaland_03": {
+   "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_03",
+   "read": "2026-12-09"
+  },
+  "Transformer_Pukaland_04": {
+   "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_04",
+   "read": "2026-12-09"
+  },
+  "Pukaland_atmosphere_ticket_01": {
+   "url": "https://everness.info/zh-Hant/items/Pukaland_atmosphere_ticket_01",
+   "read": "2026-12-09"
+  },
+  "Pukaland_atmosphere_ticket_02": {
+   "url": "https://everness.info/zh-Hant/items/Pukaland_atmosphere_ticket_02",
+   "read": "2026-12-09"
+  },
+  "Maze_magiclook": {
+   "url": "https://everness.info/zh-Hant/items/Maze_magiclook",
+   "read": "2026-12-09"
+  },
+  "PukaPokerA": {
+   "url": "https://everness.info/zh-Hant/items/PukaPokerA",
+   "read": "2026-12-09"
+  },
+  "PukaPoker2": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker2",
+   "read": "2026-12-09"
+  },
+  "PukaPoker3": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker3",
+   "read": "2026-12-09"
+  },
+  "PukaPoker4": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker4",
+   "read": "2026-12-09"
+  },
+  "PukaPoker5": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker5",
+   "read": "2026-12-09"
+  },
+  "PukaPoker6": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker6",
+   "read": "2026-12-09"
+  },
+  "PukaPoker7": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker7",
+   "read": "2026-12-09"
+  },
+  "PukaPoker8": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker8",
+   "read": "2026-12-09"
+  },
+  "PukaPoker9": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker9",
+   "read": "2026-12-09"
+  },
+  "PukaPoker10": {
+   "url": "https://everness.info/zh-Hant/items/PukaPoker10",
+   "read": "2026-12-09"
+  },
+  "PukaPokerJ": {
+   "url": "https://everness.info/zh-Hant/items/PukaPokerJ",
+   "read": "2026-12-09"
+  },
+  "PukaPokerQ": {
+   "url": "https://everness.info/zh-Hant/items/PukaPokerQ",
+   "read": "2026-12-09"
+  },
+  "PukaPokerK": {
+   "url": "https://everness.info/zh-Hant/items/PukaPokerK",
+   "read": "2026-12-09"
+  },
+  "PukaPokerJokerL": {
+   "url": "https://everness.info/zh-Hant/items/PukaPokerJokerL",
+   "read": "2026-12-09"
+  },
+  "PukaPokerJokerB": {
+   "url": "https://everness.info/zh-Hant/items/PukaPokerJokerB",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_battery": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_battery",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_GingerbreadMan": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_GingerbreadMan",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_LeftHouseKey": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_LeftHouseKey",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_RightHouseKey": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_RightHouseKey",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_Poster": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_Poster",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_Spray": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_Spray",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_CakeKey": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_CakeKey",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_Eyeballs": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_Eyeballs",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_Water": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_Water",
+   "read": "2026-12-09"
+  },
+  "HauntedHouse_DiamondKey": {
+   "url": "https://everness.info/zh-Hant/items/HauntedHouse_DiamondKey",
+   "read": "2026-12-09"
+  }
+ },
+ "groups": {
+  "races": [
+   {
+    "id": "Title_RacingRank_001",
+    "en": {
+     "name": "Turbo Nova",
+     "use": "Unlocked by reaching Amateur Driver IV rank in Races (Online Battle). Lasts for 60 days.",
+     "text": "You hear that? That's the engine roaring!"
+    },
+    "zh-cn": {
+     "name": "涡轮新星",
+     "use": "车辆赛事在线对战达到「业余车手Ⅳ」段位可获得，称号限时60天。",
+     "text": "听到了吗？引擎的轰鸣声！"
+    },
+    "ja": {
+     "name": "ターボノヴァ",
+     "use": "レーシングのオンライン対戦で「アマチュアレーサーⅣ」ランクに達すると獲得。有効期間は60日間。",
+     "text": "聞こえるか？エンジンの轟音が！"
+    },
+    "ko": {
+     "name": "터보 루키",
+     "use": "카레이싱 온라인 대결에서 「아마추어 드라이버Ⅳ」 티어 달성 시 획득 가능. 칭호 유효기간 60일.",
+     "text": "들리는가? 엔진의 굉음이!"
+    },
+    "zh-tw": {
+     "name": "渦輪新星",
+     "use": "車輛賽事線上對戰達到「業餘車手Ⅳ」段位可獲得，稱號限時60天。",
+     "text": "聽到了嗎？引擎的轟鳴聲！",
+     "url": "https://everness.info/zh-Hant/items/Title_RacingRank_001",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Title_RacingRank_002",
+    "en": {
+     "name": "Supersonic Expert",
+     "use": "Unlocked by reaching Pro Driver IV rank in Races (Online Battle). Lasts for 60 days.",
+     "text": "Enjoy the racetrack's symphony!"
+    },
+    "zh-cn": {
+     "name": "超音速专家",
+     "use": "车辆赛事在线对战达到「职业车手Ⅳ」段位可获得，称号限时60天。",
+     "text": "请享受，专属于赛道的交响乐！"
+    },
+    "ja": {
+     "name": "ソニックマスター",
+     "use": "レーシングのオンライン対戦で「プロレーサーⅣ」ランクに達すると獲得。有効期間は60日間。",
+     "text": "サーキット専用のシンフォニーを楽しんでくれ！"
+    },
+    "ko": {
+     "name": "초음속 전문가",
+     "use": "카레이싱 온라인 대결에서 「프로 드라이버Ⅳ」 티어 달성 시 획득 가능. 칭호 유효기간 60일.",
+     "text": "느껴지나? 속도와 열정의 심포니가!"
+    },
+    "zh-tw": {
+     "name": "超音速專家",
+     "use": "車輛賽事線上對戰達到「職業車手Ⅳ」段位可獲得，稱號限時60天。",
+     "text": "請享受，專屬於賽道的交響樂！",
+     "url": "https://everness.info/zh-Hant/items/Title_RacingRank_002",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Title_RacingRank_003",
+    "en": {
+     "name": "Gravity Challenger",
+     "use": "Unlocked by reaching Legend Driver IV rank in Races (Online Battle). Lasts for 60 days.",
+     "text": "Lose gravity — only the wind of freedom remains."
+    },
+    "zh-cn": {
+     "name": "引力挑战者",
+     "use": "车辆赛事在线对战达到「传奇车手Ⅳ」段位可获得，称号限时60天。",
+     "text": "甩掉地心引力，只剩自由的风。"
+    },
+    "ja": {
+     "name": "グラビティフリー",
+     "use": "レーシングのオンライン対戦で「レジェンドレーサーⅣ」ランクに達すると獲得。有効期間は60日間。",
+     "text": "重力を振り切れば、残るは自由の風だけ。"
+    },
+    "ko": {
+     "name": "중력을 거스르는 자",
+     "use": "카레이싱 온라인 대결에서 「레전드 드라이버Ⅳ」 티어 달성 시 획득 가능. 칭호 유효기간 60일.",
+     "text": "중력의 속박을 벗어나, 진정한 자유를 만끽하라."
+    },
+    "zh-tw": {
+     "name": "引力挑戰者",
+     "use": "車輛賽事線上對戰達到「傳奇車手Ⅳ」段位可獲得，稱號限時60天。",
+     "text": "甩掉地心引力，只剩自由的風。",
+     "url": "https://everness.info/zh-Hant/items/Title_RacingRank_003",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Title_RacingRank_004",
+    "en": {
+     "name": "God Racer of Hethereau",
+     "use": "Unlocked by reaching Ace Driver IV rank in Races (Online Battle). Lasts for 60 days.",
+     "text": "A racer who can't even make tofu isn't cut out for the track."
+    },
+    "zh-cn": {
+     "name": "海特洛车神",
+     "use": "车辆赛事在线对战达到「超凡车手Ⅳ」段位可获得，称号限时60天。",
+     "text": "不会做豆腐的鉴定师不是好的赛车手。"
+    },
+    "ja": {
+     "name": "ヘテロシティの神レーサー",
+     "use": "レーシングのオンライン対戦で「エリートレーサーⅣ」ランクに達すると獲得。有効期間は60日間。",
+     "text": "豆腐を作れない鑑定士は良いレーサーにはなれない。"
+    },
+    "ko": {
+     "name": "헤테로의 드리프터",
+     "use": "카레이싱 온라인 대결에서 「언터처블 드라이버Ⅳ」 티어 달성 시 획득 가능. 칭호 유효기간 60일.",
+     "text": "두부를 못 만드는 감정사는 제대로 된 드라이버가 아니지."
+    },
+    "zh-tw": {
+     "name": "海特洛車神",
+     "use": "車輛賽事線上對戰達到「超凡車手Ⅳ」段位可獲得，稱號限時60天。",
+     "text": "不會做豆腐的鑒定師不是好的賽車手。",
+     "url": "https://everness.info/zh-Hant/items/Title_RacingRank_004",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "heist": [
+   {
+    "id": "RobBankLvExp",
+    "en": {
+     "name": "Pink Paws Credit",
+     "use": "Credit earned in the Pink Paws Heist game mode. Reach certain credit thresholds to claim corresponding rewards.",
+     "text": "Sometimes performing too well is the same as not performing well enough."
+    },
+    "zh-cn": {
+     "name": "粉爪积分",
+     "use": "在「粉爪大劫案」玩法中可获得的积分，达到一定积分后可领取对应奖励。",
+     "text": "表现得太好有时候等于表现得不太好。"
+    },
+    "ja": {
+     "name": "にくきゅうポイント",
+     "use": "「にくきゅう大強盗」で入手できるポイント。一定量に達すると報酬が獲得可能。",
+     "text": "出来が良すぎることが、かえって悪い結果を招くこともある。"
+    },
+    "ko": {
+     "name": "핑크퍼스 포인트",
+     "use": "「핑크퍼스를 털어라」 콘텐츠에서 획득 가능한 포인트로, 일정량 적립되면 해당하는 보상을 획득할 수 있다.",
+     "text": "때론 너무 잘하는 게 꼭 좋은 것만은 아니다."
+    },
+    "zh-tw": {
+     "name": "粉爪積分",
+     "use": "在「粉爪大劫案」玩法中可獲得的積分，達到一定積分後可領取對應獎勵。",
+     "text": "表現得太好有時候等於表現得不太好。",
+     "url": "https://everness.info/zh-Hant/items/RobBankLvExp",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "steal_gold",
+    "en": {
+     "name": "Pink Paws Commemorative Coins",
+     "use": "Used to exchange for 30,000 Fons",
+     "text": "Special commemorative coins issued by Pink Paws Bank, quite valuable for collection. Of course, when needed, these cute gold coins can also be exchanged for real Fons."
+    },
+    "zh-cn": {
+     "name": "粉爪纪念币",
+     "use": "使用后可以兑换30,000方斯",
+     "text": "由粉爪银行发行的特别纪念币，颇具收藏价值，当然需要的时候也可以将这些可爱的金币兑换成真正的方斯。"
+    },
+    "ja": {
+     "name": "にくきゅう記念コイン",
+     "use": "使用すると30000ファンスと交換できる。",
+     "text": "にくきゅう銀行が発行した特別記念コイン。コレクション価値が高いが、必要であればこの可愛い金貨を本物のファンスに交換することもできる。"
+    },
+    "ko": {
+     "name": "핑크퍼스 기념코인",
+     "use": "사용 시 30,000 폰즈로 교환할 수 있다.",
+     "text": "핑크퍼스 은행이 발행한 특별 기념코인. 소장가치가 높으며, 필요할 때는 이 귀여운 금화를 폰즈로 교환할 수도 있다."
+    },
+    "zh-tw": {
+     "name": "粉爪紀念幣",
+     "use": "使用後可以兌換30,000方斯",
+     "text": "由粉爪銀行發行的特別紀念幣，頗具收藏價值，當然需要的時候也可以將這些可愛的金幣兌換成真正的方斯。",
+     "url": "https://everness.info/zh-Hant/items/steal_gold",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "sparrow": [
+   {
+    "id": "DefaultBack_1",
+    "en": {
+     "name": "Tile Back: Pink",
+     "use": "Used to change the tile back style.",
+     "text": "Pink tile back."
+    },
+    "zh-cn": {
+     "name": "牌背：粉",
+     "use": "使用后替换牌背样式。",
+     "text": "粉色的牌背。"
+    },
+    "ja": {
+     "name": "麻雀牌の背：ピンク",
+     "use": "使用すると麻雀牌の背のデザインを変更できる。",
+     "text": "ピンクの麻雀牌の背。"
+    },
+    "ko": {
+     "name": "패 뒷면: 분홍색",
+     "use": "사용 시 패 뒷면 디자인이 바뀐다.",
+     "text": "뒷면이 분홍색인 패."
+    },
+    "zh-tw": {
+     "name": "牌背：粉",
+     "use": "使用後替換牌背樣式。",
+     "text": "粉色的牌背。",
+     "url": "https://everness.info/zh-Hant/items/DefaultBack_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaulTable_1",
+    "en": {
+     "name": "Tablecloth: Pink",
+     "use": "Used to change the tablecloth style.",
+     "text": "A pink tablecloth."
+    },
+    "zh-cn": {
+     "name": "桌布：粉",
+     "use": "使用后替换桌布样式。",
+     "text": "粉色的桌布。"
+    },
+    "ja": {
+     "name": "マット：ピンク",
+     "use": "使用するとマットのデザインを変更できる。",
+     "text": "ピンク色のマット。"
+    },
+    "ko": {
+     "name": "테이블보: 분홍색",
+     "use": "사용 시 테이블보 디자인이 바뀐다.",
+     "text": "분홍색 테이블보."
+    },
+    "zh-tw": {
+     "name": "桌布：粉",
+     "use": "使用後替換桌布樣式。",
+     "text": "粉色的桌布。",
+     "url": "https://everness.info/zh-Hant/items/DefaulTable_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaulTips_1",
+    "en": {
+     "name": "Pung: lilac",
+     "use": "Used to change the Pung visual effect.",
+     "text": "Fortune rises, blessings flow."
+    },
+    "zh-cn": {
+     "name": "碰：雪青",
+     "use": "使用后可替换碰牌特效。",
+     "text": "紫气东来，福运连连。"
+    },
+    "ja": {
+     "name": "ポン：雪紫",
+     "use": "使用するとポンエフェクトを変更できる。",
+     "text": "紫雲たなびき、福運来たる。"
+    },
+    "ko": {
+     "name": "풍: 연보라",
+     "use": "사용 시 퐁 특수 효과가 바뀐다.",
+     "text": "행운이 동쪽에서 밀려오니, 복운이 끊이지 않네."
+    },
+    "zh-tw": {
+     "name": "碰：雪青",
+     "use": "使用後可替換碰牌特效。",
+     "text": "紫氣東來，福運連連。",
+     "url": "https://everness.info/zh-Hant/items/DefaulTips_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaulTips_2",
+    "en": {
+     "name": "Pung: Golden Fortune",
+     "use": "Used to change the Pung visual effect.",
+     "text": "Wealth flows in, luck never stops."
+    },
+    "zh-cn": {
+     "name": "碰：飞金",
+     "use": "使用后可替换碰牌特效。",
+     "text": "金玉满堂，财运连连。"
+    },
+    "ja": {
+     "name": "ポン：陽金",
+     "use": "使用するとポンエフェクトを変更できる。",
+     "text": "御宝満ちて、財運来たる。"
+    },
+    "ko": {
+     "name": "풍: 금휘",
+     "use": "사용 시 퐁 특수 효과가 바뀐다.",
+     "text": "금옥만당, 재운형통!"
+    },
+    "zh-tw": {
+     "name": "碰：飛金",
+     "use": "使用後可替換碰牌特效。",
+     "text": "金玉滿堂，財運連連。",
+     "url": "https://everness.info/zh-Hant/items/DefaulTips_2",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaultEffect_1",
+    "en": {
+     "name": "Win: lilac",
+     "use": "Used to change the Win visual effect.",
+     "text": "Fortune rises, blessings flow."
+    },
+    "zh-cn": {
+     "name": "胡：雪青",
+     "use": "使用后可替换胡牌特效。",
+     "text": "紫气东来，福运连连。"
+    },
+    "ja": {
+     "name": "胡了：雪紫",
+     "use": "使用すると胡了エフェクトを変更できる。",
+     "text": "紫雲たなびき、福運来たる。"
+    },
+    "ko": {
+     "name": "후: 연보라",
+     "use": "사용 시 후패 특수 효과가 바뀐다.",
+     "text": "행운이 동쪽에서 밀려오니, 복운이 끊이지 않네."
+    },
+    "zh-tw": {
+     "name": "胡：雪青",
+     "use": "使用後可替換胡牌特效。",
+     "text": "紫氣東來，福運連連。",
+     "url": "https://everness.info/zh-Hant/items/DefaultEffect_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaultEffect_2",
+    "en": {
+     "name": "Win: Golden Fortune",
+     "use": "Used to change the Win visual effect.",
+     "text": "Wealth flows in, luck never stops."
+    },
+    "zh-cn": {
+     "name": "胡：飞金",
+     "use": "使用后可替换胡牌特效。",
+     "text": "金玉满堂，财运连连。"
+    },
+    "ja": {
+     "name": "胡了：陽金",
+     "use": "使用すると胡了エフェクトを変更できる。",
+     "text": "御宝満ちて、財運来たる。"
+    },
+    "ko": {
+     "name": "후: 금휘",
+     "use": "사용 시 후패 특수 효과가 바뀐다.",
+     "text": "금옥만당, 재운형통!"
+    },
+    "zh-tw": {
+     "name": "胡：飛金",
+     "use": "使用後可替換胡牌特效。",
+     "text": "金玉滿堂，財運連連。",
+     "url": "https://everness.info/zh-Hant/items/DefaultEffect_2",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaultCard_1",
+    "en": {
+     "name": "Little Sparrow",
+     "use": "Used to change the appearance of tile designs.",
+     "text": "Your Choo-Choo maid is here. Choo! Please feel free to give me any orders."
+    },
+    "zh-cn": {
+     "name": "小小麻雀",
+     "use": "使用后可替换牌面花样。",
+     "text": "是你家的啾啾女仆~啾！有什么问题请尽情吩咐啾~"
+    },
+    "ja": {
+     "name": "雀荘ジャン",
+     "use": "使用すると麻雀牌の腹のデザインを変更できる。",
+     "text": "あなたの家のチュンチュンメイドだチュン！何か用があったら何でも言うチュン！"
+    },
+    "ko": {
+     "name": "마쨩",
+     "use": "사용 시 패 앞면 디자인이 바뀐다.",
+     "text": "당신의 짹짹 메이드입니다~ 짹! 궁금한 게 있으시면 언제든지 말씀 주세요, 짹~"
+    },
+    "zh-tw": {
+     "name": "小小麻雀",
+     "use": "使用後可替換牌面花樣。",
+     "text": "是你家的啾啾女僕～啾！有什麼問題請盡情吩咐啾～",
+     "url": "https://everness.info/zh-Hant/items/DefaultCard_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaulTable_2",
+    "en": {
+     "name": "Tablecloth: A Fresh Find in Tomatoes",
+     "use": "Used to change the tablecloth style.",
+     "text": "A snapshot of Lacrimosa. If that round-shaped thing up there were a tomato, it could make a lot of Tomato Jelly…"
+    },
+    "zh-cn": {
+     "name": "桌布：番茄新发现",
+     "use": "使用后替换桌布样式。",
+     "text": "安魂曲被抓拍到的一张照片。如果天上那个圆圆的东西是番茄的话，想必能做出好多好多番茄酱吧……"
+    },
+    "ja": {
+     "name": "マット：トマトの新発見",
+     "use": "使用するとマットのデザインを変更できる。",
+     "text": "レクイエムのスナップショット。もし空にあるあの丸いものがトマトだったら、きっとたくさんのトマトゼリーが作れるのに…"
+    },
+    "ko": {
+     "name": "테이블보: 토마토의 재발견",
+     "use": "사용 시 테이블보 디자인이 바뀐다.",
+     "text": "라크리모사가 찍힌 사진. 하늘에 떠 있는 저 둥근 게 토마토라면, 토마토 젤리를 잔뜩 만들 수 있을 텐데…"
+    },
+    "zh-tw": {
+     "name": "桌布：番茄新發現",
+     "use": "使用後替換桌布樣式。",
+     "text": "安魂曲被側拍到的一張照片。如果天上那個圓圓的東西是番茄的話，想必能做出好多好多番茄醬吧……",
+     "url": "https://everness.info/zh-Hant/items/DefaulTable_2",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaultRiichiStick_1",
+    "en": {
+     "name": "Riichi Stick: Lush Growth",
+     "use": "Used to change the Riichi Stick.",
+     "text": "Your Choo-Choo maid is here. Choo! Please feel free to give me any orders."
+    },
+    "zh-cn": {
+     "name": "立直棒：郁郁葱葱",
+     "use": "使用后可替换立直棒。",
+     "text": "是你家的啾啾女仆~啾！有什么问题请尽情吩咐啾~"
+    },
+    "ja": {
+     "name": "リーチ棒：深緑の生気",
+     "use": "使用するとリーチ棒を変更できる。",
+     "text": "あなたの家のチュンチュンメイドだチュン！何か用があったら何でも言うチュン！"
+    },
+    "ko": {
+     "name": "리치봉: 파릇파릇",
+     "use": "사용 시 리치봉이 바뀐다.",
+     "text": "당신의 짹짹 메이드입니다~ 짹! 궁금한 게 있으시면 언제든지 말씀 주세요, 짹~"
+    },
+    "zh-tw": {
+     "name": "立直棒：鬱鬱蔥蔥",
+     "use": "使用後可替換立直棒。",
+     "text": "是你家的啾啾女僕~啾！有什麼問題請盡情吩咐啾~",
+     "url": "https://everness.info/zh-Hant/items/DefaultRiichiStick_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaultRiichiEffect_1",
+    "en": {
+     "name": "Riichi: lilac",
+     "use": "Used to change the Riichi visual effect.",
+     "text": "Auspicious purple light rises from the east, bringing good fortune."
+    },
+    "zh-cn": {
+     "name": "立直：雪青",
+     "use": "使用后可替换立直特效。",
+     "text": "紫气东来，福运连连。"
+    },
+    "ja": {
+     "name": "リーチ：雪紫",
+     "use": "使用するとリーチエフェクトを変更できる。",
+     "text": "紫雲たなびき、福運来たる。"
+    },
+    "ko": {
+     "name": "리치: 연보라",
+     "use": "사용 시 리치 특수 효과가 바뀐다.",
+     "text": "행운이 동쪽에서 밀려오니, 복운이 끊이지 않네."
+    },
+    "zh-tw": {
+     "name": "立直：雪青",
+     "use": "使用後可替換立直特效。",
+     "text": "紫氣東來，福運連連。",
+     "url": "https://everness.info/zh-Hant/items/DefaultRiichiEffect_1",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "DefaultRiichiEffect_2",
+    "en": {
+     "name": "Riichi: Golden Fortune",
+     "use": "Used to change the Riichi visual effect.",
+     "text": "Gold and jade fill the halls, as prosperity flows without end."
+    },
+    "zh-cn": {
+     "name": "立直：飞金",
+     "use": "使用后可替换立直特效。",
+     "text": "金玉满堂，财运连连。"
+    },
+    "ja": {
+     "name": "リーチ：陽金",
+     "use": "使用するとリーチエフェクトを変更できる。",
+     "text": "御宝満ちて、財運来たる。"
+    },
+    "ko": {
+     "name": "리치: 금휘",
+     "use": "사용 시 리치 특수 효과가 바뀐다.",
+     "text": "금옥만당, 재운형통!"
+    },
+    "zh-tw": {
+     "name": "立直：飛金",
+     "use": "使用後可替換立直特效。",
+     "text": "金玉滿堂，財運連連。",
+     "url": "https://everness.info/zh-Hant/items/DefaultRiichiEffect_2",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "cafe": [
+   {
+    "id": "Store_dianzan",
+    "en": {
+     "name": "Likes",
+     "use": "Good reviews received by the shop.",
+     "text": ""
+    },
+    "zh-cn": {
+     "name": "点赞",
+     "use": "店铺获得的好评。",
+     "text": ""
+    },
+    "ja": {
+     "name": "いいね",
+     "use": "獲得した高評価",
+     "text": ""
+    },
+    "ko": {
+     "name": "좋아요",
+     "use": "가게가 받은 좋은 평가",
+     "text": ""
+    },
+    "zh-tw": {
+     "name": "按讚",
+     "use": "店鋪獲得的好評。",
+     "text": "",
+     "url": "https://everness.info/zh-Hant/items/Store_dianzan",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": null
+    }
+   },
+   {
+    "id": "Store_Table4_01",
+    "en": {
+     "name": "Crimson Four-Seat",
+     "use": "Default Home Decor for The Cafe by Origen",
+     "text": "A classic pairing of vintage red chairs and a natural wood dining table. No matter how much time passes, gathering with friends still feels like youth."
+    },
+    "zh-cn": {
+     "name": "真红四人座",
+     "use": "「一咖舍」默认家装",
+     "text": "复古红座椅与原木餐桌的经典搭配，无论过去多久，和朋友欢聚的那一刻依旧是年少时的模样。"
+    },
+    "ja": {
+     "name": "真っ赤な4人掛け",
+     "use": "「壱のコーヒー」デフォルトインテリア。",
+     "text": "レトロな赤い椅子と木製テーブルのクラシックな組み合わせ。時が経っても、友人と集まるあの瞬間は、いつまでも青春のまま。"
+    },
+    "ko": {
+     "name": "진홍 4인석",
+     "use": "「별미 카페」 기본 인테리어.",
+     "text": "빈티지한 진홍색 의자와 원목 테이블의 클래식한 조합. 세월이 아무리 흘러도, 친구와 함께할 땐 어릴 적 모습으로 돌아가기 마련이다."
+    },
+    "zh-tw": {
+     "name": "真紅四人座",
+     "use": "「一咖舍」默認裝潢",
+     "text": "復古紅座椅與原木餐桌的經典搭配，無論過去多久，和朋友歡聚的那一刻依舊是年少時的模樣。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table4_01",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table4_02",
+    "en": {
+     "name": "Black Iron Four-Seat",
+     "use": "One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 150.",
+     "text": "A slightly hardcore post-apocalyptic industrial style. Four cups of iced black coffee and a wild imagination—your doomsday survival plan starts now"
+    },
+    "zh-cn": {
+     "name": "黑铁四人座",
+     "use": "「一咖舍」专用焕新家装之一，可以提高本店150的人气值。",
+     "text": "稍显硬核的废土工业风，四杯加冰无糖咖啡和一个天马行空的想法，末日求生计划现在开始！"
+    },
+    "ja": {
+     "name": "黒鉄の4人掛け",
+     "use": "「壱のコーヒー」専用の改装インテリア、設置すると人気値+150。",
+     "text": "少しハードコアなポストアポカリプス風。アイス入りの無糖コーヒーを4杯並べて、突拍子もないアイデアでサバイバル計画スタート！"
+    },
+    "ko": {
+     "name": "흑철 4인석",
+     "use": "「별미 카페」 전용 리뉴얼 인테리어. 가게 인기도가 150 상승한다.",
+     "text": "다소 하드코어한 인더스트리얼 콘셉트. 아이스커피 4잔을 마시며 엉뚱한 상상을 해보는 건 어때요? 예를 들면 지구 종말 생존 시나리오 같은 거 말이에요!"
+    },
+    "zh-tw": {
+     "name": "黑鐵四人座",
+     "use": "「一咖舍」專用煥新裝潢之一，可以提高本店150的人氣值。",
+     "text": "稍顯重度的廢土工業風，四杯加冰無糖咖啡和一個天馬行空的想法，末日求生計畫現在開始！",
+     "url": "https://everness.info/zh-Hant/items/Store_Table4_02",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table4_03",
+    "en": {
+     "name": "Cream Four-Seat",
+     "use": "One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 125.",
+     "text": "A fresh style topping Hethereau’s décor rankings. Time speeds up—fall into the creamy trap!"
+    },
+    "zh-cn": {
+     "name": "奶油四人座",
+     "use": "「一咖舍」专用焕新家装之一，可以提高本店125的人气值。",
+     "text": "荣登海特洛装修喜好榜榜一的清新风格，时间被加速了，沦陷在奶油的陷阱中吧。"
+    },
+    "ja": {
+     "name": "クリームの4人掛け",
+     "use": "「壱のコーヒー」専用の改装インテリア、設置すると人気値+125。",
+     "text": "ヘテロシティのリフォーム好みランキングで1位を獲得した爽やかなスタイル。時間がスピードアップし、クリームの罠に陥ってしまうかも。"
+    },
+    "ko": {
+     "name": "크림 4인석",
+     "use": "「별미 카페」 전용 리뉴얼 인테리어. 가게 인기도가 125 상승한다.",
+     "text": "헤테로 선호도 랭킹 1위의 상큼한 콘셉트. 이런, 시간이 뭐 이렇게 빠르게 지나가죠?! 크림의 함정에 빠져버렸나 봐요."
+    },
+    "zh-tw": {
+     "name": "奶油四人座",
+     "use": "「一咖舍」專用煥新裝潢之一，可以提高本店125的人氣值。",
+     "text": "榮登海特洛裝潢喜好榜榜一的清新風格，時間被加速了，淪陷在奶油的陷阱中吧。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table4_03",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table4_04",
+    "en": {
+     "name": "Rustic Four-Seat",
+     "use": "One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 100.",
+     "text": "A back-to-nature wood style. In this bustling world, why not invite a few close friends to brew tea and play games… Sorry, the shop doesn’t sell pure tea."
+    },
+    "zh-cn": {
+     "name": "抱朴四人座",
+     "use": "「一咖舍」专用焕新家装之一，可以提高本店100的人气值。",
+     "text": "返璞归真的原木风格，人世熙攘，不如邀三五好友煮茶对弈……抱歉，本店不售卖纯茶。"
+    },
+    "ja": {
+     "name": "素朴な4人掛け",
+     "use": "「壱のコーヒー」専用の改装インテリア、設置すると人気値+100。",
+     "text": "素朴さに立ち返るナチュラルな木目調スタイル。人の世は騒がしいもの、気の合うフレンド数人を誘ってお茶でも囲碁でも…申し訳ありません、当店では純茶は販売しておりません。"
+    },
+    "ko": {
+     "name": "소박한 4인석",
+     "use": "「별미 카페」 전용 리뉴얼 인테리어. 가게 인기도가 100 상승한다.",
+     "text": "소박한 우드톤 콘셉트. 근심은 뒤로한 채 친구들과 삼삼오오 모여 바둑 두며 차 마시는… 죄송해요. 저희 가게는 차를 팔지 않아요."
+    },
+    "zh-tw": {
+     "name": "抱樸四人座",
+     "use": "「一咖舍」專用煥新裝潢之一，可以提高本店100的人氣值。",
+     "text": "返璞歸真的原木風格，人世熙攘，不如邀三五好友泡茶下棋……抱歉，本店不販售純茶。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table4_04",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table2_01",
+    "en": {
+     "name": "Crimson Double Seat",
+     "use": "Default Home Decor for The Cafe by Origen.",
+     "text": "The classic pairing of vintage red chairs and natural wood dining table creates just the right distance for two people to share secrets only they know."
+    },
+    "zh-cn": {
+     "name": "真红双人座",
+     "use": "「一咖舍」默认家装。",
+     "text": "复古红座椅与原木餐桌的经典搭配，这样的距离刚好够两个人聊些只有彼此知道的事。"
+    },
+    "ja": {
+     "name": "真っ赤な2人掛け",
+     "use": "「壱のコーヒー」デフォルトインテリア。",
+     "text": "レトロな赤い椅子と木製テーブルのクラシックな組み合わせ。ふたりだけの秘密を語らうのに、ちょうどいい距離感。"
+    },
+    "ko": {
+     "name": "진홍 2인석",
+     "use": "「별미 카페」 기본 인테리어.",
+     "text": "빈티지한 진홍색 의자와 원목 테이블의 클래식한 조합. 둘만의 비밀을 나누기 딱 좋은 거리다."
+    },
+    "zh-tw": {
+     "name": "真紅雙人座",
+     "use": "「一咖舍」默認裝潢。",
+     "text": "復古紅座椅與原木餐桌的經典搭配，這樣的距離剛好夠兩個人聊些只有彼此知道的事。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table2_01",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table2_02",
+    "en": {
+     "name": "Black Iron Double Seat",
+     "use": "One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 120.",
+     "text": "A slightly hardcore post-apocalyptic industrial style. The store maintains a constant temperature year-round, and no chair-biting incidents will occur."
+    },
+    "zh-cn": {
+     "name": "黑铁双人座",
+     "use": "「一咖舍」专用焕新家装之一，可以提高本店120的人气值。",
+     "text": "稍显硬核的废土工业风，请放心店内常年保持恒温，不会发生椅子咬人事件。"
+    },
+    "ja": {
+     "name": "黒鉄の2人掛け",
+     "use": "「壱のコーヒー」専用の改装インテリア、設置すると人気値+120。",
+     "text": "少しハードコアなポストアポカリプス風。ご安心ください、店内は常に快適な温度に保たれており、椅子に噛まれる心配はありません。"
+    },
+    "ko": {
+     "name": "흑철 2인석",
+     "use": "「별미 카페」 전용 리뉴얼 인테리어. 가게 인기도가 120 상승한다.",
+     "text": "다소 하드코어한 인더스트리얼 콘셉트. 실내는 쾌적하니 겁먹지 마세요. 설마 의자가 사람을 물기라도 하겠어요?"
+    },
+    "zh-tw": {
+     "name": "黑鐵雙人座",
+     "use": "「一咖舍」專用煥新裝潢之一，可以提高本店120的人氣值。",
+     "text": "稍顯重度的廢土工業風，請放心店內常年保持恆溫，不會發生椅子咬人事件。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table2_02",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table2_03",
+    "en": {
+     "name": "Cream Double Seat",
+     "use": "One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 100.",
+     "text": "The fresh style that topped Hethereau's decoration preference rankings. The soft, creamy touch makes even your mood sweeter."
+    },
+    "zh-cn": {
+     "name": "奶油双人座",
+     "use": "「一咖舍」专用焕新家装之一，可以提高本店100的人气值。",
+     "text": "荣登海特洛装修喜好榜榜一的清新风格，如同奶油一样软糯的感觉连心情都变甜了。"
+    },
+    "ja": {
+     "name": "クリームの2人掛け",
+     "use": "「壱のコーヒー」専用の改装インテリア、設置すると人気値+100。",
+     "text": "ヘテロシティのリフォーム好みランキングで1位を獲得した爽やかなスタイル。クリームのようにふんわりとした雰囲気が、気分まで甘くしてくれる。"
+    },
+    "ko": {
+     "name": "크림 2인석",
+     "use": "「별미 카페」 전용 리뉴얼 인테리어. 가게 인기도가 100 상승한다.",
+     "text": "헤테로 선호도 랭킹 1위의 상큼한 콘셉트. 크림처럼 부드러운 분위기에 마음까지 달달해지는 것 같다."
+    },
+    "zh-tw": {
+     "name": "奶油雙人座",
+     "use": "「一咖舍」專用煥新裝潢之一，可以提高本店100的人氣值。",
+     "text": "榮登海特洛裝潢喜好榜榜一的清新風格，如同奶油一樣Ｑ彈的感覺連心情都變甜了。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table2_03",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Store_Table2_04",
+    "en": {
+     "name": "Rustic Double Seat",
+     "use": "One of the exclusive renewal home decor items for The Cafe by Origen. Increases popularity by 80.",
+     "text": "A back-to-basics natural wood style, perfect for enjoying a quiet afternoon coffee away from the city's hustle and bustle."
+    },
+    "zh-cn": {
+     "name": "抱朴双人座",
+     "use": "「一咖舍」专用焕新家装之一，可以提高本店80的人气值。",
+     "text": "返璞归真的原木风格，很适合在午后点一杯咖啡静静享受，远离城市的喧嚣。"
+    },
+    "ja": {
+     "name": "素朴な2人掛け",
+     "use": "「壱のコーヒー」専用の改装インテリア、設置すると人気値+80。",
+     "text": "素朴なウッド調のスタイルは、午後にコーヒーを片手に静かに過ごすのにぴったり。都市の喧騒から少し離れてみよう。"
+    },
+    "ko": {
+     "name": "소박한 2인석",
+     "use": "「별미 카페」 전용 리뉴얼 인테리어. 가게 인기도가 80 상승한다.",
+     "text": "소박한 우드톤 콘셉트. 도시의 번잡함을 피해 커피 한 잔의 여유를 즐기기 좋다."
+    },
+    "zh-tw": {
+     "name": "抱樸雙人座",
+     "use": "「一咖舍」專用煥新裝潢之一，可以提高本店80的人氣值。",
+     "text": "返璞歸真的原木風格，很適合在午後點一杯咖啡靜靜享受，遠離城市的喧囂。",
+     "url": "https://everness.info/zh-Hant/items/Store_Table2_04",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "volley": [
+   {
+    "id": "MemoryBread",
+    "en": {
+     "name": "Talent Bread",
+     "use": "Used to increase the player's talent",
+     "text": "A slice of bread packed with… volleyball moves? Eat it to boost your talent. Just… don't eat too much, okay?"
+    },
+    "zh-cn": {
+     "name": "才能面包",
+     "use": "使用后提升球员才能",
+     "text": "一片写满了排球技巧的面包，吃下去就能提升才能。小心吃撑。"
+    },
+    "ja": {
+     "name": "ポテンシャルパン",
+     "use": "使用すると選手の才能がアップ",
+     "text": "バレーボールのテクニックがびっしり書き込まれたパン。食べると才能がアップする。食べすぎに注意。"
+    },
+    "ko": {
+     "name": "재능의 빵",
+     "use": "사용 시 선수의 재능이 향상된다.",
+     "text": "배구 기술이 빼곡하게 적힌 빵. 먹으면 재능이 향상된다. 과식하지 않게 조심해야 한다."
+    },
+    "zh-tw": {
+     "name": "才能麵包",
+     "use": "使用後提升球員才能",
+     "text": "一片寫滿了排球技巧的麵包，吃下去就能提升才能。小心吃撐。",
+     "url": "https://everness.info/zh-Hant/items/MemoryBread",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_Default",
+    "en": {
+     "name": "Volleyball",
+     "use": "Grants Volleyball: Volleyball",
+     "text": "A common volleyball. You'll probably replace it before long."
+    },
+    "zh-cn": {
+     "name": "排球",
+     "use": "使用后获得排球：排球",
+     "text": "一个普通的排球。想必过不了多久，你就会把它换掉。"
+    },
+    "ja": {
+     "name": "バレーボール",
+     "use": "使用後にバレーボール「バレーボール」を獲得",
+     "text": "普通のバレーボール。きっとすぐに別のものに替えることになるだろう。"
+    },
+    "ko": {
+     "name": "배구공",
+     "use": "사용 시 배구공: 배구공 획득",
+     "text": "평범한 배구공. 장담컨대 곧 다른 공으로 바꾸게 될 것이다."
+    },
+    "zh-tw": {
+     "name": "排球",
+     "use": "使用後獲得排球：排球",
+     "text": "一個普通的排球。想必過不了多久，你就會把它換掉。",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_Default",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1051",
+    "en": {
+     "name": "Hethereau Sunrise",
+     "use": "Grants Volleyball: Hethereau Sunrise",
+     "text": "The sun rises on one Hethereau, and sets on another."
+    },
+    "zh-cn": {
+     "name": "海特洛日出",
+     "use": "使用后获得排球：海特洛日出",
+     "text": "海特洛日出的时候，哪座城市日落了？"
+    },
+    "ja": {
+     "name": "サンライズ",
+     "use": "使用後にバレーボール「サンライズ」を獲得",
+     "text": "ヘテロシティが日の出を迎える頃、日没を迎えるのはどの都市？"
+    },
+    "ko": {
+     "name": "헤테로의 일출",
+     "use": "사용 시 배구공: 헤테로의 일출 획득",
+     "text": "헤테로에 해가 뜨면 어느 도시의 해가 질까?"
+    },
+    "zh-tw": {
+     "name": "海特洛日出",
+     "use": "使用後獲得排球：海特洛日出",
+     "text": "海特洛日出的時候，哪座城市日落了？",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1051",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1019",
+    "en": {
+     "name": "Champagne Mint",
+     "use": "Grants Volleyball: Champagne Mint",
+     "text": "Cool mint is here to help you beat the heat!"
+    },
+    "zh-cn": {
+     "name": "香槟薄荷",
+     "use": "使用后获得排球：香槟薄荷",
+     "text": "凉凉的薄荷来帮你驱散热浪！"
+    },
+    "ja": {
+     "name": "シャンパンミント",
+     "use": "使用後にバレーボール「シャンパンミント」を獲得",
+     "text": "ひんやりミントで暑さを吹き飛ばそう！"
+    },
+    "ko": {
+     "name": "샴페인 민트",
+     "use": "사용 시 배구공: 샴페인 민트 획득",
+     "text": "시원한 민트로 무더위를 날려줄게!"
+    },
+    "zh-tw": {
+     "name": "香檳薄荷",
+     "use": "使用後獲得排球：香檳薄荷",
+     "text": "涼涼的薄荷來幫你驅散熱浪！",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1019",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1010",
+    "en": {
+     "name": "Rising Tiger",
+     "use": "Grants Volleyball: Rising Tiger",
+     "text": "One spike, one win! Go, Coluccis!"
+    },
+    "zh-cn": {
+     "name": "萌虎新星",
+     "use": "使用后获得排球：萌虎新星",
+     "text": "一击必胜！冲吧，柯林斯！"
+    },
+    "ja": {
+     "name": "萌虎の新星",
+     "use": "使用後にバレーボール「萌虎の新星」を獲得",
+     "text": "一撃必勝！行け、コリンズ！"
+    },
+    "ko": {
+     "name": "타이거 노바",
+     "use": "사용 시 배구공: 타이거 노바 획득",
+     "text": "한 방에 끝내주지! 콜린스가 간다앗!"
+    },
+    "zh-tw": {
+     "name": "萌虎新星",
+     "use": "使用後獲得排球：萌虎新星",
+     "text": "一擊必勝！衝吧，柯林斯！",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1010",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1076",
+    "en": {
+     "name": "Red Dragon Shell",
+     "use": "Grants Volleyball: Red Dragon Shell",
+     "text": "The ball is harder than it looks—watch your head!"
+    },
+    "zh-cn": {
+     "name": "赤龙坚甲",
+     "use": "使用后获得排球：赤龙坚甲",
+     "text": "球身坚硬，小心碰头。"
+    },
+    "ja": {
+     "name": "赤竜の鎧",
+     "use": "使用後にバレーボール「赤竜の鎧」を獲得",
+     "text": "ボールが硬いから、頭に当たらないよう気をつけて。"
+    },
+    "ko": {
+     "name": "적룡의 갑옷",
+     "use": "사용 시 배구공: 적룡의 갑옷 획득",
+     "text": "공이 단단하니까, 모두 머리 조심!"
+    },
+    "zh-tw": {
+     "name": "赤龍堅甲",
+     "use": "使用後獲得排球：赤龍堅甲",
+     "text": "球身堅硬，小心撞到頭。",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1076",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1075",
+    "en": {
+     "name": "Dreamcatcher",
+     "use": "Grants Volleyball: Dreamcatcher",
+     "text": "If the other side dozes off, we'll win!"
+    },
+    "zh-cn": {
+     "name": "网罗梦境",
+     "use": "使用后获得排球：网罗梦境",
+     "text": "要是对手睡着了，我们就赢啦。"
+    },
+    "ja": {
+     "name": "夢見球",
+     "use": "使用後にバレーボール「夢見球」を獲得",
+     "text": "相手が眠ってしまえば、私たちの勝ちだね。"
+    },
+    "ko": {
+     "name": "꿈의 그물",
+     "use": "사용 시 배구공: 꿈의 그물 획득",
+     "text": "상대가 잠들면 우리의 승리예요."
+    },
+    "zh-tw": {
+     "name": "網羅夢境",
+     "use": "使用後獲得排球：網羅夢境",
+     "text": "要是對手睡著了，我們就贏啦。",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1075",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1036",
+    "en": {
+     "name": "Petalstorm",
+     "use": "Grants Volleyball: Petalstorm",
+     "text": "Your eyes may deceive you."
+    },
+    "zh-cn": {
+     "name": "花缭乱",
+     "use": "使用后获得排球：花缭乱",
+     "text": "别被迷惑了双眼。"
+    },
+    "ja": {
+     "name": "百花繚乱",
+     "use": "使用後にバレーボール「百花繚乱」を獲得",
+     "text": "目を惑わされないで。"
+    },
+    "ko": {
+     "name": "흩날리는 꽃잎",
+     "use": "사용 시 배구공: 흩날리는 꽃잎 획득",
+     "text": "화려함에 현혹되지 말라고."
+    },
+    "zh-tw": {
+     "name": "花繚亂",
+     "use": "使用後獲得排球：花繚亂",
+     "text": "別被迷惑了雙眼。",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1036",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_1071",
+    "en": {
+     "name": "Not a Ninja",
+     "use": "Grants Volleyball: Not a Ninja",
+     "text": "It's a cute star pattern, not a shuriken!"
+    },
+    "zh-cn": {
+     "name": "并非忍者",
+     "use": "使用后获得排球：并非忍者",
+     "text": "那是星星的图案啊，不是手里剑！"
+    },
+    "ja": {
+     "name": "手裏剣じゃない！",
+     "use": "使用後にバレーボール「手裏剣じゃない！」を獲得",
+     "text": "それは星の柄だよ、手裏剣じゃないって！"
+    },
+    "ko": {
+     "name": "닌자 아님",
+     "use": "사용 시 배구공: 닌자 아님 획득",
+     "text": "그건 별 모양이잖아. 수리검이 아니라고!"
+    },
+    "zh-tw": {
+     "name": "並非忍者",
+     "use": "使用後獲得排球：並非忍者",
+     "text": "那是星星的圖案啊，不是手裡劍！",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_1071",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Volleyball_gold",
+    "en": {
+     "name": "Heart of Gold",
+     "use": "Grants Volleyball: Heart of Gold",
+     "text": "This color, this sheen! The very mark of status, the symbol of prestige!"
+    },
+    "zh-cn": {
+     "name": "黄金之心",
+     "use": "使用后获得排球：黄金之心",
+     "text": "这颜色，这光泽！这就是身份的代表、地位的象征！"
+    },
+    "ja": {
+     "name": "黄金の心",
+     "use": "使用後にバレーボール「黄金の心」を獲得",
+     "text": "この色、この輝き！これぞ身分と地位の象徴！"
+    },
+    "ko": {
+     "name": "골든 하트",
+     "use": "사용 시 배구공: 골든 하트 획득",
+     "text": "이 색깔, 이 광택! 이게 바로 신분과 지위의 상징이다!"
+    },
+    "zh-tw": {
+     "name": "黃金之心",
+     "use": "使用後獲得排球：黃金之心",
+     "text": "這顏色，這光澤！這就是身份的代表、地位的象徵！",
+     "url": "https://everness.info/zh-Hant/items/Volleyball_gold",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "auction": [
+   {
+    "id": "BidkingCoin_100000",
+    "en": {
+     "name": "Gold Shell ×100,000",
+     "use": "Used in Going, Going, Gone! to obtain Auction Items.",
+     "text": "Pearls gleam upon plates of bone, and gold runs bright within the goblets."
+    },
+    "zh-cn": {
+     "name": "金贝铢×100,000",
+     "use": "可在「即刻落槌」玩法中使用获得拍卖品。",
+     "text": "珍珠置于骨碟之上，黄金在高脚杯中流淌。"
+    },
+    "ja": {
+     "name": "宝貝×100,000",
+     "use": "「一撃落札」コンテンツで使用し、オークション品を獲得できます。",
+     "text": "真珠は骨皿に置かれ、黄金はゴブレットに注がれる。"
+    },
+    "ko": {
+     "name": "황금진주×100,000",
+     "use": "「땅땅땅」 콘텐츠에서 사용해 경매품을 획득할 수 있다.",
+     "text": "앞접시에는 진주가 있고, 고블렛에는 황금이 넘친다."
+    },
+    "zh-tw": {
+     "name": "金貝銖×100,000",
+     "use": "可在「即刻落槌」玩法中使用獲得拍賣品。",
+     "text": "珍珠置於骨碟之上，黃金在高腳杯中流淌。",
+     "url": "https://everness.info/zh-Hant/items/BidkingCoin_100000",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "bidding_cabinet_level2",
+    "en": {
+     "name": "Jade Mist",
+     "use": "Changes the look of the auction interface when used.",
+     "text": "Moonlight washes the endless sea as mist curls around jade peaks."
+    },
+    "zh-cn": {
+     "name": "烟青",
+     "use": "使用后可改变竞拍界面外观。",
+     "text": "沧海明月，岫玉生烟。"
+    },
+    "ja": {
+     "name": "煙青",
+     "use": "使用すると競売画面の外観を変更できます。",
+     "text": "大海原に月が輝き、山の宝玉に霞が立つ。"
+    },
+    "ko": {
+     "name": "헤이지 블루",
+     "use": "사용 시 경매 인터페이스 스킨을 변경할 수 있다.",
+     "text": "달빛 비치는 푸른 바다, 산자락에서 피어오르는 물안개."
+    },
+    "zh-tw": {
+     "name": "煙青",
+     "use": "使用後可改變競拍介面外觀。",
+     "text": "滄海明月，岫玉生煙。",
+     "url": "https://everness.info/zh-Hant/items/bidding_cabinet_level2",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "nights": [
+   {
+    "id": "Title_FinalTower_001",
+    "en": {
+     "name": "Dragon Hunter",
+     "use": "Clear \"999 Nights\" on Normal playthrough.",
+     "text": "Together, you forged a brand-new ending."
+    },
+    "zh-cn": {
+     "name": "猎龙高手",
+     "use": "通关「九百九十九夜」普通周目",
+     "text": "你们书写了一个全新的结局。"
+    },
+    "ja": {
+     "name": "ドラゴンスレイヤー",
+     "use": "「九百九十九夜」ノーマルモードをクリアする",
+     "text": "あなたたちは全く新しいエンディングを書き上げた。"
+    },
+    "ko": {
+     "name": "적룡 헌터",
+     "use": "「999일 야화」 보통 회차 클리어",
+     "text": "여러분은 새로운 결말을 써냈어요."
+    },
+    "zh-tw": {
+     "name": "獵龍高手",
+     "use": "通關「九百九十九夜」普通週目",
+     "text": "你們書寫了一個全新的結局。",
+     "url": "https://everness.info/zh-Hant/items/Title_FinalTower_001",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Title_FinalTower_002",
+    "en": {
+     "name": "Fuzzy Hero",
+     "use": "Clear \"999 Nights\" on Hard playthrough.",
+     "text": "The hero returns! Bring on the flowers and applause!"
+    },
+    "zh-cn": {
+     "name": "绵绵英雄",
+     "use": "通关「九百九十九夜」困难周目",
+     "text": "英雄回归！鲜花掌声欢迎！"
+    },
+    "ja": {
+     "name": "メェメェの英雄",
+     "use": "「九百九十九夜」ハードモードをクリアする",
+     "text": "英雄の帰還！花と拍手で歓迎だ！"
+    },
+    "ko": {
+     "name": "솜솜 영웅",
+     "use": "「999일 야화」 어려움 회차 클리어",
+     "text": "영웅이 돌아왔다! 꽃을 뿌리고 환호하라!"
+    },
+    "zh-tw": {
+     "name": "綿綿英雄",
+     "use": "通關「九百九十九夜」困難週目",
+     "text": "英雄回歸！鮮花掌聲歡迎！",
+     "url": "https://everness.info/zh-Hant/items/Title_FinalTower_002",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Title_FinalTower_003",
+    "en": {
+     "name": "Legend of Warren",
+     "use": "Clear \"999 Nights\" on Nightmare playthrough.",
+     "text": "Word of your heroics has reached every corner of Warren Continent. Fuzzy Bard sings of you, and Tiny Fuzzy hears your names in every favorite bedtime story."
+    },
+    "zh-cn": {
+     "name": "沃伦传奇",
+     "use": "通关「九百九十九夜」噩梦周目",
+     "text": "你们的英雄事迹已经传遍沃伦大陆的每一个角落。吟游诗绵传唱的歌谣、幼小绵绵爱听的的睡前故事里，都有你们的名字。"
+    },
+    "ja": {
+     "name": "ウォーレン伝説",
+     "use": "「九百九十九夜」悪夢モードをクリアする",
+     "text": "あなたたちの英雄譚は、すでにウォーレン大陸の隅々まで知れ渡っている。吟遊詩メェが歌う物語にも、幼いメェメェたちが寝る時に聞かされるお話にも、あなたたちの名前が登場する。"
+    },
+    "ko": {
+     "name": "워런의 전설",
+     "use": "「999일 야화」 악몽 회차 클리어",
+     "text": "여러분의 영웅담이 워런 대륙 방방곡곡에 퍼졌습니다. 음유시인솜이 부르는 노래와 어린 솜솜들이 잠들기 전에 듣는 이야기 속에도 여러분의 이름이 전해질 거예요."
+    },
+    "zh-tw": {
+     "name": "沃倫傳奇",
+     "use": "通關「九百九十九夜」惡夢週目",
+     "text": "你們的英雄事蹟已經傳遍沃倫大陸的每一個角落。吟遊詩綿傳唱的歌謠、幼小綿綿愛聽的的睡前故事裡，都有你們的名字。",
+     "url": "https://everness.info/zh-Hant/items/Title_FinalTower_003",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ],
+  "pukaland": [
+   {
+    "id": "PukalandDiscountCard",
+    "en": {
+     "name": "Pukaland Gold Pass",
+     "use": "Redeem at the Puka Exchange Shop using Puka Stars. Grants a permanent 90% discount on all Pukaland fees once obtained.",
+     "text": "Congratulations on becoming a Pukaland VIP!"
+    },
+    "zh-cn": {
+     "name": "乐园金卡",
+     "use": "在噗卡兑换商店用噗卡星票兑换获取，拥有后可享噗卡乐园的游玩费用永久1折。",
+     "text": "恭喜你成为噗卡乐园的特别来客！"
+    },
+    "ja": {
+     "name": "プカGOLDパス",
+     "use": "プカ交換ストアにてプカスターズと交換で獲得可能。獲得後、プカランドのプレイ費用が永久に90％オフになります。",
+     "text": "プカランドの特別ゲストに認定されたことをお祝い申し上げます！"
+    },
+    "ko": {
+     "name": "파라다이스 골드 카드",
+     "use": "푸카 교환 상점에서 푸카 스타 쿠폰으로 교환해 획득할 수 있으며, 소지 시 푸카 파라다이스 이용 요금이 영구적으로 90% 할인된다.",
+     "text": "푸카 파라다이스의 특별 손님이 되신 것을 축하합니다!"
+    },
+    "zh-tw": {
+     "name": "樂園金卡",
+     "use": "在噗卡兌換商店用噗卡星票兌換獲取，擁有後可享噗卡樂園的遊玩費用永久1折。",
+     "text": "恭喜你成為噗卡樂園的特別來客！",
+     "url": "https://everness.info/zh-Hant/items/PukalandDiscountCard",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Transformer_Pukaland_01",
+    "en": {
+     "name": "Cookie Coo Morph Gadget",
+     "use": "Used to transform into Cookie Coo.",
+     "text": "Cookie Coo, the cheerful cookie who's the life of the party! With a blue-and-white striped party hat and a bright red nose, this cookie will always be popular."
+    },
+    "zh-cn": {
+     "name": "曲曲仔变身器",
+     "use": "使用后变身为曲曲仔。",
+     "text": "曲曲仔，头戴蓝白条纹派对帽、顶着红鼻头的快乐曲奇饼，是派对上永远最嗨的那一个。"
+    },
+    "ja": {
+     "name": "クッキーちゃん変身器",
+     "use": "使用するとクッキーちゃんに変身する。",
+     "text": "クッキーちゃん。青と白のストライプ柄のパーティーハットをかぶり、赤いお鼻がチャームポイントの陽気なクッキー。パーティーを一番盛り上がるムードメーカー。"
+    },
+    "ko": {
+     "name": "쿠키몽 변신 도구",
+     "use": "사용 시 쿠키몽으로 변신한다.",
+     "text": "쿠키몽, 파란색과 흰색 줄무늬의 파티 모자를 쓰고 빨간 코를 단 유쾌한 쿠키. 언제나 최고로 HIGH한 파티 피플."
+    },
+    "zh-tw": {
+     "name": "曲曲仔變身器",
+     "use": "使用後變身為曲曲仔。",
+     "text": "曲曲仔，頭戴藍白條紋派對帽、頂著紅鼻頭的快樂曲奇餅，是派對上永遠最嗨的那一個。",
+     "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_01",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Transformer_Pukaland_02",
+    "en": {
+     "name": "Snappy Snap Morph Gadget",
+     "use": "Used to transform into Snappy Snap.",
+     "text": "Snappy Snap—a long, mysteriously-filled biscuit sporting a black top hat and a white handlebar mustache. This biscuit is loaded with gentlemanly swagger, though its filling remains a secret."
+    },
+    "zh-cn": {
+     "name": "棒棒仔变身器",
+     "use": "使用后变身为棒棒仔。",
+     "text": "棒棒仔，戴着黑色圆顶礼帽、留着白色八字胡的长条夹心饼干棒，绅士派头十足，夹心的口味是它的秘密。"
+    },
+    "ja": {
+     "name": "スティックちゃん変身器",
+     "use": "使用するとスティックちゃんに変身する。",
+     "text": "スティックちゃん。黒のシルクハットに、白いカイゼル髭を生やした細長いスティック菓子。紳士の気品にあふれており、中に入っているクリームの味は秘密である。"
+    },
+    "ko": {
+     "name": "스틱몽 변신 도구",
+     "use": "사용 시 스틱몽으로 변신한다.",
+     "text": "스틱몽, 검은색 중절모를 쓰고 흰색 콧수염을 기른 막대 모양 샌드 쿠키. 신사다운 풍채가 돋보이며 필링 맛은 비밀이다."
+    },
+    "zh-tw": {
+     "name": "棒棒仔變身器",
+     "use": "使用後變身為棒棒仔。",
+     "text": "棒棒仔，戴著黑色圓頂禮帽、留著白色八字鬍的長條夾心餅乾棒，紳士派頭十足，夾心的口味是它的秘密。",
+     "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_02",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Transformer_Pukaland_03",
+    "en": {
+     "name": "Flaky Flake Morph Gadget",
+     "use": "Used to transform into Flaky Flake.",
+     "text": "Flaky Flake, the heart-shaped palmier with a pink ribbon and yellow shoes. It gives a crisp little crackle at the slightest touch—a crispy, crumbly, delicious little sweetheart."
+    },
+    "zh-cn": {
+     "name": "酥酥仔变身器",
+     "use": "使用后变身为酥酥仔。",
+     "text": "酥酥仔，系着粉色发带、穿着黄皮鞋的心形蝴蝶酥，轻轻一碰就咔嚓作响，酥脆掉渣又可口的小甜心。"
+    },
+    "ja": {
+     "name": "パイちゃん変身器",
+     "use": "使用するとパイちゃんに変身する。",
+     "text": "パイちゃん。ピンクのリボンをつけ、黄色い革靴を履いたハート型のパルミエパイ。軽く触れるだけでもサクッとする、パリパリで美味しいスイートハート。"
+    },
+    "ko": {
+     "name": "바삭몽 변신 도구",
+     "use": "사용 시 바삭몽으로 변신한다.",
+     "text": "바삭몽, 분홍색 머리띠를 하고 노란 구두를 신은 나비파이. 살짝만 건드려도 바삭 소리를 내며, 입안에서 부서지는 크리스피한 식감이 일품이다."
+    },
+    "zh-tw": {
+     "name": "酥酥仔變身器",
+     "use": "使用後變身為酥酥仔。",
+     "text": "酥酥仔，繫著粉色發帶、穿著黃皮鞋的心形蝴蝶酥，輕輕一碰就咔嚓作響，酥脆掉渣又可口的小甜心。",
+     "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_03",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Transformer_Pukaland_04",
+    "en": {
+     "name": "Waffly Waff Morph Gadget",
+     "use": "Used to transform into Waffly Waff.",
+     "text": "Waffly Waff, a square waffle topped with a slab of butter and drizzled with syrup—soft, chewy, and delightfully sweet."
+    },
+    "zh-cn": {
+     "name": "松松仔变身器",
+     "use": "使用后变身为松松仔。",
+     "text": "松松仔，顶上坐着黄油块、身上淌着糖浆的方块华夫饼，软糯Q弹，香气四溢的小甜饼。"
+    },
+    "ja": {
+     "name": "ワッフルちゃん変身器",
+     "use": "使用するとワッフルちゃんに変身する。",
+     "text": "ワッフルちゃん。頭の上にバターをのせ、とろ~りシロップがかかったスクエアワッフル。モチモチぷにぷにで、甘い香ばしいスイーツ。"
+    },
+    "ko": {
+     "name": "와플몽 변신 도구",
+     "use": "사용 시 와플몽으로 변신한다.",
+     "text": "와플몽, 머리에는 버터 조각을 얹고 몸에는 시럽을 두른 네모난 와플. 부드럽고 쫀득한 식감에 향긋한 냄새까지 풍기는 달콤한 간식이다."
+    },
+    "zh-tw": {
+     "name": "鬆鬆仔變身器",
+     "use": "使用後變身為鬆鬆仔。",
+     "text": "鬆鬆仔，頂上坐著奶油塊、身上淌著糖漿的方塊華夫餅，Q彈香氣四溢的小甜餅。",
+     "url": "https://everness.info/zh-Hant/items/Transformer_Pukaland_04",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Pukaland_atmosphere_ticket_01",
+    "en": {
+     "name": "Puka Wonder Wheel Day Pass",
+     "use": "",
+     "text": "A full day of nonstop wonder! Grants unlimited rides on the Puka Wonder Wheel for 24 hours after purchase."
+    },
+    "zh-cn": {
+     "name": "噗卡奇迹之轮一日畅游券",
+     "use": "",
+     "text": "一整天的奇迹永不停歇。购买后可在24小时有效期内，任意游玩噗卡奇迹之轮项目。"
+    },
+    "ja": {
+     "name": "ミラクル観覧車1日フリーパス",
+     "use": "",
+     "text": "奇跡は丸一日終わらない。購入後24時間の有効期限内は、ミラクル観覧車のアトラクションを自由にプレイできる。"
+    },
+    "ko": {
+     "name": "푸카 미라클 휠 종일 이용권",
+     "use": "",
+     "text": "하루 종일 기적이 마르지 않아요. 구매 시 24시간 동안 푸카 미라클 휠 놀이기구를 자유롭게 이용할 수 있다."
+    },
+    "zh-tw": {
+     "name": "噗卡奇蹟之輪一日暢遊券",
+     "use": "",
+     "text": "一整天的奇蹟永不停歇。購買後可在24小時有效期內，任意遊玩噗卡奇蹟之輪設施。",
+     "url": "https://everness.info/zh-Hant/items/Pukaland_atmosphere_ticket_01",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "Pukaland_atmosphere_ticket_02",
+    "en": {
+     "name": "Dreamland Tea Party Day Pass",
+     "use": "",
+     "text": "A full day of dreams you never have to wake from. Grants unlimited access to Dreamland Tea Party for 24 hours after purchase."
+    },
+    "zh-cn": {
+     "name": "梦游茶话会一日畅游券",
+     "use": "",
+     "text": "一整天的美梦永不醒来。购买后可在24小时有效期内，任意游玩梦游茶话会项目。"
+    },
+    "ja": {
+     "name": "ティーパーティー1日フリーパス",
+     "use": "",
+     "text": "丸一日、覚めない素敵な夢を。購入後24時間の有効期限内は、ティーパーティーのアトラクションを自由にプレイできる。"
+    },
+    "ko": {
+     "name": "드림랜드 티파티 종일 이용권",
+     "use": "",
+     "text": "하루 종일 단꿈에서 깨지 않아요. 구매 시 24시간 동안 드림랜드 티파티 놀이기구를 자유롭게 이용할 수 있다."
+    },
+    "zh-tw": {
+     "name": "夢遊茶話會一日暢遊券",
+     "use": "",
+     "text": "一整天的美夢永不醒來。購買後可在24小時有效期內，任意遊玩夢遊茶話會設施。",
+     "url": "https://everness.info/zh-Hant/items/Pukaland_atmosphere_ticket_02",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   }
+  ],
+  "maze": [
+   {
+    "id": "Maze_magiclook",
+    "en": {
+     "name": "Lollipop Goggles",
+     "use": "A magical item usable in the Flora Maze.",
+     "text": "Two magical lollipops—one lets you see the path ahead, while the other reveals secrets. Equip while exploring the Flora Maze."
+    },
+    "zh-cn": {
+     "name": "棒棒眼镜",
+     "use": "可在花篱秘密园使用的神奇道具",
+     "text": "这是两个神奇的棒棒糖，一个能看穿前路，一个能发现秘密。戴上它到花篱秘密园探险吧。"
+    },
+    "ja": {
+     "name": "キャンディメガネ",
+     "use": "フラワーメイズで使用できる不思議なアイテム。",
+     "text": "2つの不思議なペロペロキャンディ。1つは進む道を見通し、もう1つは隠された秘密を見つけ出すことができる。これをかけてフラワーメイズの探検に出かけよう。"
+    },
+    "ko": {
+     "name": "롤리팝 안경",
+     "use": "시크릿 플라워 가든에서 사용할 수 있는 신기한 아이템",
+     "text": "신기한 막대사탕 두 개가 있다. 하나는 앞길을 꿰뚫어 보고, 다른 하나는 비밀을 발견할 수 있다. 이걸 쓰고 시크릿 플라워 가든으로 모험을 떠나보자."
+    },
+    "zh-tw": {
+     "name": "棒棒眼鏡",
+     "use": "可在花籬秘密園使用的神奇道具",
+     "text": "這是兩個神奇的棒棒糖，一個能看穿前路，一個能發現秘密。戴上它到花籬秘密園探險吧。",
+     "url": "https://everness.info/zh-Hant/items/Maze_magiclook",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPokerA",
+    "en": {
+     "name": "Ace of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心A扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートのA",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 A 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心A撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPokerA",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker2",
+    "en": {
+     "name": "2 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心2扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの2",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 2 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心2撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker2",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker3",
+    "en": {
+     "name": "3 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心3扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの3",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 3 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心3撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker3",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker4",
+    "en": {
+     "name": "4 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心4扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの4",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 4 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心4撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker4",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker5",
+    "en": {
+     "name": "5 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心5扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの5",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 5 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心5撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker5",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker6",
+    "en": {
+     "name": "6 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心6扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの6",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 6 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心6撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker6",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker7",
+    "en": {
+     "name": "7 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心7扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの7",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 7 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心7撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker7",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker8",
+    "en": {
+     "name": "8 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心8扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの8",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 8 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心8撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker8",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker9",
+    "en": {
+     "name": "9 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心9扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの9",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 9 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心9撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker9",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPoker10",
+    "en": {
+     "name": "10 of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心10扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートの10",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 10 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心10撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPoker10",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPokerJ",
+    "en": {
+     "name": "Jack of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心J扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートのJ",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 J 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心J撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPokerJ",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPokerQ",
+    "en": {
+     "name": "Queen of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心Q扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートのQ",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 Q 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心Q撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPokerQ",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPokerK",
+    "en": {
+     "name": "King of Hearts",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "红心K扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "ハートのK",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "하트 K 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "紅心K撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPokerK",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPokerJokerL",
+    "en": {
+     "name": "Mini Puka Joker",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "小噗卡扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "小プカトランプ",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "리틀 푸카 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "小噗卡撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPokerJokerL",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   },
+   {
+    "id": "PukaPokerJokerB",
+    "en": {
+     "name": "Grand Puka Joker",
+     "use": "",
+     "text": "A mysterious set of heart suit playing cards is hidden in Flora Maze. Collect them all for an unexpected surprise…"
+    },
+    "zh-cn": {
+     "name": "大噗卡扑克",
+     "use": "",
+     "text": "花篱秘密园中藏有一套神秘的红心扑克，全部集齐或许会有意想不到的惊喜……"
+    },
+    "ja": {
+     "name": "大プカトランプ",
+     "use": "",
+     "text": "フラワーメイズには怪しげなハートのトランプが隠されているらしい。全部揃えると、何かが起こるかも…"
+    },
+    "ko": {
+     "name": "빅 푸카 카드",
+     "use": "",
+     "text": "시크릿 플라워 가든에는 신비한 하트 카드 세트가 숨겨져 있다. 전부 모으면 뜻밖의 놀라움이 기다리고 있을지도…"
+    },
+    "zh-tw": {
+     "name": "大噗卡撲克",
+     "use": "",
+     "text": "花籬秘密園中藏有一套神秘的紅心撲克，全部集齊或許會有意想不到的驚喜……",
+     "url": "https://everness.info/zh-Hant/items/PukaPokerJokerB",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": null,
+     "text": "everness"
+    }
+   }
+  ],
+  "spooky": [
+   {
+    "id": "HauntedHouse_battery",
+    "en": {
+     "name": "Spare Battery",
+     "use": "Use in Spooky Cookies to fully recharge your flashlight.",
+     "text": "A special supply from Spooky Cookies, made for its flashlights!"
+    },
+    "zh-cn": {
+     "name": "续航电池",
+     "use": "于趣奇诡乐屋中使用，可回满手电筒电量。",
+     "text": "诡乐屋手电筒专用型号，来自趣奇诡乐屋的特别补给！"
+    },
+    "ja": {
+     "name": "長持ち電池",
+     "use": "ホラー館で使用すると、懐中電灯のバッテリーを全回復できる。",
+     "text": "ホラー館の懐中電灯専用モデル、ホラー館からの特別な補給品！"
+    },
+    "ko": {
+     "name": "보조 배터리",
+     "use": "스푸키 쿠키하우스에서 사용하면 손전등 배터리를 가득 충전할 수 있다.",
+     "text": "스푸키 쿠키하우스 손전등 전용 모델. 이곳의 특별 보급품이다!"
+    },
+    "zh-tw": {
+     "name": "續航電池",
+     "use": "於趣奇詭樂屋中使用，可回滿手電筒電量。",
+     "text": "詭樂屋手電筒專用型號，來自趣奇詭樂屋的特別補給！",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_battery",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_finalKey",
+    "en": {
+     "name": "Candy Key",
+     "use": "Use at the statue in the lobby to unlock the exit mechanism.",
+     "text": "The stone statue's hand is empty, as if awaiting a candy key… Visitors, please refrain from eating it."
+    },
+    "zh-cn": {
+     "name": "糖果钥匙",
+     "use": "用于大厅石像处，可解开机关，开启出口。",
+     "text": "石像的手空空如也，似乎就是在等待着这枚糖果。……请游客切勿食用。"
+    },
+    "ja": {
+     "name": "キャンディキー",
+     "use": "ロビーの石像に使用すると、仕掛けを解除して出口を開くことができる。",
+     "text": "ぽっかりと空いた石像の手。まるで、このキャンディが捧げられるのを待っているかのようだ…ゲストの皆様は決して口に入れないようご注意ください。"
+    },
+    "ko": {
+     "name": "캔디 열쇠",
+     "use": "로비의 석상에서 사용하면 장치를 해제하고 출구를 열 수 있다.",
+     "text": "석상의 손이 텅 비어 있다. 마치 이 사탕을 기다리고 있는 듯하다. 방문객은 절대 먹지 마시오."
+    },
+    "zh-tw": {
+     "name": "糖果鑰匙",
+     "use": "用於大廳石像處，可解開機關，開啟出口。",
+     "text": "石像的手空空如也，似乎就是在等待著這枚糖果。……請遊客切勿食用。"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Item/HauntedHouse_FinalKey_Name",
+     "use": "nte:id:ST_Item/HauntedHouse_FinalKey_UseDesc",
+     "text": "nte:id:ST_Item/HauntedHouse_FinalKey_Desc"
+    }
+   },
+   {
+    "id": "HauntedHouse_GingerbreadMan",
+    "en": {
+     "name": "Pukaboo Houseguest",
+     "use": "You can find them in Spooky Cookies, keeping the place company.",
+     "text": "Collectible mementos. A sizable collection will show The Count that the host and guest alike had a wonderful time and may greatly boost your final score."
+    },
+    "zh-cn": {
+     "name": "噗仔小客",
+     "use": "可于趣奇诡乐屋中寻获，它们安安静静地陪伴着这里。",
+     "text": "可供收藏留念，可观的收藏数量将被「伯爵先生」认为是宾主尽欢，或可大幅提升最终游玩结算分数。"
+    },
+    "ja": {
+     "name": "プカちゃんゲスト",
+     "use": "ホラー館で獲得可能。彼らは静かにそこで寄り添っている。",
+     "text": "記念品としてコレクション可能。たくさん集めれば「伯爵様」も大満足し、リザルトスコアが大幅アップするかも？"
+    },
+    "ko": {
+     "name": "푸카몽 꼬마 손님",
+     "use": "스푸키 쿠키하우스에서 찾을 수 있으며, 이곳에서 조용히 함께하고 있다.",
+     "text": "기념으로 소장할 수 있다. 상당한 수량을 모으면 「백작님」과의 즐거운 시간을 인정받아, 최종 플레이 정산 점수를 대폭 올릴 수 있다."
+    },
+    "zh-tw": {
+     "name": "噗仔小客",
+     "use": "可於趣奇詭樂屋中尋獲，它們安安靜靜地陪伴著這裡。",
+     "text": "可供收藏留念，可觀的收藏數量將被「伯爵先生」認為是賓主盡歡，或可大幅提升最終遊玩結算分數。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_GingerbreadMan",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_LeftHouseKey",
+    "en": {
+     "name": "Hexbreaker Candy",
+     "use": "Use in Spooky Cookies to break the corresponding seal.",
+     "text": "A special item from Spooky Cookies."
+    },
+    "zh-cn": {
+     "name": "诡乐糖果",
+     "use": "于趣奇诡乐屋中使用，可解开对应封印。",
+     "text": "来自趣奇诡乐屋的特定道具。"
+    },
+    "ja": {
+     "name": "ホラーキャンディ",
+     "use": "ホラー館で使用すると、対応する封印を解除できる。",
+     "text": "ホラー館専用の特殊アイテム。"
+    },
+    "ko": {
+     "name": "스푸키 캔디",
+     "use": "스푸키 쿠키하우스에서 사용하면 특정 봉인을 해제할 수 있다.",
+     "text": "스푸키 쿠키하우스 전용 아이템이다."
+    },
+    "zh-tw": {
+     "name": "詭樂糖果",
+     "use": "於趣奇詭樂屋中使用，可解開對應封印。",
+     "text": "來自趣奇詭樂屋的特定道具。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_LeftHouseKey",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_RightHouseKey",
+    "en": {
+     "name": "Spooksicle",
+     "use": "Use in Spooky Cookies to break the corresponding seal.",
+     "text": "A special ice-cream-shaped item from Spooky Cookies."
+    },
+    "zh-cn": {
+     "name": "诡乐雪糕",
+     "use": "于趣奇诡乐屋中使用，可解开对应封印。",
+     "text": "来自趣奇诡乐屋内，冰淇淋形状的特定道具。"
+    },
+    "ja": {
+     "name": "ホラーアイス",
+     "use": "ホラー館で使用すると、対応する封印を解除できる。",
+     "text": "ホラー館専用の、アイスの形をした特殊アイテム。"
+    },
+    "ko": {
+     "name": "스푸키 아이스크림",
+     "use": "스푸키 쿠키하우스에서 사용하면 특정 봉인을 해제할 수 있다.",
+     "text": "아이스크림 모양의 스푸키 쿠키하우스 전용 아이템이다."
+    },
+    "zh-tw": {
+     "name": "詭樂雪糕",
+     "use": "於趣奇詭樂屋中使用，可解開對應封印。",
+     "text": "來自趣奇詭樂屋內，冰淇淋形狀的特定道具。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_RightHouseKey",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_Paintings",
+    "en": {
+     "name": "The Count's Treasure",
+     "use": "Found in Spooky Cookies—it looks like one of \"The Count's\" many treasures.",
+     "text": "Collectible mementos. A large collection that will earn you recognition from The Count as a fellow collector, and may greatly boost your final score."
+    },
+    "zh-cn": {
+     "name": "伯爵珍藏",
+     "use": "可于趣奇诡乐屋中寻获，似是「伯爵先生」的珍藏。",
+     "text": "可供收藏留念，可观的收藏数量将被「伯爵先生」认为是同好收藏家，或可大幅提升最终游玩结算分数。"
+    },
+    "ja": {
+     "name": "伯爵の秘蔵品",
+     "use": "ホラー館で獲得可能。「伯爵様」のコレクションのようだ。",
+     "text": "記念品としてコレクション可能。たくさん集めれば「伯爵様」に同好のコレクターとして認められ、リザルトスコアが大幅アップするかも？"
+    },
+    "ko": {
+     "name": "백작님의 애장품",
+     "use": "스푸키 쿠키하우스에서 찾을 수 있다. 「백작님」의 애장품인 듯하다.",
+     "text": "기념으로 소장할 수 있다. 상당한 수량을 모으면 「백작님」이 수집 동호인으로 인정하며, 최종 플레이 정산 점수를 대폭 올릴 수 있다."
+    },
+    "zh-tw": {
+     "name": "伯爵珍藏",
+     "use": "可於趣奇詭樂屋中尋獲，似是「伯爵先生」的珍藏。",
+     "text": "可供收藏留念，可觀的收藏數量將被「伯爵先生」認為是同好收藏家，或可大幅提升最終遊玩結算分數。"
+    },
+    "tw_from": {
+     "name": "nte:id:ST_Item/HauntedHouse_Paintings_Name",
+     "use": "nte:id:ST_Item/HauntedHouse_Paintings_UseDesc",
+     "text": "nte:id:ST_Item/HauntedHouse_Paintings_Desc"
+    }
+   },
+   {
+    "id": "HauntedHouse_Poster",
+    "en": {
+     "name": "Spookhouse Flyer",
+     "use": "Found in Spooky Cookies—it seems intended to attract more visitors.",
+     "text": "Collectible mementos. A sizable collection will mark you as a seasoned Spooky Cookies visitor and may boost your final score."
+    },
+    "zh-cn": {
+     "name": "诡乐宣传单",
+     "use": "可于趣奇诡乐屋中寻获，似乎意在吸引更多游客前来。",
+     "text": "可供收藏留念，可观的收藏数量将被趣奇诡乐屋认为是资深游客，或可提升最终游玩结算分数。"
+    },
+    "ja": {
+     "name": "ホラーチラシ",
+     "use": "ホラー館で獲得可能。より多くのゲストを呼び込むために作られたようだ。",
+     "text": "記念品としてコレクション可能。たくさん集めればホラー館からベテランゲストと見なされ、リザルトスコアが大幅アップするかも？"
+    },
+    "ko": {
+     "name": "스푸키 전단지",
+     "use": "스푸키 쿠키하우스에서 찾을 수 있다. 더 많은 방문객을 모으기 위한 것으로 보인다.",
+     "text": "기념으로 소장할 수 있다. 상당한 수량을 모으면 스푸키 쿠키하우스의 베테랑 방문객으로 인정받아, 최종 플레이 정산 점수를 대폭 올릴 수 있다."
+    },
+    "zh-tw": {
+     "name": "詭樂宣傳單",
+     "use": "可於趣奇詭樂屋中尋獲，似乎意在吸引更多遊客前來。",
+     "text": "可供收藏留念，可觀的收藏數量將被趣奇詭樂屋認為是資深遊客，或可提升最終遊玩結算分數。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_Poster",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_Spray",
+    "en": {
+     "name": "Courage Spray",
+     "use": "Use in Spooky Cookies to reduce your Fright.",
+     "text": "Spraying this item reduces Fright, dispels fear, and restores your peace of mind."
+    },
+    "zh-cn": {
+     "name": "理智喷雾",
+     "use": "于趣奇诡乐屋中使用，可降低自身惊吓值。",
+     "text": "喷洒后可减少惊吓，驱散恐惧，回复心中理智。"
+    },
+    "ja": {
+     "name": "正気スプレー",
+     "use": "ホラー館で使用すると、自身のパニック値を減少させる。",
+     "text": "スプレーすると心を落ち着かせ、恐怖を払い、正気を回復させる。"
+    },
+    "ko": {
+     "name": "이성 스프레이",
+     "use": "스푸키 쿠키하우스에서 사용하면 자신의 공포 수치를 낮출 수 있다.",
+     "text": "분사하면 놀람을 줄이고 공포를 몰아내 평정심을 되찾을 수 있다."
+    },
+    "zh-tw": {
+     "name": "理智噴霧",
+     "use": "於趣奇詭樂屋中使用，可降低自身驚嚇值。",
+     "text": "噴灑後可減少驚嚇，驅散恐懼，恢復心中理智。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_Spray",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_CakeKey",
+    "en": {
+     "name": "Spookcake",
+     "use": "Use in Spooky Cookies to break the corresponding seal.",
+     "text": "A special cake-shaped item from Spooky Cookies."
+    },
+    "zh-cn": {
+     "name": "诡乐蛋糕",
+     "use": "于趣奇诡乐屋中使用，可解开对应封印。",
+     "text": "来自趣奇诡乐屋内，蛋糕形状的特定道具。"
+    },
+    "ja": {
+     "name": "ホラーケーキ",
+     "use": "ホラー館で使用すると、対応する封印を解除できる。",
+     "text": "ホラー館専用の、ケーキの形をした特殊アイテム。"
+    },
+    "ko": {
+     "name": "스푸키 케이크",
+     "use": "스푸키 쿠키하우스에서 사용하면 특정 봉인을 해제할 수 있다.",
+     "text": "케이크 모양의 스푸키 쿠키하우스 전용 아이템이다."
+    },
+    "zh-tw": {
+     "name": "詭樂蛋糕",
+     "use": "於趣奇詭樂屋中使用，可解開對應封印。",
+     "text": "來自趣奇詭樂屋內，蛋糕形狀的特定道具。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_CakeKey",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_Eyeballs",
+    "en": {
+     "name": "Eye Candy",
+     "use": "Found in Spooky Cookies. Do not eat it—and preferably, avoid making eye contact with it.",
+     "text": "A collectible memento. It appears to have been prepared by the Count for his guests and may greatly boost your final score."
+    },
+    "zh-cn": {
+     "name": "糖果眼球",
+     "use": "可于趣奇诡乐屋中寻获，切勿食用，并最好不要与之对视。",
+     "text": "可供收藏留念，像是「伯爵先生」为待客而准备，或可大幅提升最终游玩结算分数。"
+    },
+    "ja": {
+     "name": "キャンディアイ",
+     "use": "ホラー館で獲得可能。絶対に食べてはならず、視線を合わせないのが賢明だ。",
+     "text": "記念品としてコレクション可能。「伯爵様」がおもてなしのために用意したもののようだ。リザルトスコアが大幅アップするかも？"
+    },
+    "ko": {
+     "name": "사탕 눈알",
+     "use": "스푸키 쿠키하우스에서 찾을 수 있다. 절대 먹어선 안 되며, 되도록 눈을 마주치지 않는 것이 좋다.",
+     "text": "기념으로 소장할 수 있다. 「백작님」이 손님을 맞이하기 위해 준비한 듯하다. 최종 플레이 정산 점수를 대폭 올릴 수 있다."
+    },
+    "zh-tw": {
+     "name": "糖果眼球",
+     "use": "可於趣奇詭樂屋中尋獲，切勿食用，並最好不要與之對視。",
+     "text": "可供收藏留念，像是「伯爵先生」為待客而準備，或可大幅提升最終遊玩結算分數。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_Eyeballs",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_Water",
+    "en": {
+     "name": "Keepwater",
+     "use": "Found in Spooky Cookies—it looks like one of \"The Count's\" many treasures.",
+     "text": "Collectible mementos. A sizable collection will show The Count that the host and guest alike had a wonderful time and may greatly boost your final score."
+    },
+    "zh-cn": {
+     "name": "古堡之水",
+     "use": "可于趣奇诡乐屋中寻获，似是「伯爵先生」的珍藏。",
+     "text": "可供收藏留念，可观的收藏数量将被「伯爵先生」认为是宾主尽欢，或可大幅提升最终游玩结算分数。"
+    },
+    "ja": {
+     "name": "古城の水",
+     "use": "ホラー館で獲得可能。「伯爵様」のコレクションのようだ。",
+     "text": "記念品としてコレクション可能。たくさん集めれば「伯爵様」も大満足し、リザルトスコアが大幅アップするかも？"
+    },
+    "ko": {
+     "name": "고성의 물",
+     "use": "스푸키 쿠키하우스에서 찾을 수 있다. 「백작님」의 애장품인 듯하다.",
+     "text": "기념으로 소장할 수 있다. 상당한 수량을 모으면 「백작님」과의 즐거운 시간을 인정받아, 최종 플레이 정산 점수를 대폭 올릴 수 있다."
+    },
+    "zh-tw": {
+     "name": "古堡之水",
+     "use": "可於趣奇詭樂屋中尋獲，似是「伯爵先生」的珍藏。",
+     "text": "可供收藏留念，可觀的收藏數量將被「伯爵先生」認為是賓主盡歡，或可大幅提升最終遊玩結算分數。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_Water",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   },
+   {
+    "id": "HauntedHouse_DiamondKey",
+    "en": {
+     "name": "Spookstone",
+     "use": "Use in Spooky Cookies to break the corresponding seal.",
+     "text": "A special gem-shaped item from Spooky Cookies."
+    },
+    "zh-cn": {
+     "name": "诡乐宝石",
+     "use": "于趣奇诡乐屋中使用，可解开对应封印。",
+     "text": "来自趣奇诡乐屋内，宝石形状的特定道具。"
+    },
+    "ja": {
+     "name": "ホラー宝石",
+     "use": "ホラー館で使用すると、対応する封印を解除できる。",
+     "text": "ホラー館専用の、宝石の形をした特殊アイテム。"
+    },
+    "ko": {
+     "name": "스푸키 보석",
+     "use": "스푸키 쿠키하우스에서 사용하면 특정 봉인을 해제할 수 있다.",
+     "text": "보석 모양의 스푸키 쿠키하우스 전용 아이템이다."
+    },
+    "zh-tw": {
+     "name": "詭樂寶石",
+     "use": "於趣奇詭樂屋中使用，可解開對應封印。",
+     "text": "來自趣奇詭樂屋內，寶石形狀的特定道具。",
+     "url": "https://everness.info/zh-Hant/items/HauntedHouse_DiamondKey",
+     "read": "2026-12-09"
+    },
+    "tw_from": {
+     "name": "everness",
+     "use": "everness",
+     "text": "everness"
+    }
+   }
+  ]
+ },
+ "labels": {
+  "en": {
+   "races": "Races",
+   "heist": "Pink Paws Heist",
+   "sparrow": "Little Sparrow",
+   "cafe": "The Cafe by Origen",
+   "volley": "Volley Star",
+   "auction": "Going, Going, Gone!",
+   "nights": "999 Nights",
+   "pukaland": "Pukaland",
+   "maze": "Flora Maze",
+   "spooky": "Spooky Cookies"
+  },
+  "zh-tw": {
+   "races": "車輛賽事",
+   "heist": "粉爪大劫案",
+   "sparrow": "小小麻雀",
+   "cafe": "一咖舍",
+   "volley": "排球之星",
+   "auction": "即刻落槌",
+   "nights": "九百九十九夜",
+   "pukaland": "噗卡樂園",
+   "maze": "花籬秘密園",
+   "spooky": "趣奇詭樂屋"
+  },
+  "zh-cn": {
+   "races": "车辆赛事",
+   "heist": "粉爪大劫案",
+   "sparrow": "小小麻雀",
+   "cafe": "一咖舍",
+   "volley": "排球之星",
+   "auction": "即刻落槌",
+   "nights": "九百九十九夜",
+   "pukaland": "噗卡乐园",
+   "maze": "花篱秘密园",
+   "spooky": "趣奇诡乐屋"
+  },
+  "ja": {
+   "races": "レーシング",
+   "heist": "にくきゅう大強盗",
+   "sparrow": "雀荘ジャン",
+   "cafe": "壱のコーヒー",
+   "volley": "スターズ・バレー",
+   "auction": "一撃落札",
+   "nights": "九百九十九夜",
+   "pukaland": "プカランド",
+   "maze": "フラワーメイズ",
+   "spooky": "ホラー館"
+  },
+  "ko": {
+   "races": "카레이싱",
+   "heist": "핑크퍼스를 털어라",
+   "sparrow": "마쨩",
+   "cafe": "별미 카페",
+   "volley": "배구 스타",
+   "auction": "땅땅땅",
+   "nights": "999일 야화",
+   "pukaland": "푸카 파라다이스",
+   "maze": "시크릿 플라워 가든",
+   "spooky": "스푸키 쿠키하우스"
+  }
+ }
+}

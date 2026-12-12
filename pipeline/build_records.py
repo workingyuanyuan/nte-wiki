@@ -1,19 +1,23 @@
 # Builds the game-text records from the cached game data, in each page language:
-#   records/characters/<slug>.json  archive entries (`profile_detail`) and outfit descriptions
+#   records/characters/<slug>.json  archive entries (`profile_detail`), outfit descriptions and the
+#                                   skill text (`abilities`, `nouns`; skills_record, pipeline/skill_text.py)
 #   records/voices/<slug>.json      voice lines (`voices`: daily and combat), when they were read
 #   records/arcs.json               the description of each Arc in the All Arcs table
 #   records/items.json              the description of each item on the progression page
 #   records/anomalies.json          anomaly commissions, archive files and enemy manual entries (--monsters)
-#   records/lists.json              glider skins, mod parts, figurines, gifts and achievements (--lists)
+#   records/lists.json              glider skins, mod parts, figurines, gifts, achievements, profile items,
+#                                   furniture, ingredients, recipes and café decorations (--lists)
+#   records/systems.json            Bond, exploration items and bosses (--systems; pipeline/system_pages.py)
 # English, Simplified Chinese, Japanese and Korean come from the nanoka.cc files
-# (pipeline/fetch_nanoka.py); Traditional Chinese from everness.info (pipeline/fetch_everness.mjs).
-# The text is kept as the game writes it; only line endings are normalised. The exceptions:
-# no Traditional Chinese source has the anomaly files and enemy manual, nor most achievements,
-# so their Traditional Chinese is converted from the Simplified text (OpenCC s2twp, names from
-# the Taiwan pages); so is the text of a listed item that everness.info lacks.
+# (pipeline/fetch_nanoka.py); Traditional Chinese from everness.info (pipeline/fetch_everness.mjs),
+# else, for the anomaly files, enemy manual, lists and system pages, the game's zh-Hant text from
+# NTE_Assets (pipeline/nte_assets.py; tw_text), whose origin each record keeps in `tw_from`.
+# The text is kept as the game writes it; only line endings are normalised. The exception: text
+# that neither has is converted from the Simplified text (OpenCC s2twp, names from the Taiwan pages).
 #
 #   python3 pipeline/build_records.py [slug ...]
 #   python3 pipeline/build_records.py --voices [slug ...]   (voice lines only)
+#   python3 pipeline/build_records.py --skills [slug ...]   (skill text only, into the existing records)
 #   uv run --with opencc-python-reimplemented pipeline/build_records.py --monsters
 #   uv run --with opencc-python-reimplemented pipeline/build_records.py --lists
 
@@ -50,8 +54,11 @@ def arc_names(md):
 
 def item_names(md, skip):
     # Every table after the first section (levels) of the progression page.
+    # The Hunter Level section (a table of levels, not items) is left out too.
+    from build_pages import L
+    hunter = {lab['hunter_h'] for lab in L.values()}
     secs = [t for t, _ in sections(md)]
-    return first_cells(md, lambda t: t != secs[0] and t != skip)
+    return first_cells(md, lambda t: t != secs[0] and t != skip and t not in hunter)
 
 
 def arc_keys():
@@ -81,16 +88,97 @@ def item_keys():
 # English, Japanese or Korean text is still the Simplified original (or an English name with Han
 # characters in it) are left out; so are items
 # without a name, and figurine-cabinet entries with no text (the "Remove" button).
+# The lists from 2026-12-09 (profile items, furniture, ingredients, recipes, café decorations) leave
+# out every item whose English, Japanese or Korean text is still the Simplified original, and
+# placeholders; their rows are listed by PROFILE, FURNITURE and the item types below.
 LISTS = ('gliders', 'mod-parts', 'figurines', 'gifts')
+NEW_LISTS = ('titles', 'namecards', 'frames', 'avatars', 'accessories', 'furniture', 'ingredients', 'recipes', 'cafe')
+# Profile items by id prefix; the per-character sets (`Universal_*_<character>`) included. The second
+# avatar of each character (`Universal_avatar2_`, a combat avatar "under development") is not listed.
+PROFILE = {'titles': ('Title_',), 'namecards': ('BusinessCard_', 'Universal_BusinessCard_'),
+           'frames': ('Frame_', 'Universal_frame_'), 'avatars': ('Avatar_', 'Universal_avatar1_')}
+# Items the café uses: the `cafe` tag, or an English use line that names the café.
+CAFE = r'café|Cafe by Origen'
+# Furniture sections, read from the item ids (the game data has no furniture category field): an
+# override for one id first, then the first pattern that matches. Music: also a record player whose id
+# says nothing. Overrides place an item by what its name and use line say it is.
+FURNITURE_IDS = {'Furniture_teapoy_009': 'storage', 'Furniture_Ornament_032': 'storage', 'Furniture_Ornament_033': 'storage',
+                 'Furniture_cabinet_0010': 'tables', 'Furniture_cabinet_0015': 'tables',
+                 **{f'Furniture_FlowerPot_00{n}': 'vases' for n in range(1, 6)},
+                 **{f'Furniture_shelf_00{n}': 'plants' for n in range(1, 5)}}
+FURNITURE = [('cafe', r'^Store_'), ('figures', r'^Furniture_Figues_'), ('seating', r'^Furniture_Chair_'),
+             ('tables', r'^Furniture_teapoy_'), ('storage', r'^Furniture_(cabinet|shelf)_'), ('beds', r'^Furniture_Bed_'),
+             ('lighting', r'^Furniture_Light_'), ('rugs', r'^Furniture_carpet'), ('paintings', r'^Furniture_draw_'),
+             ('posters', r'^(Big|Small)Poster'), ('screens', r'_pinfeng$'), ('books', r'_book$'), ('vases', r'_handicraft$'),
+             ('plants', r'^Furniture_(bonsai|Basin)_|^Flower_|^BigFlower'), ('music', r'^Furniture_(Jukebox|Piano)_'),
+             ('aquarium', r'^Furniture_(Fishtank|landscaping)_'), ('collectibles', r'^Furniture_auction_'), ('other', r'')]
+
+
+def furniture_group(i):
+    if i['id'] in FURNITURE_IDS:
+        return FURNITURE_IDS[i['id']]
+    if (i['context'] or '').startswith('Home decor that plays music'):
+        return 'music'
+    return next(g for g, pat in FURNITURE if re.search(pat, i['id']))
+
+
+def translated(data, key):
+    # False for an item whose English, Japanese or Korean text is still the Simplified original, an
+    # English name with Han characters in it, or a placeholder (<!> in the text, "test" in the id;
+    # 测试 is also a real name: Fadia's namecard 测试游戏).
+    en = data['en'][key]
+    if not en['name'] or re.search(r'[\u4e00-\u9fff]', en['name']) or re.search(r'(^|_)test', key, re.I):
+        return False
+    if any('<!>' in (data[lang][key][f] or '') for lang in data for f in ('name', 'context')):
+        return False
+    # Japanese names written in kanji alone (絹豆腐, 牛乳, and 星夜 the same as the Simplified name) are
+    # Japanese: a short Japanese text counts as the original only when it is the Simplified text and
+    # has a character that Japanese does not write (one outside Shift_JIS).
+    def original(lang, f):
+        t, zh = data[lang][key][f] or '', data['zh-cn'][key][f] or ''
+        if lang == 'ja' and len(t) <= 20:
+            return t == zh and not jis(t)
+        return chinese(t, lang)
+    return not any(original(lang, f) for lang in ('en', 'ja', 'ko') for f in ('name', 'context', 'description'))
+
+
+def jis(text):
+    try:
+        text.encode('cp932')
+        return True
+    except UnicodeEncodeError:
+        return False
+
+
+def label_only(i):
+    # True when the English use line only names what the item grants ("Namecard: Deal!"), not how
+    # it is obtained.
+    ctx, name = (i['context'] or '').rstrip('.').lower(), (i['name'] or '').rstrip('.').lower()
+    m = re.fullmatch(r'[a-z ]+: (.+)', ctx)
+    return bool(m) and name.endswith(m.group(1)) or bool(re.fullmatch(r'grants an? [a-z ]+', ctx))
 
 
 def list_keys():
     data = {lang: {i['id']: i for i in load(os.path.join(CACHE, src, 'item.json')).values()} for lang, src in NANOKA.items()}
-    out = {k: [] for k in LISTS}
+    out = {k: [] for k in LISTS + NEW_LISTS}
     for key, i in data['en'].items():
         if not i['name']:
             continue
         tags = i.get('tag_ids') or []
+        if translated(data, key) and i['type_id'] != 'ITEM_TYPE_QUEST':
+            kind = next((k for k, pre in PROFILE.items() if key.startswith(pre)), None)
+            if kind:
+                out[kind].append(key)
+            if i['type_id'] == 'ITEM_TYPE_DECORATION':
+                out['accessories'].append(key)
+            if i['type_id'] in ('ITEM_TYPE_FURNITURE', 'ITEM_TYPE_BIG_FLOWER') or i['type_id'].startswith('ITEM_TYPE_LANDSPACE'):
+                out['furniture'].append(key)
+            if i['type_id'] == 'ITEM_TYPE_COOK_MATERIAL':
+                out['ingredients'].append(key)
+            if i['type_id'] == 'ITEM_TYPE_COOK_BOOK':
+                out['recipes'].append(key)
+            if 'cafe' in tags or re.search(CAFE, i['context'] or ''):
+                out['cafe'].append(key)
         if i['type_id'] == 'ITEM_TYPE_GLIDE':
             out['gliders'].append(key)
         if i['type_id'] == 'ITEM_TYPE_VEHICLE_SKIN' and not re.search(r'[\u4e00-\u9fff]', i['name']) and not any(
@@ -159,11 +247,14 @@ def untranslated_parts(cid):
 
 def record(slug, cid):
     data = character_data(cid)
-    ev = load(os.path.join(EVERNESS, cid + '.json'))
     archive = {lang: [{'title': clean(e['name']), 'text': clean(e['desc'])} for e in d['profile_detail']] for lang, d in data.items()}
-    archive['zh-tw'] = [{'title': clean(e['title']), 'text': clean(e['text'])} for e in ev['entries']]
-    sources = {lang: f'{BASE}/{src}/character/{cid}.json' for lang, src in NANOKA.items()} | {'zh-tw': ev['url']}
-    reads = {'zh-tw': ev['read']}
+    sources = {lang: f'{BASE}/{src}/character/{cid}.json' for lang, src in NANOKA.items()}
+    reads = {}
+    # A character whose game data has no archive entries at all (Exe in 1.5.4) needs no everness.info page.
+    if archive['en']:
+        ev = load(os.path.join(EVERNESS, cid + '.json'))
+        archive['zh-tw'] = [{'title': clean(e['title']), 'text': clean(e['text'])} for e in ev['entries']]
+        sources['zh-tw'], reads['zh-tw'] = ev['url'], ev['read']
     fixes = untranslated_parts(cid)
     for lang, part, key in fixes:
         if part == 'espers':
@@ -171,7 +262,7 @@ def record(slug, cid):
             archive[lang] = [{'title': clean(x['title']), 'text': clean(x['text'])} for x in e['entries']]
             sources[lang], reads[lang] = e['url'], e['read']
     # A character whose archive the game has not opened yet has one placeholder entry.
-    if [e['title'] for e in archive['en']] == ['Profile locked']:
+    if [e['title'] for e in archive['en']] in (['Profile locked'], []):
         archive = {}
     counts = {lang: len(v) for lang, v in archive.items()}
     if archive and len(set(counts.values())) != 1:
@@ -199,7 +290,190 @@ def record(slug, cid):
         'reads': reads,
         'archive': archive,
         'outfits': outfits,
+        'skills': skills_record(slug, cid),
     }
+
+
+SKILL_MISMATCH = []  # (slug, what, everness text, NTE_Assets text): printed after each run
+
+
+def skills_record(slug, cid):
+    # The text of the four skills and the two passives, phase by phase: name, brief text
+    # (`simple_desc`, else `desc`) and full text (`desc`), and the terms (`nouns`) that text points to,
+    # in every language, with the game's markup (pipeline/skill_text.py). Traditional Chinese from the
+    # skill tab of everness.info (fetch_everness.mjs --skills), else from NTE_Assets zh-Hant; each
+    # everness.info string is compared with NTE_Assets and a difference is reported, not resolved.
+    # None for a character whose game data holds a placeholder (Exe in 1.5.4: untranslated text).
+    from skill_text import TYPES, clean as sclean, nouns, phase_name, shown
+    data = character_data(cid)
+    shown_all = {lang: [a for a in d['abilities'] if a['type'] in TYPES] for lang, d in data.items()}
+    if chinese(plain_first(shown_all['en']), 'en'):
+        return None
+    zh = shown_all['zh-cn']
+    for lang, ab in shown_all.items():
+        if [a['type'] for a in ab] != [a['type'] for a in zh] or [len(a['phases']) for a in ab] != [len(a['phases']) for a in zh]:
+            sys.exit(f"{slug}: the {lang} skills have other phases than the Simplified ones: "
+                     f"{[(a['type'], len(a['phases'])) for a in ab]} / {[(a['type'], len(a['phases'])) for a in zh]}")
+    p = os.path.join(EVERNESS, cid + '.skills.json')
+    ev = load(p) if os.path.exists(p) else None
+    cards = None
+    if ev:
+        allz = data['zh-cn']['abilities']
+        if len(ev['cards']) != len(allz):
+            sys.exit(f"{slug}: everness.info shows {len(ev['cards'])} skills, the game data {len(allz)}")
+        cards = [dict(c, phases=everness_phases(slug, c, a)) for c, a in zip(ev['cards'], allz) if a['type'] in TYPES]
+
+    def tw(field, raw, ev_text, ids=(), patterns=()):
+        # (text, origin): everness.info's text, else NTE_Assets; a difference between them is reported.
+        t, o = nte().get(raw, 'skills', ids, patterns)
+        if ev_text is not None:
+            if t is not None and shown(t) != shown(ev_text):
+                # everness.info showing the text of another phase (Chaos in 1.5.4: its brief texts are
+                # one phase off) is a misplaced text, not another wording: NTE_Assets's text, whose
+                # Simplified text is this phase's, is taken. Any other difference keeps everness.info's.
+                other = [k for k, v in nte().hant.items() if v and shown(v) == shown(ev_text) and nte().hans[k] != sclean(raw)]
+                SKILL_MISMATCH.append((slug, field + (' (everness.info shows the text of ' + other[0] + '; NTE_Assets taken)' if other else ''), sclean(ev_text), sclean(t)))
+                if other:
+                    return sclean(t), f"nte:{o['by']}:{o['key']}"
+            return sclean(ev_text), 'everness'
+        if t is not None:
+            return sclean(t), f"nte:{o['by']}:{o['key']}"
+        sys.exit(f'{slug}: no Traditional Chinese text for {field}: {sclean(raw)[:60]}')
+
+    abilities = []
+    for i, a in enumerate(zh):
+        ab = {'type': a['type'], 'phases': []}
+        for j, ph in enumerate(a['phases']):
+            out = {f: {} for f in ('name', 'brief', 'full')}
+            for lang, ablist in shown_all.items():
+                q = ablist[i]['phases'][j]
+                out['name'][lang] = sclean(q['name'])
+                out['full'][lang] = sclean(q['desc'])
+                out['brief'][lang] = sclean(q['simple_desc'] if q['simple_desc'] is not None else q['desc'])
+            e = cards[i]['phases'][j] if cards else None
+            raw = {'name': ph['name'], 'full': ph['desc'], 'brief': ph['simple_desc'] if ph['simple_desc'] is not None else ph['desc']}
+            out['tw_from'] = {}
+            for f in ('name', 'brief', 'full'):
+                out[f]['zh-tw'], out['tw_from'][f] = tw(f"{a['type']} {j + 1} {f}", raw[f], e and e[f])
+            # The name the Skills table shows (no slot prefix, no tags).
+            out['label'] = {lang: phase_name(n, out['name']['zh-cn'], a['type']) for lang, n in out['name'].items()}
+            ab['phases'].append(out)
+        abilities.append(ab)
+
+    # The terms the shown text points to, in the game data's order; each must be in every edition.
+    used = set()
+    for lang, ablist in shown_all.items():
+        for a in ablist:
+            for ph in a['phases']:
+                used.update(nouns(ph['desc'] or '') + nouns(ph['simple_desc'] or ''))
+    terms = []
+    by_title = {}
+    for c in cards or []:
+        for t in c['terms']:
+            by_title.setdefault(sclean(t['title']), t)
+    for n in (data['zh-cn'].get('nouns') or {}).values():
+        if n['id'] not in used:
+            continue
+        term = {'id': n['id']}
+        for lang, d in data.items():
+            m = next((x for x in (d.get('nouns') or {}).values() if x['id'] == n['id']), None)
+            if not m:
+                sys.exit(f"{slug}: term {n['id']} is not in the {lang} game data")
+            term[lang] = {'title': sclean(m['title']), 'desc': sclean(m['desc'])}
+        title_t, _ = nte().get(n['title'], 'skills', [n['id']], ['{id}_name'])
+        e = by_title.get(sclean(title_t)) if title_t else None
+        if cards and not e:
+            # everness.info lists a term under each skill whose text points to it.
+            SKILL_MISMATCH.append((slug, f"term {n['id']}", 'not on everness.info', sclean(title_t or '')))
+        title, o1 = tw(f"term {n['id']} title", n['title'], e and e['title'], [n['id']], ['{id}_name'])
+        desc, o2 = tw(f"term {n['id']} text", n['desc'], e and e['text'], [n['id']], ['{id}_des'])
+        term['zh-tw'], term['tw_from'] = {'title': title, 'desc': desc}, {'title': o1, 'desc': o2}
+        terms.append(term)
+    missing = used - {t['id'] for t in terms}
+    if missing:
+        sys.exit(f'{slug}: the skill text points to terms the game data lacks: {sorted(missing)}')
+    return {'sources': {'zh-tw': ev['url']} if ev else {}, 'reads': {'zh-tw': ev['read']} if ev else {},
+            'abilities': abilities, 'nouns': terms, 'city': city_record(slug, data, ev, tw)}
+
+
+CITY_LEFT_OUT = []  # (slug, skill id, level, why): levels not shown on systems/life-skills
+
+
+def city_record(slug, data, ev, tw):
+    # The Life Skills (abilities of type `city`): each skill's name and the text of each level
+    # (`desc`), in every language; Traditional Chinese from everness.info's 都市特技 card ("等級 N: text"
+    # per level), else NTE_Assets (ST_CityCharacterAbility/<id>_name, <id>_lv<N>). A level whose text is
+    # empty or a placeholder in any language is left out and listed in CITY_LEFT_OUT.
+    from nte_assets import PLACEHOLDER
+    from skill_text import clean as sclean, plain
+    allz = data['zh-cn']['abilities']
+    out = []
+    for i, a in enumerate(allz):
+        if a['type'] != 'city':
+            continue
+        per = {lang: next(x for x in d['abilities'] if x['id'] == a['id']) for lang, d in data.items()}
+        for lang, x in per.items():
+            if len(x['phases']) != len(a['phases']):
+                sys.exit(f"{slug}: Life Skill {a['id']} has {len(x['phases'])} levels in {lang}, {len(a['phases'])} in Simplified Chinese")
+        card = ev['cards'][i] if ev else None
+        levels_ev = {}
+        if card:
+            if card['slot'] != '都市特技':
+                sys.exit(f"{slug}: everness.info card {i + 1} is {card['slot']}, the game data a Life Skill")
+            for part in re.split(r'(?<!\r)\n\n', card['full']):
+                m = re.match(r'等級 (\d+): (.*)$', part, re.S)
+                if not m:
+                    sys.exit(f"{slug}: everness.info Life Skill {card['name']}: no level in {part[:40]!r}")
+                levels_ev[int(m.group(1))] = m.group(2)
+        skill = {'id': a['id'], 'name': {lang: sclean(x['name']) for lang, x in per.items()}, 'levels': [], 'tw_from': {}}
+        skill['name']['zh-tw'], skill['tw_from']['name'] = tw(f"city {a['id']} name", a['name'], card and card['name'], [a['id']], ['{id}_name'])
+        for j, ph in enumerate(a['phases']):
+            lv = int(re.sub(r'\D', '', ph['name']))
+            texts = {lang: sclean(x['phases'][j]['desc']) for lang, x in per.items()}
+            bad = [lang for lang, t in texts.items() if not plain(t).strip() or PLACEHOLDER.search(t)]
+            if bad:
+                CITY_LEFT_OUT.append((slug, a['id'], lv, 'empty or placeholder in ' + ', '.join(bad)))
+                continue
+            if any(sclean(x['phases'][j]['simple_desc'] or x['phases'][j]['desc']) != texts[lang] for lang, x in per.items()):
+                CITY_LEFT_OUT.append((slug, a['id'], lv, 'note: brief text differs from the full text; the full text is shown'))
+            level = {'lv': lv, 'text': texts}
+            level['text']['zh-tw'], level['tw_from'] = tw(f"city {a['id']} Lv.{lv}", ph['desc'], levels_ev.get(lv) if card else None, [f"{a['id']}_lv{lv}"], ['{id}'])
+            skill['levels'].append(level)
+        if skill['levels']:
+            out.append(skill)
+    return out
+
+
+def everness_phases(slug, card, ability):
+    # [{name, brief, full}] of one skill card of everness.info (fetch_everness.mjs --skills): a skill of
+    # several phases gives each as its name on a line, then its text, with an empty line between phases;
+    # the game's own line breaks are \r\n there, the page's \n. A skill of one phase has no name line,
+    # or one with the skill's name.
+    from skill_text import plain
+    n = len(ability['phases'])
+    expect = [plain(nte().get(p['name'], 'skills')[0] or '').strip() for p in ability['phases']]
+    out = []
+    for k in ('brief', 'full'):
+        text = card[k]
+        if n == 1:
+            first, *rest = re.split(r'(?<!\r)\n', text, maxsplit=1)
+            parts = [(first, rest[0])] if rest and first.strip() in (card['name'], expect[0]) else [(card['name'], text)]
+        else:
+            parts = [tuple(re.split(r'(?<!\r)\n', p, maxsplit=1) + [''])[:2] for p in re.split(r'(?<!\r)\n\n', text)]
+            if len(parts) != n:
+                sys.exit(f"{slug}: everness.info shows {len(parts)} phases of {card['name']} ({k}), the game data {n}")
+        for j, (name, body) in enumerate(parts):
+            if n > 1 and expect[j] and name.strip() != expect[j]:
+                sys.exit(f"{slug}: everness.info phase {j + 1} of {card['name']} is {name!r}, NTE_Assets {expect[j]!r}")
+            if k == 'brief':
+                out.append({'name': name.strip()})
+            out[j][k] = body
+    return out
+
+
+def plain_first(abilities):
+    from skill_text import plain
+    return plain(abilities[0]['phases'][0]['desc'] or '')
 
 
 def tw_names():
@@ -349,6 +623,61 @@ def to_tw(text, cc, gloss):
     return re.sub('(\\d+)', lambda m: keep[int(m.group(1))], text)
 
 
+# Keys of NTE_Assets derived from an item id, per field of item.json ({id}: the item id; case ignored).
+ITEM_KEYS = {
+    'name': ['{id}_name', '{id}', 'item_{id}_name', 'Name_{id}'],
+    'context': ['{id}_usedesc', '{id}_use', '{id}_Context', '{id}_usedes', '{id}_uesdesc', '{id}_usedec', 'item_{id}_usedesc', '{id}_desc', '{id}_des'],
+    'description': ['{id}_desc', '{id}_des', '{id}_description', 'item_{id}_desc', 'Desc_{id}', '{id}_usedesc', '{id}'],
+}
+def nte():
+    # One lookup per run, kept on the nte_assets module (this file also runs as __main__).
+    import nte_assets
+    if not hasattr(nte_assets, 'shared'):
+        nte_assets.shared = nte_assets.Hant()
+    return nte_assets.shared
+
+
+def tw_text(raw, shown, cc, gloss, kind, ids=(), patterns=(), f=None):
+    # (Traditional Chinese text, where it is from) for one string the page shows: `raw` is the
+    # Simplified game text as nanoka.cc gives it and `shown` what the page shows of it (f(raw)).
+    # The game's zh-Hant text from NTE_Assets (pipeline/nte_assets.py) when the mapping holds, put
+    # through the same f; else the conversion of `shown`. Origin: 'nte:<id|text>:<key>' or 'opencc';
+    # None for an empty string.
+    if not shown:
+        return shown, None
+    t, o = nte().get(raw, kind, ids, patterns)
+    if t is not None:
+        return (f(t) if f else t), f"nte:{o['by']}:{o['key']}"
+    return to_tw(shown, cc, gloss), 'opencc'
+
+
+def item_tw(z, raw, key, cc, gloss, kind, have=None, f=None):
+    # ({field: text}, {field: origin}) of an item's name, use and description (and sources, when z has
+    # them): everness.info's text where `have` gives it, else as tw_text gives it.
+    src = {'name': 'name', 'use': 'context', 'text': 'description'}
+    have, tw, origin = have or {}, {}, {}
+    for fld in ('name', 'use', 'text'):
+        if fld in have:
+            tw[fld], origin[fld] = have[fld], 'everness' if z[fld] else None
+        else:
+            tw[fld], origin[fld] = tw_text(raw[src[fld]] or '', z[fld], cc, gloss, kind, [key], ITEM_KEYS[src[fld]], f)
+    if 'sources' in z:
+        pairs = [tw_text(x, clean(x), cc, gloss, kind) for x in raw['sources']]
+        tw['sources'], origin['sources'] = [p[0] for p in pairs], [p[1] for p in pairs]
+    return tw, origin
+
+
+def everness_item(e, z):
+    # {field: text} that an everness.info item page gives. Its first text line is the use only when the
+    # item has one; a page without the use line (noUse) has only the name and description, and an empty
+    # description there, for an item the Simplified data describes, is text everness.info lacks.
+    if e.get('noUse'):
+        return {'name': e['name'], **({'text': e['description']} if e['description'] or not z['text'] else {})}
+    body = [x for x in [e['use'], *e['description'].split('\n')] if x]
+    use, text = (body[0], body[1:]) if z['use'] else ('', body)
+    return {'name': e['name'], 'use': use, 'text': '\n'.join(text)}
+
+
 def blocks(desc):
     return [b.strip() for b in clean(desc).split('\n\n') if b.strip()]
 
@@ -403,9 +732,23 @@ def monsters_record():
                     sys.exit(f'{k}: the {lang} anomaly file has {len(blocks(d["VisionDesc"]))} blocks, the Simplified file {len(zb)}')
                 quote, parts = archive_parts(d['VisionDesc'], titled)
                 a[lang] = {'name': bare(d['VisionManualName']), 'code': clean(d['VisionCode']), 'permission': clean(d['VisionPermission']), 'level': clean(d['VisionLevel']), 'quote': quote, 'parts': parts}
-            z = a['zh-cn']
-            a['zh-tw'] = {'name': to_tw(z['name'], cc, gloss), 'code': z['code'], 'permission': to_tw(z['permission'], cc, gloss), 'level': z['level'],
-                          'quote': to_tw(z['quote'], cc, gloss), 'parts': [{'title': to_tw(p['title'], cc, gloss), 'text': to_tw(p['text'], cc, gloss)} for p in z['parts']]}
+            z, raw, o = a['zh-cn'], files['zh-cn'][k]['Vision'], {}
+            name, o['name'] = tw_text(raw['VisionManualName'], z['name'], cc, gloss, 'anomalies', [a['id']], ['ST_Manual/ManualVision_{id}_name'], bare)
+            permission, o['permission'] = tw_text(raw['VisionPermission'], z['permission'], cc, gloss, 'anomalies')
+            a['zh-tw'] = {'name': name, 'code': z['code'], 'permission': permission, 'level': z['level']}
+            # The file as one text, split into the same blocks and parts as the Simplified file.
+            desc, how = nte().get(raw['VisionDesc'], 'anomalies', [a['id']], ['ST_Manual/ManualVision_{id}_des'])
+            if desc is not None and len(blocks(desc)) != len(zb):
+                nte().refused.append(('anomalies', 'block count differs', clean(raw['VisionDesc']), [how['key']]))
+                desc = None
+            if desc is not None:
+                quote, parts = archive_parts(desc, titled)
+                o['desc'] = f"nte:{how['by']}:{how['key']}"
+            else:
+                quote, parts = to_tw(z['quote'], cc, gloss), [{'title': to_tw(p['title'], cc, gloss), 'text': to_tw(p['text'], cc, gloss)} for p in z['parts']]
+                o['desc'] = 'opencc'
+            a['zh-tw'].update(quote=quote, parts=parts)
+            a['tw_from'] = o
             anomalies[a['id']] = a
         if v.get('VisionName'):
             # An anomaly commission: its name, code and difficulty, the anomaly file it leads to
@@ -418,7 +761,9 @@ def monsters_record():
                     sys.exit(f'{k}: the {lang} anomaly commission name is the Simplified Chinese original')
                 c[lang] = {'name': bare(d['VisionName']), 'code': clean(d['VisionCode']), 'difficulty': clean(d['DifficultyDisplayText'])}
             z = c['zh-cn']
-            c['zh-tw'] = {'name': to_tw(z['name'], cc, gloss), 'code': z['code'], 'difficulty': z['difficulty']}
+            name, origin = tw_text(files['zh-cn'][k]['Vision']['VisionName'], z['name'], cc, gloss, 'commissions', f=bare)
+            c['zh-tw'] = {'name': name, 'code': z['code'], 'difficulty': z['difficulty']}
+            c['tw_from'] = {'name': origin}
             commissions.append(c)
         if index[k]['source_type'] == 'DT_MonsterManualConfig':
             e = {'id': k, 'sort': en['Sort'], 'type': en['EnemyType'], 'anomaly': v.get('VisionManualId') if v.get('VisionDesc') else None}
@@ -427,7 +772,10 @@ def monsters_record():
                 if untranslated(d['DiscoveredDesc'], lang):
                     sys.exit(f'{k}: the {lang} enemy manual entry is the Simplified Chinese original')
                 e[lang] = {'name': clean(d['MonsterName']), 'place': clean(d['EnemyPlace']), 'text': clean(d['DiscoveredDesc']), 'hint': clean(d['UndiscoveredDesc'] or '')}
-            e['zh-tw'] = {f: to_tw(e['zh-cn'][f], cc, gloss) for f in ('name', 'place', 'text', 'hint')}
+            raw, keys = files['zh-cn'][k], {'name': ['ST_AbyssBattle/{id}'], 'place': [], 'text': ['ST_MonsterManual/{id}_Found'], 'hint': ['ST_MonsterManual/{id}_Unfound']}
+            pairs = {f: tw_text(raw[field] or '', e['zh-cn'][f], cc, gloss, 'enemies', [k], keys[f])
+                     for f, field in (('name', 'MonsterName'), ('place', 'EnemyPlace'), ('text', 'DiscoveredDesc'), ('hint', 'UndiscoveredDesc'))}
+            e['zh-tw'], e['tw_from'] = {f: p[0] for f, p in pairs.items()}, {f: p[1] for f, p in pairs.items()}
             enemies.append(e)
     enemies.sort(key=lambda e: e['sort'])
     return {'version': VERSION, 'sources': {lang: f'{BASE}/{src}/monster/' for lang, src in NANOKA.items()}, 'glossary': gloss,
@@ -463,6 +811,8 @@ def lists_record():
     ids = character_ids()
     fans, favor = {}, {}  # favor: the affection a preferring character gains, the same for each of them
     for slug, cid in ids.items():
+        if slug == 'exe':  # his 1.5.4 file is a pre-release placeholder (SOURCES.md); his page cites it only for his id
+            continue
         for g in load(os.path.join(CACHE, 'en', 'character', cid + '.json')).get('preferrable_gifts') or []:
             fans.setdefault(g['item_id'].lower(), []).append(slug)
             favor.setdefault(g['item_id'].lower(), set()).add(g['amount'])
@@ -475,29 +825,23 @@ def lists_record():
                 d = data[lang][key]
                 o[lang] = {'name': clean(d['name']), 'use': clean(d['context'] or ''), 'text': clean(d['description'] or ''), 'sources': [clean(x) for x in d['sources']]}
             z = o['zh-cn']
-            tw = {f: to_tw(z[f], cc, gloss) for f in ('name', 'use', 'text')}
-            tw['sources'] = [to_tw(x, cc, gloss) for x in z['sources']]
             ep = os.path.join(EVERNESS, key + '.json')
+            have = None
             if os.path.exists(ep):
-                # The page's first text line is the use only when the item has one; a page without
-                # the use line (noUse) has only the name and description, and the use stays converted.
                 e = load(ep)
-                if e.get('noUse'):
-                    # An empty description there, for an item the Simplified data describes, is
-                    # text everness.info lacks: the converted text stays.
-                    tw.update(name=e['name'], text=e['description'] or tw['text'])
-                else:
-                    body = [x for x in [e['use'], *e['description'].split('\n')] if x]
-                    use, text = (body[0], body[1:]) if z['use'] else ('', body)
-                    tw.update(name=e['name'], use=use, text='\n'.join(text))
+                have = everness_item(e, z)
                 read[key] = {'url': e['url'], 'read': e['read']}
-            o['zh-tw'] = tw
+            o['zh-tw'], o['tw_from'] = item_tw(z, data['zh-cn'][key], key, cc, gloss, name, have)
             if name == 'gifts':
                 o['fans'] = fans.get(key.lower(), [])
                 if key.lower() in favor:
                     (o['favor'],) = favor[key.lower()]
+            if name in PROFILE or name == 'accessories':
+                o['label'] = label_only(data['en'][key])
+            if name == 'furniture':
+                o['group'] = furniture_group(data['en'][key])
             rows.append(o)
-        lists[name] = rows
+        lists[name] = merged(rows) if name in NEW_LISTS else rows
     match, ev = achievement_match(cc)
     ach = {lang: load(os.path.join(CACHE, src, 'achievement.json'))['categories'] for lang, src in NANOKA.items()}
     cats = []
@@ -507,7 +851,8 @@ def lists_record():
             if ach[lang][i]['id'] != c['id']:
                 sys.exit(f"achievement.json: category {i} is {ach[lang][i]['id']} in {lang}, {c['id']} in English")
             cat[lang] = {'label': clean(ach[lang][i]['type_label']), 'name': clean(ach[lang][i]['name'])}
-        cat['zh-tw'] = {f: to_tw(cat['zh-cn'][f], cc, gloss) for f in ('label', 'name')}
+        pairs = {f: tw_text(ach['zh-cn'][i][field], cat['zh-cn'][f], cc, gloss, 'achievements') for f, field in (('label', 'type_label'), ('name', 'name'))}
+        cat['zh-tw'], cat['tw_from'] = {f: p[0] for f, p in pairs.items()}, {f: p[1] for f, p in pairs.items()}
         for j, a in enumerate(c['achievements']):
             r = {'id': a['id'], 'hidden': a['is_hidden']}
             for lang in NANOKA:
@@ -516,12 +861,42 @@ def lists_record():
                     sys.exit(f"achievement.json: achievement {j} of {c['id']} is {b['id']} in {lang}, {a['id']} in English")
                 r[lang] = {'title': clean(b['title']), 'desc': clean(b['desc'])}
             e = match.get(a['id'])
-            r['zh-tw'] = {'title': e['title'], 'desc': e['desc']} if e else {f: to_tw(r['zh-cn'][f], cc, gloss) for f in ('title', 'desc')}
+            if e:
+                r['zh-tw'], r['tw_from'] = {'title': e['title'], 'desc': e['desc']}, {'title': 'everness', 'desc': 'everness'}
+            else:
+                b = ach['zh-cn'][i]['achievements'][j]
+                pairs = {f: tw_text(b[f], r['zh-cn'][f], cc, gloss, 'achievements', [a['id']], [f'ST_Achievement/{{id}}_{suf}'])
+                         for f, suf in (('title', 'Title'), ('desc', 'Content'))}
+                r['zh-tw'], r['tw_from'] = {f: p[0] for f, p in pairs.items()}, {f: p[1] for f, p in pairs.items()}
             cat['achievements'].append(r)
         cats.append(cat)
-    return {'version': VERSION, 'sources': {lang: f'{BASE}/{src}/' for lang, src in NANOKA.items()}, 'glossary': gloss,
+    # The café's name as each edition's tag writes it (tag id `cafe`), for the café sections.
+    key = lists['cafe'][0]['id']
+    cafe = {lang: clean(data[lang][key]['tags'][data['en'][key]['tag_ids'].index('cafe')]) for lang in NANOKA}
+    cafe['zh-tw'], cafe_from = tw_text(cafe['zh-cn'], cafe['zh-cn'], cc, gloss, 'cafe')
+    return {'version': VERSION, 'sources': {lang: f'{BASE}/{src}/' for lang, src in NANOKA.items()}, 'glossary': gloss, 'cafe_name': cafe, 'cafe_from': cafe_from,
             'everness': read, 'achievements_page': {'url': ev['url'], 'read': ev['read'], 'matched': sorted(match)} if ev else None,
             **lists, 'achievements': cats}
+
+
+def merged(rows):
+    # One row for items whose name, use and description are the same in every edition (two fish
+    # tanks, five recipes in 1.5.4), with the places of both.
+    out, seen = [], {}
+    for o in rows:
+        k = tuple((o[lang]['name'], o[lang]['use'], o[lang]['text']) for lang in NANOKA)
+        if k in seen:
+            first = seen[k]
+            for lang in NANOKA:
+                first[lang]['sources'] = list(dict.fromkeys(first[lang]['sources'] + o[lang]['sources']))
+            tw = dict(zip(first['zh-tw']['sources'], first['tw_from']['sources']))
+            for x, f in zip(o['zh-tw']['sources'], o['tw_from']['sources']):
+                tw.setdefault(x, f)
+            first['zh-tw']['sources'], first['tw_from']['sources'] = list(tw), list(tw.values())
+            continue
+        seen[k] = o
+        out.append(o)
+    return out
 
 
 def save(path, obj):
@@ -534,18 +909,43 @@ if __name__ == '__main__':
     if sys.argv[1:] == ['--lists']:
         r = lists_record()
         save('records/lists.json', r)
-        print('records/lists.json:', ', '.join(f'{len(r[k])} {k}' for k in LISTS), '|', sum(len(c['achievements']) for c in r['achievements']), 'achievements,',
+        print('records/lists.json:', ', '.join(f'{len(r[k])} {k}' for k in LISTS + NEW_LISTS), '|', sum(len(c['achievements']) for c in r['achievements']), 'achievements,',
               len(r['everness']), 'items and', len((r['achievements_page'] or {}).get('matched', [])), 'achievements with Traditional Chinese text from everness.info')
+        print(nte().summary())
+        sys.exit()
+    if sys.argv[1:] == ['--systems']:
+        from system_pages import OUT as SYSTEMS, systems_record
+        save(SYSTEMS, systems_record())
+        print(SYSTEMS, 'written')
+        print(nte().summary())
         sys.exit()
     if sys.argv[1:] == ['--monsters']:
         r = monsters_record()
         save('records/anomalies.json', r)
         print('records/anomalies.json:', len(r['commissions']), 'anomaly commissions,', len(r['anomalies']), 'anomaly files,', len(r['enemies']), 'enemy manual entries')
+        print(nte().summary())
         sys.exit()
     if not sys.argv[1:]:
         save('records/arcs.json', arcs_record())
         save('records/items.json', items_record())
         print('records/arcs.json, records/items.json written')
+    if sys.argv[1:2] == ['--skills']:
+        # Skill text only: the rest of each record stays as it was read.
+        for slug in sys.argv[2:] or list(ids):
+            path = os.path.join(OUT, slug + '.json')
+            r = load(path)
+            r['skills'] = skills_record(slug, ids[slug])
+            save(path, r)
+            sk = r['skills']
+            print(slug, f"{sum(len(a['phases']) for a in sk['abilities'])} phases, {len(sk['nouns'])} terms, "
+                        f"{len(sk['city'])} Life Skills with {sum(len(c['levels']) for c in sk['city'])} levels" if sk else 'no skill text (placeholder)')
+        for slug, cid, lv, why in CITY_LEFT_OUT:
+            print(f'Life Skill {slug} {cid} Lv.{lv}: {why}')
+        for slug, what, ev, nt in SKILL_MISMATCH:
+            print(f'everness.info and NTE_Assets differ: {slug} {what}\n  everness: {ev}\n  NTE:      {nt}')
+        print(len(SKILL_MISMATCH), 'differences between everness.info and NTE_Assets')
+        print(nte().summary())
+        sys.exit()
     os.makedirs('records/voices', exist_ok=True)
     voices = '--voices' in sys.argv
     TW_NAMES.update(tw_names())

@@ -255,5 +255,581 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1071"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Pursuit</>",
+       "zh-cn": "<Title>普通攻击：追猎</>",
+       "ja": "<Title>通常攻撃：追猟</>",
+       "ko": "<Title>일반 공격: 추적</>",
+       "zh-tw": "普通攻擊：追獵"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>。",
+       "ja": "<Xiang>相異能ダメージ</>を与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成相屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields his weapon and performs up to <NumGreen>5</> consecutive attacks, dealing <Xiang>Lakshana DMG</> and building up <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</>.",
+       "zh-cn": "卡厄斯挥动武器，进行至多<NumGreen>5</>段的连续攻击，造成<Xiang>相属性异能伤害</>的同时积累<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>。",
+       "ja": "カオスが武器を振るい、最大<NumGreen>5</>段の連続攻撃で<Xiang>相異能ダメージ</>を与えると同時に、<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>を蓄積する。",
+       "ko": "카오스가 무기를 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Xiang>상속성 이능력 피해</>를 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>을 축적한다.",
+       "zh-tw": "卡厄斯揮動武器，進行至多5段的連續攻擊，造成相屬性異能傷害的同時累積「罪狀」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Pursuit",
+       "zh-cn": "追猎",
+       "ja": "追猟",
+       "ko": "추적",
+       "zh-tw": "追獵"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Final Verdict</>",
+       "zh-cn": "<Title>普通攻击：裁断</>",
+       "ja": "<Title>通常攻撃：ジャッジメント</>",
+       "ko": "<Title>일반 공격: 재단</>",
+       "zh-tw": "普通攻擊：裁斷"
+      },
+      "brief": {
+       "en": "Hold Basic Attack to deal <Xiang>Lakshana DMG</>. Consumes all <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crimes</> to perform an additional 2nd strike if current <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</> is at its cap (1000). Otherwise, performs only the 1st strike.",
+       "zh-cn": "长按普通攻击造成<Xiang>相属性异能伤害</>。若当前<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>已达上限1000，则消耗全部<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>额外进行第二段攻击；否则只进行一段攻击。",
+       "ja": "通常攻撃長押しで、<Xiang>相異能ダメージ</>を与える。<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>が上限（1000）に達している場合、全ての<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>を消費して2段目の追加攻撃を行う。達していない場合は1段目の攻撃のみを行う。",
+       "ko": "일반 공격 버튼을 길게 눌러 <Xiang>상속성 이능력 피해</>를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>이 최대치(1,000)면, 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>을 소모해 추가로 2단계 공격을 가한다. 최대치가 아니면 1단계 공격만 한다.",
+       "zh-tw": "長按普通攻擊造成相屬性異能傷害。若當前「罪狀」已達上限1000，則消耗全部「罪狀」額外進行第二段攻擊；否則只進行一段攻擊。"
+      },
+      "full": {
+       "en": "Your guilt is plain to see. Hold Basic Attack to trigger Final Verdict. Consumes all <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</> to add a 2nd hit to Final Verdict and deal heavy Settlement DMG if current <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</> is at its cap (1000). Performs only the 1st hit of Final Verdict, dealing <NumGreen>2</> instances of damage, if <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</> has not reached its cap.",
+       "zh-cn": "你的罪状，已经一目了然。长按普通攻击，卡厄斯展开镰刀发动「普通攻击：裁断」。若当前<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>已达上限1000，则消耗全部<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>，追加第二段「裁断」，造成高额清算伤害；若<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>未达上限，则只进行第一段「裁断」，造成<NumGreen>2</>次伤害。",
+       "ja": "「お前の罪は、もはや一目瞭然だ。」通常攻撃を長押しすると、鎌を展開して「通常攻撃：ジャッジメント」を発動する。現在の<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>が上限（1000）に達している場合、全ての<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>を消費して2段目の「ジャッジメント」へ派生し、高威力の清算ダメージを与える。<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>が上限に達していない場合は2段目の攻撃のみを行い、ダメージを<NumGreen>2</>回与える。",
+       "ko": "네 죄는 이미 낱낱이 드러났어. 일반 공격 버튼을 길게 누르면, 카오스가 낫을 꺼내 「일반 공격: 재단」을 발동한다. <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>이 최대치(1,000)일 경우, 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>을 소모해 추가로 2단계 「재단」을 가하고, 고위력 청산 피해를 준다. <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>이 최대치가 아닐 경우, 1단계 「재단」만 발동해 피해를 <NumGreen>2회</> 준다.",
+       "zh-tw": "你的罪狀，已經一目了然。長按普通攻擊，卡厄斯展開鐮刀發動「普通攻擊：裁斷」。若當前「罪狀」已達上限1000，則消耗全部「罪狀」，追加第二段「裁斷」，造成高額清算傷害；若「罪狀」未達上限，則只進行第一段「裁斷」，造成2次傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Final Verdict",
+       "zh-cn": "裁断",
+       "ja": "ジャッジメント",
+       "ko": "재단",
+       "zh-tw": "裁斷"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Overturn</>",
+       "zh-cn": "<Title>普通攻击：破局</>",
+       "ja": "<Title>通常攻撃：フェイタル</>",
+       "ko": "<Title>일반 공격: 파국</>",
+       "zh-tw": "普通攻擊：破局"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area upon impact. Increases DMG based on fall height, up to <NumGreen>1×</>. Focuses his mind and awakens a hunter's perception, sensing nearby enemies for a short time. Sensed targets are highlighted with a special outline.",
+       "zh-cn": "卡厄斯滞空时点按普攻，落地后造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>，伤害随下落高度升高而提升，最高提升<NumGreen>1</>倍。 与此同时卡厄斯集中精神，开启猎人般的觉察，短时间内能够感知到一定范围内的敌方单位。被感知目标会以特殊轮廓高亮显示。",
+       "ja": "カオスが滞空時に通常攻撃を押すと、着地時に<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。ダメージは落下高度に応じて最大+<NumGreen>100％</>まで増加する。同時に精神を研ぎ澄ませ、短時間、一定範囲内の敵を感知できるようになる。感知されたターゲットは特殊な輪郭でハイライトされる。",
+       "ko": "카오스가 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 <NumGreen>100%</> 증가한다. 동시에 카오스가 정신을 집중해 사냥 감각을 끌어올려, 짧은 시간 동안 일정 범위 내의 적 유닛을 감지한다. 감지된 목표는 특수 윤곽선으로 강조 표시된다.",
+       "zh-tw": "卡厄斯滯空時點按普攻，落地後造成<NumGreen>1</>次範圍性的<Xiang>相屬性異能傷害</>，傷害隨下落高度升高而提升，最高提升<NumGreen>1</>倍。 與此同時卡厄斯集中精神，開啟獵人般的覺察，短時間內能夠感知到一定範圍內的敵方單位。被感知目標會以特殊輪廓標記顯示。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> to an area upon impact. Increases DMG based on fall height, up to <NumGreen>1×</>. Focuses his mind and awakens a hunter's perception, sensing nearby enemies for a short time. Sensed targets are highlighted with a special outline.",
+       "zh-cn": "卡厄斯滞空时点按普攻，落地后造成<NumGreen>1</>次范围性的<Xiang>相属性异能伤害</>，伤害随下落高度升高而提升，最高提升<NumGreen>1</>倍。 与此同时卡厄斯集中精神，开启猎人般的觉察，短时间内能够感知到一定范围内的敌方单位。被感知目标会以特殊轮廓高亮显示。",
+       "ja": "カオスが滞空時に通常攻撃を押すと、着地時に<Xiang>相異能</>の範囲ダメージを<NumGreen>1</>回与える。ダメージは落下高度に応じて最大+<NumGreen>100％</>まで増加する。同時に精神を研ぎ澄ませ、短時間、一定範囲内の敵を感知できるようになる。感知されたターゲットは特殊な輪郭でハイライトされる。",
+       "ko": "카오스가 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 정비례해 최대 <NumGreen>100%</> 증가한다. 동시에 카오스가 정신을 집중해 사냥 감각을 끌어올려, 짧은 시간 동안 일정 범위 내의 적 유닛을 감지한다. 감지된 목표는 특수 윤곽선으로 강조 표시된다.",
+       "zh-tw": "卡厄斯滯空時點按普攻，落地後造成1次範圍性的相屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。 與此同時卡厄斯集中精神，開啟獵人般的覺察，短時間內能夠感知到一定範圍內的敵方單位。被感知目標會以特殊輪廓標記顯示。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "nte:text:Chaos_SkillDes/GA_Chaos_Melee3_des",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Overturn",
+       "zh-cn": "破局",
+       "ja": "フェイタル",
+       "ko": "파국",
+       "zh-tw": "破局"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Intuition / Instinct</>",
+       "zh-cn": "<Title>极限反击:直觉/本能</>",
+       "ja": "<Title>極限反撃：直感/本能</>",
+       "ko": "<Title>극한 반격: 직감 / 본능</>",
+       "zh-tw": "極限反擊:直覺/本能"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>。",
+       "ja": "<Xiang>相異能ダメージ</>を与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成<Xiang>相屬性異能傷害</>。"
+      },
+      "full": {
+       "en": "Triggers when using Pursuit after performing a Critical Dodge. Swings his hatchet at the target, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</> and reducing Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：追猎」触发。卡厄斯挥动尖斧劈向目标，造成<NumGreen>1</>次<Xiang>相属性异能伤害</>并额外扣除一定倾陷值。",
+       "ja": "極限回避後に「通常攻撃：追猟」を使用すると発動。鋭利な斧でターゲットを斬りつけ、<Xiang>相異能ダメージ</>を<NumGreen>1</>回与えるとともに、追加で一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 추적」을 시전하면 발동된다. 카오스가 도끼를 휘둘러 목표에게 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：追獵」觸發。卡厄斯揮動尖斧劈向目標，造成1次相屬性異能傷害並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "nte:text:Chaos_SkillDes/GA_Chaos_Melee1_des_short",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Intuition / Instinct",
+       "zh-cn": "极限反击:直觉/本能",
+       "ja": "極限反撃：直感/本能",
+       "ko": "극한 반격: 직감 / 본능",
+       "zh-tw": "極限反擊:直覺/本能"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Doubtmark</>",
+       "zh-cn": "<Title>疑点锁定</>",
+       "ja": "<Title>疑惑の照準</>",
+       "ko": "<Title>혐의점 포착</>",
+       "zh-tw": "疑點鎖定"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</> and inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</> on the target. Deals bonus damage to targets with <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>，并为目标施加<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>。攻击带有<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>的目标时，造成的伤害增加。",
+       "ja": "<Xiang>相異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>を付与する。<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>を付与されたターゲットを攻撃した際、与えるダメージが増加する。",
+       "ko": "목표에게 <Xiang>상속성 이능력 피해</>를 주고 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>를 부여한다. <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>가 부여된 목표 공격 시 주는 피해가 증가한다.",
+       "zh-tw": "造成相屬性異能傷害，並為目標施加「追緝許可」。攻擊帶有「追緝許可」的目標時，造成的傷害增加。"
+      },
+      "full": {
+       "en": "Target traits confirmed. Fires at enemies ahead and summons his hound to pounce on the target. The hound bites the target back and forth <NumGreen>twice</>. Inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</> on up to <NumGreen>2</> enemies for <NumGreen>15</>s when the skill hits. Increases damage dealt by <NumGreen>20%</> when attacking targets with <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</>.",
+       "zh-cn": "已确认目标特征。卡厄斯使用手枪对前方目标进行射击，并召唤猎犬扑向目标，猎犬对目标进行来回<NumGreen>2</>次撕咬攻击。技能命中目标后，为最多<NumGreen>2</>名敌人施加<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>，持续<NumGreen>15</>秒。卡厄斯攻击带有<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>的目标时，造成的伤害增加<NumGreen>20%</>。",
+       "ja": "「ターゲットの特性を確認した。」拳銃で前方の敵を射撃し、猟犬を召喚して飛びかからせる。猟犬は噛みつきを<NumGreen>2</>回行い、命中すると、最大<NumGreen>2</>体の敵に<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>を付与する（<NumGreen>15</>秒持続）。カオスが<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>を付与されたターゲットを攻撃した際、与えるダメージ+<NumGreen>20%</>。",
+       "ko": "목표 특정 완료. 카오스가 권총으로 전방 목표를 사격하고, 사냥개를 소환해 목표를 덮쳐 <NumGreen>2회</> 물어뜯는다. 스킬로 목표 명중 시, 최대 <NumGreen>2명</>의 적에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>를 부여한다. <NumGreen>15초</> 지속. 카오스가 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>가 부여된 목표를 공격 시 주는 피해가 <NumGreen>20%</> 증가한다.",
+       "zh-tw": "已確認目標特徵。卡厄斯使用手槍對前方目標進行射擊，並召喚獵犬撲向目標，獵犬對目標進行來回2次撕咬攻擊。技能命中目標後，為最多2名敵人施加「追緝許可」，持續15秒。卡厄斯攻擊帶有「追緝許可」的目標時，造成的傷害增加20%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Doubtmark",
+       "zh-cn": "疑点锁定",
+       "ja": "疑惑の照準",
+       "ko": "혐의점 포착",
+       "zh-tw": "疑點鎖定"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Retribution",
+       "zh-cn": "罪业清偿",
+       "ja": "カルマ・パージ",
+       "ko": "죄업 청산",
+       "zh-tw": "罪業清償"
+      },
+      "brief": {
+       "en": "Enters the <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">Dread Echo</> state. Rapidly increases <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</> over time while Dread Echo is active and Chaos is on the field, and inflicts <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</> on all enemies within range.",
+       "zh-cn": "进入<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">「恶名往复」</>状态，期间范围内敌人均会被施加<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>，卡厄斯位于前台时<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>持续快速增长。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">「カルマ・エコー」</>状態となり、範囲内の敵全員に<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>を付与する。また、操作中に<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>が急速に蓄積され続ける。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">「악명의 굴레」</> 상태 진입 시, 지속 기간 동안 범위 내 적들에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>를 부여한다. 카오스가 필드에 있으면 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>을 빠르게 쌓는다.",
+       "zh-tw": "進入「惡名往復」狀態，期間範圍內敵人均會被施加「追緝許可」，卡厄斯位於前臺時「罪狀」持續快速增長。"
+      },
+      "full": {
+       "en": "Summons his hound to suppress nearby enemies, inflicting <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</> on all enemies within range and entering the <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">Dread Echo</> state. Rapidly increases <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">Crime</> over time while Chaos and Dread Echo are active, allowing Final Verdict to be cast more often and deal heavy Settlement DMG.",
+       "zh-cn": "卡厄斯召唤猎犬压制周围敌人，对范围内所有敌人施加<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>，并进入<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">「恶名往复」</>状态。卡厄斯在场上且处于「恶名往复」状态时，<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「罪状」</>会持续快速增长，可更频繁发动「裁断」造成高额清算伤害。",
+       "ja": "猟犬を召喚して周囲の敵を制圧し、範囲内の全ての敵に<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>を付与して<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">「カルマ・エコー」</>状態になる。カオスを操作中、かつ「カルマ・エコー」の状態の場合、<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「ギルト」</>が急速に蓄積され続け、より高頻度で「ジャッジメント」を発動し、高威力の清算ダメージを与えることができる。",
+       "ko": "카오스가 사냥개를 소환해 주위의 적들을 제압한다. 범위 내 모든 적에게 <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>를 부여하며, <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosInfamyCycle\">「악명의 굴레」</> 상태가 된다. 카오스가 필드에 있고 「악명의 굴레」 상태면, <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosGuilt\">「죄목」</>을 빠르게 쌓고, 더 자주 「재단」을 발동해 고위력 청산 피해를 준다.",
+       "zh-tw": "卡厄斯召喚獵犬壓制周圍敵人，對範圍內所有敵人施加「追緝許可」，並進入「惡名往復」狀態。卡厄斯在場上且處於「惡名往復」狀態時，「罪狀」會持續快速增長，可更頻繁發動「裁斷」造成高額清算傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Retribution",
+       "zh-cn": "罪业清偿",
+       "ja": "カルマ・パージ",
+       "ko": "죄업 청산",
+       "zh-tw": "罪業清償"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Onslaught</>",
+       "zh-cn": "<Title>强袭</>",
+       "ja": "<Title>強襲</>",
+       "ko": "<Title>강습</>",
+       "zh-tw": "強襲"
+      },
+      "brief": {
+       "en": "Deals <Xiang>Lakshana DMG</>.",
+       "zh-cn": "造成<Xiang>相属性异能伤害</>。",
+       "ja": "<Xiang>相異能ダメージ</>を与える。",
+       "ko": "<Xiang>상속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成相屬性異能傷害。"
+      },
+      "full": {
+       "en": "Don't even think about running! Swings his scythe upward, dealing <NumGreen>1</> instance of <Xiang>Lakshana DMG</>.",
+       "zh-cn": "别想逃跑！卡厄斯挥舞镰刀上劈，造成<NumGreen>1</>次<Xiang>相属性异能伤害</>。",
+       "ja": "「逃がさねぇぜ！」鎌を振り上げて斬りつけ、<Xiang>相異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "도망칠 생각 마! 카오스가 낫을 베어 올려 <Xiang>상속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "別想逃跑！卡厄斯揮舞鐮刀上劈，造成1次相屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Onslaught",
+       "zh-cn": "强袭",
+       "ja": "強襲",
+       "ko": "강습",
+       "zh-tw": "強襲"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Justice in Time",
+       "zh-cn": "未迟到的正义",
+       "ja": "逃れられぬ正義",
+       "ko": "늦지 않은 정의",
+       "zh-tw": "未遲到的正義"
+      },
+      "brief": {
+       "en": "<TextHLT>Remora Enhancement</>: Deals <Xiang>Lakshana DMG</> equal to 800% of ATK to the target when Remora ends, based on Remora's duration. Each second beyond the base 5s duration increases total DMG by 45%, up to 300%. Resets Remora's duration when reapplied.",
+       "zh-cn": "<TextHLT>「延滞」强化</>：当目标的「延滞」状态解除时，卡厄斯将会根据本次「延滞」持续时间对目标造成800%*攻击力的<Xiang>相属性异能伤害</>，基础5秒外，每额外持续1秒整体伤害提升45%，上限300%。重复施加「延滞」状态将重置持续时间。",
+       "ja": "<TextHLT>「延滞」強化</>：ターゲットの「延滞」状態が解除される時、「延滞」の持続時間に応じて、ターゲットに攻撃力の800％分の<Xiang>相異能ダメージ</>を与える。基本の5秒に加え、持続時間が1秒長くなるごとに総ダメージ+45％（最大+300％）。「延滞」状態を再度付与すると持続時間がリセットされる。",
+       "ko": "<TextHLT>「레모라」 강화</>: 목표의 「레모라」 상태가 해제되면, 카오스는 목표에게 해당 「레모라」 지속 시간에 따라 공격력의 800%만큼 <Xiang>상속성 이능력 피해</>를 준다. 기본 5초를 초과하여 추가로 1초씩 지속될 때마다 전체 피해가 45% 증가하며, 최대 300%까지 증가한다.(「레모라」 중복 부여 시 지속 시간 리셋)",
+       "zh-tw": "「延滯」強化：當目標的「延滯」狀態解除時，卡厄斯將會根據本次「延滯」持續時間對目標造成800%*攻擊力的相屬性異能傷害，基礎5秒外，每額外持續1秒整體傷害提升45%，上限300%。重複施加「延滯」狀態將重置持續時間。"
+      },
+      "full": {
+       "en": "<TextHLT>Remora Enhancement</>: Deals <Xiang>Lakshana DMG</> equal to 800% of ATK to the target when Remora ends, based on Remora's duration. Each second beyond the base 5s duration increases total DMG by 45%, up to 300%. Resets Remora's duration when reapplied.",
+       "zh-cn": "<TextHLT>「延滞」强化</>：当目标的「延滞」状态解除时，卡厄斯将会根据本次「延滞」持续时间对目标造成800%*攻击力的<Xiang>相属性异能伤害</>，基础5秒外，每额外持续1秒整体伤害提升45%，上限300%。重复施加「延滞」状态将重置持续时间。",
+       "ja": "<TextHLT>「延滞」強化</>：ターゲットの「延滞」状態が解除される時、「延滞」の持続時間に応じて、ターゲットに攻撃力の800％分の<Xiang>相異能ダメージ</>を与える。基本の5秒に加え、持続時間が1秒長くなるごとに総ダメージ+45％（最大+300％）。「延滞」状態を再度付与すると持続時間がリセットされる。",
+       "ko": "<TextHLT>「레모라」 강화</>: 목표의 「레모라」 상태가 해제되면, 카오스는 목표에게 해당 「레모라」 지속 시간에 따라 공격력의 800%만큼 <Xiang>상속성 이능력 피해</>를 준다. 기본 5초를 초과하여 추가로 1초씩 지속될 때마다 전체 피해가 45% 증가하며, 최대 300%까지 증가한다.(「레모라」 중복 부여 시 지속 시간 리셋)",
+       "zh-tw": "「延滯」強化：當目標的「延滯」狀態解除時，卡厄斯將會根據本次「延滯」持續時間對目標造成800%*攻擊力的相屬性異能傷害，基礎5秒外，每額外持續1秒整體傷害提升45%，上限300%。重複施加「延滯」狀態將重置持續時間。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Justice in Time",
+       "zh-cn": "未迟到的正义",
+       "ja": "逃れられぬ正義",
+       "ko": "늦지 않은 정의",
+       "zh-tw": "未遲到的正義"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Prime Target",
+       "zh-cn": "重点关注！",
+       "ja": "特別警戒！",
+       "ko": "집중 마크!",
+       "zh-tw": "重點關注！"
+      },
+      "brief": {
+       "en": "Increases the damage bonus from <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</> to <NumGreen>30%</>.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>的伤害增加效果提升至<NumGreen>30%</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>のダメージ増加効果が+<NumGreen>30％</>になる。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>의 피해 증가 효과가 <NumGreen>30%</>로 증가한다.",
+       "zh-tw": "「追緝許可」的傷害增加效果提升至30%。"
+      },
+      "full": {
+       "en": "Increases the damage bonus from <hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">Warrant</> to <NumGreen>30%</>.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追缉许可」</>的伤害增加效果提升至<NumGreen>30%</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「追撃指令」</>のダメージ増加効果が+<NumGreen>30％</>になる。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&ChaosHuntPermit\">「추격 허가」</>의 피해 증가 효과가 <NumGreen>30%</>로 증가한다.",
+       "zh-tw": "「追緝許可」的傷害增加效果提升至30%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Prime Target",
+       "zh-cn": "重点关注！",
+       "ja": "特別警戒！",
+       "ko": "집중 마크!",
+       "zh-tw": "重點關注！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Ashen Shade",
+       "zh-cn": "尘中影",
+       "ja": "塵中の影",
+       "ko": "먼지 속 그림자",
+       "zh-tw": "塵中影"
+      },
+      "brief": {
+       "en": "Hold Aim in the open world to leave his hound behind as a teleport anchor. When teleporting from the map, the hound tears open a doorway through space, allowing Chaos to return to the anchor’s location.",
+       "zh-cn": "在大世界中，卡厄斯能通过长按瞄准键的方式留下猎犬作为传送锚点。需要传送时，通过地图交互，猎犬将撕咬出连通空间的门扉，卡厄斯由此回到锚点所在之处。",
+       "ja": "ワールド上で、カオスは照準ボタンを長押しすることで、猟犬をワープポイントとして設置できる。ワープしたい時はマップ上でインタラクトすると、猟犬が空間を繋ぐ扉を噛み裂き、そこからポイントへと帰還する。",
+       "ko": "월드에서 조준 버튼을 길게 눌러 남긴 사냥개를 텔레포트 앵커로 사용한다. 텔레포트가 필요할 때, 맵에서 상호작용을 하면 사냥개가 공간을 물어뜯어 문을 만든다. 카오스는 그 문을 통해 텔레포트 앵커로 이동한다.",
+       "zh-tw": "在大世界中，卡厄斯能通過長按瞄準鍵的方式留下獵犬作為傳送錨點。需要傳送時，通過地圖交互，獵犬將撕咬出連接空間的門扉，卡厄斯由此回到錨點所在之處。"
+      },
+      "full": {
+       "en": "Hold Aim in the open world to leave his hound behind as a teleport anchor. When teleporting from the map, the hound tears open a doorway through space, allowing Chaos to return to the anchor’s location.",
+       "zh-cn": "在大世界中，卡厄斯能通过长按瞄准键的方式留下猎犬作为传送锚点。需要传送时，通过地图交互，猎犬将撕咬出连通空间的门扉，卡厄斯由此回到锚点所在之处。",
+       "ja": "ワールド上で、カオスは照準ボタンを長押しすることで、猟犬をワープポイントとして設置できる。ワープしたい時はマップ上でインタラクトすると、猟犬が空間を繋ぐ扉を噛み裂き、そこからポイントへと帰還する。",
+       "ko": "월드에서 조준 버튼을 길게 눌러 남긴 사냥개를 텔레포트 앵커로 사용한다. 텔레포트가 필요할 때, 맵에서 상호작용을 하면 사냥개가 공간을 물어뜯어 문을 만든다. 카오스는 그 문을 통해 텔레포트 앵커로 이동한다.",
+       "zh-tw": "在大世界中，卡厄斯能通過長按瞄準鍵的方式留下獵犬作為傳送錨點。需要傳送時，通過地圖交互，獵犬將撕咬出連接空間的門扉，卡厄斯由此回到錨點所在之處。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ashen Shade",
+       "zh-cn": "尘中影",
+       "ja": "塵中の影",
+       "ko": "먼지 속 그림자",
+       "zh-tw": "塵中影"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "ChaosGuilt",
+    "en": {
+     "title": "Crime",
+     "desc": "Chaos builds up <TextEXPL>Crime</> by performing certain combat actions."
+    },
+    "zh-cn": {
+     "title": "罪状",
+     "desc": "卡厄斯可以通过部分战斗行为来积攒<TextEXPL>「罪状」</>。"
+    },
+    "ja": {
+     "title": "ギルト",
+     "desc": "一部の戦闘行動によって、<TextEXPL>「ギルト」</>を蓄積できる。"
+    },
+    "ko": {
+     "title": "죄목",
+     "desc": "카오스는 일부 전투 행동을 통해 <TextEXPL>「죄목」</>을 축적한다."
+    },
+    "zh-tw": {
+     "title": "罪狀",
+     "desc": "卡厄斯可以通過部分戰鬥行為來累積「罪狀」。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChaosHuntPermit",
+    "en": {
+     "title": "Warrant",
+     "desc": "Deals increased damage to marked targets."
+    },
+    "zh-cn": {
+     "title": "追缉许可",
+     "desc": "被标记目标受到卡厄斯攻击时，卡厄斯对其造成的伤害增加。"
+    },
+    "ja": {
+     "title": "追撃指令",
+     "desc": "マークされたターゲットを攻撃すると、与ダメージが増加する。"
+    },
+    "ko": {
+     "title": "추격 허가",
+     "desc": "표식된 목표가 카오스의 공격을 받을 시, 카오스가 해당 목표에게 주는 피해가 증가한다."
+    },
+    "zh-tw": {
+     "title": "追緝許可",
+     "desc": "被標記目標受到卡厄斯攻擊時，卡厄斯對其造成的傷害增加。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "ChaosInfamyCycle",
+    "en": {
+     "title": "Dread Echo",
+     "desc": "Enters an enhanced state after casting Retribution. While active, <TextEXPL>Crime</> stacks rapidly over time."
+    },
+    "zh-cn": {
+     "title": "恶名往复",
+     "desc": "卡厄斯释放「极轨终结：罪业清偿」后进入的强化状态。期间<TextEXPL>「罪状」</>持续快速增长。"
+    },
+    "ja": {
+     "title": "カルマ・エコー",
+     "desc": "「EXレール終結：カルマ・パージ」の発動後に移行する強化状態。効果時間中、<TextEXPL>「ギルト」</>が急速に蓄積され続ける。"
+    },
+    "ko": {
+     "title": "악명의 굴레",
+     "desc": "카오스는 「울티메이트: 죄업 청산」 발동 시 강화 상태가 되고, 지속 시간 동안 <TextEXPL>「죄목」</>을 빠르게 쌓는다."
+    },
+    "zh-tw": {
+     "title": "惡名往復",
+     "desc": "卡厄斯釋放「極軌終結：罪業清償」後進入的強化狀態。期間「罪狀」持續快速增長。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Chaos_01",
+    "name": {
+     "en": "Master Angler",
+     "zh-cn": "垂钓大师",
+     "ja": "釣りマスター",
+     "ko": "낚시 마스터",
+     "zh-tw": "垂釣大師"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases the daily high-value order limit in the Fish Market in Sea Angler by <Green2>1</>.",
+       "zh-cn": "「海上钓客」中渔获市场每日额外增加<Green2>1</>种鱼的高价收购。",
+       "ja": "「海釣り」の鮮魚市場で、毎日の高額買取対象の魚が<Green2>1</>種類追加される。",
+       "ko": "「바다 낚시꾼」에서 어획물 시장의 일일 고가 매입 어종이 추가로 <Green2>1종</> 늘어난다.",
+       "zh-tw": "「海上釣客」中漁獲市場每日額外增加1種魚的高價收購。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases special bait effects in Sea Angler by <Green2>25%</>.",
+       "zh-cn": "「海上钓客」中使用特制鱼饵的效果提升<Green2>25%</>。",
+       "ja": "「海釣り」で使用する特製エサの効果+<Green2>25％</>",
+       "ko": "「바다 낚시꾼」에서 특제 미끼의 사용 효과가 <Green2>25%</> 상승한다.",
+       "zh-tw": "「海上釣客」中使用特製魚餌的效果提升25%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Reduces the Stamina of <purple>valuable</> and <orange>rare</> fish in Sea Angler by <Green2>1</>.",
+       "zh-cn": "「海上钓客」中<purple>贵重</>和<orange>珍稀</>品质的鱼的耐力减少<Green2>1</>点。",
+       "ja": "「海釣り」で<purple>高級</>・<orange>レア</>品質の魚のスタミナ-<Green2>1</>",
+       "ko": "「바다 낚시꾼」에서 <purple>레어</> 및 <orange>에픽</> 품질 물고기의 체력이 <Green2>1P</> 감소한다.",
+       "zh-tw": "「海上釣客」中貴重和珍稀品質的魚的耐力減少1點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Increases the daily high-value order limit in the Fish Market in Sea Angler by <Green2>1</>.",
+       "zh-cn": "「海上钓客」中渔获市场每日额外增加<Green2>1</>种鱼的高价收购。",
+       "ja": "「海釣り」の鮮魚市場において、毎日追加で<Green2>1</>種類の魚が高額買取される",
+       "ko": "「바다 낚시꾼」에서 어획물 시장의 일일 고가 매입 어종이 추가로 <Green2>1종</> 늘어난다.",
+       "zh-tw": "「海上釣客」中漁獲市場每日額外增加1種魚的高價收購。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Reduces the Stamina of all fish in Sea Angler by <Green2>1</>.",
+       "zh-cn": "「海上钓客」中所有鱼的耐力减少<Green2>1</>点。",
+       "ja": "「海釣り」の全ての魚のスタミナ-<Green2>1</>",
+       "ko": "「바다 낚시꾼」에서 모든 물고기의 체력이 <Green2>1P</> 감소한다.",
+       "zh-tw": "「海上釣客」中所有魚的耐力減少1點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Chaos_sp01",
+    "name": {
+     "en": "Memory / Anchor",
+     "zh-cn": "记忆/船锚",
+     "ja": "記憶/錨",
+     "ko": "기억 / 닻",
+     "zh-tw": "記憶/船錨"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases the Teleport Anchor placement limit to <Green2>2</>.",
+       "zh-cn": "传送锚点的放置上限增加至<Green2>2</>个。",
+       "ja": "ワープポイントの設置上限が<Green2>2</>個に増加する",
+       "ko": "텔레포트 앵커 배치 상한이 <Green2>2개</>로 증가한다.",
+       "zh-tw": "傳送錨點的放置上限增加至2個。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

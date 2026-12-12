@@ -5,14 +5,24 @@
 #   - the lists of archive and voice line pages: characters/archives.md, characters/voices.md
 #     (pipeline/character_lists.py)
 #   - a description column in the Outfits table of the character page
+#   - the Skills section of the character page (slot, name and brief text of each phase, then the
+#     terms that text points to) and the full text of each skill in its section of the skill details
+#     (records/characters/<slug>.json `skills`, pipeline/skill_text.py)
 #   - a description table at the end of the Arcs page (records/arcs.json) and of the
 #     progression page (records/items.json)
 #   - the anomaly list, one page per anomaly file and the enemy manual (records/anomalies.json,
 #     pipeline/anomaly_pages.py)
 #   - the item and achievement lists (records/lists.json, pipeline/list_pages.py)
+#   - the section index pages systems/ and items/ (pipeline/index_pages.py), from the pages' own titles
+#   - the game-data sections of the Bond, exploration and boss pages (records/systems.json,
+#     pipeline/system_pages.py)
+#   - the item text table at the end of the endgame modes page (records/endgame.json,
+#     pipeline/endgame_pages.py)
+#   - the Life Skills page systems/life-skills (records/characters/<slug>.json `skills.city`,
+#     pipeline/life_skills.py)
 # Each language gets its own game text (Traditional Chinese from the Taiwan localisation,
 # Simplified Chinese from the Simplified data, never converted). Run it after
-# scripts/to-zh-cn.py, which skips the archive pages and whose Outfits cells this replaces.
+# scripts/to-zh-cn.py, which skips the archive pages and whose Outfits cells and skill text this replaces.
 #
 #   python3 pipeline/build_pages.py [slug ...]   (no slug: every record, Arcs and items too)
 
@@ -31,7 +41,7 @@ TODAY = datetime.date.today().isoformat()
 L = {
     'en': dict(
         named_text='{name}: {text}',
-        arcs_h='Arc descriptions', items_h='Item descriptions', arc='Arc', item='Item', evx='Everness, {kind} pages in Traditional Chinese (example: {name}, read {read})', kinds={'outfit': 'outfit', 'arc': 'Arc', 'item': 'item'},
+        arcs_h='Arc descriptions', hunter_h='Hunter Level', items_h='Item descriptions', arc='Arc', item='Item', evx='Everness, {kind} pages in Traditional Chinese (example: {name}, read {read})', kinds={'outfit': 'outfit', 'arc': 'Arc', 'item': 'item'},
         evo='Everness, outfit {name} in Traditional Chinese (read {read})', title='{name} archive', archive='Archive', no='No.', entry='Entry', named='Characters named',
         desc='Description', profile='Profile', outfits='Outfits', applies='Game data {v}',
         description='{name} has {n} archive entries.',
@@ -40,7 +50,7 @@ L = {
         langs={'zh-tw': 'Traditional Chinese', 'en': 'English', 'zh-cn': 'Chinese', 'ja': 'Japanese', 'ko': 'Korean'}, sep=', ', none='None'),
     'zh-tw': dict(
         named_text='{name}：{text}',
-        arcs_h='弧盤說明', items_h='材料說明', arc='弧盤', item='材料', evx='Everness，{kind}頁面（繁體中文，例：{name}，{read} 讀取）', kinds={'outfit': '時裝', 'arc': '弧盤', 'item': '道具'},
+        arcs_h='弧盤說明', hunter_h='獵人等級', items_h='材料說明', arc='弧盤', item='材料', evx='Everness，{kind}頁面（繁體中文，例：{name}，{read} 讀取）', kinds={'outfit': '時裝', 'arc': '弧盤', 'item': '道具'},
         evo='Everness，時裝「{name}」（繁體中文，{read} 讀取）', title='{name}個人檔案', archive='個人檔案', no='序號', entry='條目', named='提及的角色',
         desc='說明', profile='角色資料', outfits='時裝', applies='遊戲資料 {v}',
         description='{name}的個人檔案共有 {n} 則。',
@@ -49,7 +59,7 @@ L = {
         langs={'zh-tw': '繁體中文', 'en': '英文', 'zh-cn': '中文', 'ja': '日文', 'ko': '韓文'}, sep='、', none='無'),
     'zh-cn': dict(
         named_text='{name}：{text}',
-        arcs_h='弧盘说明', items_h='材料说明', arc='弧盘', item='材料', evx='Everness，{kind}页面（繁体中文，例：{name}，{read} 读取）', kinds={'outfit': '时装', 'arc': '弧盘', 'item': '道具'},
+        arcs_h='弧盘说明', hunter_h='猎人等级', items_h='材料说明', arc='弧盘', item='材料', evx='Everness，{kind}页面（繁体中文，例：{name}，{read} 读取）', kinds={'outfit': '时装', 'arc': '弧盘', 'item': '道具'},
         evo='Everness，时装「{name}」（繁体中文，{read} 读取）', title='{name}个人档案', archive='个人档案', no='序号', entry='条目', named='提及的角色',
         desc='说明', profile='角色资料', outfits='时装', applies='游戏数据 {v}',
         description='{name}的个人档案共有 {n} 则。',
@@ -58,7 +68,7 @@ L = {
         langs={'zh-tw': '繁体中文', 'en': '英文', 'zh-cn': '中文', 'ja': '日文', 'ko': '韩文'}, sep='、', none='无'),
     'ja': dict(
         named_text='{name}：{text}',
-        arcs_h='弧盤の説明', items_h='素材の説明', arc='弧盤', item='素材', evx='Everness、{kind}のページ（繁体字中国語、例：{name}、{read}取得）', kinds={'outfit': 'コスチューム', 'arc': '弧盤', 'item': 'アイテム'},
+        arcs_h='弧盤の説明', hunter_h='ハンターレベル', items_h='素材の説明', arc='弧盤', item='素材', evx='Everness、{kind}のページ（繁体字中国語、例：{name}、{read}取得）', kinds={'outfit': 'コスチューム', 'arc': '弧盤', 'item': 'アイテム'},
         evo='Everness、コスチューム「{name}」（繁体字中国語、{read}取得）', title='{name}のアーカイブ', archive='アーカイブ', no='番号', entry='項目', named='登場するキャラクター',
         desc='説明', profile='プロフィール', outfits='コスチューム', applies='ゲームデータ {v}',
         description='{name}のアーカイブは{n}件である。',
@@ -67,7 +77,7 @@ L = {
         langs={'zh-tw': '繁体字中国語', 'en': '英語', 'zh-cn': '中国語', 'ja': '日本語', 'ko': '韓国語'}, sep='、', none='なし'),
     'ko': dict(
         named_text='{name}: {text}',
-        arcs_h='아크 설명', items_h='재료 설명', arc='아크', item='재료', evx='Everness, {kind} 페이지(번체 중국어, 예: {name}, {read} 확인)', kinds={'outfit': '코스튬', 'arc': '아크', 'item': '아이템'},
+        arcs_h='아크 설명', hunter_h='헌터 레벨', items_h='재료 설명', arc='아크', item='재료', evx='Everness, {kind} 페이지(번체 중국어, 예: {name}, {read} 확인)', kinds={'outfit': '코스튬', 'arc': '아크', 'item': '아이템'},
         evo='Everness, 코스튬 「{name}」(번체 중국어, {read} 확인)', title='{name} 아카이브', archive='아카이브', no='번호', entry='항목', named='언급된 캐릭터',
         desc='설명', profile='프로필', outfits='코스튬', applies='게임 데이터 {v}',
         description='{name}의 아카이브는 {n}건이다.',
@@ -86,6 +96,31 @@ VL = {
 }
 for _k, _v in VL.items():
     L[_k].update(_v)
+
+
+# Labels of the skill sections. `old_details_h`: the section's former name. The slot labels are the
+# game's UI text (slot_label).
+SK = {
+    'en': dict(skills_h='Skills', details_h='Skill details', old_details_h='Skill multipliers', slot='Slot', skill='Skill', terms_h='Terms', term='Term', colon=': '),
+    'zh-tw': dict(skills_h='技能', details_h='技能詳情', old_details_h='技能倍率', slot='欄位', skill='技能', terms_h='用語', term='名稱', colon='：'),
+    'zh-cn': dict(skills_h='技能', details_h='技能详情', old_details_h='技能倍率', slot='栏位', skill='技能', terms_h='用语', term='名称', colon='：'),
+    'ja': dict(skills_h='スキル', details_h='スキル詳細', old_details_h='スキル倍率', slot='枠', skill='スキル', terms_h='用語', term='名称', colon='：'),
+    'ko': dict(skills_h='스킬', details_h='스킬 상세', old_details_h='스킬 배율', slot='슬롯', skill='스킬', terms_h='용어', term='이름', colon=': '),
+}
+
+_UI = {}
+
+
+def ui_label(key, lang):
+    # A label of the game's UI (NTE_Assets ST_Ui) in a page language, without the 「」 the Chinese,
+    # Japanese and Korean files put around some slot names.
+    if not _UI:
+        from skill_text import CITY_KEY, SLOT_KEY
+        from nte_assets import ui_labels
+        _UI.update(ui_labels(list(SLOT_KEY.values()) + [CITY_KEY]))
+    t = _UI[key][lang]
+    return t[1:-1] if t.startswith('「') and t.endswith('」') else t
+
 
 
 def yaml_str(s):
@@ -149,6 +184,19 @@ def write_archive(path, md):
         if body(old) == body(md) and date.search(old):
             md = date.sub(lambda _: date.search(old).group(0), md, count=1)
     open(path, 'w', encoding='utf-8').write(md)
+
+
+def align_dates(rel):
+    # One lastVerified per page in every language (the build compares them): when the game text of one
+    # language was read again (Traditional Chinese from a new source), every language takes its date.
+    date = re.compile(r'^lastVerified: (.*)$', re.M)
+    paths = [f'{DOCS}/{PREFIX[lang]}{rel}' for lang in LANGS]
+    mds = [open(p, encoding='utf-8').read() for p in paths if os.path.exists(p)]
+    dates = [date.search(md).group(1) for md in mds if date.search(md)]
+    if len(set(dates)) > 1:
+        for p in paths:
+            md = open(p, encoding='utf-8').read()
+            open(p, 'w', encoding='utf-8').write(date.sub(f'lastVerified: {max(dates)}', md, count=1))
 
 
 def archive_page(rec, chars, lang):
@@ -375,12 +423,204 @@ def set_source(md, lang, kind, example, drop=None):
     return front + rest
 
 
+def tw_origins(*objs):
+    # Counter of where the Traditional Chinese strings of these record objects come from (their
+    # `tw_from`, pipeline/build_records.tw_text): everness, nte, page, opencc.
+    from collections import Counter
+    out = Counter()
+
+    def walk(o):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k == 'tw_from':
+                    for x in (v.values() if isinstance(v, dict) else [v]):
+                        for y in (x if isinstance(x, list) else [x]):
+                            if y:
+                                out[y.split(':')[0]] += 1
+                else:
+                    walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    for o in objs:
+        walk(o)
+    return out
+
+
+def taiwan_share(*objs):
+    # Share of the Traditional Chinese strings that are the game's Taiwan text (not converted).
+    c = tw_origins(*objs)
+    n = sum(c.values())
+    return 1 if not n else 1 - c['opencc'] / n
+
+
+def nte_source(lang):
+    from nte_assets import SOURCE_URL, source_title
+    return source_title(lang), SOURCE_URL
+
+
+def set_nte_source(md, lang, used):
+    # The NTE_Assets source entry, after the other sources, when the page shows text from it.
+    from nte_assets import REPO
+    end = md.index('\n---\n', 4)
+    lines, out, i = md[:end].split('\n'), [], 0
+    while i < len(lines):
+        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1].startswith('    url: ' + REPO):
+            i += 2
+            continue
+        out.append(lines[i])
+        i += 1
+    front = '\n'.join(out)
+    if used:
+        title, url = nte_source(lang)
+        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
+        if not m:
+            sys.exit(f'{lang}: no sources in the frontmatter')
+        cut = min(m.end(), len(front))
+        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
+    return front + md[end:]
+
+
 def example(o, lang):
     # The Traditional Chinese page named as the example source, named in the page's language
     # by the game's own name for it.
     ex = dict(o['zh-tw'])
     ex['name'] = o[lang]['name']
     return ex
+
+
+def slot_labels(rec, lang):
+    # The slot label of each shown ability, the game's own; the two passives numbered in order.
+    from skill_text import SLOT_KEY
+    out, n = [], 0
+    for a in rec['skills']['abilities']:
+        label = ui_label(SLOT_KEY[a['type']], lang)
+        if a['type'] == 'passive':
+            n += 1
+            label += f' {n}'
+        out.append(label)
+    return out
+
+
+def own_passive(ph):
+    # A passive or Character Trait whose full text, in the Simplified original, says more than its
+    # brief text gets a section of its own in the skill details; the others are shown in the Skills
+    # table only.
+    from skill_text import shown
+    return shown(ph['full']['zh-cn']) != shown(ph['brief']['zh-cn'])
+
+
+def set_skills(md, rec, lang):
+    # The Skills section: one row per phase (slot, name, brief text), then the terms the shown text
+    # points to; the full text of each phase under its skill's heading in the skill details, before
+    # its value table; a passive with a longer full text gets a heading of its own at the end of the
+    # skill details.
+    from skill_text import md_cell, md_paragraphs
+    sk, lab, lb = rec['skills'], SK[lang], L[lang]
+    slots = slot_labels(rec, lang)
+    s = section(md, lab['skills_h'])
+    if not s:
+        sys.exit(f"{lang}/{rec['slug']}: no \"{lab['skills_h']}\" section")
+    rows = [f"| {lab['slot']} | {lab['skill']} | {lb['desc']} |", '| --- | --- | --- |']
+    for a, slot in zip(sk['abilities'], slots):
+        for ph in a['phases']:
+            name = ph['label'][lang]
+            rows.append(f"| {slot} | {md_escape(name)} | {md_cell(ph['brief'][lang], md_escape)} |")
+    body = '\n' + '\n'.join(rows) + '\n'
+    if sk['nouns']:
+        t = [f"| {lab['term']} | {lb['desc']} |", '| --- | --- |']
+        for n in sk['nouns']:
+            t.append(f"| {md_escape(n[lang]['title'])} | {md_cell(n[lang]['desc'], md_escape)} |")
+        body += f"\n### {lab['terms_h']}\n\n" + '\n'.join(t) + '\n'
+    md = md[:s[0]] + body + '\n' + md[s[1]:]
+
+    # The skill details: renamed from its former name; the full text under each skill's heading.
+    md = re.sub(r'^## ' + re.escape(lab['old_details_h']) + r'$', '## ' + lab['details_h'], md, flags=re.M)
+    s = section(md, lab['details_h'])
+    if not s:
+        sys.exit(f"{lang}/{rec['slug']}: no \"{lab['details_h']}\" section")
+    text = md[s[0]:s[1]]
+    from skill_text import SLOT_KEY
+    own = ('passive', 'peculiarity')
+    passive_heads = tuple(f'### {ui_label(SLOT_KEY[t], lang)}' for t in own)
+    # Passive and Character Trait sections this script wrote before are removed, then written again.
+    text = re.sub(r'^### .*\n(?:(?!### |## ).*\n?)*', lambda m: '' if m.group(0).startswith(passive_heads) else m.group(0), text, flags=re.M)
+    parts = re.split(r'^(### .*)\n', text, flags=re.M)
+    pairs = [(a, slot) for a, slot in zip(sk['abilities'], slots) if a['type'] not in own]
+    skills = [a for a, _ in pairs]
+    if (len(parts) - 1) // 2 != len(skills):
+        sys.exit(f"{lang}/{rec['slug']}: the skill details have {(len(parts) - 1) // 2} skill headings, the game data {len(skills)} skills")
+    out = [parts[0]]
+    for k, a in enumerate(skills):
+        head, rest = parts[1 + 2 * k], parts[2 + 2 * k]
+        # The heading names the slot by the game's label, then the skill (hand-written).
+        m = re.match(r'### ([^:：]+)(?:: |：)(.*)$', head)
+        if not m:
+            sys.exit(f"{lang}/{rec['slug']}: skill heading without a slot: {head}")
+        head = f"### {pairs[k][1]}{lab['colon']}{m.group(2)}"
+        lines = rest.split('\n')
+        at = next((i for i, l in enumerate(lines) if l.startswith('|')), None)
+        if at is None:
+            sys.exit(f"{lang}/{rec['slug']}: no value table under {head}")
+        block = []
+        for ph in a['phases']:
+            if len(a['phases']) > 1:
+                block.append(f"<strong>{md_escape(ph['label'][lang])}</strong>")
+            block += md_paragraphs(ph['full'][lang], md_escape)
+        out += [head + '\n', '\n' + '\n\n'.join(block) + '\n\n' + '\n'.join(lines[at:])]
+    text = ''.join(out).rstrip('\n') + '\n'
+    for a, slot in zip(sk['abilities'], slots):
+        if a['type'] in own and own_passive(a['phases'][0]):
+            ph = a['phases'][0]
+            name = ph['label'][lang]
+            text += f"\n### {slot}{lab['colon']}{md_escape(name)}\n\n" + '\n\n'.join(md_paragraphs(ph['full'][lang], md_escape)) + '\n'
+    tail = md[s[1]:]
+    return md[:s[0]] + text + ('\n' + tail if tail else '')
+
+
+def set_skill_source(md, rec, chars, lang):
+    # The everness.info page whose skill tab gives the Traditional Chinese skill text, in every language.
+    sk = rec.get('skills') or {}
+    url = sk.get('sources', {}).get('zh-tw')
+    end = md.index('\n---\n', 4)
+    lines, out, i = md[:end].split('\n'), [], 0
+    while i < len(lines):
+        if url and lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1] == '    url: ' + url:
+            i += 2
+            continue
+        out.append(lines[i])
+        i += 1
+    front = '\n'.join(out)
+    if url:
+        lab = L[lang]
+        title = lab['ev'].format(name=chars[rec['slug']][lang], lang=lab['langs']['zh-tw'], read=sk['reads']['zh-tw'])
+        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
+        cut = min(m.end(), len(front))
+        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
+    return front + md[end:]
+
+
+def set_ui_sources(md, lang):
+    # The game's UI text files that the slot labels come from (nte_assets.ui_sources), after the other
+    # sources; the zh-Hant file only when the page does not cite it already for game text.
+    from nte_assets import SOURCE_URL, ui_sources
+    ui = ui_sources(lang)
+    urls = {u for _, u in ui if u != SOURCE_URL}
+    end = md.index('\n---\n', 4)
+    lines, out, i = md[:end].split('\n'), [], 0
+    while i < len(lines):
+        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1][len('    url: '):] in urls:
+            i += 2
+            continue
+        out.append(lines[i])
+        i += 1
+    front = '\n'.join(out)
+    has = set(re.findall(r'^    url: (.*)$', front, re.M))
+    add = ''.join(f"\n  - title: {yaml_str(t)}\n    url: {u}" for t, u in ui if u not in has)
+    m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
+    cut = min(m.end(), len(front))
+    front = front[:cut].rstrip('\n') + add + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
+    return front + md[end:]
 
 
 def set_sources(md, rec, chars, lang, order):
@@ -409,11 +649,22 @@ def set_desc_section(path, lang, heading, col, names, keys, rec_items, kind, par
         md = md[:s[0] - len(f'## {heading}\n')].rstrip('\n') + '\n' + md[s[1]:]
     if len(names) != len(keys):
         sys.exit(f'{path}: {len(names)} names, {len(keys)} records')
+    # The page names each Arc and item as the game does in that language (zh-tw: the Taiwan text).
+    off = [(n, rec_items[k][lang]['name']) for n, k in zip(names, keys)
+           if n.strip('「」 ') != rec_items[k][lang]['name'].strip('「」 ')]
+    if off:
+        sys.exit(f'{path}: names that differ from the game text (page, game): {off}')
     rows = [f"| {col} | {lab['desc']} |", '| --- | --- |']
     for n, k in zip(names, keys):
         t = rec_items[k][lang]['text']
         rows.append(f"| {n} | {md_escape(' '.join(t.split())) if t else '—'} |")
     md = md.rstrip('\n') + f"\n\n## {heading}\n\n" + '\n'.join(rows) + '\n'
+    # A section that rests on a lone secondary source stays after the game-data table.
+    t = section(md, lab['hunter_h'])
+    if t:
+        body = md[t[0]:t[1]]
+        md = md[:t[0] - len(f"## {lab['hunter_h']}\n")].rstrip('\n') + '\n' + md[t[1]:]
+        md = md.rstrip('\n') + f"\n\n## {lab['hunter_h']}\n" + body.rstrip('\n') + '\n'
     ex = example(rec_items[keys[0]], lang)
     md = set_source(md, lang, kind, ex, drop=part + '/')
     open(path, 'w', encoding='utf-8').write(md)
@@ -474,6 +725,10 @@ if __name__ == '__main__':
                 md = set_profile_row(md, rec, chars, lang)
             md, n = set_outfit_column(md, rec, lang, order)
             md = set_sources(md, rec, chars, lang, order)
+            if rec.get('skills'):
+                md = set_skills(md, rec, lang)
+                md = set_skill_source(md, rec, chars, lang)
+            md = set_ui_sources(md, lang)
             open(cp, 'w', encoding='utf-8').write(md)
         print(slug, 'archive pages and character pages written,', len(order), 'outfit rows')
     # Voice line pages, from records/voices/ (every record there, whatever slugs were named).
@@ -506,3 +761,13 @@ if __name__ == '__main__':
     build_anomalies()
     from list_pages import build_lists
     build_lists()
+    from system_pages import build_systems
+    build_systems()
+    from endgame_pages import build_endgame
+    build_endgame()
+    from minigame_pages import build_minigames
+    build_minigames()
+    from life_skills import build_life_skills
+    build_life_skills()
+    from index_pages import build_indexes
+    build_indexes()

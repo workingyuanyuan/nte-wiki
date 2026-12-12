@@ -58,6 +58,7 @@ sources:
 
 - [編成](/ja/community/teams/)
 - [キャラクター育成](/ja/community/builds/)
+- [Exe攻略](/ja/community/exe/)
 - [イェルム攻略](/ja/community/elyms/)
 - [明音凛攻略](/ja/community/akane-rin/)
 - [クロバネ攻略](/ja/community/blackbird/)
@@ -69,7 +70,6 @@ sources:
 - [レクイエム攻略](/ja/community/lacrimosa/)
 - [ナナリ攻略](/ja/community/nanally/)
 - [ちぃちゃん攻略](/ja/community/chiz/)
-- [Exe攻略](/ja/community/exe/)
 
 ## 出典
 

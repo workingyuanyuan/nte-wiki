@@ -181,5 +181,501 @@
     "text": "우미츠키의 해파리. 하늘 역시 또 다른 바다이니, 녀석의 등에 올라타 구름 위를 항해하자."
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1070"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Legato</>",
+       "zh-cn": "<Title>普通攻击：连音</>",
+       "ja": "<Title>通常攻撃：レガート</>",
+       "ko": "<Title>일반 공격: 레가토</>",
+       "zh-tw": "普通攻擊：連音"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Sing smoothly and naturally! Wields her weapon and performs up to 4 consecutive attacks, dealing <Hun>Psyche DMG</>.",
+       "zh-cn": "要唱得流畅而自然！海月挥动指挥棒，进行至多4段的连续攻击，造成<Hun>魂属性异能伤害</>。",
+       "ja": "流れるように自然に歌おう！海月が指揮棒を振り、最大4段の連続攻撃を行って<Hun>魂異能ダメージ</>を与える。",
+       "ko": "물 흐르듯 자연스럽게! 우미츠키가 지휘봉을 휘두르며 최대 4단 연속 공격을 가해 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "要唱得流暢而自然！海月揮動指揮棒，進行至多4段的連續攻擊，造成魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Legato",
+       "zh-cn": "连音",
+       "ja": "レガート",
+       "ko": "레가토",
+       "zh-tw": "連音"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Staccato</>",
+       "zh-cn": "<Title>普通攻击：顿音</>",
+       "ja": "<Title>通常攻撃：マルカート</>",
+       "ko": "<Title>일반 공격: 스타카토</>",
+       "zh-tw": "普通攻擊：頓音"
+      },
+      "brief": {
+       "en": "Hold Dodge while moving to enter a special state. Generates a jellyfish blast at intervals, dealing <Hun>Psyche DMG</>.\nPerforms a special Dodge in this state, and Syncopation automatically fires four jellyfish blasts.\nEnds automatically when stamina drops low.",
+       "zh-cn": "移动时长按闪避，进入特殊状态。每隔一段时间生成水母弹，造成<Hun>魂属性异能伤害</>。\n在此状态下，「极限闪避反击：切分节奏」变为发射水母弹。\n剩余一定耐力值后，自动退出该状态。",
+       "ja": "移動中に回避を長押しすると、特殊状態に移行する。一定時間ごとにクラゲ弾を生成し、<Hun>魂異能ダメージ</>を与える。\nこの状態中、「極限回避反撃：シンコペーション」はクラゲ弾を発射する攻撃に変化する。\n残りスタミナが一定値以下になると、この状態は終了する。",
+       "ko": "이동 중 회피 버튼을 길게 누르면 특수 상태에 진입한다. 일정 시간마다 해파리 탄환을 생성하여 <Hun>혼속성 이능력 피해</>를 준다.\n해당 상태에서 「극한 회피 반격: 싱코페이션」은 해파리 탄환을 발사한다.\n체력이 일정 수준 이하로 하락하면, 해당 상태가 자동으로 해제된다.",
+       "zh-tw": "移動時長按閃避，進入特殊狀態。每隔一段時間生成水母彈，造成魂屬性異能傷害。\n在此狀態下，「極限閃避反擊：切分節奏」變為發射水母彈。\n剩餘一定耐力值後，自動退出該狀態。"
+      },
+      "full": {
+       "en": "Sing loudly and fully! Hold Dodge while moving to ride a jellyfish, sprinting at high speed for the duration. Generates a jellyfish blast at intervals when targets are nearby, dealing <Hun>Psyche DMG</>.\nPerforms a special Dodge in this state, and \"Critical Dodge Riposte: Syncopation\" automatically fires four jellyfish blasts.\nEnds automatically when stamina drops below a certain amount.",
+       "zh-cn": "要唱得响亮而饱满！移动时长按闪避，海月可乘坐水母，持续高速移动。周围存在目标时，每隔一段时间生成水母弹，攻击范围内的随机目标，造成<Hun>魂属性异能伤害</>。\n在此状态下，海月会使用特殊闪避动作，「极限闪避反击：切分节奏」变为自动发射四枚水母弹。\n剩余一定耐力值后，自动退出该状态。",
+       "ja": "大きく豊かに歌い上げよう！移動中に回避を長押しすると、海月はクラゲに乗り、高速で移動し続ける。周囲にターゲットが存在する場合、一定時間ごとにクラゲ弾を生成し、範囲内のランダムなターゲットに<Hun>魂異能ダメージ</>を与える。\nこの状態中、海月は特殊回避アクションが使用可能となり、「極限回避反撃：シンコペーション」が自動でクラゲ弾を4発発射する攻撃へと変化する。\n残りスタミナが一定値以下になると、この状態は終了する。",
+       "ko": "우렁차고 풍성하게! 이동 중 회피 버튼을 길게 누르면, 우미츠키가 해파리를 타고 빠르게 이동한다. 주변에 목표가 있을 경우, 일정 시간마다 해파리 탄환을 생성하여, 범위 내 랜덤 목표에게 <Hun>혼속성 이능력 피해</>를 준다.\n해당 상태에서 우미츠키는 특수 회피 동작을 사용하며, 「극한 회피 반격: 싱코페이션」은 해파리 탄환 4발을 자동 발사한다.\n체력이 일정 수준 이하로 하락하면, 해당 상태가 자동으로 해제된다.",
+       "zh-tw": "要唱得響亮而飽滿！移動時長按閃避，海月可乘坐水母，持續高速移動。周圍存在目標時，每隔一段時間生成水母彈，攻擊範圍內的隨機目標，造成魂屬性異能傷害。\n在此狀態下，海月會使用特殊閃避動作，「極限閃避反擊：切分節奏」變為自動發射四枚水母彈。\n剩餘一定耐力值後，自動退出該狀態。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Staccato",
+       "zh-cn": "顿音",
+       "ja": "マルカート",
+       "ko": "스타카토",
+       "zh-tw": "頓音"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Portamento</>",
+       "zh-cn": "<Title>普通攻击：跳音</>",
+       "ja": "<Title>通常攻撃：スタッカート</>",
+       "ko": "<Title>일반 공격: 스피카토</>",
+       "zh-tw": "普通攻擊：跳音"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Sing clearly and beautifully! Wields the weapon mid-air and plunges, dealing <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "要唱得清越而优美！海月在空中挥动指挥棒，并迅速下落冲击地面，落地时造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "澄み切った美しい声で歌おう！海月は空中で指揮棒を振りながら急降下し、その衝撃で<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "청아하고 우아하게! 우미츠키가 공중에서 지휘봉을 휘두르며 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "要唱得清脆而優美！海月在空中揮動指揮棒，並迅速下落衝擊地面，落地時造成1次範圍性的魂屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Portamento",
+       "zh-cn": "跳音",
+       "ja": "スタッカート",
+       "ko": "스피카토",
+       "zh-tw": "跳音"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Syncopation</>",
+       "zh-cn": "<Title>极限反击：切分节奏</>",
+       "ja": "<Title>極限反撃：シンコペーション</>",
+       "ko": "<Title>극한 반격: 싱코페이션</>",
+       "zh-tw": "極限反擊：切分節奏"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when casting Legato after a Critical Dodge.\nThink you can handle my rhythm? Wields her weapon to deal <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area and reduces Break.",
+       "zh-cn": "触发极限闪避后，释放「普通攻击：连音」触发。\n不如来试试我的节奏吧？海月挥动指挥棒，造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避後に「通常攻撃：レガート」を使用すると発動。\n私のリズムどうかな？海月が指揮棒を振り、<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を減少させる。",
+       "ko": "극한 회피 발동 후 「일반 공격: 레가토」를 시전하면 발동한다.\n내 리듬 맛 좀 볼래? 우미츠키가 지휘봉을 휘둘러 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後，釋放「普通攻擊：連音」觸發。\n不如來試試我的節奏吧？海月揮動指揮棒，造成1次範圍性的魂屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Syncopation",
+       "zh-cn": "极限反击：切分节奏",
+       "ja": "極限反撃：シンコペーション",
+       "ko": "극한 반격: 싱코페이션",
+       "zh-tw": "極限反擊：切分節奏"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Cadenza Aria",
+       "zh-cn": "华彩唱段",
+       "ja": "華麗なるカデンツァ",
+       "ko": "아리아의 카덴차",
+       "zh-tw": "華彩唱段"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> and enters the <hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">Cadenza</> state.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>，进入<hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">「华彩」</>状态。",
+       "ja": "<Hun>魂異能ダメージ</>を与え、<hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">「カデンツァ」</>状態に入る。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 주며, <hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">「카덴차」</> 상태에 돌입한다.",
+       "zh-tw": "造成魂屬性異能傷害，進入「華彩」狀態。"
+      },
+      "full": {
+       "en": "Transform the everyday into a rainbow melody and let it roar across the skyline. Deals <NumGreen>1</> instance of AoE <Hun>Psyche DMG</> and enters the <hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">Cadenza</> state for <NumGreen>12</>s.",
+       "zh-cn": "将随处可见的日常谱成虹色的旋律，让它们响彻天际吧。造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>并进入<hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">「华彩」</>状态，持续<NumGreen>12</>秒。",
+       "ja": "平凡な日常を虹色の旋律にして、空の彼方まで響かせよう。<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与え、<hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">「カデンツァ」</>状態に入る（<NumGreen>12</>秒持続）。",
+       "ko": "사소한 일상을 찬란한 음률에 담아 하늘 끝까지 울려 퍼지게 하겠어요. 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 주고, <hot textstyle=\"TextEXPL\" param=\"nouns&MitsukiSkill\">「카덴차」</> 상태에 돌입한다. (<NumGreen>12초</>간 지속)",
+       "zh-tw": "將隨處可見的日常譜成虹色的旋律，讓它們響徹天際吧。造成1次範圍性的魂屬性異能傷害並進入「華彩」狀態，持續12秒。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Cadenza Aria",
+       "zh-cn": "华彩唱段",
+       "ja": "華麗なるカデンツァ",
+       "ko": "아리아의 카덴차",
+       "zh-tw": "華彩唱段"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Canon Chorus",
+       "zh-cn": "众声轮唱",
+       "ja": "カノン",
+       "ko": "카논 합창",
+       "zh-tw": "眾聲輪唱"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> and pulls enemies together.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>，聚集敌人。",
+       "ja": "<Hun>魂異能ダメージ</>を与え、敵を引き寄せる。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 주고, 적을 끌어모은다.",
+       "zh-tw": "造成魂屬性異能傷害，聚集敵人。"
+      },
+      "full": {
+       "en": "Let's play the next verse together. Gathers nearby jellyfish, dealing 6 instances of AoE <Hun>Psyche DMG</> and slightly pulling targets together.",
+       "zh-cn": "接下来的唱段，就让我们一同完成吧。海月将水母群聚拢至身边，造成6段范围性的<Hun>魂属性异能伤害</>，并小幅聚集敌人。",
+       "ja": "このあとのパートは、私たちで一緒に完成させようね。海月がクラゲの群れを自分の周囲に集め、6段の範囲<Hun>魂異能ダメージ</>を与え、敵を少し引き寄せる。",
+       "ko": "이어지는 아리아는 우리 함께 완성해요! 우미츠키가 해파리를 불러 모아 6단 광역 <Hun>혼속성 이능력 피해</>를 주고, 적을 약간 끌어모은다.",
+       "zh-tw": "接下來的唱段，就讓我們一起完成吧。海月將水母群聚攏至身邊，造成6段範圍性的魂屬性異能傷害，並小幅聚集敵人。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Canon Chorus",
+       "zh-cn": "众声轮唱",
+       "ja": "カノン",
+       "ko": "카논 합창",
+       "zh-tw": "眾聲輪唱"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Dissonance",
+       "zh-cn": "不协和音",
+       "ja": "不協和音",
+       "ko": "불협화음",
+       "zh-tw": "不協和音"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "True command means never mistaking the timing. Commands the jellyfish to strike, dealing 1 instance of AoE <Hun>Psyche DMG</> on hit.",
+       "zh-cn": "优秀的指挥可从不会误判时机！海月指挥水母发动突袭，在命中目标时造成1次范围性的<Hun>魂属性异能伤害</>。",
+       "ja": "優秀な指揮者は決してタイミングを見誤らないよ！海月はクラゲに奇襲を指示し、ターゲットに命中すると<Hun>魂異能</>の範囲ダメージを1回与える。",
+       "ko": "훌륭한 지휘자는 절대 타이밍을 놓치지 않죠! 우미츠키가 해파리를 지휘해 적을 기습한다. 목표 명중 시 광역 <Hun>혼속성 이능력 피해</>를 1회 준다.",
+       "zh-tw": "優秀的指揮可從不會誤判時機！海月指揮水母發動突襲，在命中目標時造成1次範圍性的魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Dissonance",
+       "zh-cn": "不协和音",
+       "ja": "不協和音",
+       "ko": "불협화음",
+       "zh-tw": "不協和音"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Harmonics",
+       "zh-cn": "泛音",
+       "ja": "ハーモニクス",
+       "ko": "하모닉스",
+       "zh-tw": "泛音"
+      },
+      "brief": {
+       "en": "<TextHLT>Nova Enhancement</>: Deals 3 instances of <Hun>Psyche DMG</> to the target after their Nova status ends, each equal to 50% of ATK.",
+       "zh-cn": "<TextHLT>「黯星」强化</>：目标的「黯星」状态结束后，将受到3次来自海月50%攻击力的<Hun>魂属性异能伤害</>。",
+       "ja": "<TextHLT>「暗星」強化</>：ターゲットに付与された「暗星」が終了する時、海月の攻撃力の50％にあたる<Hun>魂異能ダメージ</>を3回与える。",
+       "ko": "<TextHLT>「노바」 강화</>: 목표의 「노바」 상태가 종료되면, 우미츠키 공격력의 50%만큼 <Hun>혼속성 이능력 피해</>를 3회 받는다.",
+       "zh-tw": "「黯星」強化：目標的「黯星」狀態結束後，將受到3次來自海月50%攻擊力的魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "<TextHLT>Nova Enhancement</>: Deals 3 instances of <Hun>Psyche DMG</> to the target after their Nova status ends, each equal to 50% of ATK.",
+       "zh-cn": "<TextHLT>「黯星」强化</>：目标的「黯星」状态结束后，将受到3次来自海月50%攻击力的<Hun>魂属性异能伤害</>。",
+       "ja": "<TextHLT>「暗星」強化</>：ターゲットに付与された「暗星」が終了する時、海月の攻撃力の50％にあたる<Hun>魂異能ダメージ</>を3回与える。",
+       "ko": "<TextHLT>「노바」 강화</>: 목표의 「노바」 상태가 종료되면, 우미츠키 공격력의 50%만큼 <Hun>혼속성 이능력 피해</>를 3회 받는다.",
+       "zh-tw": "「黯星」強化：目標的「黯星」狀態結束後，將受到3次來自海月50%攻擊力的魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Harmonics",
+       "zh-cn": "泛音",
+       "ja": "ハーモニクス",
+       "ko": "하모닉스",
+       "zh-tw": "泛音"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Crescendo",
+       "zh-cn": "渐强",
+       "ja": "クレッシェンド",
+       "ko": "크레셴도",
+       "zh-tw": "漸強"
+      },
+      "brief": {
+       "en": "Increases Aurelia's ATK by <NumGreen>1%</> for <NumGreen>5</>s when a jellyfish blast hits a target, up to <NumGreen>10</> stacks.",
+       "zh-cn": "每当水母弹命中目标时，海月的攻击力提升<NumGreen>1%</>，效果持续<NumGreen>5</>秒，最多可叠加<NumGreen>10</>层。",
+       "ja": "クラゲ弾がターゲットに命中するたびに、海月の攻撃力+<NumGreen>1％</>（<NumGreen>5</>秒持続、最大<NumGreen>10</>スタックまで）。",
+       "ko": "해파리 탄환이 목표를 명중할 때마다 우미츠키의 공격력이 <NumGreen>1%</>씩 증가한다. (<NumGreen>5초</>간 지속, 최대 <NumGreen>10중첩</>)",
+       "zh-tw": "每當水母彈命中目標時，海月的攻擊力提升1%，效果持續5秒，最多可疊加10層。"
+      },
+      "full": {
+       "en": "Increases Aurelia's ATK by <NumGreen>1%</> for <NumGreen>5</>s when a jellyfish blast hits a target, up to <NumGreen>10</> stacks.",
+       "zh-cn": "每当水母弹命中目标时，海月的攻击力提升<NumGreen>1%</>，效果持续<NumGreen>5</>秒，最多可叠加<NumGreen>10</>层。",
+       "ja": "クラゲ弾がターゲットに命中するたびに、海月の攻撃力+<NumGreen>1％</>（<NumGreen>5</>秒持続、最大<NumGreen>10</>スタックまで）。",
+       "ko": "해파리 탄환이 목표를 명중할 때마다 우미츠키의 공격력이 <NumGreen>1%</>씩 증가한다. (<NumGreen>5초</>간 지속, 최대 <NumGreen>10중첩</>)",
+       "zh-tw": "每當水母彈命中目標時，海月的攻擊力提升1%，效果持續5秒，最多可疊加10層。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Crescendo",
+       "zh-cn": "渐强",
+       "ja": "クレッシェンド",
+       "ko": "크레셴도",
+       "zh-tw": "漸強"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Boundless Sound",
+       "zh-cn": "海阔天空",
+       "ja": "エンドレス・ブルー",
+       "ko": "드넓은 세상",
+       "zh-tw": "海闊天空"
+      },
+      "brief": {
+       "en": "Aurelia rides a jellyfish, gliding effortlessly through the city's streets and alleys. She can't climb or vault over obstacles, but her jump is higher, and she gains special gliding and swimming abilities.",
+       "zh-cn": "海月乘坐水母，穿行于城市的大街小巷。海月无法攀爬或跨越障碍物，但跳跃高度有所提升，且具备特殊的滑翔和游泳能力。",
+       "ja": "海月はクラゲに乗り、都市のあらゆる路地を通り抜ける。クライミングや障害物を乗り越えることはできないが、ジャンプの高さが上昇し、特殊な滑空と水泳能力を獲得する。",
+       "ko": "해파리를 타고 도시 골목골목을 누비는 우미츠키. 나무를 타거나 장애물을 넘을 순 없지만, 점프력이 강화되고 특별한 글라이딩 및 수영 능력을 갖추었다.",
+       "zh-tw": "海月乘坐水母，穿行於城市的大街小巷。海月無法攀爬或跨越障礙物，但跳躍高度有所提升，且具備特殊的滑翔和游泳能力。"
+      },
+      "full": {
+       "en": "Aurelia rides a jellyfish, gliding effortlessly through the city's streets and alleys. She can't climb or vault over obstacles, but her jump is higher, and she gains special gliding and swimming abilities.",
+       "zh-cn": "海月乘坐水母，穿行于城市的大街小巷。海月无法攀爬或跨越障碍物，但跳跃高度有所提升，且具备特殊的滑翔和游泳能力。",
+       "ja": "海月はクラゲに乗り、都市のあらゆる路地を通り抜ける。クライミングや障害物を乗り越えることはできないが、ジャンプの高さが上昇し、特殊な滑空と水泳能力を獲得する。",
+       "ko": "해파리를 타고 도시 골목골목을 누비는 우미츠키. 나무를 타거나 장애물을 넘을 순 없지만, 점프력이 강화되고 특별한 글라이딩 및 수영 능력을 갖추었다.",
+       "zh-tw": "海月乘坐水母，穿行於城市的大街小巷。海月無法攀爬或跨越障礙物，但跳躍高度有所提升，且具備特殊的滑翔和游泳能力。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Boundless Sound",
+       "zh-cn": "海阔天空",
+       "ja": "エンドレス・ブルー",
+       "ko": "드넓은 세상",
+       "zh-tw": "海闊天空"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "MitsukiSkill",
+    "en": {
+     "title": "Cadenza",
+     "desc": "Deals an additional <NumGreen>70%</> damage with jellyfish blasts and inflicts AoE DMG to enemies around the target."
+    },
+    "zh-cn": {
+     "title": "华彩",
+     "desc": "海月发射的水母弹造成额外<NumGreen>70%</>伤害，并对目标周围的敌人造成范围伤害。"
+    },
+    "ja": {
+     "title": "カデンツァ",
+     "desc": "海月が発射するクラゲ弾の与えるダメージが追加で+<NumGreen>70％</>、ターゲットの周囲の敵に範囲ダメージを与える。"
+    },
+    "ko": {
+     "title": "카덴차",
+     "desc": "우미츠키가 해파리 탄환을 발사해 추가로 <NumGreen>70%</>의 피해를 주고, 목표 주변의 적에게 광역 피해를 준다."
+    },
+    "zh-tw": {
+     "title": "華彩",
+     "desc": "海月發射的水母彈造成額外70%傷害，並對目標周圍的敵人造成範圍傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Mitsuki_01",
+    "name": {
+     "en": "Perfect Fit",
+     "zh-cn": "专业对口",
+     "ja": "専門分野",
+     "ko": "직무 적합",
+     "zh-tw": "專業對口"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Aurelia increases dish prices by an additional <Green2>0.12</> Fons.",
+       "zh-cn": "海月上阵店铺后菜品售价额外增加<Green2>0.12</>方斯。",
+       "ja": "海月がいる店舗のメニュー単価が追加で+<Green2>0.12</>ファンス",
+       "ko": "우미츠키를 가게에 배치 시 메뉴 판매가가 추가로 <Green2>0.12폰즈</> 인상된다.",
+       "zh-tw": "海月上陣店鋪後餐點售價額外增加0.12方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Aurelia increases traffic by <Green2>1%</> for every 2 Beverage tag on dishes.",
+       "zh-cn": "海月上阵店铺后上架菜品包含2个饮品标签，该店的人流量额外增加<Green2>1%</>。",
+       "ja": "海月がいる店舗で陳列されたメニューにドリンクタグ2つ含まれる場合、その店の集客数が追加で+<Green2>1%</>",
+       "ko": "우미츠키가 배치된 가게의 진열된 메뉴에 음료 태그가 2개 붙어있으면, 해당 가게의 유동인구가 추가로 <Green2>1%</> 증가한다.",
+       "zh-tw": "海月上陣店鋪後上架餐點包含2個飲品標籤，該店的人流量額外增加1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, customers leave additional tips upon departure.",
+       "zh-cn": "「店长特供」中当客人离开时会额外留下小费。",
+       "ja": "「店長スペシャル」中、客が帰る際に追加のチップを獲得する",
+       "ko": "「점장 특제」에서 손님이 나갈 때마다 추가로 팁을 받는다.",
+       "zh-tw": "「店長精選」中當客人離開時會額外留下小費。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Aurelia reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "海月上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "海月がいる店舗の食材消費速度-<Green2>1%</>",
+       "ko": "우미츠키가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "海月上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Aurelia increases traffic by <Green2>1.5%</> for every 2 Beverage tags on dishes.",
+       "zh-cn": "海月上阵店铺后上架菜品包含2个饮品标签，该店的人流量额外增加<Green2>1.5%</>。",
+       "ja": "海月いる店舗で陳列されたメニューにドリンクタグが2つ含まれる場合、その店の集客数が追加で+<Green2>1.5%</>",
+       "ko": "우미츠키가 배치된 가게의 진열된 메뉴에 음료 태그가 2개 붙어있으면, 해당 가게의 유동인구가 추가로 <Green2>1.5%</> 증가한다.",
+       "zh-tw": "海月上陣店鋪後上架餐點包含2個飲品標籤，該店的人流量額外增加1.5%。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

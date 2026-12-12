@@ -1,13 +1,13 @@
 ---
 title: Archives
-description: 24 of the 25 playable characters in NTE have an archive.
+description: 24 of the 26 playable characters in NTE have an archive.
 aliases:
   - 個人檔案列表
   - 个人档案列表
   - アーカイブ一覧
   - 아카이브 목록
 appliesTo: Game data 1.5.4
-caveat: Esper Zero has no archive in game data 1.5.4.
+caveat: Exe and Esper Zero have no archive in game data 1.5.4.
 lastVerified: 2026-11-26
 sidebar:
   order: 1

@@ -8,7 +8,7 @@ aliases:
   - カオスのボイス
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | 캐릭터 | 보이스 |
 | --- | --- |
+| [Exe](/ko/characters/exe/) | Exe에 관해, 특수 전환·Exe, 팀원 쓰러짐·Exe |
 | [엘림](/ko/characters/elyms/) | 엘림에 관해, 특수 전환·엘림, 팀원 쓰러짐·엘림 |
 | [링코](/ko/characters/linko/) | 링코에 관해, 특수 전환·링코, 팀원 쓰러짐·링코 |
 | [다포딜](/ko/characters/daffodill/) | 다포딜에 관해 |

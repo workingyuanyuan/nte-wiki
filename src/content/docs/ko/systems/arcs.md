@@ -25,6 +25,12 @@ sources:
     url: https://everness.info/en/arcs
   - title: Prydwen, 캐릭터 육성 가이드(아크 타입과 강화)
     url: https://www.prydwen.gg/neverness-to-everness/guides/character-progression
+  - title: 莫凡的退休生活, 휴일 퀘스트 영상, Bilibili, 중국어 간체(2026-04-23, 2026-12-10 시청)
+    url: https://www.bilibili.com/video/BV1MkohB5EBH/
+  - title: 松鼠游戏小屋, 휴일 퀘스트 영상, Bilibili, 중국어 간체(2026-04-24, 2026-12-10 시청)
+    url: https://www.bilibili.com/video/BV1ymo7BYEdt/
+  - title: WoW Quests, 일식 퀘스트 영상, YouTube, 영어(2026-05-03, 2026-12-10 시청)
+    url: https://www.youtube.com/watch?v=JaZvoMQVC_U
   - title: 'Everness, 아크 페이지(번체 중국어, 예: 폭발 현장, 2026-11-23 확인)'
     url: https://everness.info/zh-Hant/arcs/fork_BitGame
 ---
@@ -183,6 +189,27 @@ sources:
 | 입문자 드라마 코어 계열 | 빛바랜 실루엣 계열 | 현실 도피처, 고래의 노래, 봄을 심는 바보 |
 | 입문자 드라마 코어 계열 | 흐릿한 숫자 부호 계열 | 동백꽃 모임, 뒤틀린 도시의 부름 |
 | 입문자 드라마 코어 계열 | 허황된 망상 계열 | 달의 대척점, 광란의 「전자음악」 |
+
+## 휴일 얻는 방법
+
+휴일은 이상 관리국에서 시작하는 퀘스트의 마지막에 일식이 건네준다. 일식은 대화할 때마다 떠나서 다음 장소에서 기다린다.
+
+| 단계 | 장소 | 할 일 |
+| --- | --- | --- |
+| 1 | 이상 관리국, 로비 오른쪽 | 아침에 일식과 대화하고, 다음 날 아침에 한 번 더 대화한다[^1][^3] |
+| 2 | 브릿지 구역 반각 거리 | Felicità Gelato[^3] 옆 사진관 옥상에 올라가 일식과 대화한다 |
+| 3 | 에소라마치 | 학교 근처[^1] Oops! Chest 기프트숍의 바깥벽을 타고 옥상에 올라가 일식과 대화한다 |
+| 4 | 브릿지 구역 사진관 근처 해변[^1][^3] | 일식과 대화한다 |
+| 5 | Tikal Bridge[^3] | 다리 주탑 하나의 꼭대기에 올라가 일식과 대화한다 |
+| 6 | 이상 관리국 | 일식과 대화하면 휴일을 건네준다 |
+
+대화는 맑은 날 아침, 시각을 8:00으로 맞추고 진행한다.[^1][^2][^3] 비가 오면 일식은 나타나지 않는다.[^1]
+
+장소마다 날짜를 바꿔야 하는지는 영상마다 다르다. 松鼠游戏小屋의 영상은 각 장소로 가기 전에 시각을 다음 날 8:00으로 바꾼다.[^2] 莫凡的退休生活의 영상은 이상 관리국에서만 날짜를 바꾸며, 8:00부터 10:00 사이라면 일식은 대개 같은 날 다음 장소에 있다. 다리 위에 일식이 없으면 시각을 다시 8:00으로 맞춘다.[^1]
+
+[^1]: [莫凡的退休生活, 휴일 퀘스트 영상(Bilibili, 중국어 간체)](https://www.bilibili.com/video/BV1MkohB5EBH/)
+[^2]: [松鼠游戏小屋, 휴일 퀘스트 영상(Bilibili, 중국어 간체)](https://www.bilibili.com/video/BV1ymo7BYEdt/)
+[^3]: [WoW Quests, 일식 퀘스트 영상(YouTube, 영어)](https://www.youtube.com/watch?v=JaZvoMQVC_U)
 
 ## 아크 설명
 

@@ -8,7 +8,7 @@ aliases:
   - 링코 보이스
 appliesTo: 遊戲資料 1.5.4
 caveat: 遊戲各語言版本的用字與細節可能不同。
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -29,6 +29,7 @@ sources:
 | --- | --- |
 | [卡厄斯](/zh-tw/characters/chaos/) | 關於卡厄斯、特殊切換·卡厄斯、隊友倒下·卡厄斯 |
 | [曳爾沐](/zh-tw/characters/elyms/) | 關於曳爾沐、特殊切換·曳爾沐、隊友倒下·曳爾沐 |
+| [Exe](/zh-tw/characters/exe/) | 關於Exe、特殊切換·Exe、隊友倒下·EXE |
 | [異能者·零](/zh-tw/characters/zero/) | 特殊切換·零、隊友倒下·零 |
 
 ## 日常

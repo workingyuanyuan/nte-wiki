@@ -275,5 +275,961 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1042"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "Basic Attack: Fleeting Shadow",
+       "zh-cn": "普通攻击：掠影",
+       "ja": "通常攻撃：掠影",
+       "ko": "일반 공격: 스쳐가는 그림자",
+       "zh-tw": "普通攻擊：掠影"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。命中获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "造成魂屬性異能傷害。命中獲得「惡意」。"
+      },
+      "full": {
+       "en": "Uses Chain Cage to perform up to 5 consecutive attacks, dealing <Hun>Psyche DMG</>. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "黑羽使用「链笼」，进行至多五段的连续攻击，造成<Hun>魂属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "クロバネが「咎人の籠」を使用し、最大5段の連続攻撃を行い、<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できる。",
+       "ko": "레이븐이 「사슬 새장」을 사용해 최대 5단의 연속 공격을 가해 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "黑羽使用「鏈籠」，進行至多五段的連續攻擊，造成魂屬性異能傷害。命中目標可獲得「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Fleeting Shadow",
+       "zh-cn": "掠影",
+       "ja": "掠影",
+       "ko": "스쳐가는 그림자",
+       "zh-tw": "掠影"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Roostcall",
+       "zh-cn": "普通攻击：归巢",
+       "ja": "通常攻撃：還鳥の影",
+       "ko": "일반 공격: 귀소",
+       "zh-tw": "普通攻擊：歸巢"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during the 1st, 2nd, or 3rd hit of Fleeting Shadow, dealing <Hun>Psyche DMG</>, and reducing the target's Movement Speed. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "「普通攻击：掠影」第1/2/3段中长按普攻，造成<Hun>魂属性异能伤害</>，并降低目标移速。命中获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "「通常攻撃：掠影」の1/2/3段目中に通常攻撃を長押しすると、<Hun>魂異能ダメージ</>を与え、ターゲットの移動速度を減少させる。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。",
+       "ko": "「일반 공격: 스쳐가는 그림자」 1/2/3단계 도중 일반 공격을 길게 누르면 <Hun>혼속성 이능력 피해</>를 주고 목표의 이동 속도를 감소시킨다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "「普通攻擊：掠影」第1/2/3段中長按普攻，造成魂屬性異能傷害，並降低目標移速。命中獲得「惡意」。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the 1st, 2nd, or 3rd hit of Fleeting Shadow to trigger Roostcall, imprisoning the target with Chain Cage, dealing <Hun>Psyche DMG</>, and greatly reducing their Movement Speed for a set duration. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "「普通攻击：掠影」第1/2/3段中，长按普通攻击可发动「普通攻击：归巢」，黑羽使用「链笼」囚禁目标，造成<Hun>魂属性异能伤害</>，并在一定时间内大幅度降低目标移动速度。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "「通常攻撃：掠影」の1/2/3段目中、通常攻撃を長押しすると「通常攻撃：還鳥の影」を発動できる。クロバネが「咎人の籠」でターゲットを拘束し、<Hun>魂異能ダメージ</>を与え、一定時間ターゲットの移動速度を大幅に減少させる。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できる。",
+       "ko": "「일반 공격: 스쳐가는 그림자」 1/2/3단계 도중 일반 공격을 길게 누르면 「일반 공격: 귀소」가 발동되어, 레이븐이 「사슬 새장」으로 목표를 가둬 <Hun>혼속성 이능력 피해</>를 주고, 일정 시간 동안 목표의 이동속도를 대폭 감소시킨다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "「普通攻擊：掠影」第1/2/3段中，長按普通攻擊可發動「普通攻擊：歸巢」，黑羽使用「鏈籠」囚禁目標，造成魂屬性異能傷害，並在一定時間內大幅度降低目標移動速度。命中目標可獲得「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Roostcall",
+       "zh-cn": "归巢",
+       "ja": "還鳥の影",
+       "ko": "귀소",
+       "zh-tw": "歸巢"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Lingering Affliction",
+       "zh-cn": "普通攻击：顽疾",
+       "ja": "通常攻撃：癒えぬ呪い",
+       "ko": "일반 공격: 고질병",
+       "zh-tw": "普通攻擊：頑疾"
+      },
+      "brief": {
+       "en": "Press Basic Attack while airborne to deal <Hun>Psyche DMG</>. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "滞空时点按普攻，造成<Hun>魂属性异能伤害</>。命中获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "滞空時に通常攻撃を押すと、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。",
+       "ko": "체공 시 일반 공격을 누르면 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "滯空時點按普攻，造成魂屬性異能傷害。命中獲得「惡意」。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing 1 instance of <Hun>Psyche DMG</> to an area upon impact. Increases DMG based on fall height by up to 100%. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "黑羽滞空时点按普攻，落地后造成1次范围性的<Hun>魂属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "クロバネが滞空時に通常攻撃を押すと、着地時に<Hun>魂異能</>の範囲ダメージを1回与える。落下高度に応じて、ダメージが最大+100％まで増加する。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できる。",
+       "ko": "레이븐이 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Hun>혼속성 이능력 피해</>를 1회 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "黑羽滯空時點按普攻，落地後造成1次範圍性的魂屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。命中目標可獲得「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Lingering Affliction",
+       "zh-cn": "顽疾",
+       "ja": "癒えぬ呪い",
+       "ko": "고질병",
+       "zh-tw": "頑疾"
+      }
+     },
+     {
+      "name": {
+       "en": "Critical Riposte: Avian Instinct",
+       "zh-cn": "极限反击：鸟类本能",
+       "ja": "極限反撃：黒羽の直感",
+       "ko": "극한 반격: 조류의 본능",
+       "zh-tw": "極限反擊：鳥類本能"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。命中获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "造成魂屬性異能傷害。命中獲得「惡意」。"
+      },
+      "full": {
+       "en": "Triggers when Blackbird uses Fleeting Shadow after a Critical Dodge, attacking the target to deal <Hun>Psyche DMG</>. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "黑羽触发极限闪避后使用「普通攻击：掠影」触发，对目标发动攻击，造成<Hun>魂属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "クロバネが極限回避後に、「通常攻撃：掠影」を使用すると発動し、ターゲットに攻撃を行い、<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できる。",
+       "ko": "레이븐이 극한 회피 발동 후 「일반 공격: 스쳐가는 그림자」를 사용하면 발동되어, 목표에게 공격을 가해 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "黑羽觸發極限閃避後使用「普通攻擊：掠影」觸發，對目標發動攻擊，造成魂屬性異能傷害。命中目標可獲得「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Avian Instinct",
+       "zh-cn": "极限反击：鸟类本能",
+       "ja": "極限反撃：黒羽の直感",
+       "ko": "극한 반격: 조류의 본능",
+       "zh-tw": "極限反擊：鳥類本能"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Pyreflame",
+       "zh-cn": "普通攻击：祭火",
+       "ja": "通常攻撃：浄化の炎",
+       "ko": "일반 공격: 번제의 불길",
+       "zh-tw": "普通攻擊：祭火"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下，造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態中、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」狀態下，造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Blackbird is engulfed in flames, and the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> emerges from the blaze, unleashing up to 5 consecutive attacks that deal <Hun>Psyche DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "黑羽被烈火吞没，火光中<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>出现，进行至多五段的连续攻击，造成<Hun>魂属性异能伤害</>。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "クロバネが激しい炎に呑み込まれ、光の中から<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>が現れる。最大5段の連続攻撃を行い、<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。",
+       "ko": "레이븐이 맹렬한 불길에 휩싸이고, 그 속에서 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 나타나 최대 5단의 연속 공격을 가해 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "黑羽被烈火吞沒，火光中「救世的魔女」出現，進行至多五段的連續攻擊，造成魂屬性異能傷害。命中目標可消耗「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Pyreflame",
+       "zh-cn": "祭火",
+       "ja": "浄化の炎",
+       "ko": "번제의 불길",
+       "zh-tw": "祭火"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Bestowed Grace",
+       "zh-cn": "普通攻击：予尔等之恩泽",
+       "ja": "通常攻撃：救済の恩澤",
+       "ko": "일반 공격: 그대들에게 은택을",
+       "zh-tw": "普通攻擊：予爾等之恩澤"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during the 2nd hit of Pyreflame to deal <Hun>Psyche DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "「普通攻击：祭火」第2段中长按普攻，造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "「通常攻撃：浄化の炎」の2段目中に通常攻撃を長押しすると、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "「일반 공격: 번제의 불길」 2단계에서 일반 공격을 길게 누르면 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「普通攻擊：祭火」第2段中長按普攻，造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the 2nd hit of Pyreflame to trigger Bestowed Grace. The <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> rises into the air, briefly charges up, then deals <Hun>Psyche DMG</> over a large area. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "「普通攻击：祭火」第2段中，长按普通攻击可发动「普通攻击：予尔等之恩泽」，<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>升空，短暂蓄力后造成大范围<Hun>魂属性异能伤害</>。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "「通常攻撃：浄化の炎」の2段目中、通常攻撃を長押しすると「通常攻撃：救済の恩澤」を発動できる。<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>が上空へ舞い上がり、短時間のチャージ後、ターゲットへ<Hun>魂異能</>の広範囲ダメージを与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。",
+       "ko": "「일반 공격: 번제의 불길」 2단계에서 일반 공격을 길게 누르면 「일반 공격: 그대들에게 은택을」이 발동되어, <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 공중에 떠올라 짧게 차지한 후 초광역 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「普通攻擊：祭火」第2段中，長按普通攻擊可發動「普通攻擊：予爾等之恩澤」，「救世的魔女」升空，短暫蓄力後造成大範圍魂屬性異能傷害。命中目標可消耗「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Bestowed Grace",
+       "zh-cn": "予尔等之恩泽",
+       "ja": "救済の恩澤",
+       "ko": "그대들에게 은택을",
+       "zh-tw": "予爾等之恩澤"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Tidings Unto All",
+       "zh-cn": "普通攻击：赐众生之福音",
+       "ja": "通常攻撃：衆生に福音を",
+       "ko": "일반 공격: 모든 이에게 복음을",
+       "zh-tw": "普通攻擊：賜眾生之福音"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during Bestowed Grace or Flames of Deliverance to deal <Hun>Psyche DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "「普通攻击：予尔等之恩泽」或「变轨技能：渡世死焰」期间长按普攻，造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "「通常攻撃：救済の恩澤」または「バイレールスキル：渡世の死焔」中に通常攻撃を長押しすると、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "「일반 공격: 그대들에게 은택을」 또는 「바이레일 스킬: 저승의 화염」 발동 중 일반 공격을 길게 누르면 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「普通攻擊：予爾等之恩澤」或「變軌技能：渡世死焰」期間長按普攻，造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during Bestowed Grace or Flames of Deliverance to trigger Tidings Unto All, dealing multiple instances of <Hun>Psyche DMG</> to the target. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "「普通攻击：予尔等之恩泽」或变轨技能「渡世死焰」期间，长按普通攻击可发动「普通攻击：赐众生之福音」，并对目标造成多段<Hun>魂属性异能伤害</>。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "「通常攻撃：救済の恩澤」または「バイレールスキル：渡世の死焔」中、通常攻撃を長押しすると「通常攻撃：衆生に福音を」を発動でき、ターゲットに多段の<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。",
+       "ko": "「일반 공격: 그대들에게 은택을」 또는 「바이레일 스킬: 저승의 화염」 발동 중 일반 공격을 길게 누르면 「일반 공격: 모든 이에게 복음을」이 발동되어, 목표에게 다단 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「普通攻擊：予爾等之恩澤」或變軌技能「渡世死焰」期間，長按普通攻擊可發動「普通攻擊：賜眾生之福音」，並對目標造成多段魂屬性異能傷害。命中目標可消耗「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Tidings Unto All",
+       "zh-cn": "赐众生之福音",
+       "ja": "衆生に福音を",
+       "ko": "모든 이에게 복음을",
+       "zh-tw": "賜眾生之福音"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Searing Scar",
+       "zh-cn": "普通攻击：灼痕",
+       "ja": "通常攻撃：灼烙",
+       "ko": "일반 공격: 낙인",
+       "zh-tw": "普通攻擊：灼痕"
+      },
+      "brief": {
+       "en": "Press Basic Attack while the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> is airborne, dealing <Hun>Psyche DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下滞空时点按普攻，造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態の滞空時に通常攻撃を押すと、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 체공 시 일반 공격을 누르면 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」狀態下滯空時點按普攻，造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Press Basic Attack while the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> is airborne to plunge, dealing 1 instance of <Hun>Psyche DMG</> to an area upon impact. Increases DMG based on fall height, by up to 100%. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>滞空时点按普攻，落地后造成1次范围性的<Hun>魂属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>の滞空時に通常攻撃を押すと、着地時に<Hun>魂異能</>の範囲ダメージを1回与える。落下高度に応じて、ダメージが最大+100％まで増加する。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Hun>혼속성 이능력 피해</>를 1회 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」滯空時點按普攻，落地後造成1次範圍性的魂屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。命中目標可消耗「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Searing Scar",
+       "zh-cn": "灼痕",
+       "ja": "灼烙",
+       "ko": "낙인",
+       "zh-tw": "灼痕"
+      }
+     },
+     {
+      "name": {
+       "en": "Critical Riposte: Born of Calamity",
+       "zh-cn": "极限反击：生于灾厄",
+       "ja": "極限反撃：災厄の申し子",
+       "ko": "극한 반격: 재앙의 산물",
+       "zh-tw": "極限反擊：生於災厄"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下，造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態中、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」狀態下，造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Triggers when the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> uses Pyreflame after a Critical Dodge, attacking the target to deal <Hun>Psyche DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>触发极限闪避后使用「普通攻击：祭火」触发，对目标发动攻击，造成<Hun>魂属性异能伤害</>。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>で極限回避後に「通常攻撃：浄化の炎」を使用すると発動し、ターゲットに攻撃を行い、<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 극한 회피 발동 후 「일반 공격: 번제의 불길」을 사용하면 발동되어, 목표에게 공격을 가해 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」觸發極限閃避後使用「普通攻擊：祭火」觸發，對目標發動攻擊，造成魂屬性異能傷害。命中目標可消耗「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Born of Calamity",
+       "zh-cn": "极限反击：生于灾厄",
+       "ja": "極限反撃：災厄の申し子",
+       "ko": "극한 반격: 재앙의 산물",
+       "zh-tw": "極限反擊：生於災厄"
+      }
+     },
+     {
+      "name": {
+       "en": "Invocation",
+       "zh-cn": "祝祷",
+       "ja": "祝祷",
+       "ko": "축복",
+       "zh-tw": "祝禱"
+      },
+      "brief": {
+       "en": "Generates <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> upon casting Fleeting Shadow, Lingering Affliction, Avian Instinct, Last Word, or Netherplume Rite.\nGrants <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> immediately upon entering battle.\n\nPrevents <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> from being gained while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state. Allows <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> to be consumed after casting Pyreflame, Searing Scar, Bestowed Grace, Tidings Unto All, Born of Calamity, Flames of Deliverance, or Naught but Mercy to deal additional <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> DMG.",
+       "zh-cn": "发动「掠影」、「顽疾」、「鸟类本能」、「裁灭」与「葬羽冥」后获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。\n入战立即获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。\n\n黑羽处于<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下时，无法获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>，此时发动「祭火」、「灼痕」、「予尔等之恩泽」、「赐众生之福音」「生于灾厄」、「渡世死焰」、「唯余慈悲」后可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>，造成额外<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>伤害。",
+       "ja": "「掠影」、「癒えぬ呪い」、「黒羽の直感」、「裁滅」、「冥き葬羽」発動すると、<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。\n戦闘開始時に即座に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。\n\nクロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態にある時は、<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できなくなる。この時、「浄化の炎」、「灼烙」、「救済の恩澤」、「衆生に福音を」、「災厄の申し子」、「渡世の死焔」、「慈悲の余韻」を発動すると<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費して、追加の<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>ダメージを与えることができる。",
+       "ko": "「스쳐가는 그림자」, 「고질병」, 「조류의 본능」, 「종말」, 「장송의 깃털」 발동 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.\n전투 진입 즉시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.\n\n레이븐은 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득할 수 없고, 「번제의 불길」, 「낙인」, 「그대들에게 은택을」, 「모든 이에게 복음을」, 「재앙의 산물」, 「저승의 화염」, 「오직 자비만이」 발동 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모해 추가로 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</> 피해를 준다.",
+       "zh-tw": "發動「掠影」、「頑疾」、「鳥類本能」、「裁滅」與「葬羽冥」後獲得「惡意」。\n入戰立即獲得「惡意」。\n\n黑羽處於「救世的魔女」狀態下時，無法獲得「惡意」，此時發動「祭火」、「灼痕」、「予爾等之恩澤」、「賜眾生之福音」「生於災厄」、「渡世死焰」、「唯余慈悲」後可消耗「惡意」，造成額外「惡意」傷害。"
+      },
+      "full": {
+       "en": "Generates varying amounts of <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> upon casting Fleeting Shadow, Roostcall, Lingering Affliction, Avian Instinct, Last Word, or Netherplume Rite.\nGrants <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> immediately upon entering battle.\nPrevents <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> from being gained while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state. Allows <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> to be consumed after casting Pyreflame, Searing Scar, Bestowed Grace, Tidings Unto All, Born of Calamity, Flames of Deliverance, or Naught but Mercy to deal additional <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> DMG.",
+       "zh-cn": "黑羽发动「普通攻击：掠影」、「普通攻击：归巢」、「普通攻击：顽疾」、「极限反击：鸟类本能」、「承轨反击：裁灭」、「变轨技能：葬羽冥」后，分别获得不同点数的<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。\n入战立即获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。\n黑羽处于<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下时，无法获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>，发动「普通攻击：祭火」、「普通攻击：灼痕」、「普通攻击：予尔等之恩泽」、「普通攻击：赐众生之福音」、「极限反击：生于灾厄」、「变轨技能：渡世死焰」、「援护技：唯余慈悲」后，可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>，造成额外<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>伤害。",
+       "ja": "クロバネが「通常攻撃：掠影」、「通常攻撃：還鳥の影」、「通常攻撃：癒えぬ呪い」、「極限反撃：黒羽の直感」、「レール反撃：裁滅」、「バイレールスキル：冥き葬羽」を発動すると、それぞれ異なるPtの<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。\n戦闘開始時に即座に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。\nクロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>の状態にある時は<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できず、「通常攻撃：浄化の炎」、「通常攻撃：灼烙」、「通常攻撃：救済の恩澤」、「通常攻撃：衆生に福音を」、「極限反撃：災厄の申し子」、「バイレールスキル：渡世の死焔」、「サポートスキル：慈悲の余韻」を発動すると、<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費して追加の<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>ダメージを与えることができる。",
+       "ko": "레이븐이 「일반 공격: 스쳐가는 그림자」, 「일반 공격: 귀소」, 「일반 공격: 고질병」, 「극한 반격: 조류의 본능」, 「반격기: 종말」, 「바이레일 스킬: 장송의 깃털」을 발동하면 각기 다른 수치의 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.\n전투 진입 즉시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.\n레이븐은 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득할 수 없으며, 「일반 공격: 번제의 불길」, 「일반 공격: 낙인」, 「일반 공격: 그대들에게 은택을」, 「일반 공격: 모든 이에게 복음을」, 「극한 반격: 재앙의 산물」, 「바이레일 스킬: 저승의 화염」, 「서포트 스킬: 오직 자비만이」 발동 후 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모해 추가로 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</> 피해를 준다.",
+       "zh-tw": "黑羽發動「普通攻擊：掠影」、「普通攻擊：歸巢」、「普通攻擊：頑疾」、「極限反擊：鳥類本能」、「承軌反擊：裁滅」、「變軌技能：葬羽冥」後，分別獲得不同點數的「惡意」。\n入戰立即獲得「惡意」。\n黑羽處於「救世的魔女」狀態下時，無法獲得「惡意」，發動「普通攻擊：祭火」、「普通攻擊：灼痕」、「普通攻擊：予爾等之恩澤」、「普通攻擊：賜眾生之福音」、「極限反擊：生於災厄」、「變軌技能：渡世死焰」、「援護技：唯余慈悲」後，可消耗「惡意」，造成額外「惡意」傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Invocation",
+       "zh-cn": "祝祷",
+       "ja": "祝祷",
+       "ko": "축복",
+       "zh-tw": "祝禱"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Netherplume Rite",
+       "zh-cn": "葬羽冥",
+       "ja": "冥き葬羽",
+       "ko": "장송의 깃털",
+       "zh-tw": "葬羽冥"
+      },
+      "brief": {
+       "en": "Inflicts a <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">Forsaken Feather</> mark on targets hit. When another active ally deals DMG to a marked target, triggers <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">Forsaken Bird</> to perform a coordinated attack, dealing <Hun>Psyche DMG</> in an area.",
+       "zh-cn": "对命中的目标附加<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「失乐羽」</>印记。队伍中其他角色驻场对带有印记的目标造成伤害时，会触发<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「失乐鸟」</>协同攻击，造成范围性<Hun>魂属性异能伤害</>。",
+       "ja": "命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「失楽の羽」</>刻印を付与する。チームの他の出撃キャラが刻印の付与されたターゲットにダメージを与えると、<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「失楽鳥」</>の連携攻撃が発動し、<Hun>魂異能</>の範囲ダメージを与える。",
+       "ko": "명중한 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「실낙의 깃털」</> 표식을 부여한다. 출전 중인 다른 팀원이 해당 표식이 부여된 목표에게 피해를 주면 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「실낙조」</> 협동 공격이 발동되고, 광역 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "對命中的目標附加「失樂羽」印記。隊伍中其他角色駐場對帶有印記的目標造成傷害時，會觸發「失樂鳥」協同攻擊，造成範圍性魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Uses Chain Cage to deal <Hun>Psyche DMG</> to the target and inflict a <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">Forsaken Feather</> mark on targets hit for a set duration. Casts to gain <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</>.\nWhile <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">Forsaken Feather</> is active, triggers <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">Forsaken Bird</> to perform a coordinated attack when another active ally deals DMG to the marked target. <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">Forsaken Bird</> deals <Hun>Psyche DMG</> in an area around the target. Triggers no more than once every 2s, up to 5 times in total.",
+       "zh-cn": "黑羽使用「链笼」，对目标造成<Hun>魂属性异能伤害</>，并对命中的目标附加<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「失乐羽」</>印记，持续一段时间。释放可获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「失乐羽」</>印记持续期间，队伍中其他角色驻场对带有印记的目标造成伤害时，会触发<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「失乐鸟」</>协同攻击。<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「失乐鸟」</>对该目标造成范围性<Hun>魂属性异能伤害</>，最短间隔2秒触发一次，至多可触发5次。",
+       "ja": "クロバネが「咎人の籠」を使用し、ターゲットに<Hun>魂異能ダメージ</>を与える。命中したターゲットに<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「失楽の羽」</>の刻印を付与する。刻印は一定時間持続する。発動時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できる。\n<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「失楽の羽」</>刻印の持続中、チームの他の出撃キャラが刻印の付与されたターゲットにダメージを与えると、<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「失楽鳥」</>の連携攻撃が発動する。<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「失楽鳥」</>は該当ターゲットに<Hun>魂異能</>の範囲ダメージを与え、最短2秒間隔で発動し、最大5回まで発動できる。",
+       "ko": "레이븐이 「사슬 새장」을 사용해 목표에게 <Hun>혼속성 이능력 피해</>를 주고, 명중한 목표에게 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「실낙의 깃털」</> 표식을 일정 시간 동안 부여한다. 발동 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoePlume\">「실낙의 깃털」</> 표식이 지속되는 동안, 출전 중인 다른 팀원이 해당 표식이 부여된 목표에게 피해를 주면 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「실낙조」</> 협동 공격이 발동된다. <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdwoeBird\">「실낙조」</>는 해당 목표에게 광역 <Hun>혼속성 이능력 피해</>를 준다. (재발동 대기 시간 2초, 최대 5회 발동)",
+       "zh-tw": "黑羽使用「鏈籠」，對目標造成魂屬性異能傷害，並對命中的目標附加「失樂羽」印記，持續一段時間。釋放可獲得「惡意」。\n「失樂羽」印記持續期間，隊伍中其他角色駐場對帶有印記的目標造成傷害時，會觸發「失樂鳥」協同攻擊。「失樂鳥」對該目標造成範圍性魂屬性異能傷害，最短間隔2秒觸發一次，至多可觸發5次。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Netherplume Rite",
+       "zh-cn": "葬羽冥",
+       "ja": "冥き葬羽",
+       "ko": "장송의 깃털",
+       "zh-tw": "葬羽冥"
+      }
+     },
+     {
+      "name": {
+       "en": "Flames of Deliverance",
+       "zh-cn": "渡世死焰",
+       "ja": "渡世の死焔",
+       "ko": "저승의 화염",
+       "zh-tw": "渡世死焰"
+      },
+      "brief": {
+       "en": "Activates after <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> performs the 5th hit of Pyreflame or casts No Quarter, dealing <Hun>Psyche DMG</> to the target. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>通过发动「普通攻击：祭火」第5段、承轨反击「无悲」后激活「变轨技能：渡世死焰」，对目标造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>で「通常攻撃：浄化の炎」の5段目、レール反撃「無悲」を発動したあとに「バイレールスキル：渡世の死焔」が解放され、ターゲットに<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 「일반 공격: 번제의 불길」 5단계 또는 반격기 「무정」을 발동하면 「바이레일 스킬: 저승의 화염」을 활성화하며, 목표에게 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」透過發動「普通攻擊：祭火」第5段、承軌反擊「無悲」後啟動「變軌技能：渡世死焰」，對目標造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Charges toward the target at high speed while Blackbird is in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state, dealing <Hun>Psyche DMG</>. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.\nActivation: Activates after <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> performs the 5th hit of Pyreflame or casts No Quarter. This skill is inactive by default.",
+       "zh-cn": "黑羽处于<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下时，高速冲向目标，并造成<Hun>魂属性异能伤害</>。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。\n激活条件：<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>通过发动「普通攻击：祭火」第5段、承轨反击「无悲」后可激活「变轨技能：渡世死焰」。该技能默认处于未激活状态。",
+       "ja": "クロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態の時、ターゲットへ高速で突進し、<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。\n解放条件：<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>で「通常攻撃：浄化の炎」の5段目、レール反撃「無悲」を発動することで「バイレールスキル：渡世の死焔」を解放できる。このスキルはデフォルトでは未解放状態である。",
+       "ko": "레이븐이 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 목표를 향해 고속으로 돌진해 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.\n활성화 조건: <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 「일반 공격: 번제의 불길」 5단계 또는 반격기 「무정」을 발동하면 「바이레일 스킬: 저승의 화염」을 활성화할 수 있다. 해당 스킬은 기본적으로 비활성화 상태다.",
+       "zh-tw": "黑羽處於「救世的魔女」狀態下時，高速衝向目標，並造成魂屬性異能傷害。命中目標可消耗「惡意」。\n啟動條件：「救世的魔女」透過發動「普通攻擊：祭火」第5段、承軌反擊「無悲」後可啟動「變軌技能：渡世死焰」。該技能預設處於未啟動狀態。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Flames of Deliverance",
+       "zh-cn": "渡世死焰",
+       "ja": "渡世の死焔",
+       "ko": "저승의 화염",
+       "zh-tw": "渡世死焰"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Requies Animarum",
+       "zh-cn": "恳请众魂安息",
+       "ja": "鎮魂の祈歌",
+       "ko": "모든 영혼에 안식을",
+       "zh-tw": "懇請眾魂安息"
+      },
+      "brief": {
+       "en": "Transforms into the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</>, dealing multiple instances of massive <Hun>Psyche DMG</>. Increases all allies' ATK after casting.",
+       "zh-cn": "黑羽化身<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>，造成多段高额<Hun>魂属性异能伤害</>。释放后提升全队角色的攻击力。",
+       "ja": "クロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>へと変身し、多段で高威力の<Hun>魂異能ダメージ</>を与える。発動後、チーム全員の攻撃力が増加する。",
+       "ko": "레이븐이 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>로 변신해 다단 고위력 <Hun>혼속성 이능력 피해</>를 준다. 발동 후 파티 전체 캐릭터의 공격력이 증가한다.",
+       "zh-tw": "黑羽化身「救世的魔女」，造成多段高額魂屬性異能傷害。釋放後提升全隊角色的攻擊力。"
+      },
+      "full": {
+       "en": "Transforms into the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> and launches multiple attacks, dealing massive <Hun>Psyche DMG</> to the target.\nGains Hitstun Immunity and increases Movement Speed while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state, which lasts for a set duration. Reverts to Blackbird when the duration ends. The duration does not decrease while she is off-field.\nIncreases the entire team' ATK after casting Requies Animarum.",
+       "zh-cn": "黑羽化身<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>，发起多段攻击，对目标造成高额<Hun>魂属性异能伤害</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>拥有持续时间，期间免疫硬直、移动速度提高，持续时间结束后自动恢复到黑羽。处于后台时，持续时间不再减少。\n发动「极轨终结：恳请众魂安息」后提升全队角色的攻击力。",
+       "ja": "クロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>に姿を変え、多段攻撃を行い、ターゲットに高威力の<Hun>魂異能ダメージ</>を与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>には持続時間があり、状態中は硬直無効化、移動速度が増加する。持続時間が終了すると自動的にクロバネに戻る。場にいない時は、持続時間が減少しなくなる。\n「EXレール終結：鎮魂の祈歌」を発動後、チーム全員の攻撃力が増加する。",
+       "ko": "레이븐이 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>로 변신해 다단 공격을 가하고, 목표에게 고위력 <Hun>혼속성 이능력 피해</>를 준다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>는 지속 시간 동안 경직에 면역되고 이동속도가 증가하며, 지속 시간이 종료되면 자동으로 레이븐으로 돌아온다. 필드 밖에 있을 때는 지속 시간이 감소하지 않는다.\n「울티메이트: 모든 영혼에 안식을」 발동 후 파티 전체 캐릭터의 공격력이 증가한다.",
+       "zh-tw": "黑羽化身「救世的魔女」，發起多段攻擊，對目標造成高額魂屬性異能傷害。\n「救世的魔女」擁有持續時間，期間免疫硬直、移動速度提高，持續時間結束後自動恢復到黑羽。處於後臺時，持續時間不再減少。\n發動「極軌終結：懇請眾魂安息」後提升全隊角色的攻擊力。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Requies Animarum",
+       "zh-cn": "恳请众魂安息",
+       "ja": "鎮魂の祈歌",
+       "ko": "모든 영혼에 안식을",
+       "zh-tw": "懇請眾魂安息"
+      }
+     },
+     {
+      "name": {
+       "en": "Flammae in Unum",
+       "zh-cn": "万火归一",
+       "ja": "万火帰一",
+       "ko": "불꽃들을 하나로",
+       "zh-tw": "萬火歸一"
+      },
+      "brief": {
+       "en": "Exits the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state, dealing multiple instances of massive <Hun>Psyche DMG</>.",
+       "zh-cn": "黑羽退出<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态，造成多段高额<Hun>魂属性异能伤害</>。",
+       "ja": "クロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態を解除し、多段で高威力の<Hun>魂異能ダメージ</>を与える。",
+       "ko": "레이븐이 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태를 해제하고 다단 고위력 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "黑羽退出「救世的魔女」狀態，造成多段高額魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Exits the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state and launches multiple attacks against the target, dealing massive <Hun>Psyche DMG</>.",
+       "zh-cn": "黑羽退出<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态，对目标发起多段攻击，造成高额<Hun>魂属性异能伤害</>。",
+       "ja": "クロバネが<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態を解除し、ターゲットに多段攻撃を行い、高威力の<Hun>魂異能ダメージ</>を与える。",
+       "ko": "레이븐이 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태를 해제하고 목표에게 다단 공격을 가해 고위력 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "黑羽退出「救世的魔女」狀態，對目標發起多段攻擊，造成高額魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Flammae in Unum",
+       "zh-cn": "万火归一",
+       "ja": "万火帰一",
+       "ko": "불꽃들을 하나로",
+       "zh-tw": "萬火歸一"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Judgment Upon Me",
+       "zh-cn": "断罪于我",
+       "ja": "我に断罪を",
+       "ko": "단죄는 나의 몫",
+       "zh-tw": "斷罪於我"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。命中获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得する。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "造成魂屬性異能傷害。命中獲得「惡意」。"
+      },
+      "full": {
+       "en": "The bird will deliver everything it finds to me. Transforms into Lonesome Bird and deals <Hun>Psyche DMG</> to the target. Gains <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "鸟儿会将找到的一切尽数交付与我……黑羽化作「伶仃鸟」，对目标造成<Hun>魂属性异能伤害</>。命中目标可获得<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "鳥たちは見つけた全てを私に捧げてくれる…クロバネは「孤独なる翼」となり、ターゲットに<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を獲得できる。",
+       "ko": "새는 찾아낸 모든 것을 나에게 바치리라… 레이븐이 「고독한 새」로 변신해 목표에게 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 획득한다.",
+       "zh-tw": "鳥兒會將找到的一切盡數交付與我……黑羽化作「伶仃鳥」，對目標造成魂屬性異能傷害。命中目標可獲得「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Judgment Upon Me",
+       "zh-cn": "断罪于我",
+       "ja": "我に断罪を",
+       "ko": "단죄는 나의 몫",
+       "zh-tw": "斷罪於我"
+      }
+     },
+     {
+      "name": {
+       "en": "Naught but Mercy",
+       "zh-cn": "唯余慈悲",
+       "ja": "慈悲の余韻",
+       "ko": "오직 자비만이",
+       "zh-tw": "唯余慈悲"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>状态下，造成<Hun>魂属性异能伤害</>。命中消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>状態中、<Hun>魂異能ダメージ</>を与える。命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費する。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</> 상태에서 <Hun>혼속성 이능력 피해</>를 준다. 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "「救世的魔女」狀態下，造成魂屬性異能傷害。命中消耗「惡意」。"
+      },
+      "full": {
+       "en": "Accept the Witch's blessing. Deals <Hun>Psyche DMG</> while in the <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">Witch of Deliverance</> state. Consumes <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> after hitting an enemy.",
+       "zh-cn": "接受魔女的祝福吧。<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世的魔女」</>对目标造成<Hun>魂属性异能伤害</>。命中目标可消耗<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "魔女の祝福を受け入れよ。<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「救世の魔女」</>がターゲットに<Hun>魂異能ダメージ</>を与える。ターゲット命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を消費できる。",
+       "ko": "마녀의 축복을 받으시길. <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdSaviorWitch\">「구세의 마녀」</>가 목표에게 <Hun>혼속성 이능력 피해</>를 준다. 목표에 명중하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 소모한다.",
+       "zh-tw": "接受魔女的祝福吧。「救世的魔女」對目標造成魂屬性異能傷害。命中目標可消耗「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Naught but Mercy",
+       "zh-cn": "唯余慈悲",
+       "ja": "慈悲の余韻",
+       "ko": "오직 자비만이",
+       "zh-tw": "唯余慈悲"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Thrushsong",
+       "zh-cn": "鸫歌",
+       "ja": "鶫の歌",
+       "ko": "지빠귀의 노래",
+       "zh-tw": "鶇歌"
+      },
+      "brief": {
+       "en": "<TextHLT>Stain Enhancement</>: Increases Stain's base DMG Bonus to <NumGreen>30%</> and extends its duration to <NumGreen>20</>s.\n\n<TextHLT>Nova Enhancement</>: When Nova ends, deals additional Mental DMG equal to <NumGreen>20%</> of the actual total DMG taken by the target while Nova was active (excluding DMG dealt by the Support Skill that triggered Nova and by Nova itself), up to <NumGreen>1,000×</> Blackbird's Base ATK. This additional DMG is not affected by any other DMG Buffs or Debuffs. Inflicts Nova on the target once afterward.\nPrevents Nova inflicted by this effect from triggering the Nova reapplication effect again.",
+       "zh-cn": "<TextHLT>「浸染」强化</>：「浸染」的基础增伤效果提升至<NumGreen>30%</>，持续时间延长至<NumGreen>20</>秒。\n\n<TextHLT>「黯星」强化</>：「黯星」状态结束时，根据「黯星」期间目标实际受到的累计伤害，黑羽额外对其造成相当于累计伤害<NumGreen>20%</>的心灵伤害（累计伤害不包含触发该次黯星状态的援护技和该次黯星状态自身造成的伤害），最高不超过黑羽基础攻击力的<NumGreen>1000</>倍，且不受其他伤害增减益效果影响。随后，由黑羽为目标施加1次「黯星」。\n通过本效果施加的「黯星」无法再次触发施加「黯星」效果。",
+       "ja": "<TextHLT>「浸染」強化</>：「浸染」の基礎ダメージ増加効果が<NumGreen>30％</>まで増加し、持続時間が<NumGreen>20</>秒まで延長される。\n\n<TextHLT>「暗星」強化</>：「暗星」状態が終了した際、「暗星」期間中にターゲットが受けた実際の累計ダメージに基づいて、クロバネは累計ダメージの<NumGreen>20％</>に相当する精神ダメージを追加で与える（累計ダメージには該当の暗星状態を発生させたサポートスキルおよび該当の暗星状態そのものによるダメージは含まれない）。上限はクロバネの基礎攻撃力の<NumGreen>1000</>倍を超えず、他のダメージ増減効果の影響を受けない。その後、クロバネはターゲットに1回「暗星」を付与する。\nこの効果によって付与された「暗星」からは、再度この付与効果を発動させることはできない。",
+       "ko": "<TextHLT>「스테인」 강화</>: 「스테인」의 기본 피해 증가 효과가 <NumGreen>30%</>로 증가하고, 지속 시간이 <NumGreen>20초</>로 연장된다.\n\n<TextHLT>「노바」 강화</>: 「노바」 상태가 종료되면 레이븐이 그동안 목표가 실제로 받은 누적 피해의 <NumGreen>20%</>만큼 정신 피해를 추가로 준다. (노바 상태를 발동시킨 서포트 스킬 및 이번 노바 상태 자체로 주는 피해는 누적 피해에 포함되지 않는다) 최대 피해량은 레이븐 기본 공격력의 <NumGreen>1,000배</>를 초과하지 않으며, 다른 피해 증가 및 감소 효과의 영향을 받지 않는다. 이후 레이븐이 목표에게 「노바」를 1회 부여한다.\n이 효과로 부여된 「노바」는 다시 「노바」 부여 효과를 발동시킬 수 없다.",
+       "zh-tw": "「浸染」強化：「浸染」的基礎增傷效果提升至30%，持續時間延長至20秒。\n\n「黯星」強化：「黯星」狀態結束時，根據「黯星」期間目標實際受到的累計傷害，黑羽額外對其造成相當於累計傷害20%的心靈傷害（累計傷害不包含觸發該次黯星狀態的援護技和該次黯星狀態自身造成的傷害），最高不超過黑羽基礎攻擊力的1000倍，且不受其他傷害增減益效果影響。隨後，由黑羽為目標施加1次「黯星」。\n透過本效果施加的「黯星」無法再次觸發施加「黯星」效果。"
+      },
+      "full": {
+       "en": "<TextHLT>Stain Enhancement</>: Increases Stain's base DMG Bonus to <NumGreen>30%</> and extends its duration to <NumGreen>20</>s.\n\n<TextHLT>Nova Enhancement</>: When Nova ends, deals additional Mental DMG equal to <NumGreen>20%</> of the actual total DMG taken by the target while Nova was active (excluding DMG dealt by the Support Skill that triggered Nova and by Nova itself), up to <NumGreen>1,000×</> Blackbird's Base ATK. This additional DMG is not affected by any other DMG Buffs or Debuffs. Inflicts Nova on the target once afterward.\nPrevents Nova inflicted by this effect from triggering the Nova reapplication effect again.",
+       "zh-cn": "<TextHLT>「浸染」强化</>：「浸染」的基础增伤效果提升至<NumGreen>30%</>，持续时间延长至<NumGreen>20</>秒。\n\n<TextHLT>「黯星」强化</>：「黯星」状态结束时，根据「黯星」期间目标实际受到的累计伤害，黑羽额外对其造成相当于累计伤害<NumGreen>20%</>的心灵伤害（累计伤害不包含触发该次黯星状态的援护技和该次黯星状态自身造成的伤害），最高不超过黑羽基础攻击力的<NumGreen>1000</>倍，且不受其他伤害增减益效果影响。随后，由黑羽为目标施加1次「黯星」。\n通过本效果施加的「黯星」无法再次触发施加「黯星」效果。",
+       "ja": "<TextHLT>「浸染」強化</>：「浸染」の基礎ダメージ増加効果が<NumGreen>30％</>まで増加し、持続時間が<NumGreen>20</>秒まで延長される。\n\n<TextHLT>「暗星」強化</>：「暗星」状態が終了した際、「暗星」期間中にターゲットが受けた実際の累計ダメージに基づいて、クロバネは累計ダメージの<NumGreen>20％</>に相当する精神ダメージを追加で与える（累計ダメージには該当の暗星状態を発生させたサポートスキルおよび該当の暗星状態そのものによるダメージは含まれない）。上限はクロバネの基礎攻撃力の<NumGreen>1000</>倍を超えず、他のダメージ増減効果の影響を受けない。その後、クロバネはターゲットに1回「暗星」を付与する。\nこの効果によって付与された「暗星」からは、再度この付与効果を発動させることはできない。",
+       "ko": "<TextHLT>「스테인」 강화</>: 「스테인」의 기본 피해 증가 효과가 <NumGreen>30%</>로 증가하고, 지속 시간이 <NumGreen>20초</>로 연장된다.\n\n<TextHLT>「노바」 강화</>: 「노바」 상태가 종료되면 레이븐이 그동안 목표가 실제로 받은 누적 피해의 <NumGreen>20%</>만큼 정신 피해를 추가로 준다. (노바 상태를 발동시킨 서포트 스킬 및 이번 노바 상태 자체로 주는 피해는 누적 피해에 포함되지 않는다) 최대 피해량은 레이븐 기본 공격력의 <NumGreen>1,000배</>를 초과하지 않으며, 다른 피해 증가 및 감소 효과의 영향을 받지 않는다. 이후 레이븐이 목표에게 「노바」를 1회 부여한다.\n이 효과로 부여된 「노바」는 다시 「노바」 부여 효과를 발동시킬 수 없다.",
+       "zh-tw": "「浸染」強化：「浸染」的基礎增傷效果提升至30%，持續時間延長至20秒。\n\n「黯星」強化：「黯星」狀態結束時，根據「黯星」期間目標實際受到的累計傷害，黑羽額外對其造成相當於累計傷害20%的心靈傷害（累計傷害不包含觸發該次黯星狀態的援護技和該次黯星狀態自身造成的傷害），最高不超過黑羽基礎攻擊力的1000倍，且不受其他傷害增減益效果影響。隨後，由黑羽為目標施加1次「黯星」。\n透過本效果施加的「黯星」無法再次觸發施加「黯星」效果。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Thrushsong",
+       "zh-cn": "鸫歌",
+       "ja": "鶫の歌",
+       "ko": "지빠귀의 노래",
+       "zh-tw": "鶇歌"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Ever Onward",
+       "zh-cn": "长路",
+       "ja": "長き旅路",
+       "ko": "기나긴 길",
+       "zh-tw": "長路"
+      },
+      "brief": {
+       "en": "Grants <NumGreen>20</> <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> when Blackbird casts Judgment Upon Me.",
+       "zh-cn": "黑羽发动「援护技：断罪于我」时，获得<NumGreen>20</>点<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "クロバネが「サポートスキル：我に断罪を」を発動すると、<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を<NumGreen>20</>Pt獲得する。",
+       "ko": "레이븐이 「서포트 스킬: 단죄는 나의 몫」을 발동하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 <NumGreen>20P</> 획득한다.",
+       "zh-tw": "黑羽發動「援護技：斷罪於我」時，獲得20點「惡意」。"
+      },
+      "full": {
+       "en": "Grants <NumGreen>20</> <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">Malice</> when Blackbird casts Judgment Upon Me.",
+       "zh-cn": "黑羽发动「援护技：断罪于我」时，获得<NumGreen>20</>点<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「恶意」</>。",
+       "ja": "クロバネが「サポートスキル：我に断罪を」を発動すると、<hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「怨念」</>を<NumGreen>20</>Pt獲得する。",
+       "ko": "레이븐이 「서포트 스킬: 단죄는 나의 몫」을 발동하면 <hot textstyle=\"TextEXPL\" param=\"nouns&Blackbirdmalice\">「악의」</>를 <NumGreen>20P</> 획득한다.",
+       "zh-tw": "黑羽發動「援護技：斷罪於我」時，獲得20點「惡意」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ever Onward",
+       "zh-cn": "长路",
+       "ja": "長き旅路",
+       "ko": "기나긴 길",
+       "zh-tw": "長路"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "On the Wing",
+       "zh-cn": "巡翼",
+       "ja": "巡翼",
+       "ko": "순회의 날개",
+       "zh-tw": "巡翼"
+      },
+      "brief": {
+       "en": "While out of combat, hold Dodge while on the ground, or press Aim while falling, to transform Blackbird into <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">Lonesome Bird</>, fly at high speed, and collect nearby Oracle Stones. Consumes Stamina while flying.",
+       "zh-cn": "黑羽在非战斗状态下，地面状态长按闪避或者空中下落状态按瞄准键，可化作<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">「伶仃鸟」</>高速飞行，可收取一定范围内的谕石，飞行期间会消耗耐力。",
+       "ja": "クロバネは非戦闘状態の時、地上で回避を長押しするか、空中で照準キーを押すことで、<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">「孤独なる翼」</>となって高速飛行でき、一定範囲内のオラクルストーンを回収できる。飛行中はスタミナを消費する。",
+       "ko": "레이븐이 비전투 상태에서, 지상에서 회피 버튼을 길게 누르거나, 공중 상태에서 조준 버튼을 누르면 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">「고독한 새」</>로 변신해 빠르게 비행하며, 일정 범위 내의 신탁석을 수집할 수 있다. 비행 중에는 체력이 소모된다.",
+       "zh-tw": "黑羽在非戰鬥狀態下，地面狀態長按閃避或者空中下落狀態按瞄準鍵，可化作「伶仃鳥」高速飛行，可收取一定範圍內的諭石，飛行期間會消耗耐力。"
+      },
+      "full": {
+       "en": "While out of combat, hold Dodge while on the ground, or press Aim while falling, to transform Blackbird into <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">Lonesome Bird</>, fly at high speed, and collect nearby Oracle Stones. Consumes Stamina while flying.",
+       "zh-cn": "黑羽在非战斗状态下，地面状态长按闪避或者空中下落状态按瞄准键，可化作<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">「伶仃鸟」</>高速飞行，可收取一定范围内的谕石，飞行期间会消耗耐力。",
+       "ja": "クロバネは非戦闘状態の時、地上で回避を長押しするか、空中で照準キーを押すことで、<hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">「孤独なる翼」</>となって高速飛行でき、一定範囲内のオラクルストーンを回収できる。飛行中はスタミナを消費する。",
+       "ko": "레이븐이 비전투 상태에서, 지상에서 회피 버튼을 길게 누르거나, 공중 상태에서 조준 버튼을 누르면 <hot textstyle=\"TextEXPL\" param=\"nouns&BlackbirdlornBird\">「고독한 새」</>로 변신해 빠르게 비행하며, 일정 범위 내의 신탁석을 수집할 수 있다. 비행 중에는 체력이 소모된다.",
+       "zh-tw": "黑羽在非戰鬥狀態下，地面狀態長按閃避或者空中下落狀態按瞄準鍵，可化作「伶仃鳥」高速飛行，可收取一定範圍內的諭石，飛行期間會消耗耐力。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "On the Wing",
+       "zh-cn": "巡翼",
+       "ja": "巡翼",
+       "ko": "순회의 날개",
+       "zh-tw": "巡翼"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "Blackbirdmalice",
+    "en": {
+     "title": "Malice",
+     "desc": "Generates varying amounts of Malice upon casting Fleeting Shadow, Roostcall, Lingering Affliction, Avian Instinct, Last Word, or Netherplume Rite.\nGrants Malice immediately upon entering battle.\nPrevents Malice from being gained while in the Witch of Deliverance state. Allows Malice to be consumed after casting Pyreflame, Searing Scar, Bestowed Grace, Tidings Unto All, Born of Calamity, Flames of Deliverance, or Naught but Mercy to deal additional Malice DMG."
+    },
+    "zh-cn": {
+     "title": "恶意",
+     "desc": "黑羽发动「普通攻击：掠影」、「普通攻击：归巢」、「普通攻击：顽疾」、「极限反击：鸟类本能」、「承轨反击：裁灭」、「变轨技能：葬羽冥」后，分别获得不同点数的「恶意」。\n入战立即获得「恶意」。\n黑羽处于「救世的魔女」状态下时，无法获得「恶意」，发动「普通攻击：祭火」、「普通攻击：灼痕」、「普通攻击：予尔等之恩泽」、「普通攻击：赐众生之福音」、「极限反击：生于灾厄」、「变轨技能：渡世死焰」、「援护技：唯余慈悲」后，可消耗「恶意」，造成额外「恶意」伤害。"
+    },
+    "ja": {
+     "title": "怨念",
+     "desc": "クロバネが「通常攻撃：掠影」、「通常攻撃：還鳥の影」、「通常攻撃：癒えぬ呪い」、「極限反撃：黒羽の直感」、「レール反撃：裁滅」、「バイレールスキル：冥き葬羽」を発動すると、それぞれ異なるPtの「怨念」を獲得する。\n戦闘開始時に即座に「怨念」を獲得する。\nクロバネが「救世の魔女」の状態にある時は「怨念」を獲得できず、「通常攻撃：浄化の炎」、「通常攻撃：灼烙」、「通常攻撃：救済の恩澤」、「通常攻撃：衆生に福音を」、「極限反撃：災厄の申し子」、「バイレールスキル：渡世の死焔」、「サポートスキル：慈悲の余韻」を発動すると、「怨念」を消費して追加の「怨念」ダメージを与えることができる。"
+    },
+    "ko": {
+     "title": "악의",
+     "desc": "레이븐이 「일반 공격: 스쳐가는 그림자」, 「일반 공격: 귀소」, 「일반 공격: 고질병」, 「극한 반격: 조류의 본능」, 「반격기: 종말」, 「바이레일 스킬: 장송의 깃털」을 발동하면 각기 다른 수치의 「악의」를 획득한다.\n전투 진입 즉시 「악의」를 획득한다.\n레이븐은 「구세의 마녀」 상태에서 「악의」를 획득할 수 없으며, 「일반 공격: 번제의 불길」, 「일반 공격: 낙인」, 「일반 공격: 그대들에게 은택을」, 「일반 공격: 모든 이에게 복음을」, 「극한 반격: 재앙의 산물」, 「바이레일 스킬: 저승의 화염」, 「서포트 스킬: 오직 자비만이」 발동 후 「악의」를 소모해 추가로 「악의」 피해를 준다."
+    },
+    "zh-tw": {
+     "title": "惡意",
+     "desc": "黑羽發動「普通攻擊：掠影」、「普通攻擊：歸巢」、「普通攻擊：頑疾」、「極限反擊：鳥類本能」、「承軌反擊：裁滅」、「變軌技能：葬羽冥」後，分別獲得不同點數的「惡意」。\n入戰立即獲得「惡意」。\n黑羽處於「救世的魔女」狀態下時，無法獲得「惡意」，發動「普通攻擊：祭火」、「普通攻擊：灼痕」、「普通攻擊：予爾等之恩澤」、「普通攻擊：賜眾生之福音」、「極限反擊：生於災厄」、「變軌技能：渡世死焰」、「援護技：唯余慈悲」後，可消耗「惡意」，造成額外「惡意」傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "BlackbirdSaviorWitch",
+    "en": {
+     "title": "Witch of Deliverance",
+     "desc": "Blackbird is engulfed in flames then transformed into the Witch of Deliverance. Changes all of Blackbird's skills while in this state."
+    },
+    "zh-cn": {
+     "title": "救世的魔女",
+     "desc": "黑羽被火焰吞没后，魔女即从火中降临。此状态下黑羽的所有技能均会发生变化。"
+    },
+    "ja": {
+     "title": "救世の魔女",
+     "desc": "クロバネが炎に包まれた後、魔女が火の中から降臨する。この状態中、クロバネの全てのスキルが変化する。"
+    },
+    "ko": {
+     "title": "구세의 마녀",
+     "desc": "레이븐이 불길에 휩싸이면, 그 속에서 마녀가 모습을 드러낸다. 해당 상태에서 레이븐의 모든 스킬이 변경된다."
+    },
+    "zh-tw": {
+     "title": "救世的魔女",
+     "desc": "黑羽被火焰吞沒後，魔女即從火中降臨。此狀態下黑羽的所有技能均會發生變化。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "BlackbirdwoePlume",
+    "en": {
+     "title": "Forsaken Feather",
+     "desc": "Inflicts Forsaken Feather on targets Blackbird attacks. Summons Forsaken Bird briefly to fight alongside the active ally and deal DMG when the ally attacks a target bearing Forsaken Feather."
+    },
+    "zh-cn": {
+     "title": "失乐羽",
+     "desc": "黑羽对攻击目标施加的印记。队伍中其他角色驻场时，对具有「失乐羽」印记的目标进行攻击时，可短暂召唤「失乐鸟」与队伍角色协同作战，造成伤害。"
+    },
+    "ja": {
+     "title": "失楽の羽",
+     "desc": "クロバネが攻撃ターゲットに付与する刻印。チーム内の他のキャラが出撃中、「失楽の羽」の刻印を持つターゲットを攻撃した時、一時的に「失楽鳥」が召喚されてチームキャラと共に戦い、ダメージを与える。"
+    },
+    "ko": {
+     "title": "실낙의 깃털",
+     "desc": "레이븐이 공격 목표에게 부여하는 표식. 출전 중인 다른 팀원이 「실낙의 깃털」 표식이 있는 목표에게 공격을 가하면 잠시 동안 「실낙조」를 소환해 팀원과 협공을 가해 피해를 준다."
+    },
+    "zh-tw": {
+     "title": "失樂羽",
+     "desc": "黑羽對攻擊目標施加的印記。隊伍中其他角色駐場時，對具有「失樂羽」印記的目標進行攻擊時，可短暫召喚「失樂鳥」與隊伍角色協同作戰，造成傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "BlackbirdwoeBird",
+    "en": {
+     "title": "Forsaken Bird",
+     "desc": "Deals 1 instance of Psyche DMG to enemies in a large area. Triggers at intervals of at least 2s, up to 5 times."
+    },
+    "zh-cn": {
+     "title": "失乐鸟",
+     "desc": "造成1次大范围魂属性异能伤害，最短间隔2秒触发一次，至多可触发5次。"
+    },
+    "ja": {
+     "title": "失楽鳥",
+     "desc": "魂異能の広範囲ダメージを1回与える。最短2秒間隔で発動し、最大5回まで発動できる。"
+    },
+    "ko": {
+     "title": "실낙조",
+     "desc": "초광역 혼속성 이능력 피해를 1회 준다. (재발동 대기 시간 2초, 최대 5회 발동)"
+    },
+    "zh-tw": {
+     "title": "失樂鳥",
+     "desc": "造成1次大範圍魂屬性異能傷害，最短間隔2秒觸發一次，至多可觸發5次。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "BlackbirdlornBird",
+    "en": {
+     "title": "Lonesome Bird",
+     "desc": "Appears to be Blackbird's original form. Allows Blackbird to fly at high speed while in this state."
+    },
+    "zh-cn": {
+     "title": "伶仃鸟",
+     "desc": "似乎是黑羽最原初的形态。处于该状态下的黑羽可进行高速飞行。"
+    },
+    "ja": {
+     "title": "孤独なる翼",
+     "desc": "クロバネの最も原初の姿らしい。この状態中のクロバネは高速飛行を行える。"
+    },
+    "ko": {
+     "title": "고독한 새",
+     "desc": "레이븐의 가장 원초적인 형태로 추측된다. 해당 상태에서 레이븐은 빠르게 비행할 수 있다."
+    },
+    "zh-tw": {
+     "title": "伶仃鳥",
+     "desc": "似乎是黑羽最原初的形態。處於該狀態下的黑羽可進行高速飛行。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_BlackBird_01",
+    "name": {
+     "en": "Lucky Encore",
+     "zh-cn": "祈歌",
+     "ja": "祈りの歌",
+     "ko": "기도의 노래",
+     "zh-tw": "祈歌"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases daily Bless attempts in The Witch's House Divination by <Green2>1</>.\nA new Bless effect replaces the existing one.",
+       "zh-cn": "「魔女之家」每日卜运中「赐福」次数增加<Green2>1</>次。\n（新的赐福效果将覆盖原有赐福效果）",
+       "ja": "「魔女の家」の毎日の占いで「祝福」の回数+<Green2>1</>。\n（新しい祝福効果は既存の祝福効果を上書きする）",
+       "ko": "「마녀의 집」 일일 운세 「축복」 횟수가 <Green2>1회</> 증가한다. (기존 축복 효과는 새로운 축복 효과로 대체)",
+       "zh-tw": "「魔女之家」每日卜運中「賜福」次數增加1次。\n（新的賜福效果將覆蓋原有賜福效果）"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases daily Lost Tales attempts in The Witch's House Divination by <Green2>1</>.",
+       "zh-cn": "「魔女之家」每日卜运中「佚闻」次数增加<Green2>1</>次。",
+       "ja": "「魔女の家」の毎日の占いで「逸話」の回数+<Green2>1</>。",
+       "ko": "「마녀의 집」 일일 운세 「일화」 횟수가 <Green2>1회</> 증가한다.",
+       "zh-tw": "「魔女之家」每日卜運中「佚聞」次數增加1次。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Increases daily Bless attempts in The Witch's House Divination by <Green2>1</>.\nA new Bless effect replaces the existing one.",
+       "zh-cn": "「魔女之家」每日卜运中「赐福」次数增加<Green2>1</>次。\n（新的赐福效果将覆盖原有赐福效果）",
+       "ja": "「魔女の家」の毎日の占いで「祝福」の回数+<Green2>1</>。\n（新しい祝福効果は既存の祝福効果を上書きする）",
+       "ko": "「마녀의 집」 일일 운세 「축복」 횟수가 <Green2>1회</> 증가한다. (기존 축복 효과는 새로운 축복 효과로 대체)",
+       "zh-tw": "「魔女之家」每日卜運中「賜福」次數增加1次。\n（新的賜福效果將覆蓋原有賜福效果）"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Increases daily Treasure Hunt attempts in The Witch's House Divination by <Green2>1</>.",
+       "zh-cn": "「魔女之家」每日卜运中「寻宝」次数增加<Green2>1</>次。",
+       "ja": "「魔女の家」の毎日の占いで「宝探し」の回数+<Green2>1</>。",
+       "ko": "「마녀의 집」 일일 운세 「보물찾기」 횟수가 <Green2>1회</> 증가한다.",
+       "zh-tw": "「魔女之家」每日卜運中「尋寶」次數增加1次。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Increases daily Bless attempts in The Witch's House Divination by <Green2>1</>.\nA new Bless effect replaces the existing one.",
+       "zh-cn": "「魔女之家」每日卜运中「赐福」次数增加<Green2>1</>次。\n（新的赐福效果将覆盖原有赐福效果）",
+       "ja": "「魔女の家」の毎日の占いで「祝福」の回数+<Green2>1</>。\n（新しい祝福効果は既存の祝福効果を上書きする）",
+       "ko": "「마녀의 집」 일일 운세 「축복」 횟수가 <Green2>1회</> 증가한다. (기존 축복 효과는 새로운 축복 효과로 대체)",
+       "zh-tw": "「魔女之家」每日卜運中「賜福」次數增加1次。\n（新的賜福效果將覆蓋原有賜福效果）"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_BlackBird_02",
+    "name": {
+     "en": "Now You Don't",
+     "zh-cn": "躲猫猫高手",
+     "ja": "かくれんぼの達人",
+     "ko": "숨바꼭질 고수",
+     "zh-tw": "躲貓貓高手"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Costs <Green2>1</> additional City Stamina per Shadow-n-Seek match.",
+       "zh-cn": "「徊影憧憧」每局会额外消耗<Green2>1</>点都市活力。",
+       "ja": "「影鬼ごっこ」でプレイごとに、追加でシティスタミナを<Green2>1</>Pt消費する。",
+       "ko": "「아슬아슬 숨바꼭질」에서 라운드마다 도시 활력제를 <Green2>1P</> 추가로 소모한다.",
+       "zh-tw": "「徊影憧憧」每局會額外消耗1點都市活力。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Costs <Green2>1</> additional City Stamina per Shadow-n-Seek match.",
+       "zh-cn": "「徊影憧憧」每局会额外消耗<Green2>1</>点都市活力。",
+       "ja": "「影鬼ごっこ」でプレイごとに、追加でシティスタミナを<Green2>1</>Pt消費する。",
+       "ko": "「아슬아슬 숨바꼭질」에서 라운드마다 도시 활력제를 <Green2>1P</> 추가로 소모한다.",
+       "zh-tw": "「徊影憧憧」每局會額外消耗1點都市活力。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

@@ -49,6 +49,21 @@ sources:
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
 ---
 
+## Exe
+
+| [大宅鱼儿, Exe 공략](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 멤버 |
+| --- | --- |
+| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) |
+
+| [叫我棉被, 零号攻略组, Exe 공략](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 멤버 | 비고 |
+| --- | --- | --- |
+| 노바 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) | 일로이는 조작이 쉽고 링코는 상한이 더 높다(고정 댓글) |
+
+| [卡特亚, Exe 공략](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 멤버 |
+| --- | --- |
+| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [일로이](/ko/characters/iroi/) |
+| 파티 | [Exe](/ko/characters/exe/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
+
 ## 엘림
 
 | [零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 멤버 |
@@ -147,7 +162,7 @@ sources:
 
 | [卡特亚, Exe 공략](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 파티 | [다포딜](/ko/characters/daffodill/) + [잔홍](/ko/characters/zankou/) + Exe + [레이븐](/ko/characters/blackbird/) | 이전의 레이븐·잔홍 불협 파티. 링코가 없고 Exe를 많이 뽑았을 때 |
+| 파티 | [다포딜](/ko/characters/daffodill/) + [잔홍](/ko/characters/zankou/) + [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) | 이전의 레이븐·잔홍 불협 파티. 링코가 없고 Exe를 많이 뽑았을 때 |
 
 ## 하토르
 
@@ -175,18 +190,3 @@ sources:
 | --- | --- |
 | 차지 울티메이트 파티 | [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
 | 차지 울티메이트 파티(저비용판) | [이능력자·제로](/ko/characters/zero/) + [민트](/ko/characters/mint/) + [스키아](/ko/characters/skia/) + [카오스](/ko/characters/chaos/) |
-
-## Exe
-
-| [大宅鱼儿, Exe 공략](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 멤버 |
-| --- | --- |
-| 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) |
-
-| [叫我棉被, 零号攻略组, Exe 공략](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | 멤버 | 비고 |
-| --- | --- | --- |
-| 노바 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) + [사키리](/ko/characters/sakiri/) | 일로이는 조작이 쉽고 링코는 상한이 더 높다(고정 댓글) |
-
-| [卡特亚, Exe 공략](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 멤버 |
-| --- | --- |
-| 파티 | Exe + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [일로이](/ko/characters/iroi/) |
-| 파티 | Exe + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |

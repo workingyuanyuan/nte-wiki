@@ -67,10 +67,10 @@
    "topic": "build",
    "text": {
     "en": "Skill levels: Basic Attack first, then Skill, Ultimate and Support Skill (rated S, S−, A and B).",
-    "zh-tw": "技能升級：普通攻擊優先，其次技能、極軌終結、支援技能（評為 S、S−、A、B）。",
+    "zh-tw": "技能升級：普通攻擊優先，其次變軌技能、極軌終結、援護技（評為 S、S−、A、B）。",
     "ja": "スキルのレベル上げ：通常攻撃が最優先、次にバイレールスキル、EXレール終結、サポートスキル（評価S、S−、A、B）。",
     "ko": "스킬 레벨: 일반 공격이 먼저, 그다음 바이레일 스킬, 울티메이트, 서포트 스킬 순이다(평가 S, S−, A, B).",
-    "zh-cn": "技能升级：普通攻击优先，其次技能、极轨终结、支援技能（评为 S、S−、A、B）。"
+    "zh-cn": "技能升级：普通攻击优先，其次变轨技能、极轨终结、援护技（评为 S、S−、A、B）。"
    },
    "at": 94
   },
@@ -120,10 +120,10 @@
    "at": 143,
    "text": {
     "en": "Short of pulls, {char:娜娜莉}'s {arc:预备备} stands in: Exe keeps using Basic Attacks after his Ultimate, and it raises Basic Attack damage by 15% after the Ultimate and, with Skill and Ultimate alternating, damage to bosses by 10%.",
-    "zh-tw": "抽數不足時可用{char:娜娜莉}的{arc:预备备}替代：EXE 放完大招後要不斷普攻，它在施放極軌終結後提高普通攻擊傷害 15%，穿插技能與極軌終結還能讓對 Boss 傷害提高 10%。",
+    "zh-tw": "抽數不足時可用{char:娜娜莉}的{arc:预备备}替代：EXE 放完大招後要不斷普攻，它在施放極軌終結後提高普通攻擊傷害 15%，穿插變軌技能與極軌終結還能讓對 Boss 傷害提高 10%。",
     "ja": "ガチャの回数が足りなければ{char:娜娜莉}の{arc:预备备}で代用できる：ExeはEXレール終結の後に通常攻撃を続けるが、これは終結後の通常攻撃ダメージを15%上げ、スキルと終結を交互に使えばボスへのダメージも10%上げる。",
     "ko": "뽑기 횟수가 부족하면 {char:娜娜莉}의 {arc:预备备}로 대체할 수 있다. Exe는 울티메이트 후 일반 공격을 계속 쓰는데, 이 아크는 울티메이트 후 일반 공격 피해를 15% 올리고 스킬과 울티메이트를 번갈아 쓰면 보스에게 주는 피해도 10% 올린다.",
-    "zh-cn": "抽数不足时可用{char:娜娜莉}的{arc:预备备}替代：EXE 放完大招后要不断普攻，它在施放极轨终结后提高普通攻击伤害 15%，穿插技能与极轨终结还能让对 Boss 伤害提高 10%。"
+    "zh-cn": "抽数不足时可用{char:娜娜莉}的{arc:预备备}替代：EXE 放完大招后要不断普攻，它在施放极轨终结后提高普通攻击伤害 15%，穿插变轨技能与极轨终结还能让对 Boss 伤害提高 10%。"
    }
   },
   {
@@ -2822,11 +2822,11 @@
    "topic": "build",
    "at": 354,
    "text": {
-    "zh-tw": "技能加點先升普攻，因為傷害集中在普攻（尤其蓄力普攻）；技能、極軌終結、支援技能升級主要提高治療量。",
+    "zh-tw": "技能加點先升普攻，因為傷害集中在普攻（尤其蓄力普攻）；變軌技能、極軌終結、援護技升級主要提高治療量。",
     "en": "Level Basic Attack first, since her damage is in Basic Attacks, above all the charged ones; levels in Skill, Ultimate and Support Skill mainly raise healing.",
     "ja": "スキルは通常攻撃から上げる。火力は通常攻撃、特に長押し攻撃に集中しているため。スキル、EXレール終結、サポートスキルのレベルは主に回復量を上げる。",
     "ko": "스킬은 일반 공격부터 올린다. 딜이 일반 공격, 특히 차지 공격에 몰려 있기 때문이다. 바이레일 스킬, 울티메이트, 서포트 스킬 레벨은 주로 치유량을 올린다.",
-    "zh-cn": "技能加点先升普攻，因为伤害集中在普攻（尤其蓄力普攻）；技能、极轨终结、支援技能升级主要提高治疗量。"
+    "zh-cn": "技能加点先升普攻，因为伤害集中在普攻（尤其蓄力普攻）；变轨技能、极轨终结、援护技升级主要提高治疗量。"
    }
   },
   {
@@ -3148,11 +3148,11 @@
    "topic": "play",
    "at": 823,
    "text": {
-    "zh-tw": "在閃避反擊、支援技能、技能或極軌終結的動畫期間提前長按普攻，蓄力普攻會直接從第 3 段開始。",
+    "zh-tw": "在閃避反擊、援護技、變軌技能或極軌終結的動畫期間提前長按普攻，蓄力普攻會直接從第 3 段開始。",
     "en": "Hold Basic Attack during the animation of a dodge counter, Support Skill, Skill or Ultimate, and her charged attack starts straight from its third stage.",
     "ja": "回避反撃、サポートスキル、スキル、EXレール終結の演出中に通常攻撃を長押ししておくと、長押し攻撃が3段目から始まる。",
     "ko": "회피 반격, 서포트 스킬, 바이레일 스킬, 울티메이트 연출 중에 일반 공격을 미리 길게 누르면 차지 공격이 3단계부터 시작된다.",
-    "zh-cn": "在闪避反击、支援技能、技能或极轨终结的动画期间提前长按普攻，蓄力普攻会直接从第 3 段开始。"
+    "zh-cn": "在闪避反击、援护技、变轨技能或极轨终结的动画期间提前长按普攻，蓄力普攻会直接从第 3 段开始。"
    }
   },
   {
@@ -3161,11 +3161,11 @@
    "topic": "play",
    "at": 836,
    "text": {
-    "zh-tw": "蓄力普攻合軸的簡單做法：放完技能或極軌終結後長按普攻，等她抱著小羊開始射擊再切人；成功率高，但站場較久。",
+    "zh-tw": "蓄力普攻合軸的簡單做法：放完變軌技能或極軌終結後長按普攻，等她抱著小羊開始射擊再切人；成功率高，但站場較久。",
     "en": "The easy charged-attack swap: after her Skill or Ultimate, hold Basic Attack and swap once she starts shooting with the lamb; reliable, but she stays on the field longer.",
     "ja": "長押し攻撃スワップの簡単な方法：スキルかEXレール終結の後に通常攻撃を長押しし、子羊を抱えて撃ち始めたら交代する。成功率は高いが出場時間が長い。",
     "ko": "차지 공격 스왑의 쉬운 방법: 바이레일 스킬이나 울티메이트 후 일반 공격을 길게 누르고, 양을 안고 쏘기 시작하면 교체한다. 성공률은 높지만 필드에 오래 머문다.",
-    "zh-cn": "蓄力普攻合轴的简单做法：放完技能或极轨终结后长按普攻，等她抱着小羊开始射击再切人；成功率高，但站场较久。"
+    "zh-cn": "蓄力普攻合轴的简单做法：放完变轨技能或极轨终结后长按普攻，等她抱着小羊开始射击再切人；成功率高，但站场较久。"
    }
   },
   {
@@ -3379,11 +3379,11 @@
     "zh-cn": "{char:Exe}自身 +8%"
    },
    "cond": {
-    "zh-tw": "普通攻擊、技能、極軌終結等級 +1；評分在戰鬥中不再下降，可全程保持 SSS",
+    "zh-tw": "普通攻擊、變軌技能、極軌終結等級 +1；評分在戰鬥中不再下降，可全程保持 SSS",
     "en": "Basic Attack, Skill and Ultimate +1 level; the rating no longer drops in battle, so it stays at SSS throughout",
     "ja": "通常攻撃、スキル、EXレール終結のレベル+1。戦闘中に評価が下がらなくなり、SSSを維持できる",
     "ko": "일반 공격, 바이레일 스킬, 울티메이트 레벨 +1. 전투 중 평가가 떨어지지 않아 SSS를 내내 유지한다",
-    "zh-cn": "普通攻击、技能、极轨终结等级 +1；评分在战斗中不再下降，可全程保持 SSS"
+    "zh-cn": "普通攻击、变轨技能、极轨终结等级 +1；评分在战斗中不再下降，可全程保持 SSS"
    }
   },
   {
@@ -4118,11 +4118,11 @@
     "zh-cn": "等效倍率 +8%"
    },
    "cond": {
-    "zh-tw": "普通攻擊、技能、極軌終結等級 +1",
+    "zh-tw": "普通攻擊、變軌技能、極軌終結等級 +1",
     "en": "Basic Attack, Skill and Ultimate +1 level",
     "ja": "通常攻撃、スキル、EXレール終結のレベル+1",
     "ko": "일반 공격, 바이레일 스킬, 울티메이트 레벨 +1",
-    "zh-cn": "普通攻击、技能、极轨终结等级 +1"
+    "zh-cn": "普通攻击、变轨技能、极轨终结等级 +1"
    }
   },
   {
@@ -5375,7 +5375,7 @@
    "topic": "play",
    "at": 570,
    "text": {
-    "zh-tw": "解鎖覺醒 5 前，首輪輸出依賴大招獲得大量金谷，所以 0 覺醒的{char:小吱}更適合軌外之境或高危委託；解鎖後在大世界也很好用。",
+    "zh-tw": "解鎖覺醒 5 前，首輪輸出依賴大招獲得大量金谷，所以 0 覺醒的{char:小吱}更適合軌外之境或危險委託；解鎖後在大世界也很好用。",
     "en": "Before Awakening 5, the first rotation relies on the Ultimate for its Grain, so {char:小吱} at Awakening 0 suits Beyond the Rails or High-Risk Commissions; after it, she is strong in the open world too.",
     "ja": "覚醒5の解放前は最初のローテーションの金穀をEXレール終結に頼るため、覚醒0の{char:小吱}は「軌道外領域」や高難度の依頼向き。解放後はフィールドでも強い。",
     "ko": "각성 5 해제 전에는 첫 로테이션의 황금 곡식을 울티메이트에 의존하므로, 각성 0 {char:小吱}는 「궤도 너머」나 고위험 의뢰에 맞다. 해제 후에는 필드에서도 강하다.",
@@ -5446,7 +5446,7 @@
     "zh-cn": "整体约 +7.4%"
    },
    "cond": {
-    "zh-tw": "提高「噩夢」倍率，屬純數值增傷；單獨計算、對比 0 覺醒，以 0 覺醒、1 階{arc:最后一朵玫瑰}為 100%",
+    "zh-tw": "提高「惡夢」倍率，屬純數值增傷；單獨計算、對比 0 覺醒，以 0 覺醒、1 階{arc:最后一朵玫瑰}為 100%",
     "en": "raises Nightmare's multiplier, a plain numeric gain; alone, against Awakening 0, with Awakening 0 and an Ascension 1 {arc:最后一朵玫瑰} as 100%",
     "ja": "「悪夢」の倍率が上がる純粋な数値強化。単独で覚醒0と比較し、覚醒0・1段階の{arc:最后一朵玫瑰}を100%とする",
     "ko": "「악몽」 배율이 오르는 순수 수치 강화. 단독으로 각성 0과 비교하며, 각성 0·1단계 {arc:最后一朵玫瑰}를 100%로 둔다",
@@ -5490,7 +5490,7 @@
     "zh-cn": "机制质变；与觉醒 4 合计约 +20%"
    },
    "cond": {
-    "zh-tw": "第 5 段普攻一次結算全部「噩夢」；單獨看取決於能否穩定疊層、穩定打出第 5 段，不宜用固定百分比概括；合計值是圍繞此機制改軸時的估算",
+    "zh-tw": "第 5 段普攻一次結算全部「惡夢」；單獨看取決於能否穩定疊層、穩定打出第 5 段，不宜用固定百分比概括；合計值是圍繞此機制改軸時的估算",
     "en": "the fifth Basic Attack settles all Nightmare stacks at once; alone it depends on stacking steadily and landing the fifth hit, so no fixed percentage fits; the joint figure is an estimate for a rotation rebuilt around it",
     "ja": "通常攻撃5段目で「悪夢」をまとめて清算する。単独では安定して重ね、5段目を安定して出せるかによるため固定の割合では表せない。合計値はこの仕組みに合わせて立ち回りを組み直した場合の見積もり",
     "ko": "일반 공격 5타에서 「악몽」을 한 번에 정산한다. 단독으로는 안정적으로 중첩하고 5타를 안정적으로 내는지에 달려 고정 비율로 말하기 어렵다. 합계는 이 메커니즘에 맞춰 로테이션을 바꿨을 때의 추정치",
@@ -5512,7 +5512,7 @@
     "zh-cn": "约 +6.2%"
    },
    "cond": {
-    "zh-tw": "保守估計，單獨計算、對比 0 覺醒；「噩夢」最多 10 層，主要作用是讓層數更好維持",
+    "zh-tw": "保守估計，單獨計算、對比 0 覺醒；「惡夢」最多 10 層，主要作用是讓層數更好維持",
     "en": "a conservative estimate, alone, against Awakening 0; Nightmare caps at 10 stacks, so it mainly keeps the stacks up",
     "ja": "控えめな見積もりで、単独で覚醒0と比較。「悪夢」は最大10スタックのため、主にスタックを維持しやすくする",
     "ko": "보수적 추정, 단독으로 각성 0과 비교. 「악몽」은 최대 10중첩이라 주로 중첩 유지를 쉽게 한다",
@@ -5527,7 +5527,7 @@
     "awakening": 5
    },
    "value": {
-    "zh-tw": "「噩夢」傷害至少 +50%",
+    "zh-tw": "「惡夢」傷害至少 +50%",
     "en": "at least +50% to Nightmare damage",
     "ja": "「悪夢」ダメージ 少なくとも+50%",
     "ko": "「악몽」 피해 최소 +50%",
@@ -6258,7 +6258,7 @@
    "topic": "play",
    "at": 193,
    "text": {
-    "zh-tw": "0 覺不必特意調整手法：正常打不會超過「噩夢」疊層上限。",
+    "zh-tw": "0 覺不必特意調整手法：正常打不會超過「惡夢」疊層上限。",
     "en": "At Awakening 0 there is no need to adjust your play: normal play never exceeds Nightmare's stack cap.",
     "ja": "覚醒0では操作を特に調整しなくてよい。普通に戦えば「悪夢」のスタック上限を超えない。",
     "ko": "각성 0에서는 조작을 따로 바꿀 필요가 없다. 평소대로 싸우면 「악몽」 중첩 상한을 넘지 않는다.",
@@ -6284,7 +6284,7 @@
    "topic": "play",
    "at": 728,
    "text": {
-    "zh-tw": "有覺醒 3 與 4 後可多用近戰模組：近戰第 5 段攻擊段數更多，每段都掛一層「噩夢」，更適合結算。",
+    "zh-tw": "有覺醒 3 與 4 後可多用近戰模組：近戰第 5 段攻擊段數更多，每段都掛一層「惡夢」，更適合結算。",
     "en": "With Awakenings 3 and 4, use melee mode more: its fifth Basic Attack has more hits, each applying a Nightmare stack, so it settles more.",
     "ja": "覚醒3と4があれば近接モードを多めに使う。近接の5段目はヒット数が多く、各ヒットで「悪夢」を1スタック付けるので清算に向く。",
     "ko": "각성 3과 4가 있으면 근접 모드를 더 쓴다. 근접 5타는 타수가 많고 타마다 「악몽」을 1중첩 걸어 정산에 유리하다.",
@@ -9602,11 +9602,11 @@
    "topic": "play",
    "at": 95,
    "text": {
-    "zh-tw": "放完常態技能先切一次隊友：既能觸發環合，也能用隊友的支援技能順帶命中標記，打出協同攻擊。",
+    "zh-tw": "放完常態技能先切一次隊友：既能觸發環合，也能用隊友的援護技順帶命中標記，打出協同攻擊。",
     "en": "After her normal Skill, swap to a teammate once: it sets off the Esper Cycle, and the teammate's Support Skill hits the mark and draws coordinated attacks.",
     "ja": "通常スキルの後にいったん味方に替える。異能連環を起こせるうえ、味方のサポートスキルがマークに当たって連携攻撃が出る。",
     "ko": "일반 상태 스킬 뒤에 한 번 동료로 바꾼다. 에스퍼 사이클을 일으키고, 동료의 서포트 스킬이 표식에 맞아 협동 공격이 나간다.",
-    "zh-cn": "放完常态技能先切一次队友：既能触发环合，也能用队友的支援技能顺带命中标记，打出协同攻击。"
+    "zh-cn": "放完常态技能先切一次队友：既能触发环合，也能用队友的援护技顺带命中标记，打出协同攻击。"
    }
   },
   {

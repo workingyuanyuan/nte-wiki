@@ -8,7 +8,7 @@ aliases:
   - 엘림 아카이브
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -32,7 +32,7 @@ sources:
 | 3 | ワンポイントアドバイス！ | なし |
 | 4 | 都市伝説のレトロゲーム | なし |
 | 5 | 『ネバーランドより』概要 | なし |
-| 6 | 情報技術ミニ講座 | なし |
+| 6 | 情報技術ミニ講座 | [Exe](/ja/characters/exe/) |
 
 ## 詳細情報
 

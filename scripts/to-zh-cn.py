@@ -9,7 +9,8 @@
 # Then run pipeline/build_pages.py, which puts the official Simplified game text into the
 # archive and voice line pages and the Outfits tables, and writes the lists of those pages
 # (characters/archives.md, characters/voices.md), the anomaly pages
-# (anomalies/) and the item and achievement lists (items/) from their records in every language.
+# (anomalies/), the item and achievement lists (items/) and systems/life-skills from their records
+# in every language.
 # OpenCC's phrase mode (tw2sp) is not used: it rewrites game terms (支援技能, 角色資料).
 
 import glob
@@ -27,7 +28,20 @@ root = sys.argv[1] if len(sys.argv) > 1 else 'src/content/docs'
 # brings in a new Taiwan term or a name that the two services write differently.
 VOC = [
     # Names that differ between the Taiwan and the Simplified Chinese notices
-    ('掏方斯記', '淘方斯记'), ('末班公車之夜', '末班公交车之夜'), ('神秘鈕扣', '神秘纽扣'),
+    ('掏方斯記', '淘方斯记'), ('末班公車之夜', '末班公交车之夜'), ('神秘鈕扣', '神秘纽扣'), ('鈕扣商店', '纽扣商店'),
+    ('不曾想像的未來', '不曾想象的未来'), ('電子螢幕', '电子屏幕'),
+    ('惡夢週目', '噩梦周目'),
+    ('線上對戰', '在线对战'), ('「螢幕之外」', '「荧幕之外」'),
+    ('浮冰電影票', '浮冰影券'), ('薄荷的金鑰', '薄荷的密钥'),
+    # Skill and Awakening names whose Taiwan text (NTE_Assets zh-Hant) differs in wording from the Simplified game text
+    ('適當惡趣味', '适度恶趣味'), ('渡惡', '度恶'), ('適度上班', '适度上工'), ('鐵騎快遞', '铁骑速递'), ('店長威勢', '店主威势'),
+    ('無意識回應', '无意识响应'), ('起床氣載入中', '起床气加载中'), ('惡夢', '噩梦'), ('終局清帳', '终局清账'),
+    ('井然有序的待辦', '秩序井然的待办'), ('天才轉校生報到', '天才转校生报道'), ('訪問回應超時', '访问响应超时'),
+    ('煙火，悄然無聲', '烟花，悄然无声'), ('耳機裡的底噪', '耳机里的底噪声'),
+    # Arc and material names whose Taiwan text (everness.info, NTE_Assets zh-Hant) differs in wording from the Simplified game text
+    ('休假日', '休息日'), ('光波暈眩，迷走狂歡', '光波眩晕，迷走狂欢'), ('上膛騎士火星塞', '上膛骑士火花塞'),
+    ('水月色Pick', '水月色拨片'), ('名為炫耀的裙擺', '名为炫耀的裙袂'), ('液態夢試用包', '液态梦试用装'),
+    ('液態夢旅行組', '液态梦旅行装'),
     # Wording
     ('簡訊對話', '消息对话'), ('預先下載', '预下载'), ('永久販售', '永久在售'), ('販售', '出售'),
     ('攝影機', '摄像机'), ('機車', '摩托车'), ('儲存格', '单元格'), ('選單列', '菜单栏'),
@@ -37,7 +51,8 @@ VOC = [
     ('64 位元', '64 位'), ('記憶體', '内存'), ('字元', '字符'), ('電子信箱', '电子邮箱'),
     ('無須課金', '无须付费'), ('連線', '联机'), ('台港澳', '港澳台'), ('洋裝', '连衣裙'),
     ('計畫', '计划'), ('網路', '网络'), ('型態', '形态'), ('暫存空間', '临时空间'),
-    ('滑翔翼造型', '滑翔翼皮肤'),
+    ('滑翔翼造型', '滑翔翼皮肤'), ('危險委託', '高危委托'),
+    ('檢舉', '举报'), ('計程車', '出租车'),
 ]
 
 # The names page quotes Traditional Chinese names in its prose; put them back after conversion.
@@ -46,6 +61,22 @@ NAMES_FIX = [
     ('光、灵、咒、魂出自港澳台服', '光、靈、咒、魂出自港澳台服'),
     ('繁体中文栏位依港澳台服为准，简体中文栏位依', '繁体中文一栏以港澳台服为准，简体中文一栏以'),
 ]
+
+
+# Japanese in a zh-tw table is written in Japanese script and never converted: a cell segment
+# "日文：..." (the Japanese voice actors of the Profile table, 長縄まりあ, 長谷川育美), and the
+# language's own name 日本語. KANA_RUN finds the Japanese runs that the check in page() looks for.
+JA_SEGMENT = re.compile(r'日文：[^；|]+|日本語')
+KANA_RUN = re.compile(r'[\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*[\u3041-\u3096\u30a1-\u30fa\u30fc][\u3005\u4e00-\u9fff\u3041-\u3096\u30a1-\u30fa\u30fc]*')
+
+
+def conv_keep_ja(s):
+    """conv(), except for the Japanese segments of the line."""
+    out, at = [], 0
+    for m in JA_SEGMENT.finditer(s):
+        out += [conv(s[at:m.start()]), m.group(0)]
+        at = m.end()
+    return ''.join(out) + conv(s[at:])
 
 
 def conv(s):
@@ -102,8 +133,13 @@ def page(src, rel):
     else:
         if '```' in body:
             sys.exit(f'{rel}: code blocks are not handled; keep them unconverted before using them')
-        body = conv(body)
+        body = '\n'.join(conv_keep_ja(l) if l.startswith('|') else conv(l) for l in body.split('\n'))
     body = body.replace('/zh-tw/', '/zh-cn/')
+    # Every Japanese run of the zh-tw page (kana with the kanji around it; not the middle dot ・,
+    # which Chinese names use too) is still in the output.
+    for run in sorted(set(KANA_RUN.findall(text.split('\n---\n', 1)[1]))):
+        if run not in body:
+            sys.exit(f'{rel}: the Japanese text "{run}" was converted; keep it with JA_SEGMENT')
 
     dst = os.path.join(root, 'zh-cn', rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -115,7 +151,7 @@ if __name__ == '__main__':
     files = sorted(glob.glob(base + '/**/*.md', recursive=True))
     # Archive pages carry each language's own game text; pipeline/build_pages.py writes the
     # Simplified Chinese ones from the Simplified game data, so they are not converted here.
-    files = [f for f in files if not re.search(r'/characters/[^/]+/(archive|voice)\.md$|/characters/(archives|voices)\.md$|/anomalies/|/items/|/community/', f)]
+    files = [f for f in files if not re.search(r'/characters/[^/]+/(archive|voice)\.md$|/characters/(archives|voices)\.md$|/anomalies/|/items/|/community/|/systems/(index|life-skills)\.md$', f)]
     for f in files:
         page(f, os.path.relpath(f, base))
     print(len(files), 'pages written to', os.path.join(root, 'zh-cn'))

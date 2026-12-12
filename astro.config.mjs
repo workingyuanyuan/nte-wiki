@@ -6,8 +6,9 @@ import starlightLinksValidator from 'starlight-links-validator';
 import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
-import { hastBase, hastTableBody, hastFootnotes } from './src/lib/hast-base.mjs';
+import { hastBase, hastTableBody, hastShortColumns, hastFootnotes } from './src/lib/hast-base.mjs';
 import { readFileSync } from 'node:fs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 // The character guide pages of the community section, in the character list's order (pipeline/build_community.py writes it).
 const GUIDES = JSON.parse(readFileSync(new URL('./src/community-guides.json', import.meta.url), 'utf-8'));
@@ -17,7 +18,7 @@ export default defineConfig({
 	base: BASE || undefined,
 	trailingSlash: 'always',
 	// Content links are written without the sub-path; this adds it in the HTML.
-	markdown: { processor: satteri({ hastPlugins: [hastBase, hastTableBody, hastFootnotes] }) },
+	markdown: { processor: satteri({ hastPlugins: [hastBase, hastTableBody, hastShortColumns, hastFootnotes] }) },
 	integrations: [
 		// Added here so that it takes options; Starlight then leaves its own copy out.
 		sitemap(sitemapOptions()),
@@ -57,12 +58,21 @@ export default defineConfig({
 					label: 'Systems and names',
 					translations: { 'zh-TW': '系統與名稱', 'zh-CN': '系统与名称', ja: 'システムと名前', ko: '시스템과 이름' },
 					items: [
+						{ slug: 'systems' },
 						{ slug: 'systems/boards' },
 						{ slug: 'systems/esper-cycles' },
+						{ slug: 'systems/combat' },
 						{ slug: 'systems/arcs' },
 						{ slug: 'systems/consoles' },
 						{ slug: 'systems/progression' },
+						{ slug: 'systems/affection' },
+						{ slug: 'systems/exploration' },
+						{ slug: 'systems/bosses' },
+						{ slug: 'systems/endgame' },
+						{ slug: 'systems/minigames' },
+						{ slug: 'systems/life-skills' },
 						{ slug: 'systems/vehicles' },
+						{ slug: 'systems/sea-angler-bagel' },
 						{ slug: 'systems/properties' },
 						{ slug: 'systems/platforms' },
 						{ slug: 'names' },
@@ -98,5 +108,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });

@@ -303,5 +303,600 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1075"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Collaboration</>",
+       "zh-cn": "<Title>普通攻击：分工合作</>",
+       "ja": "<Title>通常攻撃：共同さぎょう</>",
+       "ko": "<Title>일반 공격: 분업 협동</>",
+       "zh-tw": "普通攻擊：分工合作"
+      },
+      "brief": {
+       "en": "Deals Anima DMG. Builds up Imagination on hit.",
+       "zh-cn": "造成灵属性异能伤害，命中积攒「臆想」。",
+       "ja": "霊異能ダメージを与え、命中時に「白昼夢」を獲得する。",
+       "ko": "령속성 이능력 피해를 주고, 명중 시 「망상」을 축적한다.",
+       "zh-tw": "造成靈屬性異能傷害，命中累積「臆想」。"
+      },
+      "full": {
+       "en": "Summons lambs to perform up to 5 consecutive attacks, dealing <Ling>Anima DMG</>. Builds up <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> when attacks hit.",
+       "zh-cn": "伊洛伊召唤小羊们，进行至多五段的连续攻击，造成<Ling>灵属性异能伤害</>。攻击命中时积攒<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>。",
+       "ja": "イロヒが子羊たちを召喚し、最大5段の連続攻撃を行い、<Ling>霊異能ダメージ</>を与える。命中すると、<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を獲得する。",
+       "ko": "일로이가 양들을 소환하여 최대 5단 연속 공격을 가해 <Ling>령속성 이능력 피해</>를 준다. 공격 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 축적한다.",
+       "zh-tw": "伊洛伊召喚小羊們，進行至多五段的連續攻擊，造成靈屬性異能傷害。攻擊命中時累積「臆想」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Collaboration",
+       "zh-cn": "分工合作",
+       "ja": "共同さぎょう",
+       "ko": "분업 협동",
+       "zh-tw": "分工合作"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Daydream</>",
+       "zh-cn": "<Title>普通攻击：白日梦</>",
+       "ja": "<Title>通常攻撃：まどろみの刻</>",
+       "ko": "<Title>일반 공격: 백일몽</>",
+       "zh-tw": "普通攻擊：白日夢"
+      },
+      "brief": {
+       "en": "Hold to charge up, consuming Imagination to launch up to 3 instances of attack, dealing <Ling>Anima DMG</>.\nHold to charge up during Reflexive Response, Support Skill, Redirect Skill, and Ultimate, consuming Imagination to unleash the 3rd attack, dealing <Ling>Anima DMG</>.",
+       "zh-cn": "长按蓄力消耗「臆想」发动至多三段的攻击，造成<Ling>灵属性异能伤害</>。\n「无意识响应」、「援护技」、「变轨技能」、「极轨终结」期间长按蓄力消耗「臆想」发动第三段攻击，造成<Ling>灵属性异能伤害</>。",
+       "ja": "長押しチャージで「白昼夢」を消費し、最大3段の攻撃を発動して<Ling>霊異能ダメージ</>を与える。\n「無意識の応答」、「サポートスキル」、「バイレールスキル」、「EXレール終結」中に長押しチャージすると、「白昼夢」を消費して3段目の攻撃を発動し、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "길게 누르면 일로이가 「망상」을 소모해 차지를 한다. 차지 정도에 따라 최대 3단 공격을 발동해 <Ling>령속성 이능력 피해</>를 준다.\n「무의식적 반응」, 「서포트 스킬」, 「바이레일 스킬」, 「울티메이트」 기간 동안 길게 누르면 「망상」을 소모해 3단계 공격을 바로 발동해 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "長按蓄力消耗「臆想」發動至多三段的攻擊，造成靈屬性異能傷害。\n「無意識回應」、「援護技」、「變軌技能」、「極軌終結」期間長按蓄力消耗「臆想」發動第三段攻擊，造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold Basic Attack to charge up, consuming <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> based on the charge duration to unleash up to 3 instances of Daydream, dealing <Ling>Anima DMG</>.\nHold Basic Attack during Reflexive Response, Bang!, Future Self Continuity, and 3.8-Billion-Year Mirage, consuming <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> to unleash the 3rd instance of Daydream, dealing <Ling>Anima DMG</>.",
+       "zh-cn": "长按普通攻击，伊洛伊消耗<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>进行蓄力，根据蓄力程度，发动至多三段的「普通攻击：白日梦」，造成<Ling>灵属性异能伤害</>。\n「无意识响应」、「援护技：砰！」、「变轨技能：未来自我连续性假设」、「极轨终结：三十八亿年的海市蜃楼」期间长按普通攻击，伊洛伊消耗<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>可直接发动第三段的「普通攻击：白日梦」，造成<Ling>灵属性异能伤害</>。",
+       "ja": "通常攻撃を長押しすると<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を消費して力を溜め、チャージ度合いに応じて最大3段の「通常攻撃：まどろみの刻」を繰り出し、<Ling>霊異能ダメージ</>を与える。\n「無意識の応答」、「サポートスキル：バンッ！」、「バイレールスキル：自己連続性の仮説」、「EXレール終結：38億年の蜃気楼」の発動中に通常攻撃を長押しすると、イロヒは<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を消費して「通常攻撃：まどろみの刻」の3段目を直接発動し、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "일반 공격 버튼을 길게 누르면 일로이가 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 소모해 차지를 한다. 차지 정도에 따라 최대 3단 「일반 공격: 백일몽」을 발동해 <Ling>령속성 이능력 피해</>를 준다.\n「무의식적 반응」, 「서포트 스킬: 펑!」, 「바이레일 스킬: 미래 자기 연속성 가설」, 「울티메이트: 38억 년의 신기루」 기간 동안 일반 공격을 길게 누르면 일로이가 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 소모해 3단계 「일반 공격: 백일몽」을 바로 발동해 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "長按普通攻擊，伊洛伊消耗「臆想」進行蓄力，根據蓄力程度，發動至多三段的「普通攻擊：白日夢」，造成靈屬性異能傷害。\n「無意識回應」、「援護技：砰！」、「變軌技能：未來自我連續性假設」、「極軌終結：三十八億年的海市蜃樓」期間長按普通攻擊，伊洛伊消耗「臆想」可直接發動第三段的「普通攻擊：白日夢」，造成靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Daydream",
+       "zh-cn": "白日梦",
+       "ja": "まどろみの刻",
+       "ko": "백일몽",
+       "zh-tw": "白日夢"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Lucid Dream</>",
+       "zh-cn": "<Title>普通攻击：清明梦</>",
+       "ja": "<Title>通常攻撃：明晰夢</>",
+       "ko": "<Title>일반 공격: 자각몽</>",
+       "zh-tw": "普通攻擊：清明夢"
+      },
+      "brief": {
+       "en": "Hold Basic Attack again after using Daydream to consume Imagination and deal <Ling>Anima DMG</>.",
+       "zh-cn": "「普通攻击：白日梦」后再次长按普攻，消耗「臆想」造成<Ling>灵属性异能伤害</>。",
+       "ja": "「通常攻撃：まどろみの刻」を発動後、さらに通常攻撃を長押しすると、「白昼夢」を消費して<Ling>霊異能ダメージ</>を与える。",
+       "ko": "「일반 공격: 백일몽」 후 다시 일반 공격을 길게 누르면 「망상」을 소모해 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "「普通攻擊：白日夢」後再次長按普攻，消耗「臆想」造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold Basic Attack again after Iroi uses Basic Attack: Daydream to consume <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</>, summoning Morpheus to unleash sustained fire that deals <Ling>Anima DMG</>.",
+       "zh-cn": "在伊洛伊发动「普通攻击：白日梦」后，再次长按普攻，消耗<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>，召唤莫尔甫斯发动长时间的连续射击，造成<Ling>灵属性异能伤害</>。",
+       "ja": "「通常攻撃：まどろみの刻」を発動後、さらに通常攻撃を長押しして<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を消費すると、モルペウスを召喚して長時間の連続射撃を行い、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "일로이가 「일반 공격: 백일몽」 발동 후, 다시 일반 공격을 길게 누르면 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 소모해 모르페우스를 소환한다. 긴 시간 동안 연속 사격을 하며 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "在伊洛伊發動「普通攻擊：白日夢」後，再次長按普攻，消耗「臆想」，召喚莫爾甫斯發動長時間的連續射擊，造成靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Lucid Dream",
+       "zh-cn": "清明梦",
+       "ja": "明晰夢",
+       "ko": "자각몽",
+       "zh-tw": "清明夢"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Wakey-Wakey</>",
+       "zh-cn": "<Title>普通攻击：起床时间</>",
+       "ja": "<Title>通常攻撃：目覚めの鐘</>",
+       "ko": "<Title>일반 공격: 기상 시간</>",
+       "zh-tw": "普通攻擊：起床時間"
+      },
+      "brief": {
+       "en": "Deals Anima DMG. Builds up Imagination on hit.",
+       "zh-cn": "造成灵属性异能伤害，命中积攒「臆想」。",
+       "ja": "霊異能ダメージを与え、命中時に「白昼夢」を獲得する。",
+       "ko": "령속성 이능력 피해를 주고, 명중 시 「망상」을 축적한다.",
+       "zh-tw": "造成靈屬性異能傷害，命中累積「臆想」。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing 1 instance of <Ling>Anima DMG</> to an area upon impact. Increases DMG based on fall height by up to 100%. Builds up <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> on hit.",
+       "zh-cn": "伊洛伊滞空时点按普攻，落地后造成1次范围性的<Ling>灵属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。攻击命中时积攒<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>。",
+       "ja": "イロヒが滞空時に通常攻撃を押すと、着地時に<Ling>霊異能</>の範囲ダメージを1回与える。落下高度に応じてダメージが最大+100％まで増加する。攻撃命中時に<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を獲得する。",
+       "ko": "일로이가 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Ling>령속성 이능력 피해</>를 1회 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다. 공격 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 축적한다.",
+       "zh-tw": "伊洛伊滯空時點按普攻，落地後造成1次範圍性的靈屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。攻擊命中時累積「臆想」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Wakey-Wakey",
+       "zh-cn": "起床时间",
+       "ja": "目覚めの鐘",
+       "ko": "기상 시간",
+       "zh-tw": "起床時間"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Reflexive Response</>",
+       "zh-cn": "<Title>无意识响应</>",
+       "ja": "<Title>無意識の応答</>",
+       "ko": "<Title>무의식적 반응</>",
+       "zh-tw": "無意識回應"
+      },
+      "brief": {
+       "en": "Deals Anima DMG. Builds up Imagination on hit.",
+       "zh-cn": "造成灵属性异能伤害，命中积攒「臆想」。",
+       "ja": "霊異能ダメージを与え、命中時に「白昼夢」を獲得する。",
+       "ko": "령속성 이능력 피해를 주고, 명중 시 「망상」을 축적한다.",
+       "zh-tw": "造成靈屬性異能傷害，命中累積「臆想」。"
+      },
+      "full": {
+       "en": "Triggers when using Basic Attack: Collaboration after a Critical Dodge. Throws Morpheus at the target, dealing 1 instance of <Ling>Anima DMG</> and reducing Break. Builds up <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> on hit.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：分工合作」触发。伊洛伊将莫尔甫斯向目标扔去，造成1次<Ling>灵属性异能伤害</>并额外扣除一定倾陷值。攻击命中时积攒<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>。",
+       "ja": "極限回避後に「通常攻撃：共同さぎょう」を使用すると発動。モルペウスをターゲットに投げつけて<Ling>霊異能ダメージ</>を1回与え、一定のブレイク耐性を削る。命中すると<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を獲得する。",
+       "ko": "극한 회피 후 「일반 공격: 분업 협동」을 시전하면 발동된다. 일로이가 모르페우스를 목표에게 던져 <Ling>령속성 이능력 피해</>를 1회 주고, 추가로 붕괴 수치를 차감한다. 공격 명중 시 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 축적한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：分工合作」觸發。伊洛伊將莫爾甫斯向目標扔去，造成1次靈屬性異能傷害並額外扣除一定傾陷值。攻擊命中時累積「臆想」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Reflexive Response",
+       "zh-cn": "无意识响应",
+       "ja": "無意識の応答",
+       "ko": "무의식적 반응",
+       "zh-tw": "無意識回應"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Self-Identity Extension</>",
+       "zh-cn": "<Title>自我认同延伸</>",
+       "ja": "<Title>自己同一性の拡張</>",
+       "ko": "<Title>자아정체성 확장</>",
+       "zh-tw": "自我認同延伸"
+      },
+      "brief": {
+       "en": "Self-Identity Extension\nPress to activate. Heals all team members, grants them an ATK bonus, deals <Ling>Anima DMG</>, pulls enemies in, and builds up Imagination.\n\nFuture Self Continuity\nHold to activate. While in combat, causes 3 allies to enter the Regression state and assist in battle.\n\nPassive:\nFallen allies enter the Regression state while Iroi is on the team and in combat.\nBuilds up Imagination when any fallen ally enters the Regression state.",
+       "zh-cn": "自我认同延伸\n点按发动，治疗全队并提供攻击增益，同时造成<Ling>灵属性异能伤害</>，吸附敌人，并积攒「臆想」。\n\n未来自我连续性假设\n长按发动，战斗状态下使3名队友进入「退行」状态协助战斗。\n\n被动\n伊洛伊在队伍中且处于战斗状态时，其他队友死亡后将进入「退行」状态。\n任意队友死亡进入「退行」状态时，积攒「臆想」。",
+       "ja": "自己同一性の拡張\n押して発動。チーム全員を治療して、攻撃バフを付与する。同時に<Ling>霊異能ダメージ</>を与えて敵を引き寄せ、「白昼夢」を獲得する。\n\n自己連続性の仮説\n長押しで発動。戦闘中、仲間3人を「トランス」にして戦闘をサポートさせる。\n\nパッシブ\nイロヒがチームに編成され、かつ戦闘状態にある場合、戦闘不能になった仲間は「トランス」になる。\n仲間が戦闘不能となって「トランス」に入る時、「白昼夢」を獲得する。",
+       "ko": "자아정체성 확장\n누르면 발동한다. 파티 전체를 치료하고 공격 버프를 준다. 동시에 <Ling>령속성 이능력 피해</>를 주고 적을 끌어당기며, 「망상」을 축적한다.\n\n미래 자기 연속성 가설\n길게 누르면 발동한다. 전투 상태에서 팀원 3명을 「퇴행」 상태로 만들어 전투를 돕게 한다.\n\n패시브\n일로이가 파티에 있고 전투 중일 때, 다른 팀원은 사망 후 「퇴행」 상태가 된다.\n임의의 팀원이 사망해 「퇴행」 상태가 되면 「망상」을 축적한다.",
+       "zh-tw": "自我認同延伸\n點按發動，治療全隊並提供攻擊增益，同時造成靈屬性異能傷害，吸附敵人，並累積「臆想」。\n\n未來自我連續性假設\n長按發動，戰鬥狀態下使3名隊友進入「退行」狀態協助戰鬥。\n\n被動\n伊洛伊在隊伍中且處於戰鬥狀態時，其他隊友死亡後將進入「退行」狀態。\n任意隊友死亡進入「退行」狀態時，累積「臆想」。"
+      },
+      "full": {
+       "en": "Press to activate. Summons lambs to heal all team members once and grant them an ATK bonus based on Iroi’s Base ATK.\nSummons three lambs to attack respectively, dealing <Ling>Anima DMG</> and pulling in nearby enemies.\nUsing this skill builds up <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</>.",
+       "zh-cn": "点按发动。伊洛伊召唤小羊们对全队进行一次治疗，并为全队提供基于伊洛伊基础攻击力的攻击增益。\n与此同时，三只小羊分别进行攻击，造成<Ling>灵属性异能伤害</>，并吸附附近范围内的敌人。\n使用技能可积攒<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>。",
+       "ja": "押して発動。子羊たちを召喚してチーム全員を1回治療し、さらに自身の基礎攻撃力に基づく攻撃バフをチーム全員に付与する。\n同時に3匹の子羊がそれぞれ攻撃を行い、<Ling>霊異能ダメージ</>を与え、一定範囲内の敵を引き寄せる。\nスキル使用時に<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を獲得できる。",
+       "ko": "누르면 발동한다. 일로이가 소환한 양들이 파티 전체를 1회 치료하고, 파티 전체에 일로이의 기본 공격력에 기반해 공격 버프를 준다.\n이와 동시에, 3마리의 양이 각각 공격을 가해 <Ling>령속성 이능력 피해</>를 준 뒤 근처 범위 내 적을 끌어당긴다.\n스킬 사용 시 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 축적한다.",
+       "zh-tw": "點按發動。伊洛伊召喚小羊們對全隊進行一次治療，並為全隊提供基於伊洛伊基礎攻擊力的攻擊增益。\n與此同時，三隻小羊分別進行攻擊，造成靈屬性異能傷害，並吸附附近範圍內的敵人。\n使用技能可累積「臆想」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Self-Identity Extension",
+       "zh-cn": "自我认同延伸",
+       "ja": "自己同一性の拡張",
+       "ko": "자아정체성 확장",
+       "zh-tw": "自我認同延伸"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "3.8-Billion-Year Mirage",
+       "zh-cn": "三十八亿年的海市蜃楼",
+       "ja": "38億年の蜃気楼",
+       "ko": "38억 년의 신기루",
+       "zh-tw": "三十八億年的海市蜃樓"
+      },
+      "brief": {
+       "en": "Opens a dream and triggers different effects based on the amount of Imagination built up.\nBelow threshold: Continuously heals all allies.\nAt threshold: Deals continuous <Ling>Anima DMG</>. Switching to a character in Regression state during the dream revives that character and restores some portion of their HP.\nThe dream ends when Imagination is depleted. The revived character then returns to Regression.\nWhile the dream is active, Imagination cannot be built up, but casting Daydream and Lucid Dream do not consume Imagination.",
+       "zh-cn": "开启梦境，根据「臆想」积攒程度发动不同效果。\n未达积攒阈值：提供持续全体治疗。\n达到积攒阈值：对敌人持续造成<Ling>灵属性异能伤害</>。在此期间如切换至「退行」角色，则复活该角色并回复一定生命值。\n梦境在「臆想」消耗完毕后结束，结束后被复活角色回到「退行」状态。\n梦境期间无法积攒「臆想」，但在此期间使用「普通攻击：白日梦」「普通攻击：清明梦」将不消耗「臆想」。",
+       "ja": "夢の世界を開き、「白昼夢」の獲得量に応じて異なる効果を発動する。\n獲得量が一定に達していない場合：チーム全員を持続的に治療する。\n獲得量が一定に達している場合：敵に持続的に<Ling>霊異能ダメージ</>を与える。この期間中、「トランス」中のキャラに切り替えると、そのキャラを一時的に復活させ、一定量のHPを回復する。\n「白昼夢」を消費し尽くすと夢の世界は終了し、復活していたキャラは再び「トランス」に戻る。\n夢の世界が開いている間、「白昼夢」を獲得することはできないが、この間に「通常攻撃：まどろみの刻」「通常攻撃：明晰夢」を使用しても「白昼夢」は消費されない。",
+       "ko": "꿈을 열어 「망상」의 축적 정도에 따라 서로 다른 효과를 발동한다.\n임계치보다 낮은 경우: 파티 전체를 지속적으로 치료한다.\n임계치에 도달한 경우: 적에게 지속적으로 <Ling>령속성 이능력 피해</>를 준다. 해당 기간 동안 「퇴행」 캐릭터로 전환 시, 해당 캐릭터를 부활시키고 HP를 일부 회복시킨다.\n「망상」이 모두 소모되면 꿈이 종료되고 부활했던 캐릭터는 다시 「퇴행」 상태로 돌아간다.\n꿈의 지속 기간 동안 「망상」을 축적할 수 없다. 하지만 해당 기간엔 「일반 공격: 백일몽」, 「일반 공격: 자각몽」으로 「망상」을 소모하지 않는다.",
+       "zh-tw": "開啟夢境，根據「臆想」累積程度發動不同效果。\n未達累積閾值：提供持續全體治療。\n達到累積閾值：對敵人持續造成靈屬性異能傷害。在此期間如切換至「退行」角色，則復活該角色並恢復一定生命值。\n夢境在「臆想」消耗完畢後結束，結束後被復活角色回到「退行」狀態。\n夢境期間無法累積「臆想」，但在此期間使用「普通攻擊：白日夢」「普通攻擊：清明夢」將不消耗「臆想」。"
+      },
+      "full": {
+       "en": "Return to the first dream. Opens the gate to a dream and triggers different effects based on the amount of <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> built up.\nIf Imagination has not reached the required threshold: Iroi opens the Dream of the Horned Gate, continuously healing all allies.\nIf Imagination has reached the required threshold: Iroi opens the Dream of the Ivory Gate, continuously healing all allies and dealing <Ling>Anima DMG</> to enemies inside the dream. During this time, press and hold the avatar of a team member in the <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">Regression</> state to temporarily revive them and restore a portion of their HP. This effect can revive up to 1 character during each dream.\nThe dream continuously consumes <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</>. When Imagination is depleted, the dream ends, and the revived character returns to the <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">Regression</> state.\nWhile the dream is active, <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</> cannot be built up, but casting Daydream and Lucid Dream do not consume <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</>.",
+       "zh-cn": "回到最初的梦境中去吧。伊洛伊开启梦境的大门，根据<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>积攒程度，发动不同效果。\n若「臆想」未积攒到阈值：伊洛伊开启牛角门的梦境，梦境期间提供持续全体治疗。\n若「臆想」已积攒到阈值：伊洛伊开启象牙门的梦境，梦境期间提供持续全体治疗，并对身处其中的敌人持续造成<Ling>灵属性异能伤害</>。在此期间长按<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">「退行」</>状态角色头像，则在梦境期间暂时复活该角色并回复一定生命值（期间最多只能复活1名角色）。\n梦境期间持续消耗<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>，消耗完毕后梦境结束，被复活的角色将回到<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">「退行」</>状态。\n梦境期间无法积攒<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>，但在此期间使用「普通攻击：白日梦」「普通攻击：清明梦」将不消耗<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>。",
+       "ja": "最初の夢の世界に帰りましょう。夢の世界の扉を開き、<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>の獲得量に応じて異なる効果を発動する。\n「白昼夢」の獲得量が一定に達していない場合：角の門の夢を開き、夢の世界が開いている間、チーム全員を持続的に治療する。\n「白昼夢」の獲得量が一定に達している場合：象牙の門の夢を開き、夢の世界が開いている間、チーム全員を持続的に治療する。また、その中にいる敵に持続的に<Ling>霊異能ダメージ</>を与える。この期間中、<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">「トランス」</>のキャラのアイコンを長押しすると、夢の世界が開いている間のみ、そのキャラを一時的に復活させ、一定量のHPを回復する（この期間中に復活できるキャラは最大1人まで）。\n夢の世界は持続的に<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を消費し、消費し尽くすと夢の世界は終了し、復活していたキャラは再び<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">「トランス」</>に戻る。\n夢の世界が開いている間、<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を獲得することはできないが、この間に「通常攻撃：まどろみの刻」「通常攻撃：明晰夢」を使用しても<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>は消費されない。",
+       "ko": "최초의 꿈속으로 돌아가라. 일로이가 꿈의 문을 열어 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>의 축적 정도에 따라 서로 다른 효과를 발동한다.\n축적된 「망상」이 임계치보다 낮은 경우: 일로이가 소뿔문 너머의 꿈을 열어 꿈의 지속 기간 동안 파티 전체를 지속적으로 치료한다.\n축적된 「망상」이 임계치에 도달한 경우: 일로이가 상아문 너머의 꿈을 열어, 꿈의 지속 기간 동안 파티 전체를 지속적으로 치료하고, 꿈 안의 적에게 지속적으로 <Ling>령속성 이능력 피해</>를 준다. 해당 기간 동안 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">「퇴행」</> 상태의 캐릭터 프로필을 길게 누르면, 꿈의 지속 시간 동안 해당 캐릭터를 잠시 부활시키고 HP를 일부 회복시킨다.(해당 기간 동안 최대 1명 부활 가능)\n꿈의 지속 기간 동안 지속적으로 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 소모하며, 모두 소모되면 꿈이 종료되고 부활했던 캐릭터는 다시 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes2\">「퇴행」</> 상태로 돌아간다.\n꿈의 지속 기간 동안 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 축적할 수 없다. 하지만 해당 기간엔 「일반 공격: 백일몽」, 「일반 공격: 자각몽」으로 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 소모하지 않는다.",
+       "zh-tw": "回到最初的夢境中去吧。伊洛伊開啟夢境的大門，根據「臆想」累積程度，發動不同效果。\n若「臆想」未累積到閾值：伊洛伊開啟牛角門的夢境，夢境期間提供持續全體治療。\n若「臆想」已累積到閾值：伊洛伊開啟象牙門的夢境，夢境期間提供持續全體治療，並對身處其中的敵人持續造成靈屬性異能傷害。在此期間長按「退行」狀態角色頭像，則在夢境期間暫時復活該角色並恢復一定生命值（期間最多只能復活1名角色）。\n夢境期間持續消耗「臆想」，消耗完畢後夢境結束，被復活的角色將回到「退行」狀態。\n夢境期間無法累積「臆想」，但在此期間使用「普通攻擊：白日夢」「普通攻擊：清明夢」將不消耗「臆想」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "3.8-Billion-Year Mirage",
+       "zh-cn": "三十八亿年的海市蜃楼",
+       "ja": "38億年の蜃気楼",
+       "ko": "38억 년의 신기루",
+       "zh-tw": "三十八億年的海市蜃樓"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Bang!",
+       "zh-cn": "砰！",
+       "ja": "バンッ！",
+       "ko": "펑!",
+       "zh-tw": "砰！"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</> and heals all team members, building up Imagination.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>并治疗全体友方角色，同时积攒「臆想」。",
+       "ja": "<Ling>霊異能ダメージ</>を与え、チーム全員を治療すると同時に「白昼夢」を獲得する。",
+       "ko": "<Ling>령속성 이능력 피해</>를 주고 전체 아군 캐릭터들을 치료하는 동시에 「망상」을 축적한다.",
+       "zh-tw": "造成靈屬性異能傷害並治療全體友方角色，同時累積「臆想」。"
+      },
+      "full": {
+       "en": "Just in time! Picks up Morpheus and strikes forward, dealing 1 instance of <Ling>Anima DMG</>, healing all team members, and building up <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">Imagination</>.",
+       "zh-cn": "及时赶到！伊洛伊抱起莫尔甫斯向前方发动攻击，造成1次<Ling>灵属性异能伤害</>，治疗全体友方角色，同时积攒<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「臆想」</>。",
+       "ja": "間に合いました！モルペウスを抱きかかえて前方へ攻撃を放ち、<Ling>霊異能ダメージ</>を1回与え、チーム全員を治療すると同時に、<hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「白昼夢」</>を獲得する。",
+       "ko": "늦지 않게 도착! 일로이가 모르페우스를 안아 들고 전방에 공격을 가해 <Ling>령속성 이능력 피해</>를 1회 주고, 전체 아군 캐릭터들을 치료하는 동시에 <hot textstyle=\"TextEXPL\" param=\"nouns&OneiroiRes1\">「망상」</>을 축적한다.",
+       "zh-tw": "及時趕到！伊洛伊抱起莫爾甫斯向前方發動攻擊，造成1次靈屬性異能傷害，治療全體友方角色，同時累積「臆想」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Bang!",
+       "zh-cn": "砰！",
+       "ja": "バンッ！",
+       "ko": "펑!",
+       "zh-tw": "砰！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Mirror Image",
+       "zh-cn": "镜象",
+       "ja": "ミラージュ",
+       "ko": "거울상",
+       "zh-tw": "鏡象"
+      },
+      "brief": {
+       "en": "<TextHLT>Blossom Enhancement</>: Generates a Vita Bud Copy when the current Vita Bud has existed for 3s. This copy cannot duplicate and does not count toward the Vita Bud limit. The copy produces 20 Copied Vita Pistils. Every 0.5s, one Copied Vita Pistil flies toward a target within range and explodes, dealing 37.5% of the original Vita Pistil's DMG.",
+       "zh-cn": "<TextHLT>「创生」强化</>：当前创生株生成3秒后，将额外生成1株「创生株复制体」。复制体消失后不会再次生成复制体，且不计入创生株数量上限。复制体共绽放20朵「复制创生花」；每隔0.5秒，「复制创生花」会飞向射程内的目标并爆炸，每朵造成原「创生花」37.5%的伤害。",
+       "ja": "<TextHLT>「創生」強化</>：現在の創生株が生成されてから3秒後、追加で「創生株複製体」を1株生成する。複製体の消失後は再度生成されず、創生株の最大存在数にもカウントされない。複製体は合計20輪の「複製創生花」を咲かせる。0.5秒ごとに、「複製創生花」が射程内のターゲットに向かって飛んで爆発し、1輪ごとに元の「創生花」の37.5％分のダメージを与える。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 현재 창조의 줄기가 생성되고 3초 후, 추가로 「창조의 줄기 복제체」를 1개 생성한다. 복제체는 소멸 후 다시 복제되지 않으며, 창조의 줄기 수량 상한에 포함되지 않는다. 복제체는 총합 20송이의 「복제 창조의 꽃」을 피워낸다. 0.5초마다 「복제 창조의 꽃」은 사정거리 내의 목표에 날아가서 폭발해 한 송이당 원본 「창조의 꽃」의 37.5%만큼 피해를 준다.",
+       "zh-tw": "「創生」強化：當前創生株生成3秒後，將額外生成1株「創生株複製體」。複製體消失後不會再次生成複製體，且不計入創生株數量上限。複製體共綻放20朵「複製創生花」；每隔0.5秒，「複製創生花」會飛向射程內的目標並爆炸，每朵造成原「創生花」37.5%的傷害。"
+      },
+      "full": {
+       "en": "<TextHLT>Blossom Enhancement</>: Generates a Vita Bud Copy when the current Vita Bud has existed for 3s. This copy cannot duplicate and does not count toward the Vita Bud limit. The copy produces 20 Copied Vita Pistils. Every 0.5s, one Copied Vita Pistil flies toward a target within range and explodes, dealing 37.5% of the original Vita Pistil's DMG.",
+       "zh-cn": "<TextHLT>「创生」强化</>：当前创生株生成3秒后，将额外生成1株「创生株复制体」。复制体消失后不会再次生成复制体，且不计入创生株数量上限。复制体共绽放20朵「复制创生花」；每隔0.5秒，「复制创生花」会飞向射程内的目标并爆炸，每朵造成原「创生花」37.5%的伤害。",
+       "ja": "<TextHLT>「創生」強化</>：現在の創生株が生成されてから3秒後、追加で「創生株複製体」を1株生成する。複製体の消失後は再度生成されず、創生株の最大存在数にもカウントされない。複製体は合計20輪の「複製創生花」を咲かせる。0.5秒ごとに、「複製創生花」が射程内のターゲットに向かって飛んで爆発し、1輪ごとに元の「創生花」の37.5％分のダメージを与える。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 현재 창조의 줄기가 생성되고 3초 후, 추가로 「창조의 줄기 복제체」를 1개 생성한다. 복제체는 소멸 후 다시 복제되지 않으며, 창조의 줄기 수량 상한에 포함되지 않는다. 복제체는 총합 20송이의 「복제 창조의 꽃」을 피워낸다. 0.5초마다 「복제 창조의 꽃」은 사정거리 내의 목표에 날아가서 폭발해 한 송이당 원본 「창조의 꽃」의 37.5%만큼 피해를 준다.",
+       "zh-tw": "「創生」強化：當前創生株生成3秒後，將額外生成1株「創生株複製體」。複製體消失後不會再次生成複製體，且不計入創生株數量上限。複製體共綻放20朵「複製創生花」；每隔0.5秒，「複製創生花」會飛向射程內的目標並爆炸，每朵造成原「創生花」37.5%的傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Mirror Image",
+       "zh-cn": "镜象",
+       "ja": "ミラージュ",
+       "ko": "거울상",
+       "zh-tw": "鏡象"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Sympathetic Nerves",
+       "zh-cn": "交感性神经系统",
+       "ja": "神経同調",
+       "ko": "교감신경계",
+       "zh-tw": "交感性神經系統"
+      },
+      "brief": {
+       "en": "Grants all team members an additional 5% DEF Ignore for 20s when performing healing.",
+       "zh-cn": "伊洛伊在提供治疗时，额外为全队提供5%的无视防御的效果，持续20秒。",
+       "ja": "治療を行う時、追加でチーム全員に敵の防御力を5％無視する効果を付与する（20秒持続）",
+       "ko": "일로이가 치료 시, 추가로 파티 전체에 5%의 방어 무시 효과를 부여한다.(20초 지속)",
+       "zh-tw": "伊洛伊在提供治療時，額外為全隊提供5%的無視防禦的效果，持續20秒。"
+      },
+      "full": {
+       "en": "Grants all team members an additional 5% DEF Ignore for 20s when performing healing.",
+       "zh-cn": "伊洛伊在提供治疗时，额外为全队提供5%的无视防御的效果，持续20秒。",
+       "ja": "治療を行う時、追加でチーム全員に敵の防御力を5％無視する効果を付与する（20秒持続）",
+       "ko": "일로이가 치료 시, 추가로 파티 전체에 5%의 방어 무시 효과를 부여한다.(20초 지속)",
+       "zh-tw": "伊洛伊在提供治療時，額外為全隊提供5%的無視防禦的效果，持續20秒。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Sympathetic Nerves",
+       "zh-cn": "交感性神经系统",
+       "ja": "神経同調",
+       "ko": "교감신경계",
+       "zh-tw": "交感性神經系統"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "95-Million-Year Divide",
+       "zh-cn": "九千五百万年前的分歧",
+       "ja": "9500万年前の分岐",
+       "ko": "9,500만 년 전의 갈림길",
+       "zh-tw": "九千五百萬年前的分歧"
+      },
+      "brief": {
+       "en": "Interacts with small animals in the open world to obtain a random growth item, up to 3 times per day and 999 times in total.",
+       "zh-cn": "在大世界中，伊洛伊与小动物交互，可获得随机养成道具，每日最多获取3次，上限999次。",
+       "ja": "ワールド上で小動物とインタラクトすると、ランダムな育成アイテムを獲得できる。1日最大3回まで、上限は999回。",
+       "ko": "월드에서 일로이가 귀여운 동물들과 상호작용 시 랜덤 육성 아이템을 획득한다. 하루 최대 3회, 상한 999회.",
+       "zh-tw": "在大世界中，伊洛伊與小動物互動，可獲得隨機養成道具，每日最多獲取3次，上限999次。"
+      },
+      "full": {
+       "en": "Interacts with small animals in the open world to obtain a random growth item, up to 3 times per day and 999 times in total.",
+       "zh-cn": "在大世界中，伊洛伊与小动物交互，可获得随机养成道具，每日最多获取3次，上限999次。",
+       "ja": "ワールド上で小動物とインタラクトすると、ランダムな育成アイテムを獲得できる。1日最大3回まで、上限は999回。",
+       "ko": "월드에서 일로이가 귀여운 동물들과 상호작용 시 랜덤 육성 아이템을 획득한다. 하루 최대 3회, 상한 999회.",
+       "zh-tw": "在大世界中，伊洛伊與小動物互動，可獲得隨機養成道具，每日最多獲取3次，上限999次。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "95-Million-Year Divide",
+       "zh-cn": "九千五百万年前的分歧",
+       "ja": "9500万年前の分岐",
+       "ko": "9,500만 년 전의 갈림길",
+       "zh-tw": "九千五百萬年前的分歧"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "OneiroiRes1",
+    "en": {
+     "title": "Imagination",
+     "desc": "How to build up Imagination: Collaboration, Wakey-Wakey, Reflexive Response, Future Self Continuity, Bang!, and any ally entering Regression after falling.\nConsumes Imagination to charge up, unleashing Daydream and Lucid Dream.\nChanges the effects of 3.8-Billion-Year Mirage based on Imagination accumulated. Continuously consumes Imagination during the skill."
+    },
+    "zh-cn": {
+     "title": "臆想",
+     "desc": "可通过多种方式积攒「臆想」：「普通攻击：分工合作」、「普通攻击：起床时间」、「无意识响应」、「变轨技能:未来自我连续性假设」、「援护技：砰！」、任意队友死亡进入「退行」。\n消耗「臆想」进行蓄力，发动「普通攻击：白日梦」、「普通攻击：清明梦」。\n「极轨终结：三十八亿年的海市蜃楼」根据积攒「臆想」程度影响释放效果，期间持续消耗「臆想」。"
+    },
+    "ja": {
+     "title": "白昼夢",
+     "desc": "「白昼夢」は、「通常攻撃：共同さぎょう」「通常攻撃：目覚めの鐘」「無意識の応答」「バイレールスキル：自己連続性の仮説」「サポートスキル：バンッ！」の発動時や、任意の仲間が戦闘不能となって「トランス」に入った時に獲得できる。\n「白昼夢」を消費してチャージを行うと、「通常攻撃：まどろみの刻」や「通常攻撃：明晰夢」を発動できる。\n「EXレール終結：38億年の蜃気楼」は、「白昼夢」の獲得量に応じて異なる効果を発動し、効果時間中は持続的に「白昼夢」を消費する。"
+    },
+    "ko": {
+     "title": "망상",
+     "desc": "「일반 공격: 분업 협동」, 「일반 공격: 기상 시간」, 「무의식적 반응」, 「바이레일 스킬: 미래 자기 연속성 가설」, 「서포트 스킬: 펑!」, 임의의 팀원이 사망하여 「퇴행」 상태에 진입하는 등 다양한 방법으로 「망상」을 축적할 수 있다.\n「망상」을 소모하여 차지를 하고 「일반 공격: 백일몽」, 「일반 공격: 자각몽」을 발동한다.\n「울티메이트: 38억 년의 신기루」는 「망상」 축적 정도가 발동 효과에 영향을 주며, 지속 기간 동안 「망상」을 지속적으로 소모한다."
+    },
+    "zh-tw": {
+     "title": "臆想",
+     "desc": "可通過多種方式累積「臆想」：「普通攻擊：分工合作」、「普通攻擊：起床時間」、「無意識回應」、「變軌技能:未來自我連續性假設」、「援護技：砰！」、任意隊友死亡進入「退行」。\n消耗「臆想」進行蓄力，發動「普通攻擊：白日夢」、「普通攻擊：清明夢」。\n「極軌終結：三十八億年的海市蜃樓」根據累積「臆想」程度影響釋放效果，期間持續消耗「臆想」。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "OneiroiRes2",
+    "en": {
+     "title": "Regression",
+     "desc": "Regression: A state where allied characters are replaced in battle by the lambs Morpheus, Icelos, or Phantasos. Characters in this state are invincible, inherit Iroi's stats, and attack automatically. Characters in this state cannot use Revive Items.\nEach lamb has 3 attack methods:\nMorpheus\nSweet Dreams: Fires an anesthetic needle at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.\nDeep Slumber: Fires multiple anesthetic needles at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.\nSupport Skill: Fires a powerful anesthetic bomb at the target, dealing AoE DMG on hit and triggering the Esper Cycle effect of the corresponding character's attribute. Press Morpheus's avatar to cast. Consumes Iroi's Cycle Energy. Counts as Support Skill DMG.\n\nIcelos\nLittle Prick: Strikes the target with a syringe slash, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.\nDouble Dose: Strikes the target with a whirling syringe dance, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.\nSupport Skill: Launches a syringe-blast attack at the target, dealing AoE DMG on hit and triggering the Esper Cycle effect of the corresponding character's attribute. Press Icelos's avatar to cast. Consumes Iroi's Cycle Energy. Counts as Support Skill DMG.\n\nPhantasos\nLullaby Time: Plays a burst of sound waves at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.\nOff-Key: Plays a beautiful melody at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.\nSupport Skill: Performs a flock concert at the target, dealing AoE DMG on hit and triggering the Esper Cycle effect of the corresponding character's attribute. Press Phantasos's avatar to cast. Consumes Iroi's Cycle Energy. Counts as Support Skill DMG."
+    },
+    "zh-cn": {
+     "title": "退行",
+     "desc": "退行：队友角色由小羊莫尔甫斯/伊刻洛斯/方塔苏斯代为战斗的状态。该状态下的角色无敌，继承伊洛伊的属性，并自动进行攻击。处于此状态下的角色无法使用复活道具。\n每只小羊具备3种攻击方式：\n莫尔甫斯\n再睡会儿：向目标发射一枚麻醉针，命中造成伤害，有冷却。该伤害视为「变轨技能」伤害。\n多睡会儿：向目标发射多枚麻醉针，命中造成伤害，有冷却。该伤害视为「变轨技能」伤害。\n援护技：向目标发射一枚强力麻醉爆弹，命中造成大范围伤害并触发对应角色属性的环合效果（点击莫尔甫斯头像释放，消耗伊洛伊环合值），该伤害视为「援护技」伤害。\n\n伊刻洛斯\n打一针吧：向目标发动针筒斩击，命中造成伤害，有冷却。该伤害视为「变轨技能」伤害。\n多打几针：向目标发动针筒圆舞斩，命中造成伤害，有冷却。该伤害视为「变轨技能」伤害。\n援护技：向目标发动筒气攻击，命中造成大范围伤害并触发对应角色属性的环合效果（点击伊刻洛斯头像释放，消耗伊洛伊环合值），该伤害视为「援护技」伤害。\n\n方塔苏斯\n来听首歌：向目标奏一段音波，命中造成伤害，有冷却。该伤害视为「变轨技能」伤害。\n不好听吗：向目标奏一段美妙旋律，命中造成伤害，有冷却。该伤害视为「变轨技能」伤害。\n援护技：向目标奏一段群羊演唱会，命中造成大范围伤害并触发对应角色属性的环合效果（点击方塔苏斯头像释放，消耗伊洛伊环合值），该伤害视为「援护技」伤害。"
+    },
+    "ja": {
+     "title": "トランス",
+     "desc": "トランス：仲間キャラの代わりに子羊のモルペウス/イケロス/パンタソスが戦闘を行うモード。トランス中のキャラは無敵となり、ステータスを引き継いで自動で攻撃を行う。また、復活アイテムを使用できない。\n各子羊には3種類の攻撃方法がある。\nモルペウス\nもう少し寝てて：ターゲットに麻酔針を1本放ち、命中時にダメージを与える。クールダウンあり。このダメージは「バイレールスキル」ダメージと見なされる。\nもっと寝てて：ターゲットに麻酔針を複数放ち、命中時にダメージを与える。クールダウンあり。このダメージは「バイレールスキル」ダメージと見なされる。\nサポートスキル：ターゲットに強力な麻酔爆弾を1発放ち、命中時に広範囲ダメージを与え、対応キャラの異能系統の連環効果を発動する（モルペウスのアイコンを押して発動、連環値を消費）。このダメージは「サポートスキル」ダメージと見なされる。\n\nイケロス\nお注射しよう：ターゲットに注射器で斬撃を繰り出し、命中時にダメージを与える。クールダウンあり。このダメージは「バイレールスキル」ダメージと見なされる。\nいっぱい打とう：ターゲットに注射器で円舞斬を繰り出し、命中時にダメージを与える。クールダウンあり。このダメージは「バイレールスキル」ダメージと見なされる。\nサポートスキル：ターゲットに注射器の気流による攻撃を行い、命中時に広範囲ダメージを与え、対応するキャラの異能系統の連環効果を発動する（イケロスのアイコンを押して発動、連環値を消費）。このダメージは「サポートスキル」ダメージと見なされる。\n\nパンタソス\n歌でも聴いて：ターゲットに向けて音波を放ち、命中時にダメージを与える。クールダウンあり。このダメージは「バイレールスキル」ダメージと見なされる。\n良くない？：ターゲットに向けて美しい旋律を奏で、命中時にダメージを与える。クールダウンあり。このダメージは「バイレールスキル」ダメージと見なされる。\nサポートスキル：ターゲットに向けて羊たちのコンサートを演奏し、命中時に広範囲ダメージを与え、対応キャラの異能系統の連環効果を発動する（パンタソスのアイコンを押して発動、連環値を消費）。このダメージは「サポートスキル」ダメージと見なされる。"
+    },
+    "ko": {
+     "title": "퇴행",
+     "desc": "퇴행: 팀원이 양 모르페우스/이카루스/판타소스로 대체되어 전투하는 상태. 해당 상태의 캐릭터는 무적이 되며, 일로이의 속성을 계승하고 자동으로 공격한다. 해당 상태의 캐릭터는 부활 아이템을 사용할 수 없다.\n각 양들은 3가지 공격 방식을 가진다.\n모르페우스\n5분만 더: 목표에게 마취침을 1개 발사해, 명중 시 피해를 준다.(쿨타임 있음) 해당 피해는 「바이레일 스킬」 피해로 간주한다.\n좀만 더 잘래: 목표에게 마취침을 여러 개 발사해, 명중 시 피해를 준다.(쿨타임 있음) 해당 피해는 「바이레일 스킬」 피해로 간주한다.\n서포트 스킬: 목표에게 강력한 마취 폭탄을 발사해, 명중 시 초광역 피해를 입히고 대체된 캐릭터의 속성에 대응하는 사이클 효과를 발동한다.(모르페우스 프로필을 클릭해 발동, 일로이의 사이클 수치 소모) 해당 피해는 「서포트 스킬」 피해로 간주한다.\n\n이카루스\n따끔합니다: 목표에게 주사날 베기를 발동해, 명중 시 피해를 준다.(쿨타임 있음) 해당 피해는 「바이레일 스킬」 피해로 간주한다.\n몇 번 더 따끔합니다: 목표에게 주사날 왈츠 베기를 발동해, 명중 시 피해를 준다.(쿨타임 있음) 해당 피해는 「바이레일 스킬」 피해로 간주한다.\n서포트 스킬: 목표에게 공기압 분사를 발동해, 명중 시 초광역 피해를 주고 대체된 캐릭터의 속성에 대응하는 사이클 효과를 발동한다.(이카루스 프로필을 클릭해 발동, 일로이의 사이클 수치 소모) 해당 피해는 「서포트 스킬」 피해로 간주한다.\n\n판타소스\n노래 듣자: 목표를 향해 음파를 연주해, 명중 시 피해를 준다.(쿨타임 있음) 해당 피해는 「바이레일 스킬」 피해로 간주한다.\n별로였나: 목표를 향해 아름다운 선율을 연주해, 명중 시 피해를 준다.(쿨타임 있음) 해당 피해는 「바이레일 스킬」 피해로 간주한다.\n서포트 스킬: 목표에게 양 떼 콘서트를 열어, 명중 시 초광역 피해를 주고 대체된 캐릭터의 속성에 대응하는 사이클 효과를 발동한다.(판타소스 프로필을 클릭해 발동, 일로이의 사이클 수치 소모) 해당 피해는 「서포트 스킬」 피해로 간주한다."
+    },
+    "zh-tw": {
+     "title": "退行",
+     "desc": "退行：隊友角色由小羊莫爾甫斯/伊刻洛斯/方塔蘇斯代為戰鬥的狀態。該狀態下的角色無敵，繼承伊洛伊的屬性，並自動進行攻擊。處於此狀態下的角色無法使用復活道具。\n每隻小羊具備3種攻擊方式：\n莫爾甫斯\n再睡一下：向目標發射一枚麻醉針，命中造成傷害，有冷卻。該傷害視為「變軌技能」傷害。\n多睡會兒：向目標發射多枚麻醉針，命中造成傷害，有冷卻。該傷害視為「變軌技能」傷害。\n援護技：向目標發射一枚強力麻醉爆彈，命中造成大範圍傷害並觸發對應角色屬性的環合效果（點擊莫爾甫斯頭像釋放，消耗伊洛伊環合值），該傷害視為「援護技」傷害。\n\n伊刻洛斯\n打一針吧：向目標發動針筒斬擊，命中造成傷害，有冷卻。該傷害視為「變軌技能」傷害。\n多打幾針：向目標發動針筒圓舞斬，命中造成傷害，有冷卻。該傷害視為「變軌技能」傷害。\n援護技：向目標發動筒氣攻擊，命中造成大範圍傷害並觸發對應角色屬性的環合效果（點擊伊刻洛斯頭像釋放，消耗伊洛伊環合值），該傷害視為「援護技」傷害。\n\n方塔蘇斯\n來聽首歌：向目標奏一段音波，命中造成傷害，有冷卻。該傷害視為「變軌技能」傷害。\n不好聽嗎：向目標奏一段美妙旋律，命中造成傷害，有冷卻。該傷害視為「變軌技能」傷害。\n援護技：向目標奏一段群羊演唱會，命中造成大範圍傷害並觸發對應角色屬性的環合效果（點擊方塔蘇斯頭像釋放，消耗伊洛伊環合值），該傷害視為「援護技」傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Oneiroi_01",
+    "name": {
+     "en": "Come On In!",
+     "zh-cn": "欢迎，欢迎！",
+     "ja": "いらっしゃいませ！",
+     "ko": "어서 오세요!",
+     "zh-tw": "歡迎，歡迎！"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Iroi increases Traffic by <Green2>18</>.",
+       "zh-cn": "伊洛伊上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "イロヒがいる店舗の集客数+<Green2>18</>",
+       "ko": "일로이가 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "伊洛伊上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Iroi reduces Ingredient Consumption Rate by <Green2>1%</>.",
+       "zh-cn": "伊洛伊上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "イロヒがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "일로이가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "伊洛伊上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Iroi increases Traffic by <Green2>18</>.",
+       "zh-cn": "伊洛伊上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "イロヒがいる店舗の集客数+<Green2>18</>",
+       "ko": "일로이가 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "伊洛伊上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Iroi reduces Ingredient Consumption Rate by <Green2>1%</>.",
+       "zh-cn": "伊洛伊上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "イロヒがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "일로이가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "伊洛伊上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Iroi increases Traffic by <Green2>27</>.",
+       "zh-cn": "伊洛伊上阵店铺后人流量增加<Green2>27</>点。",
+       "ja": "イロヒがいる店舗の集客数+<Green2>27</>",
+       "ko": "일로이가 배치된 가게의 유동인구가 <Green2>27P</> 증가한다.",
+       "zh-tw": "伊洛伊上陣店鋪後人流量增加27點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Oneiroi_02",
+    "name": {
+     "en": "Ride-Along Chat",
+     "zh-cn": "短途畅谈",
+     "ja": "軽い雑談",
+     "ko": "짧고 재미난 이야기",
+     "zh-tw": "短途暢談"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Grants an additional <Green2>1000</> Fons in Base Fare for each order in Swift Cab.",
+       "zh-cn": "「雨燕出行」中每个订单的基础车费会增加<Green2>1000</>方斯。",
+       "ja": "「スイフトTAXI」の、各注文の基本運賃+<Green2>1000</>ファンス",
+       "ko": "「스위프트」에서 받는 기본 차비가 <Green2>1,000폰즈</> 증가한다.",
+       "zh-tw": "「雨燕出行」中每個訂單的基礎車資會增加1000方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases each customer's satisfaction limit in Swift Cab by <Green2>25</> points.",
+       "zh-cn": "「雨燕出行」中每位客人满意度上限增加<Green2>25</>点。",
+       "ja": "「スイフトTAXI」の客1人あたりの満足度上限+<Green2>25</>",
+       "ko": "「스위프트」에서 받는 손님의 만족도 상한이 <Green2>25P</> 증가한다.",
+       "zh-tw": "「雨燕出行」中每位客人滿意度上限增加25點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

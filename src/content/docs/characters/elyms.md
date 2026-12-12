@@ -42,12 +42,24 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1090.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1090.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被 and 零号攻略组, Elyms guide video, Bilibili, in Simplified Chinese (2026-11-05)
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Y2K Mystique, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1090_1
   - title: Everness, Y2K Mystique page in English (read 2026-11-23)
     url: https://everness.info/en/cosmetics/Fashion_1090_1
+  - title: Everness, Elyms page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1090
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Elyms, official character art: a girl with long silver hair in a white coat and black gloves, the city behind her](/art/characters/elyms.webp)
@@ -78,16 +90,29 @@ sources:
 
 ## Skills
 
-Elyms upgrades Connection Strength from Weak to Strong Connection using Basic Attack combos, Redirect Skills, and her Support Skill to scale her Ultimate and off-field Remembrance Follow-up Attacks while buffing team ATK and Follow-up Attack DMG.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Instant Glitch, Crosstalk, Interference, Memory Anchor, Falling Dream, Okay! Shake on It! | Instant Glitch hits up to five times at Weak Connection to unlock Intermittent Existence, or holds for Interference. Crosstalk hits up to three times at Medium/Strong Connection to unlock Goodbye to You. Aim casts Memory Anchor, Critical Dodge triggers Okay! Shake on It!, and Falling Dream plunges midair. |
-| Skill | Counting Electric Sheep, The Ones Who Left, Intermittent Existence, Goodbye to You | The Ones Who Left deals area Cosmos DMG and unlocks Intermittent Existence at Weak Connection, raising Connection Strength to Medium, granting Optical Illusion, and scanning targets for Ultimate form. After Crosstalk, Goodbye to You consumes Optical Illusion stacks for scaled DMG, advances to Strong Connection, and rescans. |
-| Ultimate | Do You Get Deja Vu | Auto-switches between single-target and AoE forms via scans (AoE at Weak Connection), scaling DMG Ratio by Connection Strength before resetting to Weak Connection. Grants team ATK and Follow-up Attack DMG buffs plus On the Line, triggering off-field Remembrance coordinated Follow-up Attack DMG until uses expire. |
-| Support Skill | I'm Here | Deals Cosmos DMG, upgrades Weak Connection to Medium Connection when active, grants Optical Illusion, and scans nearby targets to switch Do You Get Deja Vu between single-target and AoE forms. |
-| Passive 1 | Relay Node | Charge Enhancement stacks team Cosmos DMG when the active character gains Ultimate Energy, up to eight stacks. Remora Enhancement reapplies Remora to the same target after a short delay when an ally applies Remora, without chaining into itself. |
-| Passive 2 | Pity System | Increases Elyms's Crit DMG. |
+| Basic Attack | Instant Glitch | Performs up to 5 consecutive attacks when she is at the Weak Connection level, dealing Cosmos DMG. Allows Elyms to activate Intermittent Existence directly for a short time after performing the final instance of Instant Glitch. |
+| Basic Attack | Crosstalk | Performs up to 3 consecutive attacks when she is at the Medium Connection or Strong Connection level, dealing Cosmos DMG. Allows Goodbye to You to be activated directly for a limited time after Elyms performs the final instance, of Crosstalk while in Medium Connection or Strong Connection. |
+| Basic Attack | Interference | Hold Basic Attack during Instant Glitch while at Weak Connection to trigger a Branch Attack, dealing Cosmos DMG. |
+| Basic Attack | Memory Anchor | Press Aim at any Connection Strength level to launch an Aimed Attack, dealing Cosmos DMG. |
+| Basic Attack | Falling Dream | Press Basic Attack while airborne to plunge, dealing Cosmos DMG to an area upon impact. Increases DMG based on fall height, by up to 100%. |
+| Basic Attack | Okay! Shake on It! | Press Basic Attack after a Critical Dodge to launch a counterattack, dealing Cosmos DMG. |
+| Skill | The Ones Who Left | Deals AoE Cosmos DMG. Allows Intermittent Existence to be used directly within a limited time after casting The Ones Who Left while in Weak Connection. |
+| Skill | Intermittent Existence | Deals AoE Cosmos DMG. Upgrades her Connection Strength from Weak Connection to Medium Connection after casting Intermittent Existence, granting Optical Illusion. Scans nearby targets and automatically switches Do You Get Deja Vu between its single-target and AoE forms. |
+| Skill | Goodbye to You | Allows Elyms to activate Goodbye to You directly for a short time after performing the final instance of Crosstalk at Medium Connection or Strong Connection, dealing AoE Cosmos DMG. Consumes all existing Optical Illusion stacks when cast, increasing this skill's DMG Ratio based on the number consumed. After casting Goodbye to You, advances her Connection Strength to Strong Connection if she is in Medium Connection. Automatically scans nearby targets and switches Do You Get Deja Vu between its AoE and single-target forms based on the number detected. |
+| Ultimate | Do You Get Deja Vu | Casts the AoE form at Weak Connection. At Medium Connection or Strong Connection, automatically switches Do You Get Deja Vu between the two forms based on the target-scan results of the Intermittent Existence, Goodbye to You, and I'm Here while she is active. The DMG Ratio of Do You Get Deja Vu is determined by her Connection Strength at the time of casting. After casting or leaving combat, her Connection Strength resets to Weak Connection. Deals Cosmos DMG. Increases the whole team's ATK and Follow-up Attack DMG and gains On the Line buff after casting Do You Get Deja Vu. While this buff is active, Remembrance automatically triggers as a coordinated attack if Elyms is off-field. Remembrance takes the same single-target or AoE form as the preceding Do You Get Deja Vu, with its DMG Ratio determined by her Connection Strength when that skill was cast. The On the Line ends when Remembrance reaches its use limit. |
+| Support Skill | I'm Here | Deals Cosmos DMG. Upgrades her Connection Strength from Weak Connection to Medium Connection after casting I'm Here while she is active, granting Optical Illusion. Scans nearby targets and automatically switches the Ultimate between its single-target and AoE forms. |
+| Passive Skill 1 | Relay Node | Charge Enhancement: Increases the whole team's Cosmos DMG by 3.75% for 30s whenever the active character gains Ultimate Energy, up to 8 stacks. Resets the duration when triggered again.<br>Remora Enhancement: Causes Elyms to reapply Remora to the same target after 7.5s whenever an ally applies Remora. Triggers at most once every 7s. Remora applied this way cannot trigger this effect again. |
+| Passive Skill 2 | Pity System | Increases her Crit DMG by 10%. |
+| Character Traits | You There? | Has a chance to trigger "You There?" while Elyms is idle, prompting her to greet you and give you a small gift she prepared. Just one a day! |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Connection Strength | As a being from the electronic world, Elyms's connection to reality is measured by Connection Strength, which has three levels: Weak Connection, Medium Connection, and Strong Connection.<br>Increases Connection Strength from Weak Connection to Medium Connection after casting I'm Here or Intermittent Existence while at Weak Connection.<br>Increases Connection Strength from Medium Connection to Strong Connection after casting Goodbye to You while at Medium Connection.<br>Resets Connection Strength to Weak Connection after casting Do You Get Deja Vu or leaving combat.<br>Elyms cannot increase Connection Strength while off-field.<br><br>At Weak Connection, performing the final instance of Instant Glitch or casting The Ones Who Left allows Elyms to cast Intermittent Existence directly wihin a limited time. This opportunity ends when she casts Intermittent Existence or leaves Weak Connection.<br>At Medium Connection or Strong Connection, performing the final hit of Crosstalk allows Elyms to cast Goodbye to You directly within a limited time. This opportunity ends when she casts Goodbye to You or Connection Strength drops to Weak Connection. |
+| Optical Illusion | <em>Even if hope is only an illusion layered upon another…</em><br>Grants the time-limited Optical Illusion buff when Connection Strength increases from Weak Connection to Medium Connection.<br>Consumes all Optical Illusions to increase the skill's DMG Ratio based on the number of stacks when casting Goodbye to You. |
 
 ## Growth
 
@@ -140,11 +165,51 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Home Time invitation mode | Elyms obtained, required Bond Level reached |
 | Passenger seat ride-along | Required Bond Level reached |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Instant Glitch
+
+<strong>Instant Glitch</strong>
+
+<em>A longing for an immediate response.</em>
+
+Elyms's connection has varying levels of Connection Strength. Controls the Dreamworn Terminal to perform up to five consecutive attacks when she is at the Weak Connection level, dealing Cosmos DMG.
+
+Allows Elyms to activate Intermittent Existence directly for a short time after performing the final instance of Instant Glitch.
+
+<strong>Crosstalk</strong>
+
+<em>A regret that time cannot fade.</em>
+
+Controls the Dreamworn Terminal to perform up to three consecutive attacks when she is at the Medium Connection or Strong Connection level, dealing Cosmos DMG.
+
+Allows Goodbye to You to be activated directly for a limited time after Elyms performs the final instance of Crosstalk while in Medium Connection or Strong Connection.
+
+<strong>Interference</strong>
+
+<em>It's still a little blurry…</em>
+
+Hold Basic Attack during Instant Glitch while she is at Weak Connection level to trigger Interference, dealing Cosmos DMG.
+
+<strong>Memory Anchor</strong>
+
+<em>Let's… remember it once more…</em>
+
+Press Aim at any Connection Strength level to cast Memory Anchor, dealing Cosmos DMG.
+
+<strong>Falling Dream</strong>
+
+<em>Falling in a dream once again.</em>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Cosmos DMG to an area upon impact. Increases DMG based on fall height, by up to 100%.
+
+<strong>Okay! Shake on It!</strong>
+
+<em>High five! Fist bump! Friends for life!</em>
+
+Triggers when pressing Basic Attack after performing a Critical Dodge, dealing Cosmos DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -163,6 +228,32 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Counting Electric Sheep
 
+<strong>The Ones Who Left</strong>
+
+<em>Like the one yet to arrive.</em>
+
+Controls the Dreamworn Terminal, dealing Cosmos DMG to targets in an area.
+
+Allows Elyms to cast Intermittent Existence directly within a limited time after casting this skill while at Weak Connection.
+
+<strong>Intermittent Existence</strong>
+
+<em>Continuity is the past pressing ever forward, slowly eroding the future.</em>
+
+Deals Cosmos DMG to targets in an area. Increases her Connection Strength from Weak Connection to Medium Connection after casting Intermittent Existence at Weak Connection. Automatically switches Do You Get Deja Vu between its AoE and single-target forms based on the number of targets within range.
+
+Grants Optical Illusion for a limited time when her Connection Strength increases from Weak Connection to Medium Connection.
+
+<strong>Goodbye to You</strong>
+
+<em>The unknown world is a midsummer mirage, and even you are a distant phantom.</em>
+
+Allows Elyms to activate Goodbye to You directly for a short time after performing the final instance of Crosstalk at Medium Connection or Strong Connection.
+
+Deals Cosmos DMG to targets in an area. Consumes all existing Optical Illusion stacks when cast, increasing this skill's DMG Ratio based on the number consumed.
+
+After casting, advances her Connection Strength to Strong Connection if she is in Medium Connection. Automatically scans nearby targets and switches her Ultimate between its AoE and single-target forms based on the number detected.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | The Ones Who Left DMG Ratio | 26.9%+23.6%×4+48.8% | 29.1%+25.5%×4+52.7% | 31.4%+27.5%×4+56.9% | 33.9%+29.7%×4+61.5% | 36.6%+32.1%×4+66.4% | 39.5%+34.7%×4+71.7% | 42.7%+37.5%×4+77.4% | 46.1%+40.4%×4+83.6% | 49.8%+43.7%×4+90.3% | 53.8%+47.2%×4+97.6% | 58.1%+51%×4+105.4% | 62.7%+55%×4+113.8% | 67.7%+59.4%×4+122.9% |
@@ -170,6 +261,28 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 | Goodbye to You DMG Ratio | 13.1%×5+62.2% | 14.1%×5+67.2% | 15.3%×5+72.6% | 16.5%×5+78.4% | 17.8%×5+84.6% | 19.2%×5+91.4% | 20.8%×5+98.7% | 22.5%×5+106.6% | 24.2%×5+115.1% | 26.2%×5+124.3% | 28.3%×5+134.3% | 30.5%×5+145% | 33%×5+156.6% |
 
 ### Ultimate: Do You Get Deja Vu
+
+<em>The ordinary moments of our lives may be miracles still unfolding.</em>
+
+<em>Whose fleeting shadow will you glimpse in a scene from yesterday?</em>
+
+Features both single-target and AoE forms.
+
+Defaults to the AoE form at Weak Connection.
+
+At Medium Connection or Strong Connection, automatically switches between the two forms based on the target-scan results of the Intermittent Existence, Goodbye to You, and I'm Here while she is active.
+
+The DMG Ratio of Do You Get Deja Vu is determined by her Connection Strength at the time of casting. After casting or leaving combat, her Connection Strength resets to Weak Connection.
+
+Grants the whole team an ATK Bonus based on her Base ATK after casting Do You Get Deja Vu, increasing their Follow-up Attack DMG for a imited time.
+
+Grants the On the Line buff. While this buff is active, Remembrance automatically triggers as a coordinated attack if Elyms is off-field.
+
+Remembrance takes the same single-target or AoE form as the preceding Do You Get Deja Vu, with its DMG Ratio determined by her Connection Strength when that skill was cast.
+
+DMG dealt by Remembrance counts as Follow-up Attack DMG.
+
+The On the Line buff ends when Remembrance reaches its use limit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,6 +292,12 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 | Remembrance: Single-Target Base DMG Ratio | 30%×4 | 32.4%×4 | 35%×4 | 37.8%×4 | 40.8%×4 | 44.1%×4 | 47.6%×4 | 51.4%×4 | 55.5%×4 | 60%×4 | 64.8%×4 | 69.9%×4 | 75.5%×4 |
 
 ### Support Skill: I'm Here
+
+<em>Online!</em> Controls the Dreamworn Terminal, dealing Cosmos DMG.
+
+Upgrades her Weak Connection state to Medium Connection after casting I'm Here while she is active. Checks the number of targets within a certain range and automatically switches Do You Get Deja Vu between its single-target and AoE forms accordingly.
+
+Grants the Optical Illusion for a limited time when Weak Connection is upgraded to Medium Connection.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -195,12 +314,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 - The Ultimate's multiplier rises by 50% at Medium Connection and by 100% at Strong Connection, in both forms.[^1]
 - The Ultimate raises the whole team's ATK by 20% of Elyms's base ATK for 20 seconds, at any Connection Strength and in either form.[^1]
 - Off the field, Remembrance attacks once every 3 seconds, up to 6 times, in both forms.[^1]
-- Remembrance keeps the form and the Connection Strength multiplier of the Ultimate that started it: after a Strong Connection Ultimate it keeps the Strong Connection bonus even though Connection Strength has gone back to Weak.[^1]
 - Casting the Ultimate again before the Remembrance attacks run out resets their count instead of adding to it.[^1]
 - Remembrance also gains [Linko](/characters/linko/)'s Follow-up Attack DMG bonus.[^1]
-- Relay Node's Charge Enhancement adds 3.75% Cosmos DMG to the whole team for each stack, for 30 seconds, up to 8 stacks (30%); a new stack refreshes the duration.[^1]
-- When any team member applies Remora to a target, Relay Node's Remora Enhancement applies Remora to it again 7.5 seconds later, at most once every 7 seconds; the Remora it adds does not trigger the effect again.[^1]
-- Pity System raises Elyms's Crit DMG by 10%.[^1]
 - With every Awakening, Goodbye to You gains more than 1,000% extra multiplier from the Optical Illusion stacks it consumes.[^1]
 
 [^1]: [叫我棉被 and 零号攻略组, Elyms guide video, Bilibili, in Simplified Chinese (2026-11-05)](https://www.bilibili.com/video/BV1Czxo6AEBF/)

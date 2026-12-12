@@ -43,8 +43,20 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1052.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1052.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 'Everness, outfit pages in Traditional Chinese (example: Priceless Orchid, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1052_1
+  - title: Everness, Hotori page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1052
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Hotori, official character art: a woman with long black hair and hair ornaments in a red, black and white kimono-style outfit](/art/characters/hotori.webp)
@@ -77,16 +89,25 @@ Rolls count per Board name: progress toward Hourglass Perks from the first run c
 
 ## Skills
 
-Hotori accumulates energy over time on her Non-Closed Timepiece instead of using cooldowns or Ultimate energy. Her Skill spends 60 energy to record up to three ally Support or Redirect Skills, and her Ultimate triggers Time Stop to replay them and unleash katana combos.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Misty Moon Style, Non-Closed Timepiece, Rippling Waves, Crescent, Critical Riposte: Half Moment | Misty Moon Style executes up to five Cosmos attacks, Rippling Waves dashes forward when held in combat, and Crescent plunges from midair. Non-Closed Timepiece passively rotates when Hotori switches in to store up to 120 energy. Critical Riposte: Half Moment counters after a Critical Dodge to reduce Break. |
-| Skill | Present Replay | Has no cooldown; spends 60 Non-Closed Timepiece energy when above 60 to deal seven Cosmos DMG hits, rewind the pointer, and record up to three ally Support or Redirect Skills (one per ally). Entering or leaving battle clears records, and recasting overwrites previous records. |
-| Ultimate | World's Tide | Has no cooldown or Ultimate Energy cost; casts at full Non-Closed Timepiece energy for ten Cosmos hits, entering Time Stop with a katana while disabling switching and granting time-control immunity. Replays recorded attacks once, builds katana combo stacks to ten for Finisher DMG, and rewinds the pointer. |
-| Support Skill | Shopkeeper's Authority | Throws her umbrella to deal one instance of Cosmos DMG to an area. |
-| Passive 1 | Ghost Orchid Crest | Provides a Blossom Enhancement that prevents Vita Bud attacks from pausing during Time Stop. |
-| Passive 2 | All Treasures Under Heaven | Increases World's Tide's Finisher DMG Ratio. |
+| Basic Attack | Misty Moon Style | Deals Cosmos DMG. |
+| Basic Attack | Non-Closed Timepiece | Displays a Non-Closed Timepiece when Hotori is switched in, accumulating energy over time. |
+| Basic Attack | Rippling Waves | Deals Cosmos DMG. |
+| Basic Attack | Crescent | Deals Cosmos DMG. |
+| Basic Attack | Critical Riposte: Half Moment | Deals Cosmos DMG. |
+| Skill | Present Replay | Casts Present Replay when Non-Closed Timepiece energy is greater than 60, dealing Cosmos DMG and recording Support Skills and Redirect Skills used by allies for the next 5s. |
+| Ultimate | World's Tide | Casts World's Tide when Non-Closed Timepiece energy is fully charged, dealing Cosmos DMG, drawing the katana, and slowing surrounding time to near standstill. Builds combo stacks with katana attacks, and triggers Cosmos DMG to end Time Stop when reaching 10 stacks. |
+| Support Skill | Shopkeeper's Authority | Deals Cosmos DMG. |
+| Passive Skill 1 | Ghost Orchid Crest | Blossom Enhancement: Prevents Vita Bud attacks from pausing during Time Stop. |
+| Passive Skill 2 | All Treasures Under Heaven | Increases World's Tide's Finisher DMG Ratio by 100%. |
+| Character Traits | Frozen Snow Ritual | Slows the surrounding time to near standstill when Hotori is outside of battle and the Non-Closed Timepiece has accumulated energy greater than 0 while holding Basic Attack. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Non-Closed Timepiece | Hotori's special energy bar for casting Time Skills. |
 
 ## Growth
 
@@ -128,11 +149,31 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | --- | --- | --- |
 | Priceless Orchid | "Misty Tipsy Style" Board tile, or the Hourglass Perks page after enough rolls | A high-end Ghost Orchid–themed custom outfit that produces striking results in studio shoots. But it would only have been within reach when Eibon first opened and funds were still plentiful. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Misty Moon Style
+
+<strong>Misty Moon Style</strong>
+
+Wields her weapon and performs up to 5 consecutive attacks, dealing Cosmos DMG.
+
+<strong>Non-Closed Timepiece</strong>
+
+Displays a Non-Closed Timepiece when Hotori is switched in. Rotates its pointer slowly clockwise over time, accumulating energy. Caps the energy the Non-Closed Timepiece can accumulate at 120.
+
+<strong>Rippling Waves</strong>
+
+Hold Basic Attack in combat to trigger. Gracefully dashes forward and attacks, dealing 4 instances of Cosmos DMG to an area.
+
+<strong>Crescent</strong>
+
+Wields the weapon mid-air and plunges, dealing 1 instance of Cosmos DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Half Moment</strong>
+
+Triggers when using Misty Moon Style after a Critical Dodge. Raises the umbrella to counterattack opponents instantly, dealing 1 instance of Cosmos DMG and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -149,6 +190,12 @@ Cycle Energy: 35 at every level.
 
 ### Skill: Present Replay
 
+Requires no cooldown for Present Replay.
+
+Allows Hotori to spend 60 Non-Closed Timepiece energy to cast Present Replay when energy is greater than 60. Deals 7 instances of Cosmos DMG to an area. Records Support Skills and Redirect Skills used by allies for the next 5s, appreciating up to 3 timings per use, with each character recorded at most once.
+
+Rewinds the Non-Closed Timepiece pointer continuously during use. Stops recording after the pointer rewinds a certain amount, and continues rewinding a fixed amount if recording completes early. Clears records when entering or leaving battle. Overwrites existing records when using Present Replay again.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 40%×6+60.1% | 43.2%×6+64.9% | 46.7%×6+70.1% | 50.4%×6+75.7% | 54.4%×6+81.8% | 58.8%×6+88.3% | 63.5%×6+95.4% | 68.6%×6+103% | 74%×6+111.2% | 80%×6+120.1% | 86.4%×6+129.8% | 93.3%×6+140.1% | 100.7%×6+151.3% |
@@ -156,6 +203,12 @@ Cycle Energy: 35 at every level.
 Cycle Energy: 35 at every level.
 
 ### Ultimate: World's Tide
+
+Has no cooldown or Ultimate Energy cost for World's Tide.
+
+Allows Hotori to unleash World's Tide when Non-Closed Timepiece energy is fully charged, dealing 10 instances of Cosmos DMG to an area. Draws a katana from the umbrella handle and changes attack mode. Slows surrounding time to near standstill for a period, disabling character switching. Cleanses any received time control debuffs and grants immunity to time control debuffs during Time Stop. Replays all attacks recorded by Present Replay 1 time and clears the records if any exist.
+
+Rewinds the Non-Closed Timepiece pointer continuously during Time Stop. Builds combo stacks with Hotori's katana attacks, increasing damage per hit. Deals Finisher DMG when combo stacks reach 10. Ends time stop when the pointer rewinds completely or when Finisher DMG is dealt.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,6 +222,14 @@ Cycle Energy: 35 at every level.
 
 ### Support Skill: Shopkeeper's Authority
 
+Time to teach these rude guests some manners. Throws the umbrella, dealing 1 instance of Cosmos DMG to an area.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 200% | 216% | 233.3% | 251.9% | 272.1% | 293.9% | 317.4% | 342.8% | 370.2% | 399.8% | 431.8% | 466.3% | 503.6% |
+
+### Character Traits: Frozen Snow Ritual
+
+Let the snow fall slower still. Activates time manipulation when Hotori is outside of battle and the Non-Closed Timepiece has accumulated energy greater than 0. Slows the flow of time while holding Basic Attack, causing the surrounding time to approach a standstill. Removes any received time control debuffs and grants immunity to time control debuffs during Time Stop.
+
+Rewinds the Non-Closed Timepiece pointer continuously during Time Stop. Prevents Hotori from using other time-affecting skills. Ends Time Stop when the pointer fully rewinds, holding Basic Attack, entering battle, switching scenes, or performing other actions.

@@ -43,8 +43,20 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1003.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1003.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 'Everness, outfit pages in Traditional Chinese (example: Gingerbear Biscuit, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1003_2
+  - title: Everness, Sakiri page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1003
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Sakiri, official character art: a girl with pale blue hair, a small horn and a black cap, in a red jacket and a pleated skirt](/art/characters/sakiri.webp)
@@ -74,16 +86,24 @@ The box gives one of six characters of the player's choice: Sakiri, Baicang, Hat
 
 ## Skills
 
-Sakiri is an Incantation support who pulls and controls enemies with Devour Whole and Feast of Gluttony while boosting Team ATK based on her Base ATK. Her passives lower enemy DEF after Airborne or Supress and amplify DoT taken under Scorch.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Kiroumaru Headbutt, Ram, Eating Mode, Swallow, Critical Riposte: Mischief | Performs up to five Incantation attacks with Ram, an aerial plunge with Swallow, and a counter strike reducing Break with Critical Riposte: Mischief after a Critical Dodge. Holding activates Eating Mode to pull nearby targets while Hungry and devour weak enemies until becoming Full. |
-| Skill | Devour Whole, Burp, Gravity Eater | Press to activate Burp, pulling in nearby enemies before inflating Kiroumaru to knock them down. Hold to activate Gravity Eater, pulling in nearby enemies and devouring gravity in the area to levitate them, though this does not affect powerful enemies. |
-| Ultimate | Feast of Gluttony | Kiroumaru spits Gravity Slurry from above for six area Incantation hits, pressing enemies down with strong gravity and stopping Suppressed enemies from moving (ineffective against Bosses). Also increases Team ATK, excluding Sakiri, based on Sakiri's Base ATK. |
-| Support Skill | Squash! | Slams the enlarged Kiroumaru onto the target, dealing one instance of Incantation DMG to an area. |
-| Passive 1 | Can I Eat This? | Applies Scorch Enhancement, increasing the DoT damage taken by targets in the Scorch state for each type of DoT effect on them, up to a cap. |
-| Passive 2 | Impish Trick | Reduces enemies' DEF after Sakiri inflicts Airborne or Supress. |
+| Basic Attack | Ram | Deals Incantation DMG. |
+| Basic Attack | Eating Mode | Hold to activate Eating Mode with Kiroumaru. Mounts Sakiri onto Kiroumaru, allowing movement. |
+| Basic Attack | Swallow | Deals Incantation DMG. |
+| Basic Attack | Critical Riposte: Mischief | Deals Incantation DMG. |
+| Skill | Burp | Pulls nearby enemies, dealing Incantation DMG. |
+| Skill | Gravity Eater | Pulls and levitates nearby enemies, dealing Incantation DMG. |
+| Ultimate | Feast of Gluttony | Suppresses enemies, dealing Incantation DMG. Increases Team ATK (excluding Sakiri) based on her ATK. |
+| Support Skill | Squash! | Deals Incantation DMG. |
+| Passive Skill 1 | Can I Eat This? | Scorch Enhancement: Increases DoT taken by the target by 25% for each type of DoT effect while in Scorch state, up to 100%. |
+| Passive Skill 2 | Impish Trick | Reduces enemies' DEF by 10% for 20s after inflicting Airborne or Suppress. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Eating Mode | Moves continuously while riding Kiroumaru. Pulls in and devours weak enemies during this time. Takes time to digest each devoured enemy. |
 
 ## Growth
 
@@ -116,11 +136,35 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | --- | --- | --- |
 | Gingerbear Biscuit | City Tycoon "Puka Membership Program", at the required level (Version 1.4) | Sakiri may insist they're "way too childish," but really—who could say no to a sweet, fluffy Gingerbear Biscuit? |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Kiroumaru Headbutt
+
+<strong>Ram</strong>
+
+Sakiri swings Kiroumaru and performs up to 5 consecutive attacks, dealing Incantation DMG.
+
+<strong>Eating Mode</strong>
+
+Hold to activate Eating Mode with Kiroumaru. Mounts Sakiri onto Kiroumaru, allowing movement.
+
+Opens its mouth to continuously pull nearby targets within a cone while Hungry. Destroys movable objects in the scene and devours weak enemies.
+
+Takes 180s to digest each devoured enemy, with only 1 target digested at a time.
+
+Becomes Full when the number of enemies being digested reaches the limit, remaining movable but unable to pull or devour enemies.
+
+Release to exit the mode.
+
+<strong>Swallow</strong>
+
+Wields Kiroumaru in the air and plunges, dealing 1 instance of Incantation DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Mischief</strong>
+
+Triggers when using Ram after a Critical Dodge. Leaps high into the air and strikes down hard with Kiroumaru against enemies left vulnerable by their missed attacks. Deals 1 instance of Incantation DMG to an area and reduces Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -134,12 +178,22 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Devour Whole
 
+<strong>Burp</strong>
+
+Press to activate. Kiroumaru opens its mouth, pulling in nearby enemies. Kiroumaru then inflates and knocks down the enemy.
+
+<strong>Gravity Eater</strong>
+
+Hold to activate. Kiroumaru opens its mouth, pulling in nearby enemies. Kiroumaru then bites through the ground, devouring the gravity in that area, levitating enemies there (not effective against powerful enemies).
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Press Ratio | 167.8%+232.2% | 181.2%+250.8% | 195.7%+270.8% | 211.4%+292.5% | 228.3%+315.9% | 246.6%+341.2% | 266.3%+368.5% | 287.6%+397.9% | 310.6%+429.8% | 335.4%+464.2% | 362.3%+501.3% | 391.2%+541.4% | 422.5%+584.7% |
 | Hold Ratio | 90.3%+118.8%+190.9% | 97.5%+128.3%+206.2% | 105.3%+138.6%+222.7% | 113.8%+149.7%+240.5% | 122.9%+161.6%+259.7% | 132.7%+174.6%+280.5% | 143.3%+188.5%+302.9% | 154.8%+203.6%+327.2% | 167.1%+219.9%+353.3% | 180.5%+237.5%+381.6% | 195%+256.5%+412.1% | 210.5%+277%+445.1% | 227.4%+299.2%+480.7% |
 
 ### Ultimate: Feast of Gluttony
+
+No escaping this time! Kiroumaru spits out a large amount of Gravity Slurry from above, dealing 6 instances of Incantation DMG to an area. Applies strong gravity to hit enemies, pressing them heavily to the ground (not effective against Bosses). Prevents Suppressed enemies from moving for a period. Increases Team ATK (excluding Sakiri) based on Sakiri's Base ATK.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -148,6 +202,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Squash!
+
+Let's see which unlucky soul is about to get squashed? Sakiri slams the enlarged Kiroumaru heavily onto the target, dealing 1 instance of Incantation DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

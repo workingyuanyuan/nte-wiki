@@ -37,10 +37,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1036.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1036.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被 and 零号攻略组, Zankou guide video, Bilibili, in Simplified Chinese (2026-08-13)
     url: https://www.bilibili.com/video/BV1ksg76LETE/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Searing Lavender, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1036_swimsuit
+  - title: Everness, Zankou page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1036
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Zankou, official character art: a woman with long silver hair in a white and grey outfit with a red knot at the waist](/art/characters/zankou.webp)
@@ -70,16 +82,30 @@ sources:
 
 ## Skills
 
-Zankou alternates between Reality Form and Illusion Form via Sanguine Dash and Soulcross, applying Heartwrench and spreading DoTs as Follow-up Attack DMG. Timed Soulcross triggers Oblivion to activate Bloodfeast Reverie, which inflicts Vile Ash and grants a free enhanced Inferno Flamenco.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Wildfire, Nightmare Waltz, Flickering Shadow, Moonfall, Broken Twigs, Critical Riposte: Voidstep | In Reality Form, Wildfire and Flickering Shadow deal Incantation DMG and grant Hunt. In Illusion Form, Nightmare Waltz and Moonfall deal Follow-up Attack DMG, inflict Heartwrench, spread up to four DoT effects, and grant Delusion. Also includes the Broken Twigs plunge and Critical Riposte: Voidstep counter. |
-| Skill | Sanguine Dash, Soulcross | In Reality Form, Sanguine Dash enters Illusion Form, inflicts Heartwrench, and triggers Disarray after specific combos to reduce Break. In Illusion Form, Soulcross returns to Reality Form as Follow-up Attack DMG, inflicts Heartwrench, and when enhanced before expiry triggers Oblivion to activate Bloodfeast Reverie. |
-| Ultimate | Inferno Flamenco, Bloodfeast Reverie | Casts Inferno Flamenco when Bloodfeast Reverie is inactive. Prioritizes Bloodfeast Reverie when active, dealing Follow-up Attack DMG, inflicting Vile Ash across a large area, and enabling one enhanced Inferno Flamenco without consuming Ultimate Energy for a limited time. |
-| Support Skill | Stoked Flame | Wields her blade to attack, dealing one instance of Incantation DMG. |
-| Passive 1 | Silent Sunset | Applies Scorch Enhancement, allowing Scorch to stack up to three times. When allies inflict a DoT effect on a target with Scorch, Zankou adds one Scorch stack and replaces existing Scorch DMG, type, and duration with the new effect. |
-| Passive 2 | Crimson Reverie | Sets Zankou's Cycle Energy to 100 upon entering battle once per battle and increases her Cycle Intensity by 100 while she is on the team. |
+| Basic Attack | Wildfire | Performs up to 5 consecutive attacks while in Reality Form, dealing Incantation DMG and pulling in targets within range on the 5th attack. Gains the Hunt buff. |
+| Basic Attack | Nightmare Waltz | Performs up to 4 consecutive attacks while in Illusion Form, dealing Incantation DMG. Pulls in targets within range on the 3rd instance of Basic Attack. Inflicts 1 stack of Heartwrench on hit. Each attack spreads the target's DoT effects to all enemies in the area, including the original target. Gains the Delusion buff. The DMG dealt by Nightmare Waltz counts as Follow-up Attack DMG. |
+| Basic Attack | Flickering Shadow | Hold Basic Attack during the 1st or 2nd stage of a Basic Attack while in Reality Form to deal Incantation DMG. |
+| Basic Attack | Moonfall | Hold Basic Attack during the 1st or 2nd stage of a Basic Attack while in Illusion Form to deal Incantation DMG. Inflicts 1 stack of Heartwrench on hit. The DMG dealt by Moonfall counts as Follow-up Attack DMG. |
+| Basic Attack | Broken Twigs | Press Basic Attack while airborne, dealing Incantation DMG. |
+| Basic Attack | Critical Riposte: Voidstep | Deals Incantation DMG. |
+| Skill | Sanguine Dash | Switches to Illusion Form after successfully casting Redirect Skill while in Reality Form. Delays the removal of Hunt. Inflicts Heartwrench on targets hit and triggers Disarray when casting an enhanced Redirect Skill after certain attacks while in Reality Form, reducing massive Break of enemies in a large area. Prevents the form switch if the skill is interrupted before it is complete. |
+| Skill | Soulcross | Switches to Reality Form after successfully casting Redirect Skill while in Illusion Form. Delays the removal of Delusion. Inflicts Heartwrench on targets hit and triggers Oblivion when casting an enhanced Redirect Skill shortly before Illusion Form ends, dealing massive DMG to enemies in a large area, activating Bloodfeast Reverie. Grants Illusion Form for a set duration. Returns Zankou to Reality Form when Redirect Skill or Bloodfeast Reverie is successfully cast, when its duration expires, or when Zankou leaves the field. Counts all DMG dealt by the Illusion Form Redirect Skill and its enhanced version as Follow-up Attack DMG. Prevents the form switch if the skill is interrupted before it is complete. |
+| Ultimate | Inferno Flamenco | Press to cast the Ultimate when Ultimate Energy is full. Has 2 Ultimates: Inferno Flamenco and Bloodfeast Reverie.<br>Casts Inferno Flamenco if Bloodfeast Reverie is inactive.<br>Prioritizes Bloodfeast Reverie if it is active. Counts DMG dealt by Bloodfeast Reverie as Follow-up Attack DMG and inflicts Vile Ash on enemies in a large area. Enables one enhanced Inferno Flamenco to be cast without consuming Ultimate Energy within a limited time after successfully casting Bloodfeast Reverie. Removes this cast opportunity when the time limit expires. |
+| Support Skill | Stoked Flame | Deals Incantation DMG. |
+| Passive Skill 1 | Silent Sunset | Scorch Enhancement: Scorch can be stacked up to 3 times. For each DoT effect allies inflict on a target afflicted with Scorch, Zankou inflicts 1 stack of Scorch on them, replacing the DMG, type, and duration of existing Scorch on the target with those of the newly inflicted effect. Scorch inflicted by this effect cannot trigger it again. |
+| Passive Skill 2 | Crimson Reverie | Sets Zankou's Cycle Energy to 100 upon entering battle. Cooldown: 30s. Triggers only once per battle. Increases Zankou's Cycle Intensity by 100 while she is on the team. |
+| Character Traits | Lost Focus | "Beyond sight. Beyond reach."<br>Enters Invisible state for 20s upon using the special skill Lost Focus while out of combat. Increases Movement Speed by 50% while in Invisible state and prevents enemies from detecting Zankou. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Hunt | A Reality Form enhancement that increases the DMG dealt by Zankou. |
+| Heartwrench | Deals 1 instance of Incantation DMG to the target per second for 30s, up to 10 stacks. |
+| Delusion | An Illusion Form enhancement that increases the Crit DMG of DoTs dealt by the team. |
+| Vile Ash | Deals 1 instance of Incantation DMG to the target per second for 30s, up to 10 stacks. |
 
 ## Growth
 
@@ -125,11 +151,35 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Moonlit Courtyard | Bond Lvl 10 with Zankou | Zankou's loungewear. A loose robe and wooden clogs, perfect for drifting into a long, uninterrupted dream. "The night's still young… I wonder what it has in store." |
 | Red Nightshade | Unlocked on obtaining Zankou | Zankou's attire from her days with The Scarlet Letter. When a job gets messy, she prefers something bold enough to turn every head. After all, getting noticed is part of the hunt. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Wildfire
+
+<strong>Wildfire</strong>
+
+Wields her blade and performs up to 5 consecutive attacks while in Reality Form, dealing Incantation DMG. Pulls in targets within range on the 5th instance of Basic Attack. Gains the Hunt buff for the attack's duration.
+
+<strong>Nightmare Waltz</strong>
+
+Wields her blade to pull the silk and performs up to 4 consecutive attacks while in Illusion Form, dealing Incantation DMG and inflicting 1 stack of Heartwrench on hit. Pulls in targets within range on the 3rd instance of Basic Attack. Each Nightmare Waltz attack spreads up to 4 DoT effects from the target to all enemies in the area, including the original target. Gains the Delusion buff for the attack's duration. The DMG dealt by Nightmare Waltz counts as Follow-up Attack DMG.
+
+<strong>Flickering Shadow</strong>
+
+Hold Basic Attack during the 1st or 2nd stage of Wildfire while in Reality Form to trigger Flickering Shadow, dealing Incantation DMG.
+
+<strong>Moonfall</strong>
+
+Hold Basic Attack during the 1st or 2nd stage of Nightmare Waltz while in Illusion Form to trigger Moonfall, dealing Incantation DMG. Inflicts 1 stack of Heartwrench on hit. The DMG dealt by Moonfall counts as Follow-up Attack DMG.
+
+<strong>Broken Twigs</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Incantation DMG in an area upon impact. Increases DMG based on fall height by up to 100%.
+
+<strong>Critical Riposte: Voidstep</strong>
+
+Press Basic Attack after a Critical Dodge to deal Incantation DMG and reduce Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,6 +200,16 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Sanguine Dash
 
+<strong>Sanguine Dash</strong>
+
+Switches to Illusion Form after successfully casting Sanguine Dash while in Reality Form. Enables an enhanced Sanguine Dash for a set time after the 4th or 5th stage of Wildfire, Flickering Shadow, or Voidstep. Inflicts Heartwrench on targets hit and triggers Disarray, reducing massive Break of enemies in a large area. Delays the removal of the Reality Form Hunt effect when switching to Illusion Form with Sanguine Dash. Prevents the form switch if the skill is interrupted before it is complete.
+
+<strong>Soulcross</strong>
+
+Switches to Reality Form after successfully casting Soulcross while in Illusion Form. Enables an enhanced Soulcross shortly before Illusion Form ends. Deals massive DMG to enemies in a large area, inflicts Heartwrench on targets hit, and triggers Oblivion, activating Bloodfeast Reverie.
+
+Grants Illusion Form for a set duration. Ends Illusion Form and returns Zankou to Reality Form when Soulcross or Bloodfeast Reverie is successfully cast, when its duration expires, or when Zankou leaves the field. Delays the removal of the Illusion Form Delusion effect when switching to Reality Form with Soulcross. Counts all DMG dealt by Soulcross and its enhanced version as Follow-up Attack DMG. Prevents the form switch if the skill is interrupted before it is complete.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sanguine Dash DMG Ratio | 22.5%×4+60% | 24.3%×4+64.8% | 26.2%×4+70% | 28.3%×4+75.6% | 30.6%×4+81.6% | 33.1%×4+88.2% | 35.7%×4+95.2% | 38.6%×4+102.8% | 41.6%×4+111.1% | 45%×4+119.9% | 48.6%×4+129.5% | 52.5%×4+139.9% | 56.7%×4+151.1% |
@@ -158,6 +218,12 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 | Enhanced Soulcross DMG Ratio | 19.8%×2+40.1%×4+249.8% | 21.4%×2+43.3%×4+269.8% | 23.1%×2+46.8%×4+291.4% | 24.9%×2+50.5%×4+314.7% | 26.9%×2+54.6%×4+339.9% | 29.1%×2+58.9%×4+367% | 31.4%×2+63.6%×4+396.4% | 33.9%×2+68.7%×4+428.1% | 36.6%×2+74.2%×4+462.4% | 39.6%×2+80.2%×4+499.4% | 42.7%×2+86.6%×4+539.3% | 46.2%×2+93.5%×4+582.4% | 49.9%×2+101%×4+629% |
 
 ### Ultimate: Inferno Flamenco
+
+Press to cast the Ultimate when Ultimate Energy is full. Has 2 Ultimates: Inferno Flamenco and Bloodfeast Reverie.
+
+Casts Inferno Flamenco if Bloodfeast Reverie is inactive.
+
+Prioritizes Bloodfeast Reverie if it is active. Counts DMG dealt by Bloodfeast Reverie as Follow-up Attack DMG and inflicts Vile Ash on enemies in a large area. Enables one enhanced Inferno Flamenco to be cast without consuming Ultimate Energy within a limited time after successfully casting Bloodfeast Reverie. Removes this cast opportunity when the time limit expires.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,6 +235,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Costs Ultimate Energy: 120 at every level.
 
 ### Support Skill: Stoked Flame
+
+Wields her blade to attack, dealing 1 instance of Incantation DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

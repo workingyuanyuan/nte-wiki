@@ -61,18 +61,10 @@ sources:
 | [1.1 「꿈의 회랑」](/ko/versions/1-1/) | 2026-06-03 |
 | [1.0](/ko/versions/1-0/) | 2026-04-29 |
 
-## 시스템과 명칭
+## 시스템과 아이템
 
-- [보드와 아크 연구 모집](/ko/systems/boards/)
-- [에스퍼 사이클](/ko/systems/esper-cycles/)
-- [전투 공식](/ko/systems/combat/)
-- [아크](/ko/systems/arcs/)
-- [콘솔](/ko/systems/consoles/)
-- [육성 재료](/ko/systems/progression/)
-- [탈것](/ko/systems/vehicles/)
-- [바다 낚시꾼과 베이글](/ko/systems/sea-angler-bagel/)
-- [부동산](/ko/systems/properties/)
-- [플랫폼과 서버](/ko/systems/platforms/)
+- [시스템](/ko/systems/)
+- [아이템과 업적](/ko/items/)
 - [다섯 언어의 명칭](/ko/names/)
 
 ## 이상
@@ -80,21 +72,13 @@ sources:
 - [이상 목록](/ko/anomalies/)
 - [적 도감](/ko/anomalies/enemies/)
 
-## 아이템과 업적
-
-- [글라이더 스킨](/ko/items/gliders/)
-- [튜닝 부품](/ko/items/mod-parts/)
-- [피규어](/ko/items/figurines/)
-- [선물](/ko/items/gifts/)
-- [업적](/ko/items/achievements/)
-
 ## 캐릭터
 
-1.5 버전의 [플레이 가능 캐릭터](/ko/characters/)는 25명이다.
+1.5 버전의 [플레이 가능 캐릭터](/ko/characters/)는 26명이다.
 
-[엘림](/ko/characters/elyms/), [아카네 린](/ko/characters/akane-rin/), [레이븐](/ko/characters/blackbird/), [링코](/ko/characters/linko/), [잔홍](/ko/characters/zankou/), [일로이](/ko/characters/iroi/), [신쿠](/ko/characters/shinku/), [카오스](/ko/characters/chaos/), [라크리모사](/ko/characters/lacrimosa/), [호토리](/ko/characters/hotori/), [나나리](/ko/characters/nanally/), [스키아](/ko/characters/skia/), [우미츠키](/ko/characters/aurelia/), [하니엘](/ko/characters/haniel/), [아들러](/ko/characters/adler/), [에드가](/ko/characters/edgar/), [민트](/ko/characters/mint/), [구원](/ko/characters/jiuyuan/), [다포딜](/ko/characters/daffodill/), [파디아](/ko/characters/fadia/), [하토르](/ko/characters/hathor/), [백장](/ko/characters/baicang/), [사키리](/ko/characters/sakiri/), [치즈](/ko/characters/chiz/), [이능력자·제로](/ko/characters/zero/).
+[Exe](/ko/characters/exe/), [엘림](/ko/characters/elyms/), [아카네 린](/ko/characters/akane-rin/), [레이븐](/ko/characters/blackbird/), [링코](/ko/characters/linko/), [잔홍](/ko/characters/zankou/), [일로이](/ko/characters/iroi/), [신쿠](/ko/characters/shinku/), [카오스](/ko/characters/chaos/), [라크리모사](/ko/characters/lacrimosa/), [호토리](/ko/characters/hotori/), [나나리](/ko/characters/nanally/), [스키아](/ko/characters/skia/), [우미츠키](/ko/characters/aurelia/), [하니엘](/ko/characters/haniel/), [아들러](/ko/characters/adler/), [에드가](/ko/characters/edgar/), [민트](/ko/characters/mint/), [구원](/ko/characters/jiuyuan/), [다포딜](/ko/characters/daffodill/), [파디아](/ko/characters/fadia/), [하토르](/ko/characters/hathor/), [백장](/ko/characters/baicang/), [사키리](/ko/characters/sakiri/), [치즈](/ko/characters/chiz/), [이능력자·제로](/ko/characters/zero/).
 
-그중 24명에게 [아카이브](/ko/characters/archives/)가 있고, 25명 모두에게 [보이스](/ko/characters/voices/)가 있다.
+그중 24명에게 [아카이브](/ko/characters/archives/)가 있고, 25명에게 [보이스](/ko/characters/voices/)가 있다.
 
 ## 커뮤니티 공략
 

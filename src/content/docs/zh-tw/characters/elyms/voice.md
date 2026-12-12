@@ -8,7 +8,7 @@ aliases:
   - 엘림 보이스
 appliesTo: 遊戲資料 1.5.4
 caveat: 遊戲各語言版本的用字與細節可能不同。
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | 角色 | 語音 |
 | --- | --- |
+| [Exe](/zh-tw/characters/exe/) | 關於Exe、特殊切換Ⅰ·Exe、特殊切換Ⅱ·Exe、隊友倒下·EXE |
 | [卡厄斯](/zh-tw/characters/chaos/) | 關於卡厄斯、特殊切換Ⅰ·卡厄斯、特殊切換Ⅱ·卡厄斯、隊友倒下·卡厄斯 |
 | [靈可](/zh-tw/characters/linko/) | 關於靈可、特殊切換Ⅰ·靈可、特殊切換Ⅱ·靈可、隊友倒下·靈可 |
 | [異能者·零](/zh-tw/characters/zero/) | 特殊切換Ⅰ·零、特殊切換Ⅱ·零、隊友倒下·零 |

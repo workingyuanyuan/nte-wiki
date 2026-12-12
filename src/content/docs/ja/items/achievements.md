@@ -7,7 +7,7 @@ aliases:
   - 업적
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-26
+lastVerified: 2026-12-11
 sidebar:
   order: 4
 sources:
@@ -21,6 +21,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/achievement.json
   - title: Everness、実績のページ（繁体字中国語、2026-11-26取得）
     url: https://everness.info/zh-Hant/achievements
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 戦闘：8-Trackノイズ

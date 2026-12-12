@@ -8,7 +8,7 @@ aliases:
   - 엘림 아카이브
 appliesTo: 遊戲資料 1.5.4
 caveat: 遊戲各語言版本的用字與細節可能不同。
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -32,7 +32,7 @@ sources:
 | 3 | 友情提醒！ | 無 |
 | 4 | 都市傳說的復古遊戲 | 無 |
 | 5 | 《自夢幻島》簡介 | 無 |
-| 6 | 資訊技術小講堂 | 無 |
+| 6 | 資訊技術小講堂 | [Exe](/zh-tw/characters/exe/) |
 
 ## 詳細情報
 
