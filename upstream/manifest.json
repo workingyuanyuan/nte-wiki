@@ -1,8 +1,38 @@
 {
 	"origin": "https://nte.perfectworld.com",
 	"list": "/en/article/news/",
-	"read": "2026-11-22",
+	"read": "2026-12-08",
 	"notices": [
+		{
+			"url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261207/265402.html",
+			"title": "Account Action Notice: 2026-12-7 (UTC+8)",
+			"date": "2026-12-07",
+			"type": "Notices"
+		},
+		{
+			"url": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html",
+			"title": "Server Maintenance Notice: December 2",
+			"date": "2026-11-30",
+			"type": "News"
+		},
+		{
+			"url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261130/265298.html",
+			"title": "Server Maintenance Notice: December 2",
+			"date": "2026-11-30",
+			"type": "Notices"
+		},
+		{
+			"url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261130/265281.html",
+			"title": "Account Action Notice: 2026-11-30 (UTC+8)",
+			"date": "2026-11-30",
+			"type": "Notices"
+		},
+		{
+			"url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261123/265196.html",
+			"title": "Account Action Notice: 2026-11-23 (UTC+8)",
+			"date": "2026-11-23",
+			"type": "Notices"
+		},
 		{
 			"url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261113/265053.html",
 			"title": "《NTE》 Fan Content Guidelines",
@@ -41,6 +71,10 @@
 		}
 	],
 	"cited": {
+		"https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html": {
+			"sha256": "8ba1d0b98983064da554a1ed6e9ef34bc61437f4d3af66880ed8639446439d63",
+			"characters": 8875
+		},
 		"https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html": {
 			"sha256": "412ad0ec18f99f3370cc63a678c6efcadc86dd7f83c56001e3ec97161cdaa8f9",
 			"characters": 15503

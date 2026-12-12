@@ -6,13 +6,19 @@ aliases:
   - カオス
   - 카오스
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Chaos is limited: obtainable only while the "Forsaken Path" Board is open. It last closed on 2026-07-08 at 05:59 (UTC+8); a rerun starts on 2026-12-02.'
-effectiveDate: 2026-06-23
-lastVerified: 2026-11-22
+caveat: 'Chaos is limited: obtainable only while the "Forsaken Path" Board is open. Its rerun runs from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8).'
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Maintenance notice of 2026-06-23 (Version 1.1, second half)
     url: https://nte.perfectworld.com/en/article/news/gamebroad/20260623/262810.html
   - title: Maintenance notice of 2026-06-23 (Version 1.1, second half, Japanese)
@@ -35,10 +41,6 @@ sources:
     url: https://www.prydwen.gg/neverness-to-everness/characters/chaos
   - title: Game8, Chaos build page (skills and attribute)
     url: https://game8.co/games/Neverness-to-Everness/archives/606517
-  - title: Prydwen, banners page (upcoming rerun)
-    url: https://www.prydwen.gg/neverness-to-everness/banners
-  - title: Game8, list of banners (upcoming rerun)
-    url: https://game8.co/games/Neverness-to-Everness/archives/592071
   - title: nanoka.cc game data 1.5.4, character file in English
     url: https://static.nanoka.cc/nte/1.5.4/en/character/1071.json
   - title: nanoka.cc game data 1.5.4, character file in Chinese
@@ -88,11 +90,12 @@ Chaos is also the name of an attribute.
 | --- | --- |
 | Board | Limited Board "Forsaken Path" in Scarborough Fair |
 | First run | 2026-06-24, after maintenance, to 2026-07-08 05:59 (UTC+8) |
+| Rerun | 2026-12-02, after maintenance, to 2026-12-23 05:59 (UTC+8) |
 | Requirement | Main story quest "Prologue - A New Destination - Head to Eibon Antique Shop" completed |
 | A-Class characters on the Board | [Haniel](/characters/haniel/), [Aurelia](/characters/aurelia/) and [Skia](/characters/skia/) |
 | Roll rewards | "Skyrider" glider livery, "Hound Blitz" Novis ST-X 950 livery, outfit "Clear Skies": claimed on the Fogshroud Perks page at 50, 120 and 200 total rolls, or landed on earlier by chance |
 
-A rerun of "Forsaken Path" and of the Arc "What's Desired" runs in the second half of Version 1.5, from 2026-12-02, and ends 2026-12-23 05:59 (UTC+8).[^1]
+Rolls count per Board name: progress toward Fogshroud Perks from the first run carries over to the rerun.
 
 ## Skills
 
@@ -148,7 +151,7 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | --- | --- |
 | Arc | "What's Desired", limited S-Class |
 | Where | "Pursuit Special" Arc Research Program |
-| Cost | Tri-Keys |
+| Cost | Tri-Keys; in the rerun also Pursuit Keys |
 | Open | During the same periods as the Board |
 
 ## Outfits
@@ -242,5 +245,4 @@ Don't even think about running! Swings his scythe upward, dealing 1 instance of 
 - Pressing G puts on his mask.[^2]
 - Chaos's cooking interaction makes a dish that raises the ATK of every character in the party by 100 for 180 seconds; in multiplayer it affects only the player's own character.[^2]
 
-[^1]: [Game8, list of banners (upcoming rerun)](https://game8.co/games/Neverness-to-Everness/archives/592071)
 [^2]: [叫我棉被 and 零号攻略组, Chaos guide video, Bilibili, in Simplified Chinese (2026-06-18)](https://www.bilibili.com/video/BV1bFLd6yEmD/)

@@ -6,10 +6,16 @@ aliases:
   - エドガー
   - 에드가
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Edgar is on both Limited Boards of Version 1.5, which close on 2026-12-02 at 05:59 (UTC+8).'
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-22
+caveat: 'Neither Limited Board that opened on 2026-12-02 carries Edgar; both carry Haniel, Aurelia and Skia. The last Boards with Edgar closed on 2026-12-02 at 05:59 (UTC+8).'
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Version 1.4 patch notes, 2026-09-29
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260929/264409.html
   - title: Version 1.4 patch notes, 2026-09-29 (Japanese)

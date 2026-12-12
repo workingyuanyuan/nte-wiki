@@ -5,10 +5,16 @@ aliases:
   - Aurelia
   - 우미츠키
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 1.5 版的两个限定棋盘皆不包含海月，两者都只收录薄荷、埃德嘉与阿德勒。最后一个收录海月的棋盘已于 2026-11-11 05:59 (UTC+8) 结束。
-effectiveDate: 2026-10-19
-lastVerified: 2026-11-22
+caveat: 海月出现在 2026-12-02 至 2026-12-23 05:59 (UTC+8) 开放的两个限定棋盘：Exe 的「离线的算式」与卡厄斯的「无归路」。
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: 2026-11-30 停服维护公告（1.5 版下半）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 停服维护公告（1.5 版下半，韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-09-08 停服维护公告（1.3 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260908/263947.html
   - title: 2026-09-08 停服维护公告（1.3 版下半，日文）
@@ -77,6 +83,8 @@ Game8 将她的两个技能拼为「Capella」与「Canon Chorus」，Prydwen �
 | 「独酌胧月流」 | [浔](/zh-cn/characters/hotori/) | 2026-09-09 维护后至 2026-09-30 05:59 (UTC+8) |
 | 「全频带漫游中！」 | [灵可](/zh-cn/characters/linko/) | 2026-09-09 维护后至 2026-09-30 05:59 (UTC+8) |
 | 「灿烂的星」 | [明音凛](/zh-cn/characters/akane-rin/) | 2026-10-21 维护后至 2026-11-11 05:59 (UTC+8) |
+| 「无归路」 | [卡厄斯](/zh-cn/characters/chaos/) | 2026-12-02 维护后至 2026-12-23 05:59 (UTC+8) |
+| 「离线的算式」 | Exe | 2026-12-02 维护后至 2026-12-23 05:59 (UTC+8) |
 
 ## 技能
 

@@ -7,10 +7,16 @@ aliases:
   - ハニア
   - 하니엘
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Neither Limited Board of Version 1.5 carries Haniel; both carry Mint, Edgar and Adler. The last Board with Haniel closed on 2026-11-11 at 05:59 (UTC+8).'
-effectiveDate: 2026-10-19
-lastVerified: 2026-11-22
+caveat: 'Haniel is on both Limited Boards that run from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8): Exe''s "Offline Equations" and Chaos''s "Forsaken Path".'
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Maintenance notice of 2026-09-08 (Version 1.3, second half)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260908/263947.html
   - title: Maintenance notice of 2026-09-08 (Version 1.3, second half, Japanese)
@@ -93,6 +99,8 @@ Haniel is one of three A-Class characters that share a place on Limited Boards, 
 | "Misty Tipsy Style" | [Hotori](/characters/hotori/) | 2026-09-09, after maintenance, to 2026-09-30 05:59 (UTC+8) |
 | "Surfing All Channels!" | [Linko](/characters/linko/) | 2026-09-09, after maintenance, to 2026-09-30 05:59 (UTC+8) |
 | "Dazzling Star" | [Akane Rin](/characters/akane-rin/) | 2026-10-21, after maintenance, to 2026-11-11 05:59 (UTC+8) |
+| "Forsaken Path" | [Chaos](/characters/chaos/) | 2026-12-02, after maintenance, to 2026-12-23 05:59 (UTC+8) |
+| "Offline Equations" | Exe | 2026-12-02, after maintenance, to 2026-12-23 05:59 (UTC+8) |
 
 Haniel was also a pre-registration reward: one copy was sent by in-game mail to players who logged in after launch.
 

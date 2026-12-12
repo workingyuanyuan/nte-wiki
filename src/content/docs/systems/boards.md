@@ -6,11 +6,17 @@ aliases:
   - 棋盘与弧盘研募
   - ボードと弧盤研究プロジェクト
   - 보드와 아크 연구 모집
-appliesTo: Version 1.5, official notes from 2026-05-12 to 2026-11-09
+appliesTo: Version 1.5, official notes from 2026-05-12 to 2026-11-30
 caveat: Rolls count per Board name. Rolls on one Limited Board do not count toward the perks of another, and progress returns when a Board with the same name is rerun.
-effectiveDate: 2026-11-09
-lastVerified: 2026-11-18
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: Maintenance notice of 2026-11-30
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: Maintenance notice of 2026-11-30 (Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: Maintenance notice of 2026-11-30 (Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: Version 1.5 patch notes, 2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: Version 1.5 patch notes, 2026-11-09 (Japanese)
@@ -75,8 +81,6 @@ sources:
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
-  - title: Game8, list of banners (upcoming Boards)
-    url: https://game8.co/games/Neverness-to-Everness/archives/592071
 ---
 
 ## How it works
@@ -86,7 +90,7 @@ sources:
 | Where | Boards are in Scarborough Fair; Arc Research Programs are in Arc Shop, Arc Research Program |
 | Requirement | Main story quest "Prologue - A New Destination - Head to Eibon Antique Shop" completed |
 | Limited Board | Carries one limited S-Class character and three A-Class characters; players roll and land on tiles |
-| Length of a run | Three weeks, from the end of maintenance on a Wednesday to 05:59 (UTC+8) on a Wednesday; "Forsaken Path" ran two weeks |
+| Length of a run | Three weeks, from the end of maintenance on a Wednesday to 05:59 (UTC+8) on a Wednesday; "Forsaken Path" ran two weeks in its first run |
 | Roll rewards | Each Board has a Perks page with a glider livery, a vehicle livery and an outfit at 50, 120 and 200 total rolls; the same items can drop earlier from tiles |
 | Roll count | Kept per Board name and carried over to a rerun of the same Board |
 | A-Class characters | Either [Mint](/characters/mint/), [Edgar](/characters/edgar/) and [Adler](/characters/adler/), or [Haniel](/characters/haniel/), [Aurelia](/characters/aurelia/) and [Skia](/characters/skia/) |
@@ -117,8 +121,8 @@ All times are UTC+8. A run starts after the maintenance of its first day and end
 | 2026-10-21 to 2026-11-11 | [Akane Rin](/characters/akane-rin/) | Dazzling Star | Void Perks | Haniel, Aurelia, Skia |
 | 2026-11-11 to 2026-12-02 | [Elyms](/characters/elyms/) | Android Dreams | Dialing Perks | Mint, Edgar, Adler |
 | 2026-11-11 to 2026-12-02 | Shinku, rerun | Before the Dawn | Resolve Perks | Mint, Edgar, Adler |
-
-From 2026-12-02, a new Board carries the S-Class character Exe, and Chaos returns on "Forsaken Path".
+| 2026-12-02 to 2026-12-23 | Exe | Offline Equations | Readout Perks | Haniel, Aurelia, Skia |
+| 2026-12-02 to 2026-12-23 | Chaos, rerun | Forsaken Path | Fogshroud Perks | Haniel, Aurelia, Skia |
 
 ## Limited Arcs
 
@@ -129,7 +133,7 @@ Each Arc is open during the runs of its character's Board.
 | Ready-Ready | Nanally | Tiger Special | Tiger Keys |
 | Marching Beyond Time | Hotori | Bright Moon Special | Bright Moon Keys |
 | The Last Rose | Lacrimosa | Nocturne Special | Nocturne Keys |
-| What's Desired | Chaos | Pursuit Special | None in its one run |
+| What's Desired | Chaos | Pursuit Special | Pursuit Keys |
 | Blushing Mirage | Shinku | Resolve Special | Resolve Keys |
 | The Wrong Gate | Iroi | Dreamgate Special | Dreamgate Keys |
 | Ravenous Blade | Zankou | Spellbound Special | Spellbound Keys |
@@ -137,8 +141,9 @@ Each Arc is open during the runs of its character's Board.
 | Crime and Punishment | Blackbird | Roostfeather Special | Roostfeather Keys |
 | Far Side of the Moon | Akane Rin | Celestial Special | Celestial Keys |
 | Echoes on Hold | Elyms | Echo Special | Echo Keys |
+| Dotted Horizon | Exe | Encryption Special | Encrypted Keys |
 
-The first runs of "Bright Moon Special" and "Nocturne Special", in Versions 1.0 and 1.1, took Tri-Keys only; their own Keys appear in the reruns.
+The first runs of "Bright Moon Special", "Nocturne Special" and "Pursuit Special", in Versions 1.0 and 1.1, took Tri-Keys only; their own Keys appear in the reruns.
 
 ## Selection boxes
 

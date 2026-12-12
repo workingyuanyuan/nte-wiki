@@ -5,10 +5,16 @@ aliases:
   - Skia
   - 翳
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 1.5 버전의 한정 보드 두 곳에는 스키아가 없으며, 두 보드 모두 민트, 에드가, 아들러가 등장한다. 스키아가 등장한 마지막 보드는 2026-11-11 05:59 (UTC+8)에 닫혔다.
-effectiveDate: 2026-10-19
-lastVerified: 2026-11-22
+caveat: 스키아는 2026-12-02부터 2026-12-23 05:59 (UTC+8)까지 열리는 두 한정 보드, Exe의 「오프라인 알고리즘」과 카오스의 「돌아올 수 없는 길」에 모두 등장한다.
+effectiveDate: 2026-11-30
+lastVerified: 2026-12-09
 sources:
+  - title: 2026-11-30 점검 공지(1.5 버전 후반)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261201/265324.html
+  - title: 2026-11-30 점검 공지(1.5 버전 후반, 한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261201/265318.html
   - title: 2026-09-08 점검 공지(1.3 버전 후반)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260908/263947.html
   - title: 2026-09-08 점검 공지(1.3 버전 후반, 일본어)
@@ -75,6 +81,8 @@ sources:
 | 「달빛 한 잔」 | [호토리](/ko/characters/hotori/) | 2026-09-09 점검 후부터 2026-09-30 05:59 (UTC+8)까지 |
 | 「주파수 로밍 중!」 | [링코](/ko/characters/linko/) | 2026-09-09 점검 후부터 2026-09-30 05:59 (UTC+8)까지 |
 | 「찬란한 별」 | [아카네 린](/ko/characters/akane-rin/) | 2026-10-21 점검 후부터 2026-11-11 05:59 (UTC+8)까지 |
+| 「돌아올 수 없는 길」 | [카오스](/ko/characters/chaos/) | 2026-12-02 점검 후부터 2026-12-23 05:59 (UTC+8)까지 |
+| 「오프라인 알고리즘」 | Exe | 2026-12-02 점검 후부터 2026-12-23 05:59 (UTC+8)까지 |
 
 ## 스킬
 
