@@ -4,8 +4,8 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 3 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 1.5, CN server, CN creator test server; 4 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09)"
+lastVerified: 2026-12-09
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
@@ -14,6 +14,8 @@ sources:
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩）） (Bilibili, 卡特亚, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1DyyCzTEw9/
+  - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
 ---
 
 ## Pulls and Awakenings
@@ -182,3 +184,62 @@ sources:
 | Tip | Beyond mashing Basic Attack, mix in some held Basic Attacks: during the Ultimate the branch attack targets the small enemy with the lowest HP, executes it below 15% and extends the Ultimate by 2 s. |
 | Tip | Spend Frames as fast as you can rather than storing them, since damage comes from spending them; do not hold back the Skill, whose cooldown drops fast as clones hit. |
 | Tip | After the Skill, wait a moment before the Ultimate, or it may swallow some of the Skill's damage; with Skill then Ultimate, the Skill is nearly ready again when the Ultimate's animation ends. |
+
+## Pulls and Awakenings
+
+| Advice ([梦轩dada](https://www.bilibili.com/video/BV16Fy6z6EjZ/)) |
+| --- |
+| Awakening order: 3 first, then 4, then 2, then 1; 5 and 6 last, as you need (5 adds some damage; 6 adds survival and faster rating gain). |
+
+| Item | Gain (梦轩dada) | Conditions |
+| --- | --- | --- |
+| Awakening 1 (print Hello, My World!) | a steady +10% or so in practice | the fourth Awakening, after 2, 3 and 4: 20% Chaos DMG bonus at rating SS or above, and SS is held nearly all the time |
+| Awakening 2 (define X/Y) | about +11% on average | the third Awakening: ATK +10%/12%/15%/20%/30% at rating B/A/S/SS/SSS |
+| Awakening 3 (for Playing Together Forever) | about +18.75% in practice | the first Awakening to unlock: the Skill pulls enemies in and lowers their Chaos RES by 15% for 12 s, a rare multiplier |
+| Awakening 4 (kill Process) | about +14.1–15.3% in practice | with two Awakenings, 3 plus 4: summons on the field deal 10% more, clones another 30% on top; RES shred plus DMG bonus |
+| Resonance 3: save A Future We Never Imagined | about +8% from the skill levels; about +14.35% in the ideal case | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration, which smooths the rotation; the rating does not drop until the battle is left, so Awakening 2's ATK bonus is higher and steadier |
+| Resonance 6: load The Unprovable Treasure | about +18% overall | rating gain and interruption resistance +50%, so the rating fills faster; a sixth rating, with Awakening 2's top ATK bonus raised from 30% to 50%; during the Ultimate, bosses below 5% HP can be executed; may work well in speedrun teams |
+
+## Teams and rotations
+
+### Haniel, Sakiri, Blackbird, Exe
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV16Fy6z6EjZ/) |
+| --- | --- |
+| Rotation | Haniel: Ultimate → Skill (switch out as soon as the Skill starts); Sakiri: Ultimate → Skill; Blackbird: Skill (fills the Cycle gauge); Exe: Skill (switch in at once to set off Nova, which lifts the rating to SS; the Skill summons a first round of clones); Blackbird: Ultimate → Basic Attack (first-stage Ultimate, an ATK bonus for the team; Basic Attack under the Ultimate's interruption resistance); Blackbird: Enhanced Skill → hold Basic Attack (once the Enhanced Skill lights up; hold Basic Attack to pre-input the heavy attack); Exe: Ultimate → Basic Attack → Skill (the Skill's cooldown recovers fast; one Basic Attack string brings it back); Blackbird: Basic Attack → Enhanced Skill → Ultimate (second-stage Ultimate; if the Cycle gauge is still a little short, a few more Basic Attacks to fill it); Exe: Skill → Basic Attack (sets off Nova again; watch the energy of Haniel and Sakiri and go back to Haniel when it is full) |
+| Reason | Blackbird is Exe's best teammate: she sets off Nova quickly for Passive 1, and her bird summons trigger Passive 2's DMG bonus. |
+| Reason | A good-value team: with Blackbird and Exe fixed, Blackbird is the only limited teammate it needs. |
+| Tip | With practice a round takes about 30 s. Haniel should carry a maxed Day Off: her Ultimate needs 120 energy, and with it she can use it together with Sakiri's, otherwise the rotation drags on; in the second round Exe may be a little short of energy for his Ultimate and needs a few Basic Attacks. |
+
+### Iroi, Sakiri, Blackbird, Exe
+
+|  | 梦轩dada |
+| --- | --- |
+| Rotation | Iroi: Skill; Sakiri: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack (pre-input the heavy attack to fire the floating cannons); Blackbird: Skill; Exe: Skill (the Cycle sets off Nova); Blackbird: Ultimate → Basic Attack → Enhanced Skill → hold Basic Attack (switch back quickly after Exe's Skill); Exe: Ultimate → Basic Attack → Skill (Skill as soon as it lights up); Blackbird: Basic Attack → Enhanced Skill → Ultimate (second-stage Ultimate; once the Cycle gauge is full, switch to Exe to set off Nova, then back to Iroi to repeat) |
+| Reason | Swapping Haniel for Iroi: her floating cannons restore energy to the whole team, which shortens the rotation, fits more rounds into a time limit and leaves more slack if the first team feels too tight; with practice, about 25 s a round, with no extra time on the field for energy. |
+
+## Arcs and cartridges
+
+| Item | Gain ([梦轩dada](https://www.bilibili.com/video/BV16Fy6z6EjZ/)) | Conditions |
+| --- | --- | --- |
+| Dotted Horizon | Ascension 5: about +29% in practice | with all 10 stacks; the summon DMG bonus was tested to add into the general DMG bonus pool, not a separate multiplier; the creator leaves higher Ascensions to big spenders |
+| Ready-Ready | about 73–77% of the signature Arc | Nanally's Arc |
+| Fluff of Fortitude | about 73–77% of the signature Arc | the premium battle pass Arc |
+| Raging Flames | about 70% of the signature Arc | the free S-rank Arc |
+
+|  | 梦轩dada |
+| --- | --- |
+| Tip | Unlock both Passives first. Skill levels: Basic Attack > Ultimate ≥ Skill > Support Skill; with limited resources, the Support Skill at about level 6 is enough. |
+| Reason | Basic Attack comes first because the clones' multiplier is tied to its level and the clones are Exe's main damage; the Support Skill gains least, its main use being to raise the rating quickly with the Passive. |
+| Tip | Without the signature Arc, use whichever of Ready-Ready, Fluff of Fortitude and Raging Flames you have; the gaps are small. |
+| Tip | Cartridge set: the Chaos set Diabolos. Main stat: in Beyond the Rails, without the Witch's House and buff potions, CRIT Rate ≥ Chaos DMG > CRIT DMG (CRIT Rate about 97.1% on a finished build), a quick and steady build for newcomers; without the signature Arc, CRIT DMG main stat first. |
+| Tip | For scoring in hard events such as 争锋赏宴, where you take buff potions and the Witch's House, CRIT Rate risks overflowing, so a Chaos DMG main stat is the easiest choice. Sub-stats and drive blocks: from CRIT Rate, CRIT DMG, DMG bonus of any kind and ATK Bonus; three of them is a finished piece, four is exceptional. |
+
+## Playing tips
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV16Fy6z6EjZ/) |
+| --- | --- |
+| Tip | The basic flow: teammates fill the Cycle gauge, Exe comes in on his Support Skill and sets off Nova, uses his Skill, then his Ultimate; after that keep using Basic Attacks and press the Skill whenever it lights up, until the Ultimate state ends. |
+| Tip | In the Ultimate state, enemies below 15% HP glow; a heavy attack (hold Basic Attack) then executes them and extends the state, which helps a lot against groups of small enemies. |
+| Tip | The Ultimate state only keeps Exe from being knocked away; getting hit still lowers his rating, so dodge enemy attacks when you can. |
+| Reason | Exe is best brought in on his Support Skill off a Cycle reaction: by Passive 1, when the team sets off Nova his rating, if below SS, is raised straight to SS, which cuts the time spent building it from cold. |

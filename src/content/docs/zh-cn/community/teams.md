@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服、国服创作体验服；14 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08 读取）"
-lastVerified: 2026-12-08
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服、国服创作体验服；17 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09 读取）"
+lastVerified: 2026-12-09
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-05）"
@@ -41,6 +41,12 @@ sources:
     url: https://www.bilibili.com/video/BV1DyyCzTEw9/
   - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！（Bilibili，卡特亚，2026-11-05）"
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
+  - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解（Bilibili，零号攻略组，2026-11-12）"
+    url: https://www.bilibili.com/video/BV1hpWd6MEdW/
+  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇（Bilibili，叮咣一顿炫，2026-11-08）"
+    url: https://www.bilibili.com/video/BV12sW76pErY/
+  - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！（Bilibili，梦轩dada，2026-11-26）"
+    url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
 ---
 
 ## Exe
@@ -59,6 +65,10 @@ sources:
 | 队伍 | [Exe](/zh-cn/characters/exe/) + [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
 ## 曳尔沐
+
+| [零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 成员 |
+| --- | --- |
+| 盈蓄队 | [曳尔沐](/zh-cn/characters/elyms/) + [明音凛](/zh-cn/characters/akane-rin/) + [真红](/zh-cn/characters/shinku/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
 | [卡特亚，曳尔沐攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 成员 | 备注 |
 | --- | --- | --- |
@@ -91,11 +101,15 @@ sources:
 
 ## 伊洛伊
 
-| [叫我棉被、零号攻略组，伊洛伊攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 成员 |
+| [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 成员 |
 | --- | --- |
-| 创生队 | [伊洛伊](/zh-cn/characters/iroi/) + [异能者·零](/zh-cn/characters/zero/) + [九原](/zh-cn/characters/jiuyuan/) + [娜娜莉](/zh-cn/characters/nanally/) |
+| 队伍 | [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) + [黑羽](/zh-cn/characters/blackbird/) + [Exe](/zh-cn/characters/exe/) |
 
 ## 真红
+
+| [叮咣一顿炫，真红攻略](https://www.bilibili.com/video/BV12sW76pErY/) | 成员 |
+| --- | --- |
+| 队伍 | [真红](/zh-cn/characters/shinku/) + [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
 | [带侠虎，曳尔沐攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 成员 | 备注 |
 | --- | --- | --- |
@@ -140,9 +154,9 @@ sources:
 
 ## 哈尼娅
 
-| [叫我棉被、零号攻略组，卡厄斯攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 成员 |
+| [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 成员 |
 | --- | --- |
-| 延滞环合队 | [哈尼娅](/zh-cn/characters/haniel/) + [异能者·零](/zh-cn/characters/zero/) + [哈索尔](/zh-cn/characters/hathor/) + [卡厄斯](/zh-cn/characters/chaos/) |
+| 队伍 | [哈尼娅](/zh-cn/characters/haniel/) + [早雾](/zh-cn/characters/sakiri/) + [黑羽](/zh-cn/characters/blackbird/) + [Exe](/zh-cn/characters/exe/) |
 
 ## 达芙蒂尔
 

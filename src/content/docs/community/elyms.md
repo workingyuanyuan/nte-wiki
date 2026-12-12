@@ -6,10 +6,12 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 3 Bilibili videos (published 2026-11-05, read 2026-11-28, 2026-12-01, 2026-12-08)"
-lastVerified: 2026-12-08
+appliesTo: "Version 1.5, CN server, CN creator test server; 4 Bilibili videos (2026-11-05 to 2026-11-12, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09)"
+lastVerified: 2026-12-09
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
+  - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1hpWd6MEdW/
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -17,6 +19,19 @@ sources:
   - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
+
+## Teams and rotations
+
+### Charge team
+
+|  | [零号攻略组](https://www.bilibili.com/video/BV1hpWd6MEdW/) |
+| --- | --- |
+| Rotation | opener: Shinku: Basic Attack → Skill (starts on the field); Iroi: Skill; Akane Rin: Ultimate → Skill; Elyms: Skill; Shinku: Basic Attack ×3; Elyms: Enhanced Skill → Basic Attack ×2 (the first Enhanced Skill; as her second Basic Attack plays, press Basic Attack once more before the animation ends (pre-input)); Shinku: Basic Attack ×3 → Skill; Elyms: Enhanced Skill → Ultimate (the second Enhanced Skill; her Esper Cycle brings in Akane Rin); Akane Rin: Ultimate (the second part of the Ultimate; then a plain switch to Shinku, whose Esper Cycle brings in Iroi); Iroi: Ultimate → hold Basic Attack → Basic Attack; Shinku: Ultimate → Basic Attack → Enhanced Skill → Ultimate (transforms with the Ultimate, keeps on Basic Attacks, Enhanced Skill whenever it is ready, and ends with the second part of the Ultimate) |
+| Rotation | loop: Shinku: Basic Attack → Skill (keep her Esper Cycle; a plain switch to Elyms); Elyms: Skill (her Esper Cycle brings in Iroi); Iroi: Skill (her first Esper Cycle; one Skill, then back to Elyms); Elyms: Enhanced Skill → Basic Attack ×2 (the first Enhanced Skill; pre-input the next Basic Attack before the second hit's animation ends, then switch to Akane Rin); Akane Rin: Ultimate → Skill; Elyms: Enhanced Skill (the second Enhanced Skill); Shinku: Basic Attack → Skill (a full Basic Attack string, then Skill; the Esper Cycle kept earlier brings in Iroi); Iroi: hold Basic Attack → Basic Attack (she has now taken both Elyms's and Shinku's Esper Cycles); Elyms: Ultimate; Akane Rin: Ultimate (the second part of the Ultimate); Iroi: Ultimate → hold Basic Attack → Basic Attack; Shinku: Ultimate → Basic Attack → Enhanced Skill → Ultimate (as in the opener; then repeat the loop) |
+| Tip | Two places shorten the rotation: while Shinku is on Basic Attacks, switch Elyms in between hits to use her Skill, which cuts the teammates' time on the field; and share out the Esper Cycles: Akane Rin needs only one, in the opener, and the later ones can go to Iroi. |
+| Reason | In the loop Iroi takes two Esper Cycles; with the energy her Skill gives, that is enough for one heavy attack and a Basic Attack, then her Ultimate and a second heavy attack and Basic Attack. |
+| Tip | To bring the rotation down to 20 seconds you can also skip the Enhanced Skill to shorten Elyms's time on the field, but then her Connection does not fill, and her Ultimate and off-field follow-up miss the multiplier bonus of a full Connection. |
+| Tip | When practising, first remember the one difference in switching: in the opener, after her second Enhanced Skill Elyms's Esper Cycle brings in Akane Rin; in the loop, both Elyms's and Shinku's Esper Cycles go to Iroi, who does a heavy attack and Basic Attack, then her Ultimate and another heavy attack and Basic Attack; then practise Elyms's Basic Attack pre-input from the rotation chart. |
 
 ## Pulls and Awakenings
 

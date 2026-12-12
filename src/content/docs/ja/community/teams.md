@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 14 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08 確認）"
-lastVerified: 2026-12-08
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 17 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09 確認）"
+lastVerified: 2026-12-09
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-05）"
@@ -41,6 +41,12 @@ sources:
     url: https://www.bilibili.com/video/BV1DyyCzTEw9/
   - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！（Bilibili、卡特亚、2026-11-05）"
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
+  - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解（Bilibili、零号攻略组、2026-11-12）"
+    url: https://www.bilibili.com/video/BV1hpWd6MEdW/
+  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇（Bilibili、叮咣一顿炫、2026-11-08）"
+    url: https://www.bilibili.com/video/BV12sW76pErY/
+  - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！（Bilibili、梦轩dada、2026-11-26）"
+    url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
 ---
 
 ## Exe
@@ -59,6 +65,10 @@ sources:
 | チーム | [Exe](/ja/characters/exe/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
 ## イェルム
+
+| [零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1hpWd6MEdW/) | メンバー |
+| --- | --- |
+| 充蓄チーム | [イェルム](/ja/characters/elyms/) + [明音凛](/ja/characters/akane-rin/) + [真紅](/ja/characters/shinku/) + [イロヒ](/ja/characters/iroi/) |
 
 | [卡特亚，イェルム攻略](https://www.bilibili.com/video/BV1Fkxo6wERc/) | メンバー | 注記 |
 | --- | --- | --- |
@@ -91,11 +101,15 @@ sources:
 
 ## イロヒ
 
-| [叫我棉被、零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | メンバー |
+| [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | メンバー |
 | --- | --- |
-| 創生チーム | [イロヒ](/ja/characters/iroi/) + [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ナナリ](/ja/characters/nanally/) |
+| チーム | [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) |
 
 ## 真紅
+
+| [叮咣一顿炫，真紅攻略](https://www.bilibili.com/video/BV12sW76pErY/) | メンバー |
+| --- | --- |
+| チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
 | [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | メンバー | 注記 |
 | --- | --- | --- |
@@ -140,9 +154,9 @@ sources:
 
 ## ハニア
 
-| [叫我棉被、零号攻略组，カオス攻略](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | メンバー |
+| [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | メンバー |
 | --- | --- |
-| 延滞連環チーム | [ハニア](/ja/characters/haniel/) + [異能者・零](/ja/characters/zero/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
+| チーム | [ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) |
 
 ## ダフォディール
 

@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 14편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08 확인)"
-lastVerified: 2026-12-08
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 17편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09 확인)"
+lastVerified: 2026-12-09
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -41,6 +41,12 @@ sources:
     url: https://www.bilibili.com/video/BV1DyyCzTEw9/
   - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
+  - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
+    url: https://www.bilibili.com/video/BV1hpWd6MEdW/
+  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-08)"
+    url: https://www.bilibili.com/video/BV12sW76pErY/
+  - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
 ---
 
 ## Exe
@@ -59,6 +65,10 @@ sources:
 | 파티 | [Exe](/ko/characters/exe/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
 
 ## 엘림
+
+| [零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 멤버 |
+| --- | --- |
+| 차지 파티 | [엘림](/ko/characters/elyms/) + [아카네 린](/ko/characters/akane-rin/) + [신쿠](/ko/characters/shinku/) + [일로이](/ko/characters/iroi/) |
 
 | [卡特亚, 엘림 공략](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 멤버 | 비고 |
 | --- | --- | --- |
@@ -91,11 +101,15 @@ sources:
 
 ## 일로이
 
-| [叫我棉被, 零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV1Hfgm6eE2A/#reply307226203249) | 멤버 |
+| [梦轩dada, Exe 공략](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 멤버 |
 | --- | --- |
-| 블라썸 파티 | [일로이](/ko/characters/iroi/) + [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [나나리](/ko/characters/nanally/) |
+| 파티 | [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) |
 
 ## 신쿠
+
+| [叮咣一顿炫, 신쿠 공략](https://www.bilibili.com/video/BV12sW76pErY/) | 멤버 |
+| --- | --- |
+| 파티 | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
 
 | [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 멤버 | 비고 |
 | --- | --- | --- |
@@ -140,9 +154,9 @@ sources:
 
 ## 하니엘
 
-| [叫我棉被, 零号攻略组, 카오스 공략](https://www.bilibili.com/video/BV1bFLd6yEmD/#reply303030813841) | 멤버 |
+| [梦轩dada, Exe 공략](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 멤버 |
 | --- | --- |
-| 레모라 사이클 파티 | [하니엘](/ko/characters/haniel/) + [이능력자·제로](/ko/characters/zero/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
+| 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) |
 
 ## 다포딜
 

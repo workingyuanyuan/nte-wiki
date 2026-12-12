@@ -2,6 +2,13 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-09: unattended guide watch, three guides taken
+
+- Tools: agy answered 429 (quota) for every Gemini model and Codex's login was revoked, so no video model watched these videos. Each was read from RapidOCR of one frame a second (the creators' burned-in subtitles and panels), Qwen3-ASR (order only, never a figure) and frames at full resolution.
+- 零号攻略组's Elyms Charge team rotations (`BV1hpWd6MEdW`, 7 claims) and 叮咣一顿炫's easy Shinku rotation (`BV12sW76pErY`, 7 claims): written by Claude Opus 5.5; both rotation charts and the countdown timer read from frames. Checked by Claude Sonnet 5.5 against the subtitles and frames: Elyms 5 of 7 right, the last Shinku step of both rotations named Skill where the chart says Enhanced Skill (fixed); Shinku 4 of 6 right, one step named Basic Attack where the subtitle says only 一顿挠 and one step that added a heavy attack (both fixed). The Shinku tip at 1:43 (the opener as is for 深渊), which the check listed as left out, was added and checked by the writer against the subtitle, not by a second model. Nothing after 叮咣一顿炫's subtitles end (4:52) is taken.
+- 梦轩dada's Exe guide (`BV16Fy6z6EjZ`, 28 claims): drafted by a Claude Opus 5.5 agent from the subtitles and frames (every figure, ranking and both rotation bars read from frames); the writer checked the Arc comparison and the six Awakening and Resonance figures against frames. Checked by Claude Sonnet 5.5: 21 of 28 right, all 17 rotation steps right; fixed: a condition missing in English (rating below SS), a reason that said more than the creator (Blackbird strengthening Nova), the 10-stack condition and second of the signature Arc's 29%, the members in the order shown, and "with practice" for the 25 s round. Not changed: 通用增伤 stays "DMG bonus of any kind", the site's fixed rendering.
+- Prose ledger: 170 units read by Claude Sonnet 5.5 through a relay (`PROSE_READER` printed the answers the model wrote to each prompt); none flagged.
+
 ## 2026-12-09: unattended upstream watch, second half of Version 1.5
 
 - Writer: Claude Opus 5.5, from the maintenance notice of 2026-11-30 in English, Japanese, Korean, Simplified Chinese and its Taiwan post of 2026-12-01: `versions/1-5`, `systems/boards`, `names`, and the pages of Chaos, Elyms, Shinku and the six A-Class characters (en, zh-tw, ja, ko; zh-cn by script). Exe gets no page in this run.
