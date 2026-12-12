@@ -654,7 +654,7 @@ def set_desc_section(path, lang, heading, col, names, keys, rec_items, kind, par
            if n.strip('「」 ') != rec_items[k][lang]['name'].strip('「」 ')]
     if off:
         sys.exit(f'{path}: names that differ from the game text (page, game): {off}')
-    rows =[f"| {col} | {lab['desc']} |", '| --- | --- |']
+    rows = [f"| {col} | {lab['desc']} |", '| --- | --- |']
     for n, k in zip(names, keys):
         t = rec_items[k][lang]['text']
         rows.append(f"| {n} | {md_escape(' '.join(t.split())) if t else '—'} |")
