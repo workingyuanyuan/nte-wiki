@@ -20,7 +20,7 @@ CL = {
                a_desc='{n} of the {t} playable characters in NTE have an archive.',
                v_desc_all='All {t} playable characters in NTE have daily and combat voice lines.',
                v_desc='{n} of the {t} playable characters in NTE have voice lines.',
-               a_caveat='{names} has no archive in game data {v}.',
+               a_caveat='{names} has no archive in game data {v}.', a_caveat_n='{names} have no archive in game data {v}.', last_and=' and ',
                src='nanoka.cc game data {v}, character files in {lang} (example: {name})',
                ev='Everness, character pages in Traditional Chinese (example: {name}, read {read})'),
     'zh-tw': dict(a_title='個人檔案列表', v_title='語音列表', char='角色', entries='條目數',
@@ -67,7 +67,11 @@ def page(lang, kind, rows, total, chars, v):
     if kind == 'a':
         desc = cl['a_desc'].format(n=n, t=total)
         missing = [s for s in list_order() if s not in dict(rows)]
-        caveat = cl['a_caveat'].format(names=lab['sep'].join(chars[s][lang] for s in missing), v=v) if missing else lab['caveat']
+        names = [chars[s][lang] for s in missing]
+        if len(names) > 1 and 'a_caveat_n' in cl:  # English: "A and B have"
+            caveat = cl['a_caveat_n'].format(names=cl['last_and'].join([lab['sep'].join(names[:-1]), names[-1]]), v=v)
+        else:
+            caveat = cl['a_caveat'].format(names=lab['sep'].join(names), v=v) if missing else lab['caveat']
         head, cols = [cl['char'], cl['entries']], lambda r: [str(len(r['archive'][lang]))]
         path = 'archive'
     else:

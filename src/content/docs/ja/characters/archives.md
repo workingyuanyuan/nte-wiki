@@ -1,13 +1,13 @@
 ---
 title: アーカイブ一覧
-description: NTE（異環）のプレイアブルキャラ25名のうち、24名にアーカイブがある。
+description: NTE（異環）のプレイアブルキャラ26名のうち、24名にアーカイブがある。
 aliases:
   - Archives
   - 個人檔案列表
   - 个人档案列表
   - 아카이브 목록
 appliesTo: ゲームデータ 1.5.4
-caveat: ゲームデータ1.5.4では異能者・零にアーカイブがない。
+caveat: ゲームデータ1.5.4ではExe、異能者・零にアーカイブがない。
 lastVerified: 2026-11-26
 sidebar:
   order: 1

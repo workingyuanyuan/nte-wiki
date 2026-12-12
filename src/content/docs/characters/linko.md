@@ -38,10 +38,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1072.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1072.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被 and 零号攻略组, Linko guide video, Bilibili, in Simplified Chinese (2026-09-03)
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Faded Spring, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1072_school
+  - title: Everness, Linko page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1072
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Linko, official character art: a girl with short pink hair in a teal jacket and shorts](/art/characters/linko.webp)
@@ -71,16 +83,26 @@ sources:
 
 ## Skills
 
-Linko builds Modulation through Basic Attacks and applies Hit 'Em Here! marks off-field to summon allies or Xiaozhen for attribute-matched Synced Strikes. Her Ultimate enters Overdrive to deploy a Resonance Field that chains Synced Strikes and turns ally Support Skills into Follow-up Attacks.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Poltergeist CQC, Spectral Smack, Spectral Entrance, Spectral Rush, Ghosthand Counter | Performs up to five Anima hits building Modulation points to empower Full-Frequency Pulse's Synced Strike, plus held Spectral Smack, airborne plunge Spectral Entrance, and Critical Dodge counter Ghosthand Counter. Off-field, Spectral Rush periodically sends Xiaozhen to ambush and apply a Hit 'Em Here! mark. |
-| Skill | Full-Frequency Pulse | Deals up to four Anima hits and opens a selection wheel to summon an ally or Xiaozhen for a Synced Strike matching their attribute. Consumes all Modulation for extra Synced Strike DMG Bonus, or buffs Xiaozhen further for each missing or unable-to-act ally. |
-| Ultimate | Oversync | Enters Overdrive, deploying a Resonance Field and Syncing with up to three allies so Redirect Skill triggers up to three Synced Strikes with bonus Anima AoE hits. Ends with an Anima burst scaling with target debuffs; afterward, ally Support Skills inside count as Follow-up Synced Strikes. |
-| Support Skill | Spectral Cross | Strikes with Xiaozhen for AoE Anima DMG. Also summons an ally for a Synced Strike when breaking a Hit 'Em Here! mark or casting Full-Frequency Pulse or Oversync, scaling Synced Strike DMG with Spectral Cross's level. |
-| Passive 1 | Weakness Radar | Hexed Enhancement raises the base DMG of additional Follow-up Attacks from Hexed while Linko is on the team, and causes targets affected by Hexed to take increased Follow-up Attack DMG. |
-| Passive 2 | Precision Tuning | Reduces a target's Esper Ability Resistance matching the attribute of the character triggering a Synced Strike. Resistance Reductions of different attributes coexist without stacking per attribute, refreshing when retriggered. |
+| Basic Attack | Poltergeist CQC | Deals Anima DMG and builds up Modulation points. |
+| Basic Attack | Spectral Smack | Hold Basic Attack during Poltergeist CQC to deal Anima DMG. |
+| Basic Attack | Spectral Entrance | Deals Anima DMG. |
+| Basic Attack | Spectral Rush | Periodically inflicts a Hit 'Em Here! mark while Linko is off-field. |
+| Basic Attack | Critical Riposte: Ghosthand Counter | Deals Anima DMG and builds up Modulation points. |
+| Skill | Full-Frequency Pulse | Press to deal Anima DMG, select Xiaozhen or an ally on the team to perform a Synced Strike that deals DMG of the corresponding attribute, and consume all accumulated Modulation to increase this Synced Strike's DMG. |
+| Ultimate | Oversync | Press to deploy a Resonance Field for a set duration. Press Redirect Skill to call on allies to perform Synced Strikes, up to 3 times. Press Ultimate again to deal Anima DMG in an area.<br>While within Resonance Field, allies' Support Skills are considered Synced Strikes. |
+| Support Skill | Spectral Cross | Deals Anima DMG.<br>Scales Synced Strike's DMG Ratio with Spectral Cross's skill level. |
+| Passive Skill 1 | Weakness Radar | Hexed Enhancement: Increases the base DMG of additional Follow-up Attacks from Hexed to 30% while Linko is on the team. Targets affected by Hexed take 10% more Follow-up Attack DMG. |
+| Passive Skill 2 | Precision Tuning | Reduces the target's Esper Ability Resistance corresponding to the attribute of the character who triggers Synced Strike by 8% for 12s. Resistance Reduction effects for different attributes can coexist on the same target. Effects of the same attribute inflicted by Synced Strike do not stack. Resets the duration when triggered again. |
+| Character Traits | Linko Rockethead Mk I | Hold Basic Attack while out of combat to charge up using Xiaozhen's ghostly arm. Release to launch Linko forward. Increases launch force with charge time, up to a maximum charge time of 2s. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Synced Strike | Synced Strike is a special Support Skill. Its DMG is considered Follow-up Attack DMG and matches the attribute of the character who initiates it. If Xiaozhen initiates Synced Strike, it deals Anima DMG.<br>Normally, Synced Strike does not trigger Esper Cycle. Its DMG is based on Linko's stats and Support Skill Level. |
+| Hit 'Em Here! | Hit 'Em Here! is a mark inflicted on an enemy. When an ally deals damage to the marked target with a Redirect Skill, the mark is consumed, causing Linko to perform a Synced Strike against the target and build up Modulation Points and Cycle Energy. Only 1 Hit 'Em Here! mark can exist on the field at a time. Each mark lasts for 10s. |
 
 ## Growth
 
@@ -126,11 +148,33 @@ The English game text calls this energy gain "the Charge effect"; it is not the 
 | Surfing Among Stars | "Surfing All Channels!" Board tile, or the Sync Perks page after enough rolls | Linko's imagination knows no limits. Ever since she found this outfit, she's wondered whether she can tune in to signals from beyond this world. Her backpack holds a tiny garden and the courage to keep going. Plants grow, and so does the journey. |
 | Couch Potato | Bond Lvl 10 with Linko | Linko's loungewear. The loose, comfy fit gives her plenty of room to stretch. "When inspiration comes knocking, you have to be ready to answer." |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Poltergeist CQC
+
+<strong>Poltergeist CQC</strong>
+
+Casts Poltergeist CQC to perform up to 5 consecutive attacks, dealing Anima DMG. Builds up Modulation points with each hit.
+
+Casts Full-Frequency Pulse to consume Modulation points and enhance the triggered Synced Strike.
+
+<strong>Spectral Smack</strong>
+
+Hold Basic Attack during Poltergeist CQC to make Linko strike the current target with both palms, dealing Anima DMG.
+
+<strong>Spectral Entrance</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Anima DMG in an area upon impact. Increases DMG based on fall height by up to 100%.
+
+<strong>Spectral Rush</strong>
+
+Sends Xiaozhen to ambush the target every 8s while Linko is off-field, causing Xiaozhen to attack once and inflict a Hit 'Em Here! mark.
+
+<strong>Critical Riposte: Ghosthand Counter</strong>
+
+Triggers when using Poltergeist CQC after a Critical Dodge. Charges toward the target, dealing 4 instances of Anima DMG in an area and building up Modulation.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -146,11 +190,27 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Full-Frequency Pulse
 
+Channels Esper Ability upon casting Full-Frequency Pulse, bombarding the target with ghost energy to deal up to 4 instances of Anima DMG and calling Xiaozhen or an ally to perform a Synced Strike. Opens a selection wheel to choose Xiaozhen or an ally, then performs the selected character's Synced Strike, dealing DMG of the corresponding attribute. Grants this Synced Strike a DMG Bonus and consumes all accumulated Modulation, converting it into an additional DMG Bonus.
+
+Briefly pauses the battle timer while selecting the attacker and initiating the Synced Strike.
+
+Replaces an ally's position on the wheel with Xiaozhen if the ally is unable to act or is not on the team. Grants Xiaozhen's Synced Strike an additional DMG Bonus for each additional Xiaozhen on the wheel.
+
+Enable Auto-Cast Skills under "Settings \> System Features" to have the first ally in the team perform Synced Strike by default.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bombardment DMG Ratio | 17.8%+13.8%+23.8%+44.6% | 19.2%+14.9%+25.7%+48.2% | 20.8%+16.1%+27.8%+52% | 22.4%+17.4%+30%+56.2% | 24.2%+18.8%+32.4%+60.7% | 26.2%+20.3%+35%+65.5% | 28.2%+21.9%+37.8%+70.8% | 30.5%+23.7%+40.8%+76.4% | 32.9%+25.5%+44.1%+82.6% | 35.6%+27.6%+47.6%+89.2% | 38.4%+29.8%+51.4%+96.3% | 41.5%+32.2%+55.5%+104% | 44.8%+34.8%+59.9%+112.3% |
 
 ### Ultimate: Oversync
+
+Enters Overdrive upon casting Oversync, deploying a Resonance Field for a set duration and Syncing with up to 3 allies. Allows Redirect Skill to be pressed to call on Synced allies in sequence to perform Synced Strikes, up to 3 times. Deals 1 additional instance of Anima Area DMG when a Synced Strike is performed within Resonance Field.
+
+Ends Overdrive when its duration expires or when Oversync is pressed again, releasing an overloaded noise burst that deals multiple instances of Anima Area DMG and 1 instance of Anima Burst DMG to all enemies within Resonance Field. Increases this Anima Burst DMG based on the number of different debuffs on each target.
+
+Extends Resonance Field for a set duration after Overdrive ends. Counts Support Skills triggered by allies within Resonance Field as Synced Strikes, treats their DMG as Follow-up Attack DMG, and grants them the bonuses from Precision Tuning, Starlit Whispers, and The World Answers.
+
+Enable Auto-Cast Skills under "Settings \> System Features" to have allies perform Synced Strikes in sequence by default.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -162,6 +222,10 @@ Costs Ultimate Energy: 100 at every level.
 
 ### Support Skill: Spectral Cross
 
+Strikes the target together with Xiaozhen, dealing 1 instance of Anima DMG in an area.
+
+Summons an ally to perform a Synced Strike by breaking a Hit 'Em Here! mark, casting Full-Frequency Pulse, or casting Oversync. Scales Synced Strike's DMG Ratio with Spectral Cross's skill level.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spectral Cross DMG Ratio | 200% | 216% | 233.3% | 251.9% | 272.1% | 293.9% | 317.4% | 342.8% | 370.2% | 399.8% | 431.8% | 466.3% | 503.6% |
@@ -170,7 +234,6 @@ Costs Ultimate Energy: 100 at every level.
 
 ## Mechanics in detail
 
-- Off the field, Linko applies a Hit 'Em Here! mark every 8 seconds. A mark lasts 10 seconds, and only one can be on the field at a time.[^1]
 - Linko applies no marks while she is on the field.[^1]
 - Switching Linko in pauses Xiaozhen's 8-second countdown instead of resetting it, and the countdown runs from the moment a mark is applied: when a mark is broken 7 seconds after it appeared, the next one comes right away.[^1]
 - Breaking a mark with another character's Skill builds Modulation for Linko; Basic Attacks build it too, but slowly.[^1]
@@ -185,8 +248,6 @@ Costs Ultimate Energy: 100 at every level.
 - The Resonance Field stays for 8 seconds after the Oversync animation. A Support Skill cast in it on a switch counts as a Synced Strike and gains the RES reduction of Precision Tuning and the bonuses of Starlit Whispers and The World Answers, while it still triggers Esper Cycles as a Support Skill normally does.[^1]
 - Synced Strikes are a special kind of Support Skill and deal Follow-up Attack DMG.[^1] They do not trigger Esper Cycles, but they do set off the extra effects of the ally's own Support Skill, such as those of Iroi, [Jiuyuan](/characters/jiuyuan/), [Baicang](/characters/baicang/) and [Shinku](/characters/shinku/).[^1]
 - Attribute DMG Bonuses follow the Synced Strike's attribute: an Incantation Synced Strike by [Sakiri](/characters/sakiri/) does not gain Linko's Anima DMG Bonus.[^1]
-- Weakness Radar raises Hexed's extra Follow-up Attack to 30% of the damage dealt, and the team deals 10% more Follow-up Attack DMG to targets in Hexed.[^1]
-- Precision Tuning lowers the target's RES to the Synced Strike's attribute by 8% for 12 seconds; each attribute is lowered only once.[^1]
 - The RES reduction applies before the damage, so the first Synced Strike already gains it.[^1] Oversync's Synced Strikes apply the reductions for all allies' attributes at once.[^1]
 - In practice, All Frequencies Live raises the marks per rotation from about 2 to 3.[^1]
 

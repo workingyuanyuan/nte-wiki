@@ -183,5 +183,496 @@
     "text": "전투력과 품위를 동시에 갖춘 복장. 집사의 직책은 요리, 청소, 경호 등 모든 업무를 완벽히 처리하는 것이다."
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1033"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Deliverance</>",
+       "zh-cn": "<Title>普通攻击：度恶</>",
+       "ja": "<Title>通常攻撃：渡悪</>",
+       "ko": "<Title>일반 공격: 악업 초월</>",
+       "zh-tw": "普通攻擊：渡惡"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields his weapon and performs up to <NumGreen>5</> consecutive attacks, dealing <Zhou>Incantation DMG</>.",
+       "zh-cn": "阿德勒挥动武器，进行至多<NumGreen>5</>段的连续攻击，造成<Zhou>咒属性异能伤害</>。",
+       "ja": "アドレーが武器を振るい、最大<NumGreen>5</>段の連続攻撃を行い、<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "아들러가 무기를 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "阿德勒揮動武器，進行至多5段的連續攻擊，造成咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Deliverance",
+       "zh-cn": "度恶",
+       "ja": "渡悪",
+       "ko": "악업 초월",
+       "zh-tw": "渡惡"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Liberation</>",
+       "zh-cn": "<Title>普通攻击：灭苦</>",
+       "ja": "<Title>通常攻撃：滅苦</>",
+       "ko": "<Title>일반 공격: 번뇌 해방</>",
+       "zh-tw": "普通攻擊：滅苦"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Enters aim mode, dealing <NumGreen>1</> instance of single-target <Zhou>Incantation DMG</> to the enemy in the crosshair.",
+       "zh-cn": "阿德勒进入瞄准状态，并对准心范围内的敌人造成<NumGreen>1</>次单体的<Zhou>咒属性异能伤害</>。",
+       "ja": "アドレーは照準状態になるとともに、照準範囲内の敵に単体の<Zhou>呪異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "아들러가 조준 상태에 돌입하고, 조준선 범위 내 적에게 단일 대상 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "阿德勒進入瞄準狀態，並對準心範圍內的敵人造成1次單體的咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Liberation",
+       "zh-cn": "灭苦",
+       "ja": "滅苦",
+       "ko": "번뇌 해방",
+       "zh-tw": "滅苦"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Ignorance</>",
+       "zh-cn": "<Title>普通攻击：无明</>",
+       "ja": "<Title>通常攻撃：無明</>",
+       "ko": "<Title>일반 공격: 우매</>",
+       "zh-tw": "普通攻擊：無明"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Plunges, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "阿德勒从空中迅速下落冲击地面，落地时造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "アドレーは空中から急降下し、着地の衝撃で<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "아들러가 공중에서 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "阿德勒從空中迅速落下衝擊地面，落地時造成1次範圍性的咒屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ignorance",
+       "zh-cn": "无明",
+       "ja": "無明",
+       "ko": "우매",
+       "zh-tw": "無明"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Revelation</>",
+       "zh-cn": "<Title>极限反击：揭谛</>",
+       "ja": "<Title>極限反撃：羯諦</>",
+       "ko": "<Title>극한 반격: 아제</>",
+       "zh-tw": "極限反擊：揭諦"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when casting Deliverance after a Critical Dodge. Dodges an attack with a quick dash, seizes the enemy's opening and swiftly swings his weapon, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area, reducing their Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：度恶」触发。阿德勒闪身躲过攻击后抓住敌人的破绽，迅速挥动武器，造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：渡悪」を使用すると発動。アドレーは身を翻して攻撃をかわした後、敵の隙を突いて素早く武器を振るい、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 악업 초월」 시전 시 발동한다. 아들러가 몸을 틀어 공격을 회피 후, 적의 빈틈을 노려 빠르게 무기를 휘둘러 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：渡惡」觸發。阿德勒閃身躲過攻擊後抓住敵人的破綻，迅速揮動武器，造成1次範圍性的咒屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Revelation",
+       "zh-cn": "极限反击：揭谛",
+       "ja": "極限反撃：羯諦",
+       "ko": "극한 반격: 아제",
+       "zh-tw": "極限反擊：揭諦"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Karma</>",
+       "zh-cn": "<Title>「业」</>",
+       "ja": "<Title>「業」</>",
+       "ko": "<Title>「업」</>",
+       "zh-tw": "「業」"
+      },
+      "brief": {
+       "en": "Grants Karma when Deliverance, Ignorance, and Liberation hit enemies.\n Consumes all Karma when casting Evil's Bane to increase damage.",
+       "zh-cn": "普通攻击：「度恶」、「无明」、「灭苦」命中敌人时获得「业」；\n释放变轨技能「诛恶护持」时消耗全部「业」使伤害提升。",
+       "ja": "通常攻撃（「渡悪」、「無明」、「滅苦」）が敵に命中するたびに「業」を獲得する。\nバイレールスキル「諸悪加持」を発動すると、すべての「業」を消費し、スキルダメージが増加する。",
+       "ko": "일반 공격: 「악업 초월」, 「우매」, 「번뇌 해방」이 적에게 명중 시, 「업」을 획득한다.\n바이레일 스킬 「처단의 가호」 발동 시 모든 「업」 중첩이 소모되며 피해가 증가한다.",
+       "zh-tw": "普通攻擊：「渡惡」、「無明」、「滅苦」命中敵人時獲得「業」；\n釋放變軌技能「誅惡護持」時消耗全部「業」使傷害提升。"
+      },
+      "full": {
+       "en": "Grants Adler <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">Karma</> when Deliverance or Ignorance hits an enemy.\nGrants Adler <NumGreen>2</> stacks of Karma when Liberation hits an enemy.\nMax Karma stacks: <NumGreen>20</>.",
+       "zh-cn": "「度恶」、「无明」命中敌人时，阿德勒会为自身添加<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">「业」</>；\n「灭苦」命中敌人时，阿德勒会为自身添加<NumGreen>2</>层「业」；\n「业」至多可获得<NumGreen>20</>层。",
+       "ja": "「渡悪」、「無明」が敵に命中した時、アドレー自身に「業」を<NumGreen>1</>スタック付与する。\n「滅苦」が敵に命中した時、アドレー自身に「業」を<NumGreen>2</>スタック付与する。\n「業」は最大<NumGreen>20</>スタックまで付与可能。",
+       "ko": "「악업 초월」, 「우매」가 적에게 명중 시, 아들러가 자신에게 <hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">「업」</>을 <NumGreen>1중첩</> 추가한다.\n「번뇌 해방」이 적에게 명중 시, 아들러가 자신에게 「업」을 <NumGreen>2중첩</> 추가한다.\n(「업」은 최대 <NumGreen>20중첩</>)",
+       "zh-tw": "「渡惡」、「無明」命中敵人時，阿德勒會為自身添加1層「業」；\n「滅苦」命中敵人時，阿德勒會為自身添加2層「業」；\n「業」至多可獲得20層。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Karma",
+       "zh-cn": "业",
+       "ja": "業",
+       "ko": "업",
+       "zh-tw": "業"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Evil's Bane",
+       "zh-cn": "诛恶护持",
+       "ja": "諸悪加持",
+       "ko": "처단의 가호",
+       "zh-tw": "誅惡護持"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>, granting active characters a shield with Blessing.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>，为前场角色施加「明悟之慧佑」护盾。",
+       "ja": "<Zhou>呪異能ダメージ</>を与え、出撃中のキャラにシールド「悟りの叡智」を付与する。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 주고, 필드 위 캐릭터에게 방어막 「깨달음의 가호」를 부여한다.",
+       "zh-tw": "造成咒屬性異能傷害，為前場角色施加「明悟之慧佑」護盾。"
+      },
+      "full": {
+       "en": "Need help? Summons Sunya phantoms to strike enemies, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area, then inflicting <Zhou>Incantation DMG</> over time on enemies and granting active characters a shield with Blessing.\nConsumes all stacks of <hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">Karma</> on skill cast. <NumGreen>Each</> stack consumed grants Adler <NumGreen>2%</> Skill DMG.",
+       "zh-cn": "需要帮忙吗？阿德勒召唤空若虚影冲击敌方目标，造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>后，为敌人施加持续性的<Zhou>咒属性异能伤害</>，并为前场角色施加「明悟之慧佑」护盾。\n阿德勒在释放技能时消耗全部<hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">「业」</>的层数，每消耗<NumGreen>1</>层「业」都使得阿德勒的技能伤害提升<NumGreen>2%</>。",
+       "ja": "お手伝いが必要ですね？アドレーが空若の虚影を召喚して敵に突撃させ、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与えた後、<Zhou>呪異能</>の継続ダメージを与える。さらに、操作キャラにシールド「悟りの叡智」を付与する。\nスキル発動時、アドレーの<hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">「業」</>は全て消費され、「業」<NumGreen>1</>スタックにつきアドレーのスキルダメージ+<NumGreen>2％</>。",
+       "ko": "도움이 필요하십니까? 아들러가 공여 환영을 소환해 적에게 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준 후, 적에게 지속적으로 <Zhou>주속성 이능력 피해</>를 부여하고, 필드 위 캐릭터에게 방어막 「깨달음의 가호」를 부여한다.\n아들러가 스킬 시전 시 모든 <hot textstyle=\"TextEXPL\" param=\"nouns&AdlerYe\">「업」</> 중첩이 소모되며, <NumGreen>1중첩</> 소모될 때마다 아들러의 스킬 피해가 <NumGreen>2%</>씩 증가한다.",
+       "zh-tw": "需要幫忙嗎？阿德勒召喚空若虛影衝擊敵方目標，造成1次範圍性的咒屬性異能傷害後，為敵人施加持續性的咒屬性異能傷害，並為前場角色施加「明悟之慧佑」護盾。\n阿德勒在釋放技能時消耗全部「業」的層數，每消耗1層「業」都使得阿德勒的技能傷害提升2%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Evil's Bane",
+       "zh-cn": "诛恶护持",
+       "ja": "諸悪加持",
+       "ko": "처단의 가호",
+       "zh-tw": "誅惡護持"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Tranquility",
+       "zh-cn": "万象澄寂",
+       "ja": "万象静寂",
+       "ko": "만물 정화",
+       "zh-tw": "萬象澄寂"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "I wish not fight if possible. Summons Rupa, Vedana, Sanna, Vinnana, and Sankhara, <NumGreen>5</> Sunyas in total, to strike all enemy targets. Each target takes <NumGreen>5</> instances of <Zhou>Incantation DMG</>. When only a single enemy remains on the field, Sunyas will perform a second strike, dealing a total of <NumGreen>10</> instances of <Zhou>Incantation DMG</>.",
+       "zh-cn": "争斗非我所愿。阿德勒召唤「色」「受」「想」「识」「行」<NumGreen>5</>只「空若」冲击敌方全体目标，对每个目标均造成<NumGreen>5</>次<Zhou>咒属性异能伤害</>。当场上仅存单个敌人时，「空若」会进行二次冲击，造成共计<NumGreen>10</>次<Zhou>咒属性异能伤害</>。",
+       "ja": "闘争など願っていません。「色」「受」「想」「識」「行」の<NumGreen>5</>体の「空若」を召喚して、ターゲット全員に<Zhou>呪異能ダメージ</>を<NumGreen>5</>回与える。フィールド上に残った敵が1体のみの場合、「空若」は2回目の攻撃を行い、合計<NumGreen>10</>回の<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "다툼을 원하지 않습니다. 아들러가 <NumGreen>5개</>의 「공여」, 「색」 「수」 「상」 「식」 「행」을 소환해 모든 적 목표에게 각각 <Zhou>주속성 이능력 피해</>를 <NumGreen>5회</> 준다. 필드에 단일 적만 있을 시, 「공여」는 충격을 2번 가해 총 <NumGreen>10회</>의 <Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "爭鬥非我所願。阿德勒召喚「色」「受」「想」「識」「行」5隻「空若」衝擊敵方全體目標，對每個目標均造成5次咒屬性異能傷害。當場上僅存單個敵人時，「空若」會進行二次衝擊，造成共計10次咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Tranquility",
+       "zh-cn": "万象澄寂",
+       "ja": "万象静寂",
+       "ko": "만물 정화",
+       "zh-tw": "萬象澄寂"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Pristine Reflection",
+       "zh-cn": "明镜本无尘",
+       "ja": "真心に汚れなし",
+       "ko": "맑은 거울",
+       "zh-tw": "明鏡本無塵"
+      },
+      "brief": {
+       "en": "Deals <Zhou>Incantation DMG</>.",
+       "zh-cn": "造成<Zhou>咒属性异能伤害</>。",
+       "ja": "<Zhou>呪異能ダメージ</>を与える。",
+       "ko": "<Zhou>주속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成咒屬性異能傷害。"
+      },
+      "full": {
+       "en": "This fight shall not be prolonged any longer. Aims and fires <NumGreen>1</> Compressed Round at the enemy, dealing <NumGreen>1</> instance of <Zhou>Incantation DMG</> to an area on hit.",
+       "zh-cn": "缠斗并无意义，该做个了结了。阿德勒瞄准敌人，发射<NumGreen>1</>枚压缩弹，命中敌人时造成<NumGreen>1</>次范围性的<Zhou>咒属性异能伤害</>。",
+       "ja": "「終わりなき戦いに意味などない。そろそろ決着をつけましょう」敵に照準を合わせて圧縮弾を<NumGreen>1</>発発射する。敵に命中すると、<Zhou>呪異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "더 이상의 교전은 무의미합니다. 끝내겠습니다. 아들러가 적을 조준해 압축탄 <NumGreen>1발</>을 발사한다. 적에게 명중 시 광역 <Zhou>주속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "纏鬥並無意義，該做個了結了。阿德勒瞄準敵人，發射1枚壓縮彈，命中敵人時造成1次範圍性的咒屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Pristine Reflection",
+       "zh-cn": "明镜本无尘",
+       "ja": "真心に汚れなし",
+       "ko": "맑은 거울",
+       "zh-tw": "明鏡本無塵"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Temperance",
+       "zh-cn": "克己",
+       "ja": "克己",
+       "ko": "절제",
+       "zh-tw": "克己"
+      },
+      "brief": {
+       "en": "<TextHLT>Scorch Enhancement</>: Applies one of three random debuffs whenever Scorch is inflicted on a target: -20% ATK, -10% Esper Resistance, or +10% Break Efficiency, lasting for 15s. The same effect cannot stack.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：每次对目标施加「浊燃」时随机附带攻击力降低20%、属性抗性降低10%、倾陷效率提高10%三种负面效果之一，持续15秒，同一效果不可叠加。",
+       "ja": "<TextHLT>「濁燃」強化</>：ターゲットに「濁燃」を付与するたびに、攻撃力-20％、異能ダメージ耐性-10％、ブレイク効率+10％の3つのデバフ効果のうち1つをランダムで付与する。15秒持続、同一の効果はスタックしない。",
+       "ko": "<TextHLT>「스코치」 강화</>: 목표에게 「스코치」를 부여할 때마다 공격력 20% 감소, 속성 저항 10% 감소, 붕괴 효율 10% 상승의 3가지 디버프 효과 중 무작위로 하나가 부여된다. (15초간 지속, 동일 효과 중첩 불가)",
+       "zh-tw": "「濁燃」強化：每次對目標施加「濁燃」時隨機附帶攻擊力降低20%、屬性抗性降低10%、傾陷效率提高10%三種負面效果之一，持續15秒，同一效果不可疊加。"
+      },
+      "full": {
+       "en": "<TextHLT>Scorch Enhancement</>: Applies one of three random debuffs whenever Scorch is inflicted on a target: -20% ATK, -10% Esper Resistance, or +10% Break Efficiency, lasting for 15s. The same effect cannot stack.",
+       "zh-cn": "<TextHLT>「浊燃」强化</>：每次对目标施加「浊燃」时随机附带攻击力降低20%、属性抗性降低10%、倾陷效率提高10%三种负面效果之一，持续15秒，同一效果不可叠加。",
+       "ja": "<TextHLT>「濁燃」強化</>：ターゲットに「濁燃」を付与するたびに、攻撃力-20％、異能ダメージ耐性-10％、ブレイク効率+10％の3つのデバフ効果のうち1つをランダムで付与する。15秒持続、同一の効果はスタックしない。",
+       "ko": "<TextHLT>「스코치」 강화</>: 목표에게 「스코치」를 부여할 때마다 공격력 20% 감소, 속성 저항 10% 감소, 붕괴 효율 10% 상승의 3가지 디버프 효과 중 무작위로 하나가 부여된다. (15초간 지속, 동일 효과 중첩 불가)",
+       "zh-tw": "「濁燃」強化：每次對目標施加「濁燃」時隨機附帶攻擊力降低20%、屬性抗性降低10%、傾陷效率提高10%三種負面效果之一，持續15秒，同一效果不可疊加。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Temperance",
+       "zh-cn": "克己",
+       "ja": "克己",
+       "ko": "절제",
+       "zh-tw": "克己"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Righteous Heart",
+       "zh-cn": "正心",
+       "ja": "正心",
+       "ko": "정심",
+       "zh-tw": "正心"
+      },
+      "brief": {
+       "en": "Adler DEF +<NumGreen>20%</>",
+       "zh-cn": "阿德勒的防御提升<NumGreen>20%</>。",
+       "ja": "アドレーの防御力+<NumGreen>20％</>",
+       "ko": "아들러의 방어가 <NumGreen>20%</> 증가한다.",
+       "zh-tw": "阿德勒的防禦提升20%。"
+      },
+      "full": {
+       "en": "Adler DEF +<NumGreen>20%</>",
+       "zh-cn": "阿德勒的防御提升<NumGreen>20%</>。",
+       "ja": "アドレーの防御力+<NumGreen>20％</>",
+       "ko": "아들러의 방어가 <NumGreen>20%</> 증가한다.",
+       "zh-tw": "阿德勒的防禦提升20%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Righteous Heart",
+       "zh-cn": "正心",
+       "ja": "正心",
+       "ko": "정심",
+       "zh-tw": "正心"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "AdlerYe",
+    "en": {
+     "title": "Karma",
+     "desc": "Grants Karma when Deliverance, Ignorance, and Liberation hit enemies, up to 20 stacks.\nConsumes all Karma on cast to increase Evil's Bane's damage by up to 40%."
+    },
+    "zh-cn": {
+     "title": "业",
+     "desc": "普通攻击：「度恶」、「无明」、「灭苦」命中敌人时，阿德勒会为自身添加「业」，至多可获得20层；\n释放变轨技能「诛恶护持」时消耗全部「业」，最多可使「诛恶护持」伤害提升40%。"
+    },
+    "ja": {
+     "title": "業",
+     "desc": "通常攻撃：「渡悪」、「無明」、「滅苦」が敵に命中すると、アドレーは自身に「業」を付与する、最大20スタック。\nバイレールスキル「諸悪加持」発動時、全ての「業」を消費し、「諸悪加持」のダメージが最大+40％"
+    },
+    "ko": {
+     "title": "업",
+     "desc": "일반 공격: 「악업 초월」, 「불명」, 「번뇌 해방」이 적에게 명중 시, 아들러가 자신에게 「업」을 추가한다. (최대 20중첩)\n바이레일 스킬 「처단의 가호」 발동 시 모든 「업」 중첩이 소모되며, 「처단의 가호」의 주는 피해가 최대 40% 증가한다."
+    },
+    "zh-tw": {
+     "title": "業",
+     "desc": "普通攻擊：「渡惡」、「無明」、「滅苦」命中敵人時，阿德勒會為自身添加「業」，至多可獲得20層；\n釋放變軌技能「誅惡護持」時消耗全部「業」，最多可使「誅惡護持」傷害提升40%。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_adler_01",
+    "name": {
+     "en": "Coffee Master",
+     "zh-cn": "咖啡大师",
+     "ja": "コーヒーマスター",
+     "ko": "커피 마스터",
+     "zh-tw": "咖啡大師"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Adler increases dish prices by an additional <Green2>0.12</> Fons.",
+       "zh-cn": "阿德勒上阵店铺后菜品售价额外增加<Green2>0.12</>方斯。",
+       "ja": "アドレーがいる店舗のメニュー単価が追加で+<Green2>0.12</>ファンス",
+       "ko": "아들러가 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.12폰즈</> 상승한다.",
+       "zh-tw": "阿德勒上陣店鋪後餐點售價額外增加0.12方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Adler reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "阿德勒上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "アドレーがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "아들러가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "阿德勒上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, coffee is automatically prepared.",
+       "zh-cn": "「店长特供」中可自动制作咖啡。",
+       "ja": "「店長スペシャル」中、コーヒーを自動で作成する",
+       "ko": "「점장 특제」에서 커피를 자동 제조할 수 있다.",
+       "zh-tw": "「店長精選」中可自動製作咖啡。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Adler reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "阿德勒上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "アドレーがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "아들러가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "阿德勒上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Adler increases dish prices by an additional <Green2>0.18</> Fons.",
+       "zh-cn": "阿德勒上阵店铺后菜品售价额外增加<Green2>0.18</>方斯。",
+       "ja": "アドレーがいる店舗のメニュー単価が追加で+<Green2>0.18</>ファンス",
+       "ko": "아들러가 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.18폰즈</> 상승한다.",
+       "zh-tw": "阿德勒上陣店鋪後餐點售價額外增加0.18方斯。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

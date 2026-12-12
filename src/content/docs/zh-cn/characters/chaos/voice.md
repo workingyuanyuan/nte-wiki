@@ -8,7 +8,7 @@ aliases:
   - 카오스 보이스
 appliesTo: 游戏数据 1.5.4
 caveat: 游戏各语言版本的用字与细节可能不同。
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | 角色 | 语音 |
 | --- | --- |
+| [Exe](/zh-cn/characters/exe/) | 关于Exe、特殊切换·Exe、队友倒下·EXE |
 | [曳尔沐](/zh-cn/characters/elyms/) | 关于曳尔沐、特殊切换·曳尔沐、队友倒下·曳尔沐 |
 | [灵可](/zh-cn/characters/linko/) | 关于灵可、特殊切换·灵可、队友倒下·灵可 |
 | [达芙蒂尔](/zh-cn/characters/daffodill/) | 关于达芙蒂尔 |

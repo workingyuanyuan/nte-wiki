@@ -8,7 +8,7 @@ aliases:
   - 링코 아카이브
 appliesTo: 遊戲資料 1.5.4
 caveat: 遊戲各語言版本的用字與細節可能不同。
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,7 +27,7 @@ sources:
 
 | 序號 | 條目 | 提及的角色 |
 | --- | --- | --- |
-| 1 | 詳細情報 | 無 |
+| 1 | 詳細情報 | [Exe](/zh-tw/characters/exe/) |
 | 2 | 海特洛愛情故事 | 無 |
 | 3 | 第一次接通 | 無 |
 | 4 | 朋友 | 無 |

@@ -8,7 +8,7 @@ aliases:
   - 마몬
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-11-26
+lastVerified: 2026-12-11
 hideAnswer: true
 sidebar:
   order: 2
@@ -21,6 +21,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/Boss_017_BP_Vision.json
   - title: nanoka.cc game data 1.5.4, Mammon file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/Boss_017_BP_Vision.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | Fact | Value |

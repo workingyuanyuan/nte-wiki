@@ -8,7 +8,7 @@ aliases:
   - リンコのアーカイブ
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,7 +27,7 @@ sources:
 
 | 번호 | 항목 | 언급된 캐릭터 |
 | --- | --- | --- |
-| 1 | 상세 정보 | 없음 |
+| 1 | 상세 정보 | [Exe](/ko/characters/exe/) |
 | 2 | 헤테로 러브 스토리 | 없음 |
 | 3 | 첫 교신 | 없음 |
 | 4 | 친구 | 없음 |

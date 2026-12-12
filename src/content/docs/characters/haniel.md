@@ -53,12 +53,24 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1020.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1020.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8, list of characters (Standard and Limited boards)
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
   - title: 'Everness, outfit pages in Traditional Chinese (example: Classroom Hijinks, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1020_1
+  - title: Everness, Haniel page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1020
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ## Profile
@@ -94,16 +106,25 @@ Haniel was also a pre-registration reward: one copy was sent by in-game mail to 
 
 ## Skills
 
-Haniel deploys her speaker Hootie to grant a team ATK bonus and build Four-Part Harmony stacks from active character attacks, triggering Ensemble area Psyche DMG. Her Ultimate grants Paranormal Ace, pausing Hootie's timer and adding Ensemble — Symphony procs that build Plot Armor.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Paranormal Entrance, Paranormal Cannon, Critical Riposte: Ace Sweep | Paranormal Entrance fires up to five magic projectiles and can also plunge from midair for Psyche DMG. Holding Basic Attack during the first hit charges Paranormal Cannon. Critical Riposte: Ace Sweep counters after a Critical Dodge, reducing Break and firing a fully charged Paranormal Cannon. |
-| Skill | Silent Moonlit Forest Guardian | Throws portable speaker Hootie to deal area Psyche DMG and grant the team an ATK bonus based on Haniel's Base ATK. Active character attacks grant Hootie Four-Part Harmony stacks; four stacks trigger Ensemble for area Psyche DMG. Only one Hootie can exist and persists across switches. |
-| Ultimate | A Melody Named Haniel | Creates an enhancement field and grants Paranormal Ace, giving the team an ATK bonus based on Haniel's Base ATK and pausing Hootie's duration timer. Triggering Ensemble also triggers an empowered Ensemble — Symphony that does not grant Plot Armor, while boosting the active character's next attack. |
-| Support Skill | Easter Egg Time | Fires one magic projectile at the enemy, dealing one instance of Psyche DMG. |
-| Passive 1 | It's Friendship! | Provides a Nova Enhancement that lets allies drain ATK from the target based on Haniel's Base ATK when Nova ends, up to a cap, restoring both parties' stats upon leaving combat. |
-| Passive 2 | It's Bond! | Grants Haniel stacks of Plot Armor whenever the current character triggers Ensemble, increasing Paranormal Cannon's ricochet cap. Gains double stacks per Ensemble trigger during Paranormal Ace, up to four stacks total. |
+| Basic Attack | Genesse Technique | Deals Psyche DMG. |
+| Basic Attack | Paranormal Cannon | Deals Psyche DMG and ricochets up to 4 times. |
+| Basic Attack | Paranormal Entrance | Deals Psyche DMG. |
+| Basic Attack | Critical Riposte: Ace Sweep | Deals 1 instance of Psyche DMG. |
+| Skill | Silent Moonlit Forest Guardian | Deploys Hootie to remain on the field and provide buffs, while dealing Psyche DMG with attacks. |
+| Ultimate | A Melody Named Haniel | Haniel enters Paranormal Ace state, enhancing Hootie's effects and boosting her own abilities. |
+| Support Skill | Easter Egg Time | Deals Psyche DMG. |
+| Passive Skill 1 | It's Friendship! | Nova Enhancement: Allows all allies to drain ATK from the target when Nova ends. The target loses ATK equal to 4% of Haniel's Base ATK, and each ally gains ATK equal to 8% of Haniel's Base ATK. The total drain is capped at 16% of Haniel's Base ATK, and the target cannot lose more than 20% of their initial ATK. Restores both parties' stats upon exiting combat. |
+| Passive Skill 2 | It's Bond! | Grants Haniel 1 stack of Plot Armor when the current character triggers Ensemble, increasing the ricochet cap of Paranormal Cannon. Grants 1 stack of Plot Armor per Ensemble trigger.<br>Grants 2 stacks of Plot Armor per Ensemble trigger while Haniel is in Paranormal Ace state.<br>Can accumulate up to 4 stacks of Plot Armor. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Four-Part Harmony | While Hootie is active, grants Hootie 1 stack when the current character attacks, with a maximum of 1 stack gained every 0.5s, up to 4 stacks. |
+| Ensemble | Triggers after accumulating 4 stacks of Four-Part Harmony, dealing AoE Psyche DMG to enemies within range. |
+| Plot Armor | Grants Haniel 1 stack of Plot Armor when the current character triggers Ensemble, increasing the ricochet cap of Paranormal Cannon. Grants 1 stack of Plot Armor per Ensemble trigger.Grants 2 stacks of Plot Armor per Ensemble trigger while Haniel is in Paranormal Ace state. Can accumulate up to 4 stacks of Plot Armor. |
 
 ## Growth
 
@@ -136,11 +157,27 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | --- | --- | --- |
 | Classroom Hijinks | City Tycoon "Puka Membership Program", at the required level (Version 1.4) | Studies and hobbies can totally go hand in hand! "This is Orion from Gen Z! She may be the youngest of the three sisters, but she's still one seriously dependable agent! Especially in Episode 178, when she..." |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Genesse Technique
+
+<strong>Genesse Technique</strong>
+
+Fires magic projectiles and performs up to 5 consecutive attacks, dealing Psyche DMG.
+
+<strong>Paranormal Cannon</strong>
+
+Hold Basic Attack during the 1st hit to charge, then fire a charged cannon forward.
+
+<strong>Paranormal Entrance</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Psyche DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Ace Sweep</strong>
+
+Triggers when using Genesse Technique after a Critical Dodge. Being this slow will get us customer complaints, you know? Dodges the attack and fires a missile, dealing 1 instance of Psyche DMG, and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -155,12 +192,28 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Silent Moonlit Forest Guardian
 
+"O owl of the quiet, moonlit forest depths, answer my call!" Throws her portable speaker Hootie, dealing Psyche DMG to an area.
+
+Grants the Team an ATK bonus based on Haniel's Base ATK while Hootie is active.
+
+Grants Hootie 1 stack of Four-Part Harmony when the current character attacks, up to 1 stack every 0.5s. Accumulating 4 stacks of Four-Part Harmony triggers Ensemble, dealing Psyche DMG to enemies in an area around Hootie.
+
+Only 1 Hootie can exist at a time. Casting again refreshes Hootie's duration. Hootie remains when switching characters.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 100%×2 | 108%×2 | 116.6%×2 | 126%×2 | 136%×2 | 146.9%×2 | 158.7%×2 | 171.4%×2 | 185.1%×2 | 199.9%×2 | 215.9%×2 | 233.2%×2 | 251.8%×2 |
 | Spread DMG Ratio | 20% | 21.6% | 23.3% | 25.2% | 27.2% | 29.4% | 31.7% | 34.3% | 37% | 40% | 43.2% | 46.6% | 50.4% |
 
 ### Ultimate: A Melody Named Haniel
+
+Genesse Girls' Academy Paranormal Department! Assuming control! Releases an enhancement field centered on herself and gaining the Paranormal Ace effect for a period of time.
+
+Grants the Team an ATK bonus based on Haniel's Base ATK.
+
+Triggering Ensemble simultaneously triggers 1 additional Ensemble - Symphony effect around the character with increased DMG and range. Ensemble - Symphony does not grant Plot Armor for Haniel. When triggering Ensemble, the current active character's next attack deals additional damage for 3s. Effect does not stack.
+
+While Paranormal Ace is active, Hootie's duration timer is paused until the end of the effect.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,6 +224,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Easter Egg Time
+
+Don't be so boring! How about a little easter egg? Fires 1 magic projectile at the enemy, dealing 1 instance of Psyche DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

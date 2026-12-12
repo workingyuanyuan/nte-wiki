@@ -8,7 +8,7 @@ aliases:
   - 異象一覧
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-26
+lastVerified: 2026-12-11
 sidebar:
   order: 0
 sources:
@@ -22,6 +22,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/Boss_017_BP_Vision.json
   - title: 'nanoka.cc 게임 데이터 1.5.4, 한국어 이상 파일 (예: 마몬)'
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/Boss_017_BP_Vision.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | 코드 | 이상 의뢰 | 난이도 | 이상 |

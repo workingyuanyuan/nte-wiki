@@ -36,6 +36,38 @@ export const hastTableBody = defineHastPlugin({
 	},
 });
 
+// A table gives every column a share of the width by its longest cell, so beside a column of long
+// text a column of short labels (普通攻擊, a skill name) is squeezed to two characters a line. Cells
+// of a column whose every body cell is short get the class `keep-line` (one line, set in the skin),
+// in a table of at most four columns whose last column is long text that takes the rest of the
+// width, while the short columns together stay well inside the text column (wider tables, and long
+// text in a middle column, overflowed).
+// Width counts a wide (CJK) character as two.
+const SHORT = 16; // widest cell of a short column: eight CJK characters or sixteen Latin ones
+const SHORT_TOTAL = 32; // all short columns of one table together
+const LONG = 60; // widest cell of the column of text that takes the rest of the width
+const textOf = (n) => (n.type === 'text' ? n.value : (n.children ?? []).map(textOf).join(''));
+// Hangul Jamo, CJK and Hangul blocks, compatibility ideographs and forms, fullwidth forms.
+const WIDE = [[0x1100, 0x11ff], [0x2e80, 0xa4cf], [0xac00, 0xd7af], [0xf900, 0xfaff], [0xfe30, 0xfe4f], [0xff00, 0xff60], [0xffe0, 0xffe6]];
+const widthOf = (s) => [...s.trim()].reduce((w, ch) => w + (WIDE.some(([a, b]) => ch.codePointAt(0) >= a && ch.codePointAt(0) <= b) ? 2 : 1), 0);
+
+export const hastShortColumns = defineHastPlugin({
+	name: 'table-short-columns',
+	element: {
+		filter: ['tbody'],
+		visit(node, ctx) {
+			const rows = (node.children ?? []).filter((c) => c.tagName === 'tr').map((r) => (r.children ?? []).filter((c) => c.tagName === 'td'));
+			const columns = Math.max(0, ...rows.map((r) => r.length));
+			if (columns < 2 || columns > 4) return; // wider tables have no width to spare (per-level ones keep every cell on one line already)
+			const widest = Array.from({ length: columns }, (_, i) => Math.max(0, ...rows.map((r) => (r[i] ? widthOf(textOf(r[i])) : 0))));
+			const short = widest.map((w) => w > 0 && w <= SHORT);
+			if (!short.some(Boolean) || widest[columns - 1] < LONG) return;
+			if (widest.filter((w, i) => short[i]).reduce((a, b) => a + b, 0) > SHORT_TOTAL) return;
+			for (const r of rows) r.forEach((c, i) => short[i] && ctx.setProperty(c, 'className', ['keep-line']));
+		},
+	},
+});
+
 // GFM footnotes come out with an English heading ("Footnotes"), English back-link labels and
 // a "↩" glyph in the text. The heading is dropped (the twin has none, so the heading check
 // would fail) and its name moves to the section's aria-label in the page's language; the

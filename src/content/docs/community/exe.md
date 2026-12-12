@@ -63,14 +63,14 @@ sources:
 
 | Item | Gain (叫我棉被, 零号攻略组) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | about +11.76% to Exe's own damage | 20% Chaos DMG bonus at a rating of SS or above; Passive 1 lifts the rating straight to SS, so normal play keeps it up most of the time |
-| Awakening 2 | about +11.28% to Exe's own damage | an ATK bonus by rating; even the easy rotation keeps at least the 20% ATK of rating SS |
-| Awakening 3 | about +14.71% to Exe's own damage | the Skill also pulls enemies together and lowers their Chaos RES by 15% |
-| Awakening 4 | about +23.53% to Exe's own damage | summons on the field deal 10% more and clones 40% more in all; all of Exe's own damage counts as summon damage, so the first part covers all of it |
-| Awakening 5 | about +9.54% to Exe's own damage | computed for the easy rotation; the more clones summoned during the Ultimate, the higher it gets |
-| Awakening 6 | survival and faster rating gain; a small effect | a mechanical improvement: healing eases survival on the field, and the extra rating makes SS to SSS easier; lowest priority |
-| Resonance 3 | +8% to Exe's own damage | Basic Attack, Skill and Ultimate +1 level; the rating no longer drops in battle, so it stays at SSS throughout |
-| Resonance 6 | 80.99% in all | rating gain and interruption resistance +50%; the Ω rating with an extra 50% ATK; during the Ultimate the branch heavy attack executes bosses under 5% HP |
+| Awakening 1 (print Hello, My World!) | about +11.76% to Exe's own damage | 20% Chaos DMG bonus at a rating of SS or above; Passive 1 lifts the rating straight to SS, so normal play keeps it up most of the time |
+| Awakening 2 (define X/Y) | about +11.28% to Exe's own damage | an ATK bonus by rating; even the easy rotation keeps at least the 20% ATK of rating SS |
+| Awakening 3 (for Playing Together Forever) | about +14.71% to Exe's own damage | the Skill also pulls enemies together and lowers their Chaos RES by 15% |
+| Awakening 4 (kill Process) | about +23.53% to Exe's own damage | summons on the field deal 10% more and clones 40% more in all; all of Exe's own damage counts as summon damage, so the first part covers all of it |
+| Awakening 5 (null Pointer) | about +9.54% to Exe's own damage | computed for the easy rotation; the more clones summoned during the Ultimate, the higher it gets |
+| Awakening 6 (log Bone-Animating Code) | survival and faster rating gain; a small effect | a mechanical improvement: healing eases survival on the field, and the extra rating makes SS to SSS easier; lowest priority |
+| Resonance 3: save A Future We Never Imagined | +8% to Exe's own damage | Basic Attack, Skill and Ultimate +1 level; the rating no longer drops in battle, so it stays at SSS throughout |
+| Resonance 6: load The Unprovable Treasure | 80.99% in all | rating gain and interruption resistance +50%; the Ω rating with an extra 50% ATK; during the Ultimate the branch heavy attack executes bosses under 5% HP |
 
 ## Teams and rotations
 
@@ -123,14 +123,14 @@ sources:
 
 | Item | Gain (卡特亚) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | +12.90% | 20% Chaos DMG bonus at a rating of SS or above |
-| Awakening 2 | +7.63% | an ATK bonus by rating; computed at rating SS, 20% ATK |
-| Awakening 3 | +15.96% (the table's column 30% RES); +13.16% (10% RES) | the Skill pulls enemies together and lowers their Chaos RES by 15% for 12 s |
-| Awakening 4 | +14.78% overall | summons on the field deal 10% more, clones another 30% on top; the Vita Pistils of Blossom take no DMG bonus, so the 10% buffs only other summons |
-| Awakening 5 | about +7.16% | during the Ultimate, clones strike the area around them as they vanish |
-| Awakening 6 | no direct damage | heals on gaining Frames and raises the rating on spending them, so SSS is easy to reach; that ties in with Awakening 2 |
-| Resonance 3 | no figure given | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration; the rating does not drop until the battle is left, in effect locking it |
-| Resonance 6 | roughly 30%, by the creator's feel | hard to tabulate, since it turns on the rating and on clone summoning; rating gain and interruption resistance +50%, which changes how play feels a lot; the Ω rating, with faster Frame gain and Awakening 2 giving 50% ATK instead; during the Ultimate the branch attack executes bosses below 5% HP |
+| Awakening 1 (print Hello, My World!) | +12.90% | 20% Chaos DMG bonus at a rating of SS or above |
+| Awakening 2 (define X/Y) | +7.63% | an ATK bonus by rating; computed at rating SS, 20% ATK |
+| Awakening 3 (for Playing Together Forever) | +15.96% (the table's column 30% RES); +13.16% (10% RES) | the Skill pulls enemies together and lowers their Chaos RES by 15% for 12 s |
+| Awakening 4 (kill Process) | +14.78% overall | summons on the field deal 10% more, clones another 30% on top; the Vita Pistils of Blossom take no DMG bonus, so the 10% buffs only other summons |
+| Awakening 5 (null Pointer) | about +7.16% | during the Ultimate, clones strike the area around them as they vanish |
+| Awakening 6 (log Bone-Animating Code) | no direct damage | heals on gaining Frames and raises the rating on spending them, so SSS is easy to reach; that ties in with Awakening 2 |
+| Resonance 3: save A Future We Never Imagined | no figure given | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration; the rating does not drop until the battle is left, in effect locking it |
+| Resonance 6: load The Unprovable Treasure | roughly 30%, by the creator's feel | hard to tabulate, since it turns on the rating and on clone summoning; rating gain and interruption resistance +50%, which changes how play feels a lot; the Ω rating, with faster Frame gain and Awakening 2 giving 50% ATK instead; during the Ultimate the branch attack executes bosses below 5% HP |
 
 ## Teams and rotations
 

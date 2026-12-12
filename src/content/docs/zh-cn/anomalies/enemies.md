@@ -8,7 +8,7 @@ aliases:
   - 적 도감
 appliesTo: 游戏数据 1.5.4
 caveat: 游戏各语言版本的用字与细节可能不同。
-lastVerified: 2026-11-26
+lastVerified: 2026-12-11
 sidebar:
   order: 1
 sources:
@@ -22,6 +22,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_01_BP.json
   - title: nanoka.cc 游戏数据 1.5.4，敌人档案（韩文，例：低语种）
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_01_BP.json
+  - title: NTE_Assets，游戏文字（繁体中文，Localization/zh-Hant，commit c457cb6，游戏版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | 敌人 | 地点 | 材料 | 异象档案 |

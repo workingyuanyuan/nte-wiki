@@ -7,7 +7,7 @@ aliases:
   - フィギュア
   - 피규어
 appliesTo: 遊戲資料 1.5.4
-caveat: 多數文字出自遊戲台港澳版；其餘出自簡體中文版，以繁體字和台灣用詞寫出，用詞可能與台港澳版不同。
+caveat: 遊戲各語言版本的用字與細節可能不同。
 lastVerified: 2026-11-26
 sidebar:
   order: 2
@@ -22,6 +22,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ko/item.json
   - title: Everness，道具頁面（繁體中文，例：心獵鐵騎L1系列，2026-11-26 讀取）
     url: https://everness.info/zh-Hant/items/Furniture_GachaBox_Blue
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | 手辦 | 來源 | 說明 |

@@ -49,8 +49,20 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1076.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1076.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 'Everness, outfit pages in Traditional Chinese (example: Dragonhunter, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1076_2
+  - title: Everness, Shinku page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1076
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Shinku, official character art: a girl with long black hair streaked with red and dark red horns, in a white shirt](/art/characters/shinku.webp)
@@ -82,16 +94,34 @@ Rolls count per Board name: progress toward Resolve Perks from the first run car
 
 ## Skills
 
-Shinku builds Defiant Spirit with Basic Attacks, High-Speed Breach, and Breaching Tactics, then consumes it via Crimson Fury to enter Surging Crimson. Inside this state, she generates Fading Reason to cast Scarlet Descent and chains into Crimson Judgment and Dragonflame Verdict.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Special Combat Arts, Arrowfall, Special Combat Arts (Altered), Critical Riposte: Split-Second Victory, Tidal Assault, Hammerfall, Tidal Assault (Scorn), Critical Riposte: No Respite | Deals up to five Cosmos attacks, plunges, hold attacks, and Critical Ripostes to build Defiant Spirit. During Surging Crimson, Tidal Assault, Hammerfall, Tidal Assault (Scorn), and Critical Riposte: No Respite replace these moves and grant Fading Reason instead, with extra damage under Menacing Gaze. |
-| Skill | High-Speed Breach, Scarlet Descent | High-Speed Breach charges toward the target for multiple Cosmos hits and gains Defiant Spirit. During Surging Crimson, it becomes Scarlet Descent, which consumes all Fading Reason to leap above the target and unleash a downward claw strike up to five times per state. |
-| Ultimate | Crimson Fury, Crimson Judgment, Dragonflame Verdict | Consumes all Defiant Spirit to enter Surging Crimson, boosting DMG, interruption resistance, and movement while replacing normal skills. As the state nears its end, cast Crimson Judgment up to three times based on Scarlet Descent uses, then press again for Dragonflame Verdict. |
-| Support Skill | Breaching Tactics | Delivers a forceful knee strike, dealing one instance of Cosmos DMG and gaining Defiant Spirit. |
-| Passive 1 | Lone Stride | Applies Charge Enhancement, granting off-field allies matching Charge when the active character gains Ultimate Energy. While Shinku is active in Charge state, each trigger deals area DMG and stacks an ATK buff up to ten times. |
-| Passive 2 | Wrathscale | Increases Ultimate DMG dealt against non-Boss enemies. |
+| Basic Attack | Special Combat Arts | Performs up to 5 strikes, dealing Cosmos DMG. Grants Defiant Spirit on hit. |
+| Basic Attack | Arrowfall | Press Basic Attack while airborne, dealing Cosmos DMG. |
+| Basic Attack | Special Combat Arts (Altered) | Hold Basic Attack during the 3rd/4th/5th hit of a Basic Attack to deal Cosmos DMG. Grants Defiant Spirit. |
+| Basic Attack | Critical Riposte: Split-Second Victory | Triggers when using Basic Attack after a Critical Dodge, dealing 1 instance of Cosmos DMG, reducing the target's Break, and gaining Defiant Spirit. |
+| Basic Attack | Tidal Assault | Performs up to 5 strikes, dealing Cosmos DMG. Grants Fading Reason. |
+| Basic Attack | Hammerfall | Press Basic Attack while airborne, dealing Cosmos DMG. Grants Fading Reason. |
+| Basic Attack | Tidal Assault (Scorn) | Hold Basic Attack during the 3rd/4th/5th hit of a Basic Attack to deal 1 instance of Cosmos DMG. Grants Fading Reason. |
+| Basic Attack | Critical Riposte: No Respite | Triggers when using Basic Attack after a Critical Dodge, dealing 1 instance of Cosmos DMG, reducing the target's Break, and gaining Fading Reason. |
+| Skill | High-Speed Breach | Charges toward the target, dealing multiple instances of Cosmos DMG and gaining Defiant Spirit. |
+| Skill | Scarlet Descent | Consumes all Fading Reason. Leaps and unleashes a claw strike, dealing high Cosmos DMG. Casts up to 5 times during each Surging Crimson state. |
+| Ultimate | Crimson Fury | Consumes all Defiant Spirit to enter the Surging Crimson state and unleash multiple attacks, dealing high Cosmos DMG to the target.<br>Replaces Special Combat Arts with Tidal Assault and High-Speed Breach with Scarlet Descent while in Surging Crimson state. Increases DMG dealt and Resistance to Interruptions, boosts Movement, and lasts for 13s. Ends Surging Crimson when switching characters.<br>Hold Dodge while moving to partially release her Esper Ability and greatly boost Movement. |
+| Ultimate | Crimson Judgment | Casts Crimson Judgment when Surging Crimson is about to end. Press Ultimate repeatedly to dash rapidly between targets, dealing high Cosmos DMG.<br>Grants 1 additional instance of Crimson Judgment for each use of Scarlet Descent during Surging Crimson. Can be cast up to 3 times during each Surging Crimson state. |
+| Ultimate | Dragonflame Verdict | Press Ultimate again to cast Dragonflame Verdict after all uses of Crimson Judgment have been consumed or after Surging Crimson ends, dealing massive Cosmos DMG to targets in a large area. |
+| Support Skill | Breaching Tactics | Delivers a forceful knee strike, dealing 1 instance of Cosmos DMG and gaining Defiant Spirit. |
+| Passive Skill 1 | Lone Stride | Charge Enhancement: Grants off-field characters the same amount of Charge when the active character gains Ultimate Energy. While Shinku is active and in Charge state, each trigger deals AoE DMG equal to 400% of ATK (scales with Basic Attack level, reaching 863.6% at level 11), and increases her ATK by 5% for 30s, up to 10 stacks. Cooldown: 1s. |
+| Passive Skill 2 | Wrathscale | Increases Ultimate DMG against non-Boss enemies by 50%. |
+| Character Traits | Menacing Gaze | Enters the Menacing Gaze state when Shinku remains active in battle for more than 2s without actively initiating an attack, gaining stacks every second. Grants her 1 additional stack of Menacing Gaze whenever Shinku successfully performs a Critical Dodge while this state is active.<br>Menacing Gaze stacks up to 8 times. Switching characters removes the state and all stacks.<br>Ends Menacing Gaze when Shinku initiates an attack and hits, causing her to perform Instant Strike and deal bonus DMG in addition to the original attack. Each stack of Menacing Gaze increases this bonus DMG by 100% (scales with Basic Attack level, reaching 215.9% at level 11) and grants Defiant Spirit, Fading Reason, and Cycle Energy. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Defiant Spirit | Special Energy required to cast Crimson Fury. Gained only when Shinku's attacks hit. |
+| Fading Reason | Energy required to cast Scarlet Descent. Gained when Shinku's attacks hit during Surging Crimson. |
+| Menacing Gaze | Enters the Menacing Gaze state when Shinku is active in battle for more than 2s without actively initiating an attack, gaining stacks every second. Grants her 1 additional stack of Menacing Gaze whenever Shinku successfully performs a Critical Dodge while this state is active.<br>Ends Menacing Gaze when Shinku initiates an attack and hits, causing her to perform Instant Strike and deal bonus DMG in addition to the original attack. Each stack of Menacing Gaze increases this bonus DMG by 100% (scales with Basic Attack level, reaching 215.9% at level 11) and grants Defiant Spirit, Fading Reason, and Cycle Energy. |
+| Surging Crimson | Consumes all Defiant Spirit to enter this special state. Replaces Special Combat Arts with Tidal Assault and High-Speed Breach with Scarlet Descent while in Surging Crimson. Increases DMG dealt and Resistance to Interruptions, boosts Movement, and lasts for 13s. The state ends when switching characters. |
 
 ## Growth
 
@@ -137,11 +167,45 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Labyrinth Lily | Bond Lvl 10 with Shinku | Shinku's loungewear for quiet days spent idling undisturbed among her treasures. Once a dragon has made up her mind, no force can shake her resolve. "…No. I've already decided. I'm not going out today, no matter what." |
 | Normie Heroine | "999 Nights" Button Shop | Shinku kept her head lowered, trying to vanish into the crowd. After all, if no one came close, then no one would get hurt… right? |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Special Combat Arts
+
+<strong>Special Combat Arts</strong>
+
+Performs up to 5 consecutive attacks, dealing Cosmos DMG. Grants Defiant Spirit on hit.
+
+<strong>Arrowfall</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Cosmos DMG upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Special Combat Arts (Altered)</strong>
+
+Hold Basic Attack during the 3rd/4th/5th hit of Special Combat Arts to trigger Special Combat Arts (Altered), dealing Cosmos DMG and granting Defiant Spirit on hit.
+
+<strong>Critical Riposte: Split-Second Victory</strong>
+
+Triggers when using Special Combat Arts after a Critical Dodge. Retaliates against the target with a sharp kick, dealing 1 instance of Cosmos DMG, reducing their Break, and gaining Defiant Spirit.
+
+<strong>Tidal Assault</strong>
+
+Performs up to 5 consecutive attacks, dealing Cosmos DMG. Grants Fading Reason on hit.
+
+<strong>Hammerfall</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Cosmos DMG upon impact. Increases DMG based on fall height, up to 100%. Grants Fading Reason on hit.
+
+<strong>Tidal Assault (Scorn)</strong>
+
+Hold Basic Attack during the 3rd/4th/5th hit of Tidal Assault to trigger Tidal Assault (Scorn), dealing 1 instance of Cosmos DMG and granting Fading Reason on hit.
+
+<strong>Critical Riposte: No Respite</strong>
+
+Triggers when using Tidal Assault after a Critical Dodge. Retaliates against the target with a sharp kick, dealing 1 instance of Cosmos DMG, reducing the target's Break, and gaining Fading Reason.
+
+Inflicts Forced Knockback and briefly stuns (not effective against Bosses) the target when Parry Attack or Critical Riposte hits while in the Menacing Gaze state, then deals 1 additional instance of DMG to the target equal to 20% of Instant Strike.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -164,12 +228,38 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: High-Speed Breach
 
+<strong>High-Speed Breach</strong>
+
+No time to catch your breath. Charges toward the target and launches a fierce assault, dealing multiple instances of Cosmos DMG and gaining Defiant Spirit.
+
+<strong>Scarlet Descent</strong>
+
+Consumes all Fading Reason. Leaps above the target into their blind spot and unleashes a powerful downward claw strike, dealing high Cosmos DMG. Casts up to 5 times during each Surging Crimson state.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 17.3%+23.1%+79.6% | 18.7%+24.9%+86% | 20.2%+26.9%+92.8% | 21.8%+29.1%+100.3% | 23.5%+31.4%+108.3% | 25.4%+33.9%+117% | 27.5%+36.7%+126.3% | 29.6%+39.6%+136.4% | 32%+42.8%+147.3% | 34.6%+46.2%+159.1% | 37.3%+49.9%+171.9% | 40.3%+53.9%+185.6% | 43.6%+58.2%+200.4% |
 | Redirect Skill: Scarlet Descent 1st Instance DMG Ratio | 22.4%+217.6% | 24.2%+235% | 26.1%+253.8% | 28.2%+274.1% | 30.5%+296% | 32.9%+319.7% | 35.5%+345.3% | 38.4%+372.9% | 41.5%+402.8% | 44.8%+435% | 48.4%+469.8% | 52.2%+507.4% | 56.4%+548% |
 
 ### Ultimate: Crimson Fury
+
+<strong>Crimson Fury</strong>
+
+Don't think you can pull something like that and escape unscathed… Consumes all Defiant Spirit to enter the Surging Crimson state, then launches multiple attacks, dealing high Cosmos DMG to the target.
+
+Replaces Special Combat Arts with Tidal Assault and High-Speed Breach with Scarlet Descent while in Surging Crimson state. Increases DMG dealt and Resistance to Interruptions, greatly boosts Movement, and lasts for 13s. Ends Surging Crimson when switching characters.
+
+Hold Dodge while moving to partially release her Esper Ability and greatly boost Movement.
+
+<strong>Crimson Judgment</strong>
+
+Casts Crimson Judgment when Surging Crimson is about to end. Press Ultimate repeatedly to dash rapidly between targets, dealing high Cosmos DMG.
+
+Grants 1 additional instance of Crimson Judgment for each use of Scarlet Descent during Surging Crimson. Can be cast up to 3 times during each Surging Crimson state.
+
+<strong>Dragonflame Verdict</strong>
+
+Press Ultimate again to cast Dragonflame Verdict after all uses of Crimson Judgment have been consumed or after Surging Crimson ends, dealing massive Cosmos DMG to targets in a large area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,6 +268,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 | Ultimate: Dragonflame Verdict DMG Ratio | 20%×10+400% | 21.6%×10+432% | 23.3%×10+466.6% | 25.2%×10+503.9% | 27.2%×10+544.2% | 29.4%×10+587.7% | 31.7%×10+634.7% | 34.3%×10+685.5% | 37%×10+740.4% | 40%×10+799.6% | 43.2%×10+863.6% | 46.6%×10+932.7% | 50.4%×10+1007.3% |
 
 ### Support Skill: Breaching Tactics
+
+Enough already! Delivers a forceful knee strike, dealing 1 instance of Cosmos DMG and gaining Defiant Spirit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

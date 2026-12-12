@@ -36,6 +36,8 @@ sources:
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: Everness，道具頁面（繁體中文，例：心獵鐵騎L1-必殺一擊，2026-11-26 讀取）
     url: https://everness.info/zh-Hant/items/Furniture_Gacha_Blue_001
+  - title: NTE_Assets，遊戲文字（繁體中文，Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 ## 家具

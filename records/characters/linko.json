@@ -255,5 +255,600 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1072"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "Basic Attack: Poltergeist CQC",
+       "zh-cn": "普通攻击：恶灵CQC",
+       "ja": "通常攻撃：悪霊CQC",
+       "ko": "일반 공격: 악령 CQC",
+       "zh-tw": "普通攻擊：惡靈CQC"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</> and builds up Modulation points.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>，积攒「谐频」点数。",
+       "ja": "<Ling>霊異能ダメージ</>を与え、「ハーモニクス」Ptを蓄積する。",
+       "ko": "<Ling>령속성 이능력 피해</>를 주고 「공명도」를 축적한다.",
+       "zh-tw": "造成靈屬性異能傷害，累積「諧頻」點數。"
+      },
+      "full": {
+       "en": "Casts Poltergeist CQC to perform up to 5 consecutive attacks, dealing <Ling>Anima DMG</>. Builds up Modulation points with each hit.\nCasts Full-Frequency Pulse to consume Modulation points and enhance the triggered <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>.",
+       "zh-cn": "释放「普通攻击：恶灵CQC」，灵可进行至多5段的连续攻击，造成<Ling>灵属性异能伤害</>。每段攻击将积攒「谐频」点数。\n「谐频」将在使用「变轨技能：瞬息全频振」时消耗，并强化其触发的<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>。",
+       "ja": "「通常攻撃：悪霊CQC」を発動すると、リンコは最大5段の連続攻撃を行って、<Ling>霊異能ダメージ</>を与える。攻撃の各段ごとに「ハーモニクス」を蓄積する。\n「ハーモニクス」は「バイレールスキル：全帯域パルス」の使用時に消費され、それによって発生する<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を強化する。",
+       "ko": "「일반 공격: 악령 CQC」를 발동해 최대 5단 연속 공격을 가해 <Ling>령속성 이능력 피해</>를 주며, 공격 1단마다 「공명도」를 축적한다.\n「공명도」는 「바이레일 스킬: 전대역 공진」 사용 시 소모되며, 이를 통해 발동하는 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 강화한다.",
+       "zh-tw": "釋放「普通攻擊：惡靈CQC」，靈可進行至多5段的連續攻擊，造成靈屬性異能傷害。每段攻擊將累積「諧頻」點數。\n「諧頻」將在使用「變軌技能：瞬息全頻振」時消耗，並強化其觸發的「同頻合擊」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Poltergeist CQC",
+       "zh-cn": "恶灵CQC",
+       "ja": "悪霊CQC",
+       "ko": "악령 CQC",
+       "zh-tw": "惡靈CQC"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Spectral Smack",
+       "zh-cn": "普通攻击：恶灵大巴掌！",
+       "ja": "通常攻撃：悪霊大ビンタ！",
+       "ko": "일반 공격: 악령 따귀!",
+       "zh-tw": "普通攻擊：惡靈大巴掌！"
+      },
+      "brief": {
+       "en": "Hold Basic Attack during Poltergeist CQC to deal <Ling>Anima DMG</>.",
+       "zh-cn": "「普通攻击：恶灵CQC」释放期间长按普通攻击，造成<Ling>灵属性异能伤害</>。",
+       "ja": "「通常攻撃：悪霊CQC」の発動中に通常攻撃を長押しすると、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "「일반 공격: 악령 CQC」 발동 중에 일반 공격을 길게 누르면 발동되어 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "「普通攻擊：惡靈CQC」釋放期間長按普通攻擊，造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during Poltergeist CQC to make Linko strike the current target with both palms, dealing <Ling>Anima DMG</>.",
+       "zh-cn": "「普通攻击：恶灵CQC」释放期间，长按普通攻击触发，灵可双掌拍击当前目标，造成<Ling>灵属性异能伤害</>。",
+       "ja": "「通常攻撃：悪霊CQC」の発動中、通常攻撃を長押しすると発動。リンコが両手で現在のターゲットをはたき、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "「일반 공격: 악령 CQC」 발동 중에 일반 공격을 길게 누르면 발동된다. 링코가 양 손바닥으로 현재 목표를 타격해 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "「普通攻擊：惡靈CQC」釋放期間，長按普通攻擊觸發，靈可雙掌拍擊當前目標，造成靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Spectral Smack",
+       "zh-cn": "恶灵大巴掌！",
+       "ja": "悪霊大ビンタ！",
+       "ko": "악령 따귀!",
+       "zh-tw": "惡靈大巴掌！"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Spectral Entrance",
+       "zh-cn": "普通攻击：恶灵式登场！",
+       "ja": "通常攻撃：悪霊式・登場！",
+       "ko": "일반 공격: 악령 등장!",
+       "zh-tw": "普通攻擊：惡靈式登場！"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing 1 instance of <Ling>Anima DMG</> in an area upon impact. Increases DMG based on fall height by up to 100%.",
+       "zh-cn": "灵可滞空时点按普通攻击，落地后造成1次范围性的<Ling>灵属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "リンコの滞空時に通常攻撃を押すと、着地後に<Ling>霊異能</>の範囲ダメージを1回与える。落下高度に応じて、ダメージが最大+100％まで増加する。",
+       "ko": "링코가 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Ling>령속성 이능력 피해</>를 1회 준다. 해당 피해는 낙하 높이에 정비례해 최대 100% 증가한다.",
+       "zh-tw": "靈可滯空時點按普通攻擊，落地後造成1次範圍性的靈屬性異能傷害，傷害隨下落高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Spectral Entrance",
+       "zh-cn": "恶灵式登场！",
+       "ja": "悪霊式・登場！",
+       "ko": "악령 등장!",
+       "zh-tw": "惡靈式登場！"
+      }
+     },
+     {
+      "name": {
+       "en": "Basic Attack: Spectral Rush",
+       "zh-cn": "普通攻击：恶灵闪击战！",
+       "ja": "通常攻撃：悪霊・電撃戦！",
+       "ko": "일반 공격: 악령 섬격!",
+       "zh-tw": "普通攻擊：惡靈閃擊戰！"
+      },
+      "brief": {
+       "en": "Periodically inflicts a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">Hit 'Em Here!</> mark while Linko is off-field.",
+       "zh-cn": "灵可处于后台时，定期给敌人施加<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「小鬼打这里！」</>标记。",
+       "ja": "リンコが場にいない時、定期的に敵へ<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「小娘！」</>マークを付与する。",
+       "ko": "링코가 필드 밖에 있을 때, 일정 간격으로 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「꼬마, 여기 때려!」</> 표식을 부여한다.",
+       "zh-tw": "靈可處於後臺時，定期給敵人施加「小鬼打這裡！」標記。"
+      },
+      "full": {
+       "en": "Sends Xiaozhen to ambush the target every 8s while Linko is off-field, causing Xiaozhen to attack once and inflict a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">Hit 'Em Here!</> mark.",
+       "zh-cn": "灵可处于后台时，每隔8秒，将会派出小贞偷袭目标，进行一次攻击并施加<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「小鬼打这里！」</>标记。",
+       "ja": "リンコが場にいない時、8秒ごとに、さだちゃんを送り出してターゲットを急襲させ、攻撃を1回行い、<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「小娘！」</>マークを付与する。",
+       "ko": "링코가 필드 밖에 있을 때, 8초마다 사다를 보내 목표를 기습해 공격을 1회 가하고 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「꼬마, 여기 때려!」</> 표식을 부여한다.",
+       "zh-tw": "靈可處於後臺時，每隔8秒，將會派出小貞偷襲目標，進行一次攻擊並施加「小鬼打這裡！」標記。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Spectral Rush",
+       "zh-cn": "恶灵闪击战！",
+       "ja": "悪霊・電撃戦！",
+       "ko": "악령 섬격!",
+       "zh-tw": "惡靈閃擊戰！"
+      }
+     },
+     {
+      "name": {
+       "en": "Critical Riposte: Ghosthand Counter",
+       "zh-cn": "极限反击：挨打必须还「手」！",
+       "ja": "極限反撃：お返しは『手』で！",
+       "ko": "극한 반격: 날 때린 놈은 「손」봐 줘야지!",
+       "zh-tw": "極限反擊：挨打必須還「手」！"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</> and builds up Modulation points.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>，积攒「谐频」点数。",
+       "ja": "<Ling>霊異能ダメージ</>を与え、「ハーモニクス」Ptを蓄積する。",
+       "ko": "<Ling>령속성 이능력 피해</>를 주고 「공명도」를 축적한다.",
+       "zh-tw": "造成靈屬性異能傷害，累積「諧頻」點數。"
+      },
+      "full": {
+       "en": "Triggers when using Poltergeist CQC after a Critical Dodge. Charges toward the target, dealing 4 instances of <Ling>Anima DMG</> in an area and building up Modulation.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：恶灵CQC」触发，灵可冲向目标造成4次范围性的<Ling>灵属性异能伤害</>并积攒「谐频」点数。",
+       "ja": "極限回避後に「通常攻撃：悪霊CQC」を使用すると発動。リンコがターゲットに向かって突進し、<Ling>霊異能</>の範囲ダメージを4回与え、「ハーモニクス」Ptを蓄積する。",
+       "ko": "극한 회피 발동 후 「일반 공격: 악령 CQC」를 사용하면 발동한다. 링코가 전력으로 목표에게 돌진해 광역 <Ling>령속성 이능력 피해</>를 4회 주고 「공명도」를 축적한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：惡靈CQC」觸發，靈可衝向目標造成4次範圍性的靈屬性異能傷害並累積「諧頻」點數。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Ghosthand Counter",
+       "zh-cn": "极限反击：挨打必须还「手」！",
+       "ja": "極限反撃：お返しは『手』で！",
+       "ko": "극한 반격: 날 때린 놈은 「손」봐 줘야지!",
+       "zh-tw": "極限反擊：挨打必須還「手」！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Full-Frequency Pulse",
+       "zh-cn": "瞬息全频振",
+       "ja": "全帯域パルス",
+       "ko": "전대역 공진",
+       "zh-tw": "瞬息全頻振"
+      },
+      "brief": {
+       "en": "Press to deal <Ling>Anima DMG</>, select Xiaozhen or an ally on the team to perform a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> that deals DMG of the corresponding attribute, and consume all accumulated Modulation to increase this <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>'s DMG.",
+       "zh-cn": "点按发动，造成<Ling>灵属性异能伤害</>，选择并发动小贞或一名同队角色的<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>，造成对应属性异能伤害，并消耗已有「谐频」点数，增幅此次<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>的伤害。",
+       "ja": "押すと発動し、<Ling>霊異能ダメージ</>を与える。さだちゃんまたはチームのキャラ1人を選択して<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発動させ、対応する異能系統のダメージを与える。また、所持している「ハーモニクス」Ptを消費して、今回の<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>のダメージを増加させる。",
+       "ko": "누르면 발동한다. <Ling>령속성 이능력 피해</>를 준다. 사다 또는 팀원 1명을 선택하여 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동하면 해당 속성의 이능력 피해를 준다. 또한 축적한 「공명도」를 소모해 이번 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>의 피해량을 증가시킨다.",
+       "zh-tw": "點按發動，造成靈屬性異能傷害，選擇並發動小貞或一名同隊角色的「同頻合擊」，造成對應屬性異能傷害，並消耗已有「諧頻」點數，增幅此次「同頻合擊」的傷害。"
+      },
+      "full": {
+       "en": "Channels Esper Ability upon casting Full-Frequency Pulse, bombarding the target with ghost energy to deal up to 4 instances of <Ling>Anima DMG</> and calling Xiaozhen or an ally to perform a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>. Opens a selection wheel to choose Xiaozhen or an ally, then performs the selected character's <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>, dealing DMG of the corresponding attribute. Grants this <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> a DMG Bonus and consumes all accumulated Modulation, converting it into an additional DMG Bonus.\nBriefly pauses the battle timer while selecting the attacker and initiating the <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>.\nReplaces an ally's position on the wheel with Xiaozhen if the ally is unable to act or is not on the team. Grants Xiaozhen's <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> an additional DMG Bonus for each additional Xiaozhen on the wheel.\nEnable Auto-Cast Skills under \"Settings > System Features\" to have the first ally in the team perform <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> by default.",
+       "zh-cn": "释放「变轨技能：瞬息全频振」，灵可激发异能，用幽灵能量体轰击目标，造成最多4段<Ling>灵属性异能伤害</>，并呼唤小贞或一名队友发动<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>；此时，将出现可选择发起攻击者的轮盘，可通过点按选择一名队友或者小贞，来释放该角色的<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>，造成对应的属性伤害。该次<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>将获得伤害增益，且会消耗此前积攒的「谐频」点数，转化为额外的伤害增益。\n在点选队友、发动<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>的这段时间内，将有短暂的暂停计时效果。\n队友不可行动或未编入队伍时，小贞会替代轮盘中队友的位置，每额外有一个小贞，选择小贞触发的<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>额外获得一次伤害增益。\n若在“设置-系统功能”中开启自动释放技能，默认选择队伍第一个角色释放<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>。",
+       "ja": "「バイレールスキル：全帯域パルス」を発動すると、リンコは異能を呼び覚まし、悪霊エネルギー体でターゲットを砲撃して最大4段の<Ling>霊異能ダメージ</>を与え、さだちゃんまたは仲間の1人を呼び出して<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発動する。この時、攻撃発動者を選択できるホイールメニューが表示され、仲間またはさだちゃんを選択すると、そのキャラの<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>が発動し、対応する異能系統のダメージを与える。この<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>はダメージバフを獲得し、それまでに蓄積した「ハーモニクス」Ptを消費して追加のダメージバフに変換する。\n仲間を選択して<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発動するまでの間、時間が一時停止する効果が発生する。\n仲間が行動不能、またはチームに未編成時、さだちゃんがホイールメニューの仲間の位置に配置される。追加のさだちゃん1人につき、さだちゃんを選択して発動する<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>はダメージバフを1回追加獲得する。\n「設定-コントロール」でスキルの自動発動を有効にしている場合、デフォルトでチームの1人目のキャラが選択されて<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発動する。",
+       "ko": "「바이레일 스킬: 전대역 공진」 발동 시, 링코가 이능력을 사용해 유령 에너지체로 목표를 덮쳐 최대 4단 <Ling>령속성 이능력 피해</>를 주고, 사다 또는 팀원 1명과 호응해 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 가한다. 이때 협공할 캐릭터를 선택하는 휠 메뉴가 나타난다. 팀원 1명 또는 사다를 선택해 그 캐릭터로 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동하면 해당 속성으로 피해를 준다. 이 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>에는 피해 버프가 적용되며, 그동안 축적한 「공명도」를 소모해 추가적인 피해 버프로 전환한다. \n팀원을 선택하고 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동하는 동안 일시적인 시간 정지 효과가 적용된다. \n팀원이 전투 불가 상태이거나 파티에 편성되지 않은 경우, 사다가 휠 메뉴에서 팀원의 위치를 대신한다. 사다가 휠 메뉴에 추가로 배치될 때마다, 사다를 선택할 때 발동되는 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>에 피해 버프가 추가로 1회 적용된다. (휠 메뉴에 추가 배치된 사다의 수에 따라 피해 버프의 중첩 횟수가 증가한다.)\n'설정-시스템 기능'에서 스킬 자동 발동을 활성화한 경우, 자동으로 파티의 첫 번째 캐릭터를 선택해 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동한다.",
+       "zh-tw": "釋放「變軌技能：瞬息全頻振」，靈可激發異能，用幽靈能量體轟擊目標，造成最多4段靈屬性異能傷害，並呼喚小貞或一名隊友發動「同頻合擊」；此時，將出現可選擇發起攻擊者的輪盤，可通過點按選擇一名隊友或者小貞，來釋放該角色的「同頻合擊」，造成對應的屬性傷害。該次「同頻合擊」將獲得傷害增益，且會消耗此前累積的「諧頻」點數，轉化為額外的傷害增益。\n在點選隊友、發動「同頻合擊」的這段時間內，將有短暫的暫停計時效果。\n隊友不可行動或未編入隊伍時，小貞會替代輪盤中隊友的位置，每額外有一個小貞，選擇小貞觸發的「同頻合擊」額外獲得一次傷害增益。\n若在“設置-系統功能”中開啟自動釋放技能，默認選擇隊伍第一個角色釋放「同頻合擊」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Full-Frequency Pulse",
+       "zh-cn": "瞬息全频振",
+       "ja": "全帯域パルス",
+       "ko": "전대역 공진",
+       "zh-tw": "瞬息全頻振"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Oversync",
+       "zh-cn": "超负荷共鸣",
+       "ja": "超負荷共鳴",
+       "ko": "과부하 공명",
+       "zh-tw": "超負荷共鳴"
+      },
+      "brief": {
+       "en": "Press to deploy a Resonance Field for a set duration. Press Redirect Skill to call on allies to perform <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strikes</>, up to 3 times. Press Ultimate again to deal <Ling>Anima DMG</> in an area.\nWhile within Resonance Field, allies' Support Skills are considered <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strikes</>.",
+       "zh-cn": "点按发动，展开持续一定时间的「共鸣领域」；点按变轨技能发动同队角色<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>，最多发动三次；再次点按极轨终结技能，造成范围性<Ling>灵属性异能伤害</>。\n「共鸣领域」内，角色援护技均视为<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>。",
+       "ja": "押すと発動し、一定時間持続する「共鳴領域」を展開する。バイレールスキルを押すとチームキャラの<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>が発動する（最大3回まで）。再度EXレール終結スキルを押すと、<Ling>霊異能</>の範囲ダメージを与える。\n「共鳴領域」内では、キャラのサポートスキルが全て<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>とみなされる。",
+       "ko": "누르면 발동한다. 일정 시간 동안 지속되는 「공명 영역」을 펼친다. 바이레일 스킬을 누르면 파티 내 캐릭터의 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동한다. (최대 3회 발동) 울티메이트를 다시 누르면 광역 <Ling>령속성 이능력 피해</>를 준다. \n「공명 영역」 내에서 캐릭터의 서포트 스킬은 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>으로 간주된다.",
+       "zh-tw": "點按發動，展開持續一定時間的「共鳴領域」；點按變軌技能發動同隊角色「同頻合擊」，最多發動三次；再次點按極軌終結技能，造成範圍性靈屬性異能傷害。\n「共鳴領域」內，角色援護技均視為「同頻合擊」。"
+      },
+      "full": {
+       "en": "Enters Overdrive upon casting Oversync, deploying a Resonance Field for a set duration and Syncing with up to 3 allies. Allows Redirect Skill to be pressed to call on Synced allies in sequence to perform <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strikes</>, up to 3 times. Deals 1 additional instance of <Ling>Anima Area DMG</> when a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> is performed within Resonance Field.\nEnds Overdrive when its duration expires or when Oversync is pressed again, releasing an overloaded noise burst that deals multiple instances of <Ling>Anima Area DMG</> and 1 instance of <Ling>Anima Burst DMG</> to all enemies within Resonance Field. Increases this <Ling>Anima Burst DMG</> based on the number of different debuffs on each target.\nExtends Resonance Field for a set duration after Overdrive ends. Counts Support Skills triggered by allies within Resonance Field as <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strikes</>, treats their DMG as Follow-up Attack DMG, and grants them the bonuses from Precision Tuning, Starlit Whispers, and The World Answers.\nEnable Auto-Cast Skills under \"Settings > System Features\" to have allies perform <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strikes</> in sequence by default.",
+       "zh-cn": "释放「极轨终结：超负荷共鸣」，灵可进入异能过载状态，展开持续一定时间的「共鸣领域」，并与至多3名同队角色达成同频。可以通过点按变轨技能依次呼唤队友释放<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>，最多释放3次，「共鸣领域」内释放<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>时灵可会额外造成1次范围性<Ling>灵属性异能伤害</>。\n等待异能过载状态结束、或者点按「极轨终结：超负荷共鸣」提前结束时，灵可释放过载的噪波，对「共鸣领域」内的所有敌方单位造成多次范围性的<Ling>灵属性异能伤害</>和一次<Ling>灵属性爆发伤害</>。该<Ling>灵属性爆发伤害</>根据目标身上的负面状态数量提升。\n在「超负荷共鸣」持续时间结束后，灵可的「共鸣领域」将延续一段时间。「共鸣领域」内队伍角色触发的援护技均视为<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>，视为追加攻击伤害，并额外享受「精确调频」、「星星也说悄悄话！」、「世界将予你回声！」的加成。\n若在“设置-系统功能”中开启自动释放技能，默认队伍角色依次释放<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>。",
+       "ja": "「EXレール終結：超負荷共鳴」を発動すると、リンコは異能オーバーロード状態に入り、一定時間持続する「共鳴領域」を展開、最大3名のチームメンバーとシンクロ状態になる。バイレールスキルを押すことで、仲間の<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を最大3回まで順次発動させられる。「共鳴領域」内で<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発動すると、リンコは追加で<Ling>霊異能</>の範囲ダメージを1回与える。\n異能オーバーロード状態の終了を待つか、「EXレール終結：超負荷共鳴」を押して途中で終了すると、リンコはオーバーロードしたノイズバーストを発動し、「共鳴領域」内の全ての敵ユニットに<Ling>霊異能</>の範囲ダメージを複数回と<Ling>霊異能</>の爆発ダメージを1回与える。この<Ling>霊異能</>の爆発ダメージは、ターゲットに付与されているデバフ数に応じて増加する。\n「超負荷共鳴」の終了後も、リンコの「共鳴領域」は一定時間持続する。「共鳴領域」内でチームキャラクターが発動したサポートスキルはすべて<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>とみなされ、追加攻撃ダメージ扱いとなり、さらに「精密シンクロ」、「お星様の内緒話！」、「世界のこだま！」の追加ボーナスを受ける。\n「設定-コントロール」でスキルの自動発動を有効にしている場合、デフォルトでチームキャラが順に<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発動する。",
+       "ko": "「울티메이트: 과부하 공명」을 발동하면 링코가 이능력 과부하 상태에 돌입한다. 링코는 일정 시간 동안 「공명 영역」을 펼쳐 최대 3명의 아군 캐릭터와 동기화한다. 바이레일 스킬을 누른 순서에 따라 아군이 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동한다. (최대 3회 발동) 「공명 영역」 내에서 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동하면 링코가 광역 <Ling>령속성 이능력 피해</>를 1회 추가로 준다.\n이능력 과부하 상태가 종료되거나 「울티메이트: 과부하 공명」을 눌러 미리 종료하는 경우, 링코가 넘쳐난 노이즈를 방출해 「공명 영역」 내 모든 적 유닛에게 수차례 광역 <Ling>령속성 이능력 피해</>와 1회의 <Ling>령속성 폭발 피해</>를 준다. 해당 <Ling>령속성 폭발 피해</>는 목표에게 부여된 디버프 수에 따라 증가한다.\n「과부하 공명」 지속 시간이 끝나면 링코의 「공명 영역」이 일정 시간 연장된다. 「공명 영역」 안에 있는 팀원이 발동한 서포트 스킬은 모두 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>으로 간주되어, 주는 피해는 추가 공격 피해로 간주되고 「주파수 정밀 조율」, 「별들도 소곤소곤 속삭여!」, 「온 세상의 메아리를 받아라!」의 효과를 적용받는다.\n'설정-시스템 기능'에서 스킬 자동 발동을 활성화한 경우, 자동으로 파티 내 캐릭터가 순서에 따라 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동한다.",
+       "zh-tw": "釋放「極軌終結：超負荷共鳴」，靈可進入異能超載狀態，展開持續一定時間的「共鳴領域」，並與至多3名同隊角色達成同頻。可以通過點按變軌技能依次呼喚隊友釋放「同頻合擊」，最多釋放3次，「共鳴領域」內釋放「同頻合擊」時靈可會額外造成1次範圍性靈屬性異能傷害。\n等待異能超載狀態結束、或者點按「極軌終結：超負荷共鳴」提前結束時，靈可釋放超載的噪波，對「共鳴領域」內的所有敵方單位造成多次範圍性的靈屬性異能傷害和一次靈屬性爆發傷害。該靈屬性爆發傷害根據目標身上的負面狀態數量提升。\n在「超負荷共鳴」持續時間結束後，靈可的「共鳴領域」將延續一段時間。「共鳴領域」內隊伍角色觸發的援護技均視為「同頻合擊」，視為追加攻擊傷害，並額外享受「精確調頻」、「星星也說悄悄話！」、「世界將予你回聲！」的加成。\n若在“設置-系統功能”中開啟自動釋放技能，默認隊伍角色依次釋放「同頻合擊」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Oversync",
+       "zh-cn": "超负荷共鸣",
+       "ja": "超負荷共鳴",
+       "ko": "과부하 공명",
+       "zh-tw": "超負荷共鳴"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Spectral Cross",
+       "zh-cn": "恶灵左直拳！",
+       "ja": "悪霊左ストレート！",
+       "ko": "악령 레프트 잽!",
+       "zh-tw": "惡靈左直拳！"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.\nScales <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>'s DMG Ratio with Spectral Cross's skill level.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>的伤害倍率受灵可「援护技：恶灵左直拳！」技能等级影响。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。\n<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>のダメージ倍率はリンコの「サポートスキル：悪霊左ストレート！」のスキルレベルの影響を受ける。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>의 피해 배율은 링코의 「서포트 스킬: 악령 레프트 잽!」 스킬 레벨의 영향을 받는다.",
+       "zh-tw": "造成靈屬性異能傷害。\n「同頻合擊」的傷害倍率受靈可「援護技：惡靈左直拳！」技能等級影響。"
+      },
+      "full": {
+       "en": "Strikes the target together with Xiaozhen, dealing 1 instance of <Ling>Anima DMG</> in an area.\nSummons an ally to perform a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> by breaking a <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">Hit 'Em Here!</> mark, casting Full-Frequency Pulse, or casting Oversync. Scales <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</>'s DMG Ratio with Spectral Cross's skill level.",
+       "zh-cn": "灵可与小贞对目标打出认真一拳，造成1次范围性<Ling>灵属性异能伤害</>。\n灵可在战斗中可通过：\n击碎<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「小鬼打这里！」</>标记，释放「变轨技能：瞬息全频振」，释放「极轨终结：超负荷共鸣」三种方式召唤队友进行<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>，<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>的伤害倍率受灵可「援护技：恶灵左直拳！」技能等级影响。",
+       "ja": "リンコとさだちゃんがターゲットにマジなストレートを打ち出し、<Ling>霊異能</>の範囲ダメージを1回与える。\nリンコは戦闘中において：\n<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「小娘！」</>マークの破壊、「バイレールスキル：全帯域パルス」の発動、「EXレール終結：超負荷共鳴」の発動という3つの方法で仲間を召喚して<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を行い、<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>のダメージ倍率はリンコの「サポートスキル：悪霊左ストレート！」のスキルレベルの影響を受ける。",
+       "ko": "링코와 사다가 목표에 진심 펀치를 날려 광역 <Ling>령속성 이능력 피해</>를 1회 준다.\n또한 링코는 전투 중에 팀원을 소환하여 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동할 수 있다.\n팀원 소환 방법은 총 3가지로, 각각 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoXiaozhenMark\">「꼬마, 여기 때려!」</> 표식 파괴, 「바이레일 스킬: 전대역 공진」 발동, 「울티메이트: 과부하 공명」 발동이다. <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>의 피해 배율은 링코의 「서포트 스킬: 악령 레프트 잽!」 스킬 레벨의 영향을 받는다.",
+       "zh-tw": "靈可與小貞對目標打出認真一拳，造成1次範圍性靈屬性異能傷害。\n靈可在戰鬥中可通過：\n擊碎「小鬼打這裡！」標記，釋放「變軌技能：瞬息全頻振」，釋放「極軌終結：超負荷共鳴」三種方式召喚隊友進行「同頻合擊」，「同頻合擊」的傷害倍率受靈可「援護技：惡靈左直拳！」技能等級影響。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Spectral Cross",
+       "zh-cn": "恶灵左直拳！",
+       "ja": "悪霊左ストレート！",
+       "ko": "악령 레프트 잽!",
+       "zh-tw": "惡靈左直拳！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Weakness Radar",
+       "zh-cn": "弱点感应",
+       "ja": "弱点感知",
+       "ko": "약점 간파",
+       "zh-tw": "弱點感應"
+      },
+      "brief": {
+       "en": "<TextHLT>Hexed Enhancement</>: Increases the base DMG of additional Follow-up Attacks from Hexed to 30% while Linko is on the team. Targets affected by Hexed take 10% more Follow-up Attack DMG.",
+       "zh-cn": "<TextHLT>「覆纹」强化</>：灵可在队伍中时，「覆纹」的额外追加攻击伤害基础值提升至30%；受「覆纹」状态影响的目标，队伍造成的追加攻击伤害提高10%。",
+       "ja": "<TextHLT>「覆紋」強化</>：リンコがチーム内にいる時、「覆紋」による追加攻撃の基礎ダメージが30%まで上昇する。「覆紋」状態の影響下にあるターゲットに対し、チームが与える追加攻撃ダメージが10%増加する。",
+       "ko": "<TextHLT>「헥스」 강화</>: 링코가 파티에 있을 때 「헥스」의 추가 공격 피해 기본값이 30%로 상승하며, 「헥스」 상태의 목표는 파티의 추가 공격으로 받는 피해가 10% 증가한다.",
+       "zh-tw": "「覆紋」強化：靈可在隊伍中時，「覆紋」的額外追加攻擊傷害基礎值提升至30%；受「覆紋」狀態影響的目標，隊伍造成的追加攻擊傷害提高10%。"
+      },
+      "full": {
+       "en": "<TextHLT>Hexed Enhancement</>: Increases the base DMG of additional Follow-up Attacks from Hexed to 30% while Linko is on the team. Targets affected by Hexed take 10% more Follow-up Attack DMG.",
+       "zh-cn": "<TextHLT>「覆纹」强化</>：灵可在队伍中时，「覆纹」的额外追加攻击伤害基础值提升至30%；受「覆纹」状态影响的目标，队伍造成的追加攻击伤害提高10%。",
+       "ja": "<TextHLT>「覆紋」強化</>：リンコがチーム内にいる時、「覆紋」による追加攻撃の基礎ダメージが30%まで上昇する。「覆紋」状態の影響下にあるターゲットに対し、チームが与える追加攻撃ダメージが10%増加する。",
+       "ko": "<TextHLT>「헥스」 강화</>: 링코가 파티에 있을 때 「헥스」의 추가 공격 피해 기본값이 30%로 상승하며, 「헥스」 상태의 목표는 파티의 추가 공격으로 받는 피해가 10% 증가한다.",
+       "zh-tw": "「覆紋」強化：靈可在隊伍中時，「覆紋」的額外追加攻擊傷害基礎值提升至30%；受「覆紋」狀態影響的目標，隊伍造成的追加攻擊傷害提高10%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Weakness Radar",
+       "zh-cn": "弱点感应",
+       "ja": "弱点感知",
+       "ko": "약점 간파",
+       "zh-tw": "弱點感應"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Precision Tuning",
+       "zh-cn": "精确调频",
+       "ja": "精密シンクロ",
+       "ko": "주파수 정밀 조율",
+       "zh-tw": "精確調頻"
+      },
+      "brief": {
+       "en": "Reduces the target's Esper Ability Resistance corresponding to the attribute of the character who triggers <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> by 8% for 12s. Resistance Reduction effects for different attributes can coexist on the same target. Effects of the same attribute inflicted by <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> do not stack. Resets the duration when triggered again.",
+       "zh-cn": "触发<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>时，将根据触发此次<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>的角色，降低目标对应属性8%的异能抗性，持续12秒。目标身上可同时存在多种属性的减抗效果，<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>造成的同种属性的减抗效果不可叠加，重复触发将刷新持续时间。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>が発生した時、その<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発生させたキャラに基づいて、ターゲットの対応する異能系統の異能ダメージ耐性を8％減少させる（12秒持続）。ターゲットには複数の異能系統に対する耐性減少効果が同時に存在できるが、<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>による同一異能系統の耐性減少効果はスタックできず、重複して発生すると持続時間が更新される。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</> 발동 시, 이번 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동한 캐릭터에 따라 목표의 해당 속성 이능력 저항이 8% 감소한다. (12초 지속) 목표에게 여러 속성의 이능력 저항 감소 효과를 동시에 부여할 수 있다. <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>으로 주는 같은 속성의 이능력 저항 감소 효과는 중첩되지 않지만, 중복 발동 시 지속 시간이 갱신된다.",
+       "zh-tw": "觸發「同頻合擊」時，將根據觸發此次「同頻合擊」的角色，降低目標對應屬性8%的異能抗性，持續12秒。目標身上可同時存在多種屬性的減抗效果，「同頻合擊」造成的同種屬性的減抗效果不可疊加，重複觸發將刷新持續時間。"
+      },
+      "full": {
+       "en": "Reduces the target's Esper Ability Resistance corresponding to the attribute of the character who triggers <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> by 8% for 12s. Resistance Reduction effects for different attributes can coexist on the same target. Effects of the same attribute inflicted by <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">Synced Strike</> do not stack. Resets the duration when triggered again.",
+       "zh-cn": "触发<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>时，将根据触发此次<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>的角色，降低目标对应属性8%的异能抗性，持续12秒。目标身上可同时存在多种属性的减抗效果，<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「同频合击」</>造成的同种属性的减抗效果不可叠加，重复触发将刷新持续时间。",
+       "ja": "<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>が発生した時、その<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>を発生させたキャラに基づいて、ターゲットの対応する異能系統の異能ダメージ耐性を8％減少させる（12秒持続）。ターゲットには複数の異能系統に対する耐性減少効果が同時に存在できるが、<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「シンクロ攻撃」</>による同一異能系統の耐性減少効果はスタックできず、重複して発生すると持続時間が更新される。",
+       "ko": "<hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</> 발동 시, 이번 <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>을 발동한 캐릭터에 따라 목표의 해당 속성 이능력 저항이 8% 감소한다. (12초 지속) 목표에게 여러 속성의 이능력 저항 감소 효과를 동시에 부여할 수 있다. <hot textstyle=\"TextEXPL\" param=\"nouns&LinkoLTE\">「동기화 협공」</>으로 주는 같은 속성의 이능력 저항 감소 효과는 중첩되지 않지만, 중복 발동 시 지속 시간이 갱신된다.",
+       "zh-tw": "觸發「同頻合擊」時，將根據觸發此次「同頻合擊」的角色，降低目標對應屬性8%的異能抗性，持續12秒。目標身上可同時存在多種屬性的減抗效果，「同頻合擊」造成的同種屬性的減抗效果不可疊加，重複觸發將刷新持續時間。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Precision Tuning",
+       "zh-cn": "精确调频",
+       "ja": "精密シンクロ",
+       "ko": "주파수 정밀 조율",
+       "zh-tw": "精確調頻"
+      }
+     }
+    ]
+   },
+   {
+    "type": "peculiarity",
+    "phases": [
+     {
+      "name": {
+       "en": "Linko Rockethead Mk I",
+       "zh-cn": "灵可I型火箭头槌！",
+       "ja": "Ⅰ型ロケット頭突き！",
+       "ko": "링코 I형 로켓!",
+       "zh-tw": "靈可I型火箭頭槌！"
+      },
+      "brief": {
+       "en": "Hold Basic Attack while out of combat to charge up using Xiaozhen's ghostly arm. Release to launch Linko forward. Increases launch force with charge time, up to a maximum charge time of 2s.",
+       "zh-cn": "非战斗状态下长按普通攻击，灵可借助小贞的幽灵手臂蓄力，松开后会将灵可弹射出去，蓄力时间越长，弹射力度越大，最多蓄力2秒。",
+       "ja": "非戦闘状態で通常攻撃を長押しすると、リンコはさだちゃんの悪霊の腕を借りてチャージし、ボタンを離すとリンコがホップする。チャージ時間が長いほどホップの勢いが増し、最大2秒間チャージできる。",
+       "ko": "비전투 상태에서 일반 공격을 길게 누르면 링코가 사다의 유령 팔로 악령 스윙을 차지하고, 손을 떼면 발사되어 날아간다. 차지 시간이 길수록 악령 스윙의 위력이 커진다. (최대 차지 시간 2초)",
+       "zh-tw": "非戰鬥狀態下長按普通攻擊，靈可借助小貞的幽靈手臂蓄力，鬆開後會將靈可彈射出去，蓄力時間越長，彈射力道越大，最多蓄力2秒。"
+      },
+      "full": {
+       "en": "Hold Basic Attack while out of combat to charge up using Xiaozhen's ghostly arm. Release to launch Linko forward. Increases launch force with charge time, up to a maximum charge time of 2s.",
+       "zh-cn": "非战斗状态下长按普通攻击，灵可借助小贞的幽灵手臂蓄力，松开后会将灵可弹射出去，蓄力时间越长，弹射力度越大，最多蓄力2秒。",
+       "ja": "非戦闘状態で通常攻撃を長押しすると、リンコはさだちゃんの悪霊の腕を借りてチャージし、ボタンを離すとリンコがホップする。チャージ時間が長いほどホップの勢いが増し、最大2秒間チャージできる。",
+       "ko": "비전투 상태에서 일반 공격을 길게 누르면 링코가 사다의 유령 팔로 악령 스윙을 차지하고, 손을 떼면 발사되어 날아간다. 차지 시간이 길수록 악령 스윙의 위력이 커진다. (최대 차지 시간 2초)",
+       "zh-tw": "非戰鬥狀態下長按普通攻擊，靈可借助小貞的幽靈手臂蓄力，鬆開後會將靈可彈射出去，蓄力時間越長，彈射力道越大，最多蓄力2秒。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Linko Rockethead Mk I",
+       "zh-cn": "灵可I型火箭头槌！",
+       "ja": "Ⅰ型ロケット頭突き！",
+       "ko": "링코 I형 로켓!",
+       "zh-tw": "靈可I型火箭頭槌！"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "LinkoLTE",
+    "en": {
+     "title": "Synced Strike",
+     "desc": "Synced Strike is a special Support Skill. Its DMG is considered Follow-up Attack DMG and matches the attribute of the character who initiates it. If Xiaozhen initiates Synced Strike, it deals Anima DMG.\nNormally, Synced Strike does not trigger Esper Cycle. Its DMG is based on Linko's stats and Support Skill Level."
+    },
+    "zh-cn": {
+     "title": "「同频合击」",
+     "desc": "「同频合击」是一种特殊的援护技，造成的伤害视为追加攻击伤害，伤害属性为发起「同频合击」角色的属性，如果由小贞发起「同频合击」，则伤害为灵属性。\n通常情况下，「同频合击」不会触发异能环合，且伤害受灵可面板和援护技技能等级影响。"
+    },
+    "ja": {
+     "title": "「シンクロ攻撃」",
+     "desc": "「シンクロ攻撃」は特殊なサポートスキルの一種で、与えるダメージは追加攻撃ダメージとして扱われ、ダメージの異能系統は「シンクロ攻撃」を発生させたキャラの異能系統になる。さだちゃんが「シンクロ攻撃」を発生させた場合、ダメージは霊異能となる。\n通常、「シンクロ攻撃」によって異能連環は発生せず、ダメージはリンコのステータスとサポートスキルレベルに依存する。"
+    },
+    "ko": {
+     "title": "「동기화 협공」",
+     "desc": "「동기화 협공」은 특별한 서포트 스킬로, 주는 피해가 추가 공격 피해로 간주되며 피해 속성은 「동기화 협공」을 발동한 캐릭터와 같다. 사다가 「동기화 협공」을 발동하면 령속성 피해를 준다.\n일반적으로 「동기화 협공」은 에스퍼 사이클을 발동하지 않으며, 피해량은 링코의 스탯과 서포트 스킬 레벨에 따라 결정된다."
+    },
+    "zh-tw": {
+     "title": "「同頻合擊」",
+     "desc": "「同頻合擊」是一種特殊的援護技，造成的傷害視為追加攻擊傷害，傷害屬性為發起「同頻合擊」角色的屬性，如果由小貞發起「同頻合擊」，則傷害為靈屬性。\n通常情況下，「同頻合擊」不會觸發異能環合，且傷害受靈可面板和援護技技能等級影響。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "LinkoXiaozhenMark",
+    "en": {
+     "title": "Hit 'Em Here!",
+     "desc": "Hit 'Em Here! is a mark inflicted on an enemy. When an ally deals damage to the marked target with a Redirect Skill, the mark is consumed, causing Linko to perform a Synced Strike against the target and build up Modulation Points and Cycle Energy. Only 1 Hit 'Em Here! mark can exist on the field at a time. Each mark lasts for 10s."
+    },
+    "zh-cn": {
+     "title": "「小鬼打这里！」",
+     "desc": "「小鬼打这里！」是一种施加给敌方目标的标记，队伍角色使用变轨技能对目标造成伤害时，将消耗该标记，并触发灵可的「同频合击」攻击目标，同时积攒「谐频」点数与环合值。场上同时最多存在1个「小鬼打这里！」标记，标记可持续10秒。"
+    },
+    "ja": {
+     "title": "「小娘！」",
+     "desc": "「小娘！」は敵ターゲットに付与するマークの一種で、チームのキャラがバイレールスキルを使用してターゲットにダメージを与えた時、このマークを消費してリンコの「シンクロ攻撃」を発生させてターゲットを攻撃し、同時に「ハーモニクス」Ptと連環値を蓄積する。フィールド上に同時に存在できる「小娘！」マークは最大1個までで、マークは10秒持続する。"
+    },
+    "ko": {
+     "title": "「꼬마, 여기 때려!」",
+     "desc": "「꼬마, 여기 때려!」는 적 목표에게 부여하는 표식이다. 파티 내 캐릭터가 바이레일 스킬로 목표에 피해를 주면, 해당 표식을 소모해 링코의 「동기화 협공」을 발동한다. 발동 시 목표를 공격하고 「공명도」와 사이클 수치를 축적한다. 필드 위 「꼬마, 여기 때려!」 표식은 동시에 최대 1개만 존재할 수 있고, 10초 지속된다."
+    },
+    "zh-tw": {
+     "title": "「小鬼打這裡！」",
+     "desc": "「小鬼打這裡！」是一種施加給敵方目標的標記，隊伍角色使用變軌技能對目標造成傷害時，將消耗該標記，並觸發靈可的「同頻合擊」攻擊目標，同時累積「諧頻」點數與環合值。場上同時最多存在1個「小鬼打這裡！」標記，標記可持續10秒。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Radio072_01",
+    "name": {
+     "en": "Kitchen Magic",
+     "zh-cn": "厨房奇想",
+     "ja": "厨房の奇想",
+     "ko": "주방의 마법",
+     "zh-tw": "廚房奇想"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Linko increases traffic by <Green2>18</>.",
+       "zh-cn": "灵可上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "リンコがいる店舗の集客数+<Green2>18</>",
+       "ko": "링코가 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "靈可上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Linko reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "灵可上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "リンコがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "링코가 배치된 가게의 식재료 소모속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "靈可上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Linko increases traffic by <Green2>18</>.",
+       "zh-cn": "灵可上阵店铺后人流量增加<Green2>18</>点。",
+       "ja": "リンコがいる店舗の集客数+<Green2>18</>",
+       "ko": "링코가 배치된 가게의 유동인구가 <Green2>18P</> 증가한다.",
+       "zh-tw": "靈可上陣店鋪後人流量增加18點。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Linko reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "灵可上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "リンコがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "링코가 배치된 가게의 식재료 소모속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "靈可上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Linko increases traffic by <Green2>27</>.",
+       "zh-cn": "灵可上阵店铺后人流量增加<Green2>27</>点。",
+       "ja": "リンコがいる店舗の集客数+<Green2>27</>",
+       "ko": "링코가 배치된 가게의 유동인구가 <Green2>27P</> 증가한다.",
+       "zh-tw": "靈可上陣店鋪後人流量增加27點。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   },
+   {
+    "id": "City_Ability_Radio072_02",
+    "name": {
+     "en": "Show & Tell",
+     "zh-cn": "分享欲",
+     "ja": "共有欲",
+     "ko": "공유욕",
+     "zh-tw": "分享欲"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Increases Fons Earnings from display cases in Going, Going, Gone! by <Green2>10%</>.",
+       "zh-cn": "「即刻落槌」中展览柜所获得的方斯收益提升<Green2>10%</>。",
+       "ja": "「一撃落札」の展示ケースで獲得できるファンス収益+<Green2>10％</>。",
+       "ko": "「땅땅땅」에서 전시대로 획득하는 폰즈 수익이 <Green2>10%</> 증가한다.",
+       "zh-tw": "「即刻落槌」中展覽櫃所獲得的方斯收益提升10%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Increases Fons Earnings from display cases in Going, Going, Gone! by <Green2>5%</>.",
+       "zh-cn": "「即刻落槌」中展览柜所获得的方斯收益提升<Green2>5%</>。",
+       "ja": "「一撃落札」の展示ケースで獲得できるファンス収益+<Green2>5％</>。",
+       "ko": "「땅땅땅」에서 전시대로 획득하는 폰즈 수익이 <Green2>5%</> 증가한다.",
+       "zh-tw": "「即刻落槌」中展覽櫃所獲得的方斯收益提升5%。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

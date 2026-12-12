@@ -187,5 +187,515 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1020"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Genesse Technique</>",
+       "zh-cn": "<Title>普通攻击：盖罗塞克特术法</>",
+       "ja": "<Title>通常攻撃：ガイロセクト術法</>",
+       "ko": "<Title>일반 공격: 카이로세크 비술</>",
+       "zh-tw": "普通攻擊：蓋羅塞克特術法"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Fires magic projectiles and performs up to <NumGreen>5</> consecutive attacks, dealing <Hun>Psyche DMG</>.",
+       "zh-cn": "哈尼娅抬手发射魔法弹，进行至多<NumGreen>5</>段的连续攻击，造成<Hun>魂属性异能伤害</>。",
+       "ja": "ハニアが魔法弾を放ち、最大<NumGreen>5</>段の連続攻撃を行い、<Hun>魂異能ダメージ</>を与える。",
+       "ko": "하니엘이 손을 들어 마법탄을 발사해 최대 <NumGreen>5단</> 연속 공격을 가하고 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "哈尼婭抬手發射魔法彈，進行至多5段的連續攻擊，造成魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Genesse Technique",
+       "zh-cn": "盖罗塞克特术法",
+       "ja": "ガイロセクト術法",
+       "ko": "카이로세크 비술",
+       "zh-tw": "蓋羅塞克特術法"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Paranormal Cannon</>",
+       "zh-cn": "<Title>普通攻击：超异科魔法炮</>",
+       "ja": "<Title>通常攻撃：超異能課魔法砲</>",
+       "ko": "<Title>일반 공격: 초이능학과 마법포</>",
+       "zh-tw": "普通攻擊：超異科魔法炮"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</> and ricochets up to <NumGreen>4</> times.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>，最多可弹射<NumGreen>4</>次。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。この攻撃は最大<NumGreen>4</>回まで跳弾する。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다. (최대 <NumGreen>4회</> 발사 가능)",
+       "zh-tw": "造成魂屬性異能傷害，最多可彈射4次。"
+      },
+      "full": {
+       "en": "Hold Basic Attack during the 1st hit to charge, then fire <NumGreen>a</> charged cannon forward.",
+       "zh-cn": "哈尼娅在普攻第一段时长按普攻键可转身进入蓄力状态，并向前发射<NumGreen>1</>枚蓄力炮。",
+       "ja": "ハニアで通常攻撃の1段目を長押しすると、身を翻してチャージ状態に入り、前方へチャージ砲を<NumGreen>1</>発放つ。",
+       "ko": "일반 공격 1단계에서 일반 공격 버튼을 길게 누르면 하니엘이 몸을 돌려 차지 상태에 돌입 후, 전방으로 차지포를 <NumGreen>1발</> 발사한다.",
+       "zh-tw": "哈尼婭在普攻第一段時長按普攻鍵可轉身進入蓄力狀態，並向前發射1枚蓄力炮。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Paranormal Cannon",
+       "zh-cn": "超异科魔法炮",
+       "ja": "超異能課魔法砲",
+       "ko": "초이능학과 마법포",
+       "zh-tw": "超異科魔法炮"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Paranormal Entrance</>",
+       "zh-cn": "<Title>普通攻击：超异科登场</>",
+       "ja": "<Title>通常攻撃：超異能課登場</>",
+       "ko": "<Title>일반 공격: 초이능학과 등장</>",
+       "zh-tw": "普通攻擊：超異科登場"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Press Basic Attack while airborne to plunge, dealing <NumGreen>1</> instance of <Hun>Psyche DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "哈尼娅滞空时点按普攻，落地后造成<NumGreen>1</>次范围性的<Hun>魂属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "ハニアが滞空時に通常攻撃を押すと、着地時に<Hun>魂異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "하니엘이 체공 중일 때 일반 공격을 누르면 착지하며 광역 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "哈尼婭滯空時點按普攻，落地後造成1次範圍性的魂屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Paranormal Entrance",
+       "zh-cn": "超异科登场",
+       "ja": "超異能課登場",
+       "ko": "초이능학과 등장",
+       "zh-tw": "超異科登場"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Ace Sweep</>",
+       "zh-cn": "<Title>极限反击：王牌身法</>",
+       "ja": "<Title>極限反撃：エースの歩法</>",
+       "ko": "<Title>극한 반격: 에이스의 몸놀림</>",
+       "zh-tw": "極限反擊：王牌身法"
+      },
+      "brief": {
+       "en": "Deals <NumGreen>1</> instance of <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<NumGreen>1</>次<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "造成1次魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when using Genesse Technique after a Critical Dodge. Being this slow will get us customer complaints, you know? Dodges the attack and fires a missile, dealing <NumGreen>1</> instance of <Hun>Psyche DMG</>, and reducing Break.",
+       "zh-cn": "触发极限闪避后，使用「普通攻击：盖罗塞克特术法」发动。这么慢的话会被顾客投诉的哦？哈尼娅闪身躲过攻击，并立即向敌人发射一枚飞弹，造成<NumGreen>1</>次<Hun>魂属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避後に「通常攻撃：ガイロセクト術法」を使用すると発動する。「そんなにトロいと、クレーム来ちゃうよ？」ハニアは身を翻して攻撃を回避し、直ちに敵へ向けて飛弾を放ち、<Hun>魂異能ダメージ</>を<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 발동 후 「일반 공격: 제네스 비술」을 사용하면 발동한다. 이렇게 느리면 손님들한테 컴플레인이 들어온다고? 하니엘이 재빨리 공격을 회피한 후, 즉시 적에게 로켓 1발을 발사해 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 일정량 차감한다.",
+       "zh-tw": "觸發極限閃避後，使用「普通攻擊：蓋羅塞克特術法」發動。這麼慢的話會被顧客客訴的哦？哈尼婭閃身躲過攻擊，並立即向敵人發射一枚飛彈，造成1次魂屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Ace Sweep",
+       "zh-cn": "极限反击：王牌身法",
+       "ja": "極限反撃：エースの歩法",
+       "ko": "극한 반격: 에이스의 몸놀림",
+       "zh-tw": "極限反擊：王牌身法"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Silent Moonlit Forest Guardian",
+       "zh-cn": "静默月林的守护者",
+       "ja": "静かなる月森の守護者",
+       "ko": "조용한 달밤 숲의 수호자",
+       "zh-tw": "靜默月林的守護者"
+      },
+      "brief": {
+       "en": "Deploys Hootie to remain on the field and provide buffs, while dealing <Hun>Psyche DMG</> with attacks.",
+       "zh-cn": "释放「咕咕子」，留在场上提供增益效果，且伴随攻击造成<Hun>魂属性异能伤害</>。",
+       "ja": "「ホーホーちゃん」を放つ。フィールドに留まってバフ効果を提供し、攻撃に合わせて<Hun>魂異能ダメージ</>を与える。",
+       "ko": "「구구새」를 발동하면 필드에 남아 버프 효과를 제공하며, 함께 공격해 <Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "釋放「咕咕子」，留在場上提供增益效果，且伴隨攻擊造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "\"O owl of the quiet, moonlit forest depths, answer my call!\" Throws her portable speaker Hootie, dealing <Hun>Psyche DMG</> to an area.\nGrants the Team an ATK bonus based on Haniel's Base ATK while Hootie is active.\nGrants Hootie <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">Four-Part Harmony</> when the current character attacks, up to <NumGreen>1</> stack every <NumGreen>0.5s</>. Accumulating <NumGreen>4</> stacks of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">Four-Part Harmony</> triggers <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</>, dealing <Hun>Psyche DMG</> to enemies in an area around Hootie.\nOnly <NumGreen>1</> Hootie can exist at a time. Casting again refreshes Hootie's duration. Hootie remains when switching characters.",
+       "zh-cn": "沉谧深林的月下之鸮啊，响应我的召唤！哈尼娅掷出便携式音箱「咕咕子」并造成范围性<Hun>魂属性异能伤害</>。\n「咕咕子」在场时，全队角色获得基于哈尼娅基础攻击力的攻击力加成。\n场上角色攻击时，会为「咕咕子」累积<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">「四部和声」</>，每<NumGreen>0.5</>秒至多累积<NumGreen>1</>层。累积<NumGreen>4</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">「四部和声」</>后将触发<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>，对「咕咕子」周围的敌人造成范围性<Hun>魂属性异能伤害</>。\n场上至多存在<NumGreen>1</>个「咕咕子」音箱，重复释放将刷新「咕咕子」的持续时间。切换角色时，「咕咕子」会留在场上。",
+       "ja": "静寂なる深き森、月下のフクロウよ、我が召喚に応えよ！ハニアがポータブルスピーカー「ホーホーちゃん」を投げ、<Hun>魂異能</>の範囲ダメージを与える。\n「ホーホーちゃん」がフィールドにいる間、チーム全員の攻撃力がハニアの基礎攻撃力に応じて増加する。\n操作キャラが攻撃を行うと、「ホーホーちゃん」に<hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">「四部合唱」</>が<NumGreen>1</>スタックされる（<NumGreen>0.5</>秒ごとに最大<NumGreen>1</>スタック）。<hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">「四部合唱」</>が<NumGreen>4</>スタックに達すると<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>が発動し、「ホーホーちゃん」周囲の敵に<Hun>魂異能</>の範囲ダメージを与える。\nフィールド上に存在できる「ホーホーちゃん」は最大<NumGreen>1</>個まで。再度発動すると持続時間が更新される。キャラを切り替えても、「ホーホーちゃん」はフィールドに残る。",
+       "ko": "고요한 숲의 달빛 아래 올빼미여, 내 부름에 응답하라! 하니엘이 휴대용 스피커 「구구새」를 던져 광역 <Hun>혼속성 이능력 피해</>를 준다.\n「구구새」가 필드에 있을 경우, 파티 전체 캐릭터는 하니엘의 기본 공격력만큼 공격력 보너스를 획득한다.\n필드 내 캐릭터가 공격 시, 「구구새」에게 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">「4부 화음」</>을 <NumGreen>1중첩</> 누적한다. <NumGreen>0.5초</>마다 최대 <NumGreen>1중첩</> 누적된다. <hot textstyle=\"TextEXPL\" param=\"nouns&HanielSkill\">「4부 화음」</>이 <NumGreen>4중첩</> 누적되면 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>를 발동해 「구구새」 주위의 적에게 광역 <Hun>혼속성 이능력 피해</>를 준다.\n필드 내 「구구새」는 최대 <NumGreen>1개</>만 존재할 수 있으며, 중복 발동 시 「구구새」의 지속 시간이 갱신된다. 캐릭터를 전환해도 「구구새」는 필드에 남아 있는다.",
+       "zh-tw": "沉謐深林的月下之鴞啊，回應我的召喚！哈尼婭擲出攜帶式音響「咕咕子」並造成範圍性魂屬性異能傷害。\n「咕咕子」在場時，全隊角色獲得基於哈尼婭基礎攻擊力的攻擊力加成。\n場上角色攻擊時，會為「咕咕子」累積1層「四部和聲」，每0.5秒至多累積1層。累積4層「四部和聲」後將觸發「合奏」，對「咕咕子」周圍的敵人造成範圍性魂屬性異能傷害。\n場上至多存在1個「咕咕子」音響，重複釋放將刷新「咕咕子」的持續時間。切換角色時，「咕咕子」會留在場上。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Silent Moonlit Forest Guardian",
+       "zh-cn": "静默月林的守护者",
+       "ja": "静かなる月森の守護者",
+       "ko": "조용한 달밤 숲의 수호자",
+       "zh-tw": "靜默月林的守護者"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "A Melody Named Haniel",
+       "zh-cn": "名为「哈尼娅」的旋律",
+       "ja": "『ハニア』という名の旋律",
+       "ko": "「하니엘」이라는 이름의 선율",
+       "zh-tw": "名為「哈尼婭」的旋律"
+      },
+      "brief": {
+       "en": "Haniel enters Paranormal Ace state, enhancing Hootie's effects and boosting her own abilities.",
+       "zh-cn": "哈尼娅进入「超异科王牌」状态，强化「咕咕子」效果，并且强化自身的能力。",
+       "ja": "ハニアが「超異能課のエース」状態に入り、「ホーホーちゃん」の効果と自身の能力を強化する。",
+       "ko": "하니엘이 「초이능학과 넘버원」 상태가 되면 「구구새」 효과와 자신의 능력이 강화된다.",
+       "zh-tw": "哈尼婭進入「超異科王牌」狀態，強化「咕咕子」效果，並且強化自身的能力。"
+      },
+      "full": {
+       "en": "Genesse Girls' Academy Paranormal Department! Assuming control! Releases an enhancement field centered on herself and gaining the Paranormal Ace effect for a period of time.\nGrants the Team an ATK bonus based on Haniel's Base ATK.\nTriggering <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</> simultaneously triggers 1 additional Ensemble - Symphony effect around the character with increased DMG and range. Ensemble - Symphony does not grant <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> for Haniel. When triggering <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</>, the current active character's next attack deals additional damage for <NumGreen>3s</>. Effect does not stack.\nWhile Paranormal Ace is active, Hootie's duration timer is paused until the end of the effect.",
+       "zh-cn": "盖罗塞克特女子学院超异科已接管现场！哈尼娅释放以自身为中心的强化领域，进入「超异科王牌」状态，持续一段时间。\n全队角色获得基于哈尼娅基础攻击力的攻击力加成。\n触发<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>时，同时以角色自身为中心，额外触发1次范围更大伤害更高的「合奏·交响」。「合奏·交响」无法为哈尼娅叠加<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>层数。触发<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>时，当前在场角色的下次攻击将附带额外伤害，持续<NumGreen>3</>秒，该效果不可叠加。\n「超异科王牌」状态存在期间，「咕咕子」的持续时间停止计时，直至哈尼娅退出「超异科王牌」状态后，恢复计时。",
+       "ja": "ガイロセクト女学院超異能課が現場を制圧した！ハニアは自身を中心とした強化領域を展開し、一定時間「超異能課のエース」状態になる。\nチーム全員の攻撃力が、ハニアの基礎攻撃力に応じて増加する。\n<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>発動時、同時に自身を中心とした、より広範囲かつ高威力の「合奏・交響」を追加で1回発動する。「合奏・交響」ではハニアの<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>はスタックされない。また、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>発動時、フィールド上のキャラの次の攻撃に追加ダメージを付与する（<NumGreen>3</>秒持続、この効果はスタックしない）。\n「超異能課のエース」状態中、「ホーホーちゃん」の持続時間のカウントは停止する。カウントは、ハニアの「超異能課のエース」状態が解除されると再開する。",
+       "ko": "카이로세크 여자 아카데미 초이능학과에서 현장을 접수했다! 하니엘이 자기 주변에 강화 영역을 전개해 「초이능학과 넘버원」 상태가 되고, 일정 시간 지속된다.\n파티 전체 캐릭터가 하니엘의 기본 공격력에 따라 공격력 보너스를 획득한다.\n<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</> 발동 시, 동시에 캐릭터 주변에 범위가 더 넓고 피해가 더 큰 「합주·심포니」가 추가로 1회 발동된다. 「합주·심포니」는 하니엘에게 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</> 중첩을 추가하지 않는다. <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</> 발동 시, 현재 필드 내 캐릭터의 다음번 공격에 추가 피해가 부가된다. <NumGreen>3초</> 지속.(해당 효과 중첩 불가)\n「초이능학과 넘버원」 상태가 지속되는 동안, 「구구새」의 지속 시간 카운트는 정지된다. 하니엘의 「초이능학과 넘버원」 상태가 해제되면 카운트가 다시 시작된다.",
+       "zh-tw": "蓋羅塞克特女子學院超異科已接管現場！哈尼婭釋放以自身為中心的強化領域，進入「超異科王牌」狀態，持續一段時間。\n全隊角色獲得基於哈尼婭基礎攻擊力的攻擊力加成。\n觸發「合奏」時，同時以角色自身為中心，額外觸發1次範圍更大傷害更高的「合奏·交響」。「合奏·交響」無法為哈尼婭疊加「主角光環」層數。觸發「合奏」時，當前在場角色的下次攻擊將附帶額外傷害，持續3秒，該效果不可疊加。\n「超異科王牌」狀態存在期間，「咕咕子」的持續時間停止計時，直至哈尼婭退出「超異科王牌」狀態後，恢復計時。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "A Melody Named Haniel",
+       "zh-cn": "名为「哈尼娅」的旋律",
+       "ja": "『ハニア』という名の旋律",
+       "ko": "「하니엘」이라는 이름의 선율",
+       "zh-tw": "名為「哈尼婭」的旋律"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Easter Egg Time",
+       "zh-cn": "彩蛋时间",
+       "ja": "イースターエッグ",
+       "ko": "쿠키 영상",
+       "zh-tw": "彩蛋時間"
+      },
+      "brief": {
+       "en": "Deals <Hun>Psyche DMG</>.",
+       "zh-cn": "造成<Hun>魂属性异能伤害</>。",
+       "ja": "<Hun>魂異能ダメージ</>を与える。",
+       "ko": "<Hun>혼속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成魂屬性異能傷害。"
+      },
+      "full": {
+       "en": "Don't be so boring! How about a little easter egg? Fires <NumGreen>1</> magic projectile at the enemy, dealing <NumGreen>1</> instance of <Hun>Psyche DMG</>.",
+       "zh-cn": "别那么无趣嘛，来点彩蛋如何？哈尼娅向敌人掷出<NumGreen>1</>枚魔法弹，造成<NumGreen>1</>次<Hun>魂属性异能伤害</>。",
+       "ja": "「そんな退屈そうな顔してたら、魔法をお見舞いしちゃうよ！」ハニアが敵に魔法弾を<NumGreen>1</>発投げつけ、<Hun>魂異能ダメージ</>を<NumGreen>1</>回与える。",
+       "ko": "시시하긴, 쿠키 영상이라도 보여줄까? 하니엘이 적에게 마법탄을 <NumGreen>1발</> 던져 <Hun>혼속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "別那麼無趣嘛，來點彩蛋如何？哈尼婭向敵人擲出1枚魔法彈，造成1次魂屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Easter Egg Time",
+       "zh-cn": "彩蛋时间",
+       "ja": "イースターエッグ",
+       "ko": "쿠키 영상",
+       "zh-tw": "彩蛋時間"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "It's Friendship!",
+       "zh-cn": "是友情啊",
+       "ja": "友情だね",
+       "ko": "우정이란",
+       "zh-tw": "是友情啊"
+      },
+      "brief": {
+       "en": "<TextHLT>Nova Enhancement</>: Allows all allies to drain ATK from the target when Nova ends. The target loses ATK equal to 4% of Haniel's Base ATK, and each ally gains ATK equal to 8% of Haniel's Base ATK. The total drain is capped at 16% of Haniel's Base ATK, and the target cannot lose more than 20% of their initial ATK. Restores both parties' stats upon exiting combat.",
+       "zh-cn": "<TextHLT>「黯星」强化</>：「黯星」状态结束时，全队角色从目标汲取攻击力。目标损失相当于哈尼娅4%基础攻击力的攻击力，全队角色获得哈尼娅8%基础攻击力。累计汲取不超过哈尼娅16%基础攻击力，目标损失不超过20%初始攻击力。离开战斗状态时还原双方属性。",
+       "ja": "<TextHLT>「暗星」強化</>：ターゲットに付与された「暗星」が終了する時、チーム全員がターゲットから攻撃力を吸収する。ターゲットはハニアの基礎攻撃力の4％にあたる攻撃力を失い、チーム全員はハニアの8％分の基礎攻撃力を獲得する。累計吸収量はハニアの基礎攻撃力の16％を超えず、ターゲットの損失は初期攻撃力の20％を超えない。戦闘状態から離脱すると双方のステータスは元に戻る。",
+       "ko": "<TextHLT>「노바」 강화</>: 「노바」 상태 종료 시, 전체 파티원이 목표의 공격력을 흡수한다. 목표는 하니엘 기본 공격력의 4%만큼 공격력을 손실하고, 전체 파티원의 공격력은 하니엘 기본 공격력의 8%만큼 증가한다. 단, 누적 흡수량은 하니엘 기본 공격력의 16%를 초과할 수 없고, 목표의 공격력 손실량은 기본 공격력의 20%를 초과할 수 없으며, 전투 상태 이탈 시 양측의 속성이 복원된다.",
+       "zh-tw": "「黯星」強化：「黯星」狀態結束時，全隊角色從目標汲取攻擊力。目標損失相當於哈尼婭4%基礎攻擊力的攻擊力，全隊角色獲得哈尼婭8%基礎攻擊力。累計汲取不超過哈尼婭16%基礎攻擊力，目標損失不超過20%初始攻擊力。離開戰鬥狀態時還原雙方屬性。"
+      },
+      "full": {
+       "en": "<TextHLT>Nova Enhancement</>: Allows all allies to drain ATK from the target when Nova ends. The target loses ATK equal to 4% of Haniel's Base ATK, and each ally gains ATK equal to 8% of Haniel's Base ATK. The total drain is capped at 16% of Haniel's Base ATK, and the target cannot lose more than 20% of their initial ATK. Restores both parties' stats upon exiting combat.",
+       "zh-cn": "<TextHLT>「黯星」强化</>：「黯星」状态结束时，全队角色从目标汲取攻击力。目标损失相当于哈尼娅4%基础攻击力的攻击力，全队角色获得哈尼娅8%基础攻击力。累计汲取不超过哈尼娅16%基础攻击力，目标损失不超过20%初始攻击力。离开战斗状态时还原双方属性。",
+       "ja": "<TextHLT>「暗星」強化</>：ターゲットに付与された「暗星」が終了する時、チーム全員がターゲットから攻撃力を吸収する。ターゲットはハニアの基礎攻撃力の4％にあたる攻撃力を失い、チーム全員はハニアの8％分の基礎攻撃力を獲得する。累計吸収量はハニアの基礎攻撃力の16％を超えず、ターゲットの損失は初期攻撃力の20％を超えない。戦闘状態から離脱すると双方のステータスは元に戻る。",
+       "ko": "<TextHLT>「노바」 강화</>: 「노바」 상태 종료 시, 전체 파티원이 목표의 공격력을 흡수한다. 목표는 하니엘 기본 공격력의 4%만큼 공격력을 손실하고, 전체 파티원의 공격력은 하니엘 기본 공격력의 8%만큼 증가한다. 단, 누적 흡수량은 하니엘 기본 공격력의 16%를 초과할 수 없고, 목표의 공격력 손실량은 기본 공격력의 20%를 초과할 수 없으며, 전투 상태 이탈 시 양측의 속성이 복원된다.",
+       "zh-tw": "「黯星」強化：「黯星」狀態結束時，全隊角色從目標汲取攻擊力。目標損失相當於哈尼婭4%基礎攻擊力的攻擊力，全隊角色獲得哈尼婭8%基礎攻擊力。累計汲取不超過哈尼婭16%基礎攻擊力，目標損失不超過20%初始攻擊力。離開戰鬥狀態時還原雙方屬性。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "It's Friendship!",
+       "zh-cn": "是友情啊",
+       "ja": "友情だね",
+       "ko": "우정이란",
+       "zh-tw": "是友情啊"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "It's Bond!",
+       "zh-cn": "是羁绊啊",
+       "ja": "絆だね",
+       "ko": "인연이란",
+       "zh-tw": "是羈絆啊"
+      },
+      "brief": {
+       "en": "Grants Haniel <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> when the current character triggers <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</>, increasing the ricochet cap of Paranormal Cannon. Grants <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> <NumGreen>per</> <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</> trigger.\nGrants <NumGreen>2</> stacks of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> <NumGreen>per</> <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</> trigger while Haniel is in Paranormal Ace state.\nCan accumulate up to <NumGreen>4</> stacks of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</>.",
+       "zh-cn": "当在场角色触发<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>时，可以为哈尼娅累积<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>，用以提高「超异科魔法炮」的弹射次数。每触发<NumGreen>1</>次<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>使得哈尼娅获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>。\n当哈尼娅处于「超异科王牌」状态时，每触发<NumGreen>1</>次<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>使得哈尼娅获得<NumGreen>2</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>。\n通过这种方式至多累积<NumGreen>4</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>。",
+       "ja": "出撃中のキャラが<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>を発動すると、ハニアは<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>を<NumGreen>1</>スタック獲得し、「超異能課魔法砲」の跳弾回数が増加する。ハニアは<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>が<NumGreen>1</>回発動するたびに、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>を<NumGreen>1</>スタック獲得する。\nハニアが「超異能課のエース」状態中は、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>が<NumGreen>1</>回発動するたびに、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>を<NumGreen>2</>スタック獲得する。\nこの方法による<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>の蓄積は、最大<NumGreen>4</>スタックまで。",
+       "ko": "필드 내 캐릭터가 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>를 발동 시, 하니엘에게 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>가 <NumGreen>1중첩</> 누적되며, 해당 효과는 「초이능학과 마법포」의 발사 횟수를 증가시킨다. <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>가 <NumGreen>1회</> 발동할 때마다 하니엘이 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>를 <NumGreen>1중첩</>씩 획득한다.\n하니엘이 「초이능학과 에이스」 상태일 경우, <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>가 <NumGreen>1회</> 발동될 때마다 하니엘은 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>를 <NumGreen>2중첩</>씩 획득한다.\n해당 방식을 통해 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>를 최대 <NumGreen>4중첩</> 누적할 수 있다.",
+       "zh-tw": "當在場角色觸發「合奏」時，可以為哈尼婭累積1層「主角光環」，用以提高「超異科魔法炮」的彈射次數。每觸發1次「合奏」使得哈尼婭獲得1層「主角光環」。\n當哈尼婭處於「超異科王牌」狀態時，每觸發1次「合奏」使得哈尼婭獲得2層「主角光環」。\n通過這種方式至多累積4層「主角光環」。"
+      },
+      "full": {
+       "en": "Grants Haniel <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> when the current character triggers <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</>, increasing the ricochet cap of Paranormal Cannon. Grants <NumGreen>1</> stack of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> <NumGreen>per</> <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</> trigger.\nGrants <NumGreen>2</> stacks of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</> <NumGreen>per</> <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">Ensemble</> trigger while Haniel is in Paranormal Ace state.\nCan accumulate up to <NumGreen>4</> stacks of <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">Plot Armor</>.",
+       "zh-cn": "当在场角色触发<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>时，可以为哈尼娅累积<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>，用以提高「超异科魔法炮」的弹射次数。每触发<NumGreen>1</>次<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>使得哈尼娅获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>。\n当哈尼娅处于「超异科王牌」状态时，每触发<NumGreen>1</>次<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>使得哈尼娅获得<NumGreen>2</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>。\n通过这种方式至多累积<NumGreen>4</>层<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主角光环」</>。",
+       "ja": "出撃中のキャラが<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>を発動すると、ハニアは<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>を<NumGreen>1</>スタック獲得し、「超異能課魔法砲」の跳弾回数が増加する。ハニアは<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>が<NumGreen>1</>回発動するたびに、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>を<NumGreen>1</>スタック獲得する。\nハニアが「超異能課のエース」状態中は、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「合奏」</>が<NumGreen>1</>回発動するたびに、<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>を<NumGreen>2</>スタック獲得する。\nこの方法による<hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「主役オーラ」</>の蓄積は、最大<NumGreen>4</>スタックまで。",
+       "ko": "필드 내 캐릭터가 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>를 발동 시, 하니엘에게 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>가 <NumGreen>1중첩</> 누적되며, 해당 효과는 「초이능학과 마법포」의 발사 횟수를 증가시킨다. <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>가 <NumGreen>1회</> 발동할 때마다 하니엘이 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>를 <NumGreen>1중첩</>씩 획득한다.\n하니엘이 「초이능학과 에이스」 상태일 경우, <hot textstyle=\"TextEXPL\" param=\"nouns&HanielUltraSkill\">「합주」</>가 <NumGreen>1회</> 발동될 때마다 하니엘은 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>를 <NumGreen>2중첩</>씩 획득한다.\n해당 방식을 통해 <hot textstyle=\"TextEXPL\" param=\"nouns&HanielPassive2\">「주인공 버프」</>를 최대 <NumGreen>4중첩</> 누적할 수 있다.",
+       "zh-tw": "當在場角色觸發「合奏」時，可以為哈尼婭累積1層「主角光環」，用以提高「超異科魔法炮」的彈射次數。每觸發1次「合奏」使得哈尼婭獲得1層「主角光環」。\n當哈尼婭處於「超異科王牌」狀態時，每觸發1次「合奏」使得哈尼婭獲得2層「主角光環」。\n通過這種方式至多累積4層「主角光環」。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "It's Bond!",
+       "zh-cn": "是羁绊啊",
+       "ja": "絆だね",
+       "ko": "인연이란",
+       "zh-tw": "是羈絆啊"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [
+   {
+    "id": "HanielSkill",
+    "en": {
+     "title": "Four-Part Harmony",
+     "desc": "While Hootie is active, grants Hootie <NumGreen>1</> stack when the current character attacks, with a maximum of <NumGreen>1</> stack gained every <NumGreen>0.5s</>, up to <NumGreen>4</> stacks."
+    },
+    "zh-cn": {
+     "title": "四部和声",
+     "desc": "「咕咕子」在场时，场上角色攻击时会为「咕咕子」累积<NumGreen>1</>层，每<NumGreen>0.5</>秒至多累积<NumGreen>1</>层，至多可累计<NumGreen>4</>层。"
+    },
+    "ja": {
+     "title": "四部合唱",
+     "desc": "「ホーホーちゃん」がフィールドにいる間、操作キャラが攻撃を行うと、「ホーホーちゃん」に<NumGreen>1</>スタック蓄積される。<NumGreen>0.5</>秒ごとに最大<NumGreen>1</>スタック。最大<NumGreen>4</>スタックまで。"
+    },
+    "ko": {
+     "title": "4부 화음",
+     "desc": "「구구새」가 필드에 있을 때, 필드 내 캐릭터가 공격할 시 「구구새」에게 <NumGreen>1중첩</> 누적된다. <NumGreen>0.5초</>마다 최대 <NumGreen>1중첩</> 누적되고, 최대 <NumGreen>4중첩</> 누적된다."
+    },
+    "zh-tw": {
+     "title": "四部和聲",
+     "desc": "「咕咕子」在場時，場上角色攻擊時會為「咕咕子」累積1層，每0.5秒至多累積1層，至多可累計4層。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "HanielUltraSkill",
+    "en": {
+     "title": "Ensemble",
+     "desc": "Triggers after accumulating <NumGreen>4</> stacks of <TextEXPL>Four-Part Harmony</>, dealing AoE <Hun>Psyche DMG</> to enemies within range."
+    },
+    "zh-cn": {
+     "title": "合奏",
+     "desc": "累积<NumGreen>4</>层<TextEXPL>「四部和声」</>后可触发，对范围内敌人造成范围性<Hun>魂属性异能伤害</>。"
+    },
+    "ja": {
+     "title": "合奏",
+     "desc": "<TextEXPL>「四部合唱」</>が<NumGreen>4</>スタックに達すると発動可能。範囲内の敵に<Hun>魂異能</>の範囲ダメージを与える。"
+    },
+    "ko": {
+     "title": "합주",
+     "desc": "<TextEXPL>「4부 화음」</>을 <NumGreen>4중첩</> 누적하면 발동할 수 있다. 범위 내 적에게 광역 <Hun>혼속성 이능력 피해</>를 준다."
+    },
+    "zh-tw": {
+     "title": "合奏",
+     "desc": "累積4層「四部和聲」後可觸發，對範圍內敵人造成範圍性魂屬性異能傷害。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   },
+   {
+    "id": "HanielPassive2",
+    "en": {
+     "title": "Plot Armor",
+     "desc": "Grants Haniel <NumGreen>1</> stack of <TextEXPL>Plot Armor</> when the current character triggers <TextEXPL>Ensemble</>, increasing the ricochet cap of Paranormal Cannon. Grants <NumGreen>1</> stack of <TextEXPL>Plot Armor</> <NumGreen>per</> <TextEXPL>Ensemble</> trigger.Grants <NumGreen>2</> stacks of <TextEXPL>Plot Armor</> <NumGreen>per</> <TextEXPL>Ensemble</> trigger while Haniel is in Paranormal Ace state. Can accumulate up to <NumGreen>4</> stacks of <TextEXPL>Plot Armor</>."
+    },
+    "zh-cn": {
+     "title": "主角光环",
+     "desc": "当在场角色触发<TextEXPL>「合奏」</>时，可以为哈尼娅累积<NumGreen>1</>层<TextEXPL>「主角光环」</>，用以提高「超异科魔法炮」的弹射次数。每触发<NumGreen>1</>次<TextEXPL>「合奏」</>使得哈尼娅获得<NumGreen>1</>层<TextEXPL>「主角光环」</>。当哈尼娅处于「超异科王牌」状态时，每触发<NumGreen>1</>次<TextEXPL>「合奏」</>使得哈尼娅获得<NumGreen>2</>层<TextEXPL>「主角光环」</>。通过这种方式至多累积<NumGreen>4</>层<TextEXPL>「主角光环」</>。"
+    },
+    "ja": {
+     "title": "主役オーラ",
+     "desc": "フィールド上のキャラが<TextEXPL>「合奏」</>を発動すると、ハニアは<TextEXPL>「主役オーラ」</>を<NumGreen>1</>スタック獲得し、「超異能課魔法砲」の跳弾回数が増加する。<TextEXPL>「合奏」</>が<NumGreen>1</>回発動するたびに、ハニアは<TextEXPL>「主役オーラ」</>を<NumGreen>1</>スタック獲得する。ハニアが「超異能課のエース」状態中は、<TextEXPL>「合奏」</>が<NumGreen>1</>回発動するたびに、<TextEXPL>「主役オーラ」</>を<NumGreen>2</>スタック獲得する。この方法による<TextEXPL>「主役オーラ」</>の蓄積は、最大<NumGreen>4</>スタックまで。"
+    },
+    "ko": {
+     "title": "주인공 버프",
+     "desc": "필드 내 캐릭터가 <TextEXPL>「합주」</>를 발동 시, 하니엘에게 <TextEXPL>「주인공 버프」</>가 <NumGreen>1중첩</> 누적되며, 해당 효과는 「초이능학과 마법포」의 발사 횟수를 증가시킨다. <TextEXPL>「합주」</>가 <NumGreen>1회</> 발동할 때마다 하니엘이 <TextEXPL>「주인공 버프」</>를 <NumGreen>1중첩</>씩 획득한다. 하니엘이 「초이능학과 에이스」 상태일 경우, <TextEXPL>「합주」</>가 <NumGreen>1회</> 발동될 때마다 하니엘은 <TextEXPL>「주인공 버프」</>를 <NumGreen>2중첩</>씩 획득한다. 해당 방식을 통해 <TextEXPL>「주인공 버프」</>를 최대 <NumGreen>4중첩</> 누적할 수 있다."
+    },
+    "zh-tw": {
+     "title": "主角光環",
+     "desc": "當在場角色觸發「合奏」時，可以為哈尼婭累積1層「主角光環」，用以提高「超異科魔法炮」的彈射次數。每觸發1次「合奏」使得哈尼婭獲得1層「主角光環」。當哈尼婭處於「超異科王牌」狀態時，每觸發1次「合奏」使得哈尼婭獲得2層「主角光環」。通過這種方式至多累積4層「主角光環」。"
+    },
+    "tw_from": {
+     "title": "everness",
+     "desc": "everness"
+    }
+   }
+  ],
+  "city": [
+   {
+    "id": "City_Ability_Haniel_01",
+    "name": {
+     "en": "A Pro on the Job",
+     "zh-cn": "打工能手",
+     "ja": "プロアルバイター",
+     "ko": "알바 마스터",
+     "zh-tw": "打工能手"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Haniel increases dish prices by an additional <Green2>0.12</> Fons.",
+       "zh-cn": "哈尼娅上阵店铺后菜品售价额外增加<Green2>0.12</>方斯。",
+       "ja": "ハニアがいる店舗のメニュー単価が追加で+<Green2>0.12</>ファンス",
+       "ko": "하니엘이 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.12폰즈</> 상승한다.",
+       "zh-tw": "哈尼婭上陣店鋪後餐點售價額外增加0.12方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Haniel reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "哈尼娅上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ハニアがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "하니엘이 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "哈尼婭上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "Haniel increases dish prices by an additional <Green2>0.12</> Fons.",
+       "zh-cn": "哈尼娅上阵店铺后菜品售价额外增加<Green2>0.12</>方斯。",
+       "ja": "ハニアがいる店舗のメニュー単価が追加で+<Green2>0.12</>ファンス",
+       "ko": "하니엘이 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.12폰즈</> 상승한다.",
+       "zh-tw": "哈尼婭上陣店鋪後餐點售價額外增加0.12方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Haniel reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "哈尼娅上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ハニアがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "하니엘이 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "哈尼婭上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Haniel increases dish prices by an additional <Green2>0.18</> Fons.",
+       "zh-cn": "哈尼娅上阵店铺后菜品售价额外增加<Green2>0.18</>方斯。",
+       "ja": "ハニアがいる店舗のメニュー単価が追加で+<Green2>0.18</>ファンス",
+       "ko": "하니엘이 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.18폰즈</> 상승한다.",
+       "zh-tw": "哈尼婭上陣店鋪後餐點售價額外增加0.18方斯。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

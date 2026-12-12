@@ -8,7 +8,7 @@ aliases:
   - 엘림 보이스
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | Character | Voice lines |
 | --- | --- |
+| [Exe](/characters/exe/) | About Exe, Special Switch I - Exe, Special Switch II - Exe, Teammate Down - Exe |
 | [Chaos](/characters/chaos/) | About Chaos, Special Switch I - Chaos, Special Switch II - Chaos, Teammate Down - Chaos |
 | [Linko](/characters/linko/) | About Linko, Special Switch I - Linko, Special Switch II - Linko, Teammate Down - Linko |
 | [Esper Zero](/characters/zero/) | Special Switch I - Zero, Special Switch II - Zero, Teammate Down - Zero |

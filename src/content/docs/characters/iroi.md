@@ -37,10 +37,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1075.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1075.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被 and 零号攻略组, Iroi guide video, Bilibili, in Simplified Chinese (2026-07-23)
     url: https://www.bilibili.com/video/BV1Hfgm6eE2A/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Dreamweaver, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1075_rpg_level3
+  - title: Everness, Iroi page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1075
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Iroi, official character art: a girl with long green hair and red curled horns in a white coat](/art/characters/iroi.webp)
@@ -69,16 +81,26 @@ sources:
 
 ## Skills
 
-Iroi builds Imagination through Basic Attacks, Skill, Support Skill, and allies entering Regression. Her Skill heals, buffs ATK, and sends allies into Regression, while her Ultimate drains Imagination to open a healing dream—or an offensive dream that temporarily revives one Regression ally.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Collaboration, Daydream, Lucid Dream, Wakey-Wakey, Reflexive Response | Collaboration performs up to five lamb attacks, Wakey-Wakey plunges, and Reflexive Response counters after a Critical Dodge to reduce Break; each builds Imagination. Holding Basic Attack spends Imagination for up to three Daydream hits, and holding again summons Morpheus for sustained Lucid Dream fire. |
-| Skill | Future Self Continuity, Self-Identity Extension | Pressing triggers Self-Identity Extension to heal the team, grant an ATK bonus from Iroi's Base ATK, pull enemies with three lambs, and build Imagination. Holding Future Self Continuity places three allies into Regression until combat ends. Passively, any fallen ally enters Regression and builds Imagination. |
-| Ultimate | 3.8-Billion-Year Mirage | Opens a dream that drains Imagination until depleted. Below the Imagination threshold, opens Dream of the Horned Gate for continuous team healing. At or above threshold, opens Dream of the Ivory Gate to deal Anima DMG, make Daydream and Lucid Dream free, and temporarily revive one Regression ally. |
-| Support Skill | Bang! | Strikes forward with Morpheus to deal one instance of Anima DMG, heal all team members, and build Imagination. |
-| Passive 1 | Mirror Image | Provides a Blossom Enhancement that spawns one Vita Bud Copy once a Vita Bud persists, firing Copied Vita Pistils at nearby targets. |
-| Passive 2 | Sympathetic Nerves | Grants all team members additional DEF Ignore when performing healing. |
+| Basic Attack | Collaboration | Deals Anima DMG. Builds up Imagination on hit. |
+| Basic Attack | Daydream | Hold to charge up, consuming Imagination to launch up to 3 instances of attack, dealing Anima DMG.<br>Hold to charge up during Reflexive Response, Support Skill, Redirect Skill, and Ultimate, consuming Imagination to unleash the 3rd attack, dealing Anima DMG. |
+| Basic Attack | Lucid Dream | Hold Basic Attack again after using Daydream to consume Imagination and deal Anima DMG. |
+| Basic Attack | Wakey-Wakey | Deals Anima DMG. Builds up Imagination on hit. |
+| Basic Attack | Reflexive Response | Deals Anima DMG. Builds up Imagination on hit. |
+| Skill | Self-Identity Extension | Self-Identity Extension<br>Press to activate. Heals all team members, grants them an ATK bonus, deals Anima DMG, pulls enemies in, and builds up Imagination.<br><br>Future Self Continuity<br>Hold to activate. While in combat, causes 3 allies to enter the Regression state and assist in battle.<br><br>Passive:<br>Fallen allies enter the Regression state while Iroi is on the team and in combat.<br>Builds up Imagination when any fallen ally enters the Regression state. |
+| Ultimate | 3\.8-Billion-Year Mirage | Opens a dream and triggers different effects based on the amount of Imagination built up.<br>Below threshold: Continuously heals all allies.<br>At threshold: Deals continuous Anima DMG. Switching to a character in Regression state during the dream revives that character and restores some portion of their HP.<br>The dream ends when Imagination is depleted. The revived character then returns to Regression.<br>While the dream is active, Imagination cannot be built up, but casting Daydream and Lucid Dream do not consume Imagination. |
+| Support Skill | Bang! | Deals Anima DMG and heals all team members, building up Imagination. |
+| Passive Skill 1 | Mirror Image | Blossom Enhancement: Generates a Vita Bud Copy when the current Vita Bud has existed for 3s. This copy cannot duplicate and does not count toward the Vita Bud limit. The copy produces 20 Copied Vita Pistils. Every 0.5s, one Copied Vita Pistil flies toward a target within range and explodes, dealing 37.5% of the original Vita Pistil's DMG. |
+| Passive Skill 2 | Sympathetic Nerves | Grants all team members an additional 5% DEF Ignore for 20s when performing healing. |
+| Character Traits | 95-Million-Year Divide | Interacts with small animals in the open world to obtain a random growth item, up to 3 times per day and 999 times in total. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Imagination | How to build up Imagination: Collaboration, Wakey-Wakey, Reflexive Response, Future Self Continuity, Bang!, and any ally entering Regression after falling.<br>Consumes Imagination to charge up, unleashing Daydream and Lucid Dream.<br>Changes the effects of 3.8-Billion-Year Mirage based on Imagination accumulated. Continuously consumes Imagination during the skill. |
+| Regression | Regression: A state where allied characters are replaced in battle by the lambs Morpheus, Icelos, or Phantasos. Characters in this state are invincible, inherit Iroi's stats, and attack automatically. Characters in this state cannot use Revive Items.<br>Each lamb has 3 attack methods:<br>Morpheus<br>Sweet Dreams: Fires an anesthetic needle at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.<br>Deep Slumber: Fires multiple anesthetic needles at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.<br>Support Skill: Fires a powerful anesthetic bomb at the target, dealing AoE DMG on hit and triggering the Esper Cycle effect of the corresponding character's attribute. Press Morpheus's avatar to cast. Consumes Iroi's Cycle Energy. Counts as Support Skill DMG.<br><br>Icelos<br>Little Prick: Strikes the target with a syringe slash, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.<br>Double Dose: Strikes the target with a whirling syringe dance, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.<br>Support Skill: Launches a syringe-blast attack at the target, dealing AoE DMG on hit and triggering the Esper Cycle effect of the corresponding character's attribute. Press Icelos's avatar to cast. Consumes Iroi's Cycle Energy. Counts as Support Skill DMG.<br><br>Phantasos<br>Lullaby Time: Plays a burst of sound waves at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.<br>Off-Key: Plays a beautiful melody at the target, dealing DMG on hit. Cooldown applies. Counts as Redirect Skill DMG.<br>Support Skill: Performs a flock concert at the target, dealing AoE DMG on hit and triggering the Esper Cycle effect of the corresponding character's attribute. Press Phantasos's avatar to cast. Consumes Iroi's Cycle Energy. Counts as Support Skill DMG. |
 
 ## Growth
 
@@ -124,11 +146,33 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Channeling… | "999 Nights" Button Shop | Arcane sparks dance at her fingertips, while Iroi writes the first page of a dream yet unfinished. |
 | Starlit Night | Bond Lvl 10 with Iroi | The moon has fallen a thousand times. Has it truly been only a thousand? |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Collaboration
+
+<strong>Collaboration</strong>
+
+Summons lambs to perform up to 5 consecutive attacks, dealing Anima DMG. Builds up Imagination when attacks hit.
+
+<strong>Daydream</strong>
+
+Hold Basic Attack to charge up, consuming Imagination based on the charge duration to unleash up to 3 instances of Daydream, dealing Anima DMG.
+
+Hold Basic Attack during Reflexive Response, Bang!, Future Self Continuity, and 3.8-Billion-Year Mirage, consuming Imagination to unleash the 3rd instance of Daydream, dealing Anima DMG.
+
+<strong>Lucid Dream</strong>
+
+Hold Basic Attack again after Iroi uses Basic Attack: Daydream to consume Imagination, summoning Morpheus to unleash sustained fire that deals Anima DMG.
+
+<strong>Wakey-Wakey</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Anima DMG to an area upon impact. Increases DMG based on fall height by up to 100%. Builds up Imagination on hit.
+
+<strong>Reflexive Response</strong>
+
+Triggers when using Basic Attack: Collaboration after a Critical Dodge. Throws Morpheus at the target, dealing 1 instance of Anima DMG and reducing Break. Builds up Imagination on hit.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -146,6 +190,12 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Future Self Continuity
 
+Press to activate. Summons lambs to heal all team members once and grant them an ATK bonus based on Iroi’s Base ATK.
+
+Summons three lambs to attack respectively, dealing Anima DMG and pulling in nearby enemies.
+
+Using this skill builds up Imagination.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Redirect Skill: Three Lambs' Attack Ratio | 150%+17.9%×7+125% | 162%+19.3%×7+135% | 175%+20.9%×7+145.8% | 189%+22.5%×7+157.5% | 204.1%+24.4%×7+170.1% | 220.4%+26.3%×7+183.7% | 238%+28.4%×7+198.4% | 257.1%+30.7%×7+214.2% | 277.6%+33.1%×7+231.4% | 299.9%+35.8%×7+249.9% | 323.8%+38.6%×7+269.9% | 349.7%+41.7%×7+291.5% | 377.7%+45.1%×7+314.8% |
@@ -159,6 +209,16 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Ultimate: 3.8-Billion-Year Mirage
 
+Return to the first dream. Opens the gate to a dream and triggers different effects based on the amount of Imagination built up.
+
+If Imagination has not reached the required threshold: Iroi opens the Dream of the Horned Gate, continuously healing all allies.
+
+If Imagination has reached the required threshold: Iroi opens the Dream of the Ivory Gate, continuously healing all allies and dealing Anima DMG to enemies inside the dream. During this time, press and hold the avatar of a team member in the Regression state to temporarily revive them and restore a portion of their HP. This effect can revive up to 1 character during each dream.
+
+The dream continuously consumes Imagination. When Imagination is depleted, the dream ends, and the revived character returns to the Regression state.
+
+While the dream is active, Imagination cannot be built up, but casting Daydream and Lucid Dream do not consume Imagination.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Post-Cast DMG Ratio | 300% | 324% | 349.9% | 377.9% | 408.1% | 440.8% | 476.1% | 514.1% | 555.3% | 599.7% | 647.7% | 699.5% | 755.5% |
@@ -167,6 +227,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Bang!
+
+Just in time! Picks up Morpheus and strikes forward, dealing 1 instance of Anima DMG, healing all team members, and building up Imagination.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,15 +248,12 @@ Ultimate Energy Cost: 100 at every level.
 - Iroi's healing scales with her total ATK.[^1]
 - When the Skill is held, each ally sent into Regression is replaced by one lamb that fights in their place.[^1]
 - The lambs stay on the field, are invincible throughout, inherit Iroi's stats and attack in a fixed skill order.[^1]
-- Once Iroi's Cycle gauge is full, tapping a lamb's portrait casts a Support Skill.[^1]
 - Apart from the temporary revival in Dream of the Ivory Gate, an ally in Regression cannot be brought back with consumables or the switch key; they return only after combat ends.[^1]
 - The Ultimate's healing circle follows the character being played, and allies off the field keep healing too.[^1]
-- No Imagination builds while the dream is open.[^1]
 - 16 Imagination keeps the dream open for exactly 2 s.[^1]
 - A held Basic Attack started inside the dream still comes out after Imagination runs out: hold Basic Attack right after casting the Ultimate, then tap Basic Attack once as Iroi jumps.[^1]
 - An ally revived by the Ultimate stays for at most 12.5 s.[^1]
 - Levelling the Skill, Ultimate and Support Skill mainly raises healing; it does not change the ATK bonus, the DEF Ignore or the Vita Bud Copy.[^1]
-- Mirror Image's Vita Bud Copy appears 3 s after a Vita Bud grows, does not count toward the Vita Bud limit, and fires one Copied Vita Pistil every 0.5 s, 20 in all over 10 s.[^1]
 - Sympathetic Nerves' 5% DEF Ignore, which lasts 20 s, does not stack.[^1]
 - Petting cats and dogs in the open world gives Iroi a random growth item, up to 3 times a day and 999 times in total (passive 95-Million-Year Divide).[^1]
 - With a fully built Console, each trigger of Strategy: Tit for Tat adds about 16,000 damage.[^1]

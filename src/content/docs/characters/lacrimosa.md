@@ -43,10 +43,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1004.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1004.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被 and 零号攻略组, Lacrimosa guide video, Bilibili, in Simplified Chinese (2026-05-28)
     url: https://www.bilibili.com/video/BV1BNGS6KEXm/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Yesterday''s Melody, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1004_2
+  - title: Everness, Lacrimosa page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1004
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Lacrimosa, official character art: a girl with black-and-white hair, her eyes closed, in a red jacket and a black skirt](/art/characters/lacrimosa.webp)
@@ -79,16 +91,28 @@ Rolls count per Board name: progress toward Daydream Perks from the first run ca
 
 ## Skills
 
-Lacrimosa switches between Tomato Metal and Tomato Percussion forms to stack Nightmare and change Working Day Judgement's attack pattern. Through Devilish Inspiration, she can also learn enemy techniques to temporarily replace Morning Tomato with Devilish Gift.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Sweet and Sour, Tomato Metal, Tomato Percussion, Flavor Variation, Devilish Inspiration, Lycopersicum Meteors, fff Rest, Nightmare | Switches via Flavor Variation between five-hit Tomato Metal and Tomato Percussion Chaos combos, determining Working Day Judgement's form. Includes plunging Lycopersicum Meteors, Critical Dodge counter fff Rest, and Aim-mode Devilish Inspiration to learn enemy techniques replacing Morning Tomato. Hits stack Nightmare up to ten times. |
-| Skill | Morning Tomato, Devilish Gift | Morning Tomato throws constructs dealing AoE Chaos DMG, inflicting Nightmare, and chaining into the fifth Tomato Metal or Tomato Percussion hit. When replaced via Devilish Inspiration, Redirect Skill Devilish Gift copies and casts the learned enemy skill while granting a portion of its owner's ATK. |
-| Ultimate | Working Day Judgement | Adapts to the active Basic Attack style, either controlling a Truck for ten Chaos hits in Tomato Metal or dismantling a Car for five Chaos hits in Tomato Percussion, inflicting Nightmare on all targets in range. |
-| Support Skill | Microwake | Manipulates Esper Ability Constructs to deal one instance of Chaos DMG in an area. |
-| Passive 1 | Tomato Banquet | Discord Enhancement deals additional ATK-based DMG when Discord triggers against a target that is already Broken. |
-| Passive 2 | Sleep In | Grants one extra cast of Morning Tomato after using Tomato Metal or Tomato Percussion five times during the skill cooldown, activating once per cooldown. |
+| Basic Attack | Tomato Metal | Deals Chaos DMG. |
+| Basic Attack | Tomato Percussion | Deals Chaos DMG. |
+| Basic Attack | Flavor Variation | Press Aim to switch attack style, dealing Chaos DMG. |
+| Basic Attack | Devilish Inspiration | Hold to enter Aim mode. Deals Chaos DMG and learns the enemy's skill. |
+| Basic Attack | Lycopersicum Meteors | Deals Chaos DMG. |
+| Basic Attack | Critical Riposte: fff Rest | Deals Chaos DMG. |
+| Basic Attack | Nightmare | Attacks inflict Nightmare on hit. |
+| Skill | Morning Tomato | Deals Chaos DMG to an area and inflicts Nightmare. |
+| Skill | Devilish Gift | Casts the acquired skill. |
+| Ultimate | Working Day Judgement | Deals Chaos DMG to an area and inflicts Nightmare. |
+| Support Skill | Microwake | Deals Chaos DMG to an area. |
+| Passive Skill 1 | Tomato Banquet | Discord Enhancement: Deals additional DMG equal to 400% of ATK to the target when Discord is triggered, if the target is already Broken. |
+| Passive Skill 2 | Sleep In | Grants 1 additional attempt of Morning Tomato after Lacrimosa uses Tomato Metal or Tomato Percussion 5 times during the skill cooldown. Activates only 1 time per skill cooldown. |
+| Character Traits | Sleepwalk | Lacrimosa transforms into a bat in her dream, flying freely. When out of combat, hold dodge to enter flight. Flight costs stamina. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Nightmare | Deals 1 instance of Chaos DMG to the target per second for 3s.<br>Removes 1 stack of Nightmare when the target receives healing. |
 
 ## Growth
 
@@ -133,11 +157,53 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Gilded Rhapsody | "Fading Reverie" Board tile, or the Daydream Perks page after enough rolls | Things that shine are often heavy. Lacrimosa feels unusually tired flying to work today. Maybe it isn't just her imagination. |
 | New Moon Lullaby | Bond Lvl 10 with Lacrimosa | Lacrimosa's loungewear. Made of soft, cozy fabric that lets you fall asleep anytime, anywhere. "One bat… two bats… three… zzz…" |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Sweet and Sour
+
+<strong>Tomato Metal</strong>
+
+Swings her Frying Pan, performing up to 5 consecutive attacks, dealing Chaos DMG.
+
+The projectile generated by the 2nd attack can be shattered by subsequent attacks, causing an explosion and dealing extra Chaos DMG.
+
+<strong>Tomato Percussion</strong>
+
+Manipulates Red Jelly, performing up to 5 consecutive attacks, dealing Chaos DMG.
+
+<strong>Flavor Variation</strong>
+
+Flavor Variation can be used at any time via the Aim button.
+
+Tosses her Frying Pan and performs a flying kick forward when using Tomato Metal, dealing 1 instance of Chaos DMG to each target hit. Switches her attack module to Tomato Percussion.
+
+Leaps into the air and slams the ground, dealing 1 instance of AoE Chaos DMG when using Tomato Percussion. Switches her attack module to Tomato Metal.
+
+The current Basic Attack style determines the attack pattern of Working Day Judgement.
+
+<strong>Devilish Inspiration</strong>
+
+Hold to enter Aim mode. Deals 1 instance of Chaos DMG to an enemy in the crosshair and learns their combat technique.
+
+Temporarily forgets Morning Tomato and uses the learned technique upon successful learning.
+
+Learned techniques are stored permanently in Lacrimosa's memory. New techniques can be learned to replace existing ones, or Lacrimosa can actively forget a technique on the Skill page to recall Morning Tomato.
+
+<strong>Lycopersicum Meteors</strong>
+
+Manipulates Esper Ability Constructs in the air and plunges, dealing 1 instance of Chaos DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: fff Rest</strong>
+
+Triggers when using Basic Attacks after a Critical Dodge. Seizes the opening created by the enemy's missed attack and violently hurls a large amount of Red Jelly onto the enemy's head, dealing 6 instances of Chaos DMG to an area and reducing Break.
+
+<strong>Nightmare</strong>
+
+Inflicts Nightmare on the target when attacks hit, up to 10 stacks.
+
+Inflicts 1 stack of Nightmare per damage instance when a single Basic Attack deals multiple instances of damage.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -163,6 +229,20 @@ Nightmare Duration: 3s at every level; Melee Basic Attack Cycle Energy: 32 at ev
 
 ### Skill: Morning Tomato
 
+<strong>Morning Tomato</strong>
+
+Ah… Achoo! Throws a barrage of unfinished Esper Ability Constructs, dealing 1 instance of Chaos DMG to all targets within the area and inflicting Nightmare on the targets.
+
+Combos into the 5th instance of Tomato Metal or Tomato Percussion after casting Morning Tomato.
+
+<strong>Devilish Gift</strong>
+
+Lacrimosa... can do it too.
+
+Lacrimosa uses her Esper Ability to copy and cast an enemy's skill, triggering the corresponding additional effects. The skill duration matches that of the original owner. During the cast, Lacrimosa cannot move, but she can manually cancel the cast or switch to another character. Lacrimosa takes damage if she is attacked during the cast.
+
+Casting Devilish Gift grants Lacrimosa a percentage of the original skill owner's ATK.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Morning Tomato DMG Ratio | 300% | 324% | 349.9% | 377.9% | 408.1% | 440.8% | 476.1% | 514.1% | 555.3% | 599.7% | 647.7% | 699.5% | 755.5% |
@@ -170,6 +250,10 @@ Nightmare Duration: 3s at every level; Melee Basic Attack Cycle Energy: 32 at ev
 Morning Tomato Nightmare Stacks: 5 stacks at every level; Devilish Gift ATK Gain: 30% at every level; Devilish Gift Max ATK Gain: 200 at every level; Devilish Gift Min ATK Gain: 20 at every level; Devilish Gift Duration: 15s at every level; CD: 15s at every level; Cycle Energy: 5 at every level.
 
 ### Ultimate: Working Day Judgement
+
+Controls the Truck when using Tomato Metal, dealing 10 instances of Chaos DMG to an area and inflicting Nightmare on all targets in range.
+
+Dismantles the Car when using Tomato Percussion, dealing 5 instances of Chaos DMG to an area and inflicting Nightmare on all targets in range.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,6 +263,8 @@ Morning Tomato Nightmare Stacks: 5 stacks at every level; Devilish Gift ATK Gain
 Inflicts Nightmare: 5 stacks at every level; CD: 30s at every level; Ultimate Energy Cost: 120 at every level.
 
 ### Support Skill: Microwake
+
+Lacrimosa get this done, and Lacrimosa get to sleep… Manipulates Esper Ability Constructs, dealing 1 instance of Chaos DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

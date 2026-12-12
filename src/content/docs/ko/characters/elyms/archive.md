@@ -8,7 +8,7 @@ aliases:
   - イェルムのアーカイブ
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -32,7 +32,7 @@ sources:
 | 3 | 관리국에서 알려드립니다! | 없음 |
 | 4 | 도시 전설이 된 로스트 미디어 | 없음 |
 | 5 | \<꿈의 섬에서\> 시놉시스 | 없음 |
-| 6 | 정보 기술 강좌 | 없음 |
+| 6 | 정보 기술 강좌 | [Exe](/ko/characters/exe/) |
 
 ## 상세 정보
 

@@ -295,5 +295,398 @@
     "read": "2026-11-23"
    }
   }
+ },
+ "skills": {
+  "sources": {
+   "zh-tw": "https://everness.info/zh-Hant/espers/1019"
+  },
+  "reads": {
+   "zh-tw": "2026-12-11"
+  },
+  "abilities": [
+   {
+    "type": "melee",
+    "phases": [
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Perfect Containment</>",
+       "zh-cn": "<Title>普通攻击：满分收容术</>",
+       "ja": "<Title>通常攻撃：満点収容術</>",
+       "ko": "<Title>일반 공격: 만점 수용술</>",
+       "zh-tw": "普通攻擊：滿分收容術"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields her weapon and performs up to <NumGreen>5</> consecutive attacks, dealing <Ling>Anima DMG</>.",
+       "zh-cn": "薄荷挥动她的武器，进行至多<NumGreen>5</>段的连续攻击，造成<Ling>灵属性异能伤害</>。",
+       "ja": "ミントは武器を振るい、最大<NumGreen>5</>段の連続攻撃を行い、<Ling>霊異能ダメージ</>を与える。",
+       "ko": "민트가 무기를 휘둘러 최대 <NumGreen>5단</> 연속 공격을 가해 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "薄荷揮動她的武器，進行至多5段的連續攻擊，造成靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Perfect Containment",
+       "zh-cn": "满分收容术",
+       "ja": "満点収容術",
+       "ko": "만점 수용술",
+       "zh-tw": "滿分收容術"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Basic Attack: Justice from Above</>",
+       "zh-cn": "<Title>普通攻击：天降正义法</>",
+       "ja": "<Title>通常攻撃：正義執行</>",
+       "ko": "<Title>일반 공격: 정의 강림</>",
+       "zh-tw": "普通攻擊：天降正義法"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Wields her weapon in the air and plunges, dealing <NumGreen>1</> instance of <Ling>Anima DMG</> to an area upon impact. Increases DMG based on fall height, up to 100%.",
+       "zh-cn": "薄荷在空中挥动武器，并迅速下落冲击地面，落地时造成<NumGreen>1</>次范围性的<Ling>灵属性异能伤害</>，伤害随下落高度升高而提升，最高提升1倍。",
+       "ja": "ミントは空中で武器を振るいながら急降下し、その衝撃で<Ling>霊異能</>の範囲ダメージを<NumGreen>1</>回与える。落下高度に応じて、ダメージが最大+100%まで増加する。",
+       "ko": "민트가 공중에서 무기를 휘두르며 빠르게 낙하해 지면에 충격을 가하는 동시에 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다. 해당 피해는 낙하 높이에 비례해 최대 100% 증가한다.",
+       "zh-tw": "薄荷在空中揮動武器，並迅速落下衝擊地面，落地時造成1次範圍性的靈屬性異能傷害，傷害隨落下高度升高而提升，最高提升1倍。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Justice from Above",
+       "zh-cn": "天降正义法",
+       "ja": "正義執行",
+       "ko": "정의 강림",
+       "zh-tw": "天降正義法"
+      }
+     },
+     {
+      "name": {
+       "en": "<Title>Critical Riposte: Caramel Crisp</>",
+       "zh-cn": "<Title>极限反击：焦糖脆片</>",
+       "ja": "<Title>極限反撃：キャラメルクランチ</>",
+       "ko": "<Title>극한 반격: 카라멜 칩</>",
+       "zh-tw": "極限反擊：焦糖脆片"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Triggers when using Perfect Containment after a Critical Dodge. Leaps up to dodge an attack, seizes the enemy's opening, and swiftly swings her weapon, dealing <NumGreen>1</> instance of <Ling>Anima DMG</> to an area and reducing Break.",
+       "zh-cn": "触发极限闪避后使用「普通攻击：满分收容术」触发。薄荷轻松跃起躲过攻击后抓住敌人的破绽，迅速挥动武器，造成<NumGreen>1</>次范围性的<Ling>灵属性异能伤害</>，并额外扣除一定倾陷值。",
+       "ja": "極限回避の直後に「通常攻撃：満点収容術」を使用すると発動。ミントは軽やかに跳躍して攻撃をかわした後、敵の隙を突いて素早く武器を振るい、<Ling>霊異能</>の範囲ダメージを<NumGreen>1</>回与えるとともに、一定のブレイク耐性を削る。",
+       "ko": "극한 회피 후 「일반 공격: 만점 수용술」 시전 시 발동된다. 민트가 가볍게 뛰어올라 공격을 피한 후, 적의 빈틈을 노려 빠르게 무기를 휘둘러서 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 주고, 추가로 붕괴 수치를 차감한다.",
+       "zh-tw": "觸發極限閃避後使用「普通攻擊：滿分收容術」觸發。薄荷輕鬆躍起躲過攻擊後抓住敵人的破綻，迅速揮動武器，造成1次範圍性的靈屬性異能傷害，並額外扣除一定傾陷值。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Critical Riposte: Caramel Crisp",
+       "zh-cn": "极限反击：焦糖脆片",
+       "ja": "極限反撃：キャラメルクランチ",
+       "ko": "극한 반격: 카라멜 칩",
+       "zh-tw": "極限反擊：焦糖脆片"
+      }
+     }
+    ]
+   },
+   {
+    "type": "skill",
+    "phases": [
+     {
+      "name": {
+       "en": "Ultimate: Super Claws",
+       "zh-cn": "奥义·超级连风爪",
+       "ja": "奥義・スーパー連風爪",
+       "ko": "오의·슈퍼 바람 할퀴기",
+       "zh-tw": "奧義·超級連風爪"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Time to cool things down! Dashes forward, then returns to her original position, dealing <NumGreen>2</> instances of AoE <Ling>Anima DMG</> to enemies along the path.",
+       "zh-cn": "来降降温！薄荷向前突进后回到原处，并对路径上的敌人造成<NumGreen>2</>次范围性的<Ling>灵属性异能伤害</>。",
+       "ja": "涼しくな～れ！ミントは前に突進した後、元の場所に戻り、ルート上の敵に<Ling>霊異能</>の範囲ダメージを<NumGreen>2</>回与える。",
+       "ko": "시원해져라! 민트가 전방으로 돌진했다가 원위치로 되돌아오며 경로상의 적에게 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>2회</> 준다.",
+       "zh-tw": "來降降溫！薄荷向前突進後回到原處，並對路徑上的敵人造成2次範圍性的靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ultimate: Super Claws",
+       "zh-cn": "奥义·超级连风爪",
+       "ja": "奥義・スーパー連風爪",
+       "ko": "오의·슈퍼 바람 할퀴기",
+       "zh-tw": "奧義·超級連風爪"
+      }
+     }
+    ]
+   },
+   {
+    "type": "ultraskill",
+    "phases": [
+     {
+      "name": {
+       "en": "Ultimate: Thunderous Whirlwind Slash",
+       "zh-cn": "奥义·霹雳疾风斩",
+       "ja": "奥義・疾風斬",
+       "ko": "오의·벽력 질풍참",
+       "zh-tw": "奧義·霹靂疾風斬"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Are you ready! Channels the surrounding wind into her dual blades, transforming them into wind blades that deal multiple instances of <Ling>Anima DMG</> to an area. Lands with a final hit that deals massive <Ling>Anima DMG</> to an area.",
+       "zh-cn": "准备好了吗！薄荷牵引身边的风汇聚于双刀上，化身风刃，造成多段范围性的<Ling>灵属性异能伤害</>，落地的最后一击造成高额的范围性的<Ling>灵属性异能伤害</>。",
+       "ja": "「準備はいい？」ミントが周囲の風を双刀に集めて風の刃に変え、<Ling>霊異能</>の多段範囲ダメージを与える。着地時のフィニッシュで、高威力の<Ling>霊異能</>の範囲ダメージを与える。",
+       "ko": "준비됐어? 민트가 주변의 바람을 쌍칼에 모아 바람의 칼날로 다단 광역 <Ling>령속성 이능력 피해</>를 주고, 착지하며 마지막 일격으로 고위력 광역 <Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "準備好了嗎！薄荷牽引身邊的風匯聚於雙刀上，化身風刃，造成多段範圍性的靈屬性異能傷害，落地的最後一擊造成高額的範圍性的靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ultimate: Thunderous Whirlwind Slash",
+       "zh-cn": "奥义·霹雳疾风斩",
+       "ja": "奥義・疾風斬",
+       "ko": "오의·벽력 질풍참",
+       "zh-tw": "奧義·霹靂疾風斬"
+      }
+     }
+    ]
+   },
+   {
+    "type": "qte",
+    "phases": [
+     {
+      "name": {
+       "en": "Ultimate: Invincible Tornado Slash",
+       "zh-cn": "奥义·无敌飓风刃",
+       "ja": "奥義・無敵タイフーン",
+       "ko": "오의·무적 회오리검",
+       "zh-tw": "奧義·無敵颶風刃"
+      },
+      "brief": {
+       "en": "Deals <Ling>Anima DMG</>.",
+       "zh-cn": "造成<Ling>灵属性异能伤害</>。",
+       "ja": "<Ling>霊異能ダメージ</>を与える。",
+       "ko": "<Ling>령속성 이능력 피해</>를 준다.",
+       "zh-tw": "造成靈屬性異能傷害。"
+      },
+      "full": {
+       "en": "Perfect finishing work from an elite member! Charges and leaps into the air, performing a penetrating attack on enemies, dealing <NumGreen>1</> instance of <Ling>Anima DMG</> to an area.",
+       "zh-cn": "精英队员完美的收尾工作！薄荷蓄力跃至空中，对敌人进行穿透攻击，造成<NumGreen>1</>次范围性的<Ling>灵属性异能伤害</>。",
+       "ja": "精鋭隊員は締めまで完璧！ミントは力を溜めて空中へと飛び上がり、敵に貫通攻撃を行うことで、<Ling>霊異能</>の範囲ダメージを<NumGreen>1</>回与える。",
+       "ko": "엘리트 대원의 완벽한 마무리! 민트가 차지 후 공중 비상하며 적에게 관통 공격을 가해 광역 <Ling>령속성 이능력 피해</>를 <NumGreen>1회</> 준다.",
+       "zh-tw": "精英隊員完美的收尾工作！薄荷蓄力躍至空中，對敵人進行穿透攻擊，造成1次範圍性的靈屬性異能傷害。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Ultimate: Invincible Tornado Slash",
+       "zh-cn": "奥义·无敌飓风刃",
+       "ja": "奥義・無敵タイフーン",
+       "ko": "오의·무적 회오리검",
+       "zh-tw": "奧義·無敵颶風刃"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Transform! Super Mint!",
+       "zh-cn": "变身！超级薄荷！",
+       "ja": "変身！スーパーミント！",
+       "ko": "변신! 슈퍼 민트!",
+       "zh-tw": "變身！超級薄荷！"
+      },
+      "brief": {
+       "en": "<TextHLT>Blossom Enhancement</>: Expands Vita Pistils' damage area on hit.",
+       "zh-cn": "<TextHLT>「创生」强化</>：「创生花」命中时伤害范围扩大。",
+       "ja": "<TextHLT>「創生」強化</>：創生花の命中時、ダメージ範囲が拡大する。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 「창조의 꽃」 명중 시 피해 범위가 확대된다.",
+       "zh-tw": "「創生」強化：「創生花」命中時傷害範圍擴大。"
+      },
+      "full": {
+       "en": "<TextHLT>Blossom Enhancement</>: Expands Vita Pistils' damage area on hit.",
+       "zh-cn": "<TextHLT>「创生」强化</>：「创生花」命中时伤害范围扩大。",
+       "ja": "<TextHLT>「創生」強化</>：創生花の命中時、ダメージ範囲が拡大する。",
+       "ko": "<TextHLT>「블라썸」 강화</>: 「창조의 꽃」 명중 시 피해 범위가 확대된다.",
+       "zh-tw": "「創生」強化：「創生花」命中時傷害範圍擴大。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Transform! Super Mint!",
+       "zh-cn": "变身！超级薄荷！",
+       "ja": "変身！スーパーミント！",
+       "ko": "변신! 슈퍼 민트!",
+       "zh-tw": "變身！超級薄荷！"
+      }
+     }
+    ]
+   },
+   {
+    "type": "passive",
+    "phases": [
+     {
+      "name": {
+       "en": "Bingo! We're Done Here!",
+       "zh-cn": "收工！宾果时间！",
+       "ja": "これで終わりっ！",
+       "ko": "퇴근! 빙고 시간!",
+       "zh-tw": "收工！賓果時間！"
+      },
+      "brief": {
+       "en": "While Mint is on the field, her DEF is increased by <NumGreen>20%</> and her resistance to Interruptions is increased by <NumGreen>30%</>.",
+       "zh-cn": "薄荷在前台时，自身防御力提升<NumGreen>20%</>，抗打断能力提升<NumGreen>30%</>。",
+       "ja": "ミントが出撃中、自身の防御力+<NumGreen>20％</>、よろめき耐性+<NumGreen>30％</>。",
+       "ko": "민트가 필드에 있을 때 자신의 방어력이 <NumGreen>20%</> 상승하고, 경직 저항력이 <NumGreen>30%</> 상승한다.",
+       "zh-tw": "薄荷在前台時，自身防禦力提升20%，抗打斷能力提升30%。"
+      },
+      "full": {
+       "en": "While Mint is on the field, her DEF is increased by <NumGreen>20%</> and her resistance to Interruptions is increased by <NumGreen>30%</>.",
+       "zh-cn": "薄荷在前台时，自身防御力提升<NumGreen>20%</>，抗打断能力提升<NumGreen>30%</>。",
+       "ja": "ミントが出撃中、自身の防御力+<NumGreen>20％</>、よろめき耐性+<NumGreen>30％</>。",
+       "ko": "민트가 필드에 있을 때 자신의 방어력이 <NumGreen>20%</> 상승하고, 경직 저항력이 <NumGreen>30%</> 상승한다.",
+       "zh-tw": "薄荷在前台時，自身防禦力提升20%，抗打斷能力提升30%。"
+      },
+      "tw_from": {
+       "name": "everness",
+       "brief": "everness",
+       "full": "everness"
+      },
+      "label": {
+       "en": "Bingo! We're Done Here!",
+       "zh-cn": "收工！宾果时间！",
+       "ja": "これで終わりっ！",
+       "ko": "퇴근! 빙고 시간!",
+       "zh-tw": "收工！賓果時間！"
+      }
+     }
+    ]
+   }
+  ],
+  "nouns": [],
+  "city": [
+   {
+    "id": "City_Ability_melt_01",
+    "name": {
+     "en": "Mint Tornado",
+     "zh-cn": "薄荷龙卷风",
+     "ja": "ミントハリケーン",
+     "ko": "민트 토네이도",
+     "zh-tw": "薄荷龍捲風"
+    },
+    "levels": [
+     {
+      "lv": 1,
+      "text": {
+       "en": "Mint increases dish prices by an additional <Green2>0.12</> Fons.",
+       "zh-cn": "薄荷上阵店铺后菜品售价额外增加<Green2>0.12</>方斯。",
+       "ja": "ミントがいる店舗のメニュー単価が追加で+<Green2>0.12</>ファンス",
+       "ko": "민트가 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.12폰즈</> 상승한다.",
+       "zh-tw": "薄荷上陣店鋪後餐點售價額外增加0.12方斯。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 2,
+      "text": {
+       "en": "Mint reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "薄荷上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ミントがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "민트가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "薄荷上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 3,
+      "text": {
+       "en": "In Owner's Selection, tips increase with each combo. Up to <Green2>5</> times per combo.",
+       "zh-cn": "每次连击，「店长特供」中获得的小费额外提高，最多可提高<Green2>5</>次。",
+       "ja": "コンボのたびに、「店長スペシャル」で追加チップを獲得（最大<Green2>5</>回まで）。",
+       "ko": "콤보가 누적될 때마다 「점장 특제」에서 얻는 팁이 추가로 상승한다. (최대 <Green2>5</>회)",
+       "zh-tw": "每次連擊，「店長精選」中獲得的小費額外提高，最多可提高5次。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 4,
+      "text": {
+       "en": "Mint reduces ingredient consumption rate by <Green2>1%</>.",
+       "zh-cn": "薄荷上阵店铺后食材消耗速度降低<Green2>1%</>。",
+       "ja": "ミントがいる店舗の食材消費速度-<Green2>1％</>",
+       "ko": "민트가 배치된 가게의 식재료 소모 속도가 <Green2>1%</> 감소한다.",
+       "zh-tw": "薄荷上陣店鋪後食材消耗速度降低1%。"
+      },
+      "tw_from": "everness"
+     },
+     {
+      "lv": 5,
+      "text": {
+       "en": "Mint increases dish prices by an additional <Green2>0.18</> Fons.",
+       "zh-cn": "薄荷上阵店铺后菜品售价额外增加<Green2>0.18</>方斯。",
+       "ja": "ミントがいる店舗のメニュー単価が追加で+<Green2>0.18</>ファンス",
+       "ko": "민트가 배치된 가게의 메뉴 판매가가 추가로 <Green2>0.18폰즈</> 상승한다.",
+       "zh-tw": "薄荷上陣店鋪後餐點售價額外增加0.18方斯。"
+      },
+      "tw_from": "everness"
+     }
+    ],
+    "tw_from": {
+     "name": "everness"
+    }
+   }
+  ]
  }
 }

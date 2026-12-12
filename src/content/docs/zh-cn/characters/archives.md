@@ -1,13 +1,13 @@
 ---
 title: 个人档案列表
-description: 《异环》25 位可游玩角色中有 24 位有个人档案。
+description: 《异环》26 位可游玩角色中有 24 位有个人档案。
 aliases:
   - Archives
   - 個人檔案列表
   - アーカイブ一覧
   - 아카이브 목록
 appliesTo: 游戏数据 1.5.4
-caveat: 游戏数据 1.5.4 中异能者·零没有个人档案。
+caveat: 游戏数据 1.5.4 中Exe、异能者·零没有个人档案。
 lastVerified: 2026-11-26
 sidebar:
   order: 1

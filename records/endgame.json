@@ -1,0 +1,185 @@
+{
+ "version": "1.5.4",
+ "sources": {
+  "en": "https://static.nanoka.cc/nte/1.5.4/en/item.json",
+  "zh-cn": "https://static.nanoka.cc/nte/1.5.4/zh/item.json",
+  "ja": "https://static.nanoka.cc/nte/1.5.4/ja/item.json",
+  "ko": "https://static.nanoka.cc/nte/1.5.4/ko/item.json"
+ },
+ "items": {
+  "Abyss_ticket": {
+   "en": {
+    "name": "Train Log",
+    "use": "Ghost Train Logs collected in Beyond the Rails can be exchanged for various rewards at the Otherworld Salvage Station.",
+    "text": "A train log left behind by Miss Levi, the conductor. It contains important information about the Ghost Train's operations in Beyond the Rails. Turning in collected train logs to the manager of the Otherworld Salvage Station helps Anomaly Hunters assist with Ghost Train management and research, and earn some extra cash."
+   },
+   "zh-cn": {
+    "name": "行车日志",
+    "use": "在「轨外之境」收集的幽灵号行车日志，可在「异境回收站」兑换各种奖励。",
+    "text": "列车员「浮游小姐」遗落的行车日志，其中记载了幽灵号在轨外之境运行期间的重要信息。将拾获的行车日志交给「异境回收站」的负责人，协助其开展对幽灵号的管理和研究工作，是异象猎人赚外快的一种途径。"
+   },
+   "ja": {
+    "name": "運行日誌",
+    "use": "「軌道外領域」で収集した幽霊号の運行日誌。「異境回収所」で様々な報酬と交換できる。",
+    "text": "車掌「浮遊さん」が落とした運行日誌。軌道外領域での幽霊号の運行に関する重要な情報が記されている。拾った運行日誌を「異境回収所」の責任者に渡し、幽霊号の管理と研究に協力することは、異象ハンターの副収入源のひとつとなっている。"
+   },
+   "ko": {
+    "name": "운행 기록",
+    "use": "「궤도 너머」에서 수집한 유령호 운행 기록으로 「이세계 재활용 센터」에서 다양한 보상을 교환할 수 있다.",
+    "text": "열차 승무원 「미스 레비」가 분실한 운행 일지. 유령호가 궤도 너머에서 운행되던 시기의 중요한 정보가 기록되어 있다. 운행 기록을 주워 「이세계 재활용 센터」의 담당자에게 전달하자. 유령호 연구와 관리에 기여할 뿐만 아니라, 어쩌면 또 다른 돈벌이 수단이 될 수도 있다."
+   },
+   "zh-tw": {
+    "name": "行車日誌",
+    "use": "在「軌外之境」收集的幽靈號行車日誌，可在「異境回收站」兌換各種獎勵。",
+    "text": "列車員「浮游小姐」遺落的行車日誌，其中記載了幽靈號在軌外之境運行期間的重要資訊。將拾獲的行車日誌交給「異境回收站」的負責人，協助其展開對幽靈號的管理和研究工作，是異象獵人賺外快的一種途徑。",
+    "url": "https://everness.info/zh-Hant/items/Abyss_ticket",
+    "read": "2026-12-09"
+   }
+  },
+  "abysspoint_common": {
+   "en": {
+    "name": "Shadowquill",
+    "use": "Miss Levi spends her days traveling through the Anomalous Realms, so she's bound to drop a few precious feathers along the way. If you can collect these feathers and return them to her, you'll receive a thank-you gift in return. However, when returning them, whatever you do, don't ask whether losing so many feathers affects her plumage… even if you mean well.",
+    "text": "Can be exchanged for \"Miss Levi's Thank-You Gift\" at the Otherworld Supply Stop"
+   },
+   "zh-cn": {
+    "name": "幽翎羽",
+    "use": "「浮游小姐」整日穿梭于异象空间，难免会落下几片珍贵的羽毛。若能拾起这些羽毛交还给她，想必会收到她的谢礼。不过归还时，千万不要过问她掉落这么多羽毛是否会影响毛量……即使是出于关心。",
+    "text": "可在异境补给站兑换「浮游小姐的谢礼」"
+   },
+   "ja": {
+    "name": "幽界の羽根",
+    "use": "「浮遊さん」は一日中異象空間を飛び回っているため、貴重な羽をいくつか落としてしまうのは仕方のないことだ。もしその羽を拾って返せば、きっと彼女から謝礼がもらえるだろう。ただし羽を返す際、彼女に「そんなに落として羽の量は大丈夫か」などと尋ねてはならない…たとえそれが、親切心からだとしても。",
+    "text": "異境補給所で「浮遊さんの謝礼」と交換できる"
+   },
+   "ko": {
+    "name": "유령 깃털",
+    "use": "「미스 레비」는 온종일 이상 공간을 오가곤 하니, 불가피하게 길에서 귀한 깃털을 흘리곤 한다. 깃털을 주워 그녀에게 돌려주면, 답례를 받을 수 있다. 단, 그녀 앞에서 깃털이 이렇게 많이 빠지면 숱이 위험한 거 아니냐는 말은 하면 안 된다… 가령 그것이 걱정에서 우러난 것이라 할지라도.",
+    "text": "이세계 보급역에서 「미스 레비의 선물」로 교환 가능"
+   },
+   "zh-tw": {
+    "name": "幽翎羽",
+    "use": "「浮游小姐」整日穿梭於異象空間，難免會落下幾片珍貴的羽毛。若能拾起這些羽毛交還給她，想必會收到她的謝禮。不過歸還時，千萬不要過問她掉落這麼多羽毛是否會影響毛量……即使是出於關心。",
+    "text": "可在異境補給站兌換「浮游小姐的謝禮」",
+    "url": "https://everness.info/zh-Hant/items/abysspoint_common",
+    "read": "2026-12-09"
+   }
+  },
+  "NewBieGoals_Display_04": {
+   "en": {
+    "name": "Haniel",
+    "use": "Available after clearing Beyond the Rails - Fracture Circle Stage 10.",
+    "text": ""
+   },
+   "zh-cn": {
+    "name": "哈尼娅",
+    "use": "通关「轨外之境-节理环线」第10关后领取。",
+    "text": ""
+   },
+   "ja": {
+    "name": "ハニア",
+    "use": "「軌道外領域-ジョイント環状線」第10駅のクリア後に受け取る。",
+    "text": ""
+   },
+   "ko": {
+    "name": "하니엘",
+    "use": "「궤도 너머-균열의 고리」 스테이지 10 클리어 시 수령.",
+    "text": ""
+   },
+   "zh-tw": {
+    "name": "哈尼婭",
+    "use": "通關「軌外之境-節理環線」第10關後領取。",
+    "text": "",
+    "url": "https://everness.info/zh-Hant/items/NewBieGoals_Display_04",
+    "read": "2026-12-09"
+   }
+  },
+  "Title_FinalTower_001": {
+   "en": {
+    "name": "Dragon Hunter",
+    "use": "Clear \"999 Nights\" on Normal playthrough.",
+    "text": "Together, you forged a brand-new ending."
+   },
+   "zh-cn": {
+    "name": "猎龙高手",
+    "use": "通关「九百九十九夜」普通周目",
+    "text": "你们书写了一个全新的结局。"
+   },
+   "ja": {
+    "name": "ドラゴンスレイヤー",
+    "use": "「九百九十九夜」ノーマルモードをクリアする",
+    "text": "あなたたちは全く新しいエンディングを書き上げた。"
+   },
+   "ko": {
+    "name": "적룡 헌터",
+    "use": "「999일 야화」 보통 회차 클리어",
+    "text": "여러분은 새로운 결말을 써냈어요."
+   },
+   "zh-tw": {
+    "name": "獵龍高手",
+    "use": "通關「九百九十九夜」普通週目",
+    "text": "你們書寫了一個全新的結局。",
+    "url": "https://everness.info/zh-Hant/items/Title_FinalTower_001",
+    "read": "2026-12-09"
+   }
+  },
+  "Title_FinalTower_002": {
+   "en": {
+    "name": "Fuzzy Hero",
+    "use": "Clear \"999 Nights\" on Hard playthrough.",
+    "text": "The hero returns! Bring on the flowers and applause!"
+   },
+   "zh-cn": {
+    "name": "绵绵英雄",
+    "use": "通关「九百九十九夜」困难周目",
+    "text": "英雄回归！鲜花掌声欢迎！"
+   },
+   "ja": {
+    "name": "メェメェの英雄",
+    "use": "「九百九十九夜」ハードモードをクリアする",
+    "text": "英雄の帰還！花と拍手で歓迎だ！"
+   },
+   "ko": {
+    "name": "솜솜 영웅",
+    "use": "「999일 야화」 어려움 회차 클리어",
+    "text": "영웅이 돌아왔다! 꽃을 뿌리고 환호하라!"
+   },
+   "zh-tw": {
+    "name": "綿綿英雄",
+    "use": "通關「九百九十九夜」困難週目",
+    "text": "英雄回歸！鮮花掌聲歡迎！",
+    "url": "https://everness.info/zh-Hant/items/Title_FinalTower_002",
+    "read": "2026-12-09"
+   }
+  },
+  "Title_FinalTower_003": {
+   "en": {
+    "name": "Legend of Warren",
+    "use": "Clear \"999 Nights\" on Nightmare playthrough.",
+    "text": "Word of your heroics has reached every corner of Warren Continent. Fuzzy Bard sings of you, and Tiny Fuzzy hears your names in every favorite bedtime story."
+   },
+   "zh-cn": {
+    "name": "沃伦传奇",
+    "use": "通关「九百九十九夜」噩梦周目",
+    "text": "你们的英雄事迹已经传遍沃伦大陆的每一个角落。吟游诗绵传唱的歌谣、幼小绵绵爱听的的睡前故事里，都有你们的名字。"
+   },
+   "ja": {
+    "name": "ウォーレン伝説",
+    "use": "「九百九十九夜」悪夢モードをクリアする",
+    "text": "あなたたちの英雄譚は、すでにウォーレン大陸の隅々まで知れ渡っている。吟遊詩メェが歌う物語にも、幼いメェメェたちが寝る時に聞かされるお話にも、あなたたちの名前が登場する。"
+   },
+   "ko": {
+    "name": "워런의 전설",
+    "use": "「999일 야화」 악몽 회차 클리어",
+    "text": "여러분의 영웅담이 워런 대륙 방방곡곡에 퍼졌습니다. 음유시인솜이 부르는 노래와 어린 솜솜들이 잠들기 전에 듣는 이야기 속에도 여러분의 이름이 전해질 거예요."
+   },
+   "zh-tw": {
+    "name": "沃倫傳奇",
+    "use": "通關「九百九十九夜」惡夢週目",
+    "text": "你們的英雄事蹟已經傳遍沃倫大陸的每一個角落。吟遊詩綿傳唱的歌謠、幼小綿綿愛聽的的睡前故事裡，都有你們的名字。",
+    "url": "https://everness.info/zh-Hant/items/Title_FinalTower_003",
+    "read": "2026-12-09"
+   }
+  }
+ }
+}

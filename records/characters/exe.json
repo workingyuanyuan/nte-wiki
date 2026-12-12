@@ -1,0 +1,106 @@
+{
+ "slug": "exe",
+ "id": "1074",
+ "version": "1.5.4",
+ "sources": {
+  "en": "https://static.nanoka.cc/nte/1.5.4/en/character/1074.json",
+  "zh-cn": "https://static.nanoka.cc/nte/1.5.4/zh/character/1074.json",
+  "ja": "https://static.nanoka.cc/nte/1.5.4/ja/character/1074.json",
+  "ko": "https://static.nanoka.cc/nte/1.5.4/ko/character/1074.json"
+ },
+ "reads": {},
+ "archive": {},
+ "outfits": {
+  "Fashion_1074_nighty": {
+   "en": {
+    "name": "X%",
+    "text": "A rare sight: a workaholic finally taking a day off.\nSo why do they look even more miserable when they don't have to work…?"
+   },
+   "zh-cn": {
+    "name": "X%",
+    "text": "对于极少放假的工作狂来说，这是极低概率才会出现的穿着。\n为什么会有人在不用上班的休息时间……反而看起来心情更差的样子？"
+   },
+   "ja": {
+    "name": "X%",
+    "text": "休まない人の私服姿に出会える確率、X%。\n休みのはずなのに…なぜ、いつもより不機嫌そうなのだろう。"
+   },
+   "ko": {
+    "name": "X%",
+    "text": "쉬는 날이 거의 없는 워커홀릭이므로 이런 옷차림을 볼 확률은 극히 낮다.\n왜 출근하지 않는 휴무일에… 오히려 기분이 더 안 좋아 보이는 걸까?"
+   },
+   "zh-tw": {
+    "name": "X%",
+    "text": "對於極少放假的工作狂來說，這是極低機率才會出現的穿著。\n為什麼會有人在不用上班的休息時間……反而看起來心情更差的樣子？",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1074_nighty",
+    "read": "2026-12-09"
+   }
+  },
+  "Fashion_1074_0": {
+   "en": {
+    "name": "Executable Program",
+    "text": "His crossbody bag and coat are stuffed with all kinds of lightweight electronic warfare gear. Each piece is light enough on its own, but together? Not so much.\nHe even wears all that gear while working indoors at the Bureau… What exactly is he fighting?"
+   },
+   "zh-cn": {
+    "name": "可执行程序",
+    "text": "挎包和大衣中存储着各类轻量化的电子信息战设备，当然，加在一起的分量一点也不轻。\n在管理局室内工作的时候也总是穿着这么沉重的一套……到底在和什么打仗呢？"
+   },
+   "ja": {
+    "name": "実行可能プログラム",
+    "text": "軽量化された電子戦機器も、全部詰め込めばずしりと重い。\n管理局の中でもこの重装備。終わらないプログラムのように…一体何と戦い続けているのだろう。"
+   },
+   "ko": {
+    "name": "실행 파일",
+    "text": "가방과 외투에 각종 경량화된 정보전 장비가 내장되어 있다. 물론 모두 합치면 그 무게는 결코 가볍지 않다.\n관리국 내에서 근무할 때도 늘 이렇게 무거운 옷을 입고 있다니… 대체 무엇과 싸우고 있는 걸까?"
+   }
+  },
+  "Fashion_1074_1": {
+   "en": {
+    "name": "Blue Snow",
+    "text": "In fall and winter, a trench coat is the perfect extra layer for heading outdoors. Somehow, it just seems to go with a hot cup of coffee.\nThe scarf feels soft and light around your neck, yet keeps you surprisingly warm."
+   },
+   "zh-cn": {
+    "name": "蓝雪",
+    "text": "秋冬季在室外需要多披上一件风衣，莫名很适合搭配一杯热咖啡的印象。\n那条围巾轻盈而柔软地缠绕住脖颈，不可思议的是比看起来更加保暖。"
+   },
+   "ja": {
+    "name": "蒼雪",
+    "text": "冷えた空気と、片手のホットコーヒーがよく似合うコート姿。\n雪のように軽いマフラーが、見た目よりずっとあたたかく首元を包む。"
+   },
+   "ko": {
+    "name": "푸른 눈",
+    "text": "가을과 겨울철 야외에선 얇은 외투를 한 겹 더 걸쳐야 한다. 어쩐지 따뜻한 커피 한 잔과 잘 어울릴 것 같다.\n목에 가볍게 두른 스카프는 믿기지 않겠지만 보기보다 훨씬 따뜻하다."
+   },
+   "zh-tw": {
+    "name": "藍雪",
+    "text": "秋冬季在室外需要多披上一件風衣，莫名很適合搭配一杯熱咖啡的印象。\n那條圍巾輕盈而柔軟地纏繞住脖頸，不可思議的是比看起來更加保暖。",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1074_1",
+    "read": "2026-12-09"
+   }
+  },
+  "Fashion_1074_2": {
+   "en": {
+    "name": "Untouched by Rain",
+    "text": "An eye-catching waterproof outfit that could get you mistaken for a killer on a rainy night—or even the Grim Reaper.\n—Colors that won't wash away, for moments we refuse to let fade."
+   },
+   "zh-cn": {
+    "name": "不逝于雨",
+    "text": "特别的户外防水服饰，可能会导致被判定为雨夜的杀人鬼或死神一类的角色。\n——洗刷不去的颜色所代表的是，绝不容许消逝的一切瞬间。"
+   },
+   "ja": {
+    "name": "雨に消えず",
+    "text": "雨夜の殺人鬼か、死神か。そう見間違えられても仕方のないレインウェア。\n——どんな雨にも流れないその色は、消えることを許さなかった、すべての瞬間の色。"
+   },
+   "ko": {
+    "name": "빗속의 영원",
+    "text": "특별히 제작된 아웃도어용 방수 의복이지만, 비 오는 밤의 살인마나 사신 따위로 오해받을 수 있다.\n—지워지지 않는 색은, 결코 사라져서는 안 될 모든 순간을 상징한다."
+   },
+   "zh-tw": {
+    "name": "不逝於雨",
+    "text": "特別的戶外防水服飾，可能會導致被判定為雨夜的殺人鬼或死神一類的角色。\n——洗刷不去的顏色所代表的是，絕不容許消逝的一切瞬間。",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1074_2",
+    "read": "2026-12-09"
+   }
+  }
+ },
+ "skills": null
+}

@@ -8,7 +8,7 @@ aliases:
   - 링코 아카이브
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,7 +27,7 @@ sources:
 
 | 番号 | 項目 | 登場するキャラクター |
 | --- | --- | --- |
-| 1 | 詳細情報 | なし |
+| 1 | 詳細情報 | [Exe](/ja/characters/exe/) |
 | 2 | ヘテロシティ・ラブストーリー | なし |
 | 3 | 初めての接続 | なし |
 | 4 | 友達 | なし |

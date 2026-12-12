@@ -8,7 +8,7 @@ aliases:
   - 敵図鑑
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-26
+lastVerified: 2026-12-11
 sidebar:
   order: 1
 sources:
@@ -22,6 +22,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_01_BP.json
   - title: 'nanoka.cc 게임 데이터 1.5.4, 한국어 적 파일 (예: 저음종)'
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_01_BP.json
+  - title: NTE_Assets, 게임 텍스트(번체 중국어, Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | 적 | 장소 | 재료 | 이상 파일 |

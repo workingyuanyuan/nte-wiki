@@ -43,6 +43,21 @@ sources:
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
 ---
 
+## Exe
+
+| [大宅鱼儿, Exe guide](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | Members |
+| --- | --- |
+| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) |
+
+| [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Members | Note |
+| --- | --- | --- |
+| Nova team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) | Iroi is the simpler pick; Linko has the higher ceiling (pinned comment) |
+
+| [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members |
+| --- | --- |
+| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |
+| Team | [Exe](/characters/exe/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
+
 ## Elyms
 
 | [卡特亚, Elyms guide](https://www.bilibili.com/video/BV1Fkxo6wERc/) | Members | Note |
@@ -133,7 +148,7 @@ sources:
 
 | [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members | Note |
 | --- | --- | --- |
-| Team | [Daffodill](/characters/daffodill/) + [Zankou](/characters/zankou/) + Exe + [Blackbird](/characters/blackbird/) | the creator's earlier Blackbird–Zankou Dissonance team, for those without Linko whose Exe is well built |
+| Team | [Daffodill](/characters/daffodill/) + [Zankou](/characters/zankou/) + [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) | the creator's earlier Blackbird–Zankou Dissonance team, for those without Linko whose Exe is well built |
 
 ## Hathor
 
@@ -161,18 +176,3 @@ sources:
 | --- | --- |
 | Charge Ultimate team | [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
 | Charge Ultimate team, budget version | [Esper Zero](/characters/zero/) + [Mint](/characters/mint/) + [Skia](/characters/skia/) + [Chaos](/characters/chaos/) |
-
-## Exe
-
-| [大宅鱼儿, Exe guide](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | Members |
-| --- | --- |
-| Team | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) |
-
-| [叫我棉被, 零号攻略组, Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745) | Members | Note |
-| --- | --- | --- |
-| Nova team | Exe + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Linko](/characters/linko/) + [Sakiri](/characters/sakiri/) | Iroi is the simpler pick; Linko has the higher ceiling (pinned comment) |
-
-| [卡特亚, Exe guide](https://www.bilibili.com/video/BV1DyyCzTEw9/) | Members |
-| --- | --- |
-| Team | Exe + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |
-| Team | Exe + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |

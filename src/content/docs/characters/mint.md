@@ -61,12 +61,24 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1019.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1019.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8, list of characters (Standard and Limited boards)
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
   - title: 'Everness, outfit pages in Traditional Chinese (example: Saltwater Taffy, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1019_swimsuit
+  - title: Everness, Mint page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1019
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Mint, official character art: a girl with long teal hair and cat ears in a white blouse and a black corset](/art/characters/mint.webp)
@@ -101,16 +113,16 @@ Mint is one of three A-Class characters that share a place on Limited Boards, be
 
 ## Skills
 
-Mint is an on-field Anima attacker who chains five-hit combos, Stamina-draining Minty Whirlwind spins, dash strikes, and multi-hit AoE slashes. While on-field she gains increased DEF and interruption resistance, and her Blossom Enhancement expands the damage area of Vita Pistils.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Perfect Containment, Justice from Above, Caramel Crisp, Minty Whirlwind | Performs up to five consecutive Anima attacks, plus airborne plunge Justice from Above. Holding Basic Attack triggers Minty Whirlwind, spinning continuously to deal surrounding Anima DMG while draining Stamina. After Critical Dodge, Caramel Crisp strikes an area with Anima DMG and reduces Break. |
-| Skill | Ultimate: Super Claws | Dashes forward and returns to her starting position, dealing two instances of AoE Anima DMG to enemies along the path. |
-| Ultimate | Ultimate: Thunderous Whirlwind Slash | Channels wind into dual blades to deal multiple instances of AoE Anima DMG, finishing with a final strike dealing heavy AoE Anima DMG. |
-| Support Skill | Ultimate: Invincible Tornado Slash | Charges and leaps into the air to deliver a penetrating attack, dealing one instance of AoE Anima DMG. |
-| Passive 1 | Transform! Super Mint! | Blossom Enhancement expands the damage area of Vita Pistils on hit. |
-| Passive 2 | Bingo! We're Done Here! | Increases Mint's DEF and resistance to Interruptions while she remains on the field. |
+| Basic Attack | Perfect Containment | Deals Anima DMG. |
+| Basic Attack | Justice from Above | Deals Anima DMG. |
+| Basic Attack | Critical Riposte: Caramel Crisp | Deals Anima DMG. |
+| Skill | Ultimate: Super Claws | Deals Anima DMG. |
+| Ultimate | Ultimate: Thunderous Whirlwind Slash | Deals Anima DMG. |
+| Support Skill | Ultimate: Invincible Tornado Slash | Deals Anima DMG. |
+| Passive Skill 1 | Transform! Super Mint! | Blossom Enhancement: Expands Vita Pistils' damage area on hit. |
+| Passive Skill 2 | Bingo! We're Done Here! | While Mint is on the field, her DEF is increased by 20% and her resistance to Interruptions is increased by 30%. |
 
 ## Growth
 
@@ -144,11 +156,23 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Saltwater Taffy | "Lucent Tides" Mystery Boxes, 2026-08-19 to 2026-09-30 05:59 (UTC+8) | A shiny candy wrapper catches the sunlight and shimmers with every color of the rainbow. This one's mint. |
 | Wild as the Wind, Sylvan Hunter, Aurora Flame | "999 Nights" Button Shop | Wild as the Wind: Run, and the scent of freedom will reach the road before your footsteps. Sylvan Hunter: From the first fallen leaf to the final footprint, the hunt never ceases. Aurora Flame: Like a ghostflame before the wilds, the daughter of the wind was born to roam free and unbound. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Perfect Containment
+
+<strong>Perfect Containment</strong>
+
+Wields her weapon and performs up to 5 consecutive attacks, dealing Anima DMG.
+
+<strong>Justice from Above</strong>
+
+Wields her weapon in the air and plunges, dealing 1 instance of Anima DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Caramel Crisp</strong>
+
+Triggers when using Perfect Containment after a Critical Dodge. Leaps up to dodge an attack, seizes the enemy's opening, and swiftly swings her weapon, dealing 1 instance of Anima DMG to an area and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -164,11 +188,15 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Ultimate: Super Claws
 
+Time to cool things down! Dashes forward, then returns to her original position, dealing 2 instances of AoE Anima DMG to enemies along the path.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 90%×2 | 97.2%×2 | 105%×2 | 113.4%×2 | 122.4%×2 | 132.2%×2 | 142.8%×2 | 154.2%×2 | 166.6%×2 | 179.9%×2 | 194.3%×2 | 209.8%×2 | 226.6%×2 |
 
 ### Ultimate: Thunderous Whirlwind Slash
+
+Are you ready! Channels the surrounding wind into her dual blades, transforming them into wind blades that deal multiple instances of Anima DMG to an area. Lands with a final hit that deals massive Anima DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,6 +207,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Ultimate: Invincible Tornado Slash
+
+Perfect finishing work from an elite member! Charges and leaps into the air, performing a penetrating attack on enemies, dealing 1 instance of Anima DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

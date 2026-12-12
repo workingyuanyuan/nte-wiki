@@ -1,32 +1,6 @@
 {
- "_about": "Names the community section needs beyond the site's pages and records/arcs.json. `characters`: a character with no page yet, with its two passives (Passive 1 and 2, in the order of the game data), from nanoka.cc game data 1.5.4 (character 1074, read 2026-11-28); the English, Japanese and Korean files of 1.5.4 carry the Simplified names of Exe's passives, shown as given; Traditional Chinese is the Simplified text converted, until the Traditional edition has the character. `arcs`: Arcs missing from records/arcs.json, from nanoka.cc weapon.json 1.5.4. `cartridges`: cartridge sets, from nanoka.cc console.json 1.5.4 in each language, Traditional Chinese from the site's consoles page. `aliases`: other spellings the guides use for a character -> slug.",
- "characters": {
-  "exe": {
-   "name": {
-    "en": "Exe",
-    "zh-tw": "Exe",
-    "zh-cn": "Exe",
-    "ja": "Exe",
-    "ko": "Exe"
-   },
-   "passives": {
-    "1": {
-     "en": "额外得分",
-     "zh-tw": "額外得分",
-     "zh-cn": "额外得分",
-     "ja": "额外得分",
-     "ko": "额外得分"
-    },
-    "2": {
-     "en": "临时超频",
-     "zh-tw": "臨時超頻",
-     "zh-cn": "临时超频",
-     "ja": "临时超频",
-     "ko": "临时超频"
-    }
-   }
-  }
- },
+ "_about": "Names the community section needs beyond the site's pages and records/arcs.json. `characters`: a character with no page yet, with its two passives (Passive 1 and 2, in the order of the game data), from the nanoka.cc game data in each language (none at present). `arcs`: Arcs missing from records/arcs.json, from nanoka.cc weapon.json 1.5.4. `cartridges`: cartridge sets, from nanoka.cc console.json 1.5.4 in each language, Traditional Chinese from the site's consoles page. `aliases`: other spellings the guides use for a character -> slug.",
+ "characters": {},
  "arcs": {
   "fork_exe": {
    "en": "Dotted Horizon",

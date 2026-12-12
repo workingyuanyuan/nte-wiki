@@ -8,7 +8,7 @@ aliases:
   - イェルムのボイス
 appliesTo: 게임 데이터 1.5.4
 caveat: 게임의 언어판마다 표현과 세부 내용이 다를 수 있다.
-lastVerified: 2026-11-25
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | 캐릭터 | 보이스 |
 | --- | --- |
+| [Exe](/ko/characters/exe/) | Exe에 관해, 특수 전환Ⅰ·Exe, 특수 전환Ⅱ·Exe, 팀원 쓰러짐·Exe |
 | [카오스](/ko/characters/chaos/) | 카오스에 관해, 특수 전환Ⅰ·카오스, 특수 전환Ⅱ·카오스, 팀원 쓰러짐·카오스 |
 | [링코](/ko/characters/linko/) | 링코에 관해, 특수 전환Ⅰ·링코, 특수 전환Ⅱ·링코, 팀원 쓰러짐·링코 |
 | [이능력자·제로](/ko/characters/zero/) | 특수 전환Ⅰ·제로, 특수 전환Ⅱ·제로, 팀원 쓰러짐·제로 |

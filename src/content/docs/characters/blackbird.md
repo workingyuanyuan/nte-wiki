@@ -37,10 +37,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1042.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1042.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被 and 零号攻略组, Blackbird guide video, Bilibili, in Simplified Chinese (2026-09-24)
     url: https://www.bilibili.com/video/BV1DaaF6AEay/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Wandering Stars, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1042_1
+  - title: Everness, Blackbird page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1042
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Blackbird, official character art: a woman in a wide black witch's hat and a black feathered dress](/art/characters/blackbird.webp)
@@ -70,16 +82,37 @@ sources:
 
 ## Skills
 
-Blackbird builds Malice and marks enemies with Forsaken Feather for off-field coordinated attacks, then casts Requies Animarum to enter Witch of Deliverance and spend Malice on enhanced attacks before ending with Flammae in Unum.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Fleeting Shadow, Roostcall, Lingering Affliction, Critical Riposte: Avian Instinct, Pyreflame, Bestowed Grace, Tidings Unto All, Searing Scar, Critical Riposte: Born of Calamity, Invocation | Fleeting Shadow, Roostcall, Lingering Affliction, and Avian Instinct deal Psyche DMG and build Malice via Invocation. In the Witch of Deliverance state, attacks shift to Pyreflame, Bestowed Grace, Tidings Unto All, Searing Scar, and Born of Calamity, which consume Malice for extra Malice DMG instead of generating it. |
-| Skill | Netherplume Rite, Flames of Deliverance | Netherplume Rite deals Psyche DMG, gains Malice, and applies Forsaken Feather so allies trigger up to five coordinated Forsaken Bird area attacks. In Witch of Deliverance, Flames of Deliverance activates after Pyreflame's fifth hit or No Quarter, charging to deal Psyche DMG and consume Malice. |
-| Ultimate | Requies Animarum, Flammae in Unum | Requies Animarum transforms Blackbird into the Witch of Deliverance with Hitstun Immunity and increased Movement Speed while boosting the team's ATK; its duration pauses off-field. Recasting triggers Flammae in Unum to exit the state and deal massive Psyche DMG. |
-| Support Skill | Judgment Upon Me, Naught but Mercy | Judgment Upon Me transforms into Lonesome Bird to deal Psyche DMG and gain Malice. While in the Witch of Deliverance state, it becomes Naught but Mercy, dealing Psyche DMG and consuming Malice on hit. |
-| Passive 1 | Thrushsong | Stain Enhancement boosts Stain's DMG Bonus and extends its duration. Nova Enhancement causes ending Nova to deal bonus Mental DMG scaling off actual damage taken while Nova was active, then reapplies Nova once without retriggering this reapplication. |
-| Passive 2 | Ever Onward | Grants 20 Malice when Blackbird casts Judgment Upon Me. |
+| Basic Attack | Fleeting Shadow | Deals Psyche DMG. Gains Malice after hitting an enemy. |
+| Basic Attack | Roostcall | Hold Basic Attack during the 1st, 2nd, or 3rd hit of Fleeting Shadow, dealing Psyche DMG, and reducing the target's Movement Speed. Gains Malice after hitting an enemy. |
+| Basic Attack | Lingering Affliction | Press Basic Attack while airborne to deal Psyche DMG. Gains Malice after hitting an enemy. |
+| Basic Attack | Critical Riposte: Avian Instinct | Deals Psyche DMG. Gains Malice after hitting an enemy. |
+| Basic Attack | Pyreflame | Deals Psyche DMG while in the Witch of Deliverance state. Consumes Malice after hitting an enemy. |
+| Basic Attack | Bestowed Grace | Hold Basic Attack during the 2nd hit of Pyreflame to deal Psyche DMG. Consumes Malice after hitting an enemy. |
+| Basic Attack | Tidings Unto All | Hold Basic Attack during Bestowed Grace or Flames of Deliverance to deal Psyche DMG. Consumes Malice after hitting an enemy. |
+| Basic Attack | Searing Scar | Press Basic Attack while the Witch of Deliverance is airborne, dealing Psyche DMG. Consumes Malice after hitting an enemy. |
+| Basic Attack | Critical Riposte: Born of Calamity | Deals Psyche DMG while in the Witch of Deliverance state. Consumes Malice after hitting an enemy. |
+| Basic Attack | Invocation | Generates Malice upon casting Fleeting Shadow, Lingering Affliction, Avian Instinct, Last Word, or Netherplume Rite.<br>Grants Malice immediately upon entering battle.<br><br>Prevents Malice from being gained while in the Witch of Deliverance state. Allows Malice to be consumed after casting Pyreflame, Searing Scar, Bestowed Grace, Tidings Unto All, Born of Calamity, Flames of Deliverance, or Naught but Mercy to deal additional Malice DMG. |
+| Skill | Netherplume Rite | Inflicts a Forsaken Feather mark on targets hit. When another active ally deals DMG to a marked target, triggers Forsaken Bird to perform a coordinated attack, dealing Psyche DMG in an area. |
+| Skill | Flames of Deliverance | Activates after Witch of Deliverance performs the 5th hit of Pyreflame or casts No Quarter, dealing Psyche DMG to the target. Consumes Malice after hitting an enemy. |
+| Ultimate | Requies Animarum | Transforms into the Witch of Deliverance, dealing multiple instances of massive Psyche DMG. Increases all allies' ATK after casting. |
+| Ultimate | Flammae in Unum | Exits the Witch of Deliverance state, dealing multiple instances of massive Psyche DMG. |
+| Support Skill | Judgment Upon Me | Deals Psyche DMG. Gains Malice after hitting an enemy. |
+| Support Skill | Naught but Mercy | Deals Psyche DMG while in the Witch of Deliverance state. Consumes Malice after hitting an enemy. |
+| Passive Skill 1 | Thrushsong | Stain Enhancement: Increases Stain's base DMG Bonus to 30% and extends its duration to 20s.<br><br>Nova Enhancement: When Nova ends, deals additional Mental DMG equal to 20% of the actual total DMG taken by the target while Nova was active (excluding DMG dealt by the Support Skill that triggered Nova and by Nova itself), up to 1,000× Blackbird's Base ATK. This additional DMG is not affected by any other DMG Buffs or Debuffs. Inflicts Nova on the target once afterward.<br>Prevents Nova inflicted by this effect from triggering the Nova reapplication effect again. |
+| Passive Skill 2 | Ever Onward | Grants 20 Malice when Blackbird casts Judgment Upon Me. |
+| Character Traits | On the Wing | While out of combat, hold Dodge while on the ground, or press Aim while falling, to transform Blackbird into Lonesome Bird, fly at high speed, and collect nearby Oracle Stones. Consumes Stamina while flying. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Malice | Generates varying amounts of Malice upon casting Fleeting Shadow, Roostcall, Lingering Affliction, Avian Instinct, Last Word, or Netherplume Rite.<br>Grants Malice immediately upon entering battle.<br>Prevents Malice from being gained while in the Witch of Deliverance state. Allows Malice to be consumed after casting Pyreflame, Searing Scar, Bestowed Grace, Tidings Unto All, Born of Calamity, Flames of Deliverance, or Naught but Mercy to deal additional Malice DMG. |
+| Witch of Deliverance | Blackbird is engulfed in flames then transformed into the Witch of Deliverance. Changes all of Blackbird's skills while in this state. |
+| Forsaken Feather | Inflicts Forsaken Feather on targets Blackbird attacks. Summons Forsaken Bird briefly to fight alongside the active ally and deal DMG when the ally attacks a target bearing Forsaken Feather. |
+| Forsaken Bird | Deals 1 instance of Psyche DMG to enemies in a large area. Triggers at intervals of at least 2s, up to 5 times. |
+| Lonesome Bird | Appears to be Blackbird's original form. Allows Blackbird to fly at high speed while in this state. |
 
 ## Growth
 
@@ -123,11 +156,55 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Rouge et Noir | "Foretold Finale" Board tile, or the Divination Perks page after enough rolls | One of the many outfits in Blackbird's collection. It's a bolder look than usual, with vivid crimson set against vintage tailoring—flashy, elegant, and hard to miss. Turns out Blackbird is every bit as discerning about clothes as she is about antiques. |
 | Unfazed Denim | Bond Lvl 10 with Blackbird | Blackbird's favorite loungewear. When she has time to kill, she likes taking perfectly ordinary clothes and giving them a distinctly Blackbird makeover. This set, somehow, has yet to be dethroned. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Fleeting Shadow
+
+<strong>Fleeting Shadow</strong>
+
+Uses Chain Cage to perform up to 5 consecutive attacks, dealing Psyche DMG. Gains Malice after hitting an enemy.
+
+<strong>Roostcall</strong>
+
+Hold Basic Attack during the 1st, 2nd, or 3rd hit of Fleeting Shadow to trigger Roostcall, imprisoning the target with Chain Cage, dealing Psyche DMG, and greatly reducing their Movement Speed for a set duration. Gains Malice after hitting an enemy.
+
+<strong>Lingering Affliction</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Psyche DMG to an area upon impact. Increases DMG based on fall height by up to 100%. Gains Malice after hitting an enemy.
+
+<strong>Critical Riposte: Avian Instinct</strong>
+
+Triggers when Blackbird uses Fleeting Shadow after a Critical Dodge, attacking the target to deal Psyche DMG. Gains Malice after hitting an enemy.
+
+<strong>Pyreflame</strong>
+
+Blackbird is engulfed in flames, and the Witch of Deliverance emerges from the blaze, unleashing up to 5 consecutive attacks that deal Psyche DMG. Consumes Malice after hitting an enemy.
+
+<strong>Bestowed Grace</strong>
+
+Hold Basic Attack during the 2nd hit of Pyreflame to trigger Bestowed Grace. The Witch of Deliverance rises into the air, briefly charges up, then deals Psyche DMG over a large area. Consumes Malice after hitting an enemy.
+
+<strong>Tidings Unto All</strong>
+
+Hold Basic Attack during Bestowed Grace or Flames of Deliverance to trigger Tidings Unto All, dealing multiple instances of Psyche DMG to the target. Consumes Malice after hitting an enemy.
+
+<strong>Searing Scar</strong>
+
+Press Basic Attack while the Witch of Deliverance is airborne to plunge, dealing 1 instance of Psyche DMG to an area upon impact. Increases DMG based on fall height, by up to 100%. Consumes Malice after hitting an enemy.
+
+<strong>Critical Riposte: Born of Calamity</strong>
+
+Triggers when the Witch of Deliverance uses Pyreflame after a Critical Dodge, attacking the target to deal Psyche DMG. Consumes Malice after hitting an enemy.
+
+<strong>Invocation</strong>
+
+Generates varying amounts of Malice upon casting Fleeting Shadow, Roostcall, Lingering Affliction, Avian Instinct, Last Word, or Netherplume Rite.
+
+Grants Malice immediately upon entering battle.
+
+Prevents Malice from being gained while in the Witch of Deliverance state. Allows Malice to be consumed after casting Pyreflame, Searing Scar, Bestowed Grace, Tidings Unto All, Born of Calamity, Flames of Deliverance, or Naught but Mercy to deal additional Malice DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -151,6 +228,18 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Netherplume Rite
 
+<strong>Netherplume Rite</strong>
+
+Uses Chain Cage to deal Psyche DMG to the target and inflict a Forsaken Feather mark on targets hit for a set duration. Casts to gain Malice.
+
+While Forsaken Feather is active, triggers Forsaken Bird to perform a coordinated attack when another active ally deals DMG to the marked target. Forsaken Bird deals Psyche DMG in an area around the target. Triggers no more than once every 2s, up to 5 times in total.
+
+<strong>Flames of Deliverance</strong>
+
+Charges toward the target at high speed while Blackbird is in the Witch of Deliverance state, dealing Psyche DMG. Consumes Malice after hitting an enemy.
+
+Activation: Activates after Witch of Deliverance performs the 5th hit of Pyreflame or casts No Quarter. This skill is inactive by default.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Netherplume Rite DMG Ratio | 100%×4 | 108%×4 | 116.6%×4 | 126%×4 | 136%×4 | 146.9%×4 | 158.7%×4 | 171.4%×4 | 185.1%×4 | 199.9%×4 | 215.9%×4 | 233.2%×4 | 251.8%×4 |
@@ -158,6 +247,18 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 | Flames of Deliverance DMG Ratio | 105%×4 | 113.4%×4 | 122.5%×4 | 132.3%×4 | 142.9%×4 | 154.3%×4 | 166.6%×4 | 180%×4 | 194.3%×4 | 209.9%×4 | 226.7%×4 | 244.8%×4 | 264.4%×4 |
 
 ### Ultimate: Requies Animarum
+
+<strong>Requies Animarum</strong>
+
+Transforms into the Witch of Deliverance and launches multiple attacks, dealing massive Psyche DMG to the target.
+
+Gains Hitstun Immunity and increases Movement Speed while in the Witch of Deliverance state, which lasts for a set duration. Reverts to Blackbird when the duration ends. The duration does not decrease while she is off-field.
+
+Increases the entire team' ATK after casting Requies Animarum.
+
+<strong>Flammae in Unum</strong>
+
+Exits the Witch of Deliverance state and launches multiple attacks against the target, dealing massive Psyche DMG.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -167,6 +268,14 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Judgment Upon Me
+
+<strong>Judgment Upon Me</strong>
+
+The bird will deliver everything it finds to me. Transforms into Lonesome Bird and deals Psyche DMG to the target. Gains Malice after hitting an enemy.
+
+<strong>Naught but Mercy</strong>
+
+Accept the Witch's blessing. Deals Psyche DMG while in the Witch of Deliverance state. Consumes Malice after hitting an enemy.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,8 +298,6 @@ Ultimate Energy Cost: 100 at every level.
 - While Blackbird is off the field, the Witch of Deliverance timer pauses but the 15-second ATK bonus keeps running.[^1]
 - Blackbird is airborne when the Requies Animarum animation ends; tapping Basic Attack then starts from Pyreflame's third hit, which brings the first Flames of Deliverance about 2 seconds sooner.[^1]
 - If Witch of Deliverance runs out before Flammae in Unum is cast, Blackbird changes back without dealing its damage.[^1]
-- Thrushsong raises Stain's base DMG Bonus to 30% and its duration to 20 seconds.[^1]
-- With Passive 1 Thrushsong, the extra Mental damage when Nova ends is 20% of the damage the target took during that Nova, and Nova is applied again; the Nova it adds does not trigger the passive again.[^1]
 - With Renegade, Flammae in Unum spends all remaining Malice at once; with a full gauge, that part alone comes to a DMG ratio of about 3,360%.[^1]
 - The 100% of Wayward Chronicle is a separate multiplier, so Netherplume Rite's damage doubles; Forsaken Bird's coordinated attacks do not gain it.[^1]
 - The 50% of Blind Spot is a separate multiplier as well.[^1]

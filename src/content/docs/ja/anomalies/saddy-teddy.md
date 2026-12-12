@@ -8,7 +8,7 @@ aliases:
   - 새디베어
 appliesTo: ゲームデータ 1.5.4
 caveat: ゲームの各言語版では、表現や細部が異なることがある。
-lastVerified: 2026-11-26
+lastVerified: 2026-12-11
 hideAnswer: true
 sidebar:
   order: 2
@@ -21,6 +21,8 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_019_SadBear_BP_Vision.json
   - title: nanoka.cc ゲームデータ1.5.4、憂愁の英雄熊のファイル（韓国語）
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_019_SadBear_BP_Vision.json
+  - title: NTE_Assets、ゲームテキスト（繁体字中国語、Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
 ---
 
 | 項目 | 内容 |

@@ -8,7 +8,7 @@ aliases:
   - 엘림 아카이브
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-11-23
+lastVerified: 2026-12-09
 hideAnswer: true
 sidebar:
   hidden: true
@@ -32,7 +32,7 @@ sources:
 | 3 | Friendly Reminder! | None |
 | 4 | A Retro Gaming Urban Legend | None |
 | 5 | From Dream Isle: An Overview | None |
-| 6 | Info Tech 101 | None |
+| 6 | Info Tech 101 | [Exe](/characters/exe/) |
 
 ## Intel
 

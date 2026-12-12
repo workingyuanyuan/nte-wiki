@@ -40,10 +40,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1021.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1021.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: Game8, list of characters (Standard and Limited boards)
     url: https://game8.co/games/Neverness-to-Everness/archives/592067
   - title: Prydwen, banners page (standard banner)
     url: https://www.prydwen.gg/neverness-to-everness/banners
+  - title: Everness, Edgar page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1021
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ## Profile
@@ -75,16 +87,16 @@ Edgar is one of three A-Class characters that share a place on Limited Boards, b
 
 ## Skills
 
-Edgar heals allies through his channeled Skill and Ultimate domain, earns Key of Truth stacks from Skills and Support Skills to extend his Ultimate duration, and restores Ultimate Energy via Charge Enhancement.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Combat Practice, Calculated Landing, Critical Riposte: Crisis is Opportunity | Combat Practice performs up to five consecutive Cosmos DMG attacks. Calculated Landing plunges while airborne for height-scaled area Cosmos DMG. Using Combat Practice after a Critical Dodge triggers Critical Riposte: Crisis is Opportunity, charging forward to unleash a Flow attack that deals area Cosmos DMG and reduces Break. |
-| Skill | Wild Current | Hold to channel Current at the target, dealing Cosmos DMG and continuously healing the teammate with the lowest HP. Its cooldown increases based on how long it is channeled. |
-| Ultimate | Finnegan's Wake | Unleashes a labyrinthine domain that deals one instance of AoE Cosmos DMG and heals the active character over its duration. |
-| Support Skill | Weight of Knowledge | Charges toward the target and swings his bag, dealing one instance of area Cosmos DMG. |
-| Passive 1 | Gentle Edge | Charge Enhancement instantly grants Ultimate Energy when a character triggers Charge with a Support Skill, then temporarily disables Ultimate Energy gain from Vita Pistils hitting Slowed targets. |
-| Passive 2 | Unchanging Warmth | Casting Redirect Skill Wild Current or Support Skill Weight of Knowledge grants a Key of Truth, up to three keys; each key extends the duration of his Ultimate (referred to as Finnegan's Vigil). |
+| Basic Attack | Combat Practice | Deals Cosmos DMG. |
+| Basic Attack | Calculated Landing | Deals Cosmos DMG. |
+| Basic Attack | Critical Riposte: Crisis is Opportunity | Deals Cosmos DMG. |
+| Skill | Wild Current | Deals Cosmos DMG, heals the teammate with the lowest HP. |
+| Ultimate | Finnegan's Wake | Deals Cosmos DMG and heals the current character continuously. |
+| Support Skill | Weight of Knowledge | Deals Cosmos DMG. |
+| Passive Skill 1 | Gentle Edge | Charge Enhancement: Grants 120 Ultimate Energy instantly when a character triggers Charge using a Support Skill. Disables Ultimate Energy gain from Vita Pistils when hitting Slowed targets afterward. Cooldown: 30s. |
+| Passive Skill 2 | Unchanging Warmth | Cast Redirect Skill Wild Current or Support Skill Weight of Knowledge to gain a Key of Truth, up to 3 keys.<br>Each Key of Truth extends the duration of Ultimate: Finnegan's Vigil by 1s. |
 
 ## Growth
 
@@ -111,11 +123,25 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: Pursuit of Knowledge | Increases the skill level of Wild Current, Finnegan's Wake, and Weight of Knowledge by 1. |
 | Resonance 6: Keen Insight | Edgar's thoughts are stirred by his allies' safety. Converts 3% of any teammate's Max HP lost into 1 Charge for Finnegan's Vigil, up to 20 Charges. Resets after casting Finnegan's Vigil. |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Combat Practice
+
+<strong>Combat Practice</strong>
+
+Applies what he learned in Twinkle School of Espers' physical education class to perform up to 5 consecutive attacks that deal Cosmos DMG.
+
+<strong>Calculated Landing</strong>
+
+Press Basic Attack while airborne to plunge, dealing 1 instance of Cosmos DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Crisis is Opportunity</strong>
+
+Triggers when using Combat Practice after a Critical Dodge.
+
+Charges toward the target and uses his backpack to unleash a Flow attack, dealing 1 instance of Cosmos DMG to an area and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -129,11 +155,17 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Wild Current
 
+Hold to enter a channeling state, continuously casting Current at the target, dealing Cosmos DMG and continuously healing the teammate with the lowest HP.
+
+The CD of Redirect Skill: Wild Current increases based on the duration of use.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 80%×7 | 86.4%×7 | 93.3%×7 | 100.8%×7 | 108.8%×7 | 117.5%×7 | 126.9%×7 | 137.1%×7 | 148.1%×7 | 159.9%×7 | 172.7%×7 | 186.5%×7 | 201.5%×7 |
 
 ### Ultimate: Finnegan's Wake
+
+Immerses in his own thoughts, unleashing a labyrinthine domain for 10s. Deals 1 instance of AoE Cosmos DMG. Heals the current character over the domain's duration.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -142,6 +174,8 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Weight of Knowledge
+
+This bag is really heavy. Edgar charges toward the target and swings his bag with all his might, dealing 1 instance of Cosmos DMG to an area.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

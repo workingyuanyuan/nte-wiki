@@ -52,6 +52,7 @@ sources:
 
 - [配队](/zh-cn/community/teams/)
 - [角色养成](/zh-cn/community/builds/)
+- [Exe攻略](/zh-cn/community/exe/)
 - [曳尔沐攻略](/zh-cn/community/elyms/)
 - [明音凛攻略](/zh-cn/community/akane-rin/)
 - [黑羽攻略](/zh-cn/community/blackbird/)
@@ -63,7 +64,6 @@ sources:
 - [安魂曲攻略](/zh-cn/community/lacrimosa/)
 - [娜娜莉攻略](/zh-cn/community/nanally/)
 - [小吱攻略](/zh-cn/community/chiz/)
-- [Exe攻略](/zh-cn/community/exe/)
 
 ## 来源
 

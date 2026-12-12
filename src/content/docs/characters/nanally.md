@@ -43,10 +43,22 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/character/1010.json
   - title: nanoka.cc game data 1.5.4, character file in Korean
     url: https://static.nanoka.cc/nte/1.5.4/ko/character/1010.json
+  - title: NTE_Assets, game text in Traditional Chinese (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
   - title: 叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23)
     url: https://www.bilibili.com/video/BV1ybo8BPEpx/
   - title: 'Everness, outfit pages in Traditional Chinese (example: Phoenix Kick, read 2026-11-23)'
     url: https://everness.info/zh-Hant/cosmetics/Fashion_1010_2
+  - title: Everness, Nanally page in Traditional Chinese (read 2026-12-11)
+    url: https://everness.info/zh-Hant/espers/1010
+  - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
+  - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hans/game.json
+  - title: NTE_Assets, game UI text (Localization/ja, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ja/game.json
+  - title: NTE_Assets, game UI text (Localization/ko, commit c457cb6, game version 1.5.4)
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
 ---
 
 ![Nanally, official character art: a girl with red hair, cat ears and glasses in a black jacket and red skirt](/art/characters/nanally.webp)
@@ -79,16 +91,24 @@ Rolls count per Board name: progress toward Tiger Perks from the first run carri
 
 ## Skills
 
-Nanally chains uninterrupted five-hit combos into Heavy Hitter! strikes while empowering herself with Ichi-daime's Authority to trigger follow-up attacks on team Esper Cycle DMG. Her Ultimate summons Underboss to pull enemies and coordinate follow-up strikes, while Blossom Enhancement accelerates Vita Bud fire.
-
-| Slot | Skills | What they do |
+| Slot | Skill | Description |
 | --- | --- | --- |
-| Basic Attack | Colucci Secret Skill, Heavy Hitter!, Colucci Secret Gundo, Grand Entrance!, Can't Touch This! | Up to five Anima claw hits that dodging does not interrupt, plus Aim-mode Colucci Secret Gundo and plunge Grand Entrance!. Holding Basic Attack chains three Heavy Hitter! strikes after specific hits or Critical Riposte. After Critical Dodge, Can't Touch This! kicks an area and reduces Break. |
-| Skill | Colucci Howling Technique | Deals five instances of Anima DMG to nearby enemies and grants the Ichi-daime's Authority state. Ends when Nanally switches out, upon recasting, or after its duration expires. |
-| Ultimate | Colucci Ultimate Technique | Deals seven immediate Anima hits to surrounding enemies and summons Underboss. While Underboss is active, Nanally's attacks slightly pull nearby enemies and Underboss coordinates with every attack to launch strikes that count as follow-up attack damage. |
-| Support Skill | Justice from Above | Charges with a spinning motion and delivers a kick, dealing one instance of AoE Anima DMG. |
-| Passive 1 | More Than Passionate | Blossom Enhancement causes each Vita Bud to fire ten Vita Pistils with a reduced firing interval. |
-| Passive 2 | Fair Duel | While in the Ichi-daime's Authority state, triggers an Anima follow-up attack scaling with Basic Attack level on a single enemy whenever any teammate deals Esper Cycle DMG. |
+| Basic Attack | Colucci Secret Skill | Deals Anima DMG. |
+| Basic Attack | Heavy Hitter! | Deals Anima DMG. |
+| Basic Attack | Colucci Secret Gundo | Deals Anima DMG. |
+| Basic Attack | Grand Entrance! | Hold Basic Attack to deal Anima DMG. |
+| Basic Attack | Critical Riposte: Can't Touch This! | Deals Anima DMG. |
+| Skill | Colucci Howling Technique | Deals Anima DMG and enters Ichi-daime's Authority state. |
+| Ultimate | Colucci Ultimate Technique | Deals Anima DMG and summons an Underboss to fight alongside her. The Underboss deals Anima DMG and counts as a follow-up attack. |
+| Support Skill | Justice from Above | Deals Anima DMG. |
+| Passive Skill 1 | More Than Passionate | Blossom Enhancement: Fires 10 Vita Pistils with Vita Bud, reducing the interval between each shot to 1s. |
+| Passive Skill 2 | Fair Duel | Performs a follow-up attack, dealing Anima DMG whenever the team triggers Esper Cycle DMG while Nanally is in Ichi-daime's Authority state. Maintains a minimum trigger interval. |
+
+### Terms
+
+| Term | Description |
+| --- | --- |
+| Ichi-daime's Authority | Increases Nanally's CRIT DMG by 30%.<br>Nanally can ignore gravity and walk on any surface. |
 
 ## Growth
 
@@ -131,11 +151,31 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Phoenix Kick | "The Ichi-daime" Board tile, or the Tiger Perks page after enough rolls | A fighting outfit with a unique design. Nanally specifically enrolled in a combat training class for this. "When am I going to attend the training sessions? Uh… Next time for sure!" |
 | Sunny Surf | "Lucent Tides" Mystery Boxes, 2026-08-19 to 2026-09-30 05:59 (UTC+8) | The Coluccis are expanding into open waters, and Captain Nanally is ready to set sail! All aboard, for the family! |
 
-## Skill multipliers
+## Skill details
 
 Values for each skill level, from the game data (version 1.5.4). Materials raise a skill to Lv. 10; the Resonance at 3 Awakenings adds 1 level to the skills it names. The game data lists values up to Lv. 13.
 
 ### Basic Attack: Colucci Secret Skill
+
+<strong>Colucci Secret Skill</strong>
+
+Bares her fangs and brandishes her claws, performing up to 5 consecutive attacks, dealing Anima DMG. Dodging does not interrupt the combo.
+
+<strong>Heavy Hitter!</strong>
+
+Triggers by holding Basic Attack. Performs up to 3 powerful attacks, dealing Anima DMG. Chains after Critical Riposte and the 1st, 2nd, 3rd, and 5th attacks of Colucci Secret Skill. Dodging does not interrupt the combo.
+
+<strong>Colucci Secret Gundo</strong>
+
+Enters aim mode, dealing 1 instance of single-target Anima DMG to the enemy in the crosshair.
+
+<strong>Grand Entrance!</strong>
+
+Swings her claws in the air and plunges, dealing 1 instance of Anima DMG to an area upon impact. Increases DMG based on fall height, up to 100%.
+
+<strong>Critical Riposte: Can't Touch This!</strong>
+
+Triggers when using Colucci Secret Skill after a Critical Dodge. Charges toward the target at full speed, planting one hand on the ground, delivering a roundhouse kick that deals 1 instance of Anima DMG to an area, and reducing Break.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -153,6 +193,12 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 
 ### Skill: Colucci Howling Technique
 
+Hehe, surprise time! Deals 5 instances of Anima DMG to surrounding enemies and wraps herself in Anima Esper Ability, gaining the Ichi-daime's Authority effect.
+
+Lasts 12s or until Nanally is switched out.
+
+Ends Ichi-daime's Authority early when recast.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Area DMG Ratio | 100%×5 | 108%×5 | 116.6%×5 | 126%×5 | 136%×5 | 146.9%×5 | 158.7%×5 | 171.4%×5 | 185.1%×5 | 199.9%×5 | 215.9%×5 | 233.2%×5 | 251.8%×5 |
@@ -160,6 +206,10 @@ Values for each skill level, from the game data (version 1.5.4). Materials raise
 CD: 16s at every level.
 
 ### Ultimate: Colucci Ultimate Technique
+
+I'm way stronger than them! Deals 7 instances of Anima DMG immediately to surrounding enemies and summons Underboss to fight alongside her.
+
+Creates a small pull effect on surrounding enemies with Nanally's attacks while Underboss is active, and coordinates with all of Nanally's attacks to launch strikes, dealing Anima DMG that also counts as follow-up attack damage.
 
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -181,23 +231,28 @@ CD: 15s at every level; Ultimate Energy Cost: 100 at every level.
 
 ### Support Skill: Justice from Above
 
+Time to get serious! Charges with a spinning motion, delivering a kick and dealing 1 instance of Anima DMG to an area.
+
 | Parameter | Lv. 1 | Lv. 2 | Lv. 3 | Lv. 4 | Lv. 5 | Lv. 6 | Lv. 7 | Lv. 8 | Lv. 9 | Lv. 10 | Lv. 11 | Lv. 12 | Lv. 13 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DMG Ratio | 200% | 216% | 233.3% | 251.9% | 272.1% | 293.9% | 317.4% | 342.8% | 370.2% | 399.8% | 431.8% | 466.3% | 503.6% |
 
+### Passive Skill 2: Fair Duel
+
+Applies 1 follow-up attack to a single enemy, dealing Anima DMG of 60% ATK whenever any ally deals 1 instance of Esper Cycle DMG while Nanally is in Ichi-daime's Authority state. DMG Ratio scales with Basic Attack skill level, reaching 129.5% at Lvl 11.
+
+Triggers once every 2s.
+
 ## Mechanics in detail
 
-- The three Heavy Hitter! strikes are not interrupted by dodging either.[^1]
 - The first Heavy Hitter! strike has a long wind-up; the third is a rising uppercut with a long recovery that a dodge can cancel once the damage lands.[^1]
 - After the fourth Colucci Secret Skill hit is released, switching out leaves Nanally to finish it off the field and add the fifth hit on her own.[^1]
 - While attacking off the field this way, Nanally takes no damage.[^1]
 - If the ally switched in after the fourth hit casts an Ultimate, Nanally still finishes the fourth and fifth hits during its animation.[^1]
-- Ichi-daime's Authority has a base duration of 12 s.[^1]
 - Ichi-daime's Authority raises Nanally's CRIT DMG by 30% and lets her walk on walls without using stamina.[^1]
 - A white ring around the Skill icon shows the time left on Ichi-daime's Authority; the effect ends when the ring runs out.[^1]
 - Underboss has a base duration of 6 s.[^1]
 - During the Ultimate, only Basic Attacks pull enemies.[^1]
-- More Than Passionate shortens the Vita Pistil firing interval to 1 s.[^1]
 - Fair Duel's follow-up triggers at most once every 2 s; its multiplier was measured at 120% at Basic Attack level 10, and is 129.5% at level 11.[^1]
 - The Console bonus adds at most 30% CRIT Rate.[^1]
 - Call Me the Boss's follow-up multiplier was measured at 100% at Basic Attack level 10.[^1]
