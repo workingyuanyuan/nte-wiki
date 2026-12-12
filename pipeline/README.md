@@ -35,6 +35,7 @@ uv run --with opencc-python-reimplemented pipeline/check_skill_text.py        # 
 ## Traditional Chinese game text
 
 - Each string comes from the first of: everness.info's page (`fetch_everness.mjs`), the `zh-Hant` text of NTE_Assets at the commit in `nte_assets.py` (`COMMIT`, whose message is the game data version), the Simplified text converted with OpenCC `s2twp` and the Taiwan names of the pages (`build_records.to_tw`). `build_records.tw_text` picks it and writes where from in the record's `tw_from` (`everness`, `nte:<id|text>:<key>`, `page`, `opencc`); each run prints the strings NTE_Assets refused and why. A page that shows NTE_Assets text cites the file in every language, and the zh-tw caveat names converted text only where some is.
+- Arc and material names on the hand-written pages are the game's own in each language, in `zh-tw` the Taiwan text (agent, 2026-12-12): `build_pages.py` stops when a name in the Arcs or progression tables differs from the record's, and each Taiwan name that differs in wording from the Simplified game name has a pair in `VOC` of `scripts/to-zh-cn.py`, so that `zh-cn` keeps the Simplified game name. Change the name on every page that uses it (character Growth rows, the Arc series table).
 - A new game data version: move `COMMIT` and `VERSION` in `nte_assets.py` to the NTE_Assets commit whose message is that version, if there is one; otherwise strings whose Simplified text changed fall back to conversion.
 
 ## Hand-written sections inside script pages

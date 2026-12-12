@@ -649,7 +649,12 @@ def set_desc_section(path, lang, heading, col, names, keys, rec_items, kind, par
         md = md[:s[0] - len(f'## {heading}\n')].rstrip('\n') + '\n' + md[s[1]:]
     if len(names) != len(keys):
         sys.exit(f'{path}: {len(names)} names, {len(keys)} records')
-    rows = [f"| {col} | {lab['desc']} |", '| --- | --- |']
+    # The page names each Arc and item as the game does in that language (zh-tw: the Taiwan text).
+    off = [(n, rec_items[k][lang]['name']) for n, k in zip(names, keys)
+           if n.strip('「」 ') != rec_items[k][lang]['name'].strip('「」 ')]
+    if off:
+        sys.exit(f'{path}: names that differ from the game text (page, game): {off}')
+    rows =[f"| {col} | {lab['desc']} |", '| --- | --- |']
     for n, k in zip(names, keys):
         t = rec_items[k][lang]['text']
         rows.append(f"| {n} | {md_escape(' '.join(t.split())) if t else '—'} |")
