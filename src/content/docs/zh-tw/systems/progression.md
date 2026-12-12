@@ -76,9 +76,9 @@ sources:
 | 異象追獵材料 | 來源 | 角色 |
 | --- | --- | --- |
 | 傾訴花種 | 異象追獵「塞潤尼緹」 | [潯](/zh-tw/characters/hotori/)、[安魂曲](/zh-tw/characters/lacrimosa/)、[翳](/zh-tw/characters/skia/) |
-| 上膛騎士火花塞 | 異象追獵「無首鐵馭」 | [明音凜](/zh-tw/characters/akane-rin/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[早霧](/zh-tw/characters/sakiri/)、[真紅](/zh-tw/characters/shinku/)、[異能者·零](/zh-tw/characters/zero/) |
+| 上膛騎士火星塞 | 異象追獵「無首鐵馭」 | [明音凜](/zh-tw/characters/akane-rin/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[早霧](/zh-tw/characters/sakiri/)、[真紅](/zh-tw/characters/shinku/)、[異能者·零](/zh-tw/characters/zero/) |
 | 妄想彼端的一頁 | 異象追獵「黑之書」 | [伊洛伊](/zh-tw/characters/iroi/)、[薄荷](/zh-tw/characters/mint/)、[娜娜莉](/zh-tw/characters/nanally/) |
-| 水月色撥片 | 異象追獵「音霸魔王」 | [阿德勒](/zh-tw/characters/adler/)、[法帝婭](/zh-tw/characters/fadia/)、[靈可](/zh-tw/characters/linko/) |
+| 水月色Pick | 異象追獵「音霸魔王」 | [阿德勒](/zh-tw/characters/adler/)、[法帝婭](/zh-tw/characters/fadia/)、[靈可](/zh-tw/characters/linko/) |
 | 護巢殘片 | 異象追獵「囿巢鳥」 | [海月](/zh-tw/characters/aurelia/)、[白藏](/zh-tw/characters/baicang/)、[哈尼婭](/zh-tw/characters/haniel/)、[殘虹](/zh-tw/characters/zankou/) |
 | 斑斕的票根 | 異象追獵「斑蝶」 | [黑羽](/zh-tw/characters/blackbird/)、[埃德嘉](/zh-tw/characters/edgar/)、[哈索爾](/zh-tw/characters/hathor/) |
 | 海之淚 | 異象追獵「海囚」 | [卡厄斯](/zh-tw/characters/chaos/)、[小吱](/zh-tw/characters/chiz/)、[曳爾沐](/zh-tw/characters/elyms/)、[九原](/zh-tw/characters/jiuyuan/) |
@@ -96,7 +96,7 @@ sources:
 | 週本材料 | 來源 | 角色 |
 | --- | --- | --- |
 | 好狗狗印章 | 異象巡禮「墨菲克斯」 | [明音凜](/zh-tw/characters/akane-rin/)、[海月](/zh-tw/characters/aurelia/)、[白藏](/zh-tw/characters/baicang/)、[小吱](/zh-tw/characters/chiz/)、[埃德嘉](/zh-tw/characters/edgar/)、[哈索爾](/zh-tw/characters/hathor/)、[伊洛伊](/zh-tw/characters/iroi/)、[薄荷](/zh-tw/characters/mint/)、[娜娜莉](/zh-tw/characters/nanally/)、[早霧](/zh-tw/characters/sakiri/)、[異能者·零](/zh-tw/characters/zero/) |
-| 名為炫耀的裙袂 | 異象巡禮「永不謝幕的阿拉克涅」 | [阿德勒](/zh-tw/characters/adler/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[法帝婭](/zh-tw/characters/fadia/)、[哈尼婭](/zh-tw/characters/haniel/)、[潯](/zh-tw/characters/hotori/)、[九原](/zh-tw/characters/jiuyuan/)、[安魂曲](/zh-tw/characters/lacrimosa/)、[靈可](/zh-tw/characters/linko/)、[真紅](/zh-tw/characters/shinku/)、[翳](/zh-tw/characters/skia/) |
+| 名為炫耀的裙擺 | 異象巡禮「永不謝幕的阿拉克涅」 | [阿德勒](/zh-tw/characters/adler/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[法帝婭](/zh-tw/characters/fadia/)、[哈尼婭](/zh-tw/characters/haniel/)、[潯](/zh-tw/characters/hotori/)、[九原](/zh-tw/characters/jiuyuan/)、[安魂曲](/zh-tw/characters/lacrimosa/)、[靈可](/zh-tw/characters/linko/)、[真紅](/zh-tw/characters/shinku/)、[翳](/zh-tw/characters/skia/) |
 | 記憶的永恆 | 異象巡禮「討債人」 | [黑羽](/zh-tw/characters/blackbird/)、[卡厄斯](/zh-tw/characters/chaos/)、[殘虹](/zh-tw/characters/zankou/) |
 | 空心花籽 | 異象巡禮「貴腐巢母」 | [曳爾沐](/zh-tw/characters/elyms/) |
 
@@ -106,7 +106,7 @@ sources:
 | --- | --- |
 | 鐵製蘋果核 → 銀質蘋果核 → 金色蘋果核 | 泡影罐頭·蘋果核 |
 | 螺旋樂碎屑 → 螺旋樂小節 → 螺旋樂齊奏 | 泡影罐頭·螺旋樂 |
-| 液態夢試用裝 → 液態夢旅行裝 → 罐裝液態夢 | 泡影罐頭·液態夢 |
+| 液態夢試用包 → 液態夢旅行組 → 罐裝液態夢 | 泡影罐頭·液態夢 |
 | 無味冷點心 → 原味冷點心 → 特製冷點心 | 泡影罐頭·冷甜點 |
 | 入門級戲劇芯 → 大師級戲劇芯 → 典藏級戲劇芯 | 泡影罐頭·戲劇芯 |
 
@@ -151,9 +151,9 @@ sources:
 | 渴念幻妄 | 被捕捉到的橫衝直撞的幻妄。 「它說道：永不再來。」 |
 | 超驗幻妄 | 被捕捉到的宇宙縮影中的幻妄。 「喂——喂—— 喂——喂—— 來——來—— 喂——！」 |
 | 傾訴花種 | 蘊含了沒能被說出口的某句話的花種，在將其栽培到綻放之前無從知曉花語為何。 |
-| 上膛騎士火花塞 | 審判獵手為暴走都市獻上忠誠！ |
+| 上膛騎士火星塞 | 審判獵手為暴走都市獻上忠誠！ |
 | 妄想彼端的一頁 | 寫在紙上的秘密終有被發現的一天，寫在心底的可不會。 |
-| 水月色撥片 | 想成為不一樣的存在，想像他們一樣閃耀光輝。 |
+| 水月色Pick | 想成為不一樣的存在，想像他們一樣閃耀光輝。 |
 | 護巢殘片 | 只要能找回孩子們…… |
 | 斑斕的票根 | 色彩斑斕的褪色票根，孤獨少女的存在證明。 |
 | 海之淚 | 海水，眼淚，亦或是海的淚？ |
@@ -173,7 +173,7 @@ sources:
 | 倒懸的輕響 | 這場表演你的身份是盲從者，你們一起屏息，試圖從無聲的水中聽到鎖舌的聲音。 |
 | 「第二人」 | 這場表演中你將死去，然後成為第二個你。 |
 | 好狗狗印章 | 蓋滿！毛茸茸頭目的馴養圖鑑\~ |
-| 名為炫耀的裙袂 | 阿拉克涅的裙擺在舞池裡轉動著，一圈又一圈，開出永不停歇的鮮花。 |
+| 名為炫耀的裙擺 | 阿拉克涅的裙擺在舞池裡轉動著，一圈又一圈，開出永不停歇的鮮花。 |
 | 記憶的永恆 | 當生命變得可以衡量，它又將價值多少？ |
 | 空心花籽 | 乾扁的種子又要如何發芽？ |
 | 鐵製蘋果核 | 一件技藝精湛的復刻品，它甚至也會像真的蘋果核一樣，緩慢腐朽。 |
@@ -182,8 +182,8 @@ sources:
 | 螺旋樂碎屑 | 錯落無法成節的音符，稚嫩的手落在小木琴上，是對新世界的一次偉大探索。 |
 | 螺旋樂小節 | 一小節沒有名字的音樂，一如那懵懂的情感，描述不清卻足夠真摯。 |
 | 螺旋樂齊奏 | 一曲或高昂或平淡的交響樂，現在指揮棒就在手中，揮動，演出開始！ |
-| 液態夢試用裝 | 試用品總是比正品好用，這是常識。 |
-| 液態夢旅行裝 | 至少便於攜帶是它的優點，記得把包裝拆開刮乾淨。 |
+| 液態夢試用包 | 試用品總是比正品好用，這是常識。 |
+| 液態夢旅行組 | 至少便於攜帶是它的優點，記得把包裝拆開刮乾淨。 |
 | 罐裝液態夢 | 請允許我收回前言，正品——才是最完美的！ |
 | 無味冷點心 | 已經有些融化的冰淇淋，吝嗇的老闆竟然用線頭做裝飾品。 |
 | 原味冷點心 | 經典款香草味冰淇淋，有著幾十年如一日的不變口感和線頭裝飾品。 |

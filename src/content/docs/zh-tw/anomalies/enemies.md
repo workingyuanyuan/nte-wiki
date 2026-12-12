@@ -30,13 +30,13 @@ sources:
 | --- | --- | --- | --- |
 | 黑之書 | 海特洛市 | [妄想彼端的一頁](/zh-tw/systems/progression/) | [黑之書](/zh-tw/anomalies/black-tome/) |
 | 塞潤尼緹 | 海特洛市 | [傾訴花種](/zh-tw/systems/progression/) | — |
-| 音霸魔王 | 海特洛市 | [水月色撥片](/zh-tw/systems/progression/) | [音霸魔王](/zh-tw/anomalies/beat-king/) |
+| 音霸魔王 | 海特洛市 | [水月色Pick](/zh-tw/systems/progression/) | [音霸魔王](/zh-tw/anomalies/beat-king/) |
 | 海囚 | 鸚鵡螺隧道 | [海之淚](/zh-tw/systems/progression/) | [海囚](/zh-tw/anomalies/sea-prisoner/) |
 | 斑蝶 | 海特洛市 | [斑斕的票根](/zh-tw/systems/progression/) | — |
 | 囿巢鳥 | 海特洛市 | [護巢殘片](/zh-tw/systems/progression/) | [囿巢鳥](/zh-tw/anomalies/nestbound-bird/) |
-| 無首鐵馭 | 海特洛市 | [上膛騎士火花塞](/zh-tw/systems/progression/) | [無首鐵馭](/zh-tw/anomalies/headless-rider/) |
+| 無首鐵馭 | 海特洛市 | [上膛騎士火星塞](/zh-tw/systems/progression/) | [無首鐵馭](/zh-tw/anomalies/headless-rider/) |
 | 墨菲克斯 | 綠牆坡 | [好狗狗印章](/zh-tw/systems/progression/) | — |
-| 永不謝幕的阿拉克涅 | 塔林大道 | [名為炫耀的裙袂](/zh-tw/systems/progression/) | — |
+| 永不謝幕的阿拉克涅 | 塔林大道 | [名為炫耀的裙擺](/zh-tw/systems/progression/) | — |
 | 討債人 | 白尾樹盤山公路 | [記憶的永恆](/zh-tw/systems/progression/) | — |
 | 拖車艄 | 海特洛市 | — | — |
 | 傷心英熊 | 海特洛市 | — | [傷心英熊](/zh-tw/anomalies/saddy-teddy/) |

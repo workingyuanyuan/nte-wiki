@@ -32,7 +32,7 @@ sources:
 | 異象委託 | 律動大師 |
 | 難度 | Ⅳ |
 | 敵人圖鑑 | [音霸魔王](/zh-tw/anomalies/enemies/) |
-| 材料 | [水月色撥片](/zh-tw/systems/progression/)、[阿德勒](/zh-tw/characters/adler/)、[法帝婭](/zh-tw/characters/fadia/)、[靈可](/zh-tw/characters/linko/) |
+| 材料 | [水月色Pick](/zh-tw/systems/progression/)、[阿德勒](/zh-tw/characters/adler/)、[法帝婭](/zh-tw/characters/fadia/)、[靈可](/zh-tw/characters/linko/) |
 
 > 「動次打次！奇可塔可！隨著節奏一起搖擺，引爆全場！」
 

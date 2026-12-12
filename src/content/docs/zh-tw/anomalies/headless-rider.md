@@ -33,7 +33,7 @@ sources:
 | 異象委託 | 鐵馭強襲 |
 | 難度 | Ⅳ |
 | 敵人圖鑑 | [無首鐵馭](/zh-tw/anomalies/enemies/) |
-| 材料 | [上膛騎士火花塞](/zh-tw/systems/progression/)、[明音凜](/zh-tw/characters/akane-rin/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[早霧](/zh-tw/characters/sakiri/)、[真紅](/zh-tw/characters/shinku/)、[異能者·零](/zh-tw/characters/zero/) |
+| 材料 | [上膛騎士火星塞](/zh-tw/systems/progression/)、[明音凜](/zh-tw/characters/akane-rin/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[早霧](/zh-tw/characters/sakiri/)、[真紅](/zh-tw/characters/shinku/)、[異能者·零](/zh-tw/characters/zero/) |
 
 > 「狂飆，勝利，斬下鐮刀。」
 
