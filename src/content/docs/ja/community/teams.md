@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 17 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09 確認）"
-lastVerified: 2026-12-09
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 20 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14 確認）"
+lastVerified: 2026-12-14
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-05）"
@@ -47,6 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！（Bilibili、梦轩dada、2026-11-26）"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
+  - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！（Bilibili、梦轩dada、2026-11-05）"
+    url: https://www.bilibili.com/video/BV14gxd6PEMB/
+  - title: "【异环1.5】Exe详细攻略（Bilibili、打游戏的老二、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1WtymzvEEf/
+  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili、带侠虎、2026-11-05）"
+    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
 ---
 
 ## Exe
@@ -64,6 +70,10 @@ sources:
 | チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [イロヒ](/ja/characters/iroi/) |
 | チーム | [Exe](/ja/characters/exe/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
 
+| [打游戏的老二，Exe攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | 1アタッカー3サポートの編成。投稿者は実戦の編成を「全员01」（全員「01」）と呼ぶ |
+
 ## イェルム
 
 | [零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1hpWd6MEdW/) | メンバー |
@@ -74,6 +84,10 @@ sources:
 | --- | --- | --- |
 | チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [真紅](/ja/characters/shinku/) | 霊属性はイロヒ、相属性は明音凛、いなければハソールか翳 |
 | チーム | [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [クロバネ](/ja/characters/blackbird/) + [明音凛](/ja/characters/akane-rin/) |  |
+
+| [梦轩dada，イェルム攻略](https://www.bilibili.com/video/BV14gxd6PEMB/) | メンバー |
+| --- | --- |
+| チーム | [イェルム](/ja/characters/elyms/) + [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) |
 
 ## 明音凛
 
@@ -123,6 +137,14 @@ sources:
 | --- | --- |
 | チーム | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [明音凛](/ja/characters/akane-rin/) + [イロヒ](/ja/characters/iroi/) |
 | チーム | [真紅](/ja/characters/shinku/) + [翳](/ja/characters/skia/) + [異能者・零](/ja/characters/zero/) + [イロヒ](/ja/characters/iroi/) |
+
+| [梦轩dada，イェルム攻略](https://www.bilibili.com/video/BV14gxd6PEMB/) | メンバー | 注記 |
+| --- | --- | --- |
+| 充蓄チーム（真紅） | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/)または[翳](/ja/characters/skia/)または[ハソール](/ja/characters/hathor/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/)または[ナナリ](/ja/characters/nanally/) | 明音凛がいなければ、その枠のカードは翳とハソール。イロヒはナナリに替えられる |
+
+| [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1xM4t6REpQ/) | メンバー | 注記 |
+| --- | --- | --- |
+| 充蓄チーム | [真紅](/ja/characters/shinku/) + [イロヒ](/ja/characters/iroi/) + [イェルム](/ja/characters/elyms/) + [ハソール](/ja/characters/hathor/) | 投稿者の検証編成：真紅は覚醒3つと専用弧盤（「3+1」）、イェルムは覚醒0と専用弧盤（「0+1」） |
 
 ## カオス
 

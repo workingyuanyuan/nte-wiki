@@ -4,8 +4,8 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 4 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.5, CN server, CN creator test server; 5 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DyyCzTEw9/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
+  - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1WtymzvEEf/
 ---
 
 ## Pulls and Awakenings
@@ -243,3 +245,63 @@ sources:
 | Tip | In the Ultimate state, enemies below 15% HP glow; a heavy attack (hold Basic Attack) then executes them and extends the state, which helps a lot against groups of small enemies. |
 | Tip | The Ultimate state only keeps Exe from being knocked away; getting hit still lowers his rating, so dodge enemy attacks when you can. |
 | Reason | Exe is best brought in on his Support Skill off a Cycle reaction: by Passive 1, when the team sets off Nova his rating, if below SS, is raised straight to SS, which cuts the time spent building it from cold. |
+
+## Pulls and Awakenings
+
+| Advice ([打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/)) |
+| --- |
+| With a single Awakening: Awakening 1 or 4 against a single target, Awakening 3 against groups. |
+| Awakening priority: 1/4 > 3 > 2 > 6 > 5, from an opener with the guide's team at each single Awakening, comparing the boss HP and time left. |
+
+| Item | Gain (打游戏的老二) | Conditions |
+| --- | --- | --- |
+| Awakening 1 (print Hello, My World!) | test clone hit 18732 (Awakening 0: 16000-odd) | Chaos DMG up at rating SS or above; the first clone hit after the Ultimate on a Lv.90 boss |
+| Awakening 2 (define X/Y) | test clone hit 17924 (Awakening 0: 16000-odd) | ATK by rating, +20% at SS; same test hit |
+| Awakening 3 (for Playing Together Forever) | test clone hit 18213 (Awakening 0: 16000-odd) | the Skill pulls enemies together and lowers their Chaos RES; same test hit; the creator's pick against groups |
+| Awakening 4 (kill Process) | test clone hit 20768 (Awakening 0: 16000-odd); Iroi's lamb hit 3320 → 3518, Blackbird's bird 13387 → 14166 | summon damage on the field up, teammates' summons included, and clones deal extra; same test hit |
+| Awakening 5 (null Pointer) | an extra 1163 hit when a clone vanishes | in the Ultimate state; next to a Basic Attack hit of 3663 and its clone's 6996 |
+| Awakening 6 (log Bone-Animating Code) | the rating rises fast during the Ultimate and SSS is easy to reach | heals on gaining Frames; spending Frames (each clone) raises the rating |
+
+## Teams and rotations
+
+### Exe, Blackbird, Iroi, Sakiri
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/) |
+| --- | --- |
+| Rotation | Sakiri: Skill → Ultimate (Exe starts at rating B; ignore it); Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (hold Basic Attack until she lands, release as she jumps up and tap it again; she then fires the floating cannons on her own); Blackbird: Skill → Ultimate → Basic Attack → Skill → Ultimate (the Skill fills the Cycle gauge; after the first-stage Ultimate, Basic Attacks (the creator says both "three Basic Attack hits" and "once the fifth hit is done the Skill lights up"), then the Skill and the second-stage Ultimate); Exe: Support Skill → Skill → Ultimate → Basic Attack → Skill → Basic Attack → Skill → Basic Attack (the Support Skill sets off Nova and lifts the rating from B to SS with the 4 DMG bonus stacks already full; Skill first so its cooldown starts, then the Ultimate, whose clones cut that cooldown; keep up Basic Attack strings and use the Skill each time it is ready, about three Skills a round; finish filling the Cycle gauge with Basic Attacks); Sakiri: Skill → Ultimate (switching in after Exe sets off Scorch (Chaos and Incantation); from here every member repeats the same steps) |
+| Reason | Exe's summon DMG bonus (up to 4 stacks of 2.5%) takes only 2 stacks from each character, so he needs a teammate with summon damage for the other 2: Blackbird's bird, Iroi's lambs, Adler's Ultimate, Chaos's hounds, Nanally's helper after her Ultimate and Haniel's ensemble all count. |
+| Reason | Blackbird is the core: her instant Esper Cycle sets off Nova every time, so Exe comes in at SS, gets the full DMG bonus and makes more clones. |
+| Reason | Sakiri sets off Scorch with Exe at the end of each round, for a little more damage; Iroi keeps the team alive, which matters a lot in 争锋赏宴. |
+| Tip | Without Sakiri, Haniel can take her slot, or take Iroi's instead; Linko or Elyms can also join the team. |
+
+## Arcs and cartridges
+
+| Item | Gain ([打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/)) | Conditions |
+| --- | --- | --- |
+| Dotted Horizon | 16696 damage | the first clone hit after the Ultimate animation (Support Skill entry, Skill, then Ultimate), each Arc with the opposite CRIT main stat on the cartridges; the best, because it raises summon damage |
+| Voice of the Voyager | 14629 damage | same test hit as Dotted Horizon (16696) |
+| Ready-Ready | 14137 damage | same test hit as Dotted Horizon (16696) |
+| Fluff of Fortitude | 12223 damage | same test hit as Dotted Horizon (16696) |
+| Raging Flames | 11426 damage | same test hit as Dotted Horizon (16696) |
+| Song of the Whale | 11065 damage | same test hit as Dotted Horizon (16696) |
+| Stellar Veil | 10603 damage | same test hit as Dotted Horizon (16696) |
+| Drawn Blade | 10250 damage | A-rank; same test hit as Dotted Horizon (16696) |
+| Oraora! | 10250 damage | A-rank; same test hit as Dotted Horizon (16696) |
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Tip | Unlock Passive 1 and Passive 2 first. Basic Attack, Skill and Ultimate to level 10; the Support Skill at level 6, raise it or not as you like. |
+| Reason | Passive 1 raises the rating on the Support Skill entry and Passive 2 cuts the Skill's cooldown and stacks the DMG bonus; the Ultimate's multiplier is over 1000% and the Skill's over 500%, the clones scale with the Basic Attack level and you use Basic Attack strings often during the Ultimate, while the Support Skill's multiplier is low. |
+| Tip | Match the cartridge main stat to the Arc: an Arc that gives CRIT Rate takes a CRIT DMG main stat; an Arc that gives ATK or CRIT DMG takes a CRIT Rate main stat. |
+| Tip | Cartridge set: Diabolos, which greatly raises Exe's Chaos damage; preferred drive Type III (CRIT Rate +32%). Main stat: CRIT Rate (first), CRIT DMG, Chaos DMG or ATK; sub-stats: CRIT Rate, CRIT DMG, DMG Bonus and ATK. |
+| Tip | With Dotted Horizon and a Beyond the Rails buff (team ignores 20% DEF; 20% RES ignored for 20 s after an Ultimate), the test clone hit was 16696 with a CRIT Rate main stat, 21233 CRIT DMG, 22040 Chaos DMG and 20157 ATK; CRIT Rate is lower but still recommended with the signature Arc, for steadier damage. |
+
+## Playing tips
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/) |
+| --- | --- |
+| Tip | In the Ultimate state, an enemy marked as executable (below 15% HP; bosses only at full Awakening, which his panel lists under Resonance 6, and below 5%) dies to a heavy attack (hold Basic Attack), and each execution extends the state by 2 s. |
+| Reason | Bring Exe in on his Support Skill as the team sets off Nova: by Passive 1 his rating jumps from below SS straight to SS, and at SS or SSS his hits refill Frames fast enough to keep summoning clones; built up slowly by attacking, the rating rises only slowly. |
+| Reason | Use the Skill before the Ultimate: the clones' attacks keep cutting its cooldown even while the Ultimate stops the clock, so it is nearly ready again when the Ultimate's attacks end. |
+| Tip | Outside the Ultimate, Basic Attacks 1–4 build Frames and the fifth spends them; to build Frames, swap out on the fourth hit (1, 2, 3, then switch as the fourth comes out), whose hit is strong and returns more Frames. |
+| Tip | The Skill lights up only when Exe has more than 50 Frames, enough for it to summon all 5 clones. |

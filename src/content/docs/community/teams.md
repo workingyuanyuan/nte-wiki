@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server, CN creator test server; 17 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, CN server, CN creator test server; 20 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -47,6 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
+  - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！ (Bilibili, 梦轩dada, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV14gxd6PEMB/
+  - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1WtymzvEEf/
+  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
 ---
 
 ## Exe
@@ -64,6 +70,10 @@ sources:
 | Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Iroi](/characters/iroi/) |
 | Team | [Exe](/characters/exe/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
 
+| [打游戏的老二, Exe guide](https://www.bilibili.com/video/BV1WtymzvEEf/) | Members | Note |
+| --- | --- | --- |
+| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | a main DPS with three supports; the creator calls the team in his demonstration "全员01" (every member "01") |
+
 ## Elyms
 
 | [零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1hpWd6MEdW/) | Members |
@@ -74,6 +84,10 @@ sources:
 | --- | --- | --- |
 | Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Shinku](/characters/shinku/) | Anima: Iroi; Lakshana: Akane Rin, without her Hathor or Skia |
 | Team | [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Blackbird](/characters/blackbird/) + [Akane Rin](/characters/akane-rin/) |  |
+
+| [梦轩dada, Elyms guide](https://www.bilibili.com/video/BV14gxd6PEMB/) | Members |
+| --- | --- |
+| Team | [Elyms](/characters/elyms/) + [Akane Rin](/characters/akane-rin/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) |
 
 ## Akane Rin
 
@@ -123,6 +137,14 @@ sources:
 | --- | --- |
 | Team | [Shinku](/characters/shinku/) + [Elyms](/characters/elyms/) + [Akane Rin](/characters/akane-rin/) + [Iroi](/characters/iroi/) |
 | Team | [Shinku](/characters/shinku/) + [Skia](/characters/skia/) + [Esper Zero](/characters/zero/) + [Iroi](/characters/iroi/) |
+
+| [梦轩dada, Elyms guide](https://www.bilibili.com/video/BV14gxd6PEMB/) | Members | Note |
+| --- | --- | --- |
+| Charge team (Shinku) | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) or [Skia](/characters/skia/) or [Hathor](/characters/hathor/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) or [Nanally](/characters/nanally/) | Without Akane Rin, the creator's card for that slot shows Skia and Hathor; Nanally can replace Iroi |
+
+| [带侠虎, Elyms guide](https://www.bilibili.com/video/BV1xM4t6REpQ/) | Members | Note |
+| --- | --- | --- |
+| Charge team | [Shinku](/characters/shinku/) + [Iroi](/characters/iroi/) + [Elyms](/characters/elyms/) + [Hathor](/characters/hathor/) | the creator's test team: Shinku at three Awakenings with her signature Arc (“3+1”), Elyms at Awakening 0 with her signature Arc (“0+1”) |
 
 ## Chaos
 

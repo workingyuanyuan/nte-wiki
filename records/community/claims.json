@@ -15382,6 +15382,1372 @@
     "ja": "評価上昇効率と怯み耐性+50%で評価が早く最大になる。6段階目の評価が解放され、覚醒2の最大攻撃力アップが30%から50%に。終結中はHP5%未満のボスを処刑でき、スピードクリア編成で効くかもしれない",
     "ko": "평가 상승 효율과 경직 저항 +50%로 평가가 더 빨리 찬다. 여섯 번째 평가가 해금되어 각성 2의 최대 공격력 증가가 30%에서 50%로 오른다. 울티메이트 중 생명력 5% 미만 보스를 처형할 수 있어 스피드런 파티에서 유용할 수 있다"
    }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "team",
+   "at": 501,
+   "label": "真红盈蓄队",
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "明音凛",
+     "翳",
+     "哈索尔"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "伊洛伊",
+     "娜娜莉"
+    ]
+   ],
+   "note": {
+    "en": "Without {char:明音凛}, the creator's card for that slot shows {char:翳} and {char:哈索尔}; {char:娜娜莉} can replace {char:伊洛伊}",
+    "zh-tw": "沒有{char:明音凛}時，該位置的卡片寫{char:翳}與{char:哈索尔}；{char:伊洛伊}可換成{char:娜娜莉}",
+    "ja": "{char:明音凛}がいなければ、その枠のカードは{char:翳}と{char:哈索尔}。{char:伊洛伊}は{char:娜娜莉}に替えられる",
+    "ko": "{char:明音凛}가 없으면 그 자리 카드에는 {char:翳}와 {char:哈索尔}가 적혀 있다. {char:伊洛伊}는 {char:娜娜莉}로 바꿀 수 있다"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "reason",
+   "topic": "team:真红盈蓄队",
+   "at": 6,
+   "text": {
+    "en": "{char:曳尔沐} at Awakening 0 with her signature Arc at Ascension 1, taking the place of {char:主角} in the {char:真红} Charge team, raises the team's damage by at least 30%; it is the team she suits best and lifts most.",
+    "zh-tw": "0 覺醒、專屬弧盤 1 階的{char:曳尔沐}在{char:真红}盈蓄隊取代{char:主角}，至少能為全隊帶來 30% 的提升；這是她最適配、提升最大的隊伍。",
+    "ja": "覚醒0・専用弧盤1段階の{char:曳尔沐}が{char:真红}充蓄編成で{char:主角}の代わりに入ると、チーム全体で少なくとも30%伸びる。彼女に最も合い、伸びも最大の編成。",
+    "ko": "각성 0, 전용 아크 1단계인 {char:曳尔沐}가 {char:真红} 차지 파티에서 {char:主角} 대신 들어가면 파티 전체가 최소 30% 오른다. 그녀에게 가장 잘 맞고 상승 폭도 가장 큰 파티다.",
+    "zh-cn": "0 觉醒、专属弧盘 1 阶的{char:曳尔沐}在{char:真红}盈蓄队取代{char:主角}，至少能为全队带来 30% 的提升；这是她最适配、提升最大的队伍。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "rotation",
+   "team": "真红盈蓄队",
+   "at": 516,
+   "variant": {
+    "en": "opening rotation (27 s standard rotation in Beyond the Rails)",
+    "zh-tw": "啟動軸（軌外之境 27 秒標準軸）",
+    "ja": "開幕の立ち回り（軌道外領域27秒の標準ローテーション）",
+    "ko": "시작 로테이션(궤도 너머 27초 표준 로테이션)",
+    "zh-cn": "启动轴（轨外之境 27 秒标准轴）"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能*2",
+     "note": {
+      "en": "she starts with her Passive full, so open with the Skill; stare and dodge to build 5 stacks, then the second Skill fills the Esper Cycle",
+      "zh-tw": "開局直接滿被動，所以一上來就 E 起手；接著瞪眼加閃避疊到 5 層，再放一次技能即可打滿環合",
+      "ja": "開幕からパッシブが満タンなのでスキルから入る。にらみと回避で5スタック貯め、もう一度スキルで連環を満たす",
+      "ko": "시작부터 패시브가 가득 차 있어 스킬로 시작한다. 노려보기와 회피로 5중첩을 쌓고, 스킬을 한 번 더 써서 사이클을 채운다",
+      "zh-cn": "开局直接满被动，所以一上来就 E 起手；接着瞪眼加闪避叠到 5 层，再放一次技能即可打满环合"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "技能>大招",
+     "note": {
+      "en": "tap the Skill against one target, hold it against groups; holding it every time is more forgiving",
+      "zh-tw": "對單短按技能、對群長按；懶得區分也可以無腦長按，容錯更高",
+      "ja": "単体相手ならスキルを短押し、集団なら長押し。毎回長押しでもよく、そのほうが失敗しにくい",
+      "ko": "단일 대상이면 스킬을 짧게, 다수면 길게 누른다. 매번 길게 눌러도 되고 그쪽이 실수에 관대하다",
+      "zh-cn": "对单短按技能、对群长按；懒得区分也可以无脑长按，容错更高"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招>长按普攻>普攻",
+     "note": {
+      "en": "as she slams down after the Ultimate animation, hold for the heavy attack and tap Basic Attack to fire the floating cannons quickly",
+      "zh-tw": "大招動畫過後、空中下砸的瞬間長按重擊再點按普攻，即可快速打出浮游炮",
+      "ja": "終結の演出後、空中から叩きつける瞬間に重撃を長押しして通常攻撃をタップすると、浮遊砲をすばやく撃てる",
+      "ko": "울티메이트 연출 후 공중에서 내려찍는 순간 강공격을 길게 누르고 일반 공격을 탭하면 부유포를 빠르게 쏜다",
+      "zh-cn": "大招动画过后、空中下砸的瞬间长按重击再点按普攻，即可快速打出浮游炮"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能>大招",
+     "note": {
+      "en": "her second Skill; use the Ultimate the moment the light wave appears",
+      "zh-tw": "第二段變軌技能；看到光波出現的瞬間直接開大",
+      "ja": "2段目のスキル。光の波が出た瞬間に終結",
+      "ko": "두 번째 스킬. 빛의 파동이 보이는 순간 울티메이트",
+      "zh-cn": "第二段变轨技能；看到光波出现的瞬间直接开大"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "about 4 s have passed, so her second-stage Ultimate is ready",
+      "zh-tw": "已經過了 4 秒左右，可以放二段大招",
+      "ja": "約4秒経っているので2段目の終結が使える",
+      "ko": "약 4초가 지나 2단 울티메이트를 쓸 수 있다",
+      "zh-cn": "已经过了 4 秒左右，可以放二段大招"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "大招>强化技能*5",
+     "note": {
+      "en": "stays on the field: 5 Enhanced Skills, 3 shuttle attacks and the dragon breath",
+      "zh-tw": "開大站場輸出：共 5 次強化 E、3 次穿梭攻擊以及龍噴",
+      "ja": "終結後は場に残って火力を出す：強化スキル5回、シャトル攻撃3回、そしてドラゴンブレス",
+      "ko": "울티메이트 후 필드에 남아 딜: 강화 스킬 5회, 셔틀 공격 3회, 드래곤 브레스",
+      "zh-cn": "开大站场输出：共 5 次强化 E、3 次穿梭攻击以及龙喷"
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "rotation",
+   "team": "真红盈蓄队",
+   "at": 584,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環軸",
+    "ja": "ループ",
+    "ko": "순환 로테이션",
+    "zh-cn": "循环轴"
+   },
+   "steps": [
+    {
+     "who": "明音凛",
+     "do": "技能>大招",
+     "note": {
+      "en": "first, once {char:真红}'s dragon breath fills the Esper Cycle, switch to {char:伊洛伊} for Blossom with no input; with {char:明音凛} in the team Remora need not be set off again",
+      "zh-tw": "先在{char:真红}龍噴後滿環合時切{char:伊洛伊}打出創生，無需任何操作；因為有{char:明音凛}，不必重複打延滯反應",
+      "ja": "まず{char:真红}のドラゴンブレスで連環が満ちたら{char:伊洛伊}に交代して創生、操作は不要。{char:明音凛}がいるので延滞を起こし直す必要はない",
+      "ko": "먼저 {char:真红}의 드래곤 브레스로 사이클이 차면 {char:伊洛伊}로 교대해 블라썸, 조작은 필요 없다. {char:明音凛}가 있어 레모라를 다시 일으킬 필요가 없다",
+      "zh-cn": "先在{char:真红}龙喷后满环合时切{char:伊洛伊}打出创生，无需任何操作；因为有{char:明音凛}，不必重复打延滞反应"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招>长按普攻"
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能>大招"
+    },
+    {
+     "who": "明音凛",
+     "do": "大招"
+    },
+    {
+     "who": "真红",
+     "do": "技能>大招>强化技能*5",
+     "note": {
+      "en": "fill her energy, then the Ultimate; 5 Enhanced Skills and 3 shuttle attacks, ending on the dragon breath; then repeat",
+      "zh-tw": "站場打滿能量開大；共 5 次強化 E、3 次穿梭攻擊，龍噴收尾，循環往復",
+      "ja": "場に残ってエネルギーを満たし終結。強化スキル5回、シャトル攻撃3回、ドラゴンブレスで締め、これを繰り返す",
+      "ko": "필드에서 에너지를 채워 울티메이트. 강화 스킬 5회, 셔틀 공격 3회, 드래곤 브레스로 마무리하고 반복",
+      "zh-cn": "站场打满能量开大；共 5 次强化 E、3 次穿梭攻击，龙喷收尾，循环往复"
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "play",
+   "at": 57,
+   "text": {
+    "en": "Do not fuss over her signal strength: at Awakening 0 with the signature Arc, use the Skill twice as usual, then the Ultimate and switch out; it is the simplest and quickest way to play her.",
+    "zh-tw": "實戰不用太糾結信號強度：0 覺醒帶專屬弧盤的{char:曳尔沐}，照常放兩次變軌技能再開大下場，就是最簡單也最省時間的打法。",
+    "ja": "実戦では電波の強さにこだわらなくてよい。覚醒0・専用弧盤なら、いつも通りスキルを2回使って終結で退場するのが最も簡単で時間もかからない。",
+    "ko": "실전에서는 신호 세기에 크게 신경 쓰지 않아도 된다. 각성 0에 전용 아크라면 평소처럼 스킬 두 번 후 울티메이트로 퇴장하는 것이 가장 간단하고 시간도 아낀다.",
+    "zh-cn": "实战不用太纠结信号强度：0 觉醒带专属弧盘的{char:曳尔沐}，照常放两次变轨技能再开大下场，就是最简单也最省时间的打法。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "play",
+   "at": 113,
+   "text": {
+    "en": "Her second Skill stops the clock, so it costs no time on the field: wait until you see its damage land before the Ultimate.",
+    "zh-tw": "強化變軌技能是停表的，不會浪費站場時間，可以安心等看到打出傷害後再接大招。",
+    "ja": "2段目のスキルは時間が止まるので場に出ている時間を無駄にしない。ダメージが出たのを見てから終結につなげてよい。",
+    "ko": "두 번째 스킬은 시간이 멈춰 필드 시간을 낭비하지 않는다. 피해가 들어가는 것을 본 뒤 울티메이트를 이어도 된다.",
+    "zh-cn": "强化变轨技能是停表的，不会浪费站场时间，可以安心等看到打出伤害后再接大招。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "reason",
+   "topic": "play",
+   "at": 287,
+   "text": {
+    "en": "At Awakening 0 with her signature Arc (0+1), most rounds she only needs Skill, Skill, Ultimate, because the main DPS standing on the field with every buff matters most; staying on for a three-hit Basic Attack string, the enhanced Skill and Strong Connection before the Ultimate raises her own damage but lengthens the rotation and eats into the main DPS's time, so the creator does not recommend it unless a team or damage need calls for it.",
+    "zh-tw": "0+1 時，大部分情況每輪只要 EEQ，因為在有限時間內讓主 C 站場吃滿 buff 輸出才是最重要的；若繼續站場用一套 3A 解鎖強化 E、進入強信號再開大，雖能打滿自身傷害，但整套循環耗時增加，容易擠占主 C 的輸出時間，除非有特定配隊或輸出需求，否則不推薦作為主流玩法。",
+    "ja": "覚醒0と専用弧盤（0+1）なら、ほとんどの周回はスキル、スキル、終結だけでよい。限られた時間でメインアタッカーがバフを全部受けて場に立つことが最も大事だから。場に残って3段の通常攻撃で強化スキルを解放し「電波：強」で終結すれば自身の火力は出し切れるが、ローテーションが延びてメインアタッカーの時間を削るので、特定の編成や火力の必要がない限り投稿者は勧めない。",
+    "ko": "각성 0과 전용 아크(0+1)라면, 대부분의 바퀴는 스킬, 스킬, 울티메이트면 된다. 제한된 시간에 메인 딜러가 버프를 모두 받고 필드에 서는 것이 가장 중요하기 때문이다. 필드에 남아 일반 공격 3타로 강화 스킬을 열고 「강한 신호」에서 울티메이트를 쓰면 자신의 딜은 다 낼 수 있지만, 로테이션이 길어져 메인 딜러의 시간을 잡아먹으므로 특정 파티나 딜 요구가 없다면 제작자는 권하지 않는다.",
+    "zh-cn": "0+1 时，大部分情况每轮只要 EEQ，因为在有限时间内让主 C 站场吃满 buff 输出才是最重要的；若继续站场用一套 3A 解锁强化 E、进入强信号再开大，虽能打满自身伤害，但整套循环耗时增加，容易挤占主 C 的输出时间，除非有特定配队或输出需求，否则不推荐作为主流玩法。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "play",
+   "at": 260,
+   "text": {
+    "en": "Her Passive 1 only extends how long Remora covers a target, it does not keep it up for good: without {char:明音凛} in the team, Remora still has to be set off as usual.",
+    "zh-tw": "僅靠{char:曳尔沐}的被動 1 只能延長延滯覆蓋時間，無法實現永續延滯；隊伍裡沒有{char:明音凛}時，後續還是需要正常觸發延滯反應。",
+    "ja": "パッシブ1だけでは延滞の持続を延ばすだけで、途切れなくはならない。{char:明音凛}が編成にいなければ、その後も普段通り延滞を起こす必要がある。",
+    "ko": "패시브 1만으로는 레모라 지속 시간을 늘릴 뿐 계속 유지되지는 않는다. 파티에 {char:明音凛}가 없으면 이후에도 평소처럼 레모라를 일으켜야 한다.",
+    "zh-cn": "仅靠{char:曳尔沐}的被动 1 只能延长延滞覆盖时间，无法实现永续延滞；队伍里没有{char:明音凛}时，后续还是需要正常触发延滞反应。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 322,
+   "text": {
+    "en": "Unlock Passive 1 first; Passive 2 can be skipped. Passive 1 gives the team 30% Cosmos DMG once fully stacked in practice, about a 14% gain for the team, while Passive 2's 10% CRIT DMG brings her, a support-leaning character, only about 3.5% more damage.",
+    "zh-tw": "優先點亮被動 1，被動 2 可以不點。被動 1 實戰疊滿給全隊 30% 光屬性增傷，能為全隊帶來 14% 的提升；被動 2 的 10% 暴傷因{char:曳尔沐}定位偏輔助，實際只帶來約 3.5% 的個人傷害提升。",
+    "ja": "パッシブ1を優先し、パッシブ2は取らなくてよい。パッシブ1は実戦で最大まで重ねるとチーム全体に光属性ダメージ30%、チームで約14%の伸び。パッシブ2のクリティカルダメージ10%は、サポート寄りの彼女には約3.5%の火力増にしかならない。",
+    "ko": "패시브 1을 먼저 열고 패시브 2는 생략해도 된다. 패시브 1은 실전에서 최대 중첩 시 파티 전체에 빛속성 피해 30%, 파티 전체 약 14% 상승. 패시브 2의 치명 피해 10%는 서포터 성향인 그녀에게 약 3.5%의 개인 피해 상승뿐이다.",
+    "zh-cn": "优先点亮被动 1，被动 2 可以不点。被动 1 实战叠满给全队 30% 光属性增伤，能为全队带来 14% 的提升；被动 2 的 10% 暴伤因{char:曳尔沐}定位偏辅助，实际只带来约 3.5% 的个人伤害提升。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 326,
+   "text": {
+    "en": "Skill levels: Ultimate > Skill > Basic Attack > Support Skill. For a low-Awakening {char:曳尔沐} played mainly as a support, levels 6–8 are enough, as skill levels do not change her core support effects.",
+    "zh-tw": "技能升級：極軌終結 > 變軌技能 > 普通攻擊 > 援護技。以輔助為主的低覺{char:曳尔沐}，技能等級酌情升到 6~8 級就夠用，因為技能等級不影響她的核心輔助效果。",
+    "ja": "スキルのレベル上げ：EXレール終結 > バイレールスキル > 通常攻撃 > サポートスキル。サポート中心の低覚醒の{char:曳尔沐}なら6〜8レベルで十分。スキルレベルは核となるサポート効果に影響しないため。",
+    "ko": "스킬 레벨: 울티메이트 > 바이레일 스킬 > 일반 공격 > 서포트 스킬. 서포터 위주의 저각성 {char:曳尔沐}라면 6~8레벨이면 충분하다. 스킬 레벨은 핵심 지원 효과에 영향을 주지 않기 때문이다.",
+    "zh-cn": "技能升级：极轨终结 > 变轨技能 > 普通攻击 > 援护技。以辅助为主的低觉{char:曳尔沐}，技能等级酌情升到 6~8 级就够用，因为技能等级不影响她的核心辅助效果。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "gain",
+   "at": 379,
+   "item": {
+    "arc": "静候彩铃"
+   },
+   "value": {
+    "en": "Ascension 1: about 16%–19% more total damage for the team",
+    "zh-tw": "1 階：全隊約 16%~19% 總傷提升",
+    "ja": "1段階：チーム全体の総ダメージ約16%〜19%増",
+    "ko": "1단계: 파티 전체 총 피해 약 16%~19% 상승",
+    "zh-cn": "1 阶：全队约 16%~19% 总伤提升"
+   },
+   "cond": {
+    "en": "the Arc's effects alone; all of them trigger on entering battle, so the first round gets the full buff; the creator puts half of her support value in this Arc",
+    "zh-tw": "只計弧盤效果；裝備者進入戰鬥時直接觸發所有效果，首輪就能吃滿增益；創作者認為她的輔助價值有一半在這把卡池弧盤上",
+    "ja": "弧盤の効果のみ。戦闘開始時にすべて発動するので1巡目から全バフを受けられる。投稿者は彼女のサポート価値の半分がこの弧盤にあるとする",
+    "ko": "아크 효과만 계산. 전투 진입 시 모두 발동해 첫 바퀴부터 버프를 모두 받는다. 제작자는 그녀의 지원 가치의 절반이 이 아크에 있다고 본다",
+    "zh-cn": "只计弧盘效果；装备者进入战斗时直接触发所有效果，首轮就能吃满增益；创作者认为她的辅助价值有一半在这把卡池弧盘上"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "gain",
+   "at": 404,
+   "item": {
+    "arc": "静候彩铃"
+   },
+   "value": {
+    "en": "Ascension 5: about +41% to her own damage, +22% to the team's",
+    "zh-tw": "5 階：自身傷害提升約 41%、全隊傷害提升約 22%",
+    "ja": "5段階：自身のダメージ約+41%、チーム全体約+22%",
+    "ko": "5단계: 자신의 피해 약 +41%, 파티 전체 약 +22%",
+    "zh-cn": "5 阶：自身伤害提升约 41%、全队伤害提升约 22%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1; ATK bonus doubles from 15% to 30% and the three DEF/Cosmos RES ignores rise to 20%; for players with the budget",
+    "zh-tw": "以 1 階為基準；攻擊力加成從 15% 翻倍到 30%，全隊無視防禦、無視光抗與裝備者自身無視防禦都升到 20%；預算充足的玩家可酌情考慮",
+    "ja": "1段階との比較。攻撃力アップが15%から30%に倍増し、チームの防御無視・光耐性無視と装備者自身の防御無視がすべて20%に。予算に余裕があれば検討",
+    "ko": "1단계 대비. 공격력 증가가 15%에서 30%로 두 배가 되고, 파티 방어 무시·빛 저항 무시와 장착자 자신의 방어 무시가 모두 20%로 오른다. 예산이 넉넉한 플레이어용",
+    "zh-cn": "以 1 阶为基准；攻击力加成从 15% 翻倍到 30%，全队无视防御、无视光抗与装备者自身无视防御都升到 20%；预算充足的玩家可酌情考虑"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 413,
+   "text": {
+    "en": "Stand-in Arcs: at low Awakenings, the free standard S-rank {arc:引爆全场}, weaker in support than {arc:静候彩铃} but still an ATK bonus for the on-field character; at high Awakenings, if you want her as a sub-DPS, {char:主角}'s Arc {arc:「倾世之雨」}, whose sub-stat is CRIT Rate and none of whose effect goes to waste.",
+    "zh-tw": "下位替代：低覺{char:曳尔沐}可用免費的常駐 S 級弧盤{arc:引爆全场}，輔助能力不如{arc:静候彩铃}，但也能為前台角色提供一定攻擊力加成；高覺{char:曳尔沐}若想當副 C 多打傷害，也可用{char:主角}的弧盤{arc:「倾世之雨」}，副詞條是暴擊率，弧盤效果也不存在虧模。",
+    "ja": "代替の弧盤：低覚醒なら無料の恒常Sランク{arc:引爆全场}。サポート力は{arc:静候彩铃}に劣るが、場にいるキャラクターに攻撃力アップを与えられる。高覚醒でサブアタッカーとして火力を出したいなら{char:主角}の弧盤{arc:「倾世之雨」}。サブステータスがクリティカル率で、効果に無駄になる部分がない。",
+    "ko": "대체 아크: 저각성이면 무료 상시 S급 {arc:引爆全场}. 지원력은 {arc:静候彩铃}보다 못하지만 필드 캐릭터에게 공격력 증가를 준다. 고각성으로 서브 딜러로 쓰고 싶다면 {char:主角}의 아크 {arc:「倾世之雨」}. 부 옵션이 치명 확률이고 효과에 낭비되는 부분이 없다.",
+    "zh-cn": "下位替代：低觉{char:曳尔沐}可用免费的常驻 S 级弧盘{arc:引爆全场}，辅助能力不如{arc:静候彩铃}，但也能为前台角色提供一定攻击力加成；高觉{char:曳尔沐}若想当副 C 多打伤害，也可用{char:主角}的弧盘{arc:「倾世之雨」}，副词条是暴击率，弧盘效果也不存在亏模。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 435,
+   "text": {
+    "en": "Cartridge set: {cart:失落光芒} first; its 4-piece adds 25% DEF ignore after the Ultimate. Main stat CRIT DMG or Cosmos DMG; sub-stats and drive blocks CRIT Rate, CRIT DMG, ATK%, whichever hits more. As she is not the main DPS, pieces with 3+ good stats are not needed: 2 good stats are fine, just level them fully.",
+    "zh-tw": "卡帶套裝優先選{cart:失落光芒}，四件套開大後額外獲得 25% 無視防禦。主詞條選暴擊傷害或光屬性傷害；卡帶副詞條與驅動塊依舊是暴擊率、暴擊傷害、百分比攻擊力，哪個命中多用哪個。{char:曳尔沐}不是主 C，不用太追求 3 有效以上的畢業卡帶驅動塊，2 有效的也完全可用，等級記得升滿就好。",
+    "ja": "カートリッジは{cart:失落光芒}を優先。4セットで終結後に防御無視25%。メインはクリティカルダメージか光属性ダメージ、サブとドライブブロックはクリティカル率、クリティカルダメージ、攻撃力％のうち多く付いたものを。メインアタッカーではないので有効3つ以上を追う必要はなく、有効2つで十分。レベルは最大まで上げる。",
+    "ko": "카트리지 세트는 {cart:失落光芒} 우선. 4세트는 울티메이트 후 방어 무시 25%. 주 옵션은 치명 피해나 빛속성 피해, 부 옵션과 드라이브 블록은 치명 확률, 치명 피해, 공격력% 중 많이 붙은 것. 메인 딜러가 아니라 유효 옵션 3개 이상을 쫓을 필요 없고 2개면 충분하다. 레벨만 최대로 올린다.",
+    "zh-cn": "卡带套装优先选{cart:失落光芒}，四件套开大后额外获得 25% 无视防御。主词条选暴击伤害或光属性伤害；卡带副词条与驱动块依旧是暴击率、暴击伤害、百分比攻击力，哪个命中多用哪个。{char:曳尔沐}不是主 C，不用太追求 3 有效以上的毕业卡带驱动块，2 有效的也完全可用，等级记得升满就好。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 469,
+   "text": {
+    "en": "At low Awakenings, a {cart:音速蓝刺猬} cartridge with good stats is also a good choice: she can then fit up to 6 Type III drive blocks, each +8% CRIT Rate for 48% in all, and the 4-piece gives the team 15% ATK after her Ultimate, a comfortable pure-support build.",
+    "zh-tw": "低覺{char:曳尔沐}手上剛好有詞條不錯的{cart:音速蓝刺猬}卡帶，同樣是不錯的選擇：她每裝一個 III 型驅動塊暴擊率增加 8%，至多可裝 6 個，吃滿 48% 暴擊率；套裝效果在開大後還能給全隊 15% 攻擊力，做個純粹的輔助也蠻舒服的。",
+    "ja": "低覚醒で、良いステータスの{cart:音速蓝刺猬}を持っているならそれも良い選択。III型ドライブブロックを最大6個付けられ、1個ごとにクリティカル率+8%で計48%。セット効果で終結後にチーム全体の攻撃力+15%。純粋なサポートとして快適。",
+    "ko": "저각성이고 옵션 좋은 {cart:音速蓝刺猬}가 있다면 그것도 좋은 선택이다. III형 드라이브 블록을 최대 6개 낄 수 있고 개당 치명 확률 +8%로 총 48%. 세트 효과로 울티메이트 후 파티 전체 공격력 +15%. 순수 서포터로 쓰기 편하다.",
+    "zh-cn": "低觉{char:曳尔沐}手上刚好有词条不错的{cart:音速蓝刺猬}卡带，同样是不错的选择：她每装一个 III 型驱动块暴击率增加 8%，至多可装 6 个，吃满 48% 暴击率；套装效果在开大后还能给全队 15% 攻击力，做个纯粹的辅助也蛮舒服的。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "team",
+   "at": 625,
+   "label": "",
+   "members": [
+    [
+     "曳尔沐"
+    ],
+    [
+     "明音凛"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "伊洛伊"
+    ]
+   ]
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "reason",
+   "topic": "team:@625",
+   "at": 614,
+   "text": {
+    "en": "If you have {char:明音凛}, {char:曳尔沐} can join as a general support; the drawback is that there is no Cosmos main DPS, so some of her buff is lost, but without {char:真红} it serves as a stopgap, and it is simpler to play.",
+    "zh-tw": "抽了{char:明音凛}的話，也可以讓{char:曳尔沐}作為通用輔助進隊；缺點是沒有光屬性主 C，整體拐力會有一定損失，不過實在沒有{char:真红}也能臨時過渡，整體操作也更簡單。",
+    "ja": "{char:明音凛}がいれば、{char:曳尔沐}を汎用サポートとして入れられる。光属性のメインアタッカーがいないのでバフの効果は一部失われるが、{char:真红}がいなければつなぎになり、操作もより簡単。",
+    "ko": "{char:明音凛}가 있다면 {char:曳尔沐}를 범용 서포터로 넣을 수 있다. 빛속성 메인 딜러가 없어 버프 효과는 어느 정도 손해지만, {char:真红}가 없다면 임시로 쓸 만하고 조작도 더 간단하다.",
+    "zh-cn": "抽了{char:明音凛}的话，也可以让{char:曳尔沐}作为通用辅助进队；缺点是没有光属性主 C，整体拐力会有一定损失，不过实在没有{char:真红}也能临时过渡，整体操作也更简单。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "rotation",
+   "team": "@625",
+   "at": 634,
+   "steps": [
+    {
+     "who": "曳尔沐",
+     "do": "技能*2>大招"
+    },
+    {
+     "who": "明音凛",
+     "do": "技能",
+     "note": {
+      "en": "starts Remora",
+      "zh-tw": "啟動延滯",
+      "ja": "延滞を起こす",
+      "ko": "레모라를 일으킨다",
+      "zh-cn": "启动延滞"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "技能",
+     "note": {
+      "en": "after the instant Esper Cycle, switch back to {char:明音凛} with no input, to apply Stain",
+      "zh-tw": "即瞬環合後切回{char:明音凛}，不需要操作，目的是掛上浸染",
+      "ja": "即時連環の後、{char:明音凛}に戻すだけで操作は不要。浸染を付けるため",
+      "ko": "즉시 사이클 후 {char:明音凛}로 돌아가기만 하고 조작은 없다. 스테인을 걸기 위해서다",
+      "zh-cn": "即瞬环合后切回{char:明音凛}，不需要操作，目的是挂上浸染"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招>长按普攻",
+     "note": {
+      "en": "pre-input the heavy attack during the slam after the Ultimate animation for the floating cannons",
+      "zh-tw": "要在大招動畫後下砸期間預輸入重擊打出浮游炮",
+      "ja": "終結演出後の叩きつけの間に重撃を先行入力して浮遊砲を撃つ",
+      "ko": "울티메이트 연출 후 내려찍는 동안 강공격을 선입력해 부유포를 쏜다",
+      "zh-cn": "要在大招动画后下砸期间预输入重击打出浮游炮"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招>普攻>强化技能>大招",
+     "note": {
+      "en": "keep using Basic Attacks after the Ultimate until the Enhanced Skill lights up, then the second-stage Ultimate",
+      "zh-tw": "開大後一直普攻，啟動強化 E 並釋放，再開二段大招",
+      "ja": "終結の後は強化スキルが使えるまで通常攻撃を続け、使ったら2段目の終結",
+      "ko": "울티메이트 후 강화 스킬이 켜질 때까지 일반 공격을 하고, 쓴 뒤 2단 울티메이트",
+      "zh-cn": "开大后一直普攻，启动强化 E 并释放，再开二段大招"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "普攻>强化技能>大招",
+     "note": {
+      "en": "stays on the field with {char:黑羽}'s Ultimate ATK buff: two full four-hit Basic Attack strings (for speed, dodge after the third hit to cancel its recovery), then the Enhanced Skill and second-stage Ultimate before leaving; back to {char:曳尔沐} to repeat",
+      "zh-tw": "站場輸出，這段時間能吃滿{char:黑羽}大招的攻擊力加成：先打兩套完整普攻（追求極限可在 a3 後穿插閃避取消後搖，更快打出 a4），下場前打出強化 E 與二段大招；之後回到{char:曳尔沐} EEQ 循環",
+      "ja": "場に残って火力を出す。この間{char:黑羽}の終結による攻撃力アップを受けられる。4段の通常攻撃を2セット（極めるなら3段目の後に回避で硬直を消すと4段目が早く出る）、退場前に強化スキルと2段目の終結。その後{char:曳尔沐}に戻って繰り返す",
+      "ko": "필드에 남아 딜. 이 동안 {char:黑羽}의 울티메이트 공격력 증가를 모두 받는다. 4타 일반 공격 두 세트(한계까지 노린다면 3타 후 회피로 후딜을 끊어 4타를 빨리 낸다), 퇴장 전 강화 스킬과 2단 울티메이트. 이후 {char:曳尔沐}로 돌아가 반복",
+      "zh-cn": "站场输出，这段时间能吃满{char:黑羽}大招的攻击力加成：先打两套完整普攻（追求极限可在 a3 后穿插闪避取消后摇，更快打出 a4），下场前打出强化 E 与二段大招；之后回到{char:曳尔沐} EEQ 循环"
+     }
+    }
+   ]
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "tip",
+   "topic": "play",
+   "at": 690,
+   "text": {
+    "en": "For other teams: her Ultimate's ATK buff reaches most characters, so if you lack a fitting teammate for the last slot, bring {char:曳尔沐}.",
+    "zh-tw": "至於其他隊伍：{char:曳尔沐}的大招也能提供一定攻擊力加成，大多數角色都吃得到，所以實在缺合適的隊友、不知道最後一個位置選誰時，不妨帶上她。",
+    "ja": "ほかの編成では：{char:曳尔沐}の終結による攻撃力アップはほとんどのキャラクターが受けられるので、最後の枠に合う味方がいなければ彼女を入れるとよい。",
+    "ko": "다른 파티의 경우: {char:曳尔沐}의 울티메이트 공격력 증가는 대부분의 캐릭터가 받을 수 있으니, 마지막 자리에 맞는 동료가 없다면 그녀를 넣어 보자.",
+    "zh-cn": "至于其他队伍：{char:曳尔沐}的大招也能提供一定攻击力加成，大多数角色都吃得到，所以实在缺合适的队友、不知道最后一个位置选谁时，不妨带上她。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "gain",
+   "at": 705,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "about +6.8%",
+    "zh-tw": "提升約 6.8%",
+    "ja": "約+6.8%",
+    "ko": "약 +6.8%",
+    "zh-cn": "提升约 6.8%"
+   },
+   "cond": {
+    "en": "team CRIT DMG +20% while she is in the team and alive; the creator's first pick with a single Awakening",
+    "zh-tw": "{char:曳尔沐}在隊且存活時全隊暴擊傷害 +20%；只有一個覺醒時優先點亮",
+    "ja": "{char:曳尔沐}が編成にいて生存中、チーム全体のクリティカルダメージ+20%。覚醒が1つだけなら優先",
+    "ko": "{char:曳尔沐}가 파티에 있고 생존 중이면 파티 전체 치명 피해 +20%. 각성이 하나뿐이면 우선",
+    "zh-cn": "{char:曳尔沐}在队且存活时全队暴击伤害 +20%；只有一个觉醒时优先点亮"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "gain",
+   "at": 763,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "en": "with Awakening 3: 40% CRIT DMG, about +13.6% to the team",
+    "zh-tw": "搭配覺醒 3：吃滿 40% 暴擊傷害，團隊提升約 13.6%",
+    "ja": "覚醒3と組み合わせ：クリティカルダメージ40%、チーム全体約+13.6%",
+    "ko": "각성 3과 함께: 치명 피해 40%, 파티 전체 약 +13.6%",
+    "zh-cn": "搭配觉醒 3：吃满 40% 暴击伤害，团队提升约 13.6%"
+   },
+   "cond": {
+    "en": "the team gets +10% CRIT DMG per Optical Illusion stack spent before the Ultimate; reaching Medium Connection gives 1 stack and Awakening 3 adds 3 on reaching Strong Connection, exactly the cap of 4",
+    "zh-tw": "大招後依釋放前累計消耗的「錯視幻覺」層數，每層全隊暴傷 +10%；弱升中等信號得 1 層，覺醒 3 由中等升強信號再得 3 層，剛好達到 4 層上限",
+    "ja": "終結前に消費した「錯視」1スタックにつきチーム全体のクリティカルダメージ+10%。「電波：中」で1スタック、覚醒3で「電波：強」になると3スタック追加、ちょうど上限4",
+    "ko": "울티메이트 전에 소비한 「착시적 환각」 1중첩마다 파티 전체 치명 피해 +10%. 「중간 신호」에서 1중첩, 각성 3으로 「강한 신호」가 되면 3중첩 추가, 딱 최대 4",
+    "zh-cn": "大招后依释放前累计消耗的「错视幻觉」层数，每层全队暴伤 +10%；弱升中等信号得 1 层，觉醒 3 由中等升强信号再得 3 层，刚好达到 4 层上限"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "gain",
+   "at": 801,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "about +6.5% to her own damage",
+    "zh-tw": "個人傷害提升約 6.5%",
+    "ja": "自身のダメージ約+6.5%",
+    "ko": "자신의 피해 약 +6.5%",
+    "zh-cn": "个人伤害提升约 6.5%"
+   },
+   "cond": {
+    "en": "from the skill levels; its main value is that her Support Skill or second Skill at Weak Connection jumps straight to Strong Connection and the third Skill can follow at once, skipping the Basic Attack string, which shortens the rotation so she finishes her support faster",
+    "zh-tw": "來自技能等級提升；這一效果最大的價值是援護技或第二種變軌技能在弱信號時直接強化到強信號，並可立即釋放第三種變軌技能，省去普攻 A3 的流程，縮短軸長，讓{char:曳尔沐}更快完成輔助流程",
+    "ja": "スキルレベル上昇による。最大の価値は、「電波：弱」でサポートスキルか2段目のスキルを使うと直接「電波：強」になり、すぐ3段目のスキルを撃てること。通常攻撃3段を省いてローテーションが短くなり、サポートを早く終えられる",
+    "ko": "스킬 레벨 상승분. 가장 큰 가치는 「약한 신호」에서 서포트 스킬이나 두 번째 스킬을 쓰면 곧바로 「강한 신호」가 되고 바로 세 번째 스킬을 쓸 수 있다는 점이다. 일반 공격 3타를 생략해 로테이션이 짧아지고 지원을 더 빨리 끝낸다",
+    "zh-cn": "来自技能等级提升；这一效果最大的价值是援护技或第二种变轨技能在弱信号时直接强化到强信号，并可立即释放第三种变轨技能，省去普攻 A3 的流程，缩短轴长，让{char:曳尔沐}更快完成辅助流程"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "gain",
+   "at": 897,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "about +15% to the team in practice",
+    "zh-tw": "全隊實際提升約 15%",
+    "ja": "チーム全体で実質約+15%",
+    "ko": "파티 전체 실질 약 +15%",
+    "zh-cn": "全队实际提升约 15%"
+   },
+   "cond": {
+    "en": "the team ignores 12% of all RES while she is in the team and alive, counted against enemies of differing RES; her third Skill also adds a hit when it spends Optical Illusion stacks",
+    "zh-tw": "{char:曳尔沐}在隊且存活時全隊無視 12% 全屬性抗性，按面對不同抗性敵人計算；第三種變軌技能消耗「錯視幻覺」時還會額外造成一次傷害",
+    "ja": "{char:曳尔沐}が編成にいて生存中、チーム全体が全属性耐性12%無視。耐性の異なる敵を相手にした場合。3段目のスキルは「錯視」を消費すると追加で1回ダメージ",
+    "ko": "{char:曳尔沐}가 파티에 있고 생존 중이면 파티 전체가 모든 속성 저항 12% 무시, 저항이 다른 적들을 상대로 계산. 세 번째 스킬은 「착시적 환각」을 소비하면 한 번 더 피해",
+    "zh-cn": "{char:曳尔沐}在队且存活时全队无视 12% 全属性抗性，按面对不同抗性敌人计算；第三种变轨技能消耗「错视幻觉」时还会额外造成一次伤害"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "pull",
+   "at": 911,
+   "text": {
+    "en": "Awakening order: with one, if you value team support, Awakening 4 for a steady 20% team CRIT DMG, or Awakening 5 for teams that need a quick double Esper Cycle at the start; with two, 1 and 3, up to 40% team CRIT DMG; with three, for support, 1, 3 and 4 for 60%. Awakening 2 is mostly her own damage, 5 is a one-off opening effect that matters only in specific teams, and 6 adds little because her follow-up attacks are a small share of damage; if you build her for damage, choose to suit yourself.",
+    "zh-tw": "覺醒順序：只有 1 個覺醒時，重團隊輔助可考慮 4 覺，穩定給全隊 20% 暴傷；有特定配隊需求也可考慮 5 覺，應對開局要快速完成雙環合啟動的陣容。2 個覺醒推薦 1 覺 + 3 覺，最高給全隊 40% 暴傷。3 個覺醒主打輔助可點 1 + 3 + 4 覺，暴傷拐力來到 60%。2 覺的提升更多集中在個人輸出；5 覺是一次性的啟動效果，只在特定配隊明顯；6 覺因協同攻擊整體傷害佔比不高，提升也不算大；想主打輸出可依個人情況靈活選擇。",
+    "ja": "覚醒の順：1つならチームのサポート重視で、クリティカルダメージ+20%が安定する覚醒4、または開幕に素早く連環を2回起こしたい編成向けに覚醒5。2つなら1と3で最大40%。3つでサポート重視なら1、3、4で60%。覚醒2は主に自身の火力、5は開幕だけの一度きりの効果で特定の編成でのみ目立ち、6は追撃のダメージ比率が小さいため伸びも小さい。火力型にするなら好みで選んでよい。",
+    "ko": "각성 순서: 하나면 파티 지원을 중시할 경우 파티 치명 피해 +20%가 안정적인 각성 4, 또는 시작할 때 사이클 두 번을 빨리 일으켜야 하는 파티라면 각성 5. 둘이면 1과 3으로 최대 40%. 셋이고 지원 위주라면 1, 3, 4로 60%. 각성 2는 주로 자신의 딜, 5는 시작 시 한 번뿐인 효과로 특정 파티에서만 두드러지고, 6은 추가 공격의 피해 비중이 작아 상승도 작다. 딜러로 키운다면 취향대로 골라도 된다.",
+    "zh-cn": "觉醒顺序：只有 1 个觉醒时，重团队辅助可考虑 4 觉，稳定给全队 20% 暴伤；有特定配队需求也可考虑 5 觉，应对开局要快速完成双环合启动的阵容。2 个觉醒推荐 1 觉 + 3 觉，最高给全队 40% 暴伤。3 个觉醒主打辅助可点 1 + 3 + 4 觉，暴伤拐力来到 60%。2 觉的提升更多集中在个人输出；5 觉是一次性的启动效果，只在特定配队明显；6 觉因协同攻击整体伤害占比不高，提升也不算大；想主打输出可依个人情况灵活选择。"
+   }
+  },
+  {
+   "source": "mengxuan-elyms",
+   "kind": "pull",
+   "at": 951,
+   "text": {
+    "en": "For value and versatility, Awakening 0 or 3 with her signature Arc at Ascension 1; beyond that, put more into the Arc, since in theory Awakening 3 with the Arc at Ascension 5 beats Awakening 6 with the Arc at Ascension 1 or 2: the Arc gives so much support value.",
+    "zh-tw": "兼顧性價比與泛用性，推薦 0+1 或 3+1；若要繼續補金，更建議梭哈弧盤，因為 3+5 從理論上講高於 6+1 或 6+2，畢竟弧盤給的輔助價值實在太多。",
+    "ja": "コスパと汎用性なら覚醒0か3に専用弧盤1段階。さらに引くなら弧盤に注ぎ込むのがよい。理論上、覚醒3＋弧盤5段階は覚醒6＋弧盤1段階や2段階を上回る。弧盤のサポート価値がそれだけ大きいため。",
+    "ko": "가성비와 범용성이라면 각성 0이나 3에 전용 아크 1단계. 더 뽑는다면 아크에 몰아주는 것이 낫다. 이론상 각성 3＋아크 5단계가 각성 6＋아크 1단계나 2단계보다 높다. 아크의 지원 가치가 그만큼 크기 때문이다.",
+    "zh-cn": "兼顾性价比与泛用性，推荐 0+1 或 3+1；若要继续补金，更建议梭哈弧盘，因为 3+5 从理论上讲高于 6+1 或 6+2，毕竟弧盘给的辅助价值实在太多。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "play",
+   "at": 137,
+   "text": {
+    "en": "In the Ultimate state, an enemy marked as executable (below 15% HP; bosses only at full Awakening, which his panel lists under Resonance 6, and below 5%) dies to a heavy attack (hold Basic Attack), and each execution extends the state by 2 s.",
+    "zh-tw": "大招特殊狀態下，血條下出現斬殺標記的敵人（生命值低於 15%；Boss 要滿覺醒（面板列在共鳴 6）且低於 5% 才行）用重擊（長按普攻）就能直接斬殺，每次斬殺讓狀態延長 2 秒。",
+    "ja": "終結の特殊状態では、処刑マークの付いた敵（HP15%未満。ボスは完凸（パネルでは共鳴6の効果）かつ5%未満のみ）を重撃（通常攻撃長押し）で処刑でき、処刑ごとに状態が2秒延びる。",
+    "ko": "울티메이트 특수 상태에서 처형 표시가 붙은 적(생명력 15% 미만, 보스는 풀각성(패널에서는 공명 6 효과)이고 5% 미만일 때만)은 강공격(일반 공격 길게 누르기)으로 처형할 수 있고, 처형할 때마다 상태가 2초 늘어난다.",
+    "zh-cn": "大招特殊状态下，血条下出现斩杀标记的敌人（生命值低于 15%；Boss 要满觉醒（面板列在共鸣 6）且低于 5% 才行）用重击（长按普攻）就能直接斩杀，每次斩杀让状态延长 2 秒。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "reason",
+   "topic": "play",
+   "at": 432,
+   "text": {
+    "en": "Bring Exe in on his Support Skill as the team sets off Nova: by Passive 1 his rating jumps from below SS straight to SS, and at SS or SSS his hits refill Frames fast enough to keep summoning clones; built up slowly by attacking, the rating rises only slowly.",
+    "zh-tw": "Exe 要用援護技在隊伍觸發黯星時進場：依被動 1，評分低於 SS 會直接變成 SS，處於 SS 或 SSS 時攻擊回復的幀數夠快，能一直召喚影子；靠慢慢攻擊累積，評分漲得很慢。",
+    "ja": "Exeはチームが暗星を起こすタイミングでサポートスキルで登場させる：パッシブ1で評価がSS未満から直接SSになり、SSかSSSなら攻撃で回復するフレームが多く、分身を出し続けられる。攻撃だけで評価を上げるのは遅い。",
+    "ko": "Exe는 파티가 노바를 일으킬 때 서포트 스킬로 등장시킨다. 패시브 1로 평가가 SS 미만에서 곧바로 SS가 되고, SS나 SSS에서는 공격으로 회복하는 프레임이 많아 분신을 계속 소환할 수 있다. 공격만으로 평가를 올리면 아주 느리다.",
+    "zh-cn": "Exe 要用援护技在队伍触发黯星时进场：依被动 1，评分低于 SS 会直接变成 SS，处于 SS 或 SSS 时攻击回复的帧数够快，能一直召唤影子；靠慢慢攻击累积，评分涨得很慢。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "reason",
+   "topic": "team:@1044",
+   "at": 477,
+   "text": {
+    "en": "Exe's summon DMG bonus (up to 4 stacks of 2.5%) takes only 2 stacks from each character, so he needs a teammate with summon damage for the other 2: {char:黑羽}'s bird, {char:伊洛伊}'s lambs, {char:阿德勒}'s Ultimate, {char:卡厄斯}'s hounds, {char:娜娜莉}'s helper after her Ultimate and {char:哈尼娅}'s ensemble all count.",
+    "zh-tw": "Exe 的召喚物增傷 Buff（最多 4 層、每層 2.5%）每個角色只能疊 2 層，他自己疊 2 層，剩下 2 層要靠有召喚物傷害的隊友：{char:黑羽}的失樂鳥、{char:伊洛伊}的小羊、{char:阿德勒}的大招、{char:卡厄斯}的獵犬、{char:娜娜莉}開大後的副手、{char:哈尼娅}的合奏都可以。",
+    "ja": "Exeの召喚物ダメージアップ（最大4スタック、1スタック2.5%）は1キャラにつき2スタックまでで、Exe自身が2スタック、残り2スタックは召喚物ダメージを持つ味方が要る：{char:黑羽}の失楽鳥、{char:伊洛伊}の子羊、{char:阿德勒}の終結、{char:卡厄斯}の猟犬、{char:娜娜莉}の終結後の助手、{char:哈尼娅}の合奏が該当する。",
+    "ko": "Exe의 소환물 피해 증가(최대 4중첩, 중첩당 2.5%)는 캐릭터당 2중첩까지라 Exe가 2중첩, 나머지 2중첩은 소환물 피해를 주는 아군이 필요하다. {char:黑羽}의 실락조, {char:伊洛伊}의 양, {char:阿德勒}의 울티메이트, {char:卡厄斯}의 사냥개, {char:娜娜莉}의 울티메이트 후 조수, {char:哈尼娅}의 합주가 모두 된다.",
+    "zh-cn": "Exe 的召唤物增伤 Buff（最多 4 层、每层 2.5%）每个角色只能叠 2 层，他自己叠 2 层，剩下 2 层要靠有召唤物伤害的队友：{char:黑羽}的失乐鸟、{char:伊洛伊}的小羊、{char:阿德勒}的大招、{char:卡厄斯}的猎犬、{char:娜娜莉}开大后的副手、{char:哈尼娅}的合奏都可以。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "rotation",
+   "team": "@1044",
+   "at": 594,
+   "steps": [
+    {
+     "who": "早雾",
+     "do": "技能>大招",
+     "note": {
+      "en": "Exe starts at rating B; ignore it",
+      "zh-tw": "開場 Exe 評分是 B，不用管",
+      "ja": "開始時のExeの評価はBだが気にしない",
+      "ko": "시작 시 Exe의 평가는 B지만 신경 쓰지 않는다",
+      "zh-cn": "开场 Exe 评分是 B，不用管"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招>长按普攻>普攻",
+     "note": {
+      "en": "hold Basic Attack until she lands, release as she jumps up and tap it again; she then fires the floating cannons on her own",
+      "zh-tw": "長按普攻等她落地，她從地上跳起時鬆開再點一下普攻，之後她會自動打浮游炮",
+      "ja": "着地まで通常攻撃を長押しし、跳び上がったら離してもう一度押す。その後は浮遊砲を自動で撃つ",
+      "ko": "착지할 때까지 일반 공격을 길게 누르고, 뛰어오르면 떼었다가 한 번 더 누른다. 이후 부유포를 자동으로 쏜다",
+      "zh-cn": "长按普攻等她落地，她从地上跳起时松开再点一下普攻，之后她会自动打浮游炮"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "技能>大招>普攻>技能>大招",
+     "note": {
+      "en": "the Skill fills the Cycle gauge; after the first-stage Ultimate, Basic Attacks (the creator says both \"three Basic Attack hits\" and \"once the fifth hit is done the Skill lights up\"), then the Skill and the second-stage Ultimate",
+      "zh-tw": "技能打滿環合值；一段大招後打普攻（創作者先說「打出三段普攻」，後說「普攻 5 一打完技能就亮了」），再放技能與二段大招",
+      "ja": "スキルで連環値を満たす。1段目の終結の後に通常攻撃（投稿者は「通常攻撃3段」とも「5段目を打ち終えるとスキルが光る」とも言う）、それからスキルと2段目の終結",
+      "ko": "스킬로 사이클 게이지를 채운다. 1단 울티메이트 후 일반 공격(제작자는 \"일반 공격 3타\"라고도, \"5타를 치면 스킬이 켜진다\"고도 말한다), 이어서 스킬과 2단 울티메이트",
+      "zh-cn": "技能打满环合值；一段大招后打普攻（创作者先说「打出三段普攻」，后说「普攻 5 一打完技能就亮了」），再放技能与二段大招"
+     }
+    },
+    {
+     "who": "Exe",
+     "do": "援护技>技能>大招>普攻>技能>普攻>技能>普攻",
+     "note": {
+      "en": "the Support Skill sets off Nova and lifts the rating from B to SS with the 4 DMG bonus stacks already full; Skill first so its cooldown starts, then the Ultimate, whose clones cut that cooldown; keep up Basic Attack strings and use the Skill each time it is ready, about three Skills a round; finish filling the Cycle gauge with Basic Attacks",
+      "zh-tw": "援護技進場觸發黯星，評分從 B 到 SS，4 層增傷已疊滿；先放技能讓它進入冷卻，再開大招，影子攻擊會減技能冷卻；之後一直打普攻連段，技能好了就放，一輪大約 3 次技能；最後用普攻把環合值打滿",
+      "ja": "サポートスキルで登場して暗星を起こし、評価がBからSSへ、ダメージアップ4スタックは既に満タン。まずスキルを使ってクールタイムに入れ、次に終結、分身の攻撃がスキルのクールタイムを縮める。通常攻撃の連撃を続け、スキルが戻るたびに使い、1周で約3回。最後に通常攻撃で連環値を満たす",
+      "ko": "서포트 스킬로 등장해 노바를 일으키고 평가가 B에서 SS로, 피해 증가 4중첩은 이미 가득. 먼저 스킬을 써서 쿨타임을 돌리고 울티메이트, 분신 공격이 스킬 쿨타임을 줄인다. 일반 공격 연타를 이어가며 스킬이 돌아올 때마다 쓰고 한 바퀴에 약 3회. 마지막에 일반 공격으로 사이클 게이지를 채운다",
+      "zh-cn": "援护技进场触发黯星，评分从 B 到 SS，4 层增伤已叠满；先放技能让它进入冷却，再开大招，影子攻击会减技能冷却；之后一直打普攻连段，技能好了就放，一轮大约 3 次技能；最后用普攻把环合值打满"
+     }
+    },
+    {
+     "who": "早雾",
+     "do": "技能>大招",
+     "note": {
+      "en": "switching in after Exe sets off Scorch (Chaos and Incantation); from here every member repeats the same steps",
+      "zh-tw": "Exe 之後切入觸發濁燃（暗與咒）；之後四人照同樣手法循環",
+      "ja": "Exeの後に交代して濁燃（闇と呪）を起こす。以降は4人とも同じ手順を繰り返す",
+      "ko": "Exe 다음에 교대해 스코치(암과 주)를 일으킨다. 이후 네 명 모두 같은 순서를 반복한다",
+      "zh-cn": "Exe 之后切入触发浊燃（暗与咒）；之后四人照同样手法循环"
+     }
+    }
+   ]
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "reason",
+   "topic": "play",
+   "at": 655,
+   "text": {
+    "en": "Use the Skill before the Ultimate: the clones' attacks keep cutting its cooldown even while the Ultimate stops the clock, so it is nearly ready again when the Ultimate's attacks end.",
+    "zh-tw": "先放技能再開大招：影子攻擊敵人時會持續減技能冷卻，大招時停期間也一樣，所以大招打完時技能也差不多好了。",
+    "ja": "スキルを先に使ってから終結：分身の攻撃は終結の時間停止中もスキルのクールタイムを縮め続けるので、終結の攻撃が終わる頃にはほぼ再使用できる。",
+    "ko": "스킬을 먼저 쓰고 울티메이트를 쓴다. 분신의 공격은 울티메이트의 시간 정지 중에도 스킬 쿨타임을 계속 줄여서, 울티메이트 공격이 끝날 즈음 스킬이 거의 돌아온다.",
+    "zh-cn": "先放技能再开大招：影子攻击敌人时会持续减技能冷却，大招时停期间也一样，所以大招打完时技能也差不多好了。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "play",
+   "at": 731,
+   "text": {
+    "en": "Outside the Ultimate, Basic Attacks 1–4 build Frames and the fifth spends them; to build Frames, swap out on the fourth hit (1, 2, 3, then switch as the fourth comes out), whose hit is strong and returns more Frames.",
+    "zh-tw": "沒開大招時，前四段普攻攢幀數、第五段消耗；想攢能量就在第四段合軸（打完 1、2、3，第四段一出來就切人），傷害高、回的能量也多。",
+    "ja": "終結外では通常攻撃1〜4段目がフレームを溜め、5段目が消費する。溜めたいなら4段目で交代する（1、2、3と打ち、4段目が出たら交代）。ダメージが高くフレームの回復も多い。",
+    "ko": "울티메이트가 아닐 때는 일반 공격 1~4타가 프레임을 모으고 5타가 소모한다. 모으려면 4타에서 교대한다(1, 2, 3 후 4타가 나오면 교대). 피해가 높고 프레임도 많이 회복한다.",
+    "zh-cn": "没开大招时，前四段普攻攒帧数、第五段消耗；想攒能量就在第四段合轴（打完 1、2、3，第四段一出来就切人），伤害高、回的能量也多。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "play",
+   "at": 755,
+   "text": {
+    "en": "The Skill lights up only when Exe has more than 50 Frames, enough for it to summon all 5 clones.",
+    "zh-tw": "技能只在幀數高於 50 點、足夠召喚滿 5 個影子時才會亮起。",
+    "ja": "スキルはフレームが50を超え、分身5体をすべて出せるときにだけ光る。",
+    "ko": "스킬은 프레임이 50을 넘어 분신 5개를 모두 소환할 수 있을 때만 빛난다.",
+    "zh-cn": "技能只在帧数高于 50 点、足够召唤满 5 个影子时才会亮起。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "build",
+   "at": 766,
+   "text": {
+    "en": "Unlock Passive 1 and Passive 2 first. Basic Attack, Skill and Ultimate to level 10; the Support Skill at level 6, raise it or not as you like.",
+    "zh-tw": "被動 1 與被動 2 優先升級。普通攻擊、變軌技能、極軌終結升到 10 級；援護技 6 級，可升可不升。",
+    "ja": "パッシブ1とパッシブ2を優先。通常攻撃、バイレールスキル、EXレール終結はレベル10、サポートスキルはレベル6で、上げても上げなくてもよい。",
+    "ko": "패시브 1과 패시브 2를 먼저 올린다. 일반 공격, 바이레일 스킬, 울티메이트는 10레벨, 서포트 스킬은 6레벨로 올려도 되고 안 올려도 된다.",
+    "zh-cn": "被动 1 与被动 2 优先升级。普通攻击、变轨技能、极轨终结升到 10 级；援护技 6 级，可升可不升。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "reason",
+   "topic": "build",
+   "at": 780,
+   "text": {
+    "en": "Passive 1 raises the rating on the Support Skill entry and Passive 2 cuts the Skill's cooldown and stacks the DMG bonus; the Ultimate's multiplier is over 1000% and the Skill's over 500%, the clones scale with the Basic Attack level and you use Basic Attack strings often during the Ultimate, while the Support Skill's multiplier is low.",
+    "zh-tw": "被動 1 讓援護技進場後評分直接升級，被動 2 減技能冷卻、也能疊增傷 Buff；大招倍率 1000% 多、技能 500% 多，影子倍率吃普攻等級，大招期間也要常打普攻連段；援護技倍率較低。",
+    "ja": "パッシブ1はサポートスキルで登場した後に評価を直接上げ、パッシブ2はスキルのクールタイム短縮とダメージアップのスタックを担う。終結の倍率は1000%超、スキルは500%超、分身の倍率は通常攻撃のレベルに依存し、終結中も通常攻撃の連撃をよく使う。サポートスキルは倍率が低い。",
+    "ko": "패시브 1은 서포트 스킬 등장 후 평가를 바로 올리고, 패시브 2는 스킬 쿨타임을 줄이고 피해 증가를 중첩시킨다. 울티메이트 배율은 1000% 이상, 스킬은 500% 이상이고, 분신 배율은 일반 공격 레벨을 따르며 울티메이트 중에도 일반 공격 연타를 자주 쓴다. 서포트 스킬은 배율이 낮다.",
+    "zh-cn": "被动 1 让援护技进场后评分直接升级，被动 2 减技能冷却、也能叠增伤 Buff；大招倍率 1000% 多、技能 500% 多，影子倍率吃普攻等级，大招期间也要常打普攻连段；援护技倍率较低。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "虚线彼方"
+   },
+   "value": {
+    "en": "16696 damage",
+    "zh-tw": "傷害 16696",
+    "ja": "ダメージ16696",
+    "ko": "피해 16696",
+    "zh-cn": "伤害 16696"
+   },
+   "cond": {
+    "en": "the first clone hit after the Ultimate animation (Support Skill entry, Skill, then Ultimate), each Arc with the opposite CRIT main stat on the cartridges; the best, because it raises summon damage",
+    "zh-tw": "援護技進場、先技能再開大，大招動畫結束後第一個影子的傷害；各弧盤搭配相應的卡帶暴擊主詞條；專武能提高召喚物傷害，表現最好",
+    "ja": "サポートスキルで登場し、スキル、終結の順に使い、終結の演出後の最初の分身の一撃。各弧盤に合わせてカートリッジのクリティカル系メインを選択。専用弧盤は召喚物ダメージを上げるため最も良い",
+    "ko": "서포트 스킬 등장 후 스킬, 울티메이트 순으로 쓰고 울티메이트 연출 후 첫 분신 일격. 각 아크에 맞춰 카트리지 치명 주 옵션을 선택. 전용 아크는 소환물 피해를 올려 가장 좋다",
+    "zh-cn": "援护技进场、先技能再开大，大招动画结束后第一个影子的伤害；各弧盘搭配相应的卡带暴击主词条；专武能提高召唤物伤害，表现最好"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "远行者之声"
+   },
+   "value": {
+    "en": "14629 damage",
+    "zh-tw": "傷害 14629",
+    "ja": "ダメージ14629",
+    "ko": "피해 14629",
+    "zh-cn": "伤害 14629"
+   },
+   "cond": {
+    "en": "same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "與{arc:虚线彼方}（16696）同一測試",
+    "ja": "{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "{arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "预备备"
+   },
+   "value": {
+    "en": "14137 damage",
+    "zh-tw": "傷害 14137",
+    "ja": "ダメージ14137",
+    "ko": "피해 14137",
+    "zh-cn": "伤害 14137"
+   },
+   "cond": {
+    "en": "same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "與{arc:虚线彼方}（16696）同一測試",
+    "ja": "{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "{arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "不屈之绵"
+   },
+   "value": {
+    "en": "12223 damage",
+    "zh-tw": "傷害 12223",
+    "ja": "ダメージ12223",
+    "ko": "피해 12223",
+    "zh-cn": "伤害 12223"
+   },
+   "cond": {
+    "en": "same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "與{arc:虚线彼方}（16696）同一測試",
+    "ja": "{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "{arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "焰魂狂飙"
+   },
+   "value": {
+    "en": "11426 damage",
+    "zh-tw": "傷害 11426",
+    "ja": "ダメージ11426",
+    "ko": "피해 11426",
+    "zh-cn": "伤害 11426"
+   },
+   "cond": {
+    "en": "same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "與{arc:虚线彼方}（16696）同一測試",
+    "ja": "{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "{arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "鲸之歌"
+   },
+   "value": {
+    "en": "11065 damage",
+    "zh-tw": "傷害 11065",
+    "ja": "ダメージ11065",
+    "ko": "피해 11065",
+    "zh-cn": "伤害 11065"
+   },
+   "cond": {
+    "en": "same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "與{arc:虚线彼方}（16696）同一測試",
+    "ja": "{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "{arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "「银河暂留」"
+   },
+   "value": {
+    "en": "10603 damage",
+    "zh-tw": "傷害 10603",
+    "ja": "ダメージ10603",
+    "ko": "피해 10603",
+    "zh-cn": "伤害 10603"
+   },
+   "cond": {
+    "en": "same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "與{arc:虚线彼方}（16696）同一測試",
+    "ja": "{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "{arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "拔刀"
+   },
+   "value": {
+    "en": "10250 damage",
+    "zh-tw": "傷害 10250",
+    "ja": "ダメージ10250",
+    "ko": "피해 10250",
+    "zh-cn": "伤害 10250"
+   },
+   "cond": {
+    "en": "A-rank; same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "A 級；與{arc:虚线彼方}（16696）同一測試",
+    "ja": "Aランク。{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "A급. {arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "A 级；与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 820,
+   "item": {
+    "arc": "欧拉欧拉！"
+   },
+   "value": {
+    "en": "10250 damage",
+    "zh-tw": "傷害 10250",
+    "ja": "ダメージ10250",
+    "ko": "피해 10250",
+    "zh-cn": "伤害 10250"
+   },
+   "cond": {
+    "en": "A-rank; same test hit as {arc:虚线彼方} (16696)",
+    "zh-tw": "A 級；與{arc:虚线彼方}（16696）同一測試",
+    "ja": "Aランク。{arc:虚线彼方}（16696）と同じテスト",
+    "ko": "A급. {arc:虚线彼方}(16696)와 같은 테스트",
+    "zh-cn": "A 级；与{arc:虚线彼方}（16696）同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "build",
+   "at": 822,
+   "text": {
+    "en": "Match the cartridge main stat to the Arc: an Arc that gives CRIT Rate takes a CRIT DMG main stat; an Arc that gives ATK or CRIT DMG takes a CRIT Rate main stat.",
+    "zh-tw": "卡帶主詞條看弧盤搭配：弧盤加暴擊率就帶暴擊傷害主詞條；弧盤加攻擊力或暴擊傷害就帶暴擊率主詞條。",
+    "ja": "カートリッジのメインは弧盤に合わせる：弧盤がクリティカル率ならメインはクリティカルダメージ、弧盤が攻撃力かクリティカルダメージならメインはクリティカル率。",
+    "ko": "카트리지 주 옵션은 아크에 맞춘다. 아크가 치명 확률을 주면 치명 피해 주 옵션, 공격력이나 치명 피해를 주면 치명 확률 주 옵션.",
+    "zh-cn": "卡带主词条看弧盘搭配：弧盘加暴击率就带暴击伤害主词条；弧盘加攻击力或暴击伤害就带暴击率主词条。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "build",
+   "at": 840,
+   "text": {
+    "en": "Cartridge set: {cart:迪亚波罗斯}, which greatly raises Exe's Chaos damage; preferred drive Type III (CRIT Rate +32%). Main stat: CRIT Rate (first), CRIT DMG, Chaos DMG or ATK; sub-stats: CRIT Rate, CRIT DMG, DMG Bonus and ATK.",
+    "zh-tw": "卡帶套裝選{cart:迪亚波罗斯}，大幅提高 Exe 的暗屬性傷害；偏好驅動 III 型（暴擊率增加 32%）。主詞條：暴擊率（優先）／暴擊傷害／暗屬性／攻擊；副詞條：暴擊率、暴擊傷害、傷害增加、攻擊力。",
+    "ja": "カートリッジは{cart:迪亚波罗斯}で、Exeの闇ダメージを大きく上げる。優先ドライブはIII型（クリティカル率+32%）。メイン：クリティカル率（優先）、クリティカルダメージ、闇属性、攻撃力。サブ：クリティカル率、クリティカルダメージ、ダメージアップ、攻撃力。",
+    "ko": "카트리지 세트는 {cart:迪亚波罗斯}로 Exe의 암속성 피해를 크게 올린다. 선호 드라이브는 III형(치명 확률 +32%). 주 옵션: 치명 확률(우선), 치명 피해, 암속성, 공격력. 부 옵션: 치명 확률, 치명 피해, 피해 증가, 공격력.",
+    "zh-cn": "卡带套装选{cart:迪亚波罗斯}，大幅提高 Exe 的暗属性伤害；偏好驱动 III 型（暴击率增加 32%）。主词条：暴击率（优先）／暴击伤害／暗属性／攻击；副词条：暴击率、暴击伤害、伤害增加、攻击力。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "build",
+   "at": 855,
+   "text": {
+    "en": "With {arc:虚线彼方} and a Beyond the Rails buff (team ignores 20% DEF; 20% RES ignored for 20 s after an Ultimate), the test clone hit was 16696 with a CRIT Rate main stat, 21233 CRIT DMG, 22040 Chaos DMG and 20157 ATK; CRIT Rate is lower but still recommended with the signature Arc, for steadier damage.",
+    "zh-tw": "使用{arc:虚线彼方}、帶軌外 BUFF（全隊無視 20% 防禦；放大招後無視 20% 全屬性抗性 20 秒）時，影子測試傷害：主詞條暴擊率 16696、暴擊傷害 21233、暗屬性 22040、攻擊 20157；暴擊率傷害雖較低，用專武時仍建議帶暴擊率主詞條，傷害更穩定。",
+    "ja": "{arc:虚线彼方}と軌道外のバフ（チームが防御20%無視、終結後20秒間全耐性20%無視）での分身テスト：メインがクリティカル率16696、クリティカルダメージ21233、闇属性22040、攻撃力20157。クリティカル率は低めだが、専用弧盤ならダメージが安定するのでクリティカル率メインを推奨。",
+    "ko": "{arc:虚线彼方}와 궤도 너머 버프(파티 방어 20% 무시, 울티메이트 후 20초간 전 속성 저항 20% 무시)에서 분신 테스트: 주 옵션 치명 확률 16696, 치명 피해 21233, 암속성 22040, 공격력 20157. 치명 확률은 더 낮지만 전용 아크라면 피해가 안정적이라 치명 확률 주 옵션을 추천한다.",
+    "zh-cn": "使用{arc:虚线彼方}、带轨外 BUFF（全队无视 20% 防御；放大招后无视 20% 全属性抗性 20 秒）时，影子测试伤害：主词条暴击率 16696、暴击伤害 21233、暗属性 22040、攻击 20157；暴击率伤害虽较低，用专武时仍建议带暴击率主词条，伤害更稳定。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 875,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "en": "test clone hit 18732 (Awakening 0: 16000-odd)",
+    "zh-tw": "測試影子傷害 18732（0 覺時 16000 多）",
+    "ja": "テストの分身の一撃18732（覚醒0では16000強）",
+    "ko": "테스트 분신 일격 18732(각성 0에서는 16000대)",
+    "zh-cn": "测试影子伤害 18732（0 觉时 16000 多）"
+   },
+   "cond": {
+    "en": "Chaos DMG up at rating SS or above; the first clone hit after the Ultimate on a Lv.90 boss",
+    "zh-tw": "評分 SS 以上時暗屬性傷害提高；開大後第一下影子打 Lv.90 Boss",
+    "ja": "評価SS以上で闇ダメージアップ。終結後最初の分身の一撃、Lv.90ボス相手",
+    "ko": "평가 SS 이상일 때 암속성 피해 증가. 울티메이트 후 첫 분신 일격, Lv.90 보스 대상",
+    "zh-cn": "评分 SS 以上时暗属性伤害提高；开大后第一下影子打 Lv.90 Boss"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 885,
+   "item": {
+    "awakening": 2
+   },
+   "value": {
+    "en": "test clone hit 17924 (Awakening 0: 16000-odd)",
+    "zh-tw": "測試影子傷害 17924（0 覺時 16000 多）",
+    "ja": "テストの分身の一撃17924（覚醒0では16000強）",
+    "ko": "테스트 분신 일격 17924(각성 0에서는 16000대)",
+    "zh-cn": "测试影子伤害 17924（0 觉时 16000 多）"
+   },
+   "cond": {
+    "en": "ATK by rating, +20% at SS; same test hit",
+    "zh-tw": "依評分加攻擊力，SS 時 +20%；同一測試",
+    "ja": "評価に応じて攻撃力アップ、SSで+20%。同じテスト",
+    "ko": "평가에 따라 공격력 증가, SS에서 +20%. 같은 테스트",
+    "zh-cn": "依评分加攻击力，SS 时 +20%；同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 892,
+   "item": {
+    "awakening": 3
+   },
+   "value": {
+    "en": "test clone hit 18213 (Awakening 0: 16000-odd)",
+    "zh-tw": "測試影子傷害 18213（0 覺時 16000 多）",
+    "ja": "テストの分身の一撃18213（覚醒0では16000強）",
+    "ko": "테스트 분신 일격 18213(각성 0에서는 16000대)",
+    "zh-cn": "测试影子伤害 18213（0 觉时 16000 多）"
+   },
+   "cond": {
+    "en": "the Skill pulls enemies together and lowers their Chaos RES; same test hit; the creator's pick against groups",
+    "zh-tw": "技能可以聚怪並降低敵人暗屬性抗性；同一測試；作者推薦對群使用",
+    "ja": "スキルが敵を集め、闇耐性を下げる。同じテスト。投稿者は対多数に推奨",
+    "ko": "스킬이 적을 모으고 암속성 저항을 낮춘다. 같은 테스트. 제작자는 다수전에 추천",
+    "zh-cn": "技能可以聚怪并降低敌人暗属性抗性；同一测试；作者推荐对群使用"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 970,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "test clone hit 20768 (Awakening 0: 16000-odd); {char:伊洛伊}'s lamb hit 3320 → 3518, {char:黑羽}'s bird 13387 → 14166",
+    "zh-tw": "測試影子傷害 20768（0 覺時 16000 多）；{char:伊洛伊}小羊 3320 → 3518，{char:黑羽}失樂鳥 13387 → 14166",
+    "ja": "テストの分身の一撃20768（覚醒0では16000強）。{char:伊洛伊}の子羊3320 → 3518、{char:黑羽}の失楽鳥13387 → 14166",
+    "ko": "테스트 분신 일격 20768(각성 0에서는 16000대). {char:伊洛伊}의 양 3320 → 3518, {char:黑羽}의 실락조 13387 → 14166",
+    "zh-cn": "测试影子伤害 20768（0 觉时 16000 多）；{char:伊洛伊}小羊 3320 → 3518，{char:黑羽}失乐鸟 13387 → 14166"
+   },
+   "cond": {
+    "en": "summon damage on the field up, teammates' summons included, and clones deal extra; same test hit",
+    "zh-tw": "場上召喚物傷害提高，隊友的召喚物也算，影子傷害再額外提高；同一測試",
+    "ja": "場の召喚物ダメージアップ（味方の召喚物も含む）、分身はさらにアップ。同じテスト",
+    "ko": "필드 소환물 피해 증가(아군 소환물 포함), 분신은 추가로 증가. 같은 테스트",
+    "zh-cn": "场上召唤物伤害提高，队友的召唤物也算，影子伤害再额外提高；同一测试"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 973,
+   "item": {
+    "awakening": 5
+   },
+   "value": {
+    "en": "an extra 1163 hit when a clone vanishes",
+    "zh-tw": "影子消失時額外造成 1163 傷害",
+    "ja": "分身が消えるとき追加で1163",
+    "ko": "분신이 사라질 때 추가 1163",
+    "zh-cn": "影子消失时额外造成 1163 伤害"
+   },
+   "cond": {
+    "en": "in the Ultimate state; next to a Basic Attack hit of 3663 and its clone's 6996",
+    "zh-tw": "大招狀態期間；對照一段普攻 3663、其影子 6996",
+    "ja": "終結の状態中。通常攻撃1段3663、その分身6996との比較",
+    "ko": "울티메이트 상태 중. 일반 공격 1타 3663, 그 분신 6996과 비교",
+    "zh-cn": "大招状态期间；对照一段普攻 3663、其影子 6996"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "gain",
+   "at": 991,
+   "item": {
+    "awakening": 6
+   },
+   "value": {
+    "en": "the rating rises fast during the Ultimate and SSS is easy to reach",
+    "zh-tw": "大招期間評分漲得很快，很容易達到 SSS",
+    "ja": "終結中に評価が素早く上がり、SSSに届きやすい",
+    "ko": "울티메이트 중 평가가 빠르게 올라 SSS에 쉽게 도달한다",
+    "zh-cn": "大招期间评分涨得很快，很容易达到 SSS"
+   },
+   "cond": {
+    "en": "heals on gaining Frames; spending Frames (each clone) raises the rating",
+    "zh-tw": "獲得幀數時回血；消耗幀數（出現影子）時漲評分",
+    "ja": "フレーム獲得で回復、フレーム消費（分身の出現）で評価が上がる",
+    "ko": "프레임 획득 시 회복, 프레임 소모(분신 등장) 시 평가 상승",
+    "zh-cn": "获得帧数时回血；消耗帧数（出现影子）时涨评分"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "pull",
+   "at": 1032,
+   "text": {
+    "en": "With a single Awakening: Awakening 1 or 4 against a single target, Awakening 3 against groups.",
+    "zh-tw": "只有一個覺醒時：對單用覺醒 1 或覺醒 4，對群用覺醒 3。",
+    "ja": "覚醒が1つだけなら：単体相手は覚醒1か覚醒4、多数相手は覚醒3。",
+    "ko": "각성이 하나뿐이면: 단일 대상에는 각성 1이나 각성 4, 다수에는 각성 3.",
+    "zh-cn": "只有一个觉醒时：对单用觉醒 1 或觉醒 4，对群用觉醒 3。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "pull",
+   "at": 1039,
+   "text": {
+    "en": "Awakening priority: 1/4 > 3 > 2 > 6 > 5, from an opener with the guide's team at each single Awakening, comparing the boss HP and time left.",
+    "zh-tw": "覺醒優先級：1/4 > 3 > 2 > 6 > 5，依據是用實戰隊伍在各單一覺醒下打首輪啟動軸，對比敵人剩餘血量與時間。",
+    "ja": "覚醒の優先度：1/4 > 3 > 2 > 6 > 5。実戦編成で各覚醒1つずつ初回ローテーションを打ち、ボスの残りHPと時間を比べた結果。",
+    "ko": "각성 우선순위: 1/4 > 3 > 2 > 6 > 5. 실전 파티로 각성 하나씩 첫 로테이션을 돌려 보스 남은 생명력과 시간을 비교한 결과.",
+    "zh-cn": "觉醒优先级：1/4 > 3 > 2 > 6 > 5，依据是用实战队伍在各单一觉醒下打首轮启动轴，对比敌人剩余血量与时间。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "team",
+   "at": 1044,
+   "label": "",
+   "members": [
+    [
+     "Exe"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "早雾"
+    ]
+   ],
+   "note": {
+    "en": "a main DPS with three supports; the creator calls the team in his demonstration \"全员01\" (every member \"01\")",
+    "zh-tw": "三輔一的隊伍；創作者稱實戰示範的隊伍「全員01」",
+    "ja": "1アタッカー3サポートの編成。投稿者は実戦の編成を「全员01」（全員「01」）と呼ぶ",
+    "ko": "메인 딜러 하나에 서포터 셋. 제작자는 실전 시연 파티를 \"全员01\"(전원 \"01\")이라고 부른다"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "reason",
+   "topic": "team:@1044",
+   "at": 1047,
+   "text": {
+    "en": "{char:黑羽} is the core: her instant Esper Cycle sets off Nova every time, so Exe comes in at SS, gets the full DMG bonus and makes more clones.",
+    "zh-tw": "{char:黑羽}是核心角色：她的即瞬環合每次都能觸發黯星，讓 Exe 一進場就是 SS 評分，既能吃滿增傷，影子攻擊也更多。",
+    "ja": "{char:黑羽}が核：即時連環で毎回暗星を起こせるので、Exeは登場時からSS評価になり、ダメージアップを満たせて分身も増える。",
+    "ko": "{char:黑羽}가 핵심이다. 즉시 사이클로 매번 노바를 일으켜 Exe가 등장하자마자 SS 평가가 되고, 피해 증가를 가득 받으며 분신도 늘어난다.",
+    "zh-cn": "{char:黑羽}是核心角色：她的即瞬环合每次都能触发黯星，让 Exe 一进场就是 SS 评分，既能吃满增伤，影子攻击也更多。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "reason",
+   "topic": "team:@1044",
+   "at": 1060,
+   "text": {
+    "en": "{char:早雾} sets off Scorch with Exe at the end of each round, for a little more damage; {char:伊洛伊} keeps the team alive, which matters a lot in 争锋赏宴.",
+    "zh-tw": "{char:早雾}在每輪結束時能和 Exe 觸發濁燃，多一點傷害；{char:伊洛伊}負責保生存，打爭鋒賞宴時特別重要。",
+    "ja": "{char:早雾}は各周の終わりにExeと濁燃を起こし、少しダメージが増える。{char:伊洛伊}は生存担当で、争鋒賞宴では特に重要。",
+    "ko": "{char:早雾}는 매 바퀴 끝에 Exe와 스코치를 일으켜 피해를 조금 더한다. {char:伊洛伊}는 생존을 맡아 쟁봉상연에서 특히 중요하다.",
+    "zh-cn": "{char:早雾}在每轮结束时能和 Exe 触发浊燃，多一点伤害；{char:伊洛伊}负责保生存，打争锋赏宴时特别重要。"
+   }
+  },
+  {
+   "source": "laoer-exe",
+   "kind": "tip",
+   "topic": "team:@1044",
+   "at": 1068,
+   "text": {
+    "en": "Without {char:早雾}, {char:哈尼娅} can take her slot, or take {char:伊洛伊}'s instead; {char:灵可} or {char:曳尔沐} can also join the team.",
+    "zh-tw": "沒有{char:早雾}可以換成{char:哈尼娅}，或改由{char:哈尼娅}替換{char:伊洛伊}的位置；{char:灵可}或{char:曳尔沐}也可以進隊。",
+    "ja": "{char:早雾}がいなければ{char:哈尼娅}に替えるか、{char:伊洛伊}の枠を{char:哈尼娅}にしてもよい。{char:灵可}や{char:曳尔沐}も編成に入れられる。",
+    "ko": "{char:早雾}가 없으면 {char:哈尼娅}로 바꾸거나, {char:伊洛伊} 자리를 {char:哈尼娅}로 바꿔도 된다. {char:灵可}나 {char:曳尔沐}도 파티에 넣을 수 있다.",
+    "zh-cn": "没有{char:早雾}可以换成{char:哈尼娅}，或改由{char:哈尼娅}替换{char:伊洛伊}的位置；{char:灵可}或{char:曳尔沐}也可以进队。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "team",
+   "at": 128,
+   "label": "盈蓄队",
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "哈索尔"
+    ]
+   ],
+   "note": {
+    "en": "the creator's test team: {char:真红} at three Awakenings with her signature Arc (“3+1”), {char:曳尔沐} at Awakening 0 with her signature Arc (“0+1”)",
+    "zh-tw": "創作者的實測隊伍：{char:真红}三覺醒加專屬弧盤（「3+1」），{char:曳尔沐}零覺醒加專屬弧盤（「0+1」）",
+    "ja": "投稿者の検証編成：{char:真红}は覚醒3つと専用弧盤（「3+1」）、{char:曳尔沐}は覚醒0と専用弧盤（「0+1」）",
+    "ko": "제작자의 검증 파티: {char:真红}는 각성 3개와 전용 아크(\"3+1\"), {char:曳尔沐}는 각성 0과 전용 아크(\"0+1\")"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "tip",
+   "topic": "team:盈蓄队",
+   "at": 118,
+   "text": {
+    "en": "With {char:曳尔沐} in the team, {char:真红} does not strictly need the Awakening that raises Menacing Gaze to 16 stacks; the creator moves her three Awakenings to the damage ones, 1, 2 and 3.",
+    "zh-tw": "隊裡有{char:曳尔沐}時，{char:真红}不太需要把「威懾凝視」提升到 16 層的那個覺醒；創作者把她的三個覺醒改點在增傷相關的 1、2、3。",
+    "ja": "{char:曳尔沐}がいれば、{char:真红}は「見切り竜眼」を16スタックにする覚醒をあまり必要としない。投稿者は彼女の覚醒3つをダメージ系の1・2・3に振り直している。",
+    "ko": "{char:曳尔沐}가 있으면 {char:真红}는 「위압적 응시」를 16중첩으로 만드는 각성이 꼭 필요하지 않다. 제작자는 그녀의 각성 3개를 피해 관련인 1·2·3으로 바꿔 찍는다.",
+    "zh-cn": "队里有{char:曳尔沐}时，{char:真红}不太需要把「威慑凝视」提升到 16 层的那个觉醒；创作者把她的三个觉醒改点在增伤相关的 1、2、3。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "reason",
+   "topic": "team:盈蓄队",
+   "at": 198,
+   "text": {
+    "en": "In the creator's test against the Lv. 90 boss of stop 12 on the Special Route of Beyond the Rails, the team cleared in about 20 s with {char:曳尔沐} against about 27–28 s without her, which he puts at 25% less time; both runs at 100% CRIT Rate ({char:真红}'s CRIT Rate main stat plus {char:哈索尔}), so without CRIT variance.",
+    "zh-tw": "創作者在軌外之境特別路線第 12 站（Lv. 90 Boss）實測：有{char:曳尔沐}約 20 秒擊殺，沒有她約 27～28 秒，他稱用時提升 25%；兩次都是 100% 暴擊率（{char:真红}暴擊率主詞條加上{char:哈索尔}），沒有暴擊浮動的隨機性。",
+    "ja": "投稿者が軌道外領域のSpecial Route第12駅（Lv. 90のボス）で検証したところ、{char:曳尔沐}ありで約20秒、なしで約27〜28秒で撃破し、所要時間で25%の向上としている。どちらもクリティカル率100%（{char:真红}のクリティカル率メインステータスと{char:哈索尔}）で、会心のぶれはない。",
+    "ko": "제작자가 궤도 너머 Special Route 12번째 역(Lv. 90 보스)에서 검증한 결과, {char:曳尔沐}가 있으면 약 20초, 없으면 약 27~28초에 처치했고 그는 소요 시간 기준 25% 향상이라고 한다. 두 번 모두 치명 확률 100%({char:真红}의 치명 확률 주 옵션과 {char:哈索尔})라 치명타 편차가 없다.",
+    "zh-cn": "创作者在轨外之境特别路线第 12 站（Lv. 90 Boss）实测：有{char:曳尔沐}约 20 秒击杀，没有她约 27～28 秒，他称用时提升 25%；两次都是 100% 暴击率（{char:真红}暴击率主词条加上{char:哈索尔}），没有暴击浮动的随机性。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "reason",
+   "topic": "team:盈蓄队",
+   "at": 208,
+   "text": {
+    "en": "In the same test one full Ultimate of {char:真红} left the boss at about a third of its HP without {char:曳尔沐}, while with her the boss died before the first Ultimate ended: at least 30% more damage, about 30–40% by the creator's feel.",
+    "zh-tw": "同一測試中，沒有{char:曳尔沐}時{char:真红}一套大招打完 Boss 還剩約三分之一血；有她時第一套大招還沒打完 Boss 就死了：傷害提升至少 30%，創作者體感約 30%～40%。",
+    "ja": "同じ検証で、{char:曳尔沐}なしでは{char:真红}のEXレール終結1回を打ち終えてもボスのHPが約3分の1残ったが、彼女ありでは1回目の終結が終わる前に倒れた。ダメージは少なくとも30%増、投稿者の体感では約30〜40%。",
+    "ko": "같은 검증에서 {char:曳尔沐}가 없을 때는 {char:真红}의 울티메이트 한 사이클을 마쳐도 보스 생명력이 약 3분의 1 남았지만, 그녀가 있을 때는 첫 울티메이트가 끝나기 전에 보스가 쓰러졌다. 피해는 최소 30% 증가, 제작자 체감으로는 약 30~40%.",
+    "zh-cn": "同一测试中，没有{char:曳尔沐}时{char:真红}一套大招打完 Boss 还剩约三分之一血；有她时第一套大招还没打完 Boss 就死了：伤害提升至少 30%，创作者体感约 30%～40%。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "reason",
+   "topic": "team:盈蓄队",
+   "at": 249,
+   "text": {
+    "en": "Before {char:曳尔沐}, only {char:真红}'s first Ultimate easily fitted five E-skill casts and later ones sometimes fell short; with her the later Ultimates reach five as well.",
+    "zh-tw": "以前沒有{char:曳尔沐}時，{char:真红}只有第一輪大招容易打出 5 個 E 技能，之後的大招有時打不到；有她之後，後續的大招也能打出 5 個 E。",
+    "ja": "{char:曳尔沐}がいなかった頃は、{char:真红}の1回目のEXレール終結だけがEスキル5回を出しやすく、その後は届かないこともあった。彼女がいれば後の終結でもEスキルを5回出せる。",
+    "ko": "{char:曳尔沐}가 없을 때는 {char:真红}의 첫 울티메이트만 E 스킬 5회를 넣기 쉬웠고 이후에는 모자랄 때가 있었다. 그녀가 있으면 이후 울티메이트에서도 E 스킬 5회를 넣는다.",
+    "zh-cn": "以前没有{char:曳尔沐}时，{char:真红}只有第一轮大招容易打出 5 个 E 技能，之后的大招有时打不到；有她之后，后续的大招也能打出 5 个 E。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "pull",
+   "at": 266,
+   "text": {
+    "en": "{char:曳尔沐} at 0+1 raises {char:真红} a lot: with {char:真红} at one Awakening or more (she needs only the one that stacks Menacing Gaze off-field), the creator recommends pulling {char:曳尔沐} with her signature Arc without hesitation.",
+    "zh-tw": "0+1 的{char:曳尔沐}對{char:真红}提升非常大：{char:真红}有一覺以上（只需點亮後台疊層的那個覺醒）時，創作者推薦無腦抽{char:曳尔沐}加專屬弧盤。",
+    "ja": "0+1の{char:曳尔沐}は{char:真红}を大きく強化する。{char:真红}が覚醒を1つ以上（待機中に「見切り竜眼」を重ねる覚醒だけでよい）なら、投稿者は迷わず{char:曳尔沐}と専用弧盤を引くよう勧める。",
+    "ko": "0+1의 {char:曳尔沐}는 {char:真红}를 크게 강화한다. {char:真红}가 각성 1개 이상(대기 중 「위압적 응시」를 쌓는 각성만 있으면 된다)이라면 제작자는 망설임 없이 {char:曳尔沐}와 전용 아크를 뽑으라고 권한다.",
+    "zh-cn": "0+1 的{char:曳尔沐}对{char:真红}提升非常大：{char:真红}有一觉以上（只需点亮后台叠层的那个觉醒）时，创作者推荐无脑抽{char:曳尔沐}加专属弧盘。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "gain",
+   "at": 294,
+   "item": {
+    "arc": "静候彩铃"
+   },
+   "value": {
+    "en": "about two of {char:真红}'s Awakenings for the team, on top of {char:曳尔沐}'s own damage",
+    "zh-tw": "相當於給全隊加了{char:真红}的兩個覺醒，另外提升{char:曳尔沐}自身傷害",
+    "ja": "チームに{char:真红}の覚醒2つ分、さらに{char:曳尔沐}自身のダメージも上がる",
+    "ko": "파티에 {char:真红}의 각성 2개분, 거기에 {char:曳尔沐} 자신의 피해도 오른다",
+    "zh-cn": "相当于给全队加了{char:真红}的两个觉醒，另外提升{char:曳尔沐}自身伤害"
+   },
+   "cond": {
+    "en": "in {char:真红}'s team, at the Arc's first tier: the team ignores 12% DEF for 20 s after {char:曳尔沐} casts her Ultimate and lands 3 Follow-up Attack hits, which equals {char:真红}'s Awakening 1 (12% DEF ignore), and ignores 8% Cosmos RES for 20 s when she casts her Skill, which comes close to {char:真红}'s Awakening 2 (10% Cosmos RES down)",
+    "zh-tw": "{char:真红}隊中、弧盤 1 階：{char:曳尔沐}釋放極軌終結並造成 3 次追加攻擊後，全隊無視 12% 防禦 20 秒，相當於{char:真红}的覺醒 1（無視 12% 防禦）；她釋放變軌技能時全隊無視 8% 光屬性異能抗性 20 秒，接近{char:真红}的覺醒 2（降低 10% 光屬性抗性）",
+    "ja": "{char:真红}編成、弧盤1段階で：{char:曳尔沐}がEXレール終結を使い追撃を3回当てると、チーム全体が20秒間防御を12%無視し、{char:真红}の覚醒1（防御無視12%）と同等。バイレールスキルを使うとチーム全体が20秒間光属性耐性を8%無視し、{char:真红}の覚醒2（光属性耐性10%ダウン）に近い",
+    "ko": "{char:真红} 파티, 아크 1단계에서: {char:曳尔沐}가 울티메이트를 쓰고 추가 공격을 3회 맞히면 파티 전체가 20초간 방어를 12% 무시해 {char:真红}의 각성 1(방어 무시 12%)과 같고, 스킬을 쓰면 파티 전체가 20초간 빛속성 저항을 8% 무시해 {char:真红}의 각성 2(빛속성 저항 10% 감소)에 가깝다",
+    "zh-cn": "{char:真红}队中、弧盘 1 阶：{char:曳尔沐}释放极轨终结并造成 3 次追加攻击后，全队无视 12% 防御 20 秒，相当于{char:真红}的觉醒 1（无视 12% 防御）；她释放变轨技能时全队无视 8% 光属性异能抗性 20 秒，接近{char:真红}的觉醒 2（降低 10% 光属性抗性）"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "pull",
+   "at": 322,
+   "text": {
+    "en": "The signature Arc {arc:静候彩铃} is worth getting; about 20 pulls short, top up with Annulith.",
+    "zh-tw": "專屬弧盤{arc:静候彩铃}值得抽，最好抽到；差 20 抽左右可以用環石補。",
+    "ja": "専用弧盤{arc:静候彩铃}は引く価値があり、できれば手に入れたい。20回ほど足りなければ円石で補ってよい。",
+    "ko": "전용 아크 {arc:静候彩铃}는 뽑을 가치가 있고 가능하면 얻는 것이 좋다. 20회 정도 부족하면 환석으로 채워도 된다.",
+    "zh-cn": "专属弧盘{arc:静候彩铃}值得抽，最好抽到；差 20 抽左右可以用环石补。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "reason",
+   "topic": "build",
+   "at": 336,
+   "text": {
+    "en": "Far short of pulls (no keys at all, or 60 short), take {arc:引爆全场} as a lesser stand-in: it gives up {char:曳尔沐}'s own damage and instead raises the ATK of the character on the field, 18% at the Arc's first tier.",
+    "zh-tw": "差得太多（一把鑰匙都沒有，或差 60 把）時，用{arc:引爆全场}作為下位替代：犧牲{char:曳尔沐}自身傷害，改為提升場上角色的攻擊力，1 階為 18%。",
+    "ja": "大きく足りない（鍵が1本もない、または60本足りない）なら、{arc:引爆全场}を下位の代用にする。{char:曳尔沐}自身のダメージを犠牲にして、場にいるキャラの攻撃力を上げる。1段階で18%。",
+    "ko": "크게 부족하면(열쇠가 하나도 없거나 60개 부족) {arc:引爆全场}를 하위 대체로 쓴다. {char:曳尔沐} 자신의 피해를 포기하는 대신 필드에 있는 캐릭터의 공격력을 올리며, 1단계 18%다.",
+    "zh-cn": "差得太多（一把钥匙都没有，或差 60 把）时，用{arc:引爆全场}作为下位替代：牺牲{char:曳尔沐}自身伤害，改为提升场上角色的攻击力，1 阶为 18%。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "tip",
+   "topic": "build",
+   "at": 349,
+   "text": {
+    "en": "Skill levels: Ultimate first (the creator's {char:曳尔沐} has it at 10 and the others at 6).",
+    "zh-tw": "技能升級：優先極軌終結（創作者的{char:曳尔沐}大招 10 級，其他 6 級）。",
+    "ja": "スキルのレベル上げ：EXレール終結を優先（投稿者の{char:曳尔沐}は終結10、他は6）。",
+    "ko": "스킬 레벨: 울티메이트 우선(제작자의 {char:曳尔沐}는 울티메이트 10, 나머지 6).",
+    "zh-cn": "技能升级：优先极轨终结（创作者的{char:曳尔沐}大招 10 级，其他 6 级）。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "reason",
+   "topic": "build",
+   "at": 351,
+   "text": {
+    "en": "The Ultimate carries most of her damage: it also sets up the off-field coordinated attack Remembrance, whose multiplier Strong Connection doubles (+100%), making it her highest multiplier.",
+    "zh-tw": "她的主要傷害來自大招：大招還帶來後台協同攻擊「追憶」，「強信號」讓倍率提升 100%，是她所有傷害中倍率最高的。",
+    "ja": "彼女の主なダメージはEXレール終結から来る。終結は控えからの連携攻撃「おもいで」も伴い、「電波：強」で倍率が100%上がるため、彼女の全ダメージの中で最も倍率が高い。",
+    "ko": "그녀의 주된 피해는 울티메이트에서 나온다. 울티메이트는 후방 협동 공격 「추억」도 불러오며 「강한 신호」에서 배율이 100% 올라 그녀의 모든 피해 중 배율이 가장 높다.",
+    "zh-cn": "她的主要伤害来自大招：大招还带来后台协同攻击「追忆」，「强信号」让倍率提升 100%，是她所有伤害中倍率最高的。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-a1",
+   "kind": "pull",
+   "reply": 319251160209,
+   "text": {
+    "en": "With {char:曳尔沐} at 0+1, {char:真红} needs only the off-field stacking Awakening; with {char:曳尔沐} at Awakening 3, {char:真红} needs the 16-stack one as well, so set aside pulls for {char:曳尔沐} ahead of {char:真红}'s rerun: as a support she holds her value better.",
+    "zh-tw": "{char:曳尔沐} 0+1 時，{char:真红}只需要後台疊層的覺醒；{char:曳尔沐}三覺醒時，{char:真红}還需要 16 層的覺醒，所以抽{char:真红}復刻前先預留{char:曳尔沐}的預算：她是輔助，更保值。",
+    "ja": "{char:曳尔沐}が0+1なら{char:真红}に必要なのは待機中にスタックする覚醒だけ。{char:曳尔沐}が覚醒3なら{char:真红}には16スタックの覚醒も必要になる。そのため{char:真红}の復刻より先に{char:曳尔沐}の予算を確保する。サポートなので価値が落ちにくい。",
+    "ko": "{char:曳尔沐}가 0+1이면 {char:真红}에게는 대기 중 중첩 각성만 필요하다. {char:曳尔沐}가 각성 3이면 {char:真红}에게 16중첩 각성도 필요하다. 그러니 {char:真红} 복각보다 먼저 {char:曳尔沐} 예산을 남겨 둔다. 서포터라 가치가 더 오래간다.",
+    "zh-cn": "{char:曳尔沐} 0+1 时，{char:真红}只需要后台叠层的觉醒；{char:曳尔沐}三觉醒时，{char:真红}还需要 16 层的觉醒，所以抽{char:真红}复刻前先预留{char:曳尔沐}的预算：她是辅助，更保值。"
+   }
   }
  ]
 }
