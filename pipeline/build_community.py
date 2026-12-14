@@ -417,6 +417,16 @@ def where(s, cs):
     return f"{s['url']}#reply{replies.pop()}" if len(replies) == 1 and None not in replies else s['url']
 
 
+def place(c):
+    """Sort key within a source: the video's claims by their second, then the creator's comments (`reply`)."""
+    return (1, 0) if 'reply' in c else (0, c['at'])
+
+
+def team_key(t):
+    """A team's label; a team the guide leaves unnamed is keyed "@<its at>", or "@reply<id>" from a comment."""
+    return t['label'] or (f"@reply{t['reply']}" if 'reply' in t else f"@{t['at']}")
+
+
 def main():
     sources = {s['id']: s for s in load('community/sources.json')['sources']}
     claims = load('community/claims.json')['claims']
@@ -507,8 +517,8 @@ def main():
                     if 'note' in st:
                         fill(st['note'][lang], lang)
             team = c.get('team') or (c['topic'][5:] if c.get('topic', '').startswith('team:') else None)
-            if team is not None and team not in {(t['label'] or f"@{t.get('at')}") for t in claims if t['kind'] == 'team' and t['source'] == c['source']}:
-                raise SystemExit(f"records/community/claims.json: {team!r} names no team of {c['source']} (an unnamed team is \"@<its at>\")")
+            if team is not None and team not in {team_key(t) for t in claims if t['kind'] == 'team' and t['source'] == c['source']}:
+                raise SystemExit(f"records/community/claims.json: {team!r} names no team of {c['source']} (an unnamed team is \"@<its at>\" or \"@reply<its reply>\")")
             item = c.get('item', {})
             if 'arc' in item and norm(item['arc']) not in arc_by:
                 raise SystemExit(f"records/community/claims.json: unknown Arc {item['arc']!r}")
@@ -758,7 +768,7 @@ def main():
                                        [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang)] for c in gains])]
                 # teams, in the order of the guide's own team list
                 # A team the guide leaves unnamed is keyed "@<second>" and headed by its members.
-                teams_s = {(c['label'] or f"@{c['at']}"): c for c in claims if c['kind'] == 'team' and c['source'] == s['id']}
+                teams_s = {team_key(c): c for c in claims if c['kind'] == 'team' and c['source'] == s['id']}
                 labels = list(dict.fromkeys(list(teams_s)
                                             + [c['team'] for c in mine if c['kind'] == 'rotation']
                                             + [c['topic'][5:] for c in mine if c.get('topic', '').startswith('team:')]))
@@ -769,7 +779,7 @@ def main():
                     for lab in labels:
                         if not team_rows[lab]:
                             continue
-                        rows = sorted(team_rows[lab], key=lambda c: (c['kind'] != 'rotation', c['at']))
+                        rows = sorted(team_rows[lab], key=lambda c: (c['kind'] != 'rotation', place(c)))
                         if lab.startswith('@'):
                             sep = '、' if lang in ZH else ', '
                             head_ = sep.join('/'.join(plain(slug_of(n)) for n in m) for m in teams_s[lab]['members'])
@@ -784,12 +794,12 @@ def main():
                     hw = sec(bgains + breasons)
                     if bgains:
                         body += [table([g['item'], g['gain'].format(who=hw.pop(0) if len(hw) > 1 else hw[0]), g['cond']],
-                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang)] for c in sorted(bgains, key=lambda c: c['at'])])]
+                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang)] for c in sorted(bgains, key=place)])]
                     if breasons:
-                        body += [table(['', hw.pop(0) if len(hw) > 1 else hw[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(breasons, key=lambda c: c['at'])])]
+                        body += [table(['', hw.pop(0) if len(hw) > 1 else hw[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(breasons, key=place)])]
                 play = [c for c in mine if c.get('topic') == 'play']
                 if play:
-                    body += [f"## {g['play']}", '', table(['', sec(play)[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(play, key=lambda c: c['at'])])]
+                    body += [f"## {g['play']}", '', table(['', sec(play)[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(play, key=place)])]
             name_ = plain(subj)
             others = [G[x]['title'].format(name=chars[subj][x]['name']) for x in LANGS if x != lang]
             write(f'{subj}.md', g['title'].format(name=name_), g['desc'].format(name=name_), applies(srcs_g), g['caveat'], srcs_g,
