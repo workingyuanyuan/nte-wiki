@@ -555,6 +555,15 @@
    "reason": "Damage ranking of every main DPS (a tier list); the community section carries no tier lists"
   },
   {
+   "id": "BV1NT1eziExF",
+   "published": "2026-12-01",
+   "decided": "2026-12-17 06:12",
+   "creator": "",
+   "title": "",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
    "id": "BV1Krk1zcEff",
    "published": "2026-12-03",
    "decided": "2026-12-14 05:48",
@@ -708,12 +717,28 @@
    "reason": "Not a guide: an analysis of the version 2.0 trailer (news, story)"
   },
   {
+   "id": "BV18mCxzEETC",
+   "published": "2026-12-11",
+   "decided": "2026-12-17 06:12",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: graphics settings (DLSS) for several games, no advice on how to play"
+  },
+  {
    "id": "BV1VCywzoESM",
    "published": "2026-12-12",
    "decided": "2026-12-14 05:48",
    "creator": "",
    "title": "",
    "reason": "Pull plan for the characters of version 1.6, made from its preview before any server had the version; not a guide to released characters"
+  },
+  {
+   "id": "BV1R5UAzgEEb",
+   "published": "2026-12-15",
+   "decided": "2026-12-17 06:12",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a pitch for an upcoming version to new players, no character advice"
   }
  ]
 }

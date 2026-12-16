@@ -16748,6 +16748,1048 @@
     "ko": "{char:曳尔沐}가 0+1이면 {char:真红}에게는 대기 중 중첩 각성만 필요하다. {char:曳尔沐}가 각성 3이면 {char:真红}에게 16중첩 각성도 필요하다. 그러니 {char:真红} 복각보다 먼저 {char:曳尔沐} 예산을 남겨 둔다. 서포터라 가치가 더 오래간다.",
     "zh-cn": "{char:曳尔沐} 0+1 时，{char:真红}只需要后台叠层的觉醒；{char:曳尔沐}三觉醒时，{char:真红}还需要 16 层的觉醒，所以抽{char:真红}复刻前先预留{char:曳尔沐}的预算：她是辅助，更保值。"
    }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "team",
+   "at": 30,
+   "label": null,
+   "members": [
+    [
+     "明音凛"
+    ],
+    [
+     "早雾"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "曳尔沐",
+     "浔",
+     "伊洛伊",
+     "达芙蒂尔"
+    ]
+   ],
+   "note": {
+    "en": "the creator's test line-up in Beyond the Rails, the fourth slot tried with each of the four, all at Awakening 0 with their signature Arc (“0+1”), though the panel he shows has {char:达芙蒂尔}'s Arc at its second tier; he removed {char:浔}'s Awakenings for the test, and says players with more selectors will have more invested in {char:达芙蒂尔} than he has",
+    "zh-tw": "創作者在軌外之境的實測陣容，第四位輪流換成這四人，都是零覺醒加專屬弧盤（「0+1」），但他展示的面板上{char:达芙蒂尔}的弧盤是混頻 2 階；他特地把{char:浔}的覺醒拆掉，並說自選較多的玩家，{char:达芙蒂尔}的配置會比他的高",
+    "ja": "投稿者が「軌道外領域」で検証した編成。4枠目をこの4人で入れ替え、全員覚醒0と専用弧盤（「0+1」）とするが、画面の{char:达芙蒂尔}の弧盤は2段階。検証のため{char:浔}の覚醒はわざと外しており、選択枠の多いプレイヤーなら{char:达芙蒂尔}への投資は彼より多くなるという",
+    "ko": "제작자가 「궤도 너머」에서 검증한 파티. 4번째 자리를 이 네 명으로 바꿔 가며 썼고, 모두 각성 0과 전용 아크(\"0+1\")라고 하지만, 화면 속 {char:达芙蒂尔}의 아크는 2단계다. 검증을 위해 {char:浔}의 각성은 일부러 해제했으며, 선택권이 많은 플레이어라면 {char:达芙蒂尔}에 대한 투자가 그보다 많을 것이라고 한다"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "pull",
+   "at": 13,
+   "text": {
+    "en": "{char:曳尔沐}'s passive suits {char:真红} very well: for {char:真红} she is a must-have and a very large gain.",
+    "zh-tw": "{char:曳尔沐}的被動非常適配{char:真红}：對{char:真红}來說她是剛需，有她提升非常大。",
+    "ja": "{char:曳尔沐}のパッシブは{char:真红}と非常に相性がよい。{char:真红}にとっては必須で、いれば大きく強くなる。",
+    "ko": "{char:曳尔沐}의 패시브는 {char:真红}와 매우 잘 맞는다. {char:真红}에게는 필수이며 있으면 크게 강해진다.",
+    "zh-cn": "{char:曳尔沐}的被动非常适配{char:真红}：对{char:真红}来说她是刚需，有她提升非常大。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "reason",
+   "topic": "team:@30",
+   "at": 132,
+   "text": {
+    "en": "In the creator's test against the Lv. 90 boss of the first half of stop 12 in Beyond the Rails, the team cleared in 25 s with {char:曳尔沐}, 25 s with {char:浔}, about 25 s with {char:伊洛伊} and 28 s with {char:达芙蒂尔}, each at 0+1 as he puts it: much the same, with no leap in quality.",
+    "zh-tw": "創作者在軌外之境第 12 站上半（Lv. 90 Boss）實測：帶{char:曳尔沐} 25 秒、帶{char:浔} 25 秒、帶{char:伊洛伊}約 25 秒、帶{char:达芙蒂尔} 28 秒，他說四人都是 0+1：用時都差不多，沒有質的飛躍。",
+    "ja": "投稿者が「軌道外領域」第12駅の前半（Lv. 90のボス）で検証したところ、{char:曳尔沐}で25秒、{char:浔}で25秒、{char:伊洛伊}で約25秒、{char:达芙蒂尔}で28秒。投稿者によれば4人とも0+1で、どれもほぼ同じで質的な差はない。",
+    "ko": "제작자가 「궤도 너머」 12번째 역 전반(Lv. 90 보스)에서 검증한 결과, {char:曳尔沐} 25초, {char:浔} 25초, {char:伊洛伊} 약 25초, {char:达芙蒂尔} 28초였다. 그의 말로는 네 명 모두 0+1이며, 모두 비슷해 질적인 차이는 없다.",
+    "zh-cn": "创作者在轨外之境第 12 站上半（Lv. 90 Boss）实测：带{char:曳尔沐} 25 秒、带{char:浔} 25 秒、带{char:伊洛伊}约 25 秒、带{char:达芙蒂尔} 28 秒，他说四人都是 0+1：用时都差不多，没有质的飞跃。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "reason",
+   "topic": "team:@30",
+   "at": 336,
+   "text": {
+    "en": "The {char:达芙蒂尔} run used an advanced swap-combo technique that alternates three elements, and the boss is weak to Cosmos and Lakshana, which puts that line-up at a slight disadvantage against the others; it still took about the same time, because the team's strength lies mainly in its other three members.",
+    "zh-tw": "{char:达芙蒂尔}那一輪用的是三種元素交替合軸輸出的進階手法；這個 Boss 弱點是光、相，相比前面幾個配隊稍微吃虧，用時卻差不多，因為這個配隊的強度主要在另外三人身上。",
+    "ja": "{char:达芙蒂尔}の回は3属性を交互に合軸する上級テクニックを使っている。このボスの弱点は光と相で、前の編成よりやや不利だが、所要時間はほぼ同じ。この編成の強さは主に残りの3人にあるため。",
+    "ko": "{char:达芙蒂尔} 판은 세 속성을 번갈아 합축하는 고급 테크닉을 썼다. 이 보스는 약점이 빛과 상이라 앞의 파티보다 조금 불리한데도 시간은 비슷했다. 이 파티의 강함은 주로 나머지 세 명에게 있기 때문이다.",
+    "zh-cn": "{char:达芙蒂尔}那一轮用的是三种元素交替合轴输出的进阶手法；这个 Boss 弱点是光、相，相比前面几个配队稍微吃亏，用时却差不多，因为这个配队的强度主要在另外三人身上。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "reason",
+   "topic": "team:@30",
+   "at": 356,
+   "text": {
+    "en": "A 0+1 {char:曳尔沐} cannot replace {char:早雾}: free-to-play players reach 1+5 {char:早雾} easily, as the Awakening comes easily from a selector and players who have played long easily get her Arc {arc:好狗狗走四方} to its top tier from lost 50/50s (the creator's monthly-card account has); against 1+5 {char:早雾}, a 0+1 {char:曳尔沐}'s buffs are no match.",
+    "zh-tw": "0+1 的{char:曳尔沐}沒辦法取代{char:早雾}：平民玩家很容易把{char:早雾}養到 1+5，覺醒可以靠自選拿到，弧盤{arc:好狗狗走四方}只要玩得久很容易歪到滿階（創作者的月卡號已經歪滿）；在 1+5 的{char:早雾}面前，0+1 的{char:曳尔沐}拐力完全比不了。",
+    "ja": "0+1の{char:曳尔沐}では{char:早雾}の代わりにならない。無課金でも{char:早雾}は1+5にしやすい。覚醒は選択枠で手に入り、弧盤{arc:好狗狗走四方}は長く遊べばすれ違いで最高段階にしやすい（投稿者の月パスのアカウントでも最高段階）。1+5の{char:早雾}と比べると、0+1の{char:曳尔沐}のバフはまるで及ばない。",
+    "ko": "0+1 {char:曳尔沐}로는 {char:早雾}를 대신할 수 없다. 무과금도 {char:早雾}를 1+5로 만들기 쉽다. 각성은 선택권으로 얻을 수 있고, 아크 {arc:好狗狗走四方}는 오래 하면 픽뚫로 최고 단계까지 쉽게 모인다(제작자의 월정액 계정도 최고 단계). 1+5 {char:早雾}에 비하면 0+1 {char:曳尔沐}의 버프는 상대가 되지 않는다.",
+    "zh-cn": "0+1 的{char:曳尔沐}没办法取代{char:早雾}：平民玩家很容易把{char:早雾}养到 1+5，觉醒可以靠自选拿到，弧盘{arc:好狗狗走四方}只要玩得久很容易歪到满阶（创作者的月卡号已经歪满）；在 1+5 的{char:早雾}面前，0+1 的{char:曳尔沐}拐力完全比不了。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "reason",
+   "topic": "team:@30",
+   "at": 379,
+   "text": {
+    "en": "In {char:明音凛}'s team {char:曳尔沐}'s Charge passive, worth 30% Cosmos DMG, does not work, and her Arc's 8% Cosmos RES ignore goes unused.",
+    "zh-tw": "在{char:明音凛}的配隊中，{char:曳尔沐}可提升 30% 光傷的盈蓄被動不生效，弧盤的 8% 無視光抗也用不上。",
+    "ja": "{char:明音凛}の編成では、{char:曳尔沐}の光ダメージ30%アップの充蓄パッシブは発動せず、弧盤の光耐性無視8%も活きない。",
+    "ko": "{char:明音凛} 파티에서는 {char:曳尔沐}의 빛 피해 30% 증가 차지 패시브가 발동하지 않고, 아크의 빛 저항 무시 8%도 쓸모가 없다.",
+    "zh-cn": "在{char:明音凛}的配队中，{char:曳尔沐}可提升 30% 光伤的盈蓄被动不生效，弧盘的 8% 无视光抗也用不上。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "pull",
+   "at": 392,
+   "text": {
+    "en": "For a {char:明音凛} main-DPS team {char:曳尔沐} is not a must: {char:浔}, {char:伊洛伊} or {char:达芙蒂尔} can take her place. Only if you have neither {char:浔} nor {char:伊洛伊} and play only the easy rotation, not {char:达芙蒂尔}'s advanced technique, consider a 0+1 {char:曳尔沐} as a stand-in for them.",
+    "zh-tw": "玩{char:明音凛}主 C 的配隊不剛需{char:曳尔沐}：可以用{char:浔}、{char:伊洛伊}或{char:达芙蒂尔}替代。除非你沒有{char:浔}也沒有{char:伊洛伊}，又不會{char:达芙蒂尔}的進階手法、只會玩輪椅軸，這時可以考慮抽個 0+1 的{char:曳尔沐}當平替。",
+    "ja": "{char:明音凛}がメインアタッカーの編成に{char:曳尔沐}は必須ではない。{char:浔}、{char:伊洛伊}、{char:达芙蒂尔}で代わりになる。{char:浔}も{char:伊洛伊}もおらず、{char:达芙蒂尔}の上級テクニックができず簡単なローテーションしか回せない場合に限り、代わりとして0+1の{char:曳尔沐}を引くのを検討してよい。",
+    "ko": "{char:明音凛} 메인 딜러 파티에 {char:曳尔沐}는 필수가 아니다. {char:浔}, {char:伊洛伊}, {char:达芙蒂尔}로 대체할 수 있다. {char:浔}도 {char:伊洛伊}도 없고 {char:达芙蒂尔}의 고급 테크닉을 못 해 쉬운 로테이션만 돌린다면, 그때는 대체로 0+1 {char:曳尔沐}를 뽑는 것을 고려해도 된다.",
+    "zh-cn": "玩{char:明音凛}主 C 的配队不刚需{char:曳尔沐}：可以用{char:浔}、{char:伊洛伊}或{char:达芙蒂尔}替代。除非你没有{char:浔}也没有{char:伊洛伊}，又不会{char:达芙蒂尔}的进阶手法、只会玩轮椅轴，这时可以考虑抽个 0+1 的{char:曳尔沐}当平替。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "pull",
+   "at": 416,
+   "text": {
+    "en": "{char:曳尔沐} can also support future Cosmos main DPS characters: with {char:真红} she goes best with {char:真红}; without {char:真红}, any team that needs a quick Cosmos Esper Cycle can use her, as her buffs make her stronger than {char:主角}, above all Charge teams, since her passive adds Cosmos DMG; there a 0+1 {char:曳尔沐} is also worth pulling.",
+    "zh-tw": "{char:曳尔沐}也能帶未來的光系主 C：有{char:真红}時搭配{char:真红}最好；沒有{char:真红}時，任何需要光元素快速環合的配隊都用得上她，因為她有拐力，比{char:主角}強，尤其是盈蓄相關的配隊，因為她有加光傷的盈蓄被動；這種情況下也可以抽 0+1 的{char:曳尔沐}。",
+    "ja": "{char:曳尔沐}は今後の光属性メインアタッカーにも合わせられる。{char:真红}がいれば{char:真红}と組むのが一番。いなければ、光の素早い連環が必要な編成ならどれでも使える。バフがある分{char:主角}より強いからで、とくに充蓄編成では光ダメージを上げる充蓄パッシブがある。その場合も0+1の{char:曳尔沐}を引いてよい。",
+    "ko": "{char:曳尔沐}는 앞으로 나올 빛속성 메인 딜러와도 함께 쓸 수 있다. {char:真红}가 있으면 {char:真红}와 짝짓는 것이 가장 좋다. 없다면 빛속성 빠른 사이클이 필요한 파티라면 어디든 쓸 수 있다. 버프가 있어 {char:主角}보다 강하기 때문이며, 특히 차지 파티에서는 빛 피해를 올리는 차지 패시브가 있다. 이런 경우에도 0+1 {char:曳尔沐}를 뽑아도 된다.",
+    "zh-cn": "{char:曳尔沐}也能带未来的光系主 C：有{char:真红}时搭配{char:真红}最好；没有{char:真红}时，任何需要光元素快速环合的配队都用得上她，因为她有拐力，比{char:主角}强，尤其是盈蓄相关的配队，因为她有加光伤的盈蓄被动；这种情况下也可以抽 0+1 的{char:曳尔沐}。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "pull",
+   "at": 444,
+   "text": {
+    "en": "If you can only get her at 0+0, without her signature Arc, have no {char:真红} and do not play a Charge team, there is no need to pull {char:曳尔沐}: for {char:明音凛}'s team use {char:浔}, {char:达芙蒂尔} or {char:伊洛伊}, which differ little.",
+    "zh-tw": "如果你連{char:曳尔沐}的弧盤都抽不了、只能抽 0+0，也沒有{char:真红}、不玩盈蓄配隊，就沒有必要抽{char:曳尔沐}：玩{char:明音凛}配隊用{char:浔}、{char:达芙蒂尔}或{char:伊洛伊}就好，都差不了太多。",
+    "ja": "専用弧盤まで引けず0+0にしかならず、{char:真红}もおらず充蓄編成も使わないなら、{char:曳尔沐}を引く必要はない。{char:明音凛}の編成なら{char:浔}、{char:达芙蒂尔}、{char:伊洛伊}で十分で、大差はない。",
+    "ko": "전용 아크까지는 못 뽑아 0+0밖에 안 되고, {char:真红}도 없고 차지 파티도 쓰지 않는다면 {char:曳尔沐}를 뽑을 필요가 없다. {char:明音凛} 파티라면 {char:浔}, {char:达芙蒂尔}, {char:伊洛伊}로 충분하며 큰 차이는 없다.",
+    "zh-cn": "如果你连{char:曳尔沐}的弧盘都抽不了、只能抽 0+0，也没有{char:真红}、不玩盈蓄配队，就没有必要抽{char:曳尔沐}：玩{char:明音凛}配队用{char:浔}、{char:达芙蒂尔}或{char:伊洛伊}就好，都差不了太多。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "pull",
+   "at": 462,
+   "text": {
+    "en": "The exception is players with plenty of currency who can pay for her at 3+1: at 3+1 her buffs are a different matter, and {char:曳尔沐} fits fully in {char:明音凛}'s team.",
+    "zh-tw": "例外是「水晶」比較多、能課金的玩家：能把{char:曳尔沐}抽到 3+1 就不一樣了，3+1 的拐力不同，{char:明音凛}的配隊完全可以帶{char:曳尔沐}。",
+    "ja": "例外は「水晶」が多く課金できるプレイヤー。3+1まで引けるなら話は別で、3+1のバフは段違いなので、{char:明音凛}の編成に{char:曳尔沐}を入れて十分よい。",
+    "ko": "예외는 「수정」이 넉넉해 과금할 수 있는 플레이어다. 3+1까지 뽑을 수 있다면 이야기가 달라진다. 3+1의 버프는 차원이 달라 {char:明音凛} 파티에 {char:曳尔沐}를 충분히 넣을 수 있다.",
+    "zh-cn": "例外是「水晶」比较多、能课金的玩家：能把{char:曳尔沐}抽到 3+1 就不一样了，3+1 的拐力不同，{char:明音凛}的配队完全可以带{char:曳尔沐}。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "gain",
+   "at": 481,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "no Basic Attacks needed: Skill, Skill, Ultimate (“EEQ”) and swap out",
+    "zh-tw": "不需要打普通攻擊，直接 EEQ 切走，不用再「跳體操」",
+    "ja": "通常攻撃が不要になり、スキル・スキル・終結（「EEQ」）ですぐ交代できる",
+    "ko": "일반 공격이 필요 없어져 스킬·스킬·울티메이트(\"EEQ\") 후 바로 교대한다",
+    "zh-cn": "不需要打普通攻击，直接 EEQ 切走，不用再「跳体操」"
+   },
+   "cond": {
+    "en": "at 3+1, in {char:明音凛}'s team",
+    "zh-tw": "3+1、{char:明音凛}配隊中",
+    "ja": "3+1、{char:明音凛}の編成で",
+    "ko": "3+1, {char:明音凛} 파티에서",
+    "zh-cn": "3+1、{char:明音凛}配队中"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "gain",
+   "at": 489,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "en": "+40% CRIT DMG for the team",
+    "zh-tw": "全隊 +40% 暴傷",
+    "ja": "チーム全体のクリティカルダメージ+40%",
+    "ko": "파티 전체 치명 피해 +40%",
+    "zh-cn": "全队 +40% 暴伤"
+   },
+   "cond": {
+    "en": "with three Awakenings, which let her reach four Optical Illusion stacks (the creator shows it with Awakening 3, which raises the cap to four)",
+    "zh-tw": "有三覺醒時可疊到 4 層「錯視幻覺」（創作者同時展示覺醒 3，上限 4 層）",
+    "ja": "覚醒3つで「錯視」を4スタックにできる場合（投稿者は上限を4にする覚醒3と並べて示している）",
+    "ko": "각성 3개로 「착시적 환각」을 4중첩까지 쌓을 때(제작자는 상한을 4로 올리는 각성 3과 함께 보여 준다)",
+    "zh-cn": "有三觉醒时可叠到 4 层「错视幻觉」（创作者同时展示觉醒 3，上限 4 层）"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "gain",
+   "at": 492,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "+20% CRIT DMG for the team, unconditional",
+    "zh-tw": "全隊 +20% 暴傷，無條件",
+    "ja": "チーム全体のクリティカルダメージ+20%、条件なし",
+    "ko": "파티 전체 치명 피해 +20%, 조건 없음",
+    "zh-cn": "全队 +20% 暴伤，无条件"
+   },
+   "cond": {
+    "en": "with Awakening 1 at four stacks, 60% CRIT DMG in all, which in the creator's view puts her buffs above {char:早雾}'s",
+    "zh-tw": "加上覺醒 1 的 4 層共多 60% 暴傷，創作者認為拐力因此反超{char:早雾}",
+    "ja": "覚醒1の4スタックと合わせてクリティカルダメージ計60%増。投稿者はこれでバフが{char:早雾}を上回るとみる",
+    "ko": "각성 1의 4중첩과 합쳐 치명 피해 총 60% 증가. 제작자는 이로써 버프가 {char:早雾}를 앞선다고 본다",
+    "zh-cn": "加上觉醒 1 的 4 层共多 60% 暴伤，创作者认为拐力因此反超{char:早雾}"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "gain",
+   "at": 501,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "the team ignores RES of every element, plus an extra Cosmos DMG hit and more damage of her own",
+    "zh-tw": "全隊再無視所有屬性抗性，另多一次光屬性傷害，並提升自身傷害",
+    "ja": "チーム全体が全属性の耐性を無視し、さらに光ダメージが1回追加され、自身のダメージも上がる",
+    "ko": "파티 전체가 모든 속성 저항을 무시하고, 빛속성 피해가 1회 추가되며 자신의 피해도 오른다",
+    "zh-cn": "全队再无视所有属性抗性，另多一次光属性伤害，并提升自身伤害"
+   },
+   "cond": {
+    "en": "six Awakenings; the panel on screen reads 12% all-element RES ignore while she is in the team and alive",
+    "zh-tw": "六覺醒；畫面上的說明為在隊且存活時全隊無視目標 12% 全屬性抗性",
+    "ja": "覚醒6つ。画面の説明では、編成内で生存中にチーム全体が全属性耐性12%を無視",
+    "ko": "각성 6개. 화면 설명으로는 파티에 있고 생존 중일 때 파티 전체가 전 속성 저항 12%를 무시",
+    "zh-cn": "六觉醒；画面上的说明为在队且存活时全队无视目标 12% 全属性抗性"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "gain",
+   "at": 508,
+   "item": {
+    "arc": "静候彩铃"
+   },
+   "value": {
+    "en": "the team's DEF ignore rises further",
+    "zh-tw": "全隊無視防禦再度提升",
+    "ja": "チーム全体の防御無視がさらに上がる",
+    "ko": "파티 전체의 방어 무시가 더 오른다",
+    "zh-cn": "全队无视防御再度提升"
+   },
+   "cond": {
+    "en": "at 6+5: six Awakenings and the Arc at its fifth tier",
+    "zh-tw": "6+5：六覺醒加弧盤 5 階",
+    "ja": "6+5：覚醒6つと弧盤5段階",
+    "ko": "6+5: 각성 6개와 아크 5단계",
+    "zh-cn": "6+5：六觉醒加弧盘 5 阶"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "pull",
+   "at": 513,
+   "text": {
+    "en": "For low-investment players {char:曳尔沐} is not a must for {char:明音凛} as main DPS; for high-investment players who get her to 3+1 or more she becomes an all-rounder for any team with a support slot that needs a quick Cosmos Esper Cycle, since few supports have enough buffs.",
+    "zh-tw": "對低配玩家來說，{char:曳尔沐}對{char:明音凛}主 C 並不是剛需；對高配玩家來說，只要能抽到 3+1 以上，她就能成為萬金油，凡是需要光元素快速環合、又有輔助位的配隊都可以塞，因為有足夠拐力的輔助角色並不多。",
+    "ja": "低コストのプレイヤーにとって、{char:明音凛}がメインアタッカーなら{char:曳尔沐}は必須ではない。高コストのプレイヤーが3+1以上にできるなら、光の素早い連環が必要でサポート枠のある編成ならどこにでも入る万能役になる。十分なバフを持つサポートは多くないため。",
+    "ko": "저비용 플레이어에게 {char:明音凛} 메인 딜러 파티의 {char:曳尔沐}는 필수가 아니다. 고비용 플레이어가 3+1 이상으로 뽑는다면, 빛속성 빠른 사이클이 필요하고 서포터 자리가 있는 파티 어디에나 넣는 만능 카드가 된다. 충분한 버프를 가진 서포터가 많지 않기 때문이다.",
+    "zh-cn": "对低配玩家来说，{char:曳尔沐}对{char:明音凛}主 C 并不是刚需；对高配玩家来说，只要能抽到 3+1 以上，她就能成为万金油，凡是需要光元素快速环合、又有辅助位的配队都可以塞，因为有足够拐力的辅助角色并不多。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "reason",
+   "topic": "team:@30",
+   "at": 533,
+   "text": {
+    "en": "{char:伊洛伊}'s Awakenings hold few buffs: one gives ATK based on 15% of her base ATK, which is very low, and her six-Awakening Resonance gives 25% CRIT DMG, far below {char:曳尔沐}.",
+    "zh-tw": "{char:伊洛伊}的覺醒裡沒有太多拐力：只有一個以基礎攻擊力 15% 加攻擊，數值特別低，以及六覺共鳴的 25% 暴傷，也遠遠不如{char:曳尔沐}。",
+    "ja": "{char:伊洛伊}の覚醒にはバフが少ない。基礎攻撃力の15%分の攻撃力アップが1つで、これは非常に低く、覚醒6つの共鳴のクリティカルダメージ25%も{char:曳尔沐}には遠く及ばない。",
+    "ko": "{char:伊洛伊}의 각성에는 버프가 많지 않다. 기본 공격력의 15%만큼 공격력을 올리는 것이 하나 있는데 수치가 매우 낮고, 각성 6개 공명의 치명 피해 25%도 {char:曳尔沐}에 한참 못 미친다.",
+    "zh-cn": "{char:伊洛伊}的觉醒里没有太多拐力：只有一个以基础攻击力 15% 加攻击，数值特别低，以及六觉共鸣的 25% 暴伤，也远远不如{char:曳尔沐}。"
+   }
+  },
+  {
+   "source": "daixiahu-elyms-akane",
+   "kind": "reason",
+   "topic": "team:@30",
+   "at": 544,
+   "text": {
+    "en": "{char:黑羽} does have some buffing Awakenings: one raises damage, one lowers Psyche RES, and her six-Awakening Resonance adds team CRIT DMG.",
+    "zh-tw": "{char:黑羽}確實有幾個覺醒帶拐力：一個增加傷害，一個減少魂抗，以及滿覺醒加全隊暴傷。",
+    "ja": "{char:黑羽}にはバフになる覚醒がいくつかある。ダメージアップが1つ、魂耐性ダウンが1つ、そして覚醒6つでチーム全体のクリティカルダメージアップ。",
+    "ko": "{char:黑羽}에게는 버프가 되는 각성이 몇 개 있다. 피해 증가 하나, 혼속성 저항 감소 하나, 그리고 각성 6개로 파티 전체 치명 피해 증가.",
+    "zh-cn": "{char:黑羽}确实有几个觉醒带拐力：一个增加伤害，一个减少魂抗，以及满觉醒加全队暴伤。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 14,
+   "text": {
+    "en": "The creator first recommended only taking {char:真红} from one Awakening to two; he now also recommends taking her from none to one and from two to three.",
+    "zh-tw": "創作者原本只推薦{char:真红}「1 補 2」，現在改為「0 補 1」、「1 補 2」和「2 補 3」都推薦。",
+    "ja": "投稿者は当初、{char:真红}の覚醒を1つから2つにすることだけを勧めていたが、今は0から1、2から3も勧めている。",
+    "ko": "제작자는 처음에는 {char:真红}의 각성을 1개에서 2개로 올리는 것만 추천했지만, 지금은 0에서 1, 2에서 3도 추천한다.",
+    "zh-cn": "创作者原本只推荐{char:真红}「1 补 2」，现在改为「0 补 1」、「1 补 2」和「2 补 3」都推荐。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 48,
+   "text": {
+    "en": "{char:真红}, {char:曳尔沐} and {char:伊洛伊} are indispensable together; {char:明音凛} can more easily be done without.",
+    "zh-tw": "{char:真红}、{char:曳尔沐}和{char:伊洛伊}三人缺一不可；{char:明音凛}則「還可以或缺一下」。",
+    "ja": "{char:真红}、{char:曳尔沐}、{char:伊洛伊}の3人はどれも欠かせない。{char:明音凛}はまだ欠けても何とかなる。",
+    "ko": "{char:真红}, {char:曳尔沐}, {char:伊洛伊} 세 명은 하나도 빠질 수 없다. {char:明音凛}은 빠져도 그나마 괜찮다.",
+    "zh-cn": "{char:真红}、{char:曳尔沐}和{char:伊洛伊}三人缺一不可；{char:明音凛}则「还可以或缺一下」。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "gain",
+   "at": 57,
+   "item": {
+    "awakening": 3
+   },
+   "value": {
+    "en": "worth more than he first thought: a much smoother loop, every loop; back on the field one kick nearly fills her energy, so her Ultimate comes sooner, with more Blossom attacks, more Charge triggers, and four or five Skills then three Ultimates sooner",
+    "zh-tw": "價值比他原先想的高得多：每一輪循環都更絲滑；切回場上踢一腳能量就快滿了，大招更快開出，創生的攻擊和盈蓄的觸發更多，也更快打出 4 段或 5 段技能再接 3 段大招",
+    "ja": "当初の想定よりずっと価値が高い：毎ループが格段に滑らかになる。場に戻って一蹴りでエネルギーがほぼ満タンになり、終結が早く回り、創生の攻撃と充蓄の発動が増え、スキル4〜5回から終結3回へ早くつながる",
+    "ko": "처음 생각보다 훨씬 가치가 높다: 매 순환이 훨씬 매끄러워진다. 필드로 돌아와 한 번 차면 에너지가 거의 차서 울티메이트가 빨리 돌아오고, 블라썸 공격과 차지 발동이 늘며, 스킬 4~5회 뒤 울티메이트 3회로 더 빨리 이어진다",
+    "zh-cn": "价值比他原先想的高得多：每一轮循环都更丝滑；切回场上踢一脚能量就快满了，大招更快开出，创生的攻击和盈蓄的触发更多，也更快打出 4 段或 5 段技能再接 3 段大招"
+   },
+   "cond": {
+    "en": "with {char:曳尔沐} in the team: after a round on the others, her Skill, Skill, three Basic Attacks, Skill and Ultimate take 7 to 8 s; without this Awakening {char:真红} builds her energy from zero when she returns, slowly even with Charge and Blossom",
+    "zh-tw": "隊裡有{char:曳尔沐}時：切其他角色打一輪後，{char:曳尔沐}的「EEAAAE」接大招約花 7 到 8 秒；沒有這個覺醒，{char:真红}切回來要從頭攢能量，即使有盈蓄和創生也得慢慢打",
+    "ja": "{char:曳尔沐}がいる編成で：他のキャラで一巡した後、{char:曳尔沐}の「EEAAAE」から終結までに7〜8秒かかる。この覚醒がないと{char:真红}は戻ったときエネルギーをゼロから溜め直し、充蓄と創生があっても時間がかかる",
+    "ko": "{char:曳尔沐}가 있는 파티에서: 다른 캐릭터로 한 바퀴 돈 뒤 {char:曳尔沐}의 「EEAAAE」 후 울티메이트까지 7~8초가 걸린다. 이 각성이 없으면 {char:真红}는 돌아올 때 에너지를 0부터 다시 모아야 하고, 차지와 블라썸이 있어도 느리다",
+    "zh-cn": "队里有{char:曳尔沐}时：切其他角色打一轮后，{char:曳尔沐}的「EEAAAE」接大招约花 7 到 8 秒；没有这个觉醒，{char:真红}切回来要从头攒能量，即使有盈蓄和创生也得慢慢打"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "gain",
+   "at": 211,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "Menacing Gaze goes from 8 to 16 stacks, which changes the rotation: {char:哈索尔} or {char:明音凛} can hold the field, and each loop {char:真红}'s four or five Skills and three Ultimates lead into a full burst by {char:明音凛} or {char:哈索尔}; he rates it very good too",
+    "zh-tw": "8 層變 16 層，直接改軸：可以讓{char:哈索尔}或{char:明音凛}站場，每輪循環都是{char:真红}的 4 段或 5 段技能接 3 段大招，再接{char:明音凛}或{char:哈索尔}的一套完整爆發；他認為這個覺醒也很優質",
+    "ja": "「見切り竜眼」が8スタックから16スタックになり、ローテーションが変わる：{char:哈索尔}か{char:明音凛}が場に立てるようになり、毎ループ{char:真红}のスキル4〜5回と終結3回から{char:明音凛}か{char:哈索尔}の一連のバーストにつながる。投稿者はこの覚醒も優秀と評価",
+    "ko": "「위압적 응시」가 8중첩에서 16중첩이 되어 로테이션이 바뀐다: {char:哈索尔}나 {char:明音凛}이 필드를 맡을 수 있고, 매 순환 {char:真红}의 스킬 4~5회와 울티메이트 3회가 {char:明音凛}이나 {char:哈索尔}의 풀 버스트로 이어진다. 제작자는 이 각성도 우수하다고 평가",
+    "zh-cn": "8 层变 16 层，直接改轴：可以让{char:哈索尔}或{char:明音凛}站场，每轮循环都是{char:真红}的 4 段或 5 段技能接 3 段大招，再接{char:明音凛}或{char:哈索尔}的一套完整爆发；他认为这个觉醒也很优质"
+   },
+   "cond": {
+    "en": "the rotation with {char:哈索尔} is harder to put together; with {char:明音凛} it is simply Basic Attack, Skill, Ultimate, which also leaves time for {char:曳尔沐}'s Skill, Skill, four Basic Attacks, Skill and Ultimate",
+    "zh-tw": "{char:哈索尔}的軸比較難排；{char:明音凛}就簡單，普攻、技能、大招即可，同時也留出{char:曳尔沐}「EEAAAAEQ」的時間",
+    "ja": "{char:哈索尔}のローテーションは組みにくい。{char:明音凛}なら通常攻撃・スキル・終結だけで簡単で、{char:曳尔沐}の「EEAAAAEQ」の時間も確保できる",
+    "ko": "{char:哈索尔} 로테이션은 짜기 어렵다. {char:明音凛}은 일반 공격, 스킬, 울티메이트면 돼서 간단하고, {char:曳尔沐}의 「EEAAAAEQ」 시간도 확보된다",
+    "zh-cn": "{char:哈索尔}的轴比较难排；{char:明音凛}就简单，普攻、技能、大招即可，同时也留出{char:曳尔沐}「EEAAAAEQ」的时间"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 240,
+   "text": {
+    "en": "Her third Awakening is pure numbers: he puts it at 30–35% more damage for {char:真红} alone, so at least 15% for the team when she deals over half of its damage.",
+    "zh-tw": "第三個覺醒是「純數值」：他估計{char:真红}個人輸出提升 30%～35%，折算到全隊，若{char:真红}傷害占比超過 50%，全隊提升就是 15% 起步。",
+    "ja": "3つ目の覚醒は純粋な数値強化：投稿者は{char:真红}単体で30〜35%のダメージアップとし、{char:真红}がチームのダメージの半分以上を出すならチーム全体で15%以上になるとしている。",
+    "ko": "세 번째 각성은 순수 수치 강화다: 제작자는 {char:真红} 단독 피해 30~35% 증가로 보고, {char:真红}가 파티 피해의 절반 이상을 낸다면 파티 전체로는 15% 이상이라고 한다.",
+    "zh-cn": "第三个觉醒是「纯数值」：他估计{char:真红}个人输出提升 30%～35%，折算到全队，若{char:真红}伤害占比超过 50%，全队提升就是 15% 起步。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 248,
+   "text": {
+    "en": "Without a test (he found no account to test on), he estimates that taking {char:真红} from 2+1 to 3+1 gains more than taking {char:曳尔沐} from 0+1 to 1+1: {char:曳尔沐}'s 20% CRIT DMG adds well under 15% for the team, perhaps not even 10%, because CRIT DMG is diluted.",
+    "zh-tw": "沒有實測（找不到符合條件的帳號），他以「腦測」估計{char:真红}「21 補 31」大於{char:曳尔沐}「01 補 11」：{char:曳尔沐}的 20% 暴傷對全隊的增幅絕對沒有 15%，甚至不一定有 10%，因為暴傷會被稀釋。",
+    "ja": "検証はなく（条件に合うアカウントが見つからなかった）、投稿者の見積もりでは{char:真红}を2+1から3+1にする方が、{char:曳尔沐}を0+1から1+1にするより上：{char:曳尔沐}のクリティカルダメージ20%はチーム全体で15%には届かず、10%もないかもしれない。クリティカルダメージは薄まるため。",
+    "ko": "검증은 없고(조건에 맞는 계정을 찾지 못했다), 제작자의 추정으로는 {char:真红}를 2+1에서 3+1로 올리는 쪽이 {char:曳尔沐}를 0+1에서 1+1로 올리는 것보다 크다: {char:曳尔沐}의 치명 피해 20%는 파티 전체로 15%에 못 미치고 10%도 안 될 수 있다. 치명 피해는 희석되기 때문이다.",
+    "zh-cn": "没有实测（找不到符合条件的账号），他以「脑测」估计{char:真红}「21 补 31」大于{char:曳尔沐}「01 补 11」：{char:曳尔沐}的 20% 暴伤对全队的增幅绝对没有 15%，甚至不一定有 10%，因为暴伤会被稀释。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 290,
+   "text": {
+    "en": "His conclusion: {char:真红} to 3+1 first, then {char:曳尔沐}, who should be at 0+1 or 3+1, not 1+1 or 2+1.",
+    "zh-tw": "他的結論：{char:真红}優先 3+1，其次再補強{char:曳尔沐}；{char:曳尔沐}只選 0+1 或 3+1，不要玩 1+1 或 2+1。",
+    "ja": "投稿者の結論：まず{char:真红}を3+1に、次に{char:曳尔沐}を強化。{char:曳尔沐}は0+1か3+1のどちらかで、1+1や2+1にはしない。",
+    "ko": "제작자의 결론: {char:真红}를 먼저 3+1로, 그다음 {char:曳尔沐}를 보강한다. {char:曳尔沐}는 0+1 아니면 3+1이고, 1+1이나 2+1은 하지 않는다.",
+    "zh-cn": "他的结论：{char:真红}优先 3+1，其次再补强{char:曳尔沐}；{char:曳尔沐}只选 0+1 或 3+1，不要玩 1+1 或 2+1。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 302,
+   "text": {
+    "en": "Taking {char:真红} from four Awakenings to six is not really recommended, since one more limited S-Class copy can take {char:曳尔沐} to 3+1; from five to six, always.",
+    "zh-tw": "{char:真红}「4 補 6」相對不太推薦，因為多一個金就能把{char:曳尔沐}補到 3+1；「5 補 6」則必補。",
+    "ja": "{char:真红}の覚醒を4つから6つにするのはあまり勧めない。限定Sクラスをもう1体引けば{char:曳尔沐}を3+1にできるため。5つから6つは必ず。",
+    "ko": "{char:真红}의 각성을 4개에서 6개로 올리는 것은 그다지 추천하지 않는다. 한정 S급 하나를 더 얻으면 {char:曳尔沐}를 3+1로 만들 수 있기 때문이다. 5개에서 6개는 무조건 올린다.",
+    "zh-cn": "{char:真红}「4 补 6」相对不太推荐，因为多一个金就能把{char:曳尔沐}补到 3+1；「5 补 6」则必补。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 316,
+   "text": {
+    "en": "Before adding Awakenings to {char:真红}, make sure of the key Awakenings and key teammates of characters you must pull later, such as {char:EXE}; to be safe, keep enough for one Awakening plus the signature Arc (1+1) for them.",
+    "zh-tw": "給{char:真红}加覺醒之前，先確保之後一定要抽的角色（例如{char:EXE}）的關鍵覺醒和關鍵隊友能抽到手；保守建議為她們留下 1+1 的資源。",
+    "ja": "{char:真红}に覚醒を足す前に、後で必ず引くキャラクター（{char:EXE}など）の重要な覚醒と重要な味方を確保すること。控えめに見て、そのために1+1分の資源を残しておく。",
+    "ko": "{char:真红}에게 각성을 더하기 전에, 나중에 꼭 뽑을 캐릭터(예: {char:EXE})의 핵심 각성과 핵심 아군을 먼저 확보한다. 보수적으로 그들을 위해 1+1만큼의 자원을 남겨 둔다.",
+    "zh-cn": "给{char:真红}加觉醒之前，先确保之后一定要抽的角色（例如{char:EXE}）的关键觉醒和关键队友能抽到手；保守建议为她们留下 1+1 的资源。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 348,
+   "text": {
+    "en": "If {char:真红} is already what he calls a “complete dragon” (完全之龙) and leads your strongest main team, one you will keep using, take her from none to one Awakening in any case: the loop feels much smoother.",
+    "zh-tw": "如果{char:真红}已是他說的「完全之龍」，又是你最強、會繼續使用的主力隊，無論如何都建議給她從 0 命補到 1 命：循環手感提升非常絲滑。",
+    "ja": "{char:真红}が投稿者の言う「完全之龍」で、今後も使い続ける最強の主力編成なら、いずれにせよ覚醒を0から1にすることを勧める。ループの操作感がとても滑らかになる。",
+    "ko": "{char:真红}가 제작자가 말하는 「완전지룡(完全之龍)」이고 앞으로도 쓸 가장 강한 주력 파티라면, 어쨌든 각성을 0에서 1로 올리길 권한다. 순환 손맛이 매우 매끄러워진다.",
+    "zh-cn": "如果{char:真红}已是他说的「完全之龙」，又是你最强、会继续使用的主力队，无论如何都建议给她从 0 命补到 1 命：循环手感提升非常丝滑。"
+   }
+  },
+  {
+   "source": "dingguang-shinku-awakening",
+   "kind": "pull",
+   "at": 363,
+   "text": {
+    "en": "With two Awakenings, her rotation depends on whether you have {char:明音凛} and on your understanding and skill; two to three is a pure numbers gain, which he rates top-tier but not the very best; whether to pull depends on what else you must pull or save for.",
+    "zh-tw": "二命{char:真红}的排軸首先取決於有沒有{char:明音凛}，其次取決於遊戲理解和手法；「2 補 3」是純粹的數值提升，他給「頂級」，但給不到「夯爆了」；抽不抽要看有沒有必須抽的角色或要囤資源。",
+    "ja": "覚醒2つの{char:真红}のローテーションは、まず{char:明音凛}がいるか、次にゲーム理解と腕前による。2から3は純粋な数値強化で、投稿者の評価は「トップクラス」だが最上位ではない。引くかどうかは、他に必ず引くキャラや貯める資源があるか次第。",
+    "ko": "각성 2개 {char:真红}의 로테이션은 먼저 {char:明音凛}이 있는지, 다음으로 게임 이해도와 손기술에 달려 있다. 2에서 3은 순수 수치 강화로, 제작자 평가는 「최상위권」이지만 최고는 아니다. 뽑을지는 꼭 뽑을 캐릭터나 모아 둘 자원이 있는지에 달려 있다.",
+    "zh-cn": "二命{char:真红}的排轴首先取决于有没有{char:明音凛}，其次取决于游戏理解和手法；「2 补 3」是纯粹的数值提升，他给「顶级」，但给不到「夯爆了」；抽不抽要看有没有必须抽的角色或要囤资源。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "at": 2,
+   "text": {
+    "en": "{char:曳尔沐} is used mainly as the support DPS (辅C) in {char:真红}'s and {char:明音凛}'s teams, where she is an upgrade over {char:主角}.",
+    "zh-tw": "{char:曳尔沐}目前主要在{char:真红}隊和{char:明音凛}隊中作為輔 C 使用，是這兩隊原本{char:主角}的上位替代。",
+    "ja": "{char:曳尔沐}は現在、主に{char:真红}の編成と{char:明音凛}の編成で補助アタッカー（「辅C」）として使われ、そこでは{char:主角}の上位互換になる。",
+    "ko": "{char:曳尔沐}는 현재 주로 {char:真红} 파티와 {char:明音凛} 파티에서 보조 딜러(「辅C」)로 쓰이며, 그 자리의 {char:主角}를 대체하는 상위 호환이다.",
+    "zh-cn": "{char:曳尔沐}目前主要在{char:真红}队和{char:明音凛}队中作为辅 C 使用，是这两队原本{char:主角}的上位替代。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "at": 10,
+   "text": {
+    "en": "She gives an instant Esper Cycle and an ATK buff to the whole team, deals sizeable damage herself, and gives extra support to Cosmos main DPS of the Charge system; so she is a must-bring teammate for {char:真红}, putting {char:真红}'s team back in the first tier for DPS.",
+    "zh-tw": "她既能提供即瞬環合與全隊加攻，個人輸出也可觀，還能為盈蓄體系中的光屬性主 C 提供額外輔助；因此她是{char:真红}的必帶隊友，能讓{char:真红}隊的 DPS 重回第一梯隊。",
+    "ja": "即時連環とチーム全体の攻撃力アップを与え、自身の火力もかなりあり、充蓄体系の光属性メインアタッカーをさらに支援する。そのため{char:真红}の必須の味方で、{char:真红}編成のDPSを第一線に戻す。",
+    "ko": "즉시 사이클과 파티 전체 공격력 증가를 주고, 자신의 딜도 상당하며, 차지 체계의 빛속성 메인 딜러를 추가로 지원한다. 그래서 {char:真红}의 필수 동료이며 {char:真红} 파티의 DPS를 다시 1티어로 올린다.",
+    "zh-cn": "她既能提供即瞬环合与全队加攻，个人输出也可观，还能为盈蓄体系中的光属性主 C 提供额外辅助；因此她是{char:真红}的必带队友，能让{char:真红}队的 DPS 重回第一梯队。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "at": 23,
+   "text": {
+    "en": "In teams other than {char:真红}'s and {char:明音凛}'s she may not be the best choice, but she still gives some support: she fits many teams.",
+    "zh-tw": "在{char:真红}、{char:明音凛}以外的隊伍中，她不一定是最優選擇，但仍能提供一定的輔助能力，整體泛用性較高。",
+    "ja": "{char:真红}と{char:明音凛}以外の編成では最適とは限らないが、それでも一定の支援ができ、汎用性は高い。",
+    "ko": "{char:真红}, {char:明音凛} 외의 파티에서는 꼭 최선은 아니지만 여전히 어느 정도 지원을 해 주며, 범용성이 높은 편이다.",
+    "zh-cn": "在{char:真红}、{char:明音凛}以外的队伍中，她不一定是最优选择，但仍能提供一定的辅助能力，整体泛用性较高。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "at": 31,
+   "text": {
+    "en": "Her signature Arc {arc:静候彩铃} gives the whole team some DEF ignore plus extra Cosmos RES ignore, so players of {char:真红} or {char:明音凛} are strongly recommended to pull her and the Arc, and, with resources to spare, to go on to more Awakenings.",
+    "zh-tw": "專屬弧盤{arc:静候彩铃}能為全隊提供一定比例的無視防禦，還附帶額外的無視光抗，因此強烈推薦使用{char:真红}或{char:明音凛}的玩家抽取本體與專屬弧盤，資源充裕時還可以進一步補全覺醒。",
+    "ja": "専用弧盤{arc:静候彩铃}はチーム全体に一定の防御無視と、さらに光属性耐性無視を与える。そのため{char:真红}や{char:明音凛}を使うプレイヤーには本体と専用弧盤の入手を強く勧め、資源に余裕があればさらに覚醒を重ねてもよい。",
+    "ko": "전용 아크 {arc:静候彩铃}는 파티 전체에 일정 비율의 방어 무시와 추가 빛속성 저항 무시를 준다. 그래서 {char:真红}나 {char:明音凛}를 쓰는 플레이어에게 본체와 전용 아크를 뽑기를 강력히 권하며, 자원이 넉넉하면 각성을 더 채워도 된다.",
+    "zh-cn": "专属弧盘{arc:静候彩铃}能为全队提供一定比例的无视防御，还附带额外的无视光抗，因此强烈推荐使用{char:真红}或{char:明音凛}的玩家抽取本体与专属弧盘，资源充裕时还可以进一步补全觉醒。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 50,
+   "text": {
+    "en": "Skill levels: Ultimate first, then Skill; Basic Attack and Support Skill can stay unlevelled; both passives need unlocking.",
+    "zh-tw": "技能加點：優先極軌終結，其次變軌技能；普通攻擊與援護技可不升級；兩個被動都需要激活。",
+    "ja": "スキルのレベル上げ：EXレール終結を優先し、次にバイレールスキル。通常攻撃とサポートスキルは上げなくてよい。パッシブは2つとも解放が必要。",
+    "ko": "스킬 레벨: 울티메이트 우선, 그다음 바이레일 스킬. 일반 공격과 서포트 스킬은 올리지 않아도 된다. 패시브는 둘 다 활성화해야 한다.",
+    "zh-cn": "技能加点：优先极轨终结，其次变轨技能；普通攻击与援护技可不升级；两个被动都需要激活。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "gain",
+   "at": 61,
+   "item": {
+    "arc": "静候彩铃"
+   },
+   "value": {
+    "en": "Ascension 5: 138.9% for her own damage, 122% for the team's; Ascension 1: 100%",
+    "zh-tw": "5 階：個人傷害 138.9%、全隊傷害 122%；1 階 100%",
+    "ja": "5段階：自身のダメージ138.9%、チーム全体のダメージ122%。1段階100%",
+    "ko": "5단계: 개인 피해 138.9%, 파티 피해 122%. 1단계 100%",
+    "zh-cn": "5 阶：个人伤害 138.9%、全队伤害 122%；1 阶 100%"
+   },
+   "cond": {
+    "en": "relative figures, Ascension 1 {arc:静候彩铃} counted as 100% for both; recommended to pull, with a high gain in {char:真红}'s team",
+    "zh-tw": "相對值，1 階{arc:静候彩铃}的個人與全隊傷害皆記為 100%；在{char:真红}隊中收益很高，推薦抽取",
+    "ja": "相対値で、1段階の{arc:静候彩铃}を自身・チームともに100%とする。{char:真红}編成での効果が高く、入手を推奨",
+    "ko": "상대값이며 1단계 {arc:静候彩铃}의 개인·파티 피해를 모두 100%로 둔다. {char:真红} 파티에서 효과가 커서 뽑기를 권장",
+    "zh-cn": "相对值，1 阶{arc:静候彩铃}的个人与全队伤害皆记为 100%；在{char:真红}队中收益很高，推荐抽取"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "gain",
+   "at": 62,
+   "item": {
+    "arc": "行进于时间之外"
+   },
+   "value": {
+    "en": "Ascension 1, full stacks: 97.9% for her own damage, 86.3% for the team's",
+    "zh-tw": "1 階滿層：個人傷害 97.9%、全隊傷害 86.3%",
+    "ja": "1段階・最大スタック：自身のダメージ97.9%、チーム全体のダメージ86.3%",
+    "ko": "1단계 최대 중첩: 개인 피해 97.9%, 파티 피해 86.3%",
+    "zh-cn": "1 阶满层：个人伤害 97.9%、全队伤害 86.3%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:静候彩铃} (100%)",
+    "zh-tw": "以 1 階{arc:静候彩铃}（100%）為基準",
+    "ja": "1段階の{arc:静候彩铃}（100%）を基準とする",
+    "ko": "1단계 {arc:静候彩铃}(100%) 기준",
+    "zh-cn": "以 1 阶{arc:静候彩铃}（100%）为基准"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "gain",
+   "at": 62,
+   "item": {
+    "arc": "引爆全场"
+   },
+   "value": {
+    "en": "Ascension 1: 69.6% for her own damage, 84.8% for the team's",
+    "zh-tw": "1 階：個人傷害 69.6%、全隊傷害 84.8%",
+    "ja": "1段階：自身のダメージ69.6%、チーム全体のダメージ84.8%",
+    "ko": "1단계: 개인 피해 69.6%, 파티 피해 84.8%",
+    "zh-cn": "1 阶：个人伤害 69.6%、全队伤害 84.8%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:静候彩铃} (100%)",
+    "zh-tw": "以 1 階{arc:静候彩铃}（100%）為基準",
+    "ja": "1段階の{arc:静候彩铃}（100%）を基準とする",
+    "ko": "1단계 {arc:静候彩铃}(100%) 기준",
+    "zh-cn": "以 1 阶{arc:静候彩铃}（100%）为基准"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "gain",
+   "at": 62,
+   "item": {
+    "arc": "「倾世之雨」"
+   },
+   "value": {
+    "en": "Ascension 1: 83.7% for her own damage, 84.5% for the team's",
+    "zh-tw": "1 階：個人傷害 83.7%、全隊傷害 84.5%",
+    "ja": "1段階：自身のダメージ83.7%、チーム全体のダメージ84.5%",
+    "ko": "1단계: 개인 피해 83.7%, 파티 피해 84.5%",
+    "zh-cn": "1 阶：个人伤害 83.7%、全队伤害 84.5%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:静候彩铃} (100%)",
+    "zh-tw": "以 1 階{arc:静候彩铃}（100%）為基準",
+    "ja": "1段階の{arc:静候彩铃}（100%）を基準とする",
+    "ko": "1단계 {arc:静候彩铃}(100%) 기준",
+    "zh-cn": "以 1 阶{arc:静候彩铃}（100%）为基准"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "gain",
+   "at": 62,
+   "item": {
+    "arc": "海特洛的安宁"
+   },
+   "value": {
+    "en": "Ascension 1, against bosses: 81.4% for her own damage, 84.2% for the team's",
+    "zh-tw": "1 階對 Boss：個人傷害 81.4%、全隊傷害 84.2%",
+    "ja": "1段階・ボス相手：自身のダメージ81.4%、チーム全体のダメージ84.2%",
+    "ko": "1단계 보스 상대: 개인 피해 81.4%, 파티 피해 84.2%",
+    "zh-cn": "1 阶对 Boss：个人伤害 81.4%、全队伤害 84.2%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:静候彩铃} (100%)",
+    "zh-tw": "以 1 階{arc:静候彩铃}（100%）為基準",
+    "ja": "1段階の{arc:静候彩铃}（100%）を基準とする",
+    "ko": "1단계 {arc:静候彩铃}(100%) 기준",
+    "zh-cn": "以 1 阶{arc:静候彩铃}（100%）为基准"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "gain",
+   "at": 62,
+   "item": {
+    "arc": "无畏之绵"
+   },
+   "value": {
+    "en": "Ascension 1: 77.1% for her own damage, 83.7% for the team's",
+    "zh-tw": "1 階：個人傷害 77.1%、全隊傷害 83.7%",
+    "ja": "1段階：自身のダメージ77.1%、チーム全体のダメージ83.7%",
+    "ko": "1단계: 개인 피해 77.1%, 파티 피해 83.7%",
+    "zh-cn": "1 阶：个人伤害 77.1%、全队伤害 83.7%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:静候彩铃} (100%)",
+    "zh-tw": "以 1 階{arc:静候彩铃}（100%）為基準",
+    "ja": "1段階の{arc:静候彩铃}（100%）を基準とする",
+    "ko": "1단계 {arc:静候彩铃}(100%) 기준",
+    "zh-cn": "以 1 阶{arc:静候彩铃}（100%）为基准"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 66,
+   "text": {
+    "en": "Short of resources, take {char:浔}'s signature Arc or another Arc from the chart as a lesser stand-in.",
+    "zh-tw": "資源不足時，也可依影片的比較選{char:浔}的專屬弧盤等弧盤作為下位替代。",
+    "ja": "資源が足りなければ、動画の比較を見て{char:浔}の専用弧盤などを下位の代用にしてよい。",
+    "ko": "자원이 부족하면 영상의 비교를 보고 {char:浔}의 전용 아크 등을 하위 대체로 써도 된다.",
+    "zh-cn": "资源不足时，也可依影片的比较选{char:浔}的专属弧盘等弧盘作为下位替代。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "reason",
+   "topic": "build",
+   "at": 74,
+   "text": {
+    "en": "As she is the team's sub-DPS, the Cosmos set {cart:失落光芒} is recommended.",
+    "zh-tw": "由於{char:曳尔沐}在隊伍中的定位是副 C，推薦帶光套{cart:失落光芒}。",
+    "ja": "{char:曳尔沐}の役割は編成内のサブアタッカーなので、光セット{cart:失落光芒}を勧める。",
+    "ko": "{char:曳尔沐}는 파티에서 서브 딜러 역할이므로 빛 세트 {cart:失落光芒}를 권한다.",
+    "zh-cn": "由于{char:曳尔沐}在队伍中的定位是副 C，推荐带光套{cart:失落光芒}。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 81,
+   "text": {
+    "en": "Cartridge main and sub-stats by the Arc worn: {arc:静候彩铃} at Ascension 5, main CRIT DMG = Cosmos DMG bonus > ATK, sub CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus; at Ascension 1, main CRIT DMG > Cosmos DMG bonus > ATK, sub the same; {arc:行进于时间之外} (Ascension 1, full stacks), main CRIT DMG > Cosmos DMG bonus > ATK, sub CRIT Rate = DMG bonus of any kind = CRIT DMG > ATK Bonus; {arc:引爆全场}, main CRIT DMG = Cosmos DMG bonus > ATK, sub CRIT Rate > DMG bonus of any kind = CRIT DMG > ATK Bonus; {arc:倾世之雨}, main CRIT DMG > Cosmos DMG bonus > ATK, sub CRIT DMG > CRIT Rate > ATK Bonus > DMG bonus of any kind; {arc:海特洛的安宁} (against bosses), main CRIT DMG = Cosmos DMG bonus > ATK, sub CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; {arc:无畏之绵}, main CRIT DMG > Cosmos DMG bonus > ATK, sub CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus.",
+    "zh-tw": "依所帶弧盤選卡帶主副詞條：{arc:静候彩铃} 5 階，主詞條暴擊傷害 = 光屬性傷害加成 > 攻擊，副詞條暴擊傷害 > 通用傷害加成 = 暴擊率 > 攻擊力%；1 階，主詞條暴擊傷害 > 光屬性傷害加成 > 攻擊，副詞條相同；{arc:行进于时间之外}（1 階滿層），主詞條暴擊傷害 > 光屬性傷害加成 > 攻擊，副詞條暴擊率 = 通用傷害加成 = 暴擊傷害 > 攻擊力%；{arc:引爆全场}，主詞條暴擊傷害 = 光屬性傷害加成 > 攻擊，副詞條暴擊率 > 通用傷害加成 = 暴擊傷害 > 攻擊力%；{arc:倾世之雨}，主詞條暴擊傷害 > 光屬性傷害加成 > 攻擊，副詞條暴擊傷害 > 暴擊率 > 攻擊力% > 通用傷害加成；{arc:海特洛的安宁}（對 Boss），主詞條暴擊傷害 = 光屬性傷害加成 > 攻擊，副詞條暴擊率 > 暴擊傷害 > 通用傷害加成 > 攻擊力%；{arc:无畏之绵}，主詞條暴擊傷害 > 光屬性傷害加成 > 攻擊，副詞條暴擊傷害 > 通用傷害加成 = 暴擊率 > 攻擊力%。",
+    "ja": "装備する弧盤ごとのカートリッジのメインとサブ：{arc:静候彩铃}5段階はメインがクリティカルダメージ = 光ダメージアップ > 攻撃力、サブがクリティカルダメージ > 汎用のダメージアップ = クリティカル率 > 攻撃力％。1段階はメインがクリティカルダメージ > 光ダメージアップ > 攻撃力、サブは同じ。{arc:行进于时间之外}（1段階・最大スタック）はメインがクリティカルダメージ > 光ダメージアップ > 攻撃力、サブがクリティカル率 = 汎用のダメージアップ = クリティカルダメージ > 攻撃力％。{arc:引爆全场}はメインがクリティカルダメージ = 光ダメージアップ > 攻撃力、サブがクリティカル率 > 汎用のダメージアップ = クリティカルダメージ > 攻撃力％。{arc:倾世之雨}はメインがクリティカルダメージ > 光ダメージアップ > 攻撃力、サブがクリティカルダメージ > クリティカル率 > 攻撃力％ > 汎用のダメージアップ。{arc:海特洛的安宁}（ボス相手）はメインがクリティカルダメージ = 光ダメージアップ > 攻撃力、サブがクリティカル率 > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％。{arc:无畏之绵}はメインがクリティカルダメージ > 光ダメージアップ > 攻撃力、サブがクリティカルダメージ > 汎用のダメージアップ = クリティカル率 > 攻撃力％。",
+    "ko": "장착한 아크별 카트리지 주·부 옵션: {arc:静候彩铃} 5단계는 주 옵션 치명 피해 = 빛속성 피해 증가 > 공격력, 부 옵션 치명 피해 > 범용 피해 증가 = 치명 확률 > 공격력%. 1단계는 주 옵션 치명 피해 > 빛속성 피해 증가 > 공격력, 부 옵션은 같다. {arc:行进于时间之外}(1단계 최대 중첩)는 주 옵션 치명 피해 > 빛속성 피해 증가 > 공격력, 부 옵션 치명 확률 = 범용 피해 증가 = 치명 피해 > 공격력%. {arc:引爆全场}는 주 옵션 치명 피해 = 빛속성 피해 증가 > 공격력, 부 옵션 치명 확률 > 범용 피해 증가 = 치명 피해 > 공격력%. {arc:倾世之雨}는 주 옵션 치명 피해 > 빛속성 피해 증가 > 공격력, 부 옵션 치명 피해 > 치명 확률 > 공격력% > 범용 피해 증가. {arc:海特洛的安宁}(보스 상대)는 주 옵션 치명 피해 = 빛속성 피해 증가 > 공격력, 부 옵션 치명 확률 > 치명 피해 > 범용 피해 증가 > 공격력%. {arc:无畏之绵}는 주 옵션 치명 피해 > 빛속성 피해 증가 > 공격력, 부 옵션 치명 피해 > 범용 피해 증가 = 치명 확률 > 공격력%.",
+    "zh-cn": "依所带弧盘选卡带主副词条：{arc:静候彩铃} 5 阶，主词条暴击伤害 = 光属性伤害加成 > 攻击，副词条暴击伤害 > 通用伤害加成 = 暴击率 > 攻击力%；1 阶，主词条暴击伤害 > 光属性伤害加成 > 攻击，副词条相同；{arc:行进于时间之外}（1 阶满层），主词条暴击伤害 > 光属性伤害加成 > 攻击，副词条暴击率 = 通用伤害加成 = 暴击伤害 > 攻击力%；{arc:引爆全场}，主词条暴击伤害 = 光属性伤害加成 > 攻击，副词条暴击率 > 通用伤害加成 = 暴击伤害 > 攻击力%；{arc:倾世之雨}，主词条暴击伤害 > 光属性伤害加成 > 攻击，副词条暴击伤害 > 暴击率 > 攻击力% > 通用伤害加成；{arc:海特洛的安宁}（对 Boss），主词条暴击伤害 = 光属性伤害加成 > 攻击，副词条暴击率 > 暴击伤害 > 通用伤害加成 > 攻击力%；{arc:无畏之绵}，主词条暴击伤害 > 光属性伤害加成 > 攻击，副词条暴击伤害 > 通用伤害加成 = 暴击率 > 攻击力%。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "build",
+   "at": 87,
+   "text": {
+    "en": "When she helps set off Blossom, keep her Cycle Intensity above that of the team's Anima character, or her level at least 4 above, so that Blossom counts as her Cosmos damage and gets her signature Arc's extra DEF and Cosmos RES reduction.",
+    "zh-tw": "{char:曳尔沐}參與觸發創生時，盡量讓她的環合強度高於隊中靈屬性角色，或等級高 4 級以上，讓創生被判定為她造成的光屬性傷害，吃到專屬弧盤額外的減防與減光抗。",
+    "ja": "{char:曳尔沐}が創生の発動に関わるときは、彼女の連環パワーを編成内の霊属性キャラより高くするか、レベルを4以上高くして、創生を彼女の光属性ダメージと判定させ、専用弧盤の追加の防御ダウンと光属性耐性ダウンを乗せる。",
+    "ko": "{char:曳尔沐}가 블라썸 발동에 참여할 때는 그녀의 사이클 강도를 파티의 령속성 캐릭터보다 높이거나 레벨을 4 이상 높게 해서, 블라썸이 그녀의 빛속성 피해로 판정되어 전용 아크의 추가 방어 감소와 빛속성 저항 감소를 받게 한다.",
+    "zh-cn": "{char:曳尔沐}参与触发创生时，尽量让她的环合强度高于队中灵属性角色，或等级高 4 级以上，让创生被判定为她造成的光属性伤害，吃到专属弧盘额外的减防与减光抗。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "at": 107,
+   "text": {
+    "en": "Awakenings to unlock by count, with the team's total-damage gain: one, Awakening 4 (+7%); two, 1 and 3 (+14.5%; in practice it requires a swap combo on A3 (合轴A3), a higher gain but less easy play); three, 1, 3 and 4 (+25.3%); four, 1, 3, 4 and 6 (+29.8%); five, 1, 2, 3, 4 and 6 (+31.1%); six, all (+57.7%, which, as the creator replied under the video, counts Awakening 6 together with the Resonance effect of six Awakenings).",
+    "zh-tw": "依覺醒數的點法與隊伍總傷提升：1 個點覺醒 4（7%）；2 個點覺醒 1、3（14.5%；實戰必須「合軸 A3」，收益更高但操作不太輪椅）；3 個點覺醒 1、3、4（25.3%）；4 個點覺醒 1、3、4、6（29.8%）；5 個點覺醒 1、2、3、4、6（31.1%）；6 個全點（57.7%，創作者在留言回覆中說明此數字計入了覺醒 6 與解鎖 6 個覺醒的共鳴效果）。",
+    "ja": "覚醒数ごとの取り方とチーム総ダメージの伸び：1つなら覚醒4（7%）。2つなら覚醒1と3（14.5%。実戦では「合轴A3」の合軸が必須で、伸びは大きいが操作は楽ではない）。3つなら1・3・4（25.3%）。4つなら1・3・4・6（29.8%）。5つなら1・2・3・4・6（31.1%）。6つで全部（57.7%。投稿者はコメントへの返信で、覚醒6と覚醒6つ解放の共振効果を含めた数値だと説明している）。",
+    "ko": "각성 개수별 선택과 파티 총 피해 증가: 1개는 각성 4(7%). 2개는 각성 1, 3(14.5%. 실전에서는 「合轴A3」 합축이 필수이며 효과는 크지만 조작이 쉽지 않다). 3개는 1, 3, 4(25.3%). 4개는 1, 3, 4, 6(29.8%). 5개는 1, 2, 3, 4, 6(31.1%). 6개는 전부(57.7%. 제작자는 댓글 답글에서 이 수치가 각성 6과 각성 6개 해금의 공명 효과를 함께 계산한 것이라고 설명했다).",
+    "zh-cn": "依觉醒数的点法与队伍总伤提升：1 个点觉醒 4（7%）；2 个点觉醒 1、3（14.5%；实战必须「合轴 A3」，收益更高但操作不太轮椅）；3 个点觉醒 1、3、4（25.3%）；4 个点觉醒 1、3、4、6（29.8%）；5 个点觉醒 1、2、3、4、6（31.1%）；6 个全点（57.7%，创作者在留言回复中说明此数字计入了觉醒 6 与解锁 6 个觉醒的共鸣效果）。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "at": 113,
+   "text": {
+    "en": "Her Awakening 5 can stand in for {char:真红}'s Awakening 4 for a more comfortable start: it adds almost no damage but makes play much better.",
+    "zh-tw": "{char:曳尔沐}的覺醒 5 可以代替{char:真红}的覺醒 4，提升開局舒適度；雖然幾乎不增加傷害，但能較大程度提升戰鬥體驗。",
+    "ja": "{char:曳尔沐}の覚醒5は{char:真红}の覚醒4の代わりになり、開幕を快適にする。ダメージはほぼ増えないが、戦闘の体験は大きく良くなる。",
+    "ko": "{char:曳尔沐}의 각성 5는 {char:真红}의 각성 4를 대신해 시작을 편하게 해 준다. 피해는 거의 늘지 않지만 전투 체감은 크게 좋아진다.",
+    "zh-cn": "{char:曳尔沐}的觉醒 5 可以代替{char:真红}的觉醒 4，提升开局舒适度；虽然几乎不增加伤害，但能较大程度提升战斗体验。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "team",
+   "at": 137,
+   "label": null,
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "明音凛",
+     "哈索尔",
+     "翳"
+    ]
+   ],
+   "note": {
+    "en": "{char:真红}, {char:曳尔沐} and {char:伊洛伊} are fixed; for the last, Lakshana slot {char:明音凛} first, then {char:哈索尔} and {char:翳}",
+    "zh-tw": "{char:真红}、{char:曳尔沐}、{char:伊洛伊}三個位置鎖定；最後一個相屬性位置首選{char:明音凛}，其次{char:哈索尔}和{char:翳}",
+    "ja": "{char:真红}、{char:曳尔沐}、{char:伊洛伊}の3枠は固定。最後の相属性枠は{char:明音凛}が第一候補、次に{char:哈索尔}と{char:翳}",
+    "ko": "{char:真红}, {char:曳尔沐}, {char:伊洛伊} 세 자리는 고정. 마지막 상속성 자리는 {char:明音凛}가 1순위, 그다음 {char:哈索尔}와 {char:翳}"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "team:@137",
+   "at": 137,
+   "text": {
+    "en": "The team card: {char:真红} {arc:穿过胭红蜃景} with {cart:失落光芒}, main stat CRIT Rate / Cosmos DMG bonus / CRIT DMG, sub-stats CRIT DMG = CRIT Rate > DMG bonus of any kind > ATK Bonus; {char:曳尔沐} {arc:静候彩铃} with {cart:失落光芒}, main stat CRIT DMG, sub-stats CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus, her Cycle Intensity above {char:伊洛伊}'s; {char:伊洛伊} {arc:错误的门} with {cart:音速蓝刺猬}, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; {char:明音凛} {arc:月的对跖点} with {cart:街头拳王}, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus.",
+    "zh-tw": "配隊卡：{char:真红}{arc:穿过胭红蜃景}，{cart:失落光芒}，主詞條暴擊率／光屬性傷害加成／暴擊傷害，副詞條暴擊傷害 = 暴擊率 > 通用傷害加成 > 攻擊力%；{char:曳尔沐}{arc:静候彩铃}，{cart:失落光芒}，主詞條暴擊傷害，副詞條暴擊傷害 > 通用傷害加成 = 暴擊率 > 攻擊力%，環合強度需大於{char:伊洛伊}；{char:伊洛伊}{arc:错误的门}，{cart:音速蓝刺猬}，主詞條暴擊率／靈屬性傷害加成，副詞條暴擊率 = 暴擊傷害 = 通用傷害加成 > 攻擊；{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主詞條暴擊率／暴擊傷害，副詞條暴擊率 = 暴擊傷害 = 通用傷害加成 > 攻擊力%。",
+    "ja": "編成カード：{char:真红}は{arc:穿过胭红蜃景}と{cart:失落光芒}、メインはクリティカル率／光ダメージアップ／クリティカルダメージ、サブはクリティカルダメージ = クリティカル率 > 汎用のダメージアップ > 攻撃力％。{char:曳尔沐}は{arc:静候彩铃}と{cart:失落光芒}、メインはクリティカルダメージ、サブはクリティカルダメージ > 汎用のダメージアップ = クリティカル率 > 攻撃力％、連環パワーは{char:伊洛伊}より高く。{char:伊洛伊}は{arc:错误的门}と{cart:音速蓝刺猬}、メインはクリティカル率／霊ダメージアップ、サブはクリティカル率 = クリティカルダメージ = 汎用のダメージアップ > 攻撃力。{char:明音凛}は{arc:月的对跖点}と{cart:街头拳王}、メインはクリティカル率／クリティカルダメージ、サブはクリティカル率 = クリティカルダメージ = 汎用のダメージアップ > 攻撃力％。",
+    "ko": "파티 카드: {char:真红} {arc:穿过胭红蜃景} 및 {cart:失落光芒}, 주 옵션 치명 확률/빛속성 피해 증가/치명 피해, 부 옵션 치명 피해 = 치명 확률 > 범용 피해 증가 > 공격력%. {char:曳尔沐} {arc:静候彩铃} 및 {cart:失落光芒}, 주 옵션 치명 피해, 부 옵션 치명 피해 > 범용 피해 증가 = 치명 확률 > 공격력%, 사이클 강도는 {char:伊洛伊}보다 높게. {char:伊洛伊} {arc:错误的门} 및 {cart:音速蓝刺猬}, 주 옵션 치명 확률/령속성 피해 증가, 부 옵션 치명 확률 = 치명 피해 = 범용 피해 증가 > 공격력. {char:明音凛} {arc:月的对跖点} 및 {cart:街头拳王}, 주 옵션 치명 확률/치명 피해, 부 옵션 치명 확률 = 치명 피해 = 범용 피해 증가 > 공격력%.",
+    "zh-cn": "配队卡：{char:真红}{arc:穿过胭红蜃景}，{cart:失落光芒}，主词条暴击率／光属性伤害加成／暴击伤害，副词条暴击伤害 = 暴击率 > 通用伤害加成 > 攻击力%；{char:曳尔沐}{arc:静候彩铃}，{cart:失落光芒}，主词条暴击伤害，副词条暴击伤害 > 通用伤害加成 = 暴击率 > 攻击力%，环合强度需大于{char:伊洛伊}；{char:伊洛伊}{arc:错误的门}，{cart:音速蓝刺猬}，主词条暴击率／灵属性伤害加成，副词条暴击率 = 暴击伤害 = 通用伤害加成 > 攻击；{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主词条暴击率／暴击伤害，副词条暴击率 = 暴击伤害 = 通用伤害加成 > 攻击力%。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "reason",
+   "topic": "team:@137",
+   "at": 141,
+   "text": {
+    "en": "{char:卡厄斯} is not recommended here: his passive does not suit {char:曳尔沐}.",
+    "zh-tw": "不推薦攜帶{char:卡厄斯}：他的被動與{char:曳尔沐}不適配。",
+    "ja": "{char:卡厄斯}は勧めない。彼のパッシブが{char:曳尔沐}と噛み合わない。",
+    "ko": "{char:卡厄斯}는 권하지 않는다. 그의 패시브가 {char:曳尔沐}와 맞지 않는다.",
+    "zh-cn": "不推荐携带{char:卡厄斯}：他的被动与{char:曳尔沐}不适配。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "team:@137",
+   "at": 145,
+   "text": {
+    "en": "With {char:哈索尔}, plan the rotation with care: {char:曳尔沐}'s Remora passive counts down in real time and Ultimates cannot be avoided, so it does not combine with {char:哈索尔}'s 12 s Remora passive into full 19.5 s Remora coverage.",
+    "zh-tw": "帶{char:哈索尔}時實戰排軸要多加注意：{char:曳尔沐}的延滯天賦倒數為現實時間，又無法避免開大招，因此無法配合{char:哈索尔}的延滯 12 秒被動達成 19.5 秒的延滯全覆蓋。",
+    "ja": "{char:哈索尔}と組むときは立ち回りの組み立てに注意する。{char:曳尔沐}の延滞パッシブのカウントは現実時間で進み、EXレール終結の使用は避けられないため、{char:哈索尔}の延滞12秒のパッシブと合わせて19.5秒の延滞を常時維持することはできない。",
+    "ko": "{char:哈索尔}와 함께라면 로테이션을 짤 때 주의한다. {char:曳尔沐}의 레모라 패시브 카운트는 실제 시간으로 흐르고 울티메이트 사용을 피할 수 없어, {char:哈索尔}의 레모라 12초 패시브와 합쳐 19.5초 레모라를 상시 유지할 수 없다.",
+    "zh-cn": "带{char:哈索尔}时实战排轴要多加注意：{char:曳尔沐}的延滞天赋倒数为现实时间，又无法避免开大招，因此无法配合{char:哈索尔}的延滞 12 秒被动达成 19.5 秒的延滞全覆盖。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "reason",
+   "topic": "team:@137",
+   "at": 158,
+   "text": {
+    "en": "{char:明音凛} comes first because her permanent Remora lets both Esper Cycles of the loop go to Blossom, so {char:真红}'s Passive 1 hits more often and her ceiling rises; {char:明音凛} also adds the damage of her Ultimate's 「摔炮」 and of her Remora passive, and makes changing waves in Beyond the Rails smoother.",
+    "zh-tw": "首選{char:明音凛}是因為她自帶永續延滯，能讓循環軸中的兩次環合都給到創生，增加{char:真红}被動一的傷害次數，進一步提升{char:真红}的上限；同時還附帶大招的「摔炮」與延滯天賦的傷害，並優化軌外之境的轉波次能力。",
+    "ja": "{char:明音凛}が第一候補なのは、永続する延滞を持ち、ループ中の2回の異能連環をどちらも創生に回せるため。{char:真红}のパッシブ1の発動回数が増え、上限がさらに上がる。加えてEXレール終結の「摔炮」と延滞パッシブのダメージもあり、軌道外領域でのウェーブ切り替えも良くなる。",
+    "ko": "{char:明音凛}가 1순위인 이유는 영구 레모라를 지녀 순환 중 두 번의 에스퍼 사이클을 모두 블라썸으로 돌릴 수 있기 때문이다. {char:真红}의 패시브 1 발동 횟수가 늘어 상한이 더 오른다. 또 울티메이트의 「摔炮」와 레모라 패시브의 피해가 더해지고, 궤도 너머의 웨이브 전환도 좋아진다.",
+    "zh-cn": "首选{char:明音凛}是因为她自带永续延滞，能让循环轴中的两次环合都给到创生，增加{char:真红}被动一的伤害次数，进一步提升{char:真红}的上限；同时还附带大招的「摔炮」与延滞天赋的伤害，并优化轨外之境的转波次能力。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "rotation",
+   "team": "@137",
+   "at": 242,
+   "variant": {
+    "en": "opener",
+    "zh-tw": "啟動",
+    "ja": "開幕",
+    "ko": "시작",
+    "zh-cn": "启动"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "enters first",
+      "zh-tw": "入場",
+      "ja": "最初に登場",
+      "ko": "먼저 등장",
+      "zh-cn": "入场"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能*2>大招"
+    },
+    {
+     "who": "明音凛",
+     "do": "大招>技能",
+     "note": {
+      "en": "the first part of the Ultimate; sets off Remora",
+      "zh-tw": "第一段大招，觸發延滯",
+      "ja": "終結の1段目。延滞を発動",
+      "ko": "울티메이트 1단. 레모라 발동",
+      "zh-cn": "第一段大招，触发延滞"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招>重击",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "the second part of the Ultimate, slotted in",
+      "zh-tw": "插入第二段大招",
+      "ja": "終結の2段目を挟む",
+      "ko": "울티메이트 2단을 끼운다",
+      "zh-cn": "插入第二段大招"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "大招",
+     "note": {
+      "en": "then into the loop",
+      "zh-tw": "之後進入循環軸",
+      "ja": "その後ループへ",
+      "ko": "이후 순환으로",
+      "zh-cn": "之后进入循环轴"
+     }
+    }
+   ],
+   "note": {
+    "en": "a simplified version of the play of {char:真红}'s full team: as few swaps as possible without dragging out the rotation, with every main multiplier landed; the demo has all four at 0+1",
+    "zh-tw": "完全體{char:真红}隊的簡化版打法：在不拖軸、打滿主幹倍率的情況下盡可能減少切人；演示中全員 0+1",
+    "ja": "完全版{char:真红}編成の簡略版の立ち回り：ローテを引き延ばさず主要な倍率をすべて当てつつ、交代をできるだけ減らす。実演は全員0+1",
+    "ko": "완전체 {char:真红} 파티의 간략판 운영: 로테이션을 늘어뜨리지 않고 주요 배율을 모두 넣으면서 교대를 최대한 줄인다. 시연은 전원 0+1",
+    "zh-cn": "完全体{char:真红}队的简化版打法：在不拖轴、打满主干倍率的情况下尽可能减少切人；演示中全员 0+1"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "rotation",
+   "team": "@137",
+   "at": 282,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "ja": "ループ",
+    "ko": "순환",
+    "zh-cn": "循环"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能*5>大招",
+     "note": {
+      "en": "a standard five-Skill burst, then the Ultimate",
+      "zh-tw": "一套標準的 5E 爆發接大招",
+      "ja": "標準的なスキル5回のバーストから終結",
+      "ko": "표준 스킬 5회 버스트 후 울티메이트",
+      "zh-cn": "一套标准的 5E 爆发接大招"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "明音凛",
+     "do": "大招>技能",
+     "note": {
+      "en": "the first part of the Ultimate",
+      "zh-tw": "第一段大招",
+      "ja": "終結の1段目",
+      "ko": "울티메이트 1단",
+      "zh-cn": "第一段大招"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能*2>大招"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장",
+      "zh-cn": "援护入场"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "普攻",
+     "note": {
+      "en": "Basic Attacks until her Ultimate energy is full, without casting it yet",
+      "zh-tw": "普攻打滿大招能量，先不急著開大",
+      "ja": "通常攻撃で終結のエネルギーを満たし、まだ撃たない",
+      "ko": "일반 공격으로 울티메이트 에너지를 채우고 아직 쓰지 않는다",
+      "zh-cn": "普攻打满大招能量，先不急着开大"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "the second part of the Ultimate",
+      "zh-tw": "第二段大招",
+      "ja": "終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "第二段大招"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "大招",
+     "note": {
+      "en": "then the next loop",
+      "zh-tw": "進入下一套循環軸",
+      "ja": "次のループへ",
+      "ko": "다음 순환으로",
+      "zh-cn": "进入下一套循环轴"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "team",
+   "at": 185,
+   "label": null,
+   "members": [
+    [
+     "明音凛"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "伊洛伊",
+     "早雾"
+    ]
+   ],
+   "note": {
+    "en": "{char:明音凛} as main DPS; the last slot is {char:伊洛伊} or {char:早雾}",
+    "zh-tw": "{char:明音凛}為主 C；最後一個位置{char:伊洛伊}和{char:早雾}二選一",
+    "ja": "{char:明音凛}がメインアタッカー。最後の枠は{char:伊洛伊}か{char:早雾}のどちらか",
+    "ko": "{char:明音凛}가 메인 딜러. 마지막 자리는 {char:伊洛伊}나 {char:早雾} 중 하나"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "reason",
+   "topic": "team:@185",
+   "at": 175,
+   "text": {
+    "en": "With {char:明音凛} as main DPS, {char:曳尔沐} solves the team's need for both {char:早雾} and {char:伊洛伊}; her mechanics do not fully fit, but she is strong enough to earn the slot.",
+    "zh-tw": "{char:明音凛}作為主 C 時，加入{char:曳尔沐}可以解決{char:明音凛}隊同時需要{char:早雾}和{char:伊洛伊}的問題；雖然機制上並不完全適配，但{char:曳尔沐}本身強度合格，值得入隊。",
+    "ja": "{char:明音凛}がメインアタッカーのとき、{char:曳尔沐}を入れると{char:早雾}と{char:伊洛伊}の両方が必要になる問題を解決できる。仕組みは完全には噛み合わないが、{char:曳尔沐}自身の性能は十分で、入れる価値がある。",
+    "ko": "{char:明音凛}가 메인 딜러일 때 {char:曳尔沐}를 넣으면 {char:早雾}와 {char:伊洛伊}가 모두 필요한 문제를 해결한다. 메커니즘은 완전히 맞지 않지만 {char:曳尔沐} 자체 성능이 충분해 넣을 가치가 있다.",
+    "zh-cn": "{char:明音凛}作为主 C 时，加入{char:曳尔沐}可以解决{char:明音凛}队同时需要{char:早雾}和{char:伊洛伊}的问题；虽然机制上并不完全适配，但{char:曳尔沐}本身强度合格，值得入队。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "team:@185",
+   "at": 185,
+   "text": {
+    "en": "The team card: {char:明音凛} {arc:月的对跖点} with {cart:街头拳王}, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus; {char:曳尔沐} as in {char:真红}'s team ({arc:静候彩铃}, {cart:失落光芒}, main stat CRIT DMG, Cycle Intensity above {char:伊洛伊}'s); {char:黑羽} {arc:罪与罚} with {cart:恶魔之血：诅咒}, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; {char:伊洛伊} as in {char:真红}'s team ({arc:错误的门}, {cart:音速蓝刺猬}, main stat CRIT Rate / Anima DMG bonus).",
+    "zh-tw": "配隊卡：{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主詞條暴擊率／暴擊傷害，副詞條暴擊率 = 暴擊傷害 = 通用傷害加成 > 攻擊力%；{char:曳尔沐}與{char:真红}隊相同（{arc:静候彩铃}，{cart:失落光芒}，主詞條暴擊傷害，環合強度需大於{char:伊洛伊}）；{char:黑羽}{arc:罪与罚}，{cart:恶魔之血：诅咒}，主詞條暴擊傷害，副詞條暴擊率 > 暴擊傷害 = 通用傷害加成 > 攻擊力%；{char:伊洛伊}與{char:真红}隊相同（{arc:错误的门}，{cart:音速蓝刺猬}，主詞條暴擊率／靈屬性傷害加成）。",
+    "ja": "編成カード：{char:明音凛}は{arc:月的对跖点}と{cart:街头拳王}、メインはクリティカル率／クリティカルダメージ、サブはクリティカル率 = クリティカルダメージ = 汎用のダメージアップ > 攻撃力％。{char:曳尔沐}は{char:真红}編成と同じ（{arc:静候彩铃}、{cart:失落光芒}、メインはクリティカルダメージ、連環パワーは{char:伊洛伊}より高く）。{char:黑羽}は{arc:罪与罚}と{cart:恶魔之血：诅咒}、メインはクリティカルダメージ、サブはクリティカル率 > クリティカルダメージ = 汎用のダメージアップ > 攻撃力％。{char:伊洛伊}は{char:真红}編成と同じ（{arc:错误的门}、{cart:音速蓝刺猬}、メインはクリティカル率／霊ダメージアップ）。",
+    "ko": "파티 카드: {char:明音凛} {arc:月的对跖点} 및 {cart:街头拳王}, 주 옵션 치명 확률/치명 피해, 부 옵션 치명 확률 = 치명 피해 = 범용 피해 증가 > 공격력%. {char:曳尔沐}는 {char:真红} 파티와 같다({arc:静候彩铃}, {cart:失落光芒}, 주 옵션 치명 피해, 사이클 강도는 {char:伊洛伊}보다 높게). {char:黑羽} {arc:罪与罚} 및 {cart:恶魔之血：诅咒}, 주 옵션 치명 피해, 부 옵션 치명 확률 > 치명 피해 = 범용 피해 증가 > 공격력%. {char:伊洛伊}는 {char:真红} 파티와 같다({arc:错误的门}, {cart:音速蓝刺猬}, 주 옵션 치명 확률/령속성 피해 증가).",
+    "zh-cn": "配队卡：{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主词条暴击率／暴击伤害，副词条暴击率 = 暴击伤害 = 通用伤害加成 > 攻击力%；{char:曳尔沐}与{char:真红}队相同（{arc:静候彩铃}，{cart:失落光芒}，主词条暴击伤害，环合强度需大于{char:伊洛伊}）；{char:黑羽}{arc:罪与罚}，{cart:恶魔之血：诅咒}，主词条暴击伤害，副词条暴击率 > 暴击伤害 = 通用伤害加成 > 攻击力%；{char:伊洛伊}与{char:真红}队相同（{arc:错误的门}，{cart:音速蓝刺猬}，主词条暴击率／灵属性伤害加成）。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "tip",
+   "topic": "play",
+   "at": 332,
+   "text": {
+    "en": "Both of her Enhanced Skills stop time while they play out and you cannot swap out during the cast to let it finish off the field; use this for swap combos: let the other teammates attack first, then swap to {char:曳尔沐} at once for the Enhanced Skill, saving the off-field teammates' animation time.",
+    "zh-tw": "{char:曳尔沐}的兩個強化技能釋放期間都有時停特性，且無法切人到後台釋放；實戰可用於合軸：其他隊友先攻擊，隨後立刻切{char:曳尔沐}釋放強化技能，節省後台隊友的動作時間。",
+    "ja": "{char:曳尔沐}の2つの強化スキルは発動中どちらも時間停止があり、交代して控えで発動させることはできない。実戦では合軸に使える：ほかの味方が先に攻撃し、すぐ{char:曳尔沐}に交代して強化スキルを撃てば、控えの味方の動作時間を節約できる。",
+    "ko": "{char:曳尔沐}의 두 강화 스킬은 발동 중 모두 시간 정지가 있고, 교대해서 후방에서 발동시킬 수 없다. 실전에서는 합축에 쓴다: 다른 동료가 먼저 공격하고 곧바로 {char:曳尔沐}로 교대해 강화 스킬을 쓰면 후방 동료의 동작 시간을 아낄 수 있다.",
+    "zh-cn": "{char:曳尔沐}的两个强化技能释放期间都有时停特性，且无法切人到后台释放；实战可用于合轴：其他队友先攻击，随后立刻切{char:曳尔沐}释放强化技能，节省后台队友的动作时间。"
+   }
+  },
+  {
+   "source": "yihuangonglue-elyms",
+   "kind": "pull",
+   "reply": 322978208816,
+   "text": {
+    "en": "Asked under the video whether she is needed when two teams do not compete for {char:主角}: in a Blossom team, putting {char:曳尔沐} in place of {char:主角} gains a little, but not much.",
+    "zh-tw": "在留言中被問到沒有兩隊搶{char:主角}時是否需要她：創生隊用{char:曳尔沐}替換{char:主角}會高一點，但不多。",
+    "ja": "2つの編成で{char:主角}を取り合わない場合に彼女が必要かとコメントで問われて：創生編成で{char:主角}を{char:曳尔沐}に替えると少し上がるが、大きくはない。",
+    "ko": "두 파티가 {char:主角}를 두고 겹치지 않으면 그녀가 필요한지 댓글로 묻자: 블라썸 파티에서 {char:主角}를 {char:曳尔沐}로 바꾸면 조금 오르지만 많지는 않다.",
+    "zh-cn": "在留言中被问到没有两队抢{char:主角}时是否需要她：创生队用{char:曳尔沐}替换{char:主角}会高一点，但不多。"
+   }
   }
  ]
 }

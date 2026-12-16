@@ -5,12 +5,14 @@ aliases:
   - "真紅攻略"
   - "真红攻略"
   - "신쿠 공략"
-appliesTo: "Version 1.5, CN server; 2 Bilibili videos (2026-11-05 to 2026-11-08, read 2026-12-02, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.5, CN server; 3 Bilibili videos (2026-11-05 to 2026-11-08, read 2026-12-02, 2026-12-09, 2026-12-17)"
+lastVerified: 2026-12-17
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-08)"
     url: https://www.bilibili.com/video/BV12sW76pErY/
+  - title: "真红一觉居然被我低估了？！循环体验提升太大！真红觉醒最终补充，01/11/21/31怎么取舍？真红小王理解100%奉献！【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-06)"
+    url: https://www.bilibili.com/video/BV1y84B6nES4/
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
@@ -27,6 +29,25 @@ sources:
 | Tip | This opener can be used as it is in 深渊 (the Abyss), in the creator's words. |
 | Tip | The loop is basically the four in order, over and over; the one extra is switching to Akane Rin after Iroi for her Ultimate. |
 | Reason | Why the easy rotation: in the creator's test under the same conditions (none of the four with a signature Arc, two characters' cartridges removed), the boss fell with 8:26 left on the 10:00 timer with the easy rotation, before Shinku had even burst, and with 8:19 left with the creator's advanced rotation. |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1y84B6nES4/)) |
+| --- |
+| The creator first recommended only taking Shinku from one Awakening to two; he now also recommends taking her from none to one and from two to three. |
+| Shinku, Elyms and Iroi are indispensable together; Akane Rin can more easily be done without. |
+| Her third Awakening is pure numbers: he puts it at 30–35% more damage for Shinku alone, so at least 15% for the team when she deals over half of its damage. |
+| Without a test (he found no account to test on), he estimates that taking Shinku from 2+1 to 3+1 gains more than taking Elyms from 0+1 to 1+1: Elyms's 20% CRIT DMG adds well under 15% for the team, perhaps not even 10%, because CRIT DMG is diluted. |
+| His conclusion: Shinku to 3+1 first, then Elyms, who should be at 0+1 or 3+1, not 1+1 or 2+1. |
+| Taking Shinku from four Awakenings to six is not really recommended, since one more limited S-Class copy can take Elyms to 3+1; from five to six, always. |
+| Before adding Awakenings to Shinku, make sure of the key Awakenings and key teammates of characters you must pull later, such as Exe; to be safe, keep enough for one Awakening plus the signature Arc (1+1) for them. |
+| If Shinku is already what he calls a “complete dragon” (完全之龙) and leads your strongest main team, one you will keep using, take her from none to one Awakening in any case: the loop feels much smoother. |
+| With two Awakenings, her rotation depends on whether you have Akane Rin and on your understanding and skill; two to three is a pure numbers gain, which he rates top-tier but not the very best; whether to pull depends on what else you must pull or save for. |
+
+| Item | Gain (叮咣一顿炫) | Conditions |
+| --- | --- | --- |
+| Awakening 3 (Sunset Beach) | worth more than he first thought: a much smoother loop, every loop; back on the field one kick nearly fills her energy, so her Ultimate comes sooner, with more Blossom attacks, more Charge triggers, and four or five Skills then three Ultimates sooner | with Elyms in the team: after a round on the others, her Skill, Skill, three Basic Attacks, Skill and Ultimate take 7 to 8 s; without this Awakening Shinku builds her energy from zero when she returns, slowly even with Charge and Blossom |
+| Awakening 4 (Snowfall Slope) | Menacing Gaze goes from 8 to 16 stacks, which changes the rotation: Hathor or Akane Rin can hold the field, and each loop Shinku's four or five Skills and three Ultimates lead into a full burst by Akane Rin or Hathor; he rates it very good too | the rotation with Hathor is harder to put together; with Akane Rin it is simply Basic Attack, Skill, Ultimate, which also leaves time for Elyms's Skill, Skill, four Basic Attacks, Skill and Ultimate |
 
 ## Pulls and Awakenings
 

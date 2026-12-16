@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服、国服创作体验服；20 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14 读取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版，国服、国服创作体验服；21 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17 读取）"
+lastVerified: 2026-12-17
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-05）"
@@ -25,8 +25,6 @@ sources:
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili，叫我棉被、零号攻略组，2026-11-05）"
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
-  - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-10-15）"
-    url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解（Bilibili，叫我棉被、零号攻略组，2026-09-03）"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学（Bilibili，叫我棉被、零号攻略组，2026-08-13）"
@@ -53,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
   - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili，带侠虎，2026-11-05）"
     url: https://www.bilibili.com/video/BV1xM4t6REpQ/
+  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏（Bilibili，带侠虎，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
+  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili，异环攻略组，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
 ---
 
 ## Exe
@@ -91,10 +93,13 @@ sources:
 
 ## 明音凛
 
-| [叫我棉被、零号攻略组，明音凛攻略](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | 成员 | 备注 |
+| [带侠虎，曳尔沐攻略](https://www.bilibili.com/video/BV1xS4t6oEeE/) | 成员 | 备注 |
 | --- | --- | --- |
-| 浸染队 | [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[灵可](/zh-cn/characters/linko/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) | 四名辅助任选两名；伊洛伊与早雾同队时，伊洛伊改用「森林萤火之心」，队伍只需一套「音速蓝刺猬」 |
-| 延滞队 | [明音凛](/zh-cn/characters/akane-rin/) + [哈索尔](/zh-cn/characters/hathor/) + [异能者·零](/zh-cn/characters/zero/) | 再加任意辅助（置顶评论） |
+| 队伍 | [明音凛](/zh-cn/characters/akane-rin/) + [早雾](/zh-cn/characters/sakiri/) + [黑羽](/zh-cn/characters/blackbird/) + [曳尔沐](/zh-cn/characters/elyms/)或[浔](/zh-cn/characters/hotori/)或[伊洛伊](/zh-cn/characters/iroi/)或[达芙蒂尔](/zh-cn/characters/daffodill/) |  |
+
+| [异环攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/) |  |
 
 ## 黑羽
 
@@ -145,6 +150,10 @@ sources:
 | [带侠虎，曳尔沐攻略](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 成员 | 备注 |
 | --- | --- | --- |
 | 盈蓄队 | [真红](/zh-cn/characters/shinku/) + [伊洛伊](/zh-cn/characters/iroi/) + [曳尔沐](/zh-cn/characters/elyms/) + [哈索尔](/zh-cn/characters/hathor/) |  |
+
+| [异环攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [真红](/zh-cn/characters/shinku/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) + [明音凛](/zh-cn/characters/akane-rin/)或[哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) |  |
 
 ## 卡厄斯
 

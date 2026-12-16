@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 20 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14 確認）"
-lastVerified: 2026-12-14
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 21 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17 確認）"
+lastVerified: 2026-12-17
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-05）"
@@ -25,8 +25,6 @@ sources:
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili、叫我棉被、零号攻略组、2026-11-05）"
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
-  - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-10-15）"
-    url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解（Bilibili、叫我棉被、零号攻略组、2026-09-03）"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学（Bilibili、叫我棉被、零号攻略组、2026-08-13）"
@@ -53,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
   - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili、带侠虎、2026-11-05）"
     url: https://www.bilibili.com/video/BV1xM4t6REpQ/
+  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏（Bilibili、带侠虎、2026-11-05）"
+    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
+  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili、异环攻略组、2026-11-05）"
+    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
 ---
 
 ## Exe
@@ -91,10 +93,13 @@ sources:
 
 ## 明音凛
 
-| [叫我棉被、零号攻略组，明音凛攻略](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | メンバー | 注記 |
+| [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1xS4t6oEeE/) | メンバー | 注記 |
 | --- | --- | --- |
-| 浸染チーム | [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[リンコ](/ja/characters/linko/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 4 人のサポートから 2 人。イロヒと早霧を両方入れるときはイロヒを「森に棲む蛍の心」にし、「音速ヘッジホッグ」はチームに 1 セットでよい |
-| 延滞チーム | [明音凛](/ja/characters/akane-rin/) + [ハソール](/ja/characters/hathor/) + [異能者・零](/ja/characters/zero/) | 残りは任意のサポート（固定コメント） |
+| チーム | [明音凛](/ja/characters/akane-rin/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [イェルム](/ja/characters/elyms/)または[潯](/ja/characters/hotori/)または[イロヒ](/ja/characters/iroi/)または[ダフォディール](/ja/characters/daffodill/) | 投稿者が「軌道外領域」で検証した編成。4枠目をこの4人で入れ替え、全員覚醒0と専用弧盤（「0+1」）とするが、画面のダフォディールの弧盤は2段階。検証のため潯の覚醒はわざと外しており、選択枠の多いプレイヤーならダフォディールへの投資は彼より多くなるという |
+
+| [异环攻略组，イェルム攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/) | 明音凛がメインアタッカー。最後の枠はイロヒか早霧のどちらか |
 
 ## クロバネ
 
@@ -145,6 +150,10 @@ sources:
 | [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1xM4t6REpQ/) | メンバー | 注記 |
 | --- | --- | --- |
 | 充蓄チーム | [真紅](/ja/characters/shinku/) + [イロヒ](/ja/characters/iroi/) + [イェルム](/ja/characters/elyms/) + [ハソール](/ja/characters/hathor/) | 投稿者の検証編成：真紅は覚醒3つと専用弧盤（「3+1」）、イェルムは覚醒0と専用弧盤（「0+1」） |
+
+| [异环攻略组，イェルム攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) | 真紅、イェルム、イロヒの3枠は固定。最後の相属性枠は明音凛が第一候補、次にハソールと翳 |
 
 ## カオス
 

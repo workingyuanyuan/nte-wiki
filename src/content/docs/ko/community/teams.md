@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 20편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14 확인)"
-lastVerified: 2026-12-14
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 21편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17 확인)"
+lastVerified: 2026-12-17
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -25,8 +25,6 @@ sources:
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
-  - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-10-15)"
-    url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解 (Bilibili, 叫我棉被, 零号攻略组, 2026-09-03)"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
   - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-08-13)"
@@ -53,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
   - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1xM4t6REpQ/
+  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
+  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
 ---
 
 ## Exe
@@ -91,10 +93,13 @@ sources:
 
 ## 아카네 린
 
-| [叫我棉被, 零号攻略组, 아카네 린 공략](https://www.bilibili.com/video/BV1BeJC6qEAr/#reply317100591473) | 멤버 | 비고 |
+| [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1xS4t6oEeE/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 스테인 파티 | [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [링코](/ko/characters/linko/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 서포터 네 명 중 두 명. 일로이와 사키리를 함께 쓰면 일로이는 「숲속 반딧불의 마음」을 쓰고, 「음속 블루 고슴도치」는 파티에 한 세트면 된다 |
-| 레모라 파티 | [아카네 린](/ko/characters/akane-rin/) + [하토르](/ko/characters/hathor/) + [이능력자·제로](/ko/characters/zero/) | 나머지는 아무 서포터(고정 댓글) |
+| 파티 | [아카네 린](/ko/characters/akane-rin/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [엘림](/ko/characters/elyms/) 또는 [호토리](/ko/characters/hotori/) 또는 [일로이](/ko/characters/iroi/) 또는 [다포딜](/ko/characters/daffodill/) | 제작자가 「궤도 너머」에서 검증한 파티. 4번째 자리를 이 네 명으로 바꿔 가며 썼고, 모두 각성 0과 전용 아크("0+1")라고 하지만, 화면 속 다포딜의 아크는 2단계다. 검증을 위해 호토리의 각성은 일부러 해제했으며, 선택권이 많은 플레이어라면 다포딜에 대한 투자가 그보다 많을 것이라고 한다 |
+
+| [异环攻略组, 엘림 공략](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) | 아카네 린가 메인 딜러. 마지막 자리는 일로이나 사키리 중 하나 |
 
 ## 레이븐
 
@@ -145,6 +150,10 @@ sources:
 | [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 멤버 | 비고 |
 | --- | --- | --- |
 | 차지 파티 | [신쿠](/ko/characters/shinku/) + [일로이](/ko/characters/iroi/) + [엘림](/ko/characters/elyms/) + [하토르](/ko/characters/hathor/) | 제작자의 검증 파티: 신쿠는 각성 3개와 전용 아크("3+1"), 엘림는 각성 0과 전용 아크("0+1") |
+
+| [异环攻略组, 엘림 공략](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) | 신쿠, 엘림, 일로이 세 자리는 고정. 마지막 상속성 자리는 아카네 린가 1순위, 그다음 하토르와 스키아 |
 
 ## 카오스
 

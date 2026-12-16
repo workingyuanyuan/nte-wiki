@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《異環》玩家攻略：23 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
+description: "《異環》玩家攻略：25 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服、國服創作體驗服；23 部 Bilibili 影片（2026-04-23 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14 讀取）"
-lastVerified: 2026-12-14
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服、國服創作體驗服；25 部 Bilibili 影片（2026-04-23 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17 讀取）"
+lastVerified: 2026-12-17
 caveat: "每支隊伍與每份養成都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零號攻略組，2026-11-26）"
@@ -40,6 +40,10 @@ sources:
     url: https://www.bilibili.com/video/BV14gxd6PEMB/
   - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili，帶俠虎，2026-11-05）"
     url: https://www.bilibili.com/video/BV1xM4t6REpQ/
+  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏（Bilibili，帶俠虎，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
+  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili，異環攻略組，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-10-15）"
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-09-24）"
@@ -95,6 +99,8 @@ sources:
 | 卡特亞 | [【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 2026-11-05 | 國服創作體驗服 | 1.5 版 | 曳爾沐 |
 | 夢軒dada | [【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！](https://www.bilibili.com/video/BV14gxd6PEMB/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 帶俠虎 | [【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
+| 帶俠虎 | [【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏](https://www.bilibili.com/video/BV1xS4t6oEeE/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
+| 異環攻略組 | [【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 叫我棉被、零號攻略組 | [【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 2026-10-15 | 國服 | 1.4 版 | 明音凜 |
 | 叫我棉被、零號攻略組 | [【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1DaaF6AEay/) | 2026-09-24 | 國服 | 1.4 版 | 黑羽 |
 | 叫我棉被、零號攻略組 | [【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解](https://www.bilibili.com/video/BV19rtS6vEg7/) | 2026-09-03 | 國服 | 1.3 版 | 靈可 |

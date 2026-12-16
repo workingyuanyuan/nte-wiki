@@ -2,6 +2,15 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-17: unattended guide watch, three guides taken
+
+- Tools: agy answered again; Codex could not start in the sandbox (read-only file system). Each video was transcribed by Gemini 4 Neon (medium, through agy), one 60-second chunk at a time (speech, burned-in captions, `[SCREEN]` lines); the transcript was a lead only.
+- 带侠虎's test of Elyms in Akane Rin's team (`BV1xS4t6oEeE`, 18 claims; no description, the pinned comment lists other videos, no replies by the creator): drafted by a Claude Opus 5.5 agent, every figure, Arc and Awakening panel and clear time read from frames. The creator's 老板娘 is Hotori (her Awakening panel reads HOTORI, her Arc is 行进于时间之外), not Hathor. Checked by Gemini 4 Neon against each claim's chunk, with a second pass for the claims that span several chunks: 17 of 18 right; fixed: the team note and the clear-time claim say "0+1" as the creator's words, since the panel he shows has Daffodill's Arc at its second tier (the writer confirmed it on frame 64.5 s), and the en, ja, ko wording of the creator's "配置".
+- 叮咣一顿炫's Shinku Awakening advice (`BV1y84B6nES4`, 11 claims; no description, no pinned comment, no replies): drafted by Claude Opus 5.5 from the creator's burned-in captions; only one panel (夕阳下的海滩, at 0:57) is on screen. Checked by Gemini 4 Neon: 8 of 11 right as written; fixed: Elyms's inputs (EEAAAE, EEAAAAEQ) in two conditions, 8 to 16 Menacing Gaze stacks missing in en, ja, ko, and "complete dragon" (完全之龙), which the draft had read as owning the signature Arc. Not changed: the check read the creator's "一觉" as Awakening 1, but a player picks any node and the panel he shows is 夕阳下的海滩, node 3 on the character page; the third Awakening he values at 30–35% is not identified, so it carries no number.
+- 异环攻略组's Elyms guide (`BV1mSxZ6LEZe`, 29 claims, one from the creator's reply under a viewer's comment and one figure's condition from another reply): drafted by Claude Opus 5.5 from captions and frames; the two team cards lack roles, passives and skill order, so they are tip claims. Checked by Gemini 4 Neon, with a second pass for the two rotations: 27 of 29 right; fixed: the condition "with resources to spare" on further Awakenings, and the en wording of swapping out during an Enhanced Skill. The reply claim was checked by the main agent against the reply's text.
+- Omissions the checks listed were not added; they had no second check.
+- Prose ledger: 267 units read by Gemini 4 Neon (medium, through agy); none flagged.
+
 ## 2026-12-16: main merged into the guide watch branch
 
 - Conflict only in `reviews/prose-ledger.json`, resolved by the union of both sides' `read` lists; `build_community.py` from `main` rewrote the community pages from the branch's records with no change.
