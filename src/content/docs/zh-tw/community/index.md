@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《異環》玩家攻略：20 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
+description: "《異環》玩家攻略：23 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服、國服創作體驗服；20 部 Bilibili 影片（2026-04-23 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09 讀取）"
-lastVerified: 2026-12-09
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，國服、國服創作體驗服；23 部 Bilibili 影片（2026-04-23 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14 讀取）"
+lastVerified: 2026-12-14
 caveat: "每支隊伍與每份養成都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零號攻略組，2026-11-26）"
@@ -22,6 +22,8 @@ sources:
     url: https://www.bilibili.com/video/BV1DyyCzTEw9/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！（Bilibili，夢軒dada，2026-11-26）"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
+  - title: "【异环1.5】Exe详细攻略（Bilibili，打遊戲的老二，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1WtymzvEEf/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解（Bilibili，零號攻略組，2026-11-12）"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
   - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇（Bilibili，叮咣一頓炫，2026-11-08）"
@@ -34,6 +36,10 @@ sources:
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！（Bilibili，卡特亞，2026-11-05）"
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
+  - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！（Bilibili，夢軒dada，2026-11-05）"
+    url: https://www.bilibili.com/video/BV14gxd6PEMB/
+  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili，帶俠虎，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-10-15）"
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-09-24）"
@@ -80,12 +86,15 @@ sources:
 | 叫我棉被、零號攻略組 | [【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1zMyyzDEyG/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
 | 卡特亞 | [【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩））](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 2026-11-26 | 國服創作體驗服 | 1.5 版 | Exe |
 | 夢軒dada | [【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
+| 打遊戲的老二 | [【异环1.5】Exe详细攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
 | 零號攻略組 | [【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 2026-11-12 | 國服 | 1.5 版 | 曳爾沐 |
 | 叮咣一頓炫 | [不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇](https://www.bilibili.com/video/BV12sW76pErY/) | 2026-11-08 | 國服 | 1.5 版 | 真紅 |
 | 零號攻略組 | [【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV1va4t6uE81/) | 2026-11-05 | 國服 | 1.5 版 | 真紅 |
 | 帶俠虎 | [【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流](https://www.bilibili.com/video/BV1Js486QECh/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 叫我棉被、零號攻略組 | [【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 卡特亞 | [【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 2026-11-05 | 國服創作體驗服 | 1.5 版 | 曳爾沐 |
+| 夢軒dada | [【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！](https://www.bilibili.com/video/BV14gxd6PEMB/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
+| 帶俠虎 | [【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 2026-11-05 | 國服 | 1.5 版 | 曳爾沐 |
 | 叫我棉被、零號攻略組 | [【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 2026-10-15 | 國服 | 1.4 版 | 明音凜 |
 | 叫我棉被、零號攻略組 | [【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1DaaF6AEay/) | 2026-09-24 | 國服 | 1.4 版 | 黑羽 |
 | 叫我棉被、零號攻略組 | [【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解](https://www.bilibili.com/video/BV19rtS6vEg7/) | 2026-09-03 | 國服 | 1.3 版 | 靈可 |

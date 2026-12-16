@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 17편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09 확인)"
-lastVerified: 2026-12-09
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 20편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14 확인)"
+lastVerified: 2026-12-14
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -47,6 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
+  - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！ (Bilibili, 梦轩dada, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV14gxd6PEMB/
+  - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1WtymzvEEf/
+  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
 ---
 
 ## Exe
@@ -64,6 +70,10 @@ sources:
 | 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [일로이](/ko/characters/iroi/) |
 | 파티 | [Exe](/ko/characters/exe/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
 
+| [打游戏的老二, Exe 공략](https://www.bilibili.com/video/BV1WtymzvEEf/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 메인 딜러 하나에 서포터 셋. 제작자는 실전 시연 파티를 "全员01"(전원 "01")이라고 부른다 |
+
 ## 엘림
 
 | [零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 멤버 |
@@ -74,6 +84,10 @@ sources:
 | --- | --- | --- |
 | 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [신쿠](/ko/characters/shinku/) | 령속성은 일로이, 상속성은 아카네 린, 없으면 하토르나 스키아 |
 | 파티 | [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [레이븐](/ko/characters/blackbird/) + [아카네 린](/ko/characters/akane-rin/) |  |
+
+| [梦轩dada, 엘림 공략](https://www.bilibili.com/video/BV14gxd6PEMB/) | 멤버 |
+| --- | --- |
+| 파티 | [엘림](/ko/characters/elyms/) + [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) |
 
 ## 아카네 린
 
@@ -123,6 +137,14 @@ sources:
 | --- | --- |
 | 파티 | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [아카네 린](/ko/characters/akane-rin/) + [일로이](/ko/characters/iroi/) |
 | 파티 | [신쿠](/ko/characters/shinku/) + [스키아](/ko/characters/skia/) + [이능력자·제로](/ko/characters/zero/) + [일로이](/ko/characters/iroi/) |
+
+| [梦轩dada, 엘림 공략](https://www.bilibili.com/video/BV14gxd6PEMB/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 차지 파티 (신쿠) | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) 또는 [스키아](/ko/characters/skia/) 또는 [하토르](/ko/characters/hathor/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) 또는 [나나리](/ko/characters/nanally/) | 아카네 린가 없으면 그 자리 카드에는 스키아와 하토르가 적혀 있다. 일로이는 나나리로 바꿀 수 있다 |
+
+| [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 차지 파티 | [신쿠](/ko/characters/shinku/) + [일로이](/ko/characters/iroi/) + [엘림](/ko/characters/elyms/) + [하토르](/ko/characters/hathor/) | 제작자의 검증 파티: 신쿠는 각성 3개와 전용 아크("3+1"), 엘림는 각성 0과 전용 아크("0+1") |
 
 ## 카오스
 

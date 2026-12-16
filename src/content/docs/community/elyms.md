@@ -6,8 +6,8 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 4 Bilibili videos (2026-11-05 to 2026-11-12, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.5, CN server, CN creator test server; 6 Bilibili videos (2026-11-05 to 2026-11-12, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
@@ -18,6 +18,10 @@ sources:
     url: https://www.bilibili.com/video/BV1Czxo6AEBF/
   - title: "【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
+  - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！ (Bilibili, 梦轩dada, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV14gxd6PEMB/
+  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
 ---
 
 ## Teams and rotations
@@ -197,3 +201,90 @@ sources:
 | Tip | A weak-signal Basic Attack string also lights up her second Skill to reach Medium Connection, but that is rarely used; the usual way is the first Skill, then the second. |
 | Tip | Her Support Skill also raises her signal, but that changes nothing in how she is played: on entering, still use the Skill twice. |
 | Tip | With Awakenings 1 and 3 but below Resonance 3, reaching 4 stacks is awkward: Awakening 3's stacks come only once her third Skill lifts her to Strong Connection, and only another third Skill spends them; either stay on longer for another Basic Attack string and third Skill, or, at Resonance 3, her second Skill jumps straight to Strong Connection and the third follows at once, spending all 4 stacks before the Ultimate: a shorter rotation with more burst and more buffs. |
+
+## Pulls and Awakenings
+
+| Advice ([梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/)) |
+| --- |
+| Awakening order: with one, if you value team support, Awakening 4 for a steady 20% team CRIT DMG, or Awakening 5 for teams that need a quick double Esper Cycle at the start; with two, 1 and 3, up to 40% team CRIT DMG; with three, for support, 1, 3 and 4 for 60%. Awakening 2 is mostly her own damage, 5 is a one-off opening effect that matters only in specific teams, and 6 adds little because her follow-up attacks are a small share of damage; if you build her for damage, choose to suit yourself. |
+| For value and versatility, Awakening 0 or 3 with her signature Arc at Ascension 1; beyond that, put more into the Arc, since in theory Awakening 3 with the Arc at Ascension 5 beats Awakening 6 with the Arc at Ascension 1 or 2: the Arc gives so much support value. |
+
+| Item | Gain (梦轩dada) | Conditions |
+| --- | --- | --- |
+| Awakening 1 (404: Island Out of Reach) | with Awakening 3: 40% CRIT DMG, about +13.6% to the team | the team gets +10% CRIT DMG per Optical Illusion stack spent before the Ultimate; reaching Medium Connection gives 1 stack and Awakening 3 adds 3 on reaching Strong Connection, exactly the cap of 4 |
+| Awakening 4 (302: Wish Redirected) | about +6.8% | team CRIT DMG +20% while she is in the team and alive; the creator's first pick with a single Awakening |
+| Resonance 3: For Auld Lang Syne, My Dear | about +6.5% to her own damage | from the skill levels; its main value is that her Support Skill or second Skill at Weak Connection jumps straight to Strong Connection and the third Skill can follow at once, skipping the Basic Attack string, which shortens the rotation so she finishes her support faster |
+| Resonance 6: Until Next Time, New Friend | about +15% to the team in practice | the team ignores 12% of all RES while she is in the team and alive, counted against enemies of differing RES; her third Skill also adds a hit when it spends Optical Illusion stacks |
+
+## Teams and rotations
+
+### Charge team (Shinku)
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/) |
+| --- | --- |
+| Rotation | opening rotation (27 s standard rotation in Beyond the Rails): Shinku: Skill ×2 (she starts with her Passive full, so open with the Skill; stare and dodge to build 5 stacks, then the second Skill fills the Esper Cycle); Akane Rin: Skill → Ultimate (tap the Skill against one target, hold it against groups; holding it every time is more forgiving); Elyms: Skill; Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (as she slams down after the Ultimate animation, hold for the heavy attack and tap Basic Attack to fire the floating cannons quickly); Elyms: Skill → Ultimate (her second Skill; use the Ultimate the moment the light wave appears); Akane Rin: Ultimate (about 4 s have passed, so her second-stage Ultimate is ready); Shinku: Ultimate → Enhanced Skill ×5 (stays on the field: 5 Enhanced Skills, 3 shuttle attacks and the dragon breath) |
+| Rotation | loop: Akane Rin: Skill → Ultimate (first, once Shinku's dragon breath fills the Esper Cycle, switch to Iroi for Blossom with no input; with Akane Rin in the team Remora need not be set off again); Elyms: Skill; Iroi: Skill → Ultimate → hold Basic Attack; Elyms: Skill → Ultimate; Akane Rin: Ultimate; Shinku: Skill → Ultimate → Enhanced Skill ×5 (fill her energy, then the Ultimate; 5 Enhanced Skills and 3 shuttle attacks, ending on the dragon breath; then repeat) |
+| Reason | Elyms at Awakening 0 with her signature Arc at Ascension 1, taking the place of Esper Zero in the Shinku Charge team, raises the team's damage by at least 30%; it is the team she suits best and lifts most. |
+
+### Elyms, Akane Rin, Blackbird, Iroi
+
+|  | 梦轩dada |
+| --- | --- |
+| Rotation | Elyms: Skill ×2 → Ultimate; Akane Rin: Skill (starts Remora); Blackbird: Skill (after the instant Esper Cycle, switch back to Akane Rin with no input, to apply Stain); Iroi: Skill → Ultimate → hold Basic Attack (pre-input the heavy attack during the slam after the Ultimate animation for the floating cannons); Blackbird: Ultimate → Basic Attack → Enhanced Skill → Ultimate (keep using Basic Attacks after the Ultimate until the Enhanced Skill lights up, then the second-stage Ultimate); Akane Rin: Basic Attack → Enhanced Skill → Ultimate (stays on the field with Blackbird's Ultimate ATK buff: two full four-hit Basic Attack strings (for speed, dodge after the third hit to cancel its recovery), then the Enhanced Skill and second-stage Ultimate before leaving; back to Elyms to repeat) |
+| Reason | If you have Akane Rin, Elyms can join as a general support; the drawback is that there is no Cosmos main DPS, so some of her buff is lost, but without Shinku it serves as a stopgap, and it is simpler to play. |
+
+## Arcs and cartridges
+
+| Item | Gain ([梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | Ascension 1: about 16%–19% more total damage for the team | the Arc's effects alone; all of them trigger on entering battle, so the first round gets the full buff; the creator puts half of her support value in this Arc |
+| Echoes on Hold | Ascension 5: about +41% to her own damage, +22% to the team's | relative to Ascension 1; ATK bonus doubles from 15% to 30% and the three DEF/Cosmos RES ignores rise to 20%; for players with the budget |
+
+|  | 梦轩dada |
+| --- | --- |
+| Tip | Unlock Passive 1 first; Passive 2 can be skipped. Passive 1 gives the team 30% Cosmos DMG once fully stacked in practice, about a 14% gain for the team, while Passive 2's 10% CRIT DMG brings her, a support-leaning character, only about 3.5% more damage. |
+| Tip | Skill levels: Ultimate > Skill > Basic Attack > Support Skill. For a low-Awakening Elyms played mainly as a support, levels 6–8 are enough, as skill levels do not change her core support effects. |
+| Tip | Stand-in Arcs: at low Awakenings, the free standard S-rank Blow up the Crowd, weaker in support than Echoes on Hold but still an ATK bonus for the on-field character; at high Awakenings, if you want her as a sub-DPS, Esper Zero's Arc The Rain That Shook the World, whose sub-stat is CRIT Rate and none of whose effect goes to waste. |
+| Tip | Cartridge set: Lost Radiance first; its 4-piece adds 25% DEF ignore after the Ultimate. Main stat CRIT DMG or Cosmos DMG; sub-stats and drive blocks CRIT Rate, CRIT DMG, ATK%, whichever hits more. As she is not the main DPS, pieces with 3+ good stats are not needed: 2 good stats are fine, just level them fully. |
+| Tip | At low Awakenings, a Speedy Hedgehog cartridge with good stats is also a good choice: she can then fit up to 6 Type III drive blocks, each +8% CRIT Rate for 48% in all, and the 4-piece gives the team 15% ATK after her Ultimate, a comfortable pure-support build. |
+
+## Playing tips
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/) |
+| --- | --- |
+| Tip | Do not fuss over her signal strength: at Awakening 0 with the signature Arc, use the Skill twice as usual, then the Ultimate and switch out; it is the simplest and quickest way to play her. |
+| Tip | Her second Skill stops the clock, so it costs no time on the field: wait until you see its damage land before the Ultimate. |
+| Tip | Her Passive 1 only extends how long Remora covers a target, it does not keep it up for good: without Akane Rin in the team, Remora still has to be set off as usual. |
+| Reason | At Awakening 0 with her signature Arc (0+1), most rounds she only needs Skill, Skill, Ultimate, because the main DPS standing on the field with every buff matters most; staying on for a three-hit Basic Attack string, the enhanced Skill and Strong Connection before the Ultimate raises her own damage but lengthens the rotation and eats into the main DPS's time, so the creator does not recommend it unless a team or damage need calls for it. |
+| Tip | For other teams: her Ultimate's ATK buff reaches most characters, so if you lack a fitting teammate for the last slot, bring Elyms. |
+
+## Pulls and Awakenings
+
+| Advice ([带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/)) |
+| --- |
+| Elyms at 0+1 raises Shinku a lot: with Shinku at one Awakening or more (she needs only the one that stacks Menacing Gaze off-field), the creator recommends pulling Elyms with her signature Arc without hesitation. |
+| The signature Arc Echoes on Hold is worth getting; about 20 pulls short, top up with Annulith. |
+| With Elyms at 0+1, Shinku needs only the off-field stacking Awakening; with Elyms at Awakening 3, Shinku needs the 16-stack one as well, so set aside pulls for Elyms ahead of Shinku's rerun: as a support she holds her value better. |
+
+## Teams and rotations
+
+### Charge team
+
+|  | [带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/) |
+| --- | --- |
+| Tip | With Elyms in the team, Shinku does not strictly need the Awakening that raises Menacing Gaze to 16 stacks; the creator moves her three Awakenings to the damage ones, 1, 2 and 3. |
+| Reason | In the creator's test against the Lv. 90 boss of stop 12 on the Special Route of Beyond the Rails, the team cleared in about 20 s with Elyms against about 27–28 s without her, which he puts at 25% less time; both runs at 100% CRIT Rate (Shinku's CRIT Rate main stat plus Hathor), so without CRIT variance. |
+| Reason | In the same test one full Ultimate of Shinku left the boss at about a third of its HP without Elyms, while with her the boss died before the first Ultimate ended: at least 30% more damage, about 30–40% by the creator's feel. |
+| Reason | Before Elyms, only Shinku's first Ultimate easily fitted five E-skill casts and later ones sometimes fell short; with her the later Ultimates reach five as well. |
+
+## Arcs and cartridges
+
+| Item | Gain ([带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | about two of Shinku's Awakenings for the team, on top of Elyms's own damage | in Shinku's team, at the Arc's first tier: the team ignores 12% DEF for 20 s after Elyms casts her Ultimate and lands 3 Follow-up Attack hits, which equals Shinku's Awakening 1 (12% DEF ignore), and ignores 8% Cosmos RES for 20 s when she casts her Skill, which comes close to Shinku's Awakening 2 (10% Cosmos RES down) |
+
+|  | 带侠虎 |
+| --- | --- |
+| Reason | Far short of pulls (no keys at all, or 60 short), take Blow up the Crowd as a lesser stand-in: it gives up Elyms's own damage and instead raises the ATK of the character on the field, 18% at the Arc's first tier. |
+| Tip | Skill levels: Ultimate first (the creator's Elyms has it at 10 and the others at 6). |
+| Reason | The Ultimate carries most of her damage: it also sets up the off-field coordinated attack Remembrance, whose multiplier Strong Connection doubles (+100%), making it her highest multiplier. |

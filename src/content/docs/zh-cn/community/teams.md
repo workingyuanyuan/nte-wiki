@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服、国服创作体验服；17 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09 读取）"
-lastVerified: 2026-12-09
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版，国服、国服创作体验服；20 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14 读取）"
+lastVerified: 2026-12-14
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-05）"
@@ -47,6 +47,12 @@ sources:
     url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！（Bilibili，梦轩dada，2026-11-26）"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
+  - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！（Bilibili，梦轩dada，2026-11-05）"
+    url: https://www.bilibili.com/video/BV14gxd6PEMB/
+  - title: "【异环1.5】Exe详细攻略（Bilibili，打游戏的老二，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1WtymzvEEf/
+  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili，带侠虎，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
 ---
 
 ## Exe
@@ -64,6 +70,10 @@ sources:
 | 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [早雾](/zh-cn/characters/sakiri/) + [伊洛伊](/zh-cn/characters/iroi/) |
 | 队伍 | [Exe](/zh-cn/characters/exe/) + [明音凛](/zh-cn/characters/akane-rin/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
+| [打游戏的老二，Exe攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) |  |
+
 ## 曳尔沐
 
 | [零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 成员 |
@@ -74,6 +84,10 @@ sources:
 | --- | --- | --- |
 | 队伍 | [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) + [明音凛](/zh-cn/characters/akane-rin/)或[哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) + [真红](/zh-cn/characters/shinku/) | 灵属性推荐伊洛伊，相属性推荐明音凛，没有的话就哈索尔或翳 |
 | 队伍 | [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) + [黑羽](/zh-cn/characters/blackbird/) + [明音凛](/zh-cn/characters/akane-rin/) |  |
+
+| [梦轩dada，曳尔沐攻略](https://www.bilibili.com/video/BV14gxd6PEMB/) | 成员 |
+| --- | --- |
+| 队伍 | [曳尔沐](/zh-cn/characters/elyms/) + [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) |
 
 ## 明音凛
 
@@ -123,6 +137,14 @@ sources:
 | --- | --- |
 | 队伍 | [真红](/zh-cn/characters/shinku/) + [曳尔沐](/zh-cn/characters/elyms/) + [明音凛](/zh-cn/characters/akane-rin/) + [伊洛伊](/zh-cn/characters/iroi/) |
 | 队伍 | [真红](/zh-cn/characters/shinku/) + [翳](/zh-cn/characters/skia/) + [异能者·零](/zh-cn/characters/zero/) + [伊洛伊](/zh-cn/characters/iroi/) |
+
+| [梦轩dada，曳尔沐攻略](https://www.bilibili.com/video/BV14gxd6PEMB/) | 成员 | 备注 |
+| --- | --- | --- |
+| 盈蓄队（真红） | [真红](/zh-cn/characters/shinku/) + [明音凛](/zh-cn/characters/akane-rin/)或[翳](/zh-cn/characters/skia/)或[哈索尔](/zh-cn/characters/hathor/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/)或[娜娜莉](/zh-cn/characters/nanally/) |  |
+
+| [带侠虎，曳尔沐攻略](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 成员 | 备注 |
+| --- | --- | --- |
+| 盈蓄队 | [真红](/zh-cn/characters/shinku/) + [伊洛伊](/zh-cn/characters/iroi/) + [曳尔沐](/zh-cn/characters/elyms/) + [哈索尔](/zh-cn/characters/hathor/) |  |
 
 ## 卡厄斯
 

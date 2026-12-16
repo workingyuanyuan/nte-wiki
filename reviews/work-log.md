@@ -2,6 +2,20 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-16: main merged into the guide watch branch
+
+- Conflict only in `reviews/prose-ledger.json`, resolved by the union of both sides' `read` lists; `build_community.py` from `main` rewrote the community pages from the branch's records with no change.
+- Prose ledger: 30 units of `community/elyms` and `community/exe`, unread after `main` turned off smart quotes, read by Claude Sonnet 5.5 (`claude -p`); none flagged.
+
+## 2026-12-14: unattended guide watch, three guides taken
+
+- Tools: agy answered 429 (quota) and Codex could not start in the sandbox, so no video model watched these videos. Each was read from RapidOCR of the subtitle strip at one frame a second (the creators' burned-in subtitles) and from frames at 1280 px; nothing rests on audio alone.
+- 梦轩dada's Elyms guide (`BV14gxd6PEMB`, 25 claims; the pinned comment holds only artwork): drafted by a Claude Opus 5.5 agent from the subtitles and frames (team card, skill order, Arc panels, Awakening and Resonance figures, the three operation bars). Checked by Claude Sonnet 5.5 against subtitles and frames: 20 of 25 right; fixed: the 0+1 condition of the Skill, Skill, Ultimate advice, "none of its effect goes to waste" for the stand-in Arc, the support condition of Awakening 4 in en, ja, ko. Two rotations where the operation bar has a switch-in with no input (伊洛伊, 明音凛) keep that step in the neighbouring step's note, since `build_community.py` has no action word for it.
+- 打游戏的老二's Exe guide (`BV1WtymzvEEf`, 33 claims; no pinned comment; the creator's three replies are about leaving the game): drafted by Claude Opus 5.5. Checked by Claude Sonnet 5.5: 28 of 33 right, every Arc and Awakening figure matched the frames; fixed: the boss execute at full Awakening as the creator's panel lists it (Resonance 6), the Blackbird step where the creator says both three and five Basic Attack hits, "most Frames", the Awakening order 1/4 as written, and the team note "全员01" now quoted, not explained.
+- 带侠虎's Elyms at 0+1 in Shinku's team (`BV1xM4t6REpQ`, 12 claims, one from the pinned comment): drafted by Claude Opus 5.5. Checked by Claude Sonnet 5.5: 9 of 12 right; fixed: five E-skill casts, the triggers and 20 s of the signature Arc's team DEF and Cosmos RES ignore (confirmed by the writer on frame 291), and the ATK of the stand-in Arc going to the character on the field.
+- Omissions the checks listed were not added in this run; they were not checked by a second model.
+- Prose ledger: 302 units read by Claude Sonnet 5.5 through a relay (`PROSE_READER` printed the answers the model wrote to each prompt).
+
 ## 2026-12-09: unattended guide watch, three guides taken
 
 - Tools: agy answered 429 (quota) for every Gemini model and Codex's login was revoked, so no video model watched these videos. Each was read from RapidOCR of one frame a second (the creators' burned-in subtitles and panels), Qwen3-ASR (order only, never a figure) and frames at full resolution.

@@ -172,6 +172,14 @@
    "reason": "Not about this game (Phantom Blade Zero)"
   },
   {
+   "id": "BV12Nx96fEmK",
+   "published": "2026-11-04",
+   "decided": "2026-12-14 05:54",
+   "creator": "",
+   "title": "",
+   "reason": "Pull plan for the version 1.5 Shinku rerun, made on version 1.4 before 1.5 came out (its tags name 1.4); the section shows version 1.5 Shinku guides by players who played her rerun"
+  },
+  {
    "id": "BV18qxQ6FEsA",
    "published": "2026-11-04",
    "decided": "2026-12-02 12:01",
@@ -197,6 +205,14 @@
    "reason": "Replaced by the same creator's later version 1.5 tier list (BV1pBykzpE1M, second half of 1.5)"
   },
   {
+   "id": "BV1U64q69EvK",
+   "published": "2026-11-06",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a 55-second comment on Shinku in one game mode (争锋赏宴)"
+  },
+  {
    "id": "BV1Y34B6YEEa",
    "published": "2026-11-06",
    "decided": "2026-12-02 12:01",
@@ -212,6 +228,14 @@
    "title": "【异环】平民玩家首选阵容！1.5版本曳尔沐出来后全新的阵容选择",
    "reason": "Roster-wide team overview for low-spending players (version 1.5); build_community.py renders only single-character guides",
    "held": true
+  },
+  {
+   "id": "BV1Cj4E6tE4b",
+   "published": "2026-11-07",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: an opinion of the version 1.5 story and play"
   },
   {
    "id": "BV1UK4E6NESv",
@@ -247,6 +271,14 @@
    "reason": "Not a guide: exploration curiosities (a tank in the weekly boss, an airfield) and an opinion of the version 1.5 story"
   },
   {
+   "id": "BV1EDWW6fEBb",
+   "published": "2026-11-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: an opinion of the design of version 1.5"
+  },
+  {
    "id": "BV1ZBW46eEHy",
    "published": "2026-11-09",
    "decided": "2026-12-02 12:01",
@@ -256,12 +288,28 @@
    "held": true
   },
   {
+   "id": "BV1LuWM6kECt",
+   "published": "2026-11-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a review of the version 1.5 cutscenes"
+  },
+  {
    "id": "yt:B2qKLkMUXtY",
    "published": "2026-11-10",
    "decided": "2026-12-01 18:05",
    "creator": "叫我棉被",
    "title": "【異環】曳爾沐全攻略！盈蓄&延滯雙體系輔助 配隊養成＋保姆級操作講解",
    "reason": "YouTube upload of a source already taken (mianbei-elyms, BV1Czxo6AEBF)"
+  },
+  {
+   "id": "BV1shWQ6jEux",
+   "published": "2026-11-12",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: the pulls of a blind-box event (pulls)"
   },
   {
    "id": "BV1CpWi6iEdS",
@@ -281,12 +329,54 @@
    "reason": "Not a guide: material farming points and routes (collection routes)"
   },
   {
+   "id": "BV194s36DEaN",
+   "published": "2026-11-14",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Pre-release prediction of Exe's team, Arcs and cartridges (published before his release in version 1.5); not a guide to the released character"
+  },
+  {
    "id": "BV1Nts56mEoS",
    "published": "2026-11-14",
    "decided": "2026-12-02 12:01",
    "creator": "带侠虎",
    "title": "【异环】1.6妮夏终于来了！前瞻预测首位心灵伤害主C",
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1RjsE66Es2",
+   "published": "2026-11-15",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1dHsp6XEhj",
+   "published": "2026-11-15",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Guide to sorting and discarding drive blocks (inventory management, not a character); the section has no page for it and no decision on it",
+   "held": true
+  },
+  {
+   "id": "BV1HRsw66EUh",
+   "published": "2026-11-16",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Guide to sorting and discarding drive blocks (inventory management, not a character); the section has no page for it and no decision on it",
+   "held": true
+  },
+  {
+   "id": "BV1Rssp6DEgn",
+   "published": "2026-11-16",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a review of the story"
   },
   {
    "id": "BV1YvsP6wErC",
@@ -314,6 +404,14 @@
    "reason": "Not a guide: an opinion on starting the game"
   },
   {
+   "id": "BV1NYsN6pEoY",
+   "published": "2026-11-17",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
    "id": "BV1hKsQ64EFa",
    "published": "2026-11-19",
    "decided": "2026-12-02 12:00",
@@ -322,12 +420,45 @@
    "reason": "Not about this game (GTA6)"
   },
   {
+   "id": "BV1jds86CEJd",
+   "published": "2026-11-19",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a call to vote in a popularity poll"
+  },
+  {
+   "id": "BV1Nxsv6zEZj",
+   "published": "2026-11-20",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Pre-release opinion on Exe (published before his release in version 1.5); not a guide to the released character"
+  },
+  {
    "id": "BV1RWsa6VEgE",
    "published": "2026-11-20",
    "decided": "2026-12-02 12:01",
    "creator": "锅了个锅zyi",
    "title": "【异环】顶富一圈！Lion号环海特洛领先对手2W米！",
    "reason": "Not a guide: a race showcase"
+  },
+  {
+   "id": "BV1qiyezQEED",
+   "published": "2026-11-21",
+   "decided": "2026-12-14 06:13",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: an opinion of the game (tagged 游戏杂谈, 吐槽)"
+  },
+  {
+   "id": "BV1AbyfzeEuN",
+   "published": "2026-11-24",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Guide to sorting and discarding drive blocks (inventory management, not a character); the section has no page for it and no decision on it",
+   "held": true
   },
   {
    "id": "BV1DcyXztEJB",
@@ -390,6 +521,15 @@
    "held": true
   },
   {
+   "id": "BV1xryUzyEvV",
+   "published": "2026-11-26",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
    "id": "BV1nZ1szzED9",
    "published": "2026-11-27",
    "decided": "2026-12-02 12:01",
@@ -415,6 +555,14 @@
    "reason": "Damage ranking of every main DPS (a tier list); the community section carries no tier lists"
   },
   {
+   "id": "BV1Krk1zcEff",
+   "published": "2026-12-03",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
    "id": "BV1NhkzzyEs4",
    "published": "2026-12-03",
    "decided": "2026-12-08 10:40",
@@ -438,6 +586,134 @@
    "creator": "莫凡的退休生活",
    "title": "",
    "reason": "Not a guide: news and predictions for versions 1.6 and 2.0 (new characters, reruns, banners)"
+  },
+  {
+   "id": "BV1PSkmzYENu",
+   "published": "2026-12-07",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: about the popularity of a character not yet released (妮夏)"
+  },
+  {
+   "id": "BV1Y9CFzEEa4",
+   "published": "2026-12-08",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not about this game (Elden Ring Nightreign)"
+  },
+  {
+   "id": "BV11zCBzGEcN",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV11zCBzGEwd",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV19zCqzWEdU",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV1BTCizxE6A",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV1G6CqzXEdQ",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a reaction to the version 1.6 preview broadcast"
+  },
+  {
+   "id": "BV1eECBzdEZH",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV1pkCBzgETa",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV17LC7zMEuN",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: an analysis of the version 2.0 setting and trailer (news)"
+  },
+  {
+   "id": "BV1XcCjzZEf7",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1fDCLzvETz",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not about this game (a video about an internet company)"
+  },
+  {
+   "id": "BV1inC6zAEE6",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
+  },
+  {
+   "id": "BV1kpCjzCEQh",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1ywCJzREQq",
+   "published": "2026-12-10",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: an analysis of the version 2.0 trailer (news, story)"
+  },
+  {
+   "id": "BV1VCywzoESM",
+   "published": "2026-12-12",
+   "decided": "2026-12-14 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Pull plan for the characters of version 1.6, made from its preview before any server had the version; not a guide to released characters"
   }
  ]
 }

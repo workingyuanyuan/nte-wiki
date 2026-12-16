@@ -302,6 +302,45 @@
    "version": "1.5",
    "server": "cn",
    "subject": "exe"
+  },
+  {
+   "id": "mengxuan-elyms",
+   "creator": "梦轩dada",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！",
+   "url": "https://www.bilibili.com/video/BV14gxd6PEMB/",
+   "published": "2026-11-05",
+   "read": "2026-12-14",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "elyms"
+  },
+  {
+   "id": "laoer-exe",
+   "creator": "打游戏的老二",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环1.5】Exe详细攻略",
+   "url": "https://www.bilibili.com/video/BV1WtymzvEEf/",
+   "published": "2026-11-26",
+   "read": "2026-12-14",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "daixiahu-elyms-a1",
+   "creator": "带侠虎",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测",
+   "url": "https://www.bilibili.com/video/BV1xM4t6REpQ/",
+   "published": "2026-11-05",
+   "read": "2026-12-14",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "elyms"
   }
  ]
 }
