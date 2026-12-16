@@ -2,6 +2,11 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-16: main merged into the guide watch branch
+
+- Conflict only in `reviews/prose-ledger.json`, resolved by the union of both sides' `read` lists; `build_community.py` from `main` rewrote the community pages from the branch's records with no change.
+- Prose ledger: 30 units of `community/elyms` and `community/exe`, unread after `main` turned off smart quotes, read by Claude Sonnet 5.5 (`claude -p`); none flagged.
+
 ## 2026-12-14: unattended guide watch, three guides taken
 
 - Tools: agy answered 429 (quota) and Codex could not start in the sandbox, so no video model watched these videos. Each was read from RapidOCR of the subtitle strip at one frame a second (the creators' burned-in subtitles) and from frames at 1280 px; nothing rests on audio alone.
