@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 21편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17 확인)"
-lastVerified: 2026-12-17
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 23편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18 확인)"
+lastVerified: 2026-12-18
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -55,6 +55,10 @@ sources:
     url: https://www.bilibili.com/video/BV1xS4t6oEeE/
   - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级 (Bilibili, 思考喵星人, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -75,6 +79,10 @@ sources:
 | [打游戏的老二, Exe 공략](https://www.bilibili.com/video/BV1WtymzvEEf/) | 멤버 | 비고 |
 | --- | --- | --- |
 | 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 메인 딜러 하나에 서포터 셋. 제작자는 실전 시연 파티를 "全员01"(전원 "01")이라고 부른다 |
+
+| [异环攻略组, Exe 공략](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) 또는 [링코](/ko/characters/linko/) | 2번 자리는 레이븐 필수. 3번 자리는 일로이 우선. 마지막 자리는 범용 서포터 사키리나 링코 |
 
 ## 엘림
 
@@ -154,6 +162,10 @@ sources:
 | [异环攻略组, 엘림 공략](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 멤버 | 비고 |
 | --- | --- | --- |
 | 파티 | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) | 신쿠, 엘림, 일로이 세 자리는 고정. 마지막 상속성 자리는 아카네 린가 1순위, 그다음 하토르와 스키아 |
+
+| [思考喵星人, 엘림 공략](https://www.bilibili.com/video/BV11exf65Eqi/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) 또는 [스키아](/ko/characters/skia/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) 또는 [나나리](/ko/characters/nanally/) | 이 순서로 1~4번에 둔다. 아카네 린이 없으면 스키아, 일로이가 없으면 나나리 |
 
 ## 카오스
 

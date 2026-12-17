@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, CN server, CN creator test server; 21 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17)"
-lastVerified: 2026-12-17
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, CN server, CN creator test server; 23 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
@@ -55,6 +55,10 @@ sources:
     url: https://www.bilibili.com/video/BV1xS4t6oEeE/
   - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级 (Bilibili, 思考喵星人, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -75,6 +79,10 @@ sources:
 | [打游戏的老二, Exe guide](https://www.bilibili.com/video/BV1WtymzvEEf/) | Members | Note |
 | --- | --- | --- |
 | Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | a main DPS with three supports; the creator calls the team in his demonstration "全员01" (every member "01") |
+
+| [异环攻略组, Exe guide](https://www.bilibili.com/video/BV1jRyyzJEiP/) | Members | Note |
+| --- | --- | --- |
+| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) or [Linko](/characters/linko/) | Blackbird is a must in slot 2; Iroi comes first for slot 3; the last slot takes a general support, Sakiri or Linko |
 
 ## Elyms
 
@@ -154,6 +162,10 @@ sources:
 | [异环攻略组, Elyms guide](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | Members | Note |
 | --- | --- | --- |
 | Team | [Shinku](/characters/shinku/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) | Shinku, Elyms and Iroi are fixed; for the last, Lakshana slot Akane Rin first, then Hathor and Skia |
+
+| [思考喵星人, Elyms guide](https://www.bilibili.com/video/BV11exf65Eqi/) | Members | Note |
+| --- | --- | --- |
+| Team | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) or [Skia](/characters/skia/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) or [Nanally](/characters/nanally/) | slots 1 to 4 in this order; without Akane Rin, Skia; without Iroi, Nanally |
 
 ## Chaos
 

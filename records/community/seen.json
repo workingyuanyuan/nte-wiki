@@ -312,6 +312,14 @@
    "reason": "Not a guide: the pulls of a blind-box event (pulls)"
   },
   {
+   "id": "BV1wcWd6WEvv",
+   "published": "2026-11-12",
+   "decided": "2026-12-18 06:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: the rules of a time-limited event (集市分福)"
+  },
+  {
    "id": "BV1CpWi6iEdS",
    "published": "2026-11-13",
    "decided": "2026-12-02 12:01",
@@ -452,6 +460,14 @@
    "reason": "Not a guide: an opinion of the game (tagged 游戏杂谈, 吐槽)"
   },
   {
+   "id": "BV1tUynzKEMY",
+   "published": "2026-11-23",
+   "decided": "2026-12-18 06:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: unboxing of a promotional tie-in product"
+  },
+  {
    "id": "BV1AbyfzeEuN",
    "published": "2026-11-24",
    "decided": "2026-12-14 05:48",
@@ -484,6 +500,14 @@
    "title": "【异环】铺满全城玩法详解，全网最细通关攻略。速通奖励/建筑摆放/策略机制/无尽焚决",
    "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
    "held": true
+  },
+  {
+   "id": "BV1VMymzEEVr",
+   "published": "2026-11-26",
+   "decided": "2026-12-18 06:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: the creator's opinions and suggestions on the game"
   },
   {
    "id": "BV1chymzYEFg",
@@ -653,6 +677,14 @@
    "reason": "Not a guide: a reaction to the version 1.6 preview broadcast"
   },
   {
+   "id": "BV1aWCBzpE3e",
+   "published": "2026-12-09",
+   "decided": "2026-12-18 06:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: news of version 2.0 (new area and characters shown)"
+  },
+  {
    "id": "BV1eECBzdEZH",
    "published": "2026-12-09",
    "decided": "2026-12-14 05:48",
@@ -709,6 +741,15 @@
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
   },
   {
+   "id": "BV1xoCjznEpS",
+   "published": "2026-12-10",
+   "decided": "2026-12-18 06:48",
+   "creator": "",
+   "title": "",
+   "reason": "Roster-wide pull plan across banners (versions 1.6 and 2.0); build_community.py renders only single-character guides",
+   "held": true
+  },
+  {
    "id": "BV1ywCJzREQq",
    "published": "2026-12-10",
    "decided": "2026-12-14 05:48",
@@ -731,6 +772,14 @@
    "creator": "",
    "title": "",
    "reason": "Pull plan for the characters of version 1.6, made from its preview before any server had the version; not a guide to released characters"
+  },
+  {
+   "id": "BV1NgUFzjE8e",
+   "published": "2026-12-15",
+   "decided": "2026-12-18 06:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: a critique of how Nisha's strength was designed, with no build, team or rotation"
   },
   {
    "id": "BV1R5UAzgEEb",

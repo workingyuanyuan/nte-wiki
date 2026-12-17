@@ -2,6 +2,15 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-18: unattended guide watch, three guides taken
+
+- Tools: agy answered for the transcripts, then reached its quota (429) halfway through the checks; Codex was not tried. Each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the transcript was a lead only. Each claim was drafted by a Claude Opus 5.5 agent from frames at 1280 px every 2 s, every figure, Arc, Awakening and rotation step read on a frame.
+- 异环攻略组's Exe guide (`BV1jRyyzJEiP`, 19 claims; the pinned comment and the creator's one reply hold no advice): Gemini checked 13 claims against their chunk (11 right), Claude Sonnet 5.5 the other 6 and the 2 fixed ones against frames. Fixed: "currently" on Blackbird being a must, as the caption says (当前), in en, ja, ko; Iroi's 清明梦 now carries the game's names (Lucid Dream, 「明晰夢」, 「자각몽」) instead of a gloss the creator did not give.
+- 叮咣一顿炫's Exe Awakening advice (`BV1z9y2zZE5g`, 9 claims; no description, no pinned comment, no replies): a talk to camera; his criticism of the design and his advice to wait for the next version's preview are left out (opinion; time-limited). Gemini checked 3 claims, Claude Sonnet 5.5 the other 6 against the captions on frames: 8 of 9 right; fixed: the second half of his verdict on six Awakenings (no truly satisfying feel). A condition the main agent added to the advice not to pull ("especially with limited resources") was removed after the Sonnet check showed the caption ties it to waiting.
+- 思考喵星人's 0+1 Shinku team guide on Elyms (`BV11exf65Eqi`, 21 claims: 12 from the video, 9 from the creator's replies under viewers' comments; the pinned comment's condition that the demo carries no Arcs is in the rotation note): Gemini checked the cartridge claim (fixed: the 15% team ATK and the 8% CRIT Rate per Type III drive block added, both confirmed by Claude Sonnet 5.5 on frames 153 and 156); Claude Sonnet 5.5 checked all 12 video claims against frames: all right. The 9 reply claims were checked by the main agent against the replies' text. Not changed: 通用增伤 stays "DMG bonus of any kind", the site's fixed rendering.
+- Omissions the checks listed were not added.
+- Prose ledger: 205 units read by Claude Sonnet 5.5 through a relay (`PROSE_READER` printed the answers the model wrote to each prompt); none flagged.
+
 ## 2026-12-17: unattended guide watch, three guides taken
 
 - Tools: agy answered again; Codex could not start in the sandbox (read-only file system). Each video was transcribed by Gemini 4 Neon (medium, through agy), one 60-second chunk at a time (speech, burned-in captions, `[SCREEN]` lines); the transcript was a lead only.

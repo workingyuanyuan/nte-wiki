@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "이환(NTE) 플레이어 공략: Bilibili 공략 영상 25편이 정리한 캐릭터 24명의 파티 구성과 육성."
+description: "이환(NTE) 플레이어 공략: Bilibili 공략 영상 27편이 정리한 캐릭터 24명의 파티 구성과 육성."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,8 +8,8 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 25편(2026-04-23~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17 확인)"
-lastVerified: 2026-12-17
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.4 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 27편(2026-04-23~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18 확인)"
+lastVerified: 2026-12-18
 caveat: "모든 파티와 육성은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 추천한 것이며 게임 데이터가 아니다."
 sources:
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-26)"
@@ -24,6 +24,8 @@ sources:
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
   - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
   - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-08)"
@@ -44,6 +46,8 @@ sources:
     url: https://www.bilibili.com/video/BV1xS4t6oEeE/
   - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级 (Bilibili, 思考喵星人, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
   - title: "【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-10-15)"
     url: https://www.bilibili.com/video/BV1BeJC6qEAr/
   - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-09-24)"
@@ -91,6 +95,7 @@ sources:
 | 卡特亚 | [【异环】EXE综合测评：武器对比+技能解读+空幕选择+觉醒提升！阳光开朗大男孩））](https://www.bilibili.com/video/BV1DyyCzTEw9/) | 2026-11-26 | 중국 서버 크리에이터 체험 서버 | 1.5 버전 | Exe |
 | 梦轩dada | [【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 2026-11-26 | 중국 서버 | 1.5 버전 | Exe |
 | 打游戏的老二 | [【异环1.5】Exe详细攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 2026-11-26 | 중국 서버 | 1.5 버전 | Exe |
+| 异环攻略组 | [【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 2026-11-26 | 중국 서버 | 1.5 버전 | Exe |
 | 零号攻略组 | [【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 2026-11-12 | 중국 서버 | 1.5 버전 | 엘림 |
 | 叮咣一顿炫 | [不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇](https://www.bilibili.com/video/BV12sW76pErY/) | 2026-11-08 | 중국 서버 | 1.5 버전 | 신쿠 |
 | 零号攻略组 | [【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV1va4t6uE81/) | 2026-11-05 | 중국 서버 | 1.5 버전 | 신쿠 |
@@ -101,6 +106,7 @@ sources:
 | 带侠虎 | [【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 2026-11-05 | 중국 서버 | 1.5 버전 | 엘림 |
 | 带侠虎 | [【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏](https://www.bilibili.com/video/BV1xS4t6oEeE/) | 2026-11-05 | 중국 서버 | 1.5 버전 | 엘림 |
 | 异环攻略组 | [【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 2026-11-05 | 중국 서버 | 1.5 버전 | 엘림 |
+| 思考喵星人 | [【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级](https://www.bilibili.com/video/BV11exf65Eqi/) | 2026-11-05 | 중국 서버 | 1.5 버전 | 엘림 |
 | 叫我棉被, 零号攻略组 | [【异环】明音凛全攻略！ 搞乐队的数值都这么高？我要弹春日影！ 配队养成＋保姆级操作讲解+进阶合轴教学](https://www.bilibili.com/video/BV1BeJC6qEAr/) | 2026-10-15 | 중국 서버 | 1.4 버전 | 아카네 린 |
 | 叫我棉被, 零号攻略组 | [【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1DaaF6AEay/) | 2026-09-24 | 중국 서버 | 1.4 버전 | 레이븐 |
 | 叫我棉被, 零号攻略组 | [【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解](https://www.bilibili.com/video/BV19rtS6vEg7/) | 2026-09-03 | 중국 서버 | 1.3 버전 | 링코 |

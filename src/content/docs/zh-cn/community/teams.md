@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版，国服、国服创作体验服；21 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17 读取）"
-lastVerified: 2026-12-17
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版，国服、国服创作体验服；23 部 Bilibili 视频（2026-04-28 至 2026-11-26 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17、2026-12-18 读取）"
+lastVerified: 2026-12-18
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零号攻略组，2026-11-05）"
@@ -55,6 +55,10 @@ sources:
     url: https://www.bilibili.com/video/BV1xS4t6oEeE/
   - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili，异环攻略组，2026-11-05）"
     url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法（Bilibili，异环攻略组，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级（Bilibili，思考喵星人，2026-11-05）"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -75,6 +79,10 @@ sources:
 | [打游戏的老二，Exe攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 成员 | 备注 |
 | --- | --- | --- |
 | 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) |  |
+
+| [异环攻略组，Exe攻略](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/)或[灵可](/zh-cn/characters/linko/) |  |
 
 ## 曳尔沐
 
@@ -154,6 +162,10 @@ sources:
 | [异环攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 成员 | 备注 |
 | --- | --- | --- |
 | 队伍 | [真红](/zh-cn/characters/shinku/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) + [明音凛](/zh-cn/characters/akane-rin/)或[哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) |  |
+
+| [思考喵星人，曳尔沐攻略](https://www.bilibili.com/video/BV11exf65Eqi/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [真红](/zh-cn/characters/shinku/) + [明音凛](/zh-cn/characters/akane-rin/)或[翳](/zh-cn/characters/skia/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/)或[娜娜莉](/zh-cn/characters/nanally/) |  |
 
 ## 卡厄斯
 

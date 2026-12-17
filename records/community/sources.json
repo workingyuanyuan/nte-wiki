@@ -380,6 +380,45 @@
    "version": "1.5",
    "server": "cn",
    "subject": "elyms"
+  },
+  {
+   "id": "yihuangonglue-exe",
+   "creator": "异环攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法",
+   "url": "https://www.bilibili.com/video/BV1jRyyzJEiP/",
+   "published": "2026-11-26",
+   "read": "2026-12-18",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "dingguang-exe",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "EXE各觉醒档位究竟怎么选？抽取甜品区推荐及角色机制深度解析【咣定不翻车】异环篇",
+   "url": "https://www.bilibili.com/video/BV1z9y2zZE5g/",
+   "published": "2026-11-26",
+   "read": "2026-12-18",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "sikaomiao-elyms",
+   "creator": "思考喵星人",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级",
+   "url": "https://www.bilibili.com/video/BV11exf65Eqi/",
+   "published": "2026-11-05",
+   "read": "2026-12-18",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "elyms"
   }
  ]
 }

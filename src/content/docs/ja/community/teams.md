@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 21 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17 確認）"
-lastVerified: 2026-12-17
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 23 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17、2026-12-18 確認）"
+lastVerified: 2026-12-18
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-05）"
@@ -55,6 +55,10 @@ sources:
     url: https://www.bilibili.com/video/BV1xS4t6oEeE/
   - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili、异环攻略组、2026-11-05）"
     url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法（Bilibili、异环攻略组、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级（Bilibili、思考喵星人、2026-11-05）"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -75,6 +79,10 @@ sources:
 | [打游戏的老二，Exe攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | メンバー | 注記 |
 | --- | --- | --- |
 | チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | 1アタッカー3サポートの編成。投稿者は実戦の編成を「全员01」（全員「01」）と呼ぶ |
+
+| [异环攻略组，Exe攻略](https://www.bilibili.com/video/BV1jRyyzJEiP/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/)または[リンコ](/ja/characters/linko/) | 2枠目はクロバネが必須。3枠目はイロヒを優先。最後の枠は汎用サポートの早霧かリンコ |
 
 ## イェルム
 
@@ -154,6 +162,10 @@ sources:
 | [异环攻略组，イェルム攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | メンバー | 注記 |
 | --- | --- | --- |
 | チーム | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) | 真紅、イェルム、イロヒの3枠は固定。最後の相属性枠は明音凛が第一候補、次にハソールと翳 |
+
+| [思考喵星人，イェルム攻略](https://www.bilibili.com/video/BV11exf65Eqi/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/)または[翳](/ja/characters/skia/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/)または[ナナリ](/ja/characters/nanally/) | この順に1〜4番に置く。明音凛がいなければ翳、イロヒがいなければナナリ |
 
 ## カオス
 

@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版，國服、國服創作體驗服；21 部 Bilibili 影片（2026-04-28 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17 讀取）"
-lastVerified: 2026-12-17
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版，國服、國服創作體驗服；23 部 Bilibili 影片（2026-04-28 至 2026-11-26 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17、2026-12-18 讀取）"
+lastVerified: 2026-12-18
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零號攻略組，2026-11-05）"
@@ -55,6 +55,10 @@ sources:
     url: https://www.bilibili.com/video/BV1xS4t6oEeE/
   - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili，異環攻略組，2026-11-05）"
     url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法（Bilibili，異環攻略組，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级（Bilibili，思考喵星人，2026-11-05）"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -75,6 +79,10 @@ sources:
 | [打遊戲的老二，Exe攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 成員 | 備註 |
 | --- | --- | --- |
 | 隊伍 | [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/) + [早霧](/zh-tw/characters/sakiri/) | 三輔一的隊伍；創作者稱實戰示範的隊伍「全員01」 |
+
+| [異環攻略組，Exe攻略](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) + [伊洛伊](/zh-tw/characters/iroi/) + [早霧](/zh-tw/characters/sakiri/)或[靈可](/zh-tw/characters/linko/) | 二號位剛需黑羽；三號位優先伊洛伊；最後一個位置使用泛用輔助早霧或靈可 |
 
 ## 曳爾沐
 
@@ -154,6 +162,10 @@ sources:
 | [異環攻略組，曳爾沐攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 成員 | 備註 |
 | --- | --- | --- |
 | 隊伍 | [真紅](/zh-tw/characters/shinku/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) + [明音凜](/zh-tw/characters/akane-rin/)或[哈索爾](/zh-tw/characters/hathor/)或[翳](/zh-tw/characters/skia/) | 真紅、曳爾沐、伊洛伊三個位置鎖定；最後一個相屬性位置首選明音凜，其次哈索爾和翳 |
+
+| [思考喵星人，曳爾沐攻略](https://www.bilibili.com/video/BV11exf65Eqi/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [真紅](/zh-tw/characters/shinku/) + [明音凜](/zh-tw/characters/akane-rin/)或[翳](/zh-tw/characters/skia/) + [曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/)或[娜娜莉](/zh-tw/characters/nanally/) | 依此順序排 1 至 4 號位；沒有明音凜可用翳，沒有伊洛伊可用娜娜莉 |
 
 ## 卡厄斯
 

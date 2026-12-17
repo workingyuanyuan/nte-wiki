@@ -4,8 +4,8 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 5 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.5, CN server, CN creator test server; 7 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
@@ -18,6 +18,10 @@ sources:
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
   - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
+  - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "EXE各觉醒档位究竟怎么选？抽取甜品区推荐及角色机制深度解析【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1z9y2zZE5g/
 ---
 
 ## Pulls and Awakenings
@@ -305,3 +309,63 @@ sources:
 | Reason | Use the Skill before the Ultimate: the clones' attacks keep cutting its cooldown even while the Ultimate stops the clock, so it is nearly ready again when the Ultimate's attacks end. |
 | Tip | Outside the Ultimate, Basic Attacks 1–4 build Frames and the fifth spends them; to build Frames, swap out on the fourth hit (1, 2, 3, then switch as the fourth comes out), whose hit is strong and returns more Frames. |
 | Tip | The Skill lights up only when Exe has more than 50 Frames, enough for it to summon all 5 clones. |
+
+## Pulls and Awakenings
+
+| Advice ([异环攻略组](https://www.bilibili.com/video/BV1jRyyzJEiP/)) |
+| --- |
+| Exe is the Chaos main DPS of the summon system; in fights that do not start with a full Cycle gauge, he needs Blackbird for a quick start. |
+| Players who like the character or want every character are recommended to pull Exe himself when they have resources to spare. |
+| Awakenings to unlock by count, with the team's total-damage gain: one, Awakening 3 (+9.4%); two, 3 and 4 (+20.8%); three, 1, 3 and 4 (+36.6%); four, 1, 2, 3 and 4 (+45.8%); five, 1 to 5 (+55.3%); six, all (+63.5%; Awakening 6 helps the start and gives survival). |
+
+## Teams and rotations
+
+### Exe, Blackbird, Iroi, Sakiri/Linko
+
+|  | [异环攻略组](https://www.bilibili.com/video/BV1jRyyzJEiP/) |
+| --- | --- |
+| Rotation | Sakiri: Ultimate → Skill; Blackbird: Skill; Exe: Support Skill → Skill; Blackbird: Ultimate (the first part of the Ultimate (Q1)); Iroi: Skill → Ultimate → hold Basic Attack (swap combo; she then fires her floating cannons off the field on her own); Exe: Ultimate → Basic Attack ×4 → hold Basic Attack → Skill → Basic Attack ×4 → hold Basic Attack → Skill → Basic Attack ×4 → hold Basic Attack (the damage phase: four-hit Basic Attack strings into a heavy attack, with the Skill between them); Blackbird: Ultimate (the second part of the Ultimate (Q2); then Sakiri again for the next round) |
+| Tip | The team card: Exe Dotted Horizon with Diabolos, main stat CRIT Rate, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi The Wrong Gate with Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; Sakiri Good Boy's Grand Adventure with Speedy Hedgehog, main stat CRIT Rate > Incantation DMG bonus, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Linko Voice of the Voyager with Fireflies and the Forest, main stat Anima DMG bonus, sub-stats CRIT Rate > DMG bonus of any kind ≈ CRIT DMG > ATK Bonus. |
+| Reason | Blackbird is a must: Exe currently needs her instant Esper Cycle for a quick start; she also gives key buffs and swap-combo damage, and her 失乐鸟, a summon, stacks the DMG bonus of Exe's Passive 2. |
+| Reason | Iroi comes first for slot 3: except with the tightest swap combos, Exe cannot refill his Ultimate energy within a 20 s rotation, so Iroi swap-combos her Lucid Dream, whose automatic attacks off the field give the whole team extra energy. |
+
+## Arcs and cartridges
+
+| Item | Gain ([异环攻略组](https://www.bilibili.com/video/BV1jRyyzJEiP/)) | Conditions |
+| --- | --- | --- |
+| Dotted Horizon | Ascension 5: 121.6% for his own damage, 116.4% for the team's; Ascension 1: 100% | relative figures, Ascension 1 Dotted Horizon counted as 100% for both |
+| Ready-Ready | Ascension 1: 88.8% for his own damage, 93.1% for the team's | relative to Ascension 1 Dotted Horizon (100%) |
+| Fluff of Fortitude | Ascension 1: 75.4% for his own damage, 84.9% for the team's | relative to Ascension 1 Dotted Horizon (100%) |
+| Oraora! | Ascension 5: 73.3% for his own damage, 83.6% for the team's | relative to Ascension 1 Dotted Horizon (100%) |
+| Song of the Whale | Ascension 1: 69.4% for his own damage, 81.2% for the team's | relative to Ascension 1 Dotted Horizon (100%) |
+
+|  | 异环攻略组 |
+| --- | --- |
+| Tip | Skill levels: Basic Attack first, then Skill, then Ultimate, and Support Skill last; unlock both passives. |
+| Reason | The signature Arc Dotted Horizon raises the damage of the clones (数字残像), Exe's main source of damage, the most. |
+| Reason | As the clones' damage also counts as Basic Attack damage, Nanally's signature Arc Ready-Ready can serve as a lesser stand-in. |
+| Tip | Cartridge set: the Chaos set Diabolos. |
+| Tip | Cartridge main and sub-stats by the Arc worn: Dotted Horizon at Ascension 5, main CRIT Rate, sub CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; at Ascension 1, main CRIT Rate > Chaos DMG bonus, sub the same; Ready-Ready (Ascension 1), main CRIT DMG > Chaos DMG bonus, sub the same; Fluff of Fortitude (Ascension 1), Oraora! (Ascension 5) and Song of the Whale (Ascension 1), main CRIT Rate > CRIT DMG = Chaos DMG bonus, sub CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus. |
+
+## Playing tips
+
+|  | [异环攻略组](https://www.bilibili.com/video/BV1jRyyzJEiP/) |
+| --- | --- |
+| Tip | Exe is simple to play: use the Skill whenever it is ready; when it is not, a four-hit Basic Attack string into a heavy attack. |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1z9y2zZE5g/)) |
+| --- |
+| The creator calls Exe pullable only if you meet all of these: at least 80 keys for the Arc banner (his "weapon keys"), play that is clearly better than just "OK", and a Blackbird who is not tied down to another team; even then he says you can pull him, not that he recommends it. |
+| His sweet-spot tiers (甜品区) for Exe are 0+1, 6+1 and 6+5 (Awakenings + signature Arc); he seldom calls 3+1 not recommended, but he does here, as he finds the bonus at three Awakenings too weak. |
+| For players who, like him, care about both a character's appeal and strength, his advice is not to pull, or to take only 0+1. |
+| He has no 1+1 tier to recommend for Exe: by his reading, only six Awakenings raise how fast Exe gains Frames. |
+| The only use he sees for the extra efficiency at six Awakenings is not needing Blackbird to start Nova, yet she remains Exe's best teammate, not to be dropped for now and perhaps not later either. |
+| For purely strength-focused players he all but advises against pulling Exe; only devoted fans should take him to six Awakenings: they will not be disappointed, but will not get a truly satisfying feel either. |
+| His final verdict: Exe is not recommended for any strength-focused player; a fan who wants a good experience should aim for 6+1. |
+
+| Item | Gain (叮咣一顿炫) | Conditions |
+| --- | --- | --- |
+| Resonance 3: save A Future We Never Imagined | very weak in his view: no damage numbers, and the gain for the whole team is tiny | his reason: the team's Nova already lifts Exe's rating to SS and his own Basic Attacks reach SSS fairly quickly, so the 25% Charge Efficiency adds little |
+| Resonance 6: load The Unprovable Treasure | "certainly enough" in his view | for a player who weighs both attachment and strength, he is 70–80% confident in a 6+1 Exe (six Awakenings and the signature Arc), and only that confident |
