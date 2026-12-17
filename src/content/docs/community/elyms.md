@@ -6,8 +6,8 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 6 Bilibili videos (2026-11-05 to 2026-11-12, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.5, CN server, CN creator test server; 9 Bilibili videos (2026-11-05 to 2026-11-12, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
@@ -22,6 +22,12 @@ sources:
     url: https://www.bilibili.com/video/BV14gxd6PEMB/
   - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1xM4t6REpQ/
+  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏 (Bilibili, 带侠虎, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
+  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
+  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级 (Bilibili, 思考喵星人, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Teams and rotations
@@ -288,3 +294,140 @@ sources:
 | Reason | Far short of pulls (no keys at all, or 60 short), take Blow up the Crowd as a lesser stand-in: it gives up Elyms's own damage and instead raises the ATK of the character on the field, 18% at the Arc's first tier. |
 | Tip | Skill levels: Ultimate first (the creator's Elyms has it at 10 and the others at 6). |
 | Reason | The Ultimate carries most of her damage: it also sets up the off-field coordinated attack Remembrance, whose multiplier Strong Connection doubles (+100%), making it her highest multiplier. |
+
+## Pulls and Awakenings
+
+| Advice ([带侠虎](https://www.bilibili.com/video/BV1xS4t6oEeE/)) |
+| --- |
+| Elyms's passive suits Shinku very well: for Shinku she is a must-have and a very large gain. |
+| For a Akane Rin main-DPS team Elyms is not a must: Hotori, Iroi or Daffodill can take her place. Only if you have neither Hotori nor Iroi and play only the easy rotation, not Daffodill's advanced technique, consider a 0+1 Elyms as a stand-in for them. |
+| Elyms can also support future Cosmos main DPS characters: with Shinku she goes best with Shinku; without Shinku, any team that needs a quick Cosmos Esper Cycle can use her, as her buffs make her stronger than Esper Zero, above all Charge teams, since her passive adds Cosmos DMG; there a 0+1 Elyms is also worth pulling. |
+| If you can only get her at 0+0, without her signature Arc, have no Shinku and do not play a Charge team, there is no need to pull Elyms: for Akane Rin's team use Hotori, Daffodill or Iroi, which differ little. |
+| The exception is players with plenty of currency who can pay for her at 3+1: at 3+1 her buffs are a different matter, and Elyms fits fully in Akane Rin's team. |
+| For low-investment players Elyms is not a must for Akane Rin as main DPS; for high-investment players who get her to 3+1 or more she becomes an all-rounder for any team with a support slot that needs a quick Cosmos Esper Cycle, since few supports have enough buffs. |
+
+| Item | Gain (带侠虎) | Conditions |
+| --- | --- | --- |
+| Awakening 1 (404: Island Out of Reach) | +40% CRIT DMG for the team | with three Awakenings, which let her reach four Optical Illusion stacks (the creator shows it with Awakening 3, which raises the cap to four) |
+| Awakening 4 (302: Wish Redirected) | +20% CRIT DMG for the team, unconditional | with Awakening 1 at four stacks, 60% CRIT DMG in all, which in the creator's view puts her buffs above Sakiri's |
+| Resonance 3: For Auld Lang Syne, My Dear | no Basic Attacks needed: Skill, Skill, Ultimate (“EEQ”) and swap out | at 3+1, in Akane Rin's team |
+| Resonance 6: Until Next Time, New Friend | the team ignores RES of every element, plus an extra Cosmos DMG hit and more damage of her own | six Awakenings; the panel on screen reads 12% all-element RES ignore while she is in the team and alive |
+
+## Teams and rotations
+
+### Akane Rin, Sakiri, Blackbird, Elyms/Hotori/Iroi/Daffodill
+
+|  | [带侠虎](https://www.bilibili.com/video/BV1xS4t6oEeE/) |
+| --- | --- |
+| Reason | In the creator's test against the Lv. 90 boss of the first half of stop 12 in Beyond the Rails, the team cleared in 25 s with Elyms, 25 s with Hotori, about 25 s with Iroi and 28 s with Daffodill, each at 0+1 as he puts it: much the same, with no leap in quality. |
+| Reason | The Daffodill run used an advanced swap-combo technique that alternates three elements, and the boss is weak to Cosmos and Lakshana, which puts that line-up at a slight disadvantage against the others; it still took about the same time, because the team's strength lies mainly in its other three members. |
+| Reason | A 0+1 Elyms cannot replace Sakiri: free-to-play players reach 1+5 Sakiri easily, as the Awakening comes easily from a selector and players who have played long easily get her Arc Good Boy's Grand Adventure to its top tier from lost 50/50s (the creator's monthly-card account has); against 1+5 Sakiri, a 0+1 Elyms's buffs are no match. |
+| Reason | In Akane Rin's team Elyms's Charge passive, worth 30% Cosmos DMG, does not work, and her Arc's 8% Cosmos RES ignore goes unused. |
+| Reason | Iroi's Awakenings hold few buffs: one gives ATK based on 15% of her base ATK, which is very low, and her six-Awakening Resonance gives 25% CRIT DMG, far below Elyms. |
+| Reason | Blackbird does have some buffing Awakenings: one raises damage, one lowers Psyche RES, and her six-Awakening Resonance adds team CRIT DMG. |
+
+## Arcs and cartridges
+
+| Item | Gain ([带侠虎](https://www.bilibili.com/video/BV1xS4t6oEeE/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | the team's DEF ignore rises further | at 6+5: six Awakenings and the Arc at its fifth tier |
+
+## Pulls and Awakenings
+
+| Advice ([异环攻略组](https://www.bilibili.com/video/BV1mSxZ6LEZe/)) |
+| --- |
+| Elyms is used mainly as the support DPS (辅C) in Shinku's and Akane Rin's teams, where she is an upgrade over Esper Zero. |
+| She gives an instant Esper Cycle and an ATK buff to the whole team, deals sizeable damage herself, and gives extra support to Cosmos main DPS of the Charge system; so she is a must-bring teammate for Shinku, putting Shinku's team back in the first tier for DPS. |
+| In teams other than Shinku's and Akane Rin's she may not be the best choice, but she still gives some support: she fits many teams. |
+| Her signature Arc Echoes on Hold gives the whole team some DEF ignore plus extra Cosmos RES ignore, so players of Shinku or Akane Rin are strongly recommended to pull her and the Arc, and, with resources to spare, to go on to more Awakenings. |
+| Awakenings to unlock by count, with the team's total-damage gain: one, Awakening 4 (+7%); two, 1 and 3 (+14.5%; in practice it requires a swap combo on A3 (合轴A3), a higher gain but less easy play); three, 1, 3 and 4 (+25.3%); four, 1, 3, 4 and 6 (+29.8%); five, 1, 2, 3, 4 and 6 (+31.1%); six, all (+57.7%, which, as the creator replied under the video, counts Awakening 6 together with the Resonance effect of six Awakenings). |
+| Her Awakening 5 can stand in for Shinku's Awakening 4 for a more comfortable start: it adds almost no damage but makes play much better. |
+| Asked under the video whether she is needed when two teams do not compete for Esper Zero: in a Blossom team, putting Elyms in place of Esper Zero gains a little, but not much. |
+
+## Teams and rotations
+
+### Shinku, Elyms, Iroi, Akane Rin/Hathor/Skia
+
+|  | [异环攻略组](https://www.bilibili.com/video/BV1mSxZ6LEZe/) |
+| --- | --- |
+| Rotation | opener: Shinku: Skill (enters first); Elyms: Skill ×2 → Ultimate; Akane Rin: Ultimate → Skill (the first part of the Ultimate; sets off Remora); Shinku: Skill; Iroi: Skill → Ultimate → hold Basic Attack (enters by Support Skill); Akane Rin: Ultimate (the second part of the Ultimate, slotted in); Shinku: Ultimate (then into the loop). a simplified version of the play of Shinku's full team: as few swaps as possible without dragging out the rotation, with every main multiplier landed; the demo has all four at 0+1 |
+| Rotation | loop: Shinku: Skill ×5 → Ultimate (a standard five-Skill burst, then the Ultimate); Iroi: Skill; Akane Rin: Ultimate → Skill (the first part of the Ultimate); Elyms: Skill ×2 → Ultimate; Iroi: Ultimate → hold Basic Attack (enters by Support Skill); Shinku: Basic Attack (Basic Attacks until her Ultimate energy is full, without casting it yet); Akane Rin: Ultimate (the second part of the Ultimate); Shinku: Ultimate (then the next loop) |
+| Tip | The team card: Shinku Blushing Mirage with Lost Radiance, main stat CRIT Rate / Cosmos DMG bonus / CRIT DMG, sub-stats CRIT DMG = CRIT Rate > DMG bonus of any kind > ATK Bonus; Elyms Echoes on Hold with Lost Radiance, main stat CRIT DMG, sub-stats CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus, her Cycle Intensity above Iroi's; Iroi The Wrong Gate with Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus. |
+| Reason | Chaos is not recommended here: his passive does not suit Elyms. |
+| Tip | With Hathor, plan the rotation with care: Elyms's Remora passive counts down in real time and Ultimates cannot be avoided, so it does not combine with Hathor's 12 s Remora passive into full 19.5 s Remora coverage. |
+| Reason | Akane Rin comes first because her permanent Remora lets both Esper Cycles of the loop go to Blossom, so Shinku's Passive 1 hits more often and her ceiling rises; Akane Rin also adds the damage of her Ultimate's 「摔炮」 and of her Remora passive, and makes changing waves in Beyond the Rails smoother. |
+
+### Akane Rin, Elyms, Blackbird, Iroi/Sakiri
+
+|  | 异环攻略组 |
+| --- | --- |
+| Reason | With Akane Rin as main DPS, Elyms solves the team's need for both Sakiri and Iroi; her mechanics do not fully fit, but she is strong enough to earn the slot. |
+| Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus; Elyms as in Shinku's team (Echoes on Hold, Lost Radiance, main stat CRIT DMG, Cycle Intensity above Iroi's); Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi as in Shinku's team (The Wrong Gate, Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus). |
+
+## Arcs and cartridges
+
+| Item | Gain ([异环攻略组](https://www.bilibili.com/video/BV1mSxZ6LEZe/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | Ascension 5: 138.9% for her own damage, 122% for the team's; Ascension 1: 100% | relative figures, Ascension 1 Echoes on Hold counted as 100% for both; recommended to pull, with a high gain in Shinku's team |
+| Marching Beyond Time | Ascension 1, full stacks: 97.9% for her own damage, 86.3% for the team's | relative to Ascension 1 Echoes on Hold (100%) |
+| Blow up the Crowd | Ascension 1: 69.6% for her own damage, 84.8% for the team's | relative to Ascension 1 Echoes on Hold (100%) |
+| The Rain That Shook the World | Ascension 1: 83.7% for her own damage, 84.5% for the team's | relative to Ascension 1 Echoes on Hold (100%) |
+| Hethereau's Keeper | Ascension 1, against bosses: 81.4% for her own damage, 84.2% for the team's | relative to Ascension 1 Echoes on Hold (100%) |
+| Fluff of Fearlessness | Ascension 1: 77.1% for her own damage, 83.7% for the team's | relative to Ascension 1 Echoes on Hold (100%) |
+
+|  | 异环攻略组 |
+| --- | --- |
+| Tip | Skill levels: Ultimate first, then Skill; Basic Attack and Support Skill can stay unlevelled; both passives need unlocking. |
+| Tip | Short of resources, take Hotori's signature Arc or another Arc from the chart as a lesser stand-in. |
+| Reason | As she is the team's sub-DPS, the Cosmos set Lost Radiance is recommended. |
+| Tip | Cartridge main and sub-stats by the Arc worn: Echoes on Hold at Ascension 5, main CRIT DMG = Cosmos DMG bonus > ATK, sub CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus; at Ascension 1, main CRIT DMG > Cosmos DMG bonus > ATK, sub the same; Marching Beyond Time (Ascension 1, full stacks), main CRIT DMG > Cosmos DMG bonus > ATK, sub CRIT Rate = DMG bonus of any kind = CRIT DMG > ATK Bonus; Blow up the Crowd, main CRIT DMG = Cosmos DMG bonus > ATK, sub CRIT Rate > DMG bonus of any kind = CRIT DMG > ATK Bonus; The Rain That Shook the World, main CRIT DMG > Cosmos DMG bonus > ATK, sub CRIT DMG > CRIT Rate > ATK Bonus > DMG bonus of any kind; Hethereau's Keeper (against bosses), main CRIT DMG = Cosmos DMG bonus > ATK, sub CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Fluff of Fearlessness, main CRIT DMG > Cosmos DMG bonus > ATK, sub CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus. |
+| Tip | When she helps set off Blossom, keep her Cycle Intensity above that of the team's Anima character, or her level at least 4 above, so that Blossom counts as her Cosmos damage and gets her signature Arc's extra DEF and Cosmos RES reduction. |
+
+## Playing tips
+
+|  | [异环攻略组](https://www.bilibili.com/video/BV1mSxZ6LEZe/) |
+| --- | --- |
+| Tip | Both of her Enhanced Skills stop time while they play out and you cannot swap out during the cast to let it finish off the field; use this for swap combos: let the other teammates attack first, then swap to Elyms at once for the Enhanced Skill, saving the off-field teammates' animation time. |
+
+## Pulls and Awakenings
+
+| Advice ([思考喵星人](https://www.bilibili.com/video/BV11exf65Eqi/)) |
+| --- |
+| In Shinku's Charge team, Elyms at 0+1 in place of Esper Zero raises the team by about 35% (34.5% on his chart), so for value the creator recommends the 0+1 tier to players who have Shinku or want a support for a Cosmos Charge team. |
+| At 3+1, Awakenings 1, 3 and 4 work together for up to +60% CRIT DMG for the team, which widens where she fits a great deal; choose as you see fit. |
+| From two Awakenings, going on to the third gains a lot: its Resonance speeds up the start, and her support reaches 60% CRIT DMG. |
+| With two Awakenings take 1 and 3, or 4 and 5; with 1 and 3 her turn becomes Skill twice, three Basic Attacks and a Skill, then the Ultimate. |
+| Going from 0+1 to 3+1 raises the team by about 27% in practice, judging by the stats; since the CRIT DMG goes to the whole team, the figure moves with the teammates' builds. |
+| With the 0+1 rotation the team fits a normal loop within 30 s; even Shinku at 3+1 takes Awakenings 1, 2 and 6 rather than the one that stacks off the field, whose real gain is limited and which comes last, at full Awakenings. |
+
+| Item | Gain (思考喵星人) | Conditions |
+| --- | --- | --- |
+| Awakening 4 (302: Wish Redirected) | +20% CRIT DMG for the whole team, steadily | at 1+1 (one Awakening and her signature Arc), take Awakening 4 alone |
+
+## Teams and rotations
+
+### Shinku, Akane Rin/Skia, Elyms, Iroi/Nanally
+
+|  | [思考喵星人](https://www.bilibili.com/video/BV11exf65Eqi/) |
+| --- | --- |
+| Rotation | opener (1-2-3-4-2-1): Shinku: Skill ×2 (on entry, stand still without Basic Attacks until Menacing Gaze reaches 8 stacks, then the Skill; keep still, dodging in between, and once her passive shows 5 stacks the second Skill fills the Esper Cycle); Akane Rin: Skill → Ultimate (sets off Remora; tap the Skill against one target, hold it against groups; the Ultimate once the damage shows); Elyms: Skill ×2 → Ultimate (two Skills in a row; wait for the light wave to deal damage, then the Ultimate); Iroi: Skill → Ultimate → hold Basic Attack (after the Ultimate's animation, hold attack through the dive, release as she bounces up from landing, tap attack once more and switch out: she finishes the remaining hits off the field); Akane Rin: Ultimate (the second part of the Ultimate); Shinku: Ultimate → Skill ×5 → Ultimate ×3 (five Enhanced Skills, then the Ultimate pressed three times to dash between targets, ending with the dragon breath; a Skill before she leaves the field adds a little damage). the creator's pinned comment: the demo carries no Arcs and shows the flow only, not damage |
+| Rotation | loop (4-2-3-4-2-1): Shinku fills the Esper Cycle before leaving the field; switch to Iroi, who sets off Blossom and casts nothing, then straight to Akane Rin: Akane Rin: Skill → Ultimate (as in the opener); Elyms: Skill ×2 → Ultimate; Iroi: Skill → Ultimate → hold Basic Attack; Akane Rin: Ultimate; Shinku: Skill → Basic Attack → Ultimate → Skill ×5 → Ultimate ×3. then repeat 4-2-3-4-2-1 |
+| Tip | A loop of about 27–29 s is normal; if Shinku cannot reach five Skills or the damage is clearly low, and no skill is left unlocked, the swaps are usually too slow and stretch a loop past 30 s. |
+| Tip | Without Akane Rin, take Skia or Hathor; Chaos does not suit the team. |
+| Tip | In place of Iroi: with Iroi counted as 100%, Nanally reaches about 80% and Jiuyuan about 60%. |
+| Tip | At 0+1, Elyms casts two Skills and her Ultimate at Medium Connection, as in the video; at 3+1 she needs three Skills and her Ultimate at Strong Connection, or the team does not get the full buff. The demo Elyms has the Resonance of three Awakenings but plays the 0+1 rotation. |
+| Tip | Do not bring Elyms back for Basic Attacks after Iroi: Blossom runs short of time, Shinku's Charge passive drops and she cannot reach five Skills. To reach Strong Connection, do it in Elyms's own turn: Skill twice, three Basic Attacks, Skill, Ultimate. |
+
+## Arcs and cartridges
+
+| Item | Gain ([思考喵星人](https://www.bilibili.com/video/BV11exf65Eqi/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | 14–16% more in practice than Blow up the Crowd (her support: +50.4% against +37.0%) | same 27 s rotation and stats, Lv. 80 standard enemy with 20% RES, Shinku and Elyms at Awakening 0, both Arcs at Ascension 1; 14.0% against Blow up the Crowd at 4 stacks, 15.7% at 2 stacks |
+
+|  | 思考喵星人 |
+| --- | --- |
+| Tip | Unlock Passive 1 first: at full it gives the team +30% Cosmos DMG, the bulk of the team's; Passive 2 only when resources allow, its gain is small. |
+| Tip | Her skills need not be maxed: levels 6–8 suffice, since skill levels raise only her own multipliers, not her support, and even maxed her damage is under a fifth of the team's; priority Ultimate > Skill > Basic Attack. |
+| Reason | Echoes on Hold comes first because all its effects trigger on entering combat, so her support is full from the first rotation; Blow up the Crowd is the lesser stand-in, with lower base stats and, even at 4 stacks, only 18% ATK for the character on the field, the kind of bonus that diminishes most easily. |
+| Tip | At 0+1, simply give her Speedy Hedgehog, whose set effect adds a further 15% team ATK after her Ultimate; main stat CRIT DMG or Cosmos DMG bonus; sub-stats and drive blocks CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus: two useful ones will do, three is finished, four are better left to the main DPS. Each Type III drive block adds 8% CRIT Rate; with six her CRIT Rate easily reaches 80–90%. |
+| Tip | Who carries Speedy Hedgehog depends on build and Awakenings: if Iroi takes it, Elyms takes the Cosmos set Lost Radiance; if Elyms takes it, Iroi takes Fireflies and the Forest with a CRIT Rate main stat. |
