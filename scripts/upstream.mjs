@@ -121,7 +121,7 @@ function caveatMoments(caveat) {
 	}));
 }
 
-async function main() {
+export async function main() {
 	// Imported here, so that a failure to load them is "check not made" (exit 2), not exit 1.
 	const YAML = (await import('yaml')).default;
 	const { JSDOM } = await import('jsdom');
@@ -231,7 +231,11 @@ async function main() {
 	if (gameData.size > 0) {
 		const pinned = [...gameData.values()].sort((a, b) => b.v[0] - a.v[0] || b.v[1] - a.v[1] || b.v[2] - a.v[2]);
 		const [x, y, z] = pinned[0].v;
-		const candidates = [[x, y, z + 1], [x, y, z + 2], [x, y, z + 3], [x, y + 1, 0], [x, y + 1, 1], [x, y + 1, 2]];
+		// The first published build can skip .0 through .3, as 1.5.4 did.
+		const candidates = [
+			...[1, 2, 3].map((step) => [x, y, z + step]),
+			...[0, 1, 2, 3, 4].map((patch) => [x, y + 1, patch]),
+		];
 		const cites = pinned.map((p) => `${p.v.join('.')} (${p.pages} sources)`).join(', ');
 		for (const v of candidates) {
 			try {
@@ -272,9 +276,11 @@ async function main() {
 	return open.length ? 1 : 0;
 }
 
-try {
-	process.exitCode = await main();
-} catch (error) {
-	console.error(`check not made: ${error.message}`);
-	process.exitCode = 2;
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+	try {
+		process.exitCode = await main();
+	} catch (error) {
+		console.error(`check not made: ${error.message}`);
+		process.exitCode = 2;
+	}
 }

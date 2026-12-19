@@ -18,12 +18,13 @@ CHROMIUM=<chrome-headless-shell> node pipeline/fetch_everness.mjs $(python3 pipe
 CHROMIUM=<chrome-headless-shell> node pipeline/fetch_everness.mjs --skills <id ...>   # the skill tab of released characters' pages, one at a time
 python3 pipeline/nte_assets.py                                                # NTE_Assets game.json (zh-Hant, zh-Hans; en, ja, ko for UI labels) at the pinned commit, once
 uv run --with opencc-python-reimplemented pipeline/build_records.py [slug ...]   # records/ (skill text needs NTE_Assets, hence OpenCC)
-uv run --with opencc-python-reimplemented pipeline/build_records.py --skills [slug ...]   # only the `skills` of existing character records
+uv run --with opencc-python-reimplemented pipeline/build_records.py --skills [slug ...]   # only the `skills` of existing character records at the same version
 python3 pipeline/build_records.py --voices [slug ...]                         # records/voices/
 uv run --with opencc-python-reimplemented pipeline/build_records.py --monsters   # records/anomalies.json (after fetch_nanoka.py --monsters)
 uv run --with opencc-python-reimplemented pipeline/build_records.py --lists      # records/lists.json (after fetch_nanoka.py --lists and fetch_everness.mjs)
 uv run --with opencc-python-reimplemented scripts/to-zh-cn.py
-uv run --with opencc-python-reimplemented pipeline/build_records.py --systems    # records/systems.json (system_pages.py --fetch first fetches the DT_AdvVision files)
+python3 pipeline/system_pages.py --fetch                                       # DT_AdvVision files for High-Risk Commissions
+uv run --with opencc-python-reimplemented pipeline/build_records.py --systems    # records/systems.json
 uv run --with opencc-python-reimplemented pipeline/minigame_pages.py --record   # records/minigames.json (--keys: its item keys, already in everness_keys.py)
 python3 pipeline/endgame_pages.py --records                                    # records/endgame.json
 python3 pipeline/build_pages.py [slug ...]
@@ -42,7 +43,7 @@ uv run --with opencc-python-reimplemented pipeline/check_skill_text.py        # 
 
 - `systems/exploration`: `system_pages.py` writes the commissions by district (from `achievement.json`; `DISTRICT_OF` gives each one's district and an assertion fails for a commission without one), the collectibles (`COLLECT`) and the collectible achievements (`COLLECT_ACH`). The hand-written section on finding and completing commissions sits between the district table and the collectibles and defines the notes the table cites (`NTS_NOTE`), so those notes stay defined. `Lost_wallet` is in `NO_EVERNESS`: everness.info's page under that key holds a later item, so its Traditional Chinese is taken as for an item without an everness.info page.
 - `systems/progression`: the Hunter Level section (label `hunter_h`) is hand-written; `set_desc_section` keeps it after the item-description table and `item_names` skips it.
-- `everness_keys.py` needs `pipeline/cache/1.5.4/weapon.json`, which `fetch_nanoka.py` does not fetch at present.
+- `everness_keys.py` needs `pipeline/cache/<version>/weapon.json`. Run `fetch_nanoka.py` without slug arguments to fetch it.
 
 ## Fixed renderings
 

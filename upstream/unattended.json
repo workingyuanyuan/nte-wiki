@@ -14,6 +14,7 @@
     "note: new notice"
   ],
   "pins": {
-    "pipeline/fetch_nanoka.py": "^VERSION = '[0-9]+(\\.[0-9]+)*'$"
+    "pipeline/fetch_nanoka.py": "^VERSION = '[0-9]+\\.[0-9]+\\.[0-9]+'$",
+    "pipeline/nte_assets.py": "^(?:COMMIT = '[0-9a-f]{40}'|VERSION = '[0-9]+\\.[0-9]+\\.[0-9]+')$"
   }
 }
