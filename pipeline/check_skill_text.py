@@ -40,6 +40,14 @@ def from_page(md_text):
     return re.sub(r'\\(.)', r'\1', t)
 
 
+def skill_cards(cid, rec):
+    # A new character can have all its Taiwan text in NTE_Assets before its
+    # Everness tab is available. Always require the file when the record cites it.
+    if not rec['skills']['sources'].get('zh-tw'):
+        return []
+    return load(os.path.join(EVERNESS, cid + '.skills.json'))['cards']
+
+
 def sources(slug, cid, rec):
     # {lang: [ability: [phase: {name, brief, full}]]} and {lang: {noun id: (title, desc)}} from the sources.
     data = character_data(cid)
@@ -48,9 +56,9 @@ def sources(slug, cid, rec):
         ab = [a for a in d['abilities'] if a['type'] in TYPES]
         out[lang] = [[{'name': p['name'], 'brief': p['simple_desc'] if p['simple_desc'] is not None else p['desc'], 'full': p['desc']} for p in a['phases']] for a in ab]
         terms[lang] = {n['id']: (n['title'], n['desc']) for n in (d.get('nouns') or {}).values()}
-    ev = load(os.path.join(EVERNESS, cid + '.skills.json'))
+    ev = skill_cards(cid, rec)
     allz = data['zh-cn']['abilities']
-    cards = [everness_phases(slug, c, a) for c, a in zip(ev['cards'], allz) if a['type'] in TYPES]
+    cards = [everness_phases(slug, c, a) for c, a in zip(ev, allz) if a['type'] in TYPES]
     hant = nte().hant
     tw = []
     for i, a in enumerate(rec['skills']['abilities']):
@@ -63,7 +71,7 @@ def sources(slug, cid, rec):
             tw[-1].append(x)
     out['zh-tw'] = tw
     terms['zh-tw'] = {}
-    by = {clean(t['title']): t for c in ev['cards'] for t in c['terms']}
+    by = {clean(t['title']): t for c in ev for t in c['terms']}
     for n in rec['skills']['nouns']:
         o = n['tw_from']
         # everness.info's box for this term is the one under the title NTE_Assets gives the term.
@@ -149,15 +157,17 @@ def check_life_skills(ids, bad):
         want = []
         for slug, cid, rec in recs:
             data = character_data(cid)
-            ev = load(os.path.join(EVERNESS, cid + '.skills.json'))
+            ev = skill_cards(cid, rec) if lang == 'zh-tw' else []
             allz = data['zh-cn']['abilities']
             for c in rec['skills']['city']:
                 i = next(k for k, a in enumerate(allz) if a['id'] == c['id'])
                 if lang == 'zh-tw':
-                    card = ev['cards'][i]
-                    lv_text = dict((int(m.group(1)), m.group(2)) for m in (re.match(r'等級 (\d+): (.*)$', p, re.S) for p in re.split(r'(?<!\r)\n\n', card['full'])))
+                    lv_text = {}
+                    if ev:
+                        card = ev[i]
+                        lv_text = dict((int(m.group(1)), m.group(2)) for m in (re.match(r'等級 (\d+): (.*)$', p, re.S) for p in re.split(r'(?<!\r)\n\n', card['full'])))
                     o = c['tw_from']['name']
-                    name = card['name'] if o == 'everness' else hant[o.split(':', 2)[2]]
+                    name = ev[i]['name'] if o == 'everness' else hant[o.split(':', 2)[2]]
                 else:
                     a = next(x for x in data[lang]['abilities'] if x['id'] == c['id'])
                     name = a['name']

@@ -18,7 +18,6 @@ from build_pages import DOCS, LANGS, PREFIX, SK, TODAY, L, characters, md_escape
 
 PAGE = 'systems/life-skills.md'
 DATA = 'https://static.nanoka.cc/nte/{v}/{l}/character/{cid}.json'
-VERSION = '1.5.4'
 SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # Other names people search the page by, the same set in every language (with the titles).
 ALIASES = ['City Skills']
@@ -49,34 +48,43 @@ LL = {
 
 def records():
     # [(slug, character id, record)] of the characters with Life Skills, in slug order.
-    from fetch_nanoka import character_ids
-    ids = character_ids()
     out = []
     for f in sorted(glob.glob('records/characters/*.json')):
         slug = os.path.basename(f)[:-5]
-        rec = json.load(open(f, encoding='utf-8'))
+        with open(f, encoding='utf-8') as source:
+            rec = json.load(source)
         if (rec.get('skills') or {}).get('city'):
-            out.append((slug, ids[slug], rec))
+            out.append((slug, rec['id'], rec))
     return out
 
 
 def page(lang, recs, chars):
     from nte_assets import ui_sources
     from skill_text import CITY_KEY, md_cell
+    versions = {rec['version'] for _, _, rec in recs}
+    if len(versions) != 1:
+        raise ValueError(f'Life Skills require records from one game data version, found {sorted(versions)}')
+    version, = versions
     lab, ll = L[lang], LL[lang]
     n = sum(len(r['skills']['city']) for _, _, r in recs)
     title = ui_label(CITY_KEY, lang)
     names = [ui_label(CITY_KEY, k) for k in LANGS] + ALIASES
-    slug0, cid0, rec0 = recs[0]
-    src = [(ll['src'].format(v=VERSION, lang=lab['langs'][k], name=chars[slug0][lang]), DATA.format(v=VERSION, l=SRC[k], cid=cid0)) for k in SRC]
-    src.append((ll['ev'].format(name=chars[slug0][lang], read=rec0['skills']['reads']['zh-tw']), rec0['skills']['sources']['zh-tw']))
+    slug0, cid0, _ = recs[0]
+    src = [(ll['src'].format(v=version, lang=lab['langs'][k], name=chars[slug0][lang]),
+            DATA.format(v=version, l=SRC[k], cid=cid0)) for k in SRC]
+    for slug, _, rec in recs:
+        url = rec['skills']['sources'].get('zh-tw')
+        read = rec['skills']['reads'].get('zh-tw')
+        if url and read:
+            src.append((ll['ev'].format(name=chars[slug][lang], read=read), url))
+            break
     if any(not o.startswith('everness') for _, _, r in recs for c in r['skills']['city'] for o in [c['tw_from']['name']] + [x['tw_from'] for x in c['levels']]):
         src.append(nte_source(lang))
     have = {u for _, u in src}
     src += [s for s in ui_sources(lang) if s[1] not in have]
     fm = ['---', 'title: ' + yaml_str(title), 'description: ' + yaml_str(ll['desc'].format(c=len(recs), n=n)), 'aliases:']
     fm += ['  - ' + yaml_str(a) for a in dict.fromkeys(names) if a != title]
-    fm += ['appliesTo: ' + yaml_str(lab['applies'].format(v=VERSION)), 'caveat: ' + yaml_str(lab['caveat']),
+    fm += ['appliesTo: ' + yaml_str(lab['applies'].format(v=version)), 'caveat: ' + yaml_str(lab['caveat']),
            f'lastVerified: {TODAY}', 'sources:']
     for t, u in src:
         fm += ['  - title: ' + yaml_str(t), '    url: ' + u]

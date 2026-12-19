@@ -307,7 +307,7 @@ def skills_record(slug, cid):
     from skill_text import TYPES, clean as sclean, nouns, phase_name, shown
     data = character_data(cid)
     shown_all = {lang: [a for a in d['abilities'] if a['type'] in TYPES] for lang, d in data.items()}
-    if chinese(plain_first(shown_all['en']), 'en'):
+    if placeholder_skills(data['en']):
         return None
     zh = shown_all['zh-cn']
     for lang, ab in shown_all.items():
@@ -471,9 +471,15 @@ def everness_phases(slug, card, ability):
     return out
 
 
-def plain_first(abilities):
-    from skill_text import plain
-    return plain(abilities[0]['phases'][0]['desc'] or '')
+def placeholder_skills(character):
+    # Pre-release files can include gifts while the English skills are still in
+    # Chinese (Exe in 1.5.4). Recheck the file on each build.
+    from skill_text import TYPES, plain
+    first = next((a for a in character.get('abilities') or [] if a['type'] in TYPES), None)
+    if not first or not first.get('phases'):
+        return True
+    desc = plain(first['phases'][0].get('desc') or '').strip()
+    return not desc or chinese(desc, 'en')
 
 
 def tw_names():
@@ -811,9 +817,10 @@ def lists_record():
     ids = character_ids()
     fans, favor = {}, {}  # favor: the affection a preferring character gains, the same for each of them
     for slug, cid in ids.items():
-        if slug == 'exe':  # his 1.5.4 file is a pre-release placeholder (SOURCES.md); his page cites it only for his id
+        character = load(os.path.join(CACHE, 'en', 'character', cid + '.json'))
+        if placeholder_skills(character):
             continue
-        for g in load(os.path.join(CACHE, 'en', 'character', cid + '.json')).get('preferrable_gifts') or []:
+        for g in character.get('preferrable_gifts') or []:
             fans.setdefault(g['item_id'].lower(), []).append(slug)
             favor.setdefault(g['item_id'].lower(), set()).add(g['amount'])
     lists, read = {}, {}
@@ -934,6 +941,8 @@ if __name__ == '__main__':
         for slug in sys.argv[2:] or list(ids):
             path = os.path.join(OUT, slug + '.json')
             r = load(path)
+            if r['version'] != VERSION:
+                sys.exit(f'{slug}: refresh the entire character record for {VERSION} before using --skills')
             r['skills'] = skills_record(slug, ids[slug])
             save(path, r)
             sk = r['skills']

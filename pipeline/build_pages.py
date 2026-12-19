@@ -130,7 +130,8 @@ def yaml_str(s):
 
 
 def page_title(path):
-    m = re.search(r'^title: (.*)$', open(path, encoding='utf-8').read(), re.M)
+    with open(path, encoding='utf-8') as source:
+        m = re.search(r'^title: (.*)$', source.read(), re.M)
     return m.group(1).strip().strip("'\"")
 
 
@@ -600,23 +601,30 @@ def set_skill_source(md, rec, chars, lang):
     return front + md[end:]
 
 
-def set_ui_sources(md, lang):
+def set_ui_sources(md, lang, has_skills):
     # The game's UI text files that the slot labels come from (nte_assets.ui_sources), after the other
     # sources; the zh-Hant file only when the page does not cite it already for game text.
-    from nte_assets import SOURCE_URL, ui_sources
-    ui = ui_sources(lang)
-    urls = {u for _, u in ui if u != SOURCE_URL}
+    from nte_assets import REPO, SOURCE_URL, ui_sources
+    ui = {url: title for title, url in ui_sources(lang)}
+    if has_skills:
+        ui[SOURCE_URL] = nte_source(lang)[0]
+    # Match the same files at older commits, too. The Traditional file can already
+    # appear among the game sources, before the other four UI citations.
+    localization = re.compile(rf'    url: {re.escape(REPO)}/blob/[0-9a-f]{{40}}/Localization/(en|ja|ko|zh-Hans|zh-Hant)/game\.json')
     end = md.index('\n---\n', 4)
     lines, out, i = md[:end].split('\n'), [], 0
     while i < len(lines):
-        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1][len('    url: '):] in urls:
+        source = localization.fullmatch(lines[i + 1]) if i + 1 < len(lines) else None
+        if lines[i].startswith('  - title: ') and source:
+            if source[1] == 'zh-Hant' and '    url: ' + SOURCE_URL not in out:
+                out.extend(['  - title: ' + yaml_str(ui[SOURCE_URL]), '    url: ' + SOURCE_URL])
             i += 2
             continue
         out.append(lines[i])
         i += 1
     front = '\n'.join(out)
     has = set(re.findall(r'^    url: (.*)$', front, re.M))
-    add = ''.join(f"\n  - title: {yaml_str(t)}\n    url: {u}" for t, u in ui if u not in has)
+    add = ''.join(f"\n  - title: {yaml_str(t)}\n    url: {u}" for u, t in ui.items() if u not in has)
     m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
     cut = min(m.end(), len(front))
     front = front[:cut].rstrip('\n') + add + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
@@ -728,7 +736,7 @@ if __name__ == '__main__':
             if rec.get('skills'):
                 md = set_skills(md, rec, lang)
                 md = set_skill_source(md, rec, chars, lang)
-            md = set_ui_sources(md, lang)
+            md = set_ui_sources(md, lang, bool(rec.get('skills')))
             open(cp, 'w', encoding='utf-8').write(md)
         print(slug, 'archive pages and character pages written,', len(order), 'outfit rows')
     # Voice line pages, from records/voices/ (every record there, whatever slugs were named).

@@ -1,7 +1,7 @@
 # Traditional Chinese game text from the game's own Taiwan localisation, as the repository
 # github.com/Waifus-Grace/NTE_Assets holds it (Localization/<lang>/game.json: {namespace: {key: text}},
 # the same keys in every language), pinned to the commit whose message is the game data version the
-# pages cite (1.5.4). Used for the zh-tw text that everness.info lacks (../SOURCES.md, Game text);
+# pages cite. Used for the zh-tw text that everness.info lacks (../SOURCES.md, Game text);
 # only what neither source has is converted from the Simplified text (build_records.to_tw).
 #
 #   python3 pipeline/nte_assets.py     # fetch the files below into pipeline/cache/nte-assets/<commit>/
@@ -27,7 +27,7 @@ import sys
 import urllib.request
 
 COMMIT = 'c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e'
-VERSION = '1.5.4'  # the commit's message
+VERSION = '1.5.4'
 REPO = 'https://github.com/Waifus-Grace/NTE_Assets'
 SOURCE_URL = f'{REPO}/blob/{COMMIT}/Localization/zh-Hant/game.json'
 RAW = 'https://raw.githubusercontent.com/Waifus-Grace/NTE_Assets/{commit}/Localization/{lang}/game.json'
