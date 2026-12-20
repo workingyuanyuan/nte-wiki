@@ -5,85 +5,87 @@ aliases:
   - "伊洛伊攻略"
   - "イロヒ攻略"
   - "일로이 공략"
-appliesTo: "Version 1.2, CN server; 1 Bilibili video (published 2026-07-23, read 2026-11-28)"
-lastVerified: 2026-11-28
+appliesTo: "Version 1.6, CN server; 2 Bilibili videos (2026-12-17 to 2026-12-18, read 2026-12-21)"
+lastVerified: 2026-12-21
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
-  - title: "【异环】伊洛伊攻略！首位奶辅 聚怪加攻穿防回血！ 创生/盈蓄/直伤队配队轮切手法 进阶合轴副C教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-07-23)"
-    url: https://www.bilibili.com/video/BV1Hfgm6eE2A/
+  - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略 (Bilibili, 零号攻略组, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV19DUhzJEhW/
+  - title: "伊洛伊抽了不亏 不抽也不亏？最考验游戏理解的抽卡规划！只推荐0+0！【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV11CmdzTEJy/
 ---
 
 ## Pulls and Awakenings
 
-| Advice ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1Hfgm6eE2A/)) |
+| Advice ([零号攻略组](https://www.bilibili.com/video/BV19DUhzJEhW/)) |
 | --- |
-| As a support, one copy is enough: Iroi at Awakening 0 already gives nearly all of her buffs. |
-| With a spare copy, unlock Awakening 5 first, for its ATK bonus to the whole team. |
+| Pulling her is strongly recommended and Awakening 0 is enough: she gives the team ATK and 5% DEF ignore, heals, groups enemies and revives, and fits teams flexibly. |
+| Short on pulls, both her signature Arc and her Awakenings can wait: the free open-world Arc Youthful Fantasy already does well. |
+| Players of Nanally's Blossom team can also put her in place of Hotori: 3 s after a Blossom plant appears, her passive copies one more, outside the limit on plants. |
+| Awakening order: 5, 1, 2, 3, 6, 4; Awakening 5 gives the most noticeable team-wide gain. |
 
-| Item | Gain (叫我棉被, 零号攻略组) | Conditions |
+| Item | Gain (零号攻略组) | Conditions |
 | --- | --- | --- |
-| Awakening 1 (Iterated Prisoner's Dilemma) | about +10% to Iroi's own damage | in teams that allow swap combos; for Iroi with a full cartridge set, about 30,000 more damage per rotation |
-| Awakening 2 (Strategy: Tit for Tat) | about +5.35% to 10.7% to Iroi's own damage | one or two triggers per rotation, for Iroi with a full cartridge set; with its 5 s cooldown most teams other than Shinku's trigger it once every ten-odd seconds, not worth changing your play for |
-| Awakening 3 (Trait: Cooperative) | about +26.76% healing | with a Healing Bonus main stat on the cartridges |
-| Awakening 4 (Trait: Retaliatory) | about +11.3% to Iroi's own damage | only when Iroi is the main DPS with allies turned into lambs; computed from DPS |
-| Awakening 5 (Trait: Transparent) | about +4% to 7% for the whole team | a flat 174.9 ATK, worth more to characters with lower base ATK; about +6.67% for Chaos with a full cartridge set |
-| Awakening 6 (Trait: Forgiving) | of little use in normal play | a revived ally has at most 12.5 s, too short for most characters to finish their rotation; it does not restore special gauges such as Hotori's or Shinku's |
-| Resonance 3: Primate Among All Things | about +8% to Iroi's own damage | the team's +30% DEF is about 12% damage reduction at 900 base DEF |
-| Resonance 6: Self-Proclaimed Crown of Creation | about +7.6% for the team; up to +48.96% to Iroi's own damage | the team figure with Crit stats maxed; Iroi's own figure only when she is the main DPS with allies turned into lambs |
+| Awakening 1 (Iterated Prisoner's Dilemma) | about +14.6% to 21.3%, alone | it smooths her loop: full Imagination on entering battle, so her Ultimate lands its full multiplier from the start, and more Imagination off the field, so her charged-attack stages come more often |
+| Awakening 2 (Strategy: Tit for Tat) | about +5.35% to 10.7%, alone | a lamb joins the attack and heals the team when a teammate uses a Skill, at most once every 5 s; it also adds off-field healing |
+| Awakening 3 (Trait: Cooperative) | 36% more healing | low priority: in ordinary content her healing is already enough |
+| Awakening 4 (Trait: Retaliatory) | no gain for usual teams | it raises allies' Basic Attack multipliers only while they are turned into lambs |
+| Awakening 5 (Trait: Transparent) | about +7.3% to 10.1% for the whole team | after she heals, the team gets 15% of her base ATK as ATK, 35% together with her Skill's 20%; the more ATK buffs the other teammates give, the lower the real gain |
+| Awakening 6 (Trait: Forgiving) | no damage gain in the usual rotation | allies revived by her Ultimate come back at full HP with 50 Esper Cycle and 50 Ultimate energy |
+| Resonance 3: Primate Among All Things | about +8%, alone | Basic Attack, Skill and Ultimate levels +1; while she is in the team, the whole team also has +30% DEF |
+| Resonance 6: Self-Proclaimed Crown of Creation | about +9.31% to 12.5% for the whole team | from the team's permanent +25% CRIT DMG while she is in the team; the higher teammates' own CRIT DMG, the lower the gain |
 
 ## Teams and rotations
 
-### Blossom team
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1Hfgm6eE2A/) |
-| --- | --- |
-| Rotation | Esper Zero: Ultimate → Skill; Iroi: Ultimate → Skill; Jiuyuan: Ultimate → Skill; Nanally: Skill → Ultimate. Nanally stays on the field until the buffs end, then back to Esper Zero and repeat |
-| Rotation | Iroi as sub-DPS: Esper Zero: Ultimate → Skill; Iroi: Skill → Basic Attack ×2; Jiuyuan: Ultimate → Skill; Nanally: Skill → Ultimate → Basic Attack ×3; Iroi: Ultimate → hold Basic Attack; Nanally: Basic Attack. Iroi as sub-DPS with Fireflies and the Forest; after Nanally's Skill ends, back to Esper Zero; the direct-damage team runs the same way |
-| Reason | The Cosmos protagonist fills the Esper Cycle fast, then an Anima character sets off Blossom; Jiuyuan and Nanally add Blossom plants and attack speed, and Iroi copies the plants and adds ATK and DEF ignore. |
-| Reason | Shinku and Chaos lose their state if swapped out during their Ultimate, so they hardly combo with Iroi; as a sub-DPS she fits the Blossom team and the three-support direct-damage team. |
-
 ### Charge team (Shinku)
 
-|  | 叫我棉被, 零号攻略组 |
+|  | [零号攻略组](https://www.bilibili.com/video/BV19DUhzJEhW/) |
 | --- | --- |
-| Rotation | Shinku: Skill → Skill (Skill at 8 passive stacks, again at 4); Skia: Skill; Esper Zero: Ultimate → Skill; Iroi: Ultimate → Skill; Shinku: Ultimate. the usual Charge opener; Skia can take Hathor's place |
-| Rotation | Shinku: Ultimate → Enhanced Skill → Basic Attack → Skill (Ultimate once the counter above the HP bar reaches 8); Skia: Skill; Esper Zero: Ultimate → Skill; Iroi: Ultimate → Skill; Shinku: Skill → Ultimate. tested in Beyond the Rails: Shinku at Awakening 0 and ordinary investment clears faster opening with the Ultimate |
-| Reason | Iroi copies Blossom plants, so Blossom hits no less often than with Nanally, and she adds at least 18.84% to Shinku's direct damage. |
-| Tip | Do not swap to Iroi for a combo while Shinku is on the field: Charge lasts under 12 s, and any swap costs Shinku Enhanced Skills during her Ultimate. |
+| Rotation | opener: Shinku: Skill (at 8 Menacing Gaze stacks); Elyms: Skill (the first part of her Skill); Akane Rin: Skill (enters by Support Skill); Elyms: Skill (the second part of her Skill); Shinku: Skill (at 5 Menacing Gaze stacks); Iroi: Skill (enters by Support Skill); Elyms: Ultimate; Akane Rin: Ultimate (the first part of the Ultimate); Iroi: Ultimate → hold Basic Attack; Shinku: Ultimate → Basic Attack → Skill → Ultimate ×3 → Ultimate (the first part of the Ultimate, Basic Attack then Enhanced Skill five times, the Ultimate key three times, and its second part to finish; a dodge after each Enhanced Skill returns her Basic Attack string to its first hit, raising team DPS slightly) |
+| Rotation | loop: Iroi: Skill (enters by Support Skill); Akane Rin: Ultimate → Skill (the second part of the Ultimate); Elyms: Skill (the first part of her Skill); Shinku: Skill → Basic Attack ×4 → Skill (four Basic Attacks and a Skill, repeated until the energy is full); Elyms: Skill (the second part of her Skill); Iroi: hold Basic Attack (enters by Support Skill); Akane Rin: Ultimate (the first part of the Ultimate); Elyms: Ultimate; Iroi: Ultimate → hold Basic Attack; Shinku: Ultimate → Basic Attack → Skill → Ultimate ×3 → Ultimate (as in the opener). the two Ultimates of Akane Rin and Elyms come in the reverse order of the opener |
+| Tip | The team card: Shinku Blushing Mirage with Lost Radiance, main stat CRIT Rate > Cosmos DMG bonus > CRIT DMG > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Elyms Echoes on Hold with Lost Radiance, main stat CRIT DMG > Cosmos DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Iroi The Wrong Gate with Speedy Hedgehog, the stats of her own build; Akane Rin Far Side of the Moon with Street Boxer, main stat Lakshana DMG bonus > CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others. |
 
-### General direct-damage team
+### Akane Rin as main DPS
 
-|  | 叫我棉被, 零号攻略组 |
+|  | 零号攻略组 |
 | --- | --- |
-| Rotation | Lacrimosa: Basic Attack → copied monster skill; Sakiri: Ultimate → Skill; Haniel: Ultimate → Skill; Iroi: Ultimate → Skill; Lacrimosa: Basic Attack → copied monster skill. Lacrimosa's Basic Attacks apply DoT and stack DMG bonus before her copied monster skill; after the second monster skill, swap to Sakiri for the next round |
+| Rotation | loop: Akane Rin: Skill; Blackbird: Skill (enters by Support Skill, except in the first round); Iroi: Skill; Sakiri: Ultimate → Skill; Blackbird: Ultimate → Basic Attack (the first part of the Ultimate; Basic Attacks to the third hit, the fourth pre-input, and swap as its motion appears); Akane Rin: Support Skill; Blackbird: Basic Attack (the fifth Basic Attack); Iroi: Ultimate → hold Basic Attack; Blackbird: Skill; Akane Rin: Ultimate → Basic Attack ×5 → Basic Attack ×5 → Skill → Basic Attack ×5 → Basic Attack ×5 (the first part of the Ultimate, two full Basic Attack strings, an Enhanced Skill, two more strings; swap as the fifth hit of the last string appears); Blackbird: Ultimate (the second part of the Ultimate); Akane Rin: Basic Attack ×5 → Ultimate → Skill (one more Basic Attack string, then the second part of the Ultimate and an Enhanced Skill to finish). from the second round Blackbird enters by Support Skill and the rest is the same |
+| Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat Lakshana DMG bonus ≈ CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG > Psyche DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Sakiri Good Boy's Grand Adventure with Speedy Hedgehog, main stat Incantation DMG bonus > CRIT Rate > CRIT DMG > ATK Bonus > the others, sub-stats as Blackbird's, with the note that her Ultimate's ATK buff is 30% of her base ATK and Awakening 4 adds one more stack (the demo is at Awakening 0); Iroi The Wrong Gate with Fireflies and the Forest, the stats of her own build. |
+| Reason | Once Akane Rin and Blackbird set off Stain, Akane Rin gets the full 28% CRIT Rate of her Street Boxer set and Blackbird the doubled DMG bonus of her Devil's Blood: Curse set; Sakiri wears Speedy Hedgehog to add team ATK with her Ultimate, and Iroi wears Fireflies and the Forest for some off-field damage. |
 
 ## Arcs and cartridges
 
-| Item | Gain ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1Hfgm6eE2A/)) | Conditions |
+| Item | Gain ([零号攻略组](https://www.bilibili.com/video/BV19DUhzJEhW/)) | Conditions |
 | --- | --- | --- |
-| The Wrong Gate | Ascension 5: team 106.2%, single 129.2%; Ascension 1: 100% | relative figures, Ascension 1 The Wrong Gate counted as 100%; first choice |
-| Youthful Fantasy | team 93.45%, single 73.29% | the stand-in without her signature Arc; it has the same 570 base ATK |
-| Fireflies and the Forest | about +27.6% to Iroi's own damage | as a sub-DPS, compared with Speedy Hedgehog; the set adds no Crit Rate, so main and sub-stats take Crit Rate first |
+| Youthful Fantasy | Ascension 1: 93.11% of the team's damage | relative to Ascension 1 The Wrong Gate (100%), in the team of Akane Rin, Blackbird, Sakiri and Iroi, all at Awakening 0; so the signature Arc adds about 7.4% in this team |
 
-|  | 叫我棉被, 零号攻略组 |
+|  | 零号攻略组 |
 | --- | --- |
-| Reason | Her signature Arc's 570 base ATK raises the ATK bonus she gives the team, its 30% ATK raises her healing, and its effect gives allies 15% DMG bonus of any kind. |
-| Reason | Other Arcs are not recommended: Fluff of Fleetness has only 512 ATK and its ATK bonus needs her on the field; The Last Rose usually goes to Lacrimosa; A-rank Arcs have about 100 less ATK or an unsuitable sub-stat. |
-| Reason | Speedy Hedgehog is the set, for the team's ATK; once her healing is enough, a Crit Rate main stat adds to her own damage. |
-| Reason | Level Basic Attack first, since her damage is in Basic Attacks, above all the charged ones; levels in Skill, Ultimate and Support Skill mainly raise healing. |
+| Reason | Her signature Arc The Wrong Gate is the first choice: besides raising her ATK, once she heals it raises her Anima DMG and gives the other teammates 15% DMG bonus of any kind for 20 s. |
+| Reason | The stand-in is the free open-world Arc Youthful Fantasy: like her signature Arc it has 570 base ATK and a 30% ATK sub-stat, and since her Skill's ATK buff depends only on her own base ATK, the ATK she gives teammates does not drop; if it is already levelled, keep using it. |
+| Tip | A spare Far Side of the Moon can also go to her: it has the same 570 base ATK, and its CRIT stats and Skill DMG bonus add a fair amount to her own damage. |
+| Tip | Among 4-star Arcs, Mind Royale comes first, with 555 base ATK and energy back from her Skill; then Clear Skies, which raises the Anima DMG of her Skill and Ultimate. |
+| Reason | Do not buy the paid Circle Bounty Arc Fluff of Fleetness just for her: she swaps out often in both rotations, and the ATK it stacks is cleared when she leaves the field. |
+| Reason | The Speedy Hedgehog 4-piece set comes first: 12% Energy Regen from 2 pieces, 15% ATK for the whole team after her Ultimate from 4 pieces, and the set takes four Type III drive blocks, so she gets the full 40% ATK of their specialization. |
+| Reason | The set's team ATK buff does not stack, so where a teammate already wears it, as Sakiri does in Akane Rin's main-DPS team, she takes the Fireflies and the Forest 4-piece set instead for some off-field damage: her lambs' joint attacks and her off-field shooting keep dealing Anima DMG, so its 56% CRIT DMG stacks fully with ease. |
+| Tip | Counting her Ascension 1 signature Arc and the Speedy Hedgehog set, cartridge main stat: CRIT Rate > Anima DMG bonus ≈ CRIT DMG > ATK Bonus > the others, but these main stats change team damage very little, so take whichever piece has the better sub-stats; sub-stats: CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others, ATK also raising her healing. The Fireflies and the Forest panel shows the same order. |
 
 ## Playing tips
 
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1Hfgm6eE2A/) |
+|  | [零号攻略组](https://www.bilibili.com/video/BV19DUhzJEhW/) |
 | --- | --- |
-| Tip | As a support: on entry, use her Ultimate if ready, then her Skill, then swap out. |
-| Reason | A support Iroi skips her charged attack: its wind-up is long, wastes buff time and loses damage if interrupted before the swap; swapping straight out gains more. |
-| Tip | Tap her Skill in normal play: holding it turns allies into lambs and cuts team damage sharply, worth it only for a fully awakened Iroi. |
-| Tip | Playing Iroi on the field, dodge right after her third Basic Attack to cancel its recovery; the damage still lands. |
-| Tip | For a swap combo, use her second Basic Attack: swap as soon as she floats holding the lamb or has just pulled it out. |
-| Tip | Hold Basic Attack during the animation of a dodge counter, Support Skill, Skill or Ultimate, and her charged attack starts straight from its third stage. |
-| Tip | The easy charged-attack swap: after her Skill or Ultimate, hold Basic Attack and swap once she starts shooting with the lamb; reliable, but she stays on the field longer. |
-| Tip | The fast charged-attack swap: hold Basic Attack, tap it once more as the third stage starts (when she jumps), then swap at once; less time on the field, but the timing is strict. |
-| Tip | A charged attack without her Skill: with enough Imagination, hold Basic Attack, tap it twice quickly once her right hand pulls out the lamb, then swap; she finishes the whole sequence. |
-| Tip | A charged attack from 0 Imagination: Skill → Ultimate → hold Basic Attack → tap it as she jumps. The Skill's 16 Imagination keeps the field up for 2 s, and charged attacks inside it cost nothing. |
-| Tip | On the field, three Basic Attacks then a dodge has lower DPS but the best survival and is the most recommended; with Imagination, hold Basic Attack first, about 58% more than plain Basic Attacks in a swap combo. |
+| Tip | For swap combos: after her Support Skill, Skill or Ultimate, hold Basic Attack to skip the first two stages straight into the third, hold it once more, and swap as soon as she starts shooting; all 35 hits still land. |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV11CmdzTEJy/)) |
+| --- |
+| A player who has both Shinku and Elyms should pull one copy of Iroi whatever the other conditions. |
+| He recommends only 0+0 (no Awakening, no signature Arc): her complete form as a buffer is 1+1, which is surely stronger, but in his view it is not worth the spending. |
+| He does not consider 0+1 even with a great many keys for her signature Arc; he considers only 0+0. |
+| With Shinku but without Elyms, pulling Iroi still adds a little value, which beats pulling her only as a plug-in. |
+| His reason that she is a universal plug-in: her Esper Cycle reactions hardly matter, since for now, with anyone other than Shinku, she can only set off the most basic Blossom. |
+| What she is pulled for is gathering enemies, DMG bonus and healing; that is why, he notes, character guides keep suggesting Blackbird, Sakiri and Iroi as teammates: those teams need no Esper Cycle reaction, and she is a fairly OK plug-in. |
+| Lower down is pulling her purely as a plug-in, for Akane Rin, Blackbird as main DPS or Exe for example; he calls such a plug-in marginal (鸡肋): pulling her is no loss, and neither is skipping her. |
+| The case for pulling her rises if every character you want is already built and you have little else to do, and her weekly-boss materials are reasonably sufficient, since building a character, from her level to her skills, takes time. |
+| The case for pulling her falls if many of your characters are not fully built in the basics (weapon level, character level, skill levels, cartridges aside): pulling her only adds to the building load. |

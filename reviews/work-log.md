@@ -2,6 +2,14 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-21: unattended guide watch, two version 1.6 Iroi guides taken
+
+- Tools: agy answered; Codex could not start in the sandbox (read-only file system). Each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the transcript was a lead only. Claims were drafted by Claude Opus 5.5 agents from frames at 1280 px every 2 s (every figure, Arc and cartridge panel, stat order, team card and rotation chart read on a frame) and from the burned-in captions.
+- 零号攻略组's Iroi rerun guide (`BV19DUhzJEhW`, 30 claims; no description, no pinned comment, no replies by the creator). Checked by Claude Sonnet 5.5 against frames and captions: 30 of 30 right. Checked by Gemini (through agy) against each claim's 60-second chunk: the claims inside one chunk right; most others "cannot tell" because they run past the chunk's end (the Sonnet check covered them); one wrong: both Elyms Skill steps of each Shinku Charge rotation are the first and the second part of her Skill (5:33, 5:37, 6:26, 6:33), now noted. Not changed: Shinku's last step is written 大招>普攻>技能>大招*3>大招 with a note that the Basic Attack and Enhanced Skill pair is done five times, since a step cannot repeat a group. The Japanese names of Iroi's 白日梦 and 清明梦 were set to the game's (「まどろみの刻」, 「明晰夢」) by the main agent.
+- 叮咣一顿炫's Iroi pull advice (`BV11CmdzTEJy`, 9 claims; no description, no pinned comment, no replies): a talk to camera; advice tied to characters not yet released (春节主C, 绘莉, a future Dark support), naming 妮夏, or offering paid pull planning is left out. Checked by Claude Sonnet 5.5 against the captions on frames: 9 of 9 right; Gemini found nothing wrong where its chunk could tell. Changed after review: "once … now" in the 0+1 claim, reworded without the time; two reason claims without a topic made pull claims, since the page shows only topical reasons.
+- Omissions the checks listed (Resonance 6's bonus per teammate in Regression; 叮咣一顿炫's advice to pull Elyms first) were not added; they had no second check.
+- Prose ledger: 167 units read by Claude Sonnet 5.5 (`claude -p`); none flagged.
+
 ## 2026-12-18: unattended guide watch, three guides taken
 
 - Tools: agy answered for the transcripts, then reached its quota (429) halfway through the checks; Codex was not tried. Each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the transcript was a lead only. Each claim was drafted by a Claude Opus 5.5 agent from frames at 1280 px every 2 s, every figure, Arc, Awakening and rotation step read on a frame.

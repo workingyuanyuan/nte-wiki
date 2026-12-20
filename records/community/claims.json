@@ -18690,6 +18690,912 @@
     "ko": "0+1로도 이 로테이션으로 30초 안의 정상 순환에 들어간다. 3+1 {char:真红}라도 각성은 1·2·6이고 후방에서 중첩하는 각성은 찍지 않아도 된다. 실전 효과가 제한적이라 전 각성일 때 마지막에 찍는 것이다.",
     "zh-cn": "0+1 用这套轮椅轴都能打进 30 秒的正常循环；即使 3+1 的{char:真红}也是点 1、2、6，不用点后台叠层的觉醒，实战提升很有限，满觉醒时才会最后点出来。"
    }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "pull",
+   "at": 2,
+   "text": {
+    "en": "Pulling her is strongly recommended and Awakening 0 is enough: she gives the team ATK and 5% DEF ignore, heals, groups enemies and revives, and fits teams flexibly.",
+    "zh-tw": "非常建議抽取，0 覺就夠用：她能給全隊加攻擊、提供 5% 無視防禦，還兼顧回血、聚怪和復活，配隊也相當靈活。",
+    "zh-cn": "非常建议抽取，0 觉就够用：她能给全队加攻击、提供 5% 无视防御，还兼顾回血、聚怪和复活，配队也相当灵活。",
+    "ja": "入手を強く勧め、覚醒0で十分。チーム全体の攻撃力アップと5%の防御無視を与え、回復・敵の引き寄せ・復活もこなし、編成の自由度も高い。",
+    "ko": "뽑기를 강력히 권하며 각성 0으로 충분하다. 파티 전체 공격력 증가와 5% 방어 무시를 주고, 회복·몹 모으기·부활까지 겸하며 파티 구성도 유연하다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "pull",
+   "at": 13,
+   "text": {
+    "en": "Short on pulls, both her signature Arc and her Awakenings can wait: the free open-world Arc {arc:漆黑青春妄想} already does well.",
+    "zh-tw": "抽數緊張時，專屬弧盤和覺醒都可以先不補：大世界免費取得的{arc:漆黑青春妄想}就有不錯的表現。",
+    "zh-cn": "抽数紧张时，专属弧盘和觉醒都可以先不补：大世界免费获取的{arc:漆黑青春妄想}就有不错的表现。",
+    "ja": "引ける数が少なければ、専用弧盤も覚醒も後回しでよい。フィールドで無料入手できる{arc:漆黑青春妄想}で十分に戦える。",
+    "ko": "뽑기 재화가 빠듯하면 전용 아크와 각성은 나중으로 미뤄도 된다. 오픈 월드에서 무료로 얻는 {arc:漆黑青春妄想}도 성능이 괜찮다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "reason",
+   "topic": "build",
+   "at": 31,
+   "text": {
+    "en": "Her signature Arc {arc:错误的门} is the first choice: besides raising her ATK, once she heals it raises her Anima DMG and gives the other teammates 15% DMG bonus of any kind for 20 s.",
+    "zh-tw": "弧盤首選專屬弧盤{arc:错误的门}：除了提高伊洛伊自身攻擊力，觸發治療後還能提高她的靈屬性傷害，並給其他隊友 15% 通用傷害加成，持續 20 秒。",
+    "zh-cn": "弧盘首选专属弧盘{arc:错误的门}：除了提高伊洛伊自身攻击力，触发治疗后还能提高她的灵属性伤害，并给其他队友 15% 通用伤害加成，持续 20 秒。",
+    "ja": "弧盤の第一候補は専用弧盤{arc:错误的门}。自身の攻撃力を上げるほか、回復を行うと霊属性ダメージが上がり、ほかの味方に汎用のダメージアップ15%を20秒与える。",
+    "ko": "아크 1순위는 전용 아크 {arc:错误的门}. 자신의 공격력을 올리는 것 외에, 치유를 하면 령속성 피해가 오르고 다른 아군에게 범용 피해 증가 15%를 20초간 준다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "reason",
+   "topic": "build",
+   "at": 41,
+   "text": {
+    "en": "The stand-in is the free open-world Arc {arc:漆黑青春妄想}: like her signature Arc it has 570 base ATK and a 30% ATK sub-stat, and since her Skill's ATK buff depends only on her own base ATK, the ATK she gives teammates does not drop; if it is already levelled, keep using it.",
+    "zh-tw": "下位替代優先推薦大世界免費取得的{arc:漆黑青春妄想}：與專屬弧盤一樣滿級有 570 點白值、副詞條 30% 攻擊力，而伊洛伊技能的加攻量只跟自身基礎攻擊力有關，換上後給隊友的加攻並不會減少；已經練了就繼續用。",
+    "zh-cn": "下位替代优先推荐大世界免费获取的{arc:漆黑青春妄想}：与专属弧盘一样满级有 570 点白值、副词条 30% 攻击力，而伊洛伊技能的加攻量只跟自身基础攻击力有关，换上后给队友的加攻并不会减少；已经练了就继续用。",
+    "ja": "代替の第一候補はフィールドで無料入手できる{arc:漆黑青春妄想}。専用弧盤と同じく最大レベルで基礎攻撃力570、サブステータスは攻撃力30%。イロヒのスキルの攻撃力アップは自身の基礎攻撃力だけで決まるため、付け替えても味方への攻撃力アップは減らない。育成済みならそのまま使えばよい。",
+    "ko": "대체로는 오픈 월드에서 무료로 얻는 {arc:漆黑青春妄想}을 먼저 권한다. 전용 아크처럼 최대 레벨 기초 공격력 570에 부 옵션 공격력 30%이고, 일로이 스킬의 공격력 버프는 자신의 기초 공격력에만 좌우되므로 바꿔 껴도 아군에게 주는 공격력 버프가 줄지 않는다. 이미 키웠다면 계속 쓰면 된다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 60,
+   "item": {
+    "arc": "漆黑青春妄想"
+   },
+   "value": {
+    "en": "Ascension 1: 93.11% of the team's damage",
+    "zh-tw": "1 階：全隊傷害 93.11%",
+    "zh-cn": "1 阶：全队伤害 93.11%",
+    "ja": "1段階：チーム全体のダメージ93.11%",
+    "ko": "1단계: 파티 피해 93.11%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:错误的门} (100%), in the team of {char:明音凛}, {char:黑羽}, {char:早雾} and {char:伊洛伊}, all at Awakening 0; so the signature Arc adds about 7.4% in this team",
+    "zh-tw": "以 1 階{arc:错误的门}（100%）為基準，於全員 0 覺的{char:明音凛}、{char:黑羽}、{char:早雾}、{char:伊洛伊}隊伍；換算下來這隊補專屬弧盤約提升 7.4%",
+    "zh-cn": "以 1 阶{arc:错误的门}（100%）为基准，于全员 0 觉的{char:明音凛}、{char:黑羽}、{char:早雾}、{char:伊洛伊}队伍；换算下来这队补专属弧盘约提升 7.4%",
+    "ja": "1段階の{arc:错误的门}（100%）を基準とし、全員覚醒0の{char:明音凛}・{char:黑羽}・{char:早雾}・{char:伊洛伊}編成で。換算するとこの編成で専用弧盤を入手した場合の上昇は約7.4%",
+    "ko": "1단계 {arc:错误的门}(100%) 기준, 전원 각성 0인 {char:明音凛}·{char:黑羽}·{char:早雾}·{char:伊洛伊} 파티에서. 환산하면 이 파티에서 전용 아크로 얻는 상승은 약 7.4%"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "tip",
+   "topic": "build",
+   "at": 72,
+   "text": {
+    "en": "A spare {arc:月的对跖点} can also go to her: it has the same 570 base ATK, and its CRIT stats and Skill DMG bonus add a fair amount to her own damage.",
+    "zh-tw": "手上有閒置的{arc:月的对跖点}也可以給伊洛伊帶：白值同樣是 570，雙暴和技能增傷對她自身的輸出也有不錯的提升。",
+    "zh-cn": "手上有闲置的{arc:月的对跖点}也可以给伊洛伊带：白值同样是 570，双暴和技能增伤对她自身的输出也有不错的提升。",
+    "ja": "余っている{arc:月的对跖点}を持たせてもよい。基礎攻撃力は同じ570で、クリティカル系の数値とスキルのダメージアップで自身の火力もかなり上がる。",
+    "ko": "남는 {arc:月的对跖点}이 있으면 일로이에게 줘도 된다. 기초 공격력은 똑같이 570이고, 치명 옵션과 스킬 피해 증가로 자신의 딜도 꽤 오른다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "tip",
+   "topic": "build",
+   "at": 79,
+   "text": {
+    "en": "Among 4-star Arcs, {arc:灵感大逃杀} comes first, with 555 base ATK and energy back from her Skill; then {arc:开始净空}, which raises the Anima DMG of her Skill and Ultimate.",
+    "zh-tw": "四星弧盤優先推薦{arc:灵感大逃杀}，有 555 點白值，放技能還能回能；其次可選{arc:开始净空}，提高技能和大招的靈屬性傷害。",
+    "zh-cn": "四星弧盘优先推荐{arc:灵感大逃杀}，有 555 点白值，放技能还能回能；其次可选{arc:开始净空}，提高技能和大招的灵属性伤害。",
+    "ja": "星4の弧盤では{arc:灵感大逃杀}が第一候補で、基礎攻撃力555、スキル使用でエネルギーも回復する。次点は{arc:开始净空}で、スキルとEXレール終結の霊属性ダメージを上げる。",
+    "ko": "4성 아크는 {arc:灵感大逃杀}가 1순위로, 기초 공격력 555에 스킬을 쓰면 에너지도 회복된다. 그다음은 {arc:开始净空}로, 스킬과 울티메이트의 령속성 피해를 올린다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "reason",
+   "topic": "build",
+   "at": 88,
+   "text": {
+    "en": "Do not buy the paid Circle Bounty Arc {arc:极速之绵} just for her: she swaps out often in both rotations, and the ATK it stacks is cleared when she leaves the field.",
+    "zh-tw": "不推薦專門給她兌換大月卡弧盤{arc:极速之绵}：伊洛伊在這兩套流程裡都要頻繁切人，離場後疊加的攻擊力又會清空。",
+    "zh-cn": "不推荐专门给她兑换大月卡弧盘{arc:极速之绵}：伊洛伊在这两套流程里都要频繁切人，离场后叠加的攻击力又会清空。",
+    "ja": "ハンター褒章の有料弧盤{arc:极速之绵}を彼女のために交換するのは勧めない。2つの立ち回りのどちらでも頻繁に交代し、場を離れると重ねた攻撃力が消えるため。",
+    "ko": "유료 시즌 패스 아크 {arc:极速之绵}을 일로이 때문에 교환하는 것은 권하지 않는다. 두 로테이션 모두에서 자주 교체되는데, 필드를 떠나면 쌓은 공격력이 초기화되기 때문이다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "reason",
+   "topic": "build",
+   "at": 98,
+   "text": {
+    "en": "The {cart:音速蓝刺猬} 4-piece set comes first: 12% Energy Regen from 2 pieces, 15% ATK for the whole team after her Ultimate from 4 pieces, and the set takes four Type III drive blocks, so she gets the full 40% ATK of their specialization.",
+    "zh-tw": "卡帶優先推薦{cart:音速蓝刺猬}四件套：兩件套提供 12% 充能效率，四件套開大後給全隊加 15% 攻擊力；這套剛好能裝下四個 III 型驅動塊，伊洛伊能吃滿特化給的 40% 攻擊力。",
+    "zh-cn": "卡带优先推荐{cart:音速蓝刺猬}四件套：两件套提供 12% 充能效率，四件套开大后给全队加 15% 攻击力；这套刚好能装下四个 III 型驱动块，伊洛伊能吃满特化给的 40% 攻击力。",
+    "ja": "カートリッジは{cart:音速蓝刺猬}4セットが第一候補。2セットでチャージ効率12%、4セットでEXレール終結後にチーム全体の攻撃力15%アップ。このセットにはIII型ドライブがちょうど4つ収まり、特化による攻撃力40%を満たせる。",
+    "ko": "카트리지는 {cart:音速蓝刺猬} 4세트가 1순위. 2세트는 충전 효율 12%, 4세트는 울티메이트 후 파티 전체 공격력 15% 증가. 이 세트에는 III형 드라이브 블록 4개가 딱 들어가 특화로 얻는 공격력 40%를 다 받는다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "reason",
+   "topic": "build",
+   "at": 111,
+   "text": {
+    "en": "The set's team ATK buff does not stack, so where a teammate already wears it, as {char:早雾} does in {char:明音凛}'s main-DPS team, she takes the {cart:森林萤火之心} 4-piece set instead for some off-field damage: her lambs' joint attacks and her off-field shooting keep dealing Anima DMG, so its 56% CRIT DMG stacks fully with ease.",
+    "zh-tw": "刺蝟套的全隊加攻不能疊加，所以像{char:明音凛}主 C 隊裡{char:早雾}已經帶了刺蝟套時，伊洛伊可以換成{cart:森林萤火之心}四件套，補一部分後台傷害：小羊的協同攻擊和「清明夢」都能在後台持續造成靈屬性傷害，這套給的 56% 暴傷很容易疊滿。",
+    "zh-cn": "刺猬套的全队加攻不能叠加，所以像{char:明音凛}主 C 队里{char:早雾}已经带了刺猬套时，伊洛伊可以换成{cart:森林萤火之心}四件套，补一部分后台伤害：小羊的协同攻击和「清明梦」都能在后台持续造成灵属性伤害，这套给的 56% 暴伤很容易叠满。",
+    "ja": "このセットのチーム攻撃力アップは重複しない。{char:明音凛}がメインアタッカーの編成のように{char:早雾}がすでに付けている場合は、{cart:森林萤火之心}4セットに替えて控えからのダメージを補う。子羊の協同攻撃と「明晰夢」が控えでも霊属性ダメージを与え続けるので、セットのクリティカルダメージ56%を簡単に最大まで重ねられる。",
+    "ko": "이 세트의 파티 공격력 버프는 중첩되지 않는다. {char:明音凛} 메인 딜러 파티처럼 {char:早雾}가 이미 끼고 있다면 {cart:森林萤火之心} 4세트로 바꿔 후방 딜을 보탠다. 양의 협동 공격과 「자각몽」이 후방에서도 령속성 피해를 계속 주므로 세트의 치명 피해 56%를 쉽게 최대로 쌓는다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "tip",
+   "topic": "build",
+   "at": 128,
+   "text": {
+    "en": "Counting her Ascension 1 signature Arc and the {cart:音速蓝刺猬} set, cartridge main stat: CRIT Rate > Anima DMG bonus ≈ CRIT DMG > ATK Bonus > the others, but these main stats change team damage very little, so take whichever piece has the better sub-stats; sub-stats: CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others, ATK also raising her healing. The {cart:森林萤火之心} panel shows the same order.",
+    "zh-tw": "以帶 1 階專屬弧盤和刺蝟套為準，卡帶主詞條：暴擊率 > 靈屬性傷害加成 ≈ 暴擊傷害 > 攻擊力% > 其他，但這幾個主詞條對全隊傷害的影響很小，實際配裝時哪個副詞條好就選哪個；副詞條：暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他，攻擊力還能提高她的治療量。{cart:森林萤火之心}的推薦面板也是同樣的順序。",
+    "zh-cn": "以带 1 阶专属弧盘和刺猬套为准，卡带主词条：暴击率 > 灵属性伤害加成 ≈ 暴击伤害 > 攻击力% > 其他，但这几个主词条对全队伤害的影响很小，实际配装时哪个副词条好就选哪个；副词条：暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他，攻击力还能提高她的治疗量。{cart:森林萤火之心}的推荐面板也是同样的顺序。",
+    "ja": "1段階の専用弧盤と{cart:音速蓝刺猬}を前提に、カートリッジのメインステータスはクリティカル率 > 霊ダメージアップ ≈ クリティカルダメージ > 攻撃力％ > その他。ただしメインステータスによるチーム全体のダメージ差はごく小さいので、実際にはサブステータスの良いほうを選ぶ。サブステータスはクリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他で、攻撃力は回復量も上げる。{cart:森林萤火之心}の推奨パネルも同じ順。",
+    "ko": "1단계 전용 아크와 {cart:音速蓝刺猬} 기준으로 카트리지 주 옵션은 치명 확률 > 령속성 피해 증가 ≈ 치명 피해 > 공격력% > 나머지. 다만 주 옵션이 파티 피해에 주는 차이는 매우 작으니 실제로는 부 옵션이 좋은 쪽을 고른다. 부 옵션은 치명 확률 ≈ 치명 피해 > 범용 피해 증가 > 공격력% > 나머지이며, 공격력은 치유량도 올린다. {cart:森林萤火之心} 추천 패널도 같은 순서다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "pull",
+   "at": 167,
+   "text": {
+    "en": "Players of {char:娜娜莉}'s Blossom team can also put her in place of {char:浔}: 3 s after a Blossom plant appears, her passive copies one more, outside the limit on plants.",
+    "zh-tw": "玩{char:娜娜莉}創生花隊的話，也可以用伊洛伊替代{char:浔}：創生株生成 3 秒後，伊洛伊的被動還能額外複製一株，不占創生株的數量上限。",
+    "zh-cn": "玩{char:娜娜莉}创生花队的话，也可以用伊洛伊替代{char:浔}：创生株生成 3 秒后，伊洛伊的被动还能额外复制一株，不占创生株的数量上限。",
+    "ja": "{char:娜娜莉}の創生編成なら、{char:浔}の代わりにイロヒを入れてもよい。創生株が生まれて3秒後にパッシブでもう1株複製し、創生株の上限数に数えられない。",
+    "ko": "{char:娜娜莉}의 블라썸 파티라면 {char:浔} 대신 일로이를 넣어도 된다. 블라썸 그루가 생기고 3초 뒤 패시브로 한 그루를 더 복제하며, 그루 수 상한에 포함되지 않는다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "pull",
+   "at": 174,
+   "text": {
+    "en": "Awakening order: 5, 1, 2, 3, 6, 4; Awakening 5 gives the most noticeable team-wide gain.",
+    "zh-tw": "覺醒推薦順序為 5、1、2、3、6、4；覺醒 5 對全隊傷害的提升比較明顯。",
+    "zh-cn": "觉醒推荐顺序为 5、1、2、3、6、4；觉醒 5 对全队伤害的提升比较明显。",
+    "ja": "覚醒の推奨順は5、1、2、3、6、4。覚醒5はチーム全体のダメージの伸びが比較的大きい。",
+    "ko": "각성 추천 순서는 5, 1, 2, 3, 6, 4. 각성 5가 파티 전체 피해 상승이 비교적 뚜렷하다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 184,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "en": "about +14.6% to 21.3%, alone",
+    "zh-tw": "單人約 +14.6%～21.3%",
+    "zh-cn": "单人约 +14.6%～21.3%",
+    "ja": "単体で約+14.6〜21.3%",
+    "ko": "단독 약 +14.6~21.3%"
+   },
+   "cond": {
+    "en": "it smooths her loop: full Imagination on entering battle, so her Ultimate lands its full multiplier from the start, and more Imagination off the field, so her charged-attack stages come more often",
+    "zh-tw": "主要改善循環：進戰就有滿額臆想，開局就能打滿大招倍率；後台回復臆想、積攢效率提高，實戰能更頻繁打出「白日夢」和「清明夢」",
+    "zh-cn": "主要改善循环：进战就有满额臆想，开局就能打满大招倍率；后台回复臆想、积攒效率提高，实战能更频繁打出「白日梦」和「清明梦」",
+    "ja": "主にループを改善する。戦闘開始時から白昼夢が満タンで、最初からEXレール終結の倍率を満たせる。控えでも白昼夢が回復し蓄積効率も上がるので、「まどろみの刻」と「明晰夢」をより頻繁に出せる",
+    "ko": "주로 순환을 개선한다. 전투 진입 시 망상이 가득 차 있어 처음부터 울티메이트 배율을 다 채우고, 후방에서도 망상이 회복되고 축적 효율이 올라 「백일몽」과 「자각몽」을 더 자주 쓸 수 있다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 200,
+   "item": {
+    "awakening": 2
+   },
+   "value": {
+    "en": "about +5.35% to 10.7%, alone",
+    "zh-tw": "單人約 +5.35%～10.7%",
+    "zh-cn": "单人约 +5.35%～10.7%",
+    "ja": "単体で約+5.35〜10.7%",
+    "ko": "단독 약 +5.35~10.7%"
+   },
+   "cond": {
+    "en": "a lamb joins the attack and heals the team when a teammate uses a Skill, at most once every 5 s; it also adds off-field healing",
+    "zh-tw": "隊友放技能時召喚小羊協同攻擊並給全隊回血，每 5 秒可觸發一次；也補充後台治療",
+    "zh-cn": "队友放技能时召唤小羊协同攻击并给全队回血，每 5 秒可触发一次；也补充后台治疗",
+    "ja": "味方のスキル使用時に子羊が協同攻撃しチーム全体を回復、5秒に1回まで。控えからの回復も補う",
+    "ko": "아군이 스킬을 쓰면 양이 협동 공격하고 파티 전체를 회복하며, 5초에 한 번까지. 후방 치유도 보탠다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 211,
+   "item": {
+    "awakening": 3
+   },
+   "value": {
+    "en": "36% more healing",
+    "zh-tw": "治療效果提高 36%",
+    "zh-cn": "治疗效果提高 36%",
+    "ja": "回復効果36%アップ",
+    "ko": "치유 효과 36% 증가"
+   },
+   "cond": {
+    "en": "low priority: in ordinary content her healing is already enough",
+    "zh-tw": "常規環境下伊洛伊的奶量已經足夠，優先級較低",
+    "zh-cn": "常规环境下伊洛伊的奶量已经足够，优先级较低",
+    "ja": "通常の環境では回復量はすでに足りているので優先度は低い",
+    "ko": "일반적인 환경에서는 치유량이 이미 충분해 우선순위가 낮다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 218,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "en": "no gain for usual teams",
+    "zh-tw": "對常規配隊沒有提升",
+    "zh-cn": "对常规配队没有提升",
+    "ja": "通常の編成では上昇なし",
+    "ko": "일반적인 파티에서는 상승 없음"
+   },
+   "cond": {
+    "en": "it raises allies' Basic Attack multipliers only while they are turned into lambs",
+    "zh-tw": "只提高隊友變成小羊以後的普攻倍率",
+    "zh-cn": "只提高队友变成小羊以后的普攻倍率",
+    "ja": "上がるのは味方が子羊になった後の通常攻撃倍率だけ",
+    "ko": "아군이 양이 된 뒤의 일반 공격 배율만 오른다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 223,
+   "item": {
+    "awakening": 5
+   },
+   "value": {
+    "en": "about +7.3% to 10.1% for the whole team",
+    "zh-tw": "全隊約 +7.3%～10.1%",
+    "zh-cn": "全队约 +7.3%～10.1%",
+    "ja": "チーム全体 約+7.3〜10.1%",
+    "ko": "파티 전체 약 +7.3~10.1%"
+   },
+   "cond": {
+    "en": "after she heals, the team gets 15% of her base ATK as ATK, 35% together with her Skill's 20%; the more ATK buffs the other teammates give, the lower the real gain",
+    "zh-tw": "觸發治療後額外給全隊加自身基礎攻擊力 15% 的攻擊力，算上技能自帶的 20% 合計 35%；隊內其他角色提供的攻擊力加成越多，實際收益越低",
+    "zh-cn": "触发治疗后额外给全队加自身基础攻击力 15% 的攻击力，算上技能自带的 20% 合计 35%；队内其他角色提供的攻击力加成越多，实际收益越低",
+    "ja": "回復を行うとチーム全体に自身の基礎攻撃力15%分の攻撃力を追加し、スキルの20%と合わせて35%。ほかの味方の攻撃力バフが多いほど実際の効果は下がる",
+    "ko": "치유를 하면 파티 전체에 자신의 기초 공격력 15%만큼 공격력을 더 주며, 스킬의 20%와 합쳐 35%. 다른 아군의 공격력 버프가 많을수록 실제 효과는 낮아진다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 242,
+   "item": {
+    "awakening": 6
+   },
+   "value": {
+    "en": "no damage gain in the usual rotation",
+    "zh-tw": "對常規流程沒有傷害提升",
+    "zh-cn": "对常规流程没有伤害提升",
+    "ja": "通常の立ち回りではダメージ上昇なし",
+    "ko": "일반적인 로테이션에서는 피해 상승 없음"
+   },
+   "cond": {
+    "en": "allies revived by her Ultimate come back at full HP with 50 Esper Cycle and 50 Ultimate energy",
+    "zh-tw": "大招復活的隊友直接回滿血，並額外獲得 50 點環合值和 50 點終結能量",
+    "zh-cn": "大招复活的队友直接回满血，并额外获得 50 点环合值和 50 点终结能量",
+    "ja": "EXレール終結で復活した味方はHPが満タンになり、連環値50と終結エネルギー50を追加で得る",
+    "ko": "울티메이트로 부활한 아군은 HP가 가득 차고 사이클 수치 50과 울티메이트 에너지 50을 추가로 얻는다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 253,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "about +8%, alone",
+    "zh-tw": "單人約 +8%",
+    "zh-cn": "单人约 +8%",
+    "ja": "単体で約+8%",
+    "ko": "단독 약 +8%"
+   },
+   "cond": {
+    "en": "Basic Attack, Skill and Ultimate levels +1; while she is in the team, the whole team also has +30% DEF",
+    "zh-tw": "普攻、技能和大招等級各加一級；只要伊洛伊在隊裡，全隊還常駐提高 30% 防禦力",
+    "zh-cn": "普攻、技能和大招等级各加一级；只要伊洛伊在队里，全队还常驻提高 30% 防御力",
+    "ja": "通常攻撃・スキル・EXレール終結のレベルがそれぞれ+1。イロヒが編成にいる限り、チーム全体の防御力も常に30%上がる",
+    "ko": "일반 공격·스킬·울티메이트 레벨이 각각 +1. 일로이가 파티에 있는 동안 파티 전체 방어력도 상시 30% 오른다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "gain",
+   "at": 265,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "about +9.31% to 12.5% for the whole team",
+    "zh-tw": "全隊約 +9.31%～12.5%",
+    "zh-cn": "全队约 +9.31%～12.5%",
+    "ja": "チーム全体 約+9.31〜12.5%",
+    "ko": "파티 전체 약 +9.31~12.5%"
+   },
+   "cond": {
+    "en": "from the team's permanent +25% CRIT DMG while she is in the team; the higher teammates' own CRIT DMG, the lower the gain",
+    "zh-tw": "伊洛伊在隊時全隊暴傷常駐提高 25%；隊友本身的暴傷越高，這部分收益越低",
+    "zh-cn": "伊洛伊在队时全队暴伤常驻提高 25%；队友本身的暴伤越高，这部分收益越低",
+    "ja": "イロヒが編成にいる間、チーム全体のクリティカルダメージが常に25%上がる。味方自身のクリティカルダメージが高いほど効果は下がる",
+    "ko": "일로이가 파티에 있으면 파티 전체 치명 피해가 상시 25% 오른다. 아군 자신의 치명 피해가 높을수록 이 효과는 낮아진다"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "at": 283,
+   "kind": "team",
+   "label": "真红盈蓄队",
+   "members": [
+    [
+     "真红"
+    ],
+    [
+     "曳尔沐"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "明音凛",
+     "哈索尔"
+    ]
+   ],
+   "note": {
+    "en": "the creator demonstrates it with {char:明音凛}, all four at Awakening 0",
+    "zh-tw": "創作者以帶{char:明音凛}的陣容、全員 0 覺演示",
+    "zh-cn": "创作者以带{char:明音凛}的阵容、全员 0 觉演示",
+    "ja": "投稿者は{char:明音凛}入り、全員覚醒0で実演",
+    "ko": "제작자는 {char:明音凛}를 넣고 전원 각성 0으로 시연"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "at": 283,
+   "kind": "team",
+   "label": "明音凛主C队",
+   "members": [
+    [
+     "明音凛"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "早雾"
+    ]
+   ],
+   "note": {
+    "en": "with {char:黑羽} and {char:早雾}, Iroi can support {char:明音凛} or {char:EXE}; demonstrated with all four at Awakening 0",
+    "zh-tw": "伊洛伊搭配{char:黑羽}和{char:早雾}，可輔助{char:明音凛}或{char:EXE}；以全員 0 覺演示",
+    "zh-cn": "伊洛伊搭配{char:黑羽}和{char:早雾}，可辅助{char:明音凛}或{char:EXE}；以全员 0 觉演示",
+    "ja": "イロヒは{char:黑羽}・{char:早雾}と組んで{char:明音凛}か{char:EXE}を支援できる。実演は全員覚醒0",
+    "ko": "일로이는 {char:黑羽}·{char:早雾}와 함께 {char:明音凛}이나 {char:EXE}를 지원할 수 있다. 시연은 전원 각성 0"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "tip",
+   "topic": "play",
+   "at": 300,
+   "text": {
+    "en": "For swap combos: after her Support Skill, Skill or Ultimate, hold Basic Attack to skip the first two stages straight into the third, hold it once more, and swap as soon as she starts shooting; all 35 hits still land.",
+    "zh-tw": "合軸操作：伊洛伊放完援護技、技能或大招後，長按普攻就能跳過前兩段直接打出第三段，再長按一次普攻，等開始射擊就可以切人，35 段傷害依舊能打滿。",
+    "zh-cn": "合轴操作：伊洛伊放完援护技、技能或大招后，长按普攻就能跳过前两段直接打出第三段，再长按一次普攻，等开始射击就可以切人，35 段伤害依旧能打满。",
+    "ja": "スワップコンボ：サポートスキル、スキル、EXレール終結の後に通常攻撃を長押しすると前の2段を飛ばして3段目が出る。もう一度長押しし、射撃が始まったら交代してよい。35ヒットはすべて入る。",
+    "ko": "스왑 콤보: 서포트 스킬, 스킬, 울티메이트 뒤에 일반 공격을 길게 누르면 앞의 두 단계를 건너뛰고 3단계가 바로 나간다. 한 번 더 길게 누르고 사격이 시작되면 교체해도 된다. 35타는 그대로 다 들어간다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "tip",
+   "topic": "team:真红盈蓄队",
+   "at": 316,
+   "text": {
+    "en": "The team card: {char:真红} {arc:穿过胭红蜃景} with {cart:失落光芒}, main stat CRIT Rate > Cosmos DMG bonus > CRIT DMG > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:曳尔沐} {arc:静候彩铃} with {cart:失落光芒}, main stat CRIT DMG > Cosmos DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:伊洛伊} {arc:错误的门} with {cart:音速蓝刺猬}, the stats of her own build; {char:明音凛} {arc:月的对跖点} with {cart:街头拳王}, main stat Lakshana DMG bonus > CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others.",
+    "zh-tw": "配隊卡：{char:真红}{arc:穿过胭红蜃景}，{cart:失落光芒}，主詞條暴擊率 > 光屬性傷害加成 > 暴擊傷害 > 攻擊力% > 其他，副詞條暴擊率 > 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:曳尔沐}{arc:静候彩铃}，{cart:失落光芒}，主詞條暴擊傷害 > 光屬性傷害加成 > 暴擊率 > 攻擊力% > 其他，副詞條暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:伊洛伊}{arc:错误的门}，{cart:音速蓝刺猬}，詞條同她本身的養成；{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主詞條相屬性傷害加成 > 暴擊傷害 > 暴擊率 > 攻擊力% > 其他，副詞條暴擊率 > 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他。",
+    "zh-cn": "配队卡：{char:真红}{arc:穿过胭红蜃景}，{cart:失落光芒}，主词条暴击率 > 光属性伤害加成 > 暴击伤害 > 攻击力% > 其他，副词条暴击率 > 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:曳尔沐}{arc:静候彩铃}，{cart:失落光芒}，主词条暴击伤害 > 光属性伤害加成 > 暴击率 > 攻击力% > 其他，副词条暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:伊洛伊}{arc:错误的门}，{cart:音速蓝刺猬}，词条同她本身的养成；{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主词条相属性伤害加成 > 暴击伤害 > 暴击率 > 攻击力% > 其他，副词条暴击率 > 暴击伤害 > 通用伤害加成 > 攻击力% > 其他。",
+    "ja": "編成カード：{char:真红}は{arc:穿过胭红蜃景}と{cart:失落光芒}、メインはクリティカル率 > 光ダメージアップ > クリティカルダメージ > 攻撃力％ > その他、サブはクリティカル率 > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:曳尔沐}は{arc:静候彩铃}と{cart:失落光芒}、メインはクリティカルダメージ > 光ダメージアップ > クリティカル率 > 攻撃力％ > その他、サブはクリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:伊洛伊}は{arc:错误的门}と{cart:音速蓝刺猬}、ステータスは本人の育成と同じ。{char:明音凛}は{arc:月的对跖点}と{cart:街头拳王}、メインは相ダメージアップ > クリティカルダメージ > クリティカル率 > 攻撃力％ > その他、サブはクリティカル率 > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。",
+    "ko": "파티 카드: {char:真红} {arc:穿过胭红蜃景} 및 {cart:失落光芒}, 주 옵션 치명 확률 > 빛속성 피해 증가 > 치명 피해 > 공격력% > 나머지, 부 옵션 치명 확률 > 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:曳尔沐} {arc:静候彩铃} 및 {cart:失落光芒}, 주 옵션 치명 피해 > 빛속성 피해 증가 > 치명 확률 > 공격력% > 나머지, 부 옵션 치명 확률 ≈ 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:伊洛伊} {arc:错误的门} 및 {cart:音速蓝刺猬}, 옵션은 본인 육성과 같다. {char:明音凛} {arc:月的对跖点} 및 {cart:街头拳王}, 주 옵션 상속성 피해 증가 > 치명 피해 > 치명 확률 > 공격력% > 나머지, 부 옵션 치명 확률 > 치명 피해 > 범용 피해 증가 > 공격력% > 나머지."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "rotation",
+   "team": "真红盈蓄队",
+   "at": 328,
+   "variant": {
+    "en": "opener",
+    "zh-tw": "啟動",
+    "zh-cn": "启动",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "at 8 Menacing Gaze stacks",
+      "zh-tw": "8 層凝視",
+      "zh-cn": "8 层凝视",
+      "ja": "「見切り竜眼」8スタック",
+      "ko": "「위압적 응시」 8중첩"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能",
+     "note": {
+      "en": "the first part of her Skill",
+      "zh-tw": "第一段技能",
+      "zh-cn": "第一段技能",
+      "ja": "スキルの1段目",
+      "ko": "스킬 1단"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "zh-cn": "援护入场",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能",
+     "note": {
+      "en": "the second part of her Skill",
+      "zh-tw": "第二段技能",
+      "zh-cn": "第二段技能",
+      "ja": "スキルの2段目",
+      "ko": "스킬 2단"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "at 5 Menacing Gaze stacks",
+      "zh-tw": "5 層凝視",
+      "zh-cn": "5 层凝视",
+      "ja": "「見切り竜眼」5スタック",
+      "ko": "「위압적 응시」 5중첩"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "zh-cn": "援护入场",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "大招"
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "the first part of the Ultimate",
+      "zh-tw": "第一段大招",
+      "zh-cn": "第一段大招",
+      "ja": "終結の1段目",
+      "ko": "울티메이트 1단"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "真红",
+     "do": "大招>普攻>技能>大招*3>大招",
+     "note": {
+      "en": "the first part of the Ultimate, Basic Attack then Enhanced Skill five times, the Ultimate key three times, and its second part to finish; a dodge after each Enhanced Skill returns her Basic Attack string to its first hit, raising team DPS slightly",
+      "zh-tw": "第一段大招後，普攻一下接強化技能共五組，再連按三次大招鍵，最後放第二段大招收尾；每次強化技能後接一次閃避讓普攻回到第一段，能略微提高隊伍秒傷",
+      "zh-cn": "第一段大招后，普攻一下接强化技能共五组，再连按三次大招键，最后放第二段大招收尾；每次强化技能后接一次闪避让普攻回到第一段，能略微提高队伍秒伤",
+      "ja": "終結の1段目の後、通常攻撃1回と強化スキルを5セット、終結キーを3回押し、最後に2段目で締める。強化スキルの後に回避を挟むと通常攻撃が1段目に戻り、チームのDPSが少し上がる",
+      "ko": "울티메이트 1단 후 일반 공격 1회와 강화 스킬을 5세트, 울티메이트 키를 세 번 누르고 마지막에 2단으로 마무리. 강화 스킬 뒤에 회피를 넣으면 일반 공격이 1단으로 돌아가 파티 DPS가 조금 오른다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "rotation",
+   "team": "真红盈蓄队",
+   "at": 382,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "zh-cn": "循环",
+    "ja": "ループ",
+    "ko": "순환"
+   },
+   "steps": [
+    {
+     "who": "伊洛伊",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "zh-cn": "援护入场",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招>技能",
+     "note": {
+      "en": "the second part of the Ultimate",
+      "zh-tw": "第二段大招",
+      "zh-cn": "第二段大招",
+      "ja": "終結の2段目",
+      "ko": "울티메이트 2단"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能",
+     "note": {
+      "en": "the first part of her Skill",
+      "zh-tw": "第一段技能",
+      "zh-cn": "第一段技能",
+      "ja": "スキルの1段目",
+      "ko": "스킬 1단"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能>普攻*4>技能",
+     "note": {
+      "en": "four Basic Attacks and a Skill, repeated until the energy is full",
+      "zh-tw": "四下普攻接一次技能，重複到能量回滿",
+      "zh-cn": "四下普攻接一次技能，重复到能量回满",
+      "ja": "通常攻撃4回とスキルを、エネルギーが満タンになるまで繰り返す",
+      "ko": "일반 공격 4회와 스킬을 에너지가 가득 찰 때까지 반복"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "技能",
+     "note": {
+      "en": "the second part of her Skill",
+      "zh-tw": "第二段技能",
+      "zh-cn": "第二段技能",
+      "ja": "スキルの2段目",
+      "ko": "스킬 2단"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "重击",
+     "note": {
+      "en": "enters by Support Skill",
+      "zh-tw": "援護入場",
+      "zh-cn": "援护入场",
+      "ja": "サポートスキルで登場",
+      "ko": "서포트 스킬로 등장"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "大招",
+     "note": {
+      "en": "the first part of the Ultimate",
+      "zh-tw": "第一段大招",
+      "zh-cn": "第一段大招",
+      "ja": "終結の1段目",
+      "ko": "울티메이트 1단"
+     }
+    },
+    {
+     "who": "曳尔沐",
+     "do": "大招"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "真红",
+     "do": "大招>普攻>技能>大招*3>大招",
+     "note": {
+      "en": "as in the opener",
+      "zh-tw": "同第一輪",
+      "zh-cn": "同第一轮",
+      "ja": "開幕と同じ",
+      "ko": "시작과 같다"
+     }
+    }
+   ],
+   "note": {
+    "en": "the two Ultimates of {char:明音凛} and {char:曳尔沐} come in the reverse order of the opener",
+    "zh-tw": "{char:明音凛}與{char:曳尔沐}開大的順序和第一輪剛好相反",
+    "zh-cn": "{char:明音凛}与{char:曳尔沐}开大的顺序和第一轮刚好相反",
+    "ja": "{char:明音凛}と{char:曳尔沐}の終結の順は開幕と逆",
+    "ko": "{char:明音凛}와 {char:曳尔沐}의 울티메이트 순서는 시작과 반대"
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "tip",
+   "topic": "team:明音凛主C队",
+   "at": 414,
+   "text": {
+    "en": "The team card: {char:明音凛} {arc:月的对跖点} with {cart:街头拳王}, main stat Lakshana DMG bonus ≈ CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:黑羽} {arc:罪与罚} with {cart:恶魔之血：诅咒}, main stat CRIT DMG > Psyche DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; {char:早雾} {arc:好狗狗走四方} with {cart:音速蓝刺猬}, main stat Incantation DMG bonus > CRIT Rate > CRIT DMG > ATK Bonus > the others, sub-stats as {char:黑羽}'s, with the note that her Ultimate's ATK buff is 30% of her base ATK and Awakening 4 adds one more stack (the demo is at Awakening 0); {char:伊洛伊} {arc:错误的门} with {cart:森林萤火之心}, the stats of her own build.",
+    "zh-tw": "配隊卡：{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主詞條相屬性傷害加成 ≈ 暴擊傷害 > 暴擊率 > 攻擊力% > 其他，副詞條暴擊率 > 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:黑羽}{arc:罪与罚}，{cart:恶魔之血：诅咒}，主詞條暴擊傷害 > 魂屬性傷害加成 > 暴擊率 > 攻擊力% > 其他，副詞條暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他；{char:早雾}{arc:好狗狗走四方}，{cart:音速蓝刺猬}，主詞條咒屬性傷害加成 > 暴擊率 > 暴擊傷害 > 攻擊力% > 其他，副詞條同{char:黑羽}，並註明大招的加攻量為自身基礎攻擊力的 30%，覺醒 4 可再加一層（演示按 0 覺）；{char:伊洛伊}{arc:错误的门}，{cart:森林萤火之心}，詞條同她本身的養成。",
+    "zh-cn": "配队卡：{char:明音凛}{arc:月的对跖点}，{cart:街头拳王}，主词条相属性伤害加成 ≈ 暴击伤害 > 暴击率 > 攻击力% > 其他，副词条暴击率 > 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:黑羽}{arc:罪与罚}，{cart:恶魔之血：诅咒}，主词条暴击伤害 > 魂属性伤害加成 > 暴击率 > 攻击力% > 其他，副词条暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他；{char:早雾}{arc:好狗狗走四方}，{cart:音速蓝刺猬}，主词条咒属性伤害加成 > 暴击率 > 暴击伤害 > 攻击力% > 其他，副词条同{char:黑羽}，并注明大招的加攻量为自身基础攻击力的 30%，觉醒 4 可再加一层（演示按 0 觉）；{char:伊洛伊}{arc:错误的门}，{cart:森林萤火之心}，词条同她本身的养成。",
+    "ja": "編成カード：{char:明音凛}は{arc:月的对跖点}と{cart:街头拳王}、メインは相ダメージアップ ≈ クリティカルダメージ > クリティカル率 > 攻撃力％ > その他、サブはクリティカル率 > クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:黑羽}は{arc:罪与罚}と{cart:恶魔之血：诅咒}、メインはクリティカルダメージ > 魂ダメージアップ > クリティカル率 > 攻撃力％ > その他、サブはクリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他。{char:早雾}は{arc:好狗狗走四方}と{cart:音速蓝刺猬}、メインは呪ダメージアップ > クリティカル率 > クリティカルダメージ > 攻撃力％ > その他、サブは{char:黑羽}と同じ。終結の攻撃力アップは自身の基礎攻撃力の30%で、覚醒4でさらに1層加わるという注記付き（実演は覚醒0）。{char:伊洛伊}は{arc:错误的门}と{cart:森林萤火之心}、ステータスは本人の育成と同じ。",
+    "ko": "파티 카드: {char:明音凛} {arc:月的对跖点} 및 {cart:街头拳王}, 주 옵션 상속성 피해 증가 ≈ 치명 피해 > 치명 확률 > 공격력% > 나머지, 부 옵션 치명 확률 > 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:黑羽} {arc:罪与罚} 및 {cart:恶魔之血：诅咒}, 주 옵션 치명 피해 > 혼속성 피해 증가 > 치명 확률 > 공격력% > 나머지, 부 옵션 치명 확률 ≈ 치명 피해 > 범용 피해 증가 > 공격력% > 나머지. {char:早雾} {arc:好狗狗走四方} 및 {cart:音速蓝刺猬}, 주 옵션 주속성 피해 증가 > 치명 확률 > 치명 피해 > 공격력% > 나머지, 부 옵션은 {char:黑羽}와 같고, 울티메이트의 공격력 버프가 자신의 기초 공격력의 30%이며 각성 4로 한 층 더 늘어난다는 주석이 있다(시연은 각성 0). {char:伊洛伊} {arc:错误的门} 및 {cart:森林萤火之心}, 옵션은 본인 육성과 같다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "reason",
+   "topic": "team:明音凛主C队",
+   "at": 418,
+   "text": {
+    "en": "Once {char:明音凛} and {char:黑羽} set off Stain, {char:明音凛} gets the full 28% CRIT Rate of her {cart:街头拳王} set and {char:黑羽} the doubled DMG bonus of her {cart:恶魔之血：诅咒} set; {char:早雾} wears {cart:音速蓝刺猬} to add team ATK with her Ultimate, and Iroi wears {cart:森林萤火之心} for some off-field damage.",
+    "zh-tw": "{char:明音凛}和{char:黑羽}觸發浸染後，{char:明音凛}能吃滿{cart:街头拳王}的 28% 暴擊率，{char:黑羽}也能吃到{cart:恶魔之血：诅咒}的雙倍增傷；這隊由{char:早雾}帶{cart:音速蓝刺猬}，配合大招給全隊加攻，伊洛伊帶{cart:森林萤火之心}補一部分後台傷害。",
+    "zh-cn": "{char:明音凛}和{char:黑羽}触发浸染后，{char:明音凛}能吃满{cart:街头拳王}的 28% 暴击率，{char:黑羽}也能吃到{cart:恶魔之血：诅咒}的双倍增伤；这队由{char:早雾}带{cart:音速蓝刺猬}，配合大招给全队加攻，伊洛伊带{cart:森林萤火之心}补一部分后台伤害。",
+    "ja": "{char:明音凛}と{char:黑羽}が浸染を起こすと、{char:明音凛}は{cart:街头拳王}のクリティカル率28%を満たし、{char:黑羽}は{cart:恶魔之血：诅咒}の2倍のダメージアップを得る。この編成では{char:早雾}が{cart:音速蓝刺猬}を付けて終結でチームの攻撃力を上げ、イロヒは{cart:森林萤火之心}で控えからのダメージを補う。",
+    "ko": "{char:明音凛}과 {char:黑羽}가 스테인을 일으키면 {char:明音凛}은 {cart:街头拳王}의 치명 확률 28%를 다 받고, {char:黑羽}는 {cart:恶魔之血：诅咒}의 두 배 피해 증가를 받는다. 이 파티는 {char:早雾}가 {cart:音速蓝刺猬}를 끼고 울티메이트로 파티 공격력을 올리며, 일로이는 {cart:森林萤火之心}로 후방 딜을 보탠다."
+   }
+  },
+  {
+   "source": "linghao-iroi",
+   "kind": "rotation",
+   "team": "明音凛主C队",
+   "at": 434,
+   "variant": {
+    "en": "loop",
+    "zh-tw": "循環",
+    "zh-cn": "循环",
+    "ja": "ループ",
+    "ko": "순환"
+   },
+   "steps": [
+    {
+     "who": "明音凛",
+     "do": "技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能",
+     "note": {
+      "en": "enters by Support Skill, except in the first round",
+      "zh-tw": "援護入場（首輪沒有援護）",
+      "zh-cn": "援护入场（首轮没有援护）",
+      "ja": "サポートスキルで登場（初回はなし）",
+      "ko": "서포트 스킬로 등장(첫 바퀴는 없음)"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招>普攻",
+     "note": {
+      "en": "the first part of the Ultimate; Basic Attacks to the third hit, the fourth pre-input, and swap as its motion appears",
+      "zh-tw": "第一段大招；普攻打出第三段並預輸入第四段，第四段動作出來時切人",
+      "zh-cn": "第一段大招；普攻打出第三段并预输入第四段，第四段动作出来时切人",
+      "ja": "終結の1段目。通常攻撃を3段目まで出し4段目を先行入力、その動作が出たら交代",
+      "ko": "울티메이트 1단. 일반 공격 3타까지 치고 4타를 선입력, 그 동작이 나오면 교체"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "援护技"
+    },
+    {
+     "who": "黑羽",
+     "do": "普攻",
+     "note": {
+      "en": "the fifth Basic Attack",
+      "zh-tw": "補第五段普攻",
+      "zh-cn": "补第五段普攻",
+      "ja": "通常攻撃の5段目",
+      "ko": "일반 공격 5타"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>重击"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "明音凛",
+     "do": "大招>普攻*5>普攻*5>技能>普攻*5>普攻*5",
+     "note": {
+      "en": "the first part of the Ultimate, two full Basic Attack strings, an Enhanced Skill, two more strings; swap as the fifth hit of the last string appears",
+      "zh-tw": "第一段大招後站場，先打兩套完整普攻，接一次強化技能，再打兩套普攻；最後一套打到第五段動作一出來就切人",
+      "zh-cn": "第一段大招后站场，先打两套完整普攻，接一次强化技能，再打两套普攻；最后一套打到第五段动作一出来就切人",
+      "ja": "終結の1段目の後、通常攻撃を2セット、強化スキル1回、さらに2セット。最後のセットの5段目の動作が出たら交代",
+      "ko": "울티메이트 1단 후 일반 공격 두 세트, 강화 스킬 한 번, 다시 두 세트. 마지막 세트의 5타 동작이 나오면 교체"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招",
+     "note": {
+      "en": "the second part of the Ultimate",
+      "zh-tw": "第二段大招",
+      "zh-cn": "第二段大招",
+      "ja": "終結の2段目",
+      "ko": "울티메이트 2단"
+     }
+    },
+    {
+     "who": "明音凛",
+     "do": "普攻*5>大招>技能",
+     "note": {
+      "en": "one more Basic Attack string, then the second part of the Ultimate and an Enhanced Skill to finish",
+      "zh-tw": "再打一套普攻，接第二段大招和強化技能收尾",
+      "zh-cn": "再打一套普攻，接第二段大招和强化技能收尾",
+      "ja": "通常攻撃をもう1セット、終結の2段目と強化スキルで締める",
+      "ko": "일반 공격 한 세트 더, 울티메이트 2단과 강화 스킬로 마무리"
+     }
+    }
+   ],
+   "note": {
+    "en": "from the second round {char:黑羽} enters by Support Skill and the rest is the same",
+    "zh-tw": "第二輪起{char:黑羽}援護入場，其餘操作與第一輪相同",
+    "zh-cn": "第二轮起{char:黑羽}援护入场，其余操作与第一轮相同",
+    "ja": "2巡目からは{char:黑羽}がサポートスキルで登場し、ほかは1巡目と同じ",
+    "ko": "두 번째 바퀴부터 {char:黑羽}가 서포트 스킬로 등장하고 나머지는 첫 바퀴와 같다"
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 68,
+   "text": {
+    "en": "A player who has both {char:真红} and {char:曳尔沐} should pull one copy of {char:伊洛伊} whatever the other conditions.",
+    "zh-tw": "同時擁有{char:真红}和{char:曳尔沐}的玩家，不看其他條件，抽一隻{char:伊洛伊}本體。",
+    "zh-cn": "同时拥有{char:真红}和{char:曳尔沐}的玩家，不看其他条件，抽一只{char:伊洛伊}本体。",
+    "ja": "{char:真红}と{char:曳尔沐}を両方持っているプレイヤーは、ほかの条件にかかわらず{char:伊洛伊}本体を1体引くべきだという。",
+    "ko": "{char:真红}와 {char:曳尔沐}를 모두 가진 플레이어는 다른 조건과 상관없이 {char:伊洛伊} 본체를 하나 뽑으라고 한다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 73,
+   "text": {
+    "en": "He recommends only 0+0 (no Awakening, no signature Arc): her complete form as a buffer is 1+1, which is surely stronger, but in his view it is not worth the spending.",
+    "zh-tw": "他只推薦 0+0（不加覺醒、不抽專屬弧盤）：她的完全體輔助是 1+1，當然比 0+0 強，但他認為完全不值得，錢要花在刀刃上。",
+    "zh-cn": "他只推荐 0+0（不加觉醒、不抽专属弧盘）：她的完全体辅助是 1+1，当然比 0+0 强，但他认为完全不值得，钱要花在刀刃上。",
+    "ja": "投稿者が勧めるのは0+0（覚醒なし、専用弧盤なし）だけ。バッファーとしての完成形は1+1で、0+0より強いのは確かだが、つぎ込む価値はまったくないという。",
+    "ko": "제작자는 0+0(각성 없음, 전용 아크 없음)만 추천한다. 버퍼로서의 완전체는 1+1이고 0+0보다 확실히 강하지만, 그만큼 쓸 가치는 전혀 없다고 본다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 85,
+   "text": {
+    "en": "He does not consider 0+1 even with a great many keys for her signature Arc; he considers only 0+0.",
+    "zh-tw": "即使專武鑰匙非常多，他也不考慮 0+1，只考慮 0+0。",
+    "zh-cn": "即使专武钥匙非常多，他也不考虑 0+1，只考虑 0+0。",
+    "ja": "専用弧盤の鍵がとても多くても0+1は考えず、0+0だけを考える。",
+    "ko": "전용 아크 열쇠가 아주 많아도 0+1은 고려하지 않고 0+0만 고려한다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 99,
+   "text": {
+    "en": "With {char:真红} but without {char:曳尔沐}, pulling {char:伊洛伊} still adds a little value, which beats pulling her only as a plug-in.",
+    "zh-tw": "有{char:真红}但沒有{char:曳尔沐}時，抽{char:伊洛伊}仍有一點附加價值，總比單純把她當插件來抽好。",
+    "zh-cn": "有{char:真红}但没有{char:曳尔沐}时，抽{char:伊洛伊}仍有一点附加价值，总比单纯把她当插件来抽好。",
+    "ja": "{char:真红}がいて{char:曳尔沐}がいない場合でも、{char:伊洛伊}を引けば少しは付加価値があり、ただの汎用枠として引くよりはましだという。",
+    "ko": "{char:真红}는 있지만 {char:曳尔沐}가 없을 때도 {char:伊洛伊}를 뽑으면 약간의 부가 가치가 있고, 그냥 범용 서포터로 뽑는 것보다는 낫다고 한다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 110,
+   "text": {
+    "en": "His reason that she is a universal plug-in: her Esper Cycle reactions hardly matter, since for now, with anyone other than {char:真红}, she can only set off the most basic Blossom.",
+    "zh-tw": "他認為她的價值就是萬能插件：她的環合反應無所謂，因為短期內除了給{char:真红}，給其他角色只能觸發最基本的創生。",
+    "zh-cn": "他认为她的价值就是万能插件：她的环合反应无所谓，因为短期内除了给{char:真红}，给其他角色只能触发最基本的创生。",
+    "ja": "投稿者が彼女を万能な汎用枠とする理由：異能連環の反応はほぼ関係ない。当面、{char:真红}以外と組むと最も基本的な創生しか起こせないからだという。",
+    "ko": "제작자가 그녀를 만능 범용 서포터로 보는 이유: 에스퍼 사이클 반응은 거의 상관없다. 당분간 {char:真红} 외의 캐릭터와는 가장 기본적인 블라썸만 일으킬 수 있기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 135,
+   "text": {
+    "en": "What she is pulled for is gathering enemies, DMG bonus and healing; that is why, he notes, character guides keep suggesting {char:黑羽}, {char:早雾} and {char:伊洛伊} as teammates: those teams need no Esper Cycle reaction, and she is a fairly OK plug-in.",
+    "zh-tw": "抽她主要是為了聚怪、增傷和治療；他指出，所以各個角色攻略都推薦隊友帶{char:黑羽}、{char:早雾}、{char:伊洛伊}：這些隊伍不需要環合反應，她本體就是一個還算 OK 的插件。",
+    "zh-cn": "抽她主要是为了聚怪、增伤和治疗；他指出，所以各个角色攻略都推荐队友带{char:黑羽}、{char:早雾}、{char:伊洛伊}：这些队伍不需要环合反应，她本体就是一个还算 OK 的插件。",
+    "ja": "彼女を引く目的は敵を集めること、ダメージアップ、回復。だからどのキャラ攻略も味方に{char:黑羽}、{char:早雾}、{char:伊洛伊}を勧めるのだと投稿者は言う。その編成は異能連環の反応を必要とせず、彼女自身がそこそこ使える汎用枠だからだという。",
+    "ko": "그녀를 뽑는 목적은 적 모으기, 피해 증가, 힐이다. 그래서 어느 캐릭터 공략이든 파티원으로 {char:黑羽}, {char:早雾}, {char:伊洛伊}를 추천한다고 제작자는 말한다. 그런 파티는 에스퍼 사이클 반응이 필요 없고, 그녀 자체가 꽤 괜찮은 범용 서포터이기 때문이다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 168,
+   "text": {
+    "en": "Lower down is pulling her purely as a plug-in, for {char:明音凛}, {char:黑羽} as main DPS or {char:EXE} for example; he calls such a plug-in marginal (鸡肋): pulling her is no loss, and neither is skipping her.",
+    "zh-tw": "再下一檔是單純把她當插件來抽，例如給{char:明音凛}、主 C 模式的{char:黑羽}或{char:EXE}用；他說插件其實就是「雞肋」：抽了應該不虧，不抽應該也不虧。",
+    "zh-cn": "再下一档是单纯把她当插件来抽，例如给{char:明音凛}、主 C 模式的{char:黑羽}或{char:EXE}用；他说插件其实就是「鸡肋」：抽了应该不亏，不抽应该也不亏。",
+    "ja": "その下の段階は、純粋に汎用枠として引く場合で、例えば{char:明音凛}、メインアタッカー型の{char:黑羽}、{char:EXE}向け。投稿者はそうした汎用枠を「鶏肋」（あってもなくてもよいもの）と呼び、引いても損はなく、引かなくても損はないという。",
+    "ko": "그다음 단계는 순수하게 범용 서포터로 뽑는 경우로, 예를 들어 {char:明音凛}, 메인 딜러 모드의 {char:黑羽}, {char:EXE}용이다. 제작자는 그런 범용 서포터를 「계륵」이라 부르며, 뽑아도 손해는 없고 안 뽑아도 손해는 없다고 한다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 218,
+   "text": {
+    "en": "The case for pulling her rises if every character you want is already built and you have little else to do, and her weekly-boss materials are reasonably sufficient, since building a character, from her level to her skills, takes time.",
+    "zh-tw": "如果想養的角色都已養完、這段時間也沒什麼事做，而且{char:伊洛伊}的週本材料相對夠用，她的抽取推薦值就能明顯加分；一個角色從升級到技能都需要時間養成。",
+    "zh-cn": "如果想养的角色都已养完、这段时间也没什么事做，而且{char:伊洛伊}的周本材料相对够用，她的抽取推荐值就能明显加分；一个角色从升级到技能都需要时间养成。",
+    "ja": "育てたいキャラを全員育て終えてほかにすることがなく、{char:伊洛伊}の週ボス素材もある程度足りているなら、彼女を引く推奨度ははっきり上がるという。キャラはレベル上げからスキルまで育成に時間がかかるため。",
+    "ko": "키우고 싶은 캐릭터를 모두 다 키워서 달리 할 일이 없고, {char:伊洛伊}의 주간 보스 재료도 어느 정도 충분하다면 그녀의 뽑기 추천도는 확실히 올라간다고 한다. 캐릭터는 레벨업부터 스킬까지 육성에 시간이 걸리기 때문이다."
+   }
+  },
+  {
+   "source": "dingguang-iroi",
+   "kind": "pull",
+   "at": 248,
+   "text": {
+    "en": "The case for pulling her falls if many of your characters are not fully built in the basics (weapon level, character level, skill levels, cartridges aside): pulling her only adds to the building load.",
+    "zh-tw": "如果你有很多角色連最基礎的武器等級、角色等級、角色技能等級都沒養滿（卡帶先不算），她的抽取推薦值就會降低：抽一隻{char:伊洛伊}只會讓養成壓力更大。",
+    "zh-cn": "如果你有很多角色连最基础的武器等级、角色等级、角色技能等级都没养满（卡带先不算），她的抽取推荐值就会降低：抽一只{char:伊洛伊}只会让养成压力更大。",
+    "ja": "多くのキャラが最も基本的な武器レベル、キャラレベル、スキルレベル（カートリッジは別として）を育て切れていないなら、推奨度は下がるという。{char:伊洛伊}を引けば育成の負担が増すだけだから。",
+    "ko": "많은 캐릭터가 가장 기본적인 무기 레벨, 캐릭터 레벨, 스킬 레벨(카트리지는 제외)조차 다 키우지 못했다면 추천도는 내려간다고 한다. {char:伊洛伊}를 뽑으면 육성 부담만 커지기 때문이다."
+   }
   }
  ]
 }

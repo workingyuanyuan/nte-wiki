@@ -9,18 +9,16 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, CN server, CN creator test server; 23 Bilibili videos (2026-04-28 to 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 17 Bilibili videos (2026-04-28 to 2026-12-18, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21)"
+lastVerified: 2026-12-21
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
-  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略 (Bilibili, 零号攻略组, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV19DUhzJEhW/
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
-  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -41,24 +39,14 @@ sources:
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
-  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-08)"
-    url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
   - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！ (Bilibili, 梦轩dada, 2026-11-05)"
     url: https://www.bilibili.com/video/BV14gxd6PEMB/
   - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
-  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
-  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏 (Bilibili, 带侠虎, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
-  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
   - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
-  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级 (Bilibili, 思考喵星人, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -101,13 +89,9 @@ sources:
 
 ## Akane Rin
 
-| [带侠虎, Elyms guide](https://www.bilibili.com/video/BV1xS4t6oEeE/) | Members | Note |
+| [零号攻略组, Iroi guide](https://www.bilibili.com/video/BV19DUhzJEhW/) | Members | Note |
 | --- | --- | --- |
-| Team | [Akane Rin](/characters/akane-rin/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + [Elyms](/characters/elyms/) or [Hotori](/characters/hotori/) or [Iroi](/characters/iroi/) or [Daffodill](/characters/daffodill/) | the creator's test line-up in Beyond the Rails, the fourth slot tried with each of the four, all at Awakening 0 with their signature Arc (“0+1”), though the panel he shows has Daffodill's Arc at its second tier; he removed Hotori's Awakenings for the test, and says players with more selectors will have more invested in Daffodill than he has |
-
-| [异环攻略组, Elyms guide](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | Members | Note |
-| --- | --- | --- |
-| Team | [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) | Akane Rin as main DPS; the last slot is Iroi or Sakiri |
+| Akane Rin as main DPS | [Akane Rin](/characters/akane-rin/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | with Blackbird and Sakiri, Iroi can support Akane Rin or Exe; demonstrated with all four at Awakening 0 |
 
 ## Blackbird
 
@@ -134,38 +118,9 @@ sources:
 
 ## Shinku
 
-| [叮咣一顿炫, Shinku guide](https://www.bilibili.com/video/BV12sW76pErY/) | Members |
-| --- | --- |
-| Team | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
-
-| [带侠虎, Elyms guide](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | Members | Note |
+| [零号攻略组, Iroi guide](https://www.bilibili.com/video/BV19DUhzJEhW/) | Members | Note |
 | --- | --- | --- |
-| Charge team | [Shinku](/characters/shinku/) + [Iroi](/characters/iroi/) + [Elyms](/characters/elyms/) + [Hathor](/characters/hathor/) or [Akane Rin](/characters/akane-rin/) | Akane Rin can take slot 4 (pinned comment); the team does not need her |
-
-| [叫我棉被, 零号攻略组, Elyms guide](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | Members |
-| --- | --- |
-| Charge team | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) |
-
-| [零号攻略组, Shinku guide](https://www.bilibili.com/video/BV1va4t6uE81/) | Members |
-| --- | --- |
-| Team | [Shinku](/characters/shinku/) + [Elyms](/characters/elyms/) + [Akane Rin](/characters/akane-rin/) + [Iroi](/characters/iroi/) |
-| Team | [Shinku](/characters/shinku/) + [Skia](/characters/skia/) + [Esper Zero](/characters/zero/) + [Iroi](/characters/iroi/) |
-
-| [梦轩dada, Elyms guide](https://www.bilibili.com/video/BV14gxd6PEMB/) | Members | Note |
-| --- | --- | --- |
-| Charge team (Shinku) | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) or [Skia](/characters/skia/) or [Hathor](/characters/hathor/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) or [Nanally](/characters/nanally/) | Without Akane Rin, the creator's card for that slot shows Skia and Hathor; Nanally can replace Iroi |
-
-| [带侠虎, Elyms guide](https://www.bilibili.com/video/BV1xM4t6REpQ/) | Members | Note |
-| --- | --- | --- |
-| Charge team | [Shinku](/characters/shinku/) + [Iroi](/characters/iroi/) + [Elyms](/characters/elyms/) + [Hathor](/characters/hathor/) | the creator's test team: Shinku at three Awakenings with her signature Arc (“3+1”), Elyms at Awakening 0 with her signature Arc (“0+1”) |
-
-| [异环攻略组, Elyms guide](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | Members | Note |
-| --- | --- | --- |
-| Team | [Shinku](/characters/shinku/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) | Shinku, Elyms and Iroi are fixed; for the last, Lakshana slot Akane Rin first, then Hathor and Skia |
-
-| [思考喵星人, Elyms guide](https://www.bilibili.com/video/BV11exf65Eqi/) | Members | Note |
-| --- | --- | --- |
-| Team | [Shinku](/characters/shinku/) + [Akane Rin](/characters/akane-rin/) or [Skia](/characters/skia/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) or [Nanally](/characters/nanally/) | slots 1 to 4 in this order; without Akane Rin, Skia; without Iroi, Nanally |
+| Charge team (Shinku) | [Shinku](/characters/shinku/) + [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) | the creator demonstrates it with Akane Rin, all four at Awakening 0 |
 
 ## Chaos
 

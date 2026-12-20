@@ -2,6 +2,32 @@
  "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played (`cn`, or `cn_creator` for the CN creator test server 创作体验服, which a video's watermark names), the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
   {
+   "id": "linghao-iroi",
+   "creator": "零号攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略",
+   "url": "https://www.bilibili.com/video/BV19DUhzJEhW/",
+   "published": "2026-12-18",
+   "read": "2026-12-21",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "iroi"
+  },
+  {
+   "id": "dingguang-iroi",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "伊洛伊抽了不亏 不抽也不亏？最考验游戏理解的抽卡规划！只推荐0+0！【咣定不翻车】异环篇",
+   "url": "https://www.bilibili.com/video/BV11CmdzTEJy/",
+   "published": "2026-12-17",
+   "read": "2026-12-21",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "iroi"
+  },
+  {
    "id": "linghao-shinku",
    "creator": "零号攻略组",
    "with": [],
