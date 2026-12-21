@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 17편(2026-04-28~2026-12-18 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21 확인)"
-lastVerified: 2026-12-21
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 19편(2026-04-28~2026-12-18 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22 확인)"
+lastVerified: 2026-12-22
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
+  - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1wtymzvEpb/
+  - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV17QyyzHE8F/
   - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略 (Bilibili, 零号攻略组, 2026-12-18)"
     url: https://www.bilibili.com/video/BV19DUhzJEhW/
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-26)"
@@ -155,6 +159,14 @@ sources:
 | [梦轩dada, Exe 공략](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 멤버 |
 | --- | --- |
 | 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) |
+
+| [思考喵星人, Exe 공략](https://www.bilibili.com/video/BV1wtymzvEpb/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [하니엘](/ko/characters/haniel/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) + [파디아](/ko/characters/fadia/) | 0+1 Exe. 이 순서대로 1~4번 슬롯 |
+
+| [思考喵星人, Exe 공략](https://www.bilibili.com/video/BV17QyyzHE8F/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) | 이 순서로 1~4번에 둔다. 0+1 Exe를 위한 저투자 완성 파티 |
 
 ## 다포딜
 

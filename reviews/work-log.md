@@ -2,6 +2,16 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-22: unattended guide watch, two Zankou guides (version 1.6) and two Exe guides (version 1.5) taken
+
+- Tools: agy answered; each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the last 20 s of `BV1DnUWzdEZC` were refused by the model and read from the burned-in captions on frames. The transcript was a lead only; frames at 1280 px every 2 s.
+- 叮咣一顿炫's Zankou rerun advice (`BV1AfUezrEHE`, 8 claims) and Awakening 1 advice after the new mode (`BV1DnUWzdEZC`, 6 claims); no description, no pinned comment, no replies. Talks to camera; advice tied to characters the site has no name for (妮夏, 春节主C, 绘莉, a future Dark support) is left out, as is the summary card's row for new players, which names 妮夏. Written by the main agent (Claude Opus 5.5) from the captions and the two summary cards. Checked by Claude Sonnet 5.5 against the transcript, with the cards and sample caption frames opened: 11 of 14 right; fixed: the Awakening 2→3 advice in en, ja, ko; the new-mode claim split by its seconds (10, 33) and "version 1.6" and "challenge mode" removed, since the creator says only 新模式; "this rerun" reworded without the time.
+- 思考喵星人's Exe Nova team guide (`BV1wtymzvEpb`, 34 claims: 14 from the video, 4 from the pinned build picture, 16 from the creator's replies) and Exe team guide with Haniel, Sakiri and Blackbird (`BV17QyyzHE8F`, 33 claims: 19 from the video, 4 from the pinned picture, 10 from replies). Drafted by two Claude Opus 5.5 agents from frames, the pinned pictures and the replies. Checked by two Claude Sonnet 5.5 agents against frames (the rotation, Arc and cartridge panels; some narration claims against the transcript only), the pictures and the reply texts. Nova: 3 wrong, the rest right; fixed: "fills the Cycle" on Blackbird's Skill (the panel says 即瞬环合 only), 魔女之家 where the narration says 女巫, and 宝宝轴 in zh-tw. Sakiri team: 2 wrong, the rest right; one reply whose subject (Exe or another character) the thread does not show was removed, and the 6+2 reply was left out before the check; the comparison clear time keeps the condition from the creator's next reply (325375719616) with the figure. Not changed: 通用增伤 stays "DMG bonus of any kind", the site's fixed rendering.
+- Not recorded as build cards: the pinned pictures give no passives or skill order; their content is in tip claims.
+- `pipeline/community_zh_cn.py` rewrote two zh-cn Iroi claims whose text had been edited by hand (获取 → 取得, the script's conversion).
+- Omissions the checks listed were not added.
+- Prose ledger: about 320 units read by Claude Sonnet 5.5 (`claude -p`); 6 flagged ("Ascension not stated" in two gain conditions, four languages), the words removed and the units read again: none flagged.
+
 ## 2026-12-21: unattended guide watch, two version 1.6 Iroi guides taken
 
 - Tools: agy answered; Codex could not start in the sandbox (read-only file system). Each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the transcript was a lead only. Claims were drafted by Claude Opus 5.5 agents from frames at 1280 px every 2 s (every figure, Arc and cartridge panel, stat order, team card and rotation chart read on a frame) and from the burned-in captions.

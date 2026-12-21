@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 17 Bilibili videos (2026-04-28 to 2026-12-18, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21)"
-lastVerified: 2026-12-21
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 19 Bilibili videos (2026-04-28 to 2026-12-18, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22)"
+lastVerified: 2026-12-22
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
+  - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1wtymzvEpb/
+  - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV17QyyzHE8F/
   - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略 (Bilibili, 零号攻略组, 2026-12-18)"
     url: https://www.bilibili.com/video/BV19DUhzJEhW/
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-26)"
@@ -155,6 +159,14 @@ sources:
 | [梦轩dada, Exe guide](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | Members |
 | --- | --- |
 | Team | [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + [Exe](/characters/exe/) |
+
+| [思考喵星人, Exe guide](https://www.bilibili.com/video/BV1wtymzvEpb/) | Members | Note |
+| --- | --- | --- |
+| Team | [Haniel](/characters/haniel/) + [Blackbird](/characters/blackbird/) + [Exe](/characters/exe/) + [Fadia](/characters/fadia/) | 0+1 Exe; slots 1 to 4 in this order |
+
+| [思考喵星人, Exe guide](https://www.bilibili.com/video/BV17QyyzHE8F/) | Members | Note |
+| --- | --- | --- |
+| Team | [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) + [Blackbird](/characters/blackbird/) + [Exe](/characters/exe/) | slots 1 to 4 in this order; a low-investment full team for Exe at 0+1 |
 
 ## Daffodill
 

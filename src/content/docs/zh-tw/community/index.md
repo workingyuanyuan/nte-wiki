@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《異環》玩家攻略：21 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
+description: "《異環》玩家攻略：23 部 Bilibili 攻略影片為 24 名角色排的配隊與養成。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,12 +8,16 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版，國服、國服創作體驗服；21 部 Bilibili 影片（2026-04-23 至 2026-12-18 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21 讀取）"
-lastVerified: 2026-12-21
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版，國服、國服創作體驗服；23 部 Bilibili 影片（2026-04-23 至 2026-12-18 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22 讀取）"
+lastVerified: 2026-12-22
 caveat: "每支隊伍與每份養成都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略（Bilibili，零號攻略組，2026-12-18）"
     url: https://www.bilibili.com/video/BV19DUhzJEhW/
+  - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili，思考喵星人，2026-11-26）"
+    url: https://www.bilibili.com/video/BV1wtymzvEpb/
+  - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili，思考喵星人，2026-11-26）"
+    url: https://www.bilibili.com/video/BV17QyyzHE8F/
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili，零號攻略組，2026-11-26）"
     url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili，大宅魚兒，2026-11-26）"
@@ -78,6 +82,8 @@ sources:
 | 創作者 | 影片 | 發布日期 | 伺服器 | 遊戲版本 | 角色 |
 | --- | --- | --- | --- | --- | --- |
 | 零號攻略組 | [【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略](https://www.bilibili.com/video/BV19DUhzJEhW/) | 2026-12-18 | 國服 | 1.6 版 | 伊洛伊 |
+| 思考喵星人 | [【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐](https://www.bilibili.com/video/BV1wtymzvEpb/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
+| 思考喵星人 | [【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐](https://www.bilibili.com/video/BV17QyyzHE8F/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
 | 零號攻略組 | [【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV15AymzQEDP/) | 2026-11-26 | 國服 | 1.5 版 | 卡厄斯 |
 | 大宅魚兒 | [《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
 | 叫我棉被、零號攻略組 | [【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1zMyyzDEyG/) | 2026-11-26 | 國服 | 1.5 版 | Exe |
