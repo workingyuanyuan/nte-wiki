@@ -14,7 +14,7 @@ from pathlib import Path
 from build_pages import DOCS, LANGS, PREFIX, TODAY, write_archive, yaml_str
 
 # The system pages in the order of the sidebar group "Systems and names" (astro.config.mjs).
-SYSTEMS = ['boards', 'esper-cycles', 'combat', 'arcs', 'consoles', 'progression', 'affection', 'exploration',
+SYSTEMS = ['controls', 'boards', 'esper-cycles', 'combat', 'arcs', 'consoles', 'progression', 'affection', 'exploration',
            'bosses', 'endgame', 'minigames', 'life-skills', 'vehicles', 'sea-angler-bagel', 'properties', 'platforms']
 
 BASE = 'https://nte.perfectworld.com'

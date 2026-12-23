@@ -2,6 +2,15 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-23: controls page and the default keys on the guide pages
+
+- Writer: Claude Opus 5.6. `systems/controls` in five languages (zh-cn by script), the default-key section at the top of the 12 guide pages (`build_community.py`), a pointer in `llms.txt`. Keys read frame by frame from the settings and driving screens in the videos of `SOURCES.md` (Controls), timing from the tutorial text.
+- First check: Claude Opus, a subagent that did not write the page, opened every source again: 108 key cells of the four key tables, 91 confirmed on a game screen, game text or the key table, 14 by GameWith only, 3 not confirmed (B for the Arc Skill on Xbox, mouse and Xbox right stick for the camera). It found 5 errors and 9 missing conditions, all fixed or qualified: leaving a screen is ○ / B, not OPTIONS; Exe and Skia were missing from the hold lists; both kinds of keys are changed under one tab; the dodge that cuts a recovery is stated for Akane Rin only.
+- Same check, a wrong claim already live: 叮咣一顿炫's input for Elyms (`BV1y84B6nES4`, 3:56) is EEAAAEQ, three Basic Attacks; the entry of 2026-12-17 had "fixed" it to four. Seen again on the frame by the writer and corrected in `records/community/claims.json`.
+- Second check, of what was added after the first (which PC keys can be changed, the settings path, F1 to F5, the signs that a skill is ready, Autopilot, the guide pages' section): another Claude Opus subagent, 23 rows, 5 keys with 25 names, 18 key cells in each language; no wrong key. Its findings on conditions, sources and zh-cn wording were fixed. Left: "copied monster skill" (Lacrimosa) has no key on the guide pages, because no source shows one; 影片 stays in zh-cn, as on the other pages.
+- Agent test: 5 of 5 (`tests/agent-eval/README.md`, 2026-12-23).
+- Prose ledger: every new unit read by Claude Opus (`claude -p`); 10 flagged and rewritten, none accepted over a flag.
+
 ## 2026-12-18: unattended guide watch, three guides taken
 
 - Tools: agy answered for the transcripts, then reached its quota (429) halfway through the checks; Codex was not tried. Each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the transcript was a lead only. Each claim was drafted by a Claude Opus 5.5 agent from frames at 1280 px every 2 s, every figure, Arc, Awakening and rotation step read on a frame.

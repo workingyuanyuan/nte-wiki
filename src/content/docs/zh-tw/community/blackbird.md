@@ -11,7 +11,27 @@ caveat: "每項收益都是創作者在該列條件下、於其所玩版本的�
 sources:
   - title: "【异环】黑羽全攻略！慷慨数值 双形态魂系大C  一轮双环合？！配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-09-24）"
     url: https://www.bilibili.com/video/BV1DaaF6AEay/
+  - title: "LearnLite Express，PC 按鍵設定畫面，YouTube（英文，2026-05-01）"
+    url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
+  - title: "Sadeqe Mac，PC 按鍵設定畫面，YouTube（英文，2026-04-29）"
+    url: https://www.youtube.com/watch?v=DUnCW-eUG9o
+  - title: "Jason's Video Games Source，PS5 預設按鍵配置，YouTube（英文，2026-05-09）"
+    url: https://www.youtube.com/watch?v=G5C-V6F4pww
+  - title: "GameWith 的手把按鍵表（英文）"
+    url: https://gamewith.net/nte/74367
+  - title: "零號攻略組，真紅攻略影片，Bilibili（簡體中文，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
+
+## 預設按鍵
+
+| 裝置 | 普通攻擊 | 長按普通攻擊 | 變軌技能 | 極軌終結 | 閃避 | 切換角色 1 至 4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 滑鼠左鍵 | 按住滑鼠左鍵 | E | Q | 滑鼠右鍵或左 Shift | 1、2、3、4 |
+| PlayStation | □ | 按住 □ | R2 | △ | R1 | 方向鍵上、右、下、左 |
+| Xbox | X | 按住 X | RT | Y | RB | 方向鍵上、右、下、左 |
+
+「角色：動作」是先按該角色的數字鍵（隊伍中的位置；已在場上就不用按），再由左到右做動作；×3 是同一個鍵按三次，每次等動作可用時再按；步驟後括號裡寫的次數也要照做。援護技是在該角色頭像律動時按數字鍵；標「援護入場」的步驟，切入後再做該步的動作。強化技能同樣按 E。縮寫一個字母按一次（E 變軌技能、A 普通攻擊、Z 長按普通攻擊、Q 極軌終結）：EEAAAE 是 E、E、左鍵三次、E。紅色預警圈出現時，隨時可按 E，或在兩個圈完全重疊時按滑鼠左鍵（[操作方法](/zh-tw/systems/controls/)）。
 
 ## 抽取與覺醒
 

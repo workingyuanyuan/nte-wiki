@@ -22,7 +22,27 @@ sources:
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
   - title: "EXE各觉醒档位究竟怎么选？抽取甜品区推荐及角色机制深度解析【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1z9y2zZE5g/
+  - title: "LearnLite Express, PC 키 설정 화면, YouTube, 영어(2026-05-01)"
+    url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
+  - title: "Sadeqe Mac, PC 키 설정 화면, YouTube, 영어(2026-04-29)"
+    url: https://www.youtube.com/watch?v=DUnCW-eUG9o
+  - title: "Jason's Video Games Source, PS5 기본 버튼 배치, YouTube, 영어(2026-05-09)"
+    url: https://www.youtube.com/watch?v=G5C-V6F4pww
+  - title: "GameWith, 컨트롤러 조작 목록(영어)"
+    url: https://gamewith.net/nte/74367
+  - title: "零号攻略组, 신쿠 공략 영상, Bilibili, 중국어 간체(2026-11-05)"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
+
+## 기본 조작키
+
+| 기기 | 일반 공격 | 일반 공격 길게 누르기 | 바이레일 스킬 | 울티메이트 | 회피 | 캐릭터 1~4 전환 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 마우스 좌클릭 | 마우스 좌클릭 길게 누르기 | E | Q | 마우스 우클릭 또는 왼쪽 Shift | 1, 2, 3, 4 |
+| PlayStation | □ | □ 길게 누르기 | R2 | △ | R1 | 방향키 위, 오른쪽, 아래, 왼쪽 |
+| Xbox | X | X 길게 누르기 | RT | Y | RB | 방향키 위, 오른쪽, 아래, 왼쪽 |
+
+「캐릭터: 동작」은 먼저 그 캐릭터의 숫자 키(파티 안의 자리. 이미 필드에 있으면 필요 없다)를 누르고, 왼쪽부터 차례로 동작을 하는 것이다. ×3은 같은 키를 세 번, 매번 동작을 쓸 수 있을 때 누른다. 단계 뒤 괄호에 횟수가 있으면 그만큼 반복한다. 서포트 스킬은 그 캐릭터의 프로필이 진동할 때 숫자 키이다. 서포트 스킬로 등장한다고 적힌 단계는 등장한 뒤 그 단계의 동작을 한다. 강화 스킬도 E이다. 약어는 한 글자에 한 번 누른다(E 바이레일 스킬, A 일반 공격, Z 일반 공격 길게 누르기, Q 울티메이트). EEAAAE는 E, E, 좌클릭 3번, E이다. 빨간 위험 감지 원이 나타나면 언제든 E를, 또는 두 원이 완전히 겹친 순간 좌클릭을 누른다([조작법](/ko/systems/controls/)).
 
 ## 획득과 각성
 

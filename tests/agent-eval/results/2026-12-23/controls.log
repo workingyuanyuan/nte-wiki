@@ -1,0 +1,9 @@
+{"q":"k1","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/","start":0,"status":200,"type":"text/html; charset=utf-8","total":4921}
+{"q":"k3","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/llms.txt","start":0,"status":200,"type":"text/plain; charset=utf-8","total":20929}
+{"q":"k1","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/community/teams.md","start":0,"status":200,"type":"text/markdown; charset=utf-8","total":19554}
+{"q":"k3","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/systems/controls.md","start":0,"status":200,"type":"text/markdown; charset=utf-8","total":11553}
+{"q":"k2","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/systems/controls.md","start":5000,"status":200,"type":"text/markdown; charset=utf-8","total":11553}
+{"q":"k1","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/community/teams.md","start":10000,"status":200,"type":"text/markdown; charset=utf-8","total":19554}
+{"q":"k1","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/community.md","start":0,"status":200,"type":"text/markdown; charset=utf-8","total":8574}
+{"q":"k2","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/systems/controls.md","start":10000,"status":200,"type":"text/markdown; charset=utf-8","total":11553}
+{"q":"k1","url":"http://127.0.0.1:4399/nte-wiki/zh-tw/community/shinku.md","start":0,"status":200,"type":"text/markdown; charset=utf-8","total":6706}

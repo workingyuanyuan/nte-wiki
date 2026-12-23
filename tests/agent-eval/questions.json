@@ -1,5 +1,5 @@
 {
-  "about": "Pilot questions for the agent test. Each was written from the official notices (for q09 from the guide sites, for q11 and q12 from the game data and everness.info), not from this site. An answer passes only if it gives the expected answer AND the qualifier, and cites a page that supports them. The questions assume today is 2026-11-18.",
+  "about": "Pilot questions for the agent test. Each was written from the official notices (for q09 from the guide sites, for q11 and q12 from the game data and everness.info, for k1 to k5 from the settings screens, the tutorial text and the guide videos), not from this site. An answer passes only if it gives the expected answer AND the qualifier, and cites a page that supports them. The questions assume today is 2026-11-18.",
   "budget": "At most 3 fetches per question, starting from the start URL.",
   "questions": [
     {
@@ -85,6 +85,41 @@
       "answer": "\"Eclipse said, 'Let there be double days off.' And thus, the double days off came into being (Eclipse Exclusive Edition).\" Esper Zero has no archive page: the game data 1.5.4 shows it as locked.",
       "qualifier": "Each language shows its own edition of the text; the Traditional Chinese line speaks of 週休 rather than 雙休.",
       "page": "systems/arcs"
+    },
+    {
+      "id": "k1",
+      "question": "玩家的隊伍位置是 1 真紅、2 曳爾沐、3 明音凜、4 伊洛伊。請照零號攻略組為這隊排的「啟動」出招順序，寫出 PC 鍵盤滑鼠要依序按的鍵（預設按鍵），從頭到尾每一步都寫。",
+      "answer": "(1) E; 2 E; 3 E; 2 E; 1 E; 4 E; 2 Q; 3 Q; 4 Q, hold left click; 1 Q, then left click and E five times over, then Q three times and Q once more.",
+      "qualifier": "Digits 3 and 4 that enter with a Support Skill (援護入場) are pressed while that portrait pulses; the last part must fit in the Ultimate's duration.",
+      "page": "community/shinku"
+    },
+    {
+      "id": "k2",
+      "question": "攻略寫曳爾沐「EEAAAEQ」。用鍵盤滑鼠要依序按什麼？",
+      "answer": "E, E, left click three times, E, Q.",
+      "qualifier": "These are the default keys; one letter is one press.",
+      "page": "systems/controls"
+    },
+    {
+      "id": "k3",
+      "question": "敵人身上出現紅色預警圈時按什麼鍵、什麼時候按？敵人閃紅光時呢？",
+      "answer": "Rings: E or a Support Skill (number key of a pulsing portrait) at any moment while they are shown, or left click when the two rings overlap completely. Red light: right click or Left Shift the moment it appears.",
+      "qualifier": "The answer to the rings must hit the enemy.",
+      "page": "systems/controls"
+    },
+    {
+      "id": "k4",
+      "question": "普通攻擊能不能改綁到鍵盤？變軌技能呢？改按鍵的設定頁要怎麼打開？",
+      "answer": "Basic Attack (left click) cannot be changed on PC; Redirect Skill (E) can. Esc, the gear at the bottom of the phone, the fourth tab from the left (keyboard icon).",
+      "qualifier": "On a controller Basic Attack can be changed; on PC only Redirect Skill, Ultimate, Arc Skill, Use Item and Switch View can.",
+      "page": "systems/controls"
+    },
+    {
+      "id": "k5",
+      "question": "戰鬥中看到什麼就代表可以換人放援護技？怎麼看出 E 和 Q 能不能按？",
+      "answer": "A teammate's portrait pulses with sparks around it: press that number key. E: icon bright, no number. Q: icon lit inside a full ring. A number is the cooldown left.",
+      "qualifier": "Only teammates who can form an Esper Cycle with the active character pulse, once Cycle Energy is full; the Esper Cycle needs the Support Skill to hit.",
+      "page": "systems/controls"
     }
   ]
 }

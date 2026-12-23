@@ -315,6 +315,58 @@ ACTS = {  # the guides' words for one action in a rotation, beyond the four skil
     '闪避': {'en': 'dodge', 'zh-tw': '閃避', 'zh-cn': '闪避', 'ja': '回避', 'ko': '회피'},
 }
 
+# The default keys that open every guide page, so that one page is enough to go from a rotation to the
+# keys. The facts are those of systems/controls.md, where every key, its sources and the guides'
+# abbreviations are; a change there is made here too.
+KEY_SOURCES = [  # their titles in each language are read from the controls page's source list
+    'https://www.youtube.com/watch?v=uyZ9fOZuRXg', 'https://www.youtube.com/watch?v=DUnCW-eUG9o', 'https://www.youtube.com/watch?v=G5C-V6F4pww',
+    'https://gamewith.net/nte/74367', 'https://www.bilibili.com/video/BV1va4t6uE81/']
+KEYS = {
+    'en': dict(title='Default keys', device='Device', hold='Hold Basic Attack', dodge='Dodge', switch='Switch to Character 1–4', tap='Left click', held='Hold left click',
+               evade='Right click or Left Shift', hold_b='Hold {b}', dpad='D-pad up, right, down, left',
+               note='"Character: actions" is that character\'s number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. '
+                    'A Support Skill is the number key while that character\'s portrait pulses; when a step says that the character enters with it, the step\'s own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. '
+                    'Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).'),
+    'zh-tw': dict(title='預設按鍵', device='裝置', hold='長按普通攻擊', dodge='閃避', switch='切換角色 1 至 4', tap='滑鼠左鍵', held='按住滑鼠左鍵',
+                  evade='滑鼠右鍵或左 Shift', hold_b='按住 {b}', dpad='方向鍵上、右、下、左',
+                  note='「角色：動作」是先按該角色的數字鍵（隊伍中的位置；已在場上就不用按），再由左到右做動作；×3 是同一個鍵按三次，每次等動作可用時再按；步驟後括號裡寫的次數也要照做。'
+                       '援護技是在該角色頭像律動時按數字鍵；標「援護入場」的步驟，切入後再做該步的動作。強化技能同樣按 E。縮寫一個字母按一次（E 變軌技能、A 普通攻擊、Z 長按普通攻擊、Q 極軌終結）：EEAAAE 是 E、E、左鍵三次、E。'
+                       '紅色預警圈出現時，隨時可按 E，或在兩個圈完全重疊時按滑鼠左鍵（[操作方法](/zh-tw/systems/controls/)）。'),
+    'zh-cn': dict(title='默认按键', device='设备', hold='长按普通攻击', dodge='闪避', switch='切换角色 1 至 4', tap='鼠标左键', held='按住鼠标左键',
+                  evade='鼠标右键或左 Shift', hold_b='按住 {b}', dpad='方向键上、右、下、左',
+                  note='「角色：动作」是先按该角色的数字键（队伍中的位置；已在场上就不用按），再从左到右做动作；×3 是同一个键按三次，每次等动作可用时再按；步骤后括号里写的次数也要照做。'
+                       '援护技是在该角色头像律动时按数字键；标「援护入场」的步骤，切入后再做该步的动作。强化技能同样按 E。缩写一个字母按一次（E 变轨技能、A 普通攻击、Z 长按普通攻击、Q 极轨终结）：EEAAAE 是 E、E、左键三次、E。'
+                       '红色预警圈出现时，随时可按 E，或在两个圈完全重叠时按鼠标左键（[操作方法](/zh-cn/systems/controls/)）。'),
+    'ja': dict(title='初期設定のキー', device='機器', hold='通常攻撃長押し', dodge='回避', switch='キャラ切替1〜4', tap='左クリック', held='左クリック長押し',
+               evade='右クリックまたは左Shift', hold_b='{b}長押し', dpad='方向キーの上、右、下、左',
+               note='「キャラクター：動作」は、まずそのキャラクターの数字キー（チーム内の位置。すでに場にいれば不要）を押し、続けて左から順に動作を行う。×3は同じキーを3回、毎回動作が使えるようになってから押す。手順の後の括弧に回数があれば、その回数だけ繰り返す。'
+                    'サポートスキルはそのキャラクターのアイコンの点滅中に数字キーを押す。「サポートスキルで登場」とある手順は、登場してからその手順の動作を行う。強化スキルも同じくEである。略語は1文字につき1回押す（Eバイレールスキル、A通常攻撃、Z通常攻撃長押し、Q EXレール終結）。EEAAAEはE、E、左クリック3回、Eとなる。'
+                    '赤い警戒シグナルの輪が出たら、いつでもE、または二つの輪が完全に重なった瞬間に左クリックを押す（[操作方法](/ja/systems/controls/)）。'),
+    'ko': dict(title='기본 조작키', device='기기', hold='일반 공격 길게 누르기', dodge='회피', switch='캐릭터 1~4 전환', tap='마우스 좌클릭', held='마우스 좌클릭 길게 누르기',
+               evade='마우스 우클릭 또는 왼쪽 Shift', hold_b='{b} 길게 누르기', dpad='방향키 위, 오른쪽, 아래, 왼쪽',
+               note='「캐릭터: 동작」은 먼저 그 캐릭터의 숫자 키(파티 안의 자리. 이미 필드에 있으면 필요 없다)를 누르고, 왼쪽부터 차례로 동작을 하는 것이다. ×3은 같은 키를 세 번, 매번 동작을 쓸 수 있을 때 누른다. 단계 뒤 괄호에 횟수가 있으면 그만큼 반복한다. '
+                    '서포트 스킬은 그 캐릭터의 프로필이 진동할 때 숫자 키이다. 서포트 스킬로 등장한다고 적힌 단계는 등장한 뒤 그 단계의 동작을 한다. 강화 스킬도 E이다. 약어는 한 글자에 한 번 누른다(E 바이레일 스킬, A 일반 공격, Z 일반 공격 길게 누르기, Q 울티메이트). EEAAAE는 E, E, 좌클릭 3번, E이다. '
+                    '빨간 위험 감지 원이 나타나면 언제든 E를, 또는 두 원이 완전히 겹친 순간 좌클릭을 누른다([조작법](/ko/systems/controls/)).'),
+}
+
+
+def key_section(lang):
+    """The default keys of the actions a guide names: one row per device."""
+    k = KEYS[lang]
+    slot = lambda w: SLOTS[w][lang]
+    rows = [['PC', k['tap'], k['held'], 'E', 'Q', k['evade'], '1, 2, 3, 4' if lang in ('en', 'ko') else '1、2、3、4'],
+            ['PlayStation', '□', k['hold_b'].format(b='□'), 'R2', '△', 'R1', k['dpad']],
+            ['Xbox', 'X', k['hold_b'].format(b='X'), 'RT', 'Y', 'RB', k['dpad']]]
+    return [f"## {k['title']}", '', table([k['device'], slot('basic'), k['hold'], slot('skill'), slot('ult'), k['dodge'], k['switch']], rows), k['note'], '']
+
+
+def key_sources(lang):
+    """[(title, url)] of KEY_SOURCES as the controls page of that language lists them."""
+    text = open(os.path.join(DOCS, PREFIX[lang] + 'systems/controls.md'), encoding='utf-8').read()
+    found = {u: t for t, u in re.findall(r'^  - title: (.+)\n    url: (\S+)$', text, re.M)}
+    return [(found[u].strip('\'"'), u) for u in KEY_SOURCES]
+
+
 G = {  # strings of the character guide pages
     'en': dict(title='{name} guide', pull='Pulls and Awakenings', teams='Teams and rotations', build='Arcs and cartridges', play='Playing tips',
                awak='Awakening {n}', res='Resonance {n}', gain='Gain ({who})', cond='Conditions', item='Item',
@@ -609,13 +661,16 @@ def main():
                     out.append(render(split_ops(line), slot_word, lang))
             return ('；' if lang in ZH else '; ').join(out)
 
-        def write(rel, title, desc, applies, caveat, srcs, aliases, body):
+        def write(rel, title, desc, applies, caveat, srcs, aliases, body, more=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}']
             if aliases:
                 fm += ['aliases:', *[f'  - {yaml_str(a)}' for a in aliases if a != title]]
             fm += [f'appliesTo: {yaml_str(applies)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
             for s in srcs:
                 fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
+            for title_, url in more:  # sources of the page's game facts, after the guides
+                if url not in [s['url'] for s in srcs]:
+                    fm += [f'  - title: {yaml_str(title_)}', f'    url: {url}']
             path = os.path.join(DOCS, p + 'community', rel)
             os.makedirs(os.path.dirname(path), exist_ok=True)
             open(path, 'w', encoding='utf-8').write('\n'.join(fm + ['---', '', body.rstrip('\n'), '']))
@@ -747,7 +802,7 @@ def main():
                     return head + steps + tail
                 return fill(c['text'][lang], lang)
 
-            body = []
+            body = key_section(lang)
             for s in srcs_g:
                 mine = [c for c in cs if c['source'] == s['id']]
                 # Each section links the source once, in its first table's header (COMMUNITY.md).
@@ -803,7 +858,7 @@ def main():
             name_ = plain(subj)
             others = [G[x]['title'].format(name=chars[subj][x]['name']) for x in LANGS if x != lang]
             write(f'{subj}.md', g['title'].format(name=name_), g['desc'].format(name=name_), applies(srcs_g), g['caveat'], srcs_g,
-                  list(dict.fromkeys(others)), '\n'.join(body))
+                  list(dict.fromkeys(others)), '\n'.join(body), key_sources(lang))
             guide_pages.append(subj)
 
         # ---- index

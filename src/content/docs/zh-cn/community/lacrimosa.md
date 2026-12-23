@@ -11,7 +11,27 @@ caveat: "每项收益都是创作者在该行条件下、于其所玩版本的�
 sources:
   - title: "【异环】安魂曲攻略！最强复制技能怎么选  细节养成作业+进阶技巧（Bilibili，叫我棉被、零号攻略组，2026-05-28）"
     url: https://www.bilibili.com/video/BV1BNGS6KEXm/
+  - title: "LearnLite Express，PC 按键设置画面，YouTube（英文，2026-05-01）"
+    url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
+  - title: "Sadeqe Mac，PC 按键设置画面，YouTube（英文，2026-04-29）"
+    url: https://www.youtube.com/watch?v=DUnCW-eUG9o
+  - title: "Jason's Video Games Source，PS5 默认按键配置，YouTube（英文，2026-05-09）"
+    url: https://www.youtube.com/watch?v=G5C-V6F4pww
+  - title: "GameWith 的手柄按键表（英文）"
+    url: https://gamewith.net/nte/74367
+  - title: "零号攻略组，真红攻略影片，Bilibili（简体中文，2026-11-05）"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
+
+## 默认按键
+
+| 设备 | 普通攻击 | 长按普通攻击 | 变轨技能 | 极轨终结 | 闪避 | 切换角色 1 至 4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 鼠标左键 | 按住鼠标左键 | E | Q | 鼠标右键或左 Shift | 1、2、3、4 |
+| PlayStation | □ | 按住 □ | R2 | △ | R1 | 方向键上、右、下、左 |
+| Xbox | X | 按住 X | RT | Y | RB | 方向键上、右、下、左 |
+
+「角色：动作」是先按该角色的数字键（队伍中的位置；已在场上就不用按），再从左到右做动作；×3 是同一个键按三次，每次等动作可用时再按；步骤后括号里写的次数也要照做。援护技是在该角色头像律动时按数字键；标「援护入场」的步骤，切入后再做该步的动作。强化技能同样按 E。缩写一个字母按一次（E 变轨技能、A 普通攻击、Z 长按普通攻击、Q 极轨终结）：EEAAAE 是 E、E、左键三次、E。红色预警圈出现时，随时可按 E，或在两个圈完全重叠时按鼠标左键（[操作方法](/zh-cn/systems/controls/)）。
 
 ## 抽取与觉醒
 

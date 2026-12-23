@@ -6,7 +6,7 @@ Checks whether an agent with only a fetch tool answers questions about the game 
 
 | File | Role |
 | --- | --- |
-| `questions.json` | Ten pilot questions with the expected answer, the qualifier that is easy to miss, and the page that holds them. Written from the official notices; q09 also uses the guide sites |
+| `questions.json` | The pilot questions, and k1 to k5 on the controls (Chinese; the answers are for the default keys), with the expected answer, the qualifier that is easy to miss, and the page that holds them. Written from the official notices; q09 also uses the guide sites |
 | `fetch.mjs` | The fetch tool given to the agent. Modelled on the MCP reference Fetch server: main-article extraction, Markdown output, 5,000 characters per call, `start_index` to continue. Every call is logged to `runs/<run>.log` |
 | `results/<date>/` | Answers and fetch logs of each recorded run |
 
@@ -41,6 +41,12 @@ Checks whether an agent that starts from a question, with no URL, finds this sit
 4. For each miss, find the cause: the page is not indexed (sitemap, links, `robots.txt`); it is indexed but not chosen (the question's words are not in its title or headings, it has nothing the source lacks, nothing links to the site); or it was read and the qualifier was lost.
 
 ## Results
+
+### 2026-12-23: controls (k1 to k5)
+
+One run on this site alone, starting from `/zh-tw/` (k1, k2) and `/zh-tw/llms.txt` (k3 to k5): 5 of 5 pass in 9 fetches. k1 (a rotation from the Shinku guide turned into key presses) took 5, of which 3 went to finding the guide page and 1 read it; `systems/controls` was read in 3 calls. The run's one question, whether the step's own keys follow a Support Skill entry, was answered on the guide pages afterwards, and the controls page got further conditions (Autopilot, Hotori's and Shinku's Ultimates) that the run did not see.
+
+Limits: one reader model (Claude Sonnet, as a subagent), one run, no baseline; the questions and answers were written by the page's author; served locally; k4 and k5 reused pages read for k2 and k3, so their fetch counts are not separate; nobody pressed the keys in the game.
 
 ### 2026-11-18
 

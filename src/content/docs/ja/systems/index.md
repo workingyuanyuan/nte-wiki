@@ -8,7 +8,7 @@ aliases:
   - 시스템
 appliesTo: バージョン1.5
 caveat: 日時はグローバル版公式サイトのUTC+8に従う。中国本土のサーバーは別のスケジュールである。
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 sidebar:
   order: -1
 sources:
@@ -22,6 +22,7 @@ sources:
     url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
 ---
 
+- [操作方法](/ja/systems/controls/)
 - [ボードと弧盤研究プロジェクト](/ja/systems/boards/)
 - [異能連環](/ja/systems/esper-cycles/)
 - [戦闘の計算式](/ja/systems/combat/)

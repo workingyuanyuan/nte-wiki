@@ -15,7 +15,25 @@ sources:
     url: https://www.bilibili.com/video/BV1y84B6nES4/
   - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
     url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "LearnLite Express, PC keybind settings screen, YouTube, in English (2026-05-01)"
+    url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
+  - title: "Sadeqe Mac, PC keybind settings screen, YouTube, in English (2026-04-29)"
+    url: https://www.youtube.com/watch?v=DUnCW-eUG9o
+  - title: "Jason's Video Games Source, PS5 default button layout, YouTube, in English (2026-05-09)"
+    url: https://www.youtube.com/watch?v=G5C-V6F4pww
+  - title: "GameWith, controller actions"
+    url: https://gamewith.net/nte/74367
 ---
+
+## Default keys
+
+| Device | Basic Attack | Hold Basic Attack | Skill | Ultimate | Dodge | Switch to Character 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Left click | Hold left click | E | Q | Right click or Left Shift | 1, 2, 3, 4 |
+| PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
+| Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
+
+"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Teams and rotations
 
@@ -47,7 +65,7 @@ sources:
 | Item | Gain (叮咣一顿炫) | Conditions |
 | --- | --- | --- |
 | Awakening 3 (Sunset Beach) | worth more than he first thought: a much smoother loop, every loop; back on the field one kick nearly fills her energy, so her Ultimate comes sooner, with more Blossom attacks, more Charge triggers, and four or five Skills then three Ultimates sooner | with Elyms in the team: after a round on the others, her Skill, Skill, three Basic Attacks, Skill and Ultimate take 7 to 8 s; without this Awakening Shinku builds her energy from zero when she returns, slowly even with Charge and Blossom |
-| Awakening 4 (Snowfall Slope) | Menacing Gaze goes from 8 to 16 stacks, which changes the rotation: Hathor or Akane Rin can hold the field, and each loop Shinku's four or five Skills and three Ultimates lead into a full burst by Akane Rin or Hathor; he rates it very good too | the rotation with Hathor is harder to put together; with Akane Rin it is simply Basic Attack, Skill, Ultimate, which also leaves time for Elyms's Skill, Skill, four Basic Attacks, Skill and Ultimate |
+| Awakening 4 (Snowfall Slope) | Menacing Gaze goes from 8 to 16 stacks, which changes the rotation: Hathor or Akane Rin can hold the field, and each loop Shinku's four or five Skills and three Ultimates lead into a full burst by Akane Rin or Hathor; he rates it very good too | the rotation with Hathor is harder to put together; with Akane Rin it is simply Basic Attack, Skill, Ultimate, which also leaves time for Elyms's Skill, Skill, three Basic Attacks, Skill and Ultimate |
 
 ## Pulls and Awakenings
 

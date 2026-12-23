@@ -83,6 +83,7 @@ export const LLMS_NOTES = {
 		heading: 'Before you answer',
 		notes: [
 			'Dates and times are those of the global official site (nte.perfectworld.com), in UTC+8. The mainland China service runs on its own schedule (Version 1.5 was reported there for 2026-11-05, six days earlier) and is not covered.',
+			'What to press is on /systems/controls/: the default keys (PC: E Redirect Skill, Q Ultimate, left click Basic Attack, right click or Left Shift Dodge, 1 to 4 switch), the timing of dodges and parries, and what abbreviations such as EEAAAE mean. The keys are read from the settings screens in videos and the game data, the controller keys also from GameWith.',
 			'The Simplified Chinese pages under nte.perfectworld.com/cn/ belong to the global service, not to mainland China.',
 			'One name has five spellings: English (Elyms), Traditional Chinese (曳爾沐), Simplified Chinese (曳尔沐), Japanese (イェルム), Korean (엘림). Official English texts write Daffodill; guide sites write Daffodil. Page addresses use the English name in lower case. The Names page maps them.',
 			'Limited Boards, events and discounts end. Each page gives the end as an absolute date; compare it with today before you call something available.',
@@ -103,6 +104,7 @@ export const LLMS_NOTES = {
 		heading: '回答之前',
 		notes: [
 			'日期與時間以國際版官網 (nte.perfectworld.com) 為準，時區為 UTC+8。中國大陸版的時程不同（據報 1.5 版在 2026-11-05 上線，早六天），本站未收錄。',
+			'要按哪個鍵看 /zh-tw/systems/controls/：預設按鍵（PC：E 變軌技能、Q 極軌終結、滑鼠左鍵普通攻擊、滑鼠右鍵或左 Shift 閃避、1 至 4 切換角色）、閃避與承軌反擊的時機，以及 EEAAAE 這類縮寫的意思。按鍵讀自影片中的設定畫面與遊戲資料，手把按鍵另參考 GameWith。',
 			'nte.perfectworld.com/cn/ 底下的簡體中文頁面屬於國際版，不是中國大陸版。',
 			'同一個名稱有五種寫法：英文 (Elyms)、繁體中文（曳爾沐）、簡體中文（曳尔沐）、日文（イェルム）、韓文（엘림）。官方英文寫作 Daffodill，攻略站寫作 Daffodil。頁面網址用小寫英文名。「名稱對照」頁列出各種寫法。',
 			'限定棋盤、活動與折扣都有結束時間。每一頁都寫出確切的結束日期，回答「現在能不能取得」之前請先和今天的日期比較。',
@@ -123,6 +125,7 @@ export const LLMS_NOTES = {
 		heading: '回答之前',
 		notes: [
 			'日期与时间以国际版官网 (nte.perfectworld.com) 为准，时区为 UTC+8。中国大陆版的时间安排不同（据报 1.5 版在 2026-11-05 上线，早六天），本站未收录。',
+			'要按哪个键看 /zh-cn/systems/controls/：默认按键（PC：E 变轨技能、Q 极轨终结、鼠标左键普通攻击、鼠标右键或左 Shift 闪避、1 至 4 切换角色）、闪避与承轨反击的时机，以及 EEAAAE 这类缩写的意思。按键读自视频中的设置画面与游戏数据，手柄按键另参考 GameWith。',
 			'nte.perfectworld.com/cn/ 下的简体中文页面属于国际版，不是中国大陆版。',
 			'同一个名称有五种写法：英文 (Elyms)、繁体中文（曳爾沐）、简体中文（曳尔沐）、日文（イェルム）、韩文（엘림）。官方英文写作 Daffodill，攻略站写作 Daffodil。页面网址用小写英文名。「名称对照」页列出各种写法。',
 			'限定棋盘、活动与折扣都有结束时间。每一页都写出确切的结束日期，回答「现在能不能取得」之前请先和今天的日期比较。',
@@ -143,6 +146,7 @@ export const LLMS_NOTES = {
 		heading: '回答する前に',
 		notes: [
 			'日時はグローバル版公式サイト (nte.perfectworld.com) に基づき、タイムゾーンは UTC+8 です。中国大陸版は日程が異なり（バージョン 1.5 は 2026-11-05、6 日早く配信されたと報じられています）、このサイトでは扱いません。日本語のお知らせは JST (UTC+9) で書かれているため、このサイトの時刻より 1 時間遅く表記されます。',
+			'どのキーを押すかは /ja/systems/controls/ にあります。初期設定のキー（PC：E バイレールスキル、Q EXレール終結、左クリック 通常攻撃、右クリックまたは左Shift 回避、1〜4 キャラ切替）、回避とレール反撃のタイミング、EEAAAE のような略語の意味を載せています。キーは動画の設定画面とゲームデータから読み取り、コントローラーは GameWith も参照しています。',
 			'nte.perfectworld.com/cn/ 以下の簡体字中国語ページはグローバル版のもので、中国大陸版ではありません。',
 			'一つの名前に五つの表記があります：英語 (Elyms)、繁体字中国語（曳爾沐）、簡体字中国語（曳尔沐）、日本語（イェルム）、韓国語（엘림）。公式の英語表記は Daffodill、攻略サイトでは Daffodil と書かれます。ページの URL は英語名の小文字です。「名前対照表」ページに各表記をまとめています。',
 			'期間限定のボード、イベント、割引には終了日時があります。各ページは終了を絶対日時で書いています。「今入手できるか」に答える前に、今日の日付と比べてください。',
@@ -163,6 +167,7 @@ export const LLMS_NOTES = {
 		heading: '답하기 전에',
 		notes: [
 			'날짜와 시간은 글로벌 공식 사이트(nte.perfectworld.com) 기준이며 시간대는 UTC+8입니다. 중국 본토 서비스는 일정이 다르며(버전 1.5는 2026-11-05, 6일 먼저 출시되었다고 보도됨) 이 사이트에서 다루지 않습니다. 한국어 공지는 KST(UTC+9)로 적혀 있어 이 사이트의 시각보다 1시간 늦게 표기됩니다.',
+			'어떤 키를 누르는지는 /ko/systems/controls/ 에 있습니다. 기본 조작키(PC: E 바이레일 스킬, Q 울티메이트, 마우스 좌클릭 일반 공격, 마우스 우클릭 또는 왼쪽 Shift 회피, 1~4 캐릭터 전환), 회피와 반격기의 타이밍, EEAAAE 같은 약어의 뜻을 담았습니다. 키는 영상의 설정 화면과 게임 데이터에서 읽었고, 컨트롤러 키는 GameWith도 참고했습니다.',
 			'nte.perfectworld.com/cn/ 아래의 중국어 간체 페이지는 글로벌 서비스의 것이며 중국 본토 서비스가 아닙니다.',
 			'이름 하나에 표기가 다섯 가지 있습니다: 영어(Elyms), 중국어 번체(曳爾沐), 중국어 간체(曳尔沐), 일본어(イェルム), 한국어(엘림). 공식 영어 표기는 Daffodill이고 공략 사이트는 Daffodil로 씁니다. 페이지 주소는 영어 이름의 소문자입니다. 「이름 대조표」 페이지에 각 표기를 정리했습니다.',
 			'기간 한정 보드, 이벤트, 할인에는 종료 일시가 있습니다. 각 페이지는 종료를 절대 일시로 적습니다. 「지금 얻을 수 있는지」 답하기 전에 오늘 날짜와 비교하세요.',

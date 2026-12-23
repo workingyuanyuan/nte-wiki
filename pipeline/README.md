@@ -45,6 +45,8 @@ uv run --with opencc-python-reimplemented pipeline/check_skill_text.py        # 
 - `systems/progression`: the Hunter Level section (label `hunter_h`) is hand-written; `set_desc_section` keeps it after the item-description table and `item_names` skips it.
 - `everness_keys.py` needs `pipeline/cache/<version>/weapon.json`. Run `fetch_nanoka.py` without slug arguments to fetch it.
 
+- `community/<character>`: every guide page opens with the default keys (`KEYS`, `key_section` in `build_community.py`), so that one page is enough to go from a rotation to the keys; they repeat `systems/controls`, which holds the sources. Change both together. `checkCommunity` takes that section as game facts because it links the controls page.
+
 ## Fixed renderings
 
 - Attributes in Chinese: 光 Cosmos, 靈 Anima, 咒 Incantation, 魂 Psyche, 暗 Chaos, 相 Lakshana. Arc types in Chinese are followed by the English in parentheses, 固態 (Solid); 聚合 (Condensate) replaced the earlier 凝聚態.
