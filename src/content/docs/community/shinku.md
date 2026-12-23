@@ -33,20 +33,99 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Teams and rotations
 
-### Shinku, Akane Rin, Elyms, Iroi
+### Shinku, Akane Rin, Elyms, Iroi (叮咣一顿炫)
 
-|  | [叮咣一顿炫](https://www.bilibili.com/video/BV12sW76pErY/) |
+#### Easy rotation (轮椅轴), opener
+
+|  | Character | Keys (PC) | When and how ([叮咣一顿炫](https://www.bilibili.com/video/BV12sW76pErY/)) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E → Q → hold left click → left click | Skill then Ultimate sets off her own buff, her signature Arc and then Speedy Hedgehog; then a heavy attack into a Basic Attack for the floating cannon |
+| 2 | Shinku | E | one quick kick fills the Esper Cycle gauge; the creator's Shinku has two Awakenings |
+| 3 | Akane Rin | E → Q | sets off a permanent Remora |
+| 4 | Elyms | E → Q | Skill and Ultimate already give all her buffs, so do not stay on for more |
+| 5 | Iroi | swap in only | sets off Blossom and so Charge |
+| 6 | Shinku | Q → (left click → E (Enhanced Skill)) ×5 → Q ×3 | now with every buff: a flurry of attacks, five Skills, then three Ultimates |
+
+#### Easy rotation (轮椅轴), loop
+
+|  | Character | Keys (PC) | When and how (叮咣一顿炫) |
+| --- | --- | --- | --- |
+| 1 | Akane Rin | Q → E | the second part of the Ultimate |
+| 2 | Elyms | E → Q | if you play fast and her Ultimate is 2 seconds short, fit in one more Skill; otherwise play it normally; switch out only after the Ultimate |
+| 3 | Iroi | E → Q → hold left click → left click | her entry sets off Blossom and Charge; Skill and Ultimate bring every buff up again, then the floating cannon |
+| 4 | Akane Rin | Q | her Ultimate can be fitted in here before Shinku, with every buff on her |
+| 5 | Shinku | E → left click | back on at once to deal damage |
+
+|  | 叮咣一顿炫 |
 | --- | --- |
-| Rotation | easy rotation (轮椅轴), opener: Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (Skill then Ultimate sets off her own buff, her signature Arc and then Speedy Hedgehog; then a heavy attack into a Basic Attack for the floating cannon); Akane Rin: Skill → Ultimate (first the creator's Shinku (two Awakenings) comes on for one quick kick, which fills the Esper Cycle gauge, then Akane Rin; sets off a permanent Remora); Elyms: Skill → Ultimate (Skill and Ultimate already give all her buffs, so do not stay on for more; then switch to Iroi, which sets off Blossom and so Charge); Shinku: Skill ×5 → Ultimate ×3 (now with every buff: after a flurry of attacks, five Skills and three Ultimates) |
-| Rotation | easy rotation (轮椅轴), loop: Akane Rin: Ultimate → Skill (the second part of the Ultimate); Elyms: Skill → Ultimate (if you play fast and her Ultimate is 2 seconds short, fit in one more Skill; otherwise play it normally; switch out only after the Ultimate); Iroi: Skill → Ultimate (her entry sets off Blossom and Charge; Skill and Ultimate bring every buff up again, then the floating cannon); Akane Rin: Ultimate (not straight back to Shinku: Akane Rin's Ultimate can be fitted in here, with every buff on her; then back to Shinku to deal damage) |
 | Tip | In the creator's testing, Elyms's Strong Connection is of little use unless she has three Awakenings; otherwise do not count on it. |
 | Tip | This opener can be used as it is in 深渊 (the Abyss), in the creator's words. |
 | Tip | The loop is basically the four in order, over and over; the one extra is switching to Akane Rin after Iroi for her Ultimate. |
 | Reason | Why the easy rotation: in the creator's test under the same conditions (none of the four with a signature Arc, two characters' cartridges removed), the boss fell with 8:26 left on the 10:00 timer with the easy rotation, before Shinku had even burst, and with 8:19 left with the creator's advanced rotation. |
+
+### Shinku, Elyms, Akane Rin, Iroi (零号攻略组)
+
+#### Opener
+
+|  | Character | Keys (PC) | When and how ([零号攻略组](https://www.bilibili.com/video/BV1va4t6uE81/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E | at 8 Menacing Gaze stacks |
+| 2 | Elyms | E |  |
+| 3 | Akane Rin | E | enters by Support Skill |
+| 4 | Elyms | E |  |
+| 5 | Shinku | E | at 5 Menacing Gaze stacks |
+| 6 | Iroi | E | enters by Support Skill |
+| 7 | Elyms | Q |  |
+| 8 | Akane Rin | Q | the first part of the Ultimate |
+| 9 | Iroi | Q → hold left click |  |
+| 10 | Shinku | Q → left click → E → Q ×3 → Q | the first part of the Ultimate, Basic Attack then Skill five times, then the Ultimate three times and its second part, all while the Ultimate lasts |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E | enters by Support Skill |
+| 2 | Akane Rin | Q → E | the second part of the Ultimate |
+| 3 | Elyms | E |  |
+| 4 | Shinku | E → left click ×4 → E | four Basic Attacks and a Skill, repeated until the energy is full |
+| 5 | Elyms | E |  |
+| 6 | Iroi | hold left click | enters by Support Skill |
+| 7 | Akane Rin | Q | the first part of the Ultimate |
+| 8 | Elyms | Q |  |
+| 9 | Iroi | Q → hold left click |  |
+| 10 | Shinku | Q → left click → E → Q ×3 → Q | as in the opener |
+
+### Shinku, Skia, Esper Zero, Iroi (零号攻略组)
+
+#### Opener
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E → E | at 8, then 5 Menacing Gaze stacks |
+| 2 | Skia | Q → E | enters by Support Skill |
+| 3 | Iroi | E |  |
+| 4 | Esper Zero | Q → E |  |
+| 5 | Iroi | Q → hold left click | enters by Support Skill |
+| 6 | Shinku | Q → left click → E → Q ×3 → Q | the first part of the Ultimate, Basic Attack then Skill five times, then the Ultimate three times and its second part, all while the Ultimate lasts |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Skia | Q → E | enters by Support Skill |
+| 2 | Iroi | E |  |
+| 3 | Esper Zero | Q → E |  |
+| 4 | Iroi | Q → hold left click |  |
+| 5 | Shinku | E → left click ×4 → E | four Basic Attacks and a Skill, repeated until the energy is full |
+| 6 | Shinku | Q → left click → E → Q ×3 → Q | as in the opener |
 
 ## Pulls and Awakenings
 
@@ -86,22 +165,6 @@ sources:
 | Awakening 6 (Dragon's Treasure) | about +6.9% to 10.2% within the loop, alone | depends on how many Charge hits land: the more, the smaller this Awakening's share; it also pulls enemies together with her Enhanced Skill and the first part of her Ultimate |
 | Resonance 3: Awakened Resolve | about +19.1% overall | skill levels +1, and 30% more damage while she is transformed |
 | Resonance 6: Crimson Hero | about +18.7% to 21.4% overall | rises with the DEF ignore the team gives |
-
-## Teams and rotations
-
-### Shinku, Elyms, Akane Rin, Iroi
-
-|  | [零号攻略组](https://www.bilibili.com/video/BV1va4t6uE81/) |
-| --- | --- |
-| Rotation | opener: Shinku: Skill (at 8 Menacing Gaze stacks); Elyms: Skill; Akane Rin: Skill (enters by Support Skill); Elyms: Skill; Shinku: Skill (at 5 Menacing Gaze stacks); Iroi: Skill (enters by Support Skill); Elyms: Ultimate; Akane Rin: Ultimate (the first part of the Ultimate); Iroi: Ultimate → hold Basic Attack; Shinku: Ultimate → Basic Attack → Skill → Ultimate ×3 → Ultimate (the first part of the Ultimate, Basic Attack then Skill five times, then the Ultimate three times and its second part, all while the Ultimate lasts) |
-| Rotation | loop: Iroi: Skill (enters by Support Skill); Akane Rin: Ultimate → Skill (the second part of the Ultimate); Elyms: Skill; Shinku: Skill → Basic Attack ×4 → Skill (four Basic Attacks and a Skill, repeated until the energy is full); Elyms: Skill; Iroi: hold Basic Attack (enters by Support Skill); Akane Rin: Ultimate (the first part of the Ultimate); Elyms: Ultimate; Iroi: Ultimate → hold Basic Attack; Shinku: Ultimate → Basic Attack → Skill → Ultimate ×3 → Ultimate (as in the opener) |
-
-### Shinku, Skia, Esper Zero, Iroi
-
-|  | 零号攻略组 |
-| --- | --- |
-| Rotation | opener: Shinku: Skill → Skill (at 8, then 5 Menacing Gaze stacks); Skia: Ultimate → Skill (enters by Support Skill); Iroi: Skill; Esper Zero: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack (enters by Support Skill); Shinku: Ultimate → Basic Attack → Skill → Ultimate ×3 → Ultimate (the first part of the Ultimate, Basic Attack then Skill five times, then the Ultimate three times and its second part, all while the Ultimate lasts) |
-| Rotation | loop: Skia: Ultimate → Skill (enters by Support Skill); Iroi: Skill; Esper Zero: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack; Shinku: Skill → Basic Attack ×4 → Skill (four Basic Attacks and a Skill, repeated until the energy is full); Shinku: Ultimate → Basic Attack → Skill → Ultimate ×3 → Ultimate (as in the opener) |
 
 ## Arcs and cartridges
 

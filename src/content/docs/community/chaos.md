@@ -31,7 +31,70 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Charge team
+
+#### Opener
+
+|  | Character | Keys (PC) | When and how ([零号攻略组](https://www.bilibili.com/video/BV15AymzQEDP/)) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E |  |
+| 2 | Esper Zero | Q → E |  |
+| 3 | Chaos | E | enters by Support Skill, setting off Remora |
+| 4 | Hathor | Q → E |  |
+| 5 | Iroi | Q → hold left click |  |
+| 6 | Chaos | Q → left click ×2 → hold left click → left click ×5 → hold left click → E | a direction key once between the two empowered heavy attacks, as in the Stain team |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Esper Zero | Q → E | enters by Support Skill, setting off Remora |
+| 2 | Iroi | E | the swap sets off Blossom |
+| 3 | Chaos | E |  |
+| 4 | Hathor | Q → E |  |
+| 5 | Iroi | Q → hold left click |  |
+| 6 | Chaos | Q → left click ×2 → hold left click → left click ×5 → hold left click → E | on the field he takes the energy from Charge; the Ultimate as soon as it is full |
+
+|  | 零号攻略组 |
+| --- | --- |
+| Reason | The first round sets off Remora first; from the second, Chaos swaps to Esper Zero for Remora and Esper Zero to Iroi for Blossom, then Chaos stays on the field for the Charge energy, which brings the loop close to 16 s. |
+
+### Stain team
+
+#### Opener
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Esper Zero | E |  |
+| 2 | Chaos | E | enters by Support Skill |
+| 3 | Blackbird | E |  |
+| 4 | Hathor | E | enters by Support Skill, setting off Stain |
+| 5 | Blackbird | Q ×2 | both parts of the Ultimate in a row |
+| 6 | Hathor | Q → E |  |
+| 7 | Esper Zero | Q |  |
+| 8 | Chaos | Q → left click ×2 → hold left click → left click ×5 → hold left click → E | the heavy attacks are empowered; press a direction key once after the first to reset the Basic Attack string |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Blackbird | E | enters by Support Skill, setting off Stain |
+| 2 | Hathor | E |  |
+| 3 | Esper Zero | E |  |
+| 4 | Chaos | swap in only | enters by Support Skill, sets off Remora, then swaps out |
+| 5 | Blackbird | Q ×2 |  |
+| 6 | Hathor | Q → E |  |
+| 7 | Esper Zero | Q |  |
+| 8 | Chaos | Q → left click ×2 → hold left click → left click ×5 → hold left click → E |  |
+| Note |  |  | after Blackbird's Ultimates, the same as the opener |
 
 ## Pulls and Awakenings
 
@@ -50,23 +113,6 @@ sources:
 | Awakening 6 (False Origin) | about +14.7% | it makes the rotation reliably three empowered heavy attacks |
 | Resonance 3: Justice / Truth | about +5.5%, alone | the +1 skill levels at 3 Awakenings in total |
 | Resonance 6: Light / Daybreak | about +14.3%, alone | against enemies without a weakness in Beyond the Rails |
-
-## Teams and rotations
-
-### Charge team
-
-|  | [零号攻略组](https://www.bilibili.com/video/BV15AymzQEDP/) |
-| --- | --- |
-| Rotation | opener: Iroi: Skill; Esper Zero: Ultimate → Skill; Chaos: Skill (enters by Support Skill, setting off Remora); Hathor: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack; Chaos: Ultimate → Basic Attack ×2 → hold Basic Attack → Basic Attack ×5 → hold Basic Attack → Skill (a direction key once between the two empowered heavy attacks, as in the Stain team) |
-| Rotation | loop: Esper Zero: Ultimate → Skill (enters by Support Skill, setting off Remora); Iroi: Skill (the swap sets off Blossom); Chaos: Skill; Hathor: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack; Chaos: Ultimate → Basic Attack ×2 → hold Basic Attack → Basic Attack ×5 → hold Basic Attack → Skill (on the field he takes the energy from Charge; the Ultimate as soon as it is full) |
-| Reason | The first round sets off Remora first; from the second, Chaos swaps to Esper Zero for Remora and Esper Zero to Iroi for Blossom, then Chaos stays on the field for the Charge energy, which brings the loop close to 16 s. |
-
-### Stain team
-
-|  | 零号攻略组 |
-| --- | --- |
-| Rotation | opener: Esper Zero: Skill; Chaos: Skill (enters by Support Skill); Blackbird: Skill; Hathor: Skill (enters by Support Skill, setting off Stain); Blackbird: Ultimate ×2 (both parts of the Ultimate in a row); Hathor: Ultimate → Skill; Esper Zero: Ultimate; Chaos: Ultimate → Basic Attack ×2 → hold Basic Attack → Basic Attack ×5 → hold Basic Attack → Skill (the heavy attacks are empowered; press a direction key once after the first to reset the Basic Attack string) |
-| Rotation | loop: Blackbird: Skill (enters by Support Skill, setting off Stain); Hathor: Skill; Esper Zero: Skill (then Chaos enters by Support Skill, setting off Remora, and swaps out); Blackbird: Ultimate ×2; Hathor: Ultimate → Skill; Esper Zero: Ultimate; Chaos: Ultimate → Basic Attack ×2 → hold Basic Attack → Basic Attack ×5 → hold Basic Attack → Skill. after Blackbird's Ultimates, the same as the opener |
 
 ## Arcs and cartridges
 

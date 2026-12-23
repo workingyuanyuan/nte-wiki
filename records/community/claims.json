@@ -3715,12 +3715,16 @@
      "who": "黑羽",
      "do": "大招>普攻*2",
      "note": {
-      "zh-tw": "普攻第三段並預輸入第四段；再切{char:灵可}，不做任何操作",
-      "en": "third Basic Attack hit, pre-input the fourth; then swap to {char:灵可} and do nothing",
-      "ja": "通常攻撃3段目を出し4段目を先行入力。続いて{char:灵可}に替えて何もしない",
-      "ko": "일반 공격 3타 후 4타 선입력. 이어서 {char:灵可}로 바꾸고 아무것도 하지 않는다",
-      "zh-cn": "普攻第三段并预输入第四段；再切{char:灵可}，不做任何操作"
+      "en": "third Basic Attack hit, pre-input the fourth",
+      "zh-tw": "普攻第三段並預輸入第四段",
+      "zh-cn": "普攻第三段并预输入第四段",
+      "ja": "通常攻撃3段目を出し4段目を先行入力",
+      "ko": "일반 공격 3타 후 4타 선입력"
      }
+    },
+    {
+     "who": "灵可",
+     "do": "切入"
     },
     {
      "who": "Exe",
@@ -3838,12 +3842,16 @@
      "who": "黑羽",
      "do": "大招>技能",
      "note": {
-      "zh-tw": "第二段大招；再切{char:灵可}，不做操作",
-      "en": "second-stage Ultimate; then swap to {char:灵可} and do nothing",
-      "ja": "2段目のEXレール終結。続いて{char:灵可}に替えて何もしない",
-      "ko": "2단 울티메이트. 이어서 {char:灵可}로 바꾸고 아무것도 하지 않는다",
-      "zh-cn": "第二段大招；再切{char:灵可}，不做操作"
+      "en": "second-stage Ultimate",
+      "zh-tw": "第二段大招",
+      "zh-cn": "第二段大招",
+      "ja": "2段目のEXレール終結",
+      "ko": "2단 울티메이트"
      }
+    },
+    {
+     "who": "灵可",
+     "do": "切入"
     },
     {
      "who": "Exe",
@@ -7851,14 +7859,7 @@
     },
     {
      "who": "伊洛伊",
-     "do": "大招>长按普攻>普攻",
-     "note": {
-      "zh-tw": "長按普攻後再點一下普攻",
-      "en": "after holding Basic Attack, tap it once more",
-      "ja": "通常攻撃長押しの後にもう一度押す",
-      "ko": "일반 공격을 길게 누른 뒤 한 번 더 누른다",
-      "zh-cn": "长按普攻后再点一下普攻"
-     }
+     "do": "大招>长按普攻>普攻"
     },
     {
      "who": "九原",
@@ -9297,11 +9298,22 @@
      "who": "黑羽",
      "do": "大招>普攻*5>强化技能>普攻*5>强化技能>普攻*5>强化技能",
      "note": {
-      "zh-tw": "變身後打到第 5 段就接強化技能，共 3 套；環合值滿後切{char:翳}刷新浸染",
-      "en": "once transformed, the Enhanced Skill after each fifth hit, three sets; with the Esper Cycle gauge full, swap to {char:翳} to refresh Stain",
-      "ja": "変身後は5段目ごとに強化スキル、計3セット。連環値が満ちたら{char:翳}に替えて浸染を更新",
-      "ko": "변신 후 5타마다 강화 스킬, 총 3세트. 사이클 게이지가 차면 {char:翳}로 바꿔 스테인을 갱신",
-      "zh-cn": "变身后打到第 5 段就接强化技能，共 3 套；环合值满后切{char:翳}刷新浸染"
+      "en": "once transformed, the Enhanced Skill after each fifth hit, three sets",
+      "zh-tw": "變身後打到第 5 段就接強化技能，共 3 套",
+      "zh-cn": "变身后打到第 5 段就接强化技能，共 3 套",
+      "ja": "変身後は5段目ごとに強化スキル、計3セット",
+      "ko": "변신 후 5타마다 강화 스킬, 총 3세트"
+     }
+    },
+    {
+     "who": "翳",
+     "do": "切入",
+     "note": {
+      "en": "with the Esper Cycle gauge full, to refresh Stain",
+      "zh-tw": "環合值滿後切入，刷新浸染",
+      "zh-cn": "环合值满后切入，刷新浸染",
+      "ja": "連環値が満ちてから交代し、浸染を更新",
+      "ko": "사이클 게이지가 차면 교대해 스테인을 갱신"
      }
     },
     {
@@ -9436,13 +9448,17 @@
    "steps": [
     {
      "who": "黑羽",
-     "do": "技能",
+     "do": "技能"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "切入",
      "note": {
-      "zh-tw": "再切{char:卡厄斯}，以即瞬環合觸發浸染",
-      "en": "then swap to {char:卡厄斯}, whose instant Esper Cycle sets off Stain",
-      "ja": "続いて{char:卡厄斯}に替え、即時連環で浸染を起こす",
-      "ko": "이어서 {char:卡厄斯}로 바꿔 즉시 사이클로 스테인을 일으킨다",
-      "zh-cn": "再切{char:卡厄斯}，以即瞬环合触发浸染"
+      "en": "the instant Esper Cycle sets off Stain",
+      "zh-tw": "以即瞬環合觸發浸染",
+      "zh-cn": "以即瞬环合触发浸染",
+      "ja": "即時連環で浸染を起こす",
+      "ko": "즉시 사이클로 스테인을 일으킨다"
      }
     },
     {
@@ -9510,13 +9526,17 @@
    "steps": [
     {
      "who": "黑羽",
-     "do": "技能",
+     "do": "技能"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "切入",
      "note": {
-      "zh-tw": "再切{char:卡厄斯}，以即瞬環合觸發浸染",
-      "en": "then swap to {char:卡厄斯}, whose instant Esper Cycle sets off Stain",
-      "ja": "続いて{char:卡厄斯}に替え、即時連環で浸染を起こす",
-      "ko": "이어서 {char:卡厄斯}로 바꿔 즉시 사이클로 스테인을 일으킨다",
-      "zh-cn": "再切{char:卡厄斯}，以即瞬环合触发浸染"
+      "en": "the instant Esper Cycle sets off Stain",
+      "zh-tw": "以即瞬環合觸發浸染",
+      "zh-cn": "以即瞬环合触发浸染",
+      "ja": "即時連環で浸染を起こす",
+      "ko": "즉시 사이클로 스테인을 일으킨다"
      }
     },
     {
@@ -10198,14 +10218,18 @@
      "do": "技能"
     },
     {
+     "who": "残虹",
+     "do": "切入"
+    },
+    {
      "who": "安魂曲",
      "do": "技能",
      "note": {
-      "zh-tw": "切{char:残虹}後立刻環合切入",
-      "en": "swap to {char:残虹}, then at once into her through the Esper Cycle",
-      "ja": "{char:残虹}に替えてすぐ異能連環で交代",
-      "ko": "{char:残虹}로 바꾼 뒤 바로 에스퍼 사이클로 교체",
-      "zh-cn": "切{char:残虹}后立刻环合切入"
+      "en": "at once, enters through the Esper Cycle",
+      "zh-tw": "立刻環合切入",
+      "zh-cn": "立刻环合切入",
+      "ja": "すぐ異能連環で登場",
+      "ko": "바로 에스퍼 사이클로 등장"
      }
     },
     {
@@ -11300,14 +11324,25 @@
      }
     },
     {
+     "who": "早雾",
+     "do": "切入",
+     "note": {
+      "en": "a quick swap that keeps the Esper Cycle",
+      "zh-tw": "秒切，但留著環合",
+      "zh-cn": "秒切，但留着环合",
+      "ja": "一瞬だけ交代し、異能連環は残す",
+      "ko": "잠깐 교대하되 에스퍼 사이클은 남긴다"
+     }
+    },
+    {
      "who": "灵可",
      "do": "技能",
      "note": {
-      "zh-tw": "先秒切{char:早雾}但留著環合，再切{char:灵可}，合擊選{char:残虹}觸發減抗",
-      "en": "first a quick swap to {char:早雾} keeping the Esper Cycle, then {char:灵可}, choosing {char:残虹} for the strike to apply RES shred",
-      "ja": "先に{char:早雾}へ一瞬交代して異能連環は残し、次に{char:灵可}でシンクロ攻撃に{char:残虹}を選んで耐性ダウン",
-      "ko": "먼저 {char:早雾}로 잠깐 교체하되 에스퍼 사이클은 남기고, {char:灵可}로 바꿔 협공에 {char:残虹}를 골라 저항 감소",
-      "zh-cn": "先秒切{char:早雾}但留着环合，再切{char:灵可}，合击选{char:残虹}触发减抗"
+      "en": "choose {char:残虹} for the joint strike to apply RES shred",
+      "zh-tw": "合擊選{char:残虹}觸發減抗",
+      "zh-cn": "合击选{char:残虹}触发减抗",
+      "ja": "シンクロ攻撃に{char:残虹}を選んで耐性ダウン",
+      "ko": "협공에 {char:残虹}를 골라 저항 감소"
      }
     },
     {
@@ -11965,13 +12000,17 @@
     },
     {
      "who": "主角",
-     "do": "技能",
+     "do": "技能"
+    },
+    {
+     "who": "卡厄斯",
+     "do": "切入",
      "note": {
-      "en": "then {char:卡厄斯} enters by Support Skill, setting off Remora, and swaps out",
-      "zh-tw": "接著{char:卡厄斯}援護入場觸發延滯，再切走",
-      "ja": "続いて{char:卡厄斯}がサポートスキルで登場して延滞を起こし、交代する",
-      "ko": "이어서 {char:卡厄斯}가 서포트 스킬로 등장해 레모라를 일으킨 뒤 교체",
-      "zh-cn": "接着{char:卡厄斯}援护入场触发延滞，再切走"
+      "en": "enters by Support Skill, sets off Remora, then swaps out",
+      "zh-tw": "援護入場觸發延滯，再切走",
+      "zh-cn": "援护入场触发延滞，再切走",
+      "ja": "サポートスキルで登場して延滞を起こし、交代する",
+      "ko": "서포트 스킬로 등장해 레모라를 일으킨 뒤 교대"
      }
     },
     {
@@ -14034,7 +14073,7 @@
       "en": "applies Remora and buffs",
       "zh-tw": "掛上延滯，加上增益",
       "ja": "延滞を付けてバフ",
-      "ko": "리모라를 걸고 버프",
+      "ko": "레모라를 걸고 버프",
       "zh-cn": "挂上延滞，加上增益"
      }
     },
@@ -14169,7 +14208,7 @@
       "en": "applies Remora",
       "zh-tw": "掛上延滯",
       "ja": "延滞を付ける",
-      "ko": "리모라를 건다",
+      "ko": "레모라를 건다",
       "zh-cn": "挂上延滞"
      }
     },
@@ -14221,7 +14260,7 @@
     "en": "The second round again starts with {char:伊洛伊}; since Remora is now kept up, from then on {char:曳尔沐} can swap to {char:伊洛伊} for a little Blossom.",
     "zh-tw": "第二輪還是{char:伊洛伊}起手，之後切{char:曳尔沐}繼續循環；因為延滯已經永續了，第二輪開始{char:曳尔沐}可以切{char:伊洛伊}，打一點點創生花。",
     "ja": "2巡目も{char:伊洛伊}から始める。延滞が途切れなくなっているので、以降は{char:曳尔沐}から{char:伊洛伊}に交代して創生花を少し出せる。",
-    "ko": "두 번째 바퀴도 {char:伊洛伊}로 시작한다. 이제 리모라가 끊기지 않으니 이후로는 {char:曳尔沐}에서 {char:伊洛伊}로 교대해 블라썸을 조금 낼 수 있다.",
+    "ko": "두 번째 바퀴도 {char:伊洛伊}로 시작한다. 이제 레모라가 끊기지 않으니 이후로는 {char:曳尔沐}에서 {char:伊洛伊}로 교대해 블라썸을 조금 낼 수 있다.",
     "zh-cn": "第二轮还是{char:伊洛伊}起手，之后切{char:曳尔沐}继续循环；因为延滞已经永续了，第二轮开始{char:曳尔沐}可以切{char:伊洛伊}，打一点点创生花。"
    }
   },
@@ -14414,11 +14453,22 @@
      "who": "明音凛",
      "do": "大招",
      "note": {
-      "en": "the second part of the Ultimate; then a plain switch to {char:真红}, whose Esper Cycle brings in {char:伊洛伊}",
-      "zh-tw": "二段大招；之後普通切人回{char:真红}，再用{char:真红}的環合切{char:伊洛伊}",
-      "zh-cn": "二段大招；之后普通切人回{char:真红}，再用{char:真红}的环合切{char:伊洛伊}",
-      "ja": "終結の2段目。その後通常の交代で{char:真红}に戻し、{char:真红}の連環で{char:伊洛伊}に交代",
-      "ko": "울티메이트 2단. 이후 일반 교대로 {char:真红}에게 돌아가고, {char:真红}의 사이클로 {char:伊洛伊}로 교대"
+      "en": "the second part of the Ultimate",
+      "zh-tw": "二段大招",
+      "zh-cn": "二段大招",
+      "ja": "終結の2段目",
+      "ko": "울티메이트 2단"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "切入",
+     "note": {
+      "en": "a plain switch; her Esper Cycle then brings in {char:伊洛伊}",
+      "zh-tw": "普通切人；再用她的環合切{char:伊洛伊}",
+      "zh-cn": "普通切人；再用她的环合切{char:伊洛伊}",
+      "ja": "通常の交代。続いて自身の連環で{char:伊洛伊}に交代",
+      "ko": "일반 교대. 이어서 자신의 사이클로 {char:伊洛伊}로 교대"
      }
     },
     {
@@ -14622,36 +14672,58 @@
      }
     },
     {
+     "who": "真红",
+     "do": "技能",
+     "note": {
+      "en": "one quick kick fills the Esper Cycle gauge; the creator's {char:真红} has two Awakenings",
+      "zh-tw": "馬上踢一腳，環合值直接滿了；創作者的{char:真红}是二覺",
+      "zh-cn": "马上踢一脚，环合值直接满了；创作者的{char:真红}是二觉",
+      "ja": "すぐ一蹴りすると連環ゲージが満タンになる。投稿者の{char:真红}は覚醒2つ",
+      "ko": "바로 한 번 차면 사이클 게이지가 가득 찬다. 제작자의 {char:真红}는 각성 2개"
+     }
+    },
+    {
      "who": "明音凛",
      "do": "技能>大招",
      "note": {
-      "en": "first the creator's {char:真红} (two Awakenings) comes on for one quick kick, which fills the Esper Cycle gauge, then {char:明音凛}; sets off a permanent Remora",
-      "zh-tw": "先切創作者二覺的{char:真红}，馬上踢一腳，環合值直接滿了，再切{char:明音凛}；觸發永久的延滯",
-      "zh-cn": "先切创作者二觉的{char:真红}，马上踢一脚，环合值直接满了，再切{char:明音凛}；触发永久的延滞",
-      "ja": "先に投稿者の{char:真红}（覚醒2つ）が出てすぐ一蹴りし、連環ゲージが満タンになってから{char:明音凛}に交代。永続する延滞を発動",
-      "ko": "먼저 제작자의 {char:真红}(각성 2개)가 나와 바로 한 번 차서 사이클 게이지를 채운 뒤 {char:明音凛}로 교대. 영구적인 리모라를 발동"
+      "en": "sets off a permanent Remora",
+      "zh-tw": "觸發永久的延滯",
+      "zh-cn": "触发永久的延滞",
+      "ja": "永続する延滞を発動",
+      "ko": "영구적인 레모라를 발동"
      }
     },
     {
      "who": "曳尔沐",
      "do": "技能>大招",
      "note": {
-      "en": "Skill and Ultimate already give all her buffs, so do not stay on for more; then switch to {char:伊洛伊}, which sets off Blossom and so Charge",
-      "zh-tw": "技能接大招就打出她的全部增益，不要貪；之後切{char:伊洛伊}觸發創生，盈蓄就觸發了",
-      "zh-cn": "技能接大招就打出她的全部增益，不要贪；之后切{char:伊洛伊}触发创生，盈蓄就触发了",
-      "ja": "スキルと終結だけで彼女のバフはすべて出るので欲張らない。その後{char:伊洛伊}に交代して創生を起こし、これで充蓄も起きる",
-      "ko": "스킬과 울티메이트만으로 그녀의 버프가 모두 나오니 욕심내지 않는다. 이후 {char:伊洛伊}로 교대해 블러섬을 일으키면 차지도 일어난다"
+      "en": "Skill and Ultimate already give all her buffs, so do not stay on for more",
+      "zh-tw": "技能接大招就打出她的全部增益，不要貪",
+      "zh-cn": "技能接大招就打出她的全部增益，不要贪",
+      "ja": "スキルと終結だけで彼女のバフはすべて出るので欲張らない",
+      "ko": "스킬과 울티메이트만으로 그녀의 버프가 모두 나오니 욕심내지 않는다"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "切入",
+     "note": {
+      "en": "sets off Blossom and so Charge",
+      "zh-tw": "觸發創生，盈蓄也就觸發了",
+      "zh-cn": "触发创生，盈蓄也就触发了",
+      "ja": "創生を起こし、これで充蓄も起きる",
+      "ko": "블라썸을 일으키면 차지도 일어난다"
      }
     },
     {
      "who": "真红",
-     "do": "技能*5>大招*3",
+     "do": "大招>(普攻>强化技能)*5>大招*3",
      "note": {
-      "en": "now with every buff: after a flurry of attacks, five Skills and three Ultimates",
-      "zh-tw": "此時吃滿所有增益：一頓猛攻之後，技能 5 次接大招 3 次",
-      "zh-cn": "此时吃满所有增益：一顿猛攻之后，技能 5 次接大招 3 次",
-      "ja": "全バフを受けた状態で、ひとしきり攻撃した後にスキル5回と終結3回",
-      "ko": "모든 버프를 받은 상태로 한바탕 공격한 뒤 스킬 5회와 울티메이트 3회"
+      "en": "now with every buff: a flurry of attacks, five Skills, then three Ultimates",
+      "zh-tw": "此時吃滿所有增益：一頓猛攻，共 5 次技能，再接 3 次大招",
+      "zh-cn": "此时吃满所有增益：一顿猛攻，共 5 次技能，再接 3 次大招",
+      "ja": "全バフを受けた状態で猛攻し、スキルを計5回、続けて終結を3回",
+      "ko": "모든 버프를 받은 상태로 한바탕 공격해 스킬 모두 5회, 이어서 울티메이트 3회"
      }
     }
    ]
@@ -14693,24 +14765,35 @@
     },
     {
      "who": "伊洛伊",
-     "do": "技能>大招",
+     "do": "技能>大招>长按普攻>普攻",
      "note": {
       "en": "her entry sets off Blossom and Charge; Skill and Ultimate bring every buff up again, then the floating cannon",
-      "zh-tw": "切入觸發創生和盈蓄；再接技能、大招，再次拉滿全部增益，之後直接放浮游炮",
-      "zh-cn": "切入触发创生和盈蓄；再接技能、大招，再次拉满全部增益，之后直接放浮游炮",
+      "zh-tw": "切入觸發創生和盈蓄；技能、大招再次拉滿全部增益，之後放浮游炮",
+      "zh-cn": "切入触发创生和盈蓄；技能、大招再次拉满全部增益，之后放浮游炮",
       "ja": "交代で創生と充蓄を起こす。スキルと終結で再び全バフを揃え、その後浮遊砲",
-      "ko": "교대로 블러섬과 차지를 일으킨다. 스킬과 울티메이트로 다시 모든 버프를 채우고 부유포"
+      "ko": "교대로 블라썸과 차지를 일으킨다. 스킬과 울티메이트로 다시 모든 버프를 채우고 부유포"
      }
     },
     {
      "who": "明音凛",
      "do": "大招",
      "note": {
-      "en": "not straight back to {char:真红}: {char:明音凛}'s Ultimate can be fitted in here, with every buff on her; then back to {char:真红} to deal damage",
-      "zh-tw": "這時不要直接切回{char:真红}，要切回{char:明音凛}多放一次大招，她也吃到全部增益；然後趕緊切回{char:真红}輸出",
-      "zh-cn": "这时不要直接切回{char:真红}，要切回{char:明音凛}多放一次大招，她也吃到全部增益；然后赶紧切回{char:真红}输出",
-      "ja": "ここで{char:真红}にすぐ戻さず、{char:明音凛}に交代して終結を挟む。彼女も全バフを受けている。その後すぐ{char:真红}に戻して攻撃",
-      "ko": "여기서 바로 {char:真红}로 돌아가지 말고 {char:明音凛}로 교대해 울티메이트를 끼운다. 그녀도 모든 버프를 받는다. 이후 곧바로 {char:真红}로 돌아가 딜"
+      "en": "her Ultimate can be fitted in here before {char:真红}, with every buff on her",
+      "zh-tw": "先不切回{char:真红}，在這裡多放一次大招，她也吃到全部增益",
+      "zh-cn": "先不切回{char:真红}，在这里多放一次大招，她也吃到全部增益",
+      "ja": "{char:真红}に戻す前にここで終結を挟む。彼女も全バフを受けている",
+      "ko": "{char:真红}로 돌아가기 전에 여기서 울티메이트를 끼운다. 그녀도 모든 버프를 받는다"
+     }
+    },
+    {
+     "who": "真红",
+     "do": "技能>普攻",
+     "note": {
+      "en": "back on at once to deal damage",
+      "zh-tw": "趕緊切回來輸出",
+      "zh-cn": "赶紧切回来输出",
+      "ja": "すぐに戻して攻撃",
+      "ko": "곧바로 돌아와 딜"
      }
     }
    ]
@@ -15524,14 +15607,25 @@
    },
    "steps": [
     {
+     "who": "伊洛伊",
+     "do": "切入",
+     "note": {
+      "en": "once {char:真红}'s dragon breath fills the Esper Cycle; sets off Blossom",
+      "zh-tw": "{char:真红}龍噴後滿環合時切入，打出創生",
+      "zh-cn": "{char:真红}龙喷后满环合时切入，打出创生",
+      "ja": "{char:真红}のドラゴンブレスで連環が満ちたら交代し、創生を起こす",
+      "ko": "{char:真红}의 드래곤 브레스로 사이클이 차면 교대해 블라썸을 일으킨다"
+     }
+    },
+    {
      "who": "明音凛",
      "do": "技能>大招",
      "note": {
-      "en": "first, once {char:真红}'s dragon breath fills the Esper Cycle, switch to {char:伊洛伊} for Blossom with no input; with {char:明音凛} in the team Remora need not be set off again",
-      "zh-tw": "先在{char:真红}龍噴後滿環合時切{char:伊洛伊}打出創生，無需任何操作；因為有{char:明音凛}，不必重複打延滯反應",
-      "ja": "まず{char:真红}のドラゴンブレスで連環が満ちたら{char:伊洛伊}に交代して創生、操作は不要。{char:明音凛}がいるので延滞を起こし直す必要はない",
-      "ko": "먼저 {char:真红}의 드래곤 브레스로 사이클이 차면 {char:伊洛伊}로 교대해 블라썸, 조작은 필요 없다. {char:明音凛}가 있어 레모라를 다시 일으킬 필요가 없다",
-      "zh-cn": "先在{char:真红}龙喷后满环合时切{char:伊洛伊}打出创生，无需任何操作；因为有{char:明音凛}，不必重复打延滞反应"
+      "en": "with {char:明音凛} in the team Remora need not be set off again",
+      "zh-tw": "因為有{char:明音凛}，不必重複打延滯反應",
+      "zh-cn": "因为有{char:明音凛}，不必重复打延滞反应",
+      "ja": "{char:明音凛}がいるので延滞を起こし直す必要はない",
+      "ko": "{char:明音凛}가 있어 레모라를 다시 일으킬 필요가 없다"
      }
     },
     {
@@ -18395,7 +18489,7 @@
       "en": "five Enhanced Skills, then the Ultimate pressed three times to dash between targets, ending with the dragon breath; a Skill before she leaves the field adds a little damage",
       "zh-tw": "打出 5 次強化技能，再按 3 次大招穿梭攻擊，以龍噴收尾；下場前也可以再放一次技能，多偷點傷害",
       "ja": "強化スキルを5回、続けて終結を3回押して目標間を移動しながら攻撃し、ドラゴンのブレスで締める。退場前にスキルをもう1回使うと少しダメージが増える",
-      "ko": "강화 스킬 5회, 이어서 울티메이트를 3회 눌러 대상 사이를 오가며 공격하고 용의 브레스로 마무리. 퇴장 전에 스킬을 한 번 더 쓰면 피해가 조금 늘어난다",
+      "ko": "강화 스킬 5회, 이어서 울티메이트를 3회 눌러 대상 사이를 오가며 공격하고 드래곤 브레스로 마무리. 퇴장 전에 스킬을 한 번 더 쓰면 피해가 조금 늘어난다",
       "zh-cn": "打出 5 次强化技能，再按 3 次大招穿梭攻击，以龙喷收尾；下场前也可以再放一次技能，多偷点伤害"
      }
     }
@@ -18414,13 +18508,24 @@
    "team": "@66",
    "at": 157,
    "variant": {
-    "en": "loop (4-2-3-4-2-1): {char:真红} fills the Esper Cycle before leaving the field; switch to {char:伊洛伊}, who sets off Blossom and casts nothing, then straight to {char:明音凛}",
-    "zh-tw": "循環軸（4234 21）：{char:真红}下場前會打滿環合，此時切{char:伊洛伊}打出創生，她不需要放任何技能，直接切{char:明音凛}",
-    "ja": "ループ（4234 21）：{char:真红}は退場前に異能連環を満たしている。{char:伊洛伊}に交代して創生を起こし、技能は使わずすぐ{char:明音凛}へ",
-    "ko": "순환(4234 21): {char:真红}는 퇴장 전에 에스퍼 사이클을 채워 둔다. {char:伊洛伊}로 교체해 블라썸을 일으키고, 스킬 없이 바로 {char:明音凛}로",
-    "zh-cn": "循环轴（4234 21）：{char:真红}下场前会打满环合，此时切{char:伊洛伊}打出创生，她不需要放任何技能，直接切{char:明音凛}"
+    "en": "loop (4-2-3-4-2-1)",
+    "zh-tw": "循環軸（4234 21）",
+    "zh-cn": "循环轴（4234 21）",
+    "ja": "ループ（4234 21）",
+    "ko": "순환(4234 21)"
    },
    "steps": [
+    {
+     "who": "伊洛伊",
+     "do": "切入",
+     "note": {
+      "en": "{char:真红} fills the Esper Cycle before leaving the field; the switch sets off Blossom",
+      "zh-tw": "{char:真红}下場前會打滿環合，此時切入打出創生",
+      "zh-cn": "{char:真红}下场前会打满环合，此时切入打出创生",
+      "ja": "{char:真红}は退場前に異能連環を満たしている。交代で創生を起こす",
+      "ko": "{char:真红}는 퇴장 전에 에스퍼 사이클을 채워 둔다. 교대로 블라썸을 일으킨다"
+     }
+    },
     {
      "who": "明音凛",
      "do": "技能>大招",
@@ -19617,7 +19722,7 @@
     "en": "The creator's reason for calling her the best-supported main DPS: every player has had at least three standard-character selectors (probably five for players since launch), so {char:达芙蒂尔} is at two Awakenings or more; a player who must spend one selector on {char:早雾} still has {char:达芙蒂尔} at one Awakening, or at two if a single off-target pull lands on her; one Awakening each on {char:达芙蒂尔} and {char:残虹} makes the game feel ten times better, in the creator's words.",
     "zh-tw": "創作者說她是待遇最好的主 C 的理由：官方至少送了 3 個常駐自選（開服玩家應該是 5 個），所以{char:达芙蒂尔}最少是二覺；即使必須自選一個{char:早雾}，{char:达芙蒂尔}只要歪到一個就是二覺，一個都沒歪到最低也是一覺；一覺{char:达芙蒂尔}配一覺{char:残虹}，用創作者的話說，遊戲體驗「翻了 10 倍」。",
     "ja": "彼女を最も優遇されたメインアタッカーとする理由：どのプレイヤーも恒常キャラの自選を最低3回（リリース時からのプレイヤーはおそらく5回）もらっているので、{char:达芙蒂尔}は覚醒2以上になる。自選を1回{char:早雾}に使う必要があっても、すり抜けで{char:达芙蒂尔}が1体出れば覚醒2、出なくても最低覚醒1。覚醒1の{char:达芙蒂尔}と覚醒1の{char:残虹}でゲーム体験は「10倍」になると投稿者は言う。",
-    "ko": "그녀를 가장 대우받는 메인 딜러로 보는 이유: 모든 플레이어가 상시 캐릭터 선택권을 최소 3개(출시 때부터 한 플레이어는 아마 5개) 받았으니 {char:达芙蒂尔}는 각성 2 이상이다. 선택권 하나를 {char:早雾}에 써야 해도, 픽뚫로 {char:达芙蒂尔}가 하나 나오면 각성 2, 하나도 안 나와도 최소 각성 1이다. 각성 1 {char:达芙蒂尔}와 각성 1 {char:残虹}면 게임 체감이 「10배」가 된다고 제작자는 말한다.",
+    "ko": "그녀를 가장 대우받는 메인 딜러로 보는 이유: 모든 플레이어가 상시 캐릭터 선택권을 최소 3개(출시 때부터 한 플레이어는 아마 5개) 받았으니 {char:达芙蒂尔}는 각성 2 이상이다. 선택권 하나를 {char:早雾}에 써야 해도, 픽뚫로 {char:达芙蒂尔}가 하나 나오면 각성 2, 하나도 안 나와도 최소 각성 1이다. 각성 1 {char:达芙蒂尔}와 각성 1 {char:残虹}이면 게임 체감이 「10배」가 된다고 제작자는 말한다.",
     "zh-cn": "创作者说她是待遇最好的主 C 的理由：官方至少送了 3 个常驻自选（开服玩家应该是 5 个），所以{char:达芙蒂尔}最少是二觉；即使必须自选一个{char:早雾}，{char:达芙蒂尔}只要歪到一个就是二觉，一个都没歪到最低也是一觉；一觉{char:达芙蒂尔}配一觉{char:残虹}，用创作者的话说，游戏体验「翻了 10 倍」。"
    }
   },

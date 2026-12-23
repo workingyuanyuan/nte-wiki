@@ -2,6 +2,14 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-23: rotations as key tables on the guide pages
+
+- Writer: Claude, a cloud session. `build_community.py` prints each rotation as a table, a row per step (whom to switch to, the default PC keys, when); all teams of a page stand in one section after the keys, plain orders before the ones the guide calls advanced. No new claim. Swaps that only a step's note named became steps of their own (`切入`, 11 rotations). Korean particles after a name now follow its last syllable (`josa`).
+- Checks: the keys of all 57 shown rotations were compared with the records by a second script, zh-tw against the records and the other languages against zh-tw. A reader agent that had not seen the work played through three pages with the fetch tool and named the steps it would have pressed wrong.
+- From its findings, read again on the frames and subtitles by another session: 叮咣一顿炫's opener and loop (`BV12sW76pErY`): Shinku's kick is E, Iroi is swapped in without a key before the burst, the burst starts with Q, the loop ends on Shinku. The copied monster skill (`BV1BNGS6KEXm`) is on E. The second stage of Akane Rin's and Blackbird's Ultimate does not need a full ring (`BV1BeJC6qEAr`, `BV1DaaF6AEay`); the controls page and the key notes say so.
+- Prose ledger: about 1,300 units, read by three Claude subagents and, for what changed after them, by the writer; 3 flagged (a note that only repeated its keys, a sentence about a table column), removed.
+- Limits: nobody pressed the keys in the game; the final Ultimate press that ends Shinku's burst is on the controls page, not in the creator's words.
+
 ## 2026-12-23: controls page and the default keys on the guide pages
 
 - Writer: Claude Opus 5.6. `systems/controls` in five languages (zh-cn by script), the default-key section at the top of the 12 guide pages (`build_community.py`), a pointer in `llms.txt`. Keys read frame by frame from the settings and driving screens in the videos of `SOURCES.md` (Controls), timing from the tutorial text.

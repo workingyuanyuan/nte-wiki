@@ -313,6 +313,7 @@ ACTS = {  # the guides' words for one action in a rotation, beyond the four skil
     '长按普攻': {'en': 'hold Basic Attack', 'zh-tw': '長按普通攻擊', 'zh-cn': '长按普通攻击', 'ja': '通常攻撃長押し', 'ko': '일반 공격 길게 누르기'},
     '强化技能': {'en': 'Enhanced Skill', 'zh-tw': '強化技能', 'zh-cn': '强化技能', 'ja': '強化スキル', 'ko': '강화 스킬'},
     '怪物技能': {'en': 'copied monster skill', 'zh-tw': '複製的怪物技能', 'zh-cn': '复制的怪物技能', 'ja': 'コピーした怪物スキル', 'ko': '복제한 괴물 스킬'},
+    '切入': {'en': 'swap in only', 'zh-tw': '只切入', 'zh-cn': '只切入', 'ja': '交代のみ', 'ko': '교대만'},
     '闪避': {'en': 'dodge', 'zh-tw': '閃避', 'zh-cn': '闪避', 'ja': '回避', 'ko': '회피'},
 }
 
@@ -325,29 +326,54 @@ KEY_SOURCES = [  # their titles in each language are read from the controls page
 KEYS = {
     'en': dict(title='Default keys', device='Device', hold='Hold Basic Attack', dodge='Dodge', switch='Switch to Character 1–4', tap='Left click', held='Hold left click',
                evade='Right click or Left Shift', hold_b='Hold {b}', dpad='D-pad up, right, down, left',
-               note='"Character: actions" is that character\'s number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. '
-                    'A Support Skill is the number key while that character\'s portrait pulses; when a step says that the character enters with it, the step\'s own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. '
-                    'Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).'),
+               pulse='number key while the portrait pulses', who='Character', keys='Keys (PC)', how='When and how',
+               notes=[
+                   'At each step press the character\'s number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.',
+                   'E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.',
+                   "A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.",
+                   'In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.',
+                   'Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).',
+               ]),
     'zh-tw': dict(title='預設按鍵', device='裝置', hold='長按普通攻擊', dodge='閃避', switch='切換角色 1 至 4', tap='滑鼠左鍵', held='按住滑鼠左鍵',
                   evade='滑鼠右鍵或左 Shift', hold_b='按住 {b}', dpad='方向鍵上、右、下、左',
-                  note='「角色：動作」是先按該角色的數字鍵（隊伍中的位置；已在場上就不用按），再由左到右做動作；×3 是同一個鍵按三次，每次等動作可用時再按；步驟後括號裡寫的次數也要照做。'
-                       '援護技是在該角色頭像律動時按數字鍵；標「援護入場」的步驟，切入後再做該步的動作。強化技能同樣按 E。縮寫一個字母按一次（E 變軌技能、A 普通攻擊、Z 長按普通攻擊、Q 極軌終結）：EEAAAE 是 E、E、左鍵三次、E。'
-                       '紅色預警圈出現時，隨時可按 E，或在兩個圈完全重疊時按滑鼠左鍵（[操作方法](/zh-tw/systems/controls/)）。'),
+               pulse='頭像律動時按數字鍵', who='角色', keys='按鍵（PC）', how='時機與做法',
+               notes=[
+                   '每一步先按該角色的數字鍵（隊伍中的位置；已在場上就不用按），再由左到右按鍵。×3 是同一個鍵按三次，每次等動作可用時再按。',
+                   'E 圖示亮起才能按；Q 要圖示亮起、外圈全滿才能按，極軌終結的第二段只要圖示亮起。圖示上的數字是還要等的秒數。沒寫「按住」的鍵都是點按。',
+                   '援護技是在該角色頭像律動時按數字鍵；標「援護入場」的步驟，切入後再按該步的鍵。',
+                   '縮寫一個字母按一次（E 變軌技能、A 普通攻擊、Z 長按普通攻擊、Q 極軌終結）：EEAAAE 是 E、E、左鍵三次、E。',
+                   '紅色預警圈出現時，隨時可按 E，或在兩個圈完全重疊時按滑鼠左鍵（[操作方法](/zh-tw/systems/controls/)）。',
+               ]),
     'zh-cn': dict(title='默认按键', device='设备', hold='长按普通攻击', dodge='闪避', switch='切换角色 1 至 4', tap='鼠标左键', held='按住鼠标左键',
                   evade='鼠标右键或左 Shift', hold_b='按住 {b}', dpad='方向键上、右、下、左',
-                  note='「角色：动作」是先按该角色的数字键（队伍中的位置；已在场上就不用按），再从左到右做动作；×3 是同一个键按三次，每次等动作可用时再按；步骤后括号里写的次数也要照做。'
-                       '援护技是在该角色头像律动时按数字键；标「援护入场」的步骤，切入后再做该步的动作。强化技能同样按 E。缩写一个字母按一次（E 变轨技能、A 普通攻击、Z 长按普通攻击、Q 极轨终结）：EEAAAE 是 E、E、左键三次、E。'
-                       '红色预警圈出现时，随时可按 E，或在两个圈完全重叠时按鼠标左键（[操作方法](/zh-cn/systems/controls/)）。'),
+               pulse='头像律动时按数字键', who='角色', keys='按键（PC）', how='时机与做法',
+               notes=[
+                   '每一步先按该角色的数字键（队伍中的位置；已在场上就不用按），再从左到右按键。×3 是同一个键按三次，每次等动作可用时再按。',
+                   'E 图标亮起才能按；Q 要图标亮起、外圈全满才能按，极轨终结的第二段只要图标亮起。图标上的数字是还要等的秒数。没写「按住」的键都是点按。',
+                   '援护技是在该角色头像律动时按数字键；标「援护入场」的步骤，切入后再按该步的键。',
+                   '缩写一个字母按一次（E 变轨技能、A 普通攻击、Z 长按普通攻击、Q 极轨终结）：EEAAAE 是 E、E、左键三次、E。',
+                   '红色预警圈出现时，随时可按 E，或在两个圈完全重叠时按鼠标左键（[操作方法](/zh-cn/systems/controls/)）。',
+               ]),
     'ja': dict(title='初期設定のキー', device='機器', hold='通常攻撃長押し', dodge='回避', switch='キャラ切替1〜4', tap='左クリック', held='左クリック長押し',
                evade='右クリックまたは左Shift', hold_b='{b}長押し', dpad='方向キーの上、右、下、左',
-               note='「キャラクター：動作」は、まずそのキャラクターの数字キー（チーム内の位置。すでに場にいれば不要）を押し、続けて左から順に動作を行う。×3は同じキーを3回、毎回動作が使えるようになってから押す。手順の後の括弧に回数があれば、その回数だけ繰り返す。'
-                    'サポートスキルはそのキャラクターのアイコンの点滅中に数字キーを押す。「サポートスキルで登場」とある手順は、登場してからその手順の動作を行う。強化スキルも同じくEである。略語は1文字につき1回押す（Eバイレールスキル、A通常攻撃、Z通常攻撃長押し、Q EXレール終結）。EEAAAEはE、E、左クリック3回、Eとなる。'
-                    '赤い警戒シグナルの輪が出たら、いつでもE、または二つの輪が完全に重なった瞬間に左クリックを押す（[操作方法](/ja/systems/controls/)）。'),
+               pulse='アイコンの点滅中に数字キー', who='キャラクター', keys='キー（PC）', how='タイミングとやり方',
+               notes=[
+                   '各手順では、まずそのキャラクターの数字キー（チーム内の位置。すでに場にいれば不要）を押し、続けて左から順にキーを押す。×3は同じキーを3回、毎回動作が使えるようになってから押す。',
+                   'Eはアイコンが点灯しているとき、Qはアイコンが点灯して外周が満ちているときに押せる。EXレール終結の2段目はアイコンが点灯していればよい。アイコン上の数字は残りの秒数である。「長押し」とないキーは短く押す。',
+                   'サポートスキルはそのキャラクターのアイコンの点滅中に数字キーを押す。「サポートスキルで登場」とある手順は、登場してからその手順のキーを押す。',
+                   '略語は1文字につき1回押す（Eバイレールスキル、A通常攻撃、Z通常攻撃長押し、Q EXレール終結）。EEAAAEはE、E、左クリック3回、Eとなる。',
+                   '赤い警戒シグナルの輪が出たら、いつでもE、または二つの輪が完全に重なった瞬間に左クリックを押す（[操作方法](/ja/systems/controls/)）。',
+               ]),
     'ko': dict(title='기본 조작키', device='기기', hold='일반 공격 길게 누르기', dodge='회피', switch='캐릭터 1~4 전환', tap='마우스 좌클릭', held='마우스 좌클릭 길게 누르기',
                evade='마우스 우클릭 또는 왼쪽 Shift', hold_b='{b} 길게 누르기', dpad='방향키 위, 오른쪽, 아래, 왼쪽',
-               note='「캐릭터: 동작」은 먼저 그 캐릭터의 숫자 키(파티 안의 자리. 이미 필드에 있으면 필요 없다)를 누르고, 왼쪽부터 차례로 동작을 하는 것이다. ×3은 같은 키를 세 번, 매번 동작을 쓸 수 있을 때 누른다. 단계 뒤 괄호에 횟수가 있으면 그만큼 반복한다. '
-                    '서포트 스킬은 그 캐릭터의 프로필이 진동할 때 숫자 키이다. 서포트 스킬로 등장한다고 적힌 단계는 등장한 뒤 그 단계의 동작을 한다. 강화 스킬도 E이다. 약어는 한 글자에 한 번 누른다(E 바이레일 스킬, A 일반 공격, Z 일반 공격 길게 누르기, Q 울티메이트). EEAAAE는 E, E, 좌클릭 3번, E이다. '
-                    '빨간 위험 감지 원이 나타나면 언제든 E를, 또는 두 원이 완전히 겹친 순간 좌클릭을 누른다([조작법](/ko/systems/controls/)).'),
+               pulse='프로필이 진동할 때 숫자 키', who='캐릭터', keys='키(PC)', how='시점과 방법',
+               notes=[
+                   '각 단계에서는 먼저 그 캐릭터의 숫자 키(파티 안의 자리. 이미 필드에 있으면 필요 없다)를 누르고, 왼쪽부터 차례로 키를 누른다. ×3은 같은 키를 세 번, 매번 동작을 쓸 수 있을 때 누른다.',
+                   'E는 아이콘이 켜졌을 때, Q는 아이콘이 켜지고 바깥 고리가 가득 찼을 때 누를 수 있다. 울티메이트 2단은 아이콘만 켜져 있으면 된다. 아이콘 위의 숫자는 남은 초이다. 「길게 누르기」라고 적히지 않은 키는 짧게 누른다.',
+                   '서포트 스킬은 그 캐릭터의 프로필이 진동할 때 숫자 키이다. 서포트 스킬로 등장한다고 적힌 단계는 등장한 뒤 그 단계의 키를 누른다.',
+                   '약어는 한 글자에 한 번 누른다(E 바이레일 스킬, A 일반 공격, Z 일반 공격 길게 누르기, Q 울티메이트). EEAAAE는 E, E, 좌클릭 3번, E이다.',
+                   '빨간 위험 감지 원이 나타나면 언제든 E를, 또는 두 원이 완전히 겹친 순간 좌클릭을 누른다([조작법](/ko/systems/controls/)).',
+               ]),
 }
 
 
@@ -358,7 +384,7 @@ def key_section(lang):
     rows = [['PC', k['tap'], k['held'], 'E', 'Q', k['evade'], '1, 2, 3, 4' if lang in ('en', 'ko') else '1、2、3、4'],
             ['PlayStation', '□', k['hold_b'].format(b='□'), 'R2', '△', 'R1', k['dpad']],
             ['Xbox', 'X', k['hold_b'].format(b='X'), 'RT', 'Y', 'RB', k['dpad']]]
-    return [f"## {k['title']}", '', table([k['device'], slot('basic'), k['hold'], slot('skill'), slot('ult'), k['dodge'], k['switch']], rows), k['note'], '']
+    return [f"## {k['title']}", '', table([k['device'], slot('basic'), k['hold'], slot('skill'), slot('ult'), k['dodge'], k['switch']], rows), *[f'- {x}' for x in k['notes']], '']
 
 
 def key_sources(lang):
@@ -409,6 +435,17 @@ def awakenings(path, lang):
         elif inside and line.startswith('| ') and not line.startswith('| ---'):
             rows.append(line.split('|')[1].strip())
     return rows[1:]  # without the header row
+
+
+def josa(name, particle):
+    """The Korean particle in the form that `name` takes: 엘림 + 를 -> 을, 레이븐 + 로 -> 으로."""
+    last = re.sub(r'[^가-힣A-Za-z0-9]', '', name)[-1:]
+    if not re.fullmatch(r'[가-힣]', last):
+        return particle
+    tail = (ord(last) - 0xAC00) % 28  # 0: no final consonant, 8: ㄹ
+    for closed, open_ in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('이나', '나'), ('으로', '로')):
+        if particle in (closed, open_):
+            return open_ if tail == 0 or (closed == '으로' and tail == 8) else closed
 
 
 def split_ops(text):
@@ -515,10 +552,32 @@ def main():
                 raise SystemExit(f'records/community/claims.json: unknown {kind} {w!r}')
             n = table[by[norm(w)]][lang]
             return n if lang == 'en' or n.startswith('「') else f'「{n}」'
+        if lang == 'ko':  # the particle after a name follows how the name ends
+            text = re.sub(r'(\{(?:char|arc|cart):[^}]+\})(으로(?=[는도](?![가-힣]))|로(?=[는도](?![가-힣]))|이나(?![가-힣])|나(?![가-힣])|(?:으로|로|은|는|이|가|을|를|과|와)(?![가-힣]))',
+                          lambda m: m.group(1) + josa(fill(m.group(1), lang), m.group(2)), text)
         out = re.sub(r'\{(char|arc|cart):([^}]+)\}', one, text)
         if re.search(r'[{}]', out):
             raise SystemExit(f'records/community/claims.json: a brace left in {text!r}')
         return out
+
+    def press(do, lang):
+        """'大招>技能>普攻*2' -> the default PC keys in order ('Q → E → left click ×2'), groups as in acts().
+        An action that a key alone does not tell apart (an Enhanced Skill, a copied monster skill) keeps its name."""
+        k, out = KEYS[lang], []
+        paren = '{}（{}）' if lang in ZH else '{} ({})'
+        keys = {'basic': k['tap'], 'skill': 'E', 'ult': 'Q', 'support': paren.format(SLOTS['support'][lang], k['pulse'])}
+        named = {'长按普攻': k['held'], '重击': k['held'], '闪避': k['evade'], '强化技能': paren.format('E', ACTS['强化技能'][lang]), '怪物技能': paren.format('E', ACTS['怪物技能'][lang]), '切入': ACTS['切入'][lang]}
+        for w in re.split(r'>(?![^()]*\))', do):
+            w = w.strip()
+            m = re.fullmatch(r'\(([^()]+)\)(?:\*(\d+))?', w)
+            if m:
+                out.append(('（{}）' if lang in ZH else '({})').format(press(m.group(1), lang)) + (f' ×{m.group(2)}' if m.group(2) else ''))
+                continue
+            m = re.fullmatch(r'(.+?)\*(\d+)', w)
+            w, n = (m.group(1), m.group(2)) if m else (w, '')
+            out.append((named[w] if w in named else keys[SLOT_WORDS[w]]) + (f' ×{n}' if n else ''))
+        text = ' → '.join(out)
+        return re.sub(r'\b(Left click|Hold left|Right click)', lambda m: m.group(1).lower(), text) if lang == 'en' else text
 
     def acts(do, lang):
         """'大招>技能>普攻*2' -> the actions in order, in the page's language. Actions done as a group, one
@@ -802,18 +861,37 @@ def main():
                     return fill('{arc:' + item['arc'] + '}', lang)
                 return fill('{cart:' + item['cartridge'] + '}', lang)
 
+            def advanced(c):
+                v = c.get('variant', {}).get('zh-cn', '')
+                return any(x in v for x in ('进阶', '熟练后'))
+
+            def variant_head(c):
+                """The rotation's heading, and what a long variant explains after its colon, for the first row."""
+                v = fill(c['variant'][lang], lang) if 'variant' in c else g['rotation']
+                v = v[0].upper() + v[1:]
+                m = re.fullmatch(r'(.+?)(?:：|: )(.{30,})', v)
+                return m.groups() if m else (v, '')
+
+            def steps_table(c, src, lead=''):
+                """One rotation, a row per step: whom to switch to, the default PC keys, and when."""
+                k = KEYS[lang]
+                rows = [[i, plain(slug_of(st['who'])), press(st['do'], lang), fill(st['note'][lang], lang) if 'note' in st else '']
+                        for i, st in enumerate(c['steps'], 1)]
+                if lead:
+                    rows.insert(0, [t['note'], '', '', lead])
+                if 'note' in c:
+                    rows.append([t['note'], '', '', fill(c['note'][lang], lang)])
+                return table(['', k['who'], k['keys'], f"{k['how']}（{src}）" if lang in ZH else f"{k['how']} ({src})"], rows)
+
             def row_text(c):
-                if c['kind'] == 'rotation':
-                    steps = ('；' if lang in ZH else '; ').join(
-                        g['step'].format(who=plain(slug_of(st['who'])), acts=acts(st['do'], lang))
-                        + ((f"（{fill(st['note'][lang], lang)}）" if lang in ZH else f" ({fill(st['note'][lang], lang)})") if 'note' in st else '')
-                        for st in c['steps'])
-                    head = (fill(c['variant'][lang], lang) + ('：' if lang in ZH else ': ')) if 'variant' in c else ''
-                    tail = (('。' if lang in ZH else '. ') + fill(c['note'][lang], lang)) if 'note' in c else ''
-                    return head + steps + tail
                 return fill(c['text'][lang], lang)
 
-            body = key_section(lang)
+            # Every team with its key order comes first, whichever guide it is from; the other sections follow by guide.
+            def has_team(s):
+                return any(c['source'] == s['id'] and ('team' in c or c.get('topic', '').startswith('team:')) for c in cs)
+
+            many = sum(map(has_team, srcs_g)) > 1
+            body, tblocks = [], []
             for s in srcs_g:
                 mine = [c for c in cs if c['source'] == s['id']]
                 # Each section links the source once, in its first table's header (COMMUNITY.md).
@@ -840,18 +918,29 @@ def main():
                                             + [c['topic'][5:] for c in mine if c.get('topic', '').startswith('team:')]))
                 team_rows = {lab: [c for c in mine if c.get('team') == lab or c.get('topic') == 'team:' + lab] for lab in labels}
                 if any(team_rows.values()):
-                    body += [f"## {g['teams']}", '']
                     hw = sec([c for lab in labels for c in team_rows[lab]])
-                    for lab in labels:
+                    plays = lambda lab: any(c['kind'] == 'rotation' for c in team_rows[lab])
+                    for lab in sorted(labels, key=lambda lab: not plays(lab)):
                         if not team_rows[lab]:
                             continue
+                        tbody = []
+                        tblocks.append((plays(lab), tbody))
                         rows = sorted(team_rows[lab], key=lambda c: (c['kind'] != 'rotation', place(c)))
                         if lab.startswith('@'):
                             sep = '、' if lang in ZH else ', '
                             head_ = sep.join('/'.join(plain(slug_of(n)) for n in m) for m in teams_s[lab]['members'])
                         else:
                             head_ = team_label(lab)
-                        body += [f'### {head_}', '', table(['', hw.pop(0) if len(hw) > 1 else hw[0]], [[kinds[c['kind']], row_text(c)] for c in rows])]
+                        if many:  # two guides can name the same team
+                            head_ += f'（{who(s)}）' if lang in ZH else f' ({who(s)})'
+                        tbody += [f'### {head_}', '']
+                        # The plain orders first, the ones the guide calls advanced (swap combos) after them.
+                        for c in sorted((c for c in rows if c['kind'] == 'rotation'), key=advanced):
+                            head4, lead = variant_head(c)
+                            tbody += [f'#### {head4}', '', steps_table(c, hw.pop(0) if len(hw) > 1 else hw[0], lead)]
+                        rest = [c for c in rows if c['kind'] != 'rotation']
+                        if rest:
+                            tbody += [table(['', hw.pop(0) if len(hw) > 1 else hw[0]], [[kinds[c['kind']], row_text(c)] for c in rest])]
                 # Arcs and cartridges
                 bgains = [c for c in mine if c['kind'] == 'gain' and ({'arc', 'cartridge'} & set(c['item']))]
                 breasons = [c for c in mine if c.get('topic') == 'build']
@@ -866,6 +955,10 @@ def main():
                 play = [c for c in mine if c.get('topic') == 'play']
                 if play:
                     body += [f"## {g['play']}", '', table(['', sec(play)[0]], [[kinds[c['kind']], row_text(c)] for c in sorted(play, key=place)])]
+            if tblocks:  # the teams with a key order, then those with reasons only
+                tblocks.sort(key=lambda b: not b[0])
+                body = [f"## {g['teams']}", '', *[x for _, b in tblocks for x in b], *body]
+            body = key_section(lang) + body
             name_ = plain(subj)
             others = [G[x]['title'].format(name=chars[subj][x]['name']) for x in LANGS if x != lang]
             write(f'{subj}.md', g['title'].format(name=name_), g['desc'].format(name=name_), applies(srcs_g), g['caveat'], srcs_g,

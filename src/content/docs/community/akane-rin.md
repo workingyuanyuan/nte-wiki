@@ -31,7 +31,70 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Stain team
+
+#### Basic rotation
+
+|  | Character | Keys (PC) | When and how ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1BeJC6qEAr/)) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | Q → E |  |
+| 2 | Iroi | E → Q → hold left click → left click | tap Basic Attack once the held attack comes out |
+| 3 | Blackbird | Q → Q → E | both Ultimate stages back to back |
+| 4 | Akane Rin | Q → E → left click → E (Enhanced Skill) → Q → left click → E (Enhanced Skill) → E | enters through the Esper Cycle; tap the Skill for one target, hold it for groups; Basic Attacks until the energy is full, then the Enhanced Skill; the second Ultimate is its second stage |
+| Note |  |  | teammates swap out after their Skill and Ultimate, leaving the field to Akane Rin for two Enhanced Skills; then swap to Sakiri and loop |
+
+#### Once practised
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Akane Rin | E | one Skill at the start, then swap out at once |
+| 2 | Blackbird | E |  |
+| 3 | Iroi | E |  |
+| 4 | Sakiri | Q → E |  |
+| 5 | Iroi | Q → hold left click → left click |  |
+| 6 | Blackbird | Q → Q | both Ultimate stages back to back |
+| 7 | Akane Rin | Q → left click → E (Enhanced Skill) → Q → left click → E (Enhanced Skill) → E | swaps in to set off Stain and opens with her Ultimate |
+| Note |  |  | her Skill keeps working after she leaves, so casting it first saves time; the next round starts with Iroi's Skill and Blackbird's Skill |
+
+#### Advanced rotation (opening round)
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Akane Rin | E |  |
+| 2 | Sakiri | Q → E |  |
+| 3 | Iroi | E |  |
+| 4 | Blackbird | E |  |
+| 5 | Akane Rin | Q → left click ×3 → right click or Left Shift → left click | enters through the Esper Cycle, first-stage Ultimate; swap on the fourth Basic Attack |
+| 6 | Blackbird | Q → left click ×2 | first-stage Ultimate to transform; swap out on the second Basic Attack |
+| 7 | Akane Rin | left click ×3 → right click or Left Shift → left click |  |
+| 8 | Blackbird | left click |  |
+| 9 | Iroi | Q → hold left click → left click |  |
+| 10 | Blackbird | E |  |
+| 11 | Akane Rin | left click ×3 → right click or Left Shift → left click |  |
+| 12 | Blackbird | Q | second-stage Ultimate |
+| 13 | Akane Rin | E (Enhanced Skill) → left click ×3 → right click or Left Shift → left click → E (Enhanced Skill) → Q | repeat three Basic Attacks, dodge, Basic Attack until the energy is full; the last Ultimate is its second stage |
+| Note |  |  | the loop round is the same, except that before Akane Rin swaps to Blackbird you briefly swap to Sakiri or Iroi, so as not to waste time setting off Stain |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Tip | After Akane Rin's second round, do not swap straight to Blackbird and set off Stain: her passive makes Stain last 20 s, so once per rotation is enough, and a second trigger does not stack and wastes time; swap to a support first, then Blackbird. |
+| Reason | The advanced rotation gives Blackbird time for Basic Attacks after her Ultimate, raising the team's total damage. |
+| Tip | Akane Rin's third Basic Attack takes the longest: after three Basic Attacks, cancel with a dodge (her slide) straight into the fourth, and swap on the fourth. |
+
+### Remora team
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | With Hathor in the team, Remora lasts 12 s, so 9 s remain at each 3 s reapplication and the passive's extra damage gets the full 160% bonus; with 5 s Remora only 2 s remain, for 40%. |
+| Reason | For now only the Stain team is recommended: Akane Rin's passive is built around Remora, but there are no well-suited teammates yet, and the Stain team deals more damage. |
 
 ## Pulls and Awakenings
 
@@ -49,26 +112,6 @@ sources:
 | Awakening 6 (Front-Row Supernova) | about +8.7% to Akane Rin's own damage | Passive 2 also grants 16% DEF ignore |
 | Resonance 3: Diatonic | about +24.1% to Akane Rin's own damage | the Resonance's own gain: skill levels +1 alone about 7.9%; full energy at battle start and the higher Enhanced Skill and second-stage Ultimate multipliers alone about 15.1% |
 | Resonance 6: Polyphony | about +21.3% to Akane Rin's own damage; about +29.3% with the rotation of 5 Enhanced Skills every 2 rounds | each Enhanced Skill refunds a third of the energy and adds 64% CRIT DMG |
-
-## Teams and rotations
-
-### Stain team
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1BeJC6qEAr/) |
-| --- | --- |
-| Rotation | Basic rotation: Sakiri: Ultimate → Skill; Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (tap Basic Attack once the held attack comes out); Blackbird: Ultimate → Ultimate → Skill (both Ultimate stages back to back); Akane Rin: Ultimate → Skill → Basic Attack → Enhanced Skill → Ultimate → Basic Attack → Enhanced Skill → Skill (enters through the Esper Cycle; tap the Skill for one target, hold it for groups; Basic Attacks until the energy is full, then the Enhanced Skill; the second Ultimate is its second stage). teammates swap out after their Skill and Ultimate, leaving the field to Akane Rin for two Enhanced Skills; then swap to Sakiri and loop |
-| Rotation | Once practised: Akane Rin: Skill (one Skill at the start, then swap out at once); Blackbird: Skill; Iroi: Skill; Sakiri: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack → Basic Attack; Blackbird: Ultimate → Ultimate (both Ultimate stages back to back); Akane Rin: Ultimate → Basic Attack → Enhanced Skill → Ultimate → Basic Attack → Enhanced Skill → Skill (swaps in to set off Stain and opens with her Ultimate). her Skill keeps working after she leaves, so casting it first saves time; the next round starts with Iroi's Skill and Blackbird's Skill |
-| Rotation | Advanced rotation (opening round): Akane Rin: Skill; Sakiri: Ultimate → Skill; Iroi: Skill; Blackbird: Skill; Akane Rin: Ultimate → Basic Attack ×3 → dodge → Basic Attack (enters through the Esper Cycle, first-stage Ultimate; swap on the fourth Basic Attack); Blackbird: Ultimate → Basic Attack ×2 (first-stage Ultimate to transform; swap out on the second Basic Attack); Akane Rin: Basic Attack ×3 → dodge → Basic Attack; Blackbird: Basic Attack; Iroi: Ultimate → hold Basic Attack → Basic Attack; Blackbird: Skill; Akane Rin: Basic Attack ×3 → dodge → Basic Attack; Blackbird: Ultimate (second-stage Ultimate); Akane Rin: Enhanced Skill → Basic Attack ×3 → dodge → Basic Attack → Enhanced Skill → Ultimate (repeat three Basic Attacks, dodge, Basic Attack until the energy is full; the last Ultimate is its second stage). the loop round is the same, except that before Akane Rin swaps to Blackbird you briefly swap to Sakiri or Iroi, so as not to waste time setting off Stain |
-| Tip | After Akane Rin's second round, do not swap straight to Blackbird and set off Stain: her passive makes Stain last 20 s, so once per rotation is enough, and a second trigger does not stack and wastes time; swap to a support first, then Blackbird. |
-| Reason | The advanced rotation gives Blackbird time for Basic Attacks after her Ultimate, raising the team's total damage. |
-| Tip | Akane Rin's third Basic Attack takes the longest: after three Basic Attacks, cancel with a dodge (her slide) straight into the fourth, and swap on the fourth. |
-
-### Remora team
-
-|  | 叫我棉被, 零号攻略组 |
-| --- | --- |
-| Reason | With Hathor in the team, Remora lasts 12 s, so 9 s remain at each 3 s reapplication and the passive's extra damage gets the full 160% bonus; with 5 s Remora only 2 s remain, for 40%. |
-| Reason | For now only the Stain team is recommended: Akane Rin's passive is built around Remora, but there are no well-suited teammates yet, and the Stain team deals more damage. |
 
 ## Arcs and cartridges
 

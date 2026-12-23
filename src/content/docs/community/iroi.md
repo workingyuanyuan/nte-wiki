@@ -33,7 +33,75 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Charge team (Shinku)
+
+#### Opener
+
+|  | Character | Keys (PC) | When and how ([零号攻略组](https://www.bilibili.com/video/BV19DUhzJEhW/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E | at 8 Menacing Gaze stacks |
+| 2 | Elyms | E | the first part of her Skill |
+| 3 | Akane Rin | E | enters by Support Skill |
+| 4 | Elyms | E | the second part of her Skill |
+| 5 | Shinku | E | at 5 Menacing Gaze stacks |
+| 6 | Iroi | E | enters by Support Skill |
+| 7 | Elyms | Q |  |
+| 8 | Akane Rin | Q | the first part of the Ultimate |
+| 9 | Iroi | Q → hold left click |  |
+| 10 | Shinku | Q → (left click → E (Enhanced Skill)) ×5 → Q ×3 → Q | the first part of the Ultimate, Basic Attack then Enhanced Skill five times, the Ultimate key three times, and its second part to finish; a dodge after each Enhanced Skill returns her Basic Attack string to its first hit, raising team DPS slightly |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E | enters by Support Skill |
+| 2 | Akane Rin | Q → E | the second part of the Ultimate |
+| 3 | Elyms | E | the first part of her Skill |
+| 4 | Shinku | E → (left click ×4 → E) | the group in parentheses is repeated until the energy is full |
+| 5 | Elyms | E | the second part of her Skill |
+| 6 | Iroi | hold left click | enters by Support Skill |
+| 7 | Akane Rin | Q | the first part of the Ultimate |
+| 8 | Elyms | Q |  |
+| 9 | Iroi | Q → hold left click |  |
+| 10 | Shinku | Q → (left click → E (Enhanced Skill)) ×5 → Q ×3 → Q | as in the opener |
+| Note |  |  | the two Ultimates of Akane Rin and Elyms come in the reverse order of the opener |
+
+|  | 零号攻略组 |
+| --- | --- |
+| Tip | The team card: Shinku Blushing Mirage with Lost Radiance, main stat CRIT Rate > Cosmos DMG bonus > CRIT DMG > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Elyms Echoes on Hold with Lost Radiance, main stat CRIT DMG > Cosmos DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Iroi The Wrong Gate with Speedy Hedgehog, the stats of her own build; Akane Rin Far Side of the Moon with Street Boxer, main stat Lakshana DMG bonus > CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others. |
+
+### Akane Rin as main DPS
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Akane Rin | E |  |
+| 2 | Blackbird | E | enters by Support Skill, except in the first round |
+| 3 | Iroi | E |  |
+| 4 | Sakiri | Q → E |  |
+| 5 | Blackbird | Q → left click | the first part of the Ultimate; Basic Attacks to the third hit, the fourth pre-input, and swap as its motion appears |
+| 6 | Akane Rin | Support Skill (number key while the portrait pulses) |  |
+| 7 | Blackbird | left click | the fifth Basic Attack |
+| 8 | Iroi | Q → hold left click |  |
+| 9 | Blackbird | E |  |
+| 10 | Akane Rin | Q → left click ×5 → left click ×5 → E → left click ×5 → left click ×5 | the first part of the Ultimate, two full Basic Attack strings, an Enhanced Skill, two more strings; swap as the fifth hit of the last string appears |
+| 11 | Blackbird | Q | the second part of the Ultimate |
+| 12 | Akane Rin | left click ×5 → Q → E | one more Basic Attack string, then the second part of the Ultimate and an Enhanced Skill to finish |
+| Note |  |  | from the second round Blackbird enters by Support Skill and the rest is the same |
+
+|  | 零号攻略组 |
+| --- | --- |
+| Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat Lakshana DMG bonus ≈ CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG > Psyche DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Sakiri Good Boy's Grand Adventure with Speedy Hedgehog, main stat Incantation DMG bonus > CRIT Rate > CRIT DMG > ATK Bonus > the others, sub-stats as Blackbird's, with the note that her Ultimate's ATK buff is 30% of her base ATK and Awakening 4 adds one more stack (the demo is at Awakening 0); Iroi The Wrong Gate with Fireflies and the Forest, the stats of her own build. |
+| Reason | Once Akane Rin and Blackbird set off Stain, Akane Rin gets the full 28% CRIT Rate of her Street Boxer set and Blackbird the doubled DMG bonus of her Devil's Blood: Curse set; Sakiri wears Speedy Hedgehog to add team ATK with her Ultimate, and Iroi wears Fireflies and the Forest for some off-field damage. |
 
 ## Pulls and Awakenings
 
@@ -54,24 +122,6 @@ sources:
 | Awakening 6 (Trait: Forgiving) | no damage gain in the usual rotation | allies revived by her Ultimate come back at full HP with 50 Esper Cycle and 50 Ultimate energy |
 | Resonance 3: Primate Among All Things | about +8% to her own damage | Basic Attack, Skill and Ultimate levels +1; while she is in the team, the whole team also has +30% DEF |
 | Resonance 6: Self-Proclaimed Crown of Creation | about +9.31% to 12.5% for the whole team | from the team's permanent +25% CRIT DMG while she is in the team; the higher teammates' own CRIT DMG, the lower the gain; besides, each ally in Regression gives her +15% DMG and +5% CRIT Rate |
-
-## Teams and rotations
-
-### Charge team (Shinku)
-
-|  | [零号攻略组](https://www.bilibili.com/video/BV19DUhzJEhW/) |
-| --- | --- |
-| Rotation | opener: Shinku: Skill (at 8 Menacing Gaze stacks); Elyms: Skill (the first part of her Skill); Akane Rin: Skill (enters by Support Skill); Elyms: Skill (the second part of her Skill); Shinku: Skill (at 5 Menacing Gaze stacks); Iroi: Skill (enters by Support Skill); Elyms: Ultimate; Akane Rin: Ultimate (the first part of the Ultimate); Iroi: Ultimate → hold Basic Attack; Shinku: Ultimate → (Basic Attack → Enhanced Skill) ×5 → Ultimate ×3 → Ultimate (the first part of the Ultimate, Basic Attack then Enhanced Skill five times, the Ultimate key three times, and its second part to finish; a dodge after each Enhanced Skill returns her Basic Attack string to its first hit, raising team DPS slightly) |
-| Rotation | loop: Iroi: Skill (enters by Support Skill); Akane Rin: Ultimate → Skill (the second part of the Ultimate); Elyms: Skill (the first part of her Skill); Shinku: Skill → (Basic Attack ×4 → Skill) (the group in parentheses is repeated until the energy is full); Elyms: Skill (the second part of her Skill); Iroi: hold Basic Attack (enters by Support Skill); Akane Rin: Ultimate (the first part of the Ultimate); Elyms: Ultimate; Iroi: Ultimate → hold Basic Attack; Shinku: Ultimate → (Basic Attack → Enhanced Skill) ×5 → Ultimate ×3 → Ultimate (as in the opener). the two Ultimates of Akane Rin and Elyms come in the reverse order of the opener |
-| Tip | The team card: Shinku Blushing Mirage with Lost Radiance, main stat CRIT Rate > Cosmos DMG bonus > CRIT DMG > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Elyms Echoes on Hold with Lost Radiance, main stat CRIT DMG > Cosmos DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Iroi The Wrong Gate with Speedy Hedgehog, the stats of her own build; Akane Rin Far Side of the Moon with Street Boxer, main stat Lakshana DMG bonus > CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others. |
-
-### Akane Rin as main DPS
-
-|  | 零号攻略组 |
-| --- | --- |
-| Rotation | loop: Akane Rin: Skill; Blackbird: Skill (enters by Support Skill, except in the first round); Iroi: Skill; Sakiri: Ultimate → Skill; Blackbird: Ultimate → Basic Attack (the first part of the Ultimate; Basic Attacks to the third hit, the fourth pre-input, and swap as its motion appears); Akane Rin: Support Skill; Blackbird: Basic Attack (the fifth Basic Attack); Iroi: Ultimate → hold Basic Attack; Blackbird: Skill; Akane Rin: Ultimate → Basic Attack ×5 → Basic Attack ×5 → Skill → Basic Attack ×5 → Basic Attack ×5 (the first part of the Ultimate, two full Basic Attack strings, an Enhanced Skill, two more strings; swap as the fifth hit of the last string appears); Blackbird: Ultimate (the second part of the Ultimate); Akane Rin: Basic Attack ×5 → Ultimate → Skill (one more Basic Attack string, then the second part of the Ultimate and an Enhanced Skill to finish). from the second round Blackbird enters by Support Skill and the rest is the same |
-| Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat Lakshana DMG bonus ≈ CRIT DMG > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG > Psyche DMG bonus > CRIT Rate > ATK Bonus > the others, sub-stats CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others; Sakiri Good Boy's Grand Adventure with Speedy Hedgehog, main stat Incantation DMG bonus > CRIT Rate > CRIT DMG > ATK Bonus > the others, sub-stats as Blackbird's, with the note that her Ultimate's ATK buff is 30% of her base ATK and Awakening 4 adds one more stack (the demo is at Awakening 0); Iroi The Wrong Gate with Fireflies and the Forest, the stats of her own build. |
-| Reason | Once Akane Rin and Blackbird set off Stain, Akane Rin gets the full 28% CRIT Rate of her Street Boxer set and Blackbird the doubled DMG bonus of her Devil's Blood: Curse set; Sakiri wears Speedy Hedgehog to add team ATK with her Ultimate, and Iroi wears Fireflies and the Forest for some off-field damage. |
 
 ## Arcs and cartridges
 

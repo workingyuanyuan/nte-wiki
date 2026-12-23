@@ -48,20 +48,319 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Teams and rotations
 
-### Charge team
+### Charge team (零号攻略组)
 
-|  | [零号攻略组](https://www.bilibili.com/video/BV1hpWd6MEdW/) |
+#### Opener
+
+|  | Character | Keys (PC) | When and how ([零号攻略组](https://www.bilibili.com/video/BV1hpWd6MEdW/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | left click → E | starts on the field |
+| 2 | Iroi | E |  |
+| 3 | Akane Rin | Q → E |  |
+| 4 | Elyms | E |  |
+| 5 | Shinku | left click ×3 |  |
+| 6 | Elyms | E (Enhanced Skill) → left click ×2 | the first Enhanced Skill; as her second Basic Attack plays, press Basic Attack once more before the animation ends (pre-input) |
+| 7 | Shinku | left click ×3 → E |  |
+| 8 | Elyms | E (Enhanced Skill) → Q | the second Enhanced Skill; her Esper Cycle brings in Akane Rin |
+| 9 | Akane Rin | Q | the second part of the Ultimate |
+| 10 | Shinku | swap in only | a plain switch; her Esper Cycle then brings in Iroi |
+| 11 | Iroi | Q → hold left click → left click |  |
+| 12 | Shinku | Q → left click → E (Enhanced Skill) → Q | transforms with the Ultimate, keeps on Basic Attacks, Enhanced Skill whenever it is ready, and ends with the second part of the Ultimate |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Shinku | left click → E | keep her Esper Cycle; a plain switch to Elyms |
+| 2 | Elyms | E | her Esper Cycle brings in Iroi |
+| 3 | Iroi | E | her first Esper Cycle; one Skill, then back to Elyms |
+| 4 | Elyms | E (Enhanced Skill) → left click ×2 | the first Enhanced Skill; pre-input the next Basic Attack before the second hit's animation ends, then switch to Akane Rin |
+| 5 | Akane Rin | Q → E |  |
+| 6 | Elyms | E (Enhanced Skill) | the second Enhanced Skill |
+| 7 | Shinku | left click → E | a full Basic Attack string, then Skill; the Esper Cycle kept earlier brings in Iroi |
+| 8 | Iroi | hold left click → left click | she has now taken both Elyms's and Shinku's Esper Cycles |
+| 9 | Elyms | Q |  |
+| 10 | Akane Rin | Q | the second part of the Ultimate |
+| 11 | Iroi | Q → hold left click → left click |  |
+| 12 | Shinku | Q → left click → E (Enhanced Skill) → Q | as in the opener; then repeat the loop |
+
+|  | 零号攻略组 |
 | --- | --- |
-| Rotation | opener: Shinku: Basic Attack → Skill (starts on the field); Iroi: Skill; Akane Rin: Ultimate → Skill; Elyms: Skill; Shinku: Basic Attack ×3; Elyms: Enhanced Skill → Basic Attack ×2 (the first Enhanced Skill; as her second Basic Attack plays, press Basic Attack once more before the animation ends (pre-input)); Shinku: Basic Attack ×3 → Skill; Elyms: Enhanced Skill → Ultimate (the second Enhanced Skill; her Esper Cycle brings in Akane Rin); Akane Rin: Ultimate (the second part of the Ultimate; then a plain switch to Shinku, whose Esper Cycle brings in Iroi); Iroi: Ultimate → hold Basic Attack → Basic Attack; Shinku: Ultimate → Basic Attack → Enhanced Skill → Ultimate (transforms with the Ultimate, keeps on Basic Attacks, Enhanced Skill whenever it is ready, and ends with the second part of the Ultimate) |
-| Rotation | loop: Shinku: Basic Attack → Skill (keep her Esper Cycle; a plain switch to Elyms); Elyms: Skill (her Esper Cycle brings in Iroi); Iroi: Skill (her first Esper Cycle; one Skill, then back to Elyms); Elyms: Enhanced Skill → Basic Attack ×2 (the first Enhanced Skill; pre-input the next Basic Attack before the second hit's animation ends, then switch to Akane Rin); Akane Rin: Ultimate → Skill; Elyms: Enhanced Skill (the second Enhanced Skill); Shinku: Basic Attack → Skill (a full Basic Attack string, then Skill; the Esper Cycle kept earlier brings in Iroi); Iroi: hold Basic Attack → Basic Attack (she has now taken both Elyms's and Shinku's Esper Cycles); Elyms: Ultimate; Akane Rin: Ultimate (the second part of the Ultimate); Iroi: Ultimate → hold Basic Attack → Basic Attack; Shinku: Ultimate → Basic Attack → Enhanced Skill → Ultimate (as in the opener; then repeat the loop) |
 | Tip | Two places shorten the rotation: while Shinku is on Basic Attacks, switch Elyms in between hits to use her Skill, which cuts the teammates' time on the field; and share out the Esper Cycles: Akane Rin needs only one, in the opener, and the later ones can go to Iroi. |
 | Reason | In the loop Iroi takes two Esper Cycles; with the energy her Skill gives, that is enough for one heavy attack and a Basic Attack, then her Ultimate and a second heavy attack and Basic Attack. |
 | Tip | To bring the rotation down to 20 seconds you can also skip the Enhanced Skill to shorten Elyms's time on the field, but then her Connection does not fill, and her Ultimate and off-field follow-up miss the multiplier bonus of a full Connection. |
 | Tip | When practising, first remember the one difference in switching: in the opener, after her second Enhanced Skill Elyms's Esper Cycle brings in Akane Rin; in the loop, both Elyms's and Shinku's Esper Cycles go to Iroi, who does a heavy attack and Basic Attack, then her Ultimate and another heavy attack and Basic Attack; then practise Elyms's Basic Attack pre-input from the rotation chart. |
+
+### Charge team (带侠虎)
+
+#### Opener, starting with 8 Menacing Gaze stacks (Awakening 4 not taken)
+
+|  | Character | Keys (PC) | When and how ([带侠虎](https://www.bilibili.com/video/BV1Js486QECh/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E |  |
+| 2 | Iroi | E | buffs |
+| 3 | Elyms | E → E (Enhanced Skill) → left click → E (Enhanced Skill) → Q | Basic Attacks until the pink Enhanced Skill, three Skills in all; the Ultimate once its icon turns pink, which marks Strong Connection |
+| 4 | Hathor | Q | swap in with the Esper Cycle; the Ultimate on landing sets off Speedy Hedgehog's ATK bonus |
+| 5 | Shinku | E | stacks built off-field; fills the Esper Cycle |
+| 6 | Iroi | Q → hold left click → left click | swapping in sets off Blossom and Charge; after the Ultimate's animation hold attack, release as she lifts off, tap attack once more |
+| 7 | Shinku | Q → E → left click → Q | the Skill whenever ready and Basic Attacks between, five Skills in all; then the Ultimate again to finish |
+
+#### If the boss survives the Ultimate's finisher, without setting off the Esper Cycle at once
+
+|  | Character | Keys (PC) | When and how (带侠虎) |
+| --- | --- | --- | --- |
+| 1 | Elyms | E → E (Enhanced Skill) → left click → E (Enhanced Skill) → Q | up to the pink Enhanced Skill, as in the opener |
+| 2 | Hathor | Q | swapping in sets off Remora |
+| 3 | Shinku | E |  |
+| 4 | Iroi | E → Q | swapping in sets off Blossom; swap combo as in the opener |
+| 5 | Shinku | E → Q | Charge on the field gives Ultimate energy at once; the second Ultimate still reaches five Skills |
+| Note |  |  | the loop repeats from here |
+
+|  | 带侠虎 |
+| --- | --- |
+| Tip | The rotation shown is for Elyms below Awakening 3; with her Resonance 3, Skill, Skill, Ultimate already reaches Strong Connection. |
+| Reason | Remora first, then Blossom: Elyms's passive keeps Remora going without end, so Blossom can cover all 13 s of Shinku's Ultimate. |
+| Tip | Against a boss that changes phase and brings in a new boss, keep Remora and the Esper Cycle the fight starts with for the new boss. |
+
+### Charge team (叫我棉被, 零号攻略组)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1Czxo6AEBF/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | left click | Basic Attacks until the Esper Cycle gauge is full |
+| 2 | Akane Rin | Q → E | enters through the Esper Cycle; first Ultimate stage |
+| 3 | Elyms | E → E (Enhanced Skill) → left click ×3 → E (Enhanced Skill) → Q | Skill when ready, Basic Attack otherwise; Ultimate at Connection level 3 |
+| 4 | Iroi | E → Q → hold left click → left click | enters through the Esper Cycle; after holding Basic Attack, tap it once more and swap out |
+| 5 | Akane Rin | Q | second Ultimate stage |
+| 6 | Shinku | Q → left click | after her Ultimate, keep tapping Basic Attack, use Skill when ready and the second Ultimate stage when it lights up |
+| Note |  |  | since Shinku's passive was improved, she enters Beyond the Rails at full stacks with no wait |
+
+#### Later rounds
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E | enters through the Esper Cycle after Shinku's Ultimate ends |
+| 2 | Akane Rin | Q → E | first Ultimate stage |
+| 3 | Elyms | E → E (Enhanced Skill) → left click ×3 → E (Enhanced Skill) → Q | Ultimate at Connection level 3 |
+| 4 | Iroi | Q → hold left click → left click | enters through the Esper Cycle |
+| 5 | Akane Rin | Q | second Ultimate stage |
+| 6 | Shinku | left click → Q | Basic Attack to full energy, then Ultimate |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | The Charge team comes first: Elyms's passive gives the team up to 30% Cosmos DMG, and with an Ascension 1 signature Arc's 8% Cosmos RES ignore it lifts Shinku a lot. |
+| Reason | Shinku is the main DPS, Iroi keeps Blossom flowers coming, and a Lakshana character sets off Remora, preferably Akane Rin, who keeps refreshing Remora and deals off-field damage. |
+| Reason | Shinku fills the Esper Cycle and swaps to Akane Rin for Cosmos plus Lakshana Remora, then Elyms swaps to Iroi for Cosmos plus Anima Blossom, and the two together set off Charge. |
+| Tip | Akane Rin's two Ultimate stages cannot be used back to back: after Iroi finishes, swap back to Akane Rin for the second. |
+
+### Blossom team (叫我棉被, 零号攻略组)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Elyms | E |  |
+| 2 | Iroi | E | enters through the Esper Cycle |
+| 3 | Elyms | E (Enhanced Skill) → left click ×3 → E (Enhanced Skill) → Q | Ultimate once her Connection is full |
+| 4 | Iroi | Q → hold left click → left click |  |
+| 5 | Jiuyuan | Q → E |  |
+| 6 | Nanally | E → Q → left click | stays on the field with Basic Attacks until the Esper Cycle gauge is full; the field time is hers |
+| Note |  |  | swap back to Elyms through the Esper Cycle for the next round; two Blossom flowers per round, more with parries |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | With her signature Arc, she can join Iroi, Jiuyuan and Nanally in a Blossom team: the Blossom flowers also get the Arc's and Cosmos set's DEF and RES ignore, so her flowers hit much harder than Esper Zero's. |
+
+### Elyms, Iroi, Akane Rin/Hathor/Skia, Shinku (卡特亚)
+
+#### Demonstration
+
+|  | Character | Keys (PC) | When and how ([卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | left click | stands still at the start, then one swipe |
+| 2 | Iroi | E | then Shinku stands still a few more seconds until the Esper Cycle gauge is full |
+| 3 | Akane Rin | E → Q | applies Remora and buffs |
+| 4 | Elyms | E ×2 → left click → E → Q | the third Skill is the enhanced one |
+| 5 | Iroi | E | tops up the buff |
+| 6 | Shinku | Q | deals the damage |
+| 7 | Iroi | E |  |
+| 8 | Akane Rin | E → Q | she can also stay for a round before leaving; then back to Elyms for the second round |
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Use her as you would Esper Zero: any team that takes Esper Zero can take her. |
+| Tip | Elyms can quick-swap or stay for a burst round: whoever has the higher Awakenings stays on the field longer; with a high-Awakening Akane Rin, Elyms just uses Skill twice and the Ultimate and leaves, and Akane Rin stays on longer. |
+
+### Elyms, Iroi, Blackbird, Akane Rin (卡特亚)
+
+#### Demonstration
+
+|  | Character | Keys (PC) | When and how (卡特亚) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E |  |
+| 2 | Elyms | E ×2 → Q | the short rotation: out at once |
+| 3 | Akane Rin | E | applies Remora |
+| 4 | Blackbird | E → Q | adds the ATK buff |
+| 5 | Akane Rin | Q → left click → E (Enhanced Skill) → left click | enters by Support Skill, applies Stain |
+| 6 | Blackbird | left click → E → left click → Q |  |
+| 7 | Akane Rin | E | end of the first round |
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Two characters with instant Esper Cycles make it a lively team to play. |
+| Tip | The second round again starts with Iroi; since Remora is now kept up, from then on Elyms can swap to Iroi for a little Blossom. |
+
+### Charge team (Shinku) (梦轩dada)
+
+#### Opening rotation (27 s standard rotation in Beyond the Rails)
+
+|  | Character | Keys (PC) | When and how ([梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E ×2 | she starts with her Passive full, so open with the Skill; stare and dodge to build 5 stacks, then the second Skill fills the Esper Cycle |
+| 2 | Akane Rin | E → Q | tap the Skill against one target, hold it against groups; holding it every time is more forgiving |
+| 3 | Elyms | E |  |
+| 4 | Iroi | E → Q → hold left click → left click | as she slams down after the Ultimate animation, hold for the heavy attack and tap Basic Attack to fire the floating cannons quickly |
+| 5 | Elyms | E → Q | her second Skill; use the Ultimate the moment the light wave appears |
+| 6 | Akane Rin | Q | about 4 s have passed, so her second-stage Ultimate is ready |
+| 7 | Shinku | Q → E (Enhanced Skill) ×5 | stays on the field: 5 Enhanced Skills, 3 shuttle attacks and the dragon breath |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (梦轩dada) |
+| --- | --- | --- | --- |
+| 1 | Iroi | swap in only | once Shinku's dragon breath fills the Esper Cycle; sets off Blossom |
+| 2 | Akane Rin | E → Q | with Akane Rin in the team Remora need not be set off again |
+| 3 | Elyms | E |  |
+| 4 | Iroi | E → Q → hold left click |  |
+| 5 | Elyms | E → Q |  |
+| 6 | Akane Rin | Q |  |
+| 7 | Shinku | E → Q → E (Enhanced Skill) ×5 | fill her energy, then the Ultimate; 5 Enhanced Skills and 3 shuttle attacks, ending on the dragon breath; then repeat |
+
+|  | 梦轩dada |
+| --- | --- |
+| Reason | Elyms at Awakening 0 with her signature Arc at Ascension 1, taking the place of Esper Zero in the Shinku Charge team, raises the team's damage by at least 30%; it is the team she suits best and lifts most. |
+
+### Elyms, Akane Rin, Blackbird, Iroi (梦轩dada)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (梦轩dada) |
+| --- | --- | --- | --- |
+| 1 | Elyms | E ×2 → Q |  |
+| 2 | Akane Rin | E | starts Remora |
+| 3 | Blackbird | E | after the instant Esper Cycle, switch back to Akane Rin with no input, to apply Stain |
+| 4 | Iroi | E → Q → hold left click | pre-input the heavy attack during the slam after the Ultimate animation for the floating cannons |
+| 5 | Blackbird | Q → left click → E (Enhanced Skill) → Q | keep using Basic Attacks after the Ultimate until the Enhanced Skill lights up, then the second-stage Ultimate |
+| 6 | Akane Rin | left click → E (Enhanced Skill) → Q | stays on the field with Blackbird's Ultimate ATK buff: two full four-hit Basic Attack strings (for speed, dodge after the third hit to cancel its recovery), then the Enhanced Skill and second-stage Ultimate before leaving; back to Elyms to repeat |
+
+|  | 梦轩dada |
+| --- | --- |
+| Reason | If you have Akane Rin, Elyms can join as a general support; the drawback is that there is no Cosmos main DPS, so some of her buff is lost, but without Shinku it serves as a stopgap, and it is simpler to play. |
+
+### Shinku, Elyms, Iroi, Akane Rin/Hathor/Skia (异环攻略组)
+
+#### Opener
+
+|  | Character | Keys (PC) | When and how ([异环攻略组](https://www.bilibili.com/video/BV1mSxZ6LEZe/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E | enters first |
+| 2 | Elyms | E ×2 → Q |  |
+| 3 | Akane Rin | Q → E | the first part of the Ultimate; sets off Remora |
+| 4 | Shinku | E |  |
+| 5 | Iroi | E → Q → hold left click | enters by Support Skill |
+| 6 | Akane Rin | Q | the second part of the Ultimate, slotted in |
+| 7 | Shinku | Q | then into the loop |
+| Note |  |  | a simplified version of the play of Shinku's full team: as few swaps as possible without dragging out the rotation, with every main multiplier landed; the demo has all four at 0+1 |
+
+#### Loop
+
+|  | Character | Keys (PC) | When and how (异环攻略组) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E ×5 → Q | a standard five-Skill burst, then the Ultimate |
+| 2 | Iroi | E |  |
+| 3 | Akane Rin | Q → E | the first part of the Ultimate |
+| 4 | Elyms | E ×2 → Q |  |
+| 5 | Iroi | Q → hold left click | enters by Support Skill |
+| 6 | Shinku | left click | Basic Attacks until her Ultimate energy is full, without casting it yet |
+| 7 | Akane Rin | Q | the second part of the Ultimate |
+| 8 | Shinku | Q | then the next loop |
+
+|  | 异环攻略组 |
+| --- | --- |
+| Tip | The team card: Shinku Blushing Mirage with Lost Radiance, main stat CRIT Rate / Cosmos DMG bonus / CRIT DMG, sub-stats CRIT DMG = CRIT Rate > DMG bonus of any kind > ATK Bonus; Elyms Echoes on Hold with Lost Radiance, main stat CRIT DMG, sub-stats CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus, her Cycle Intensity above Iroi's; Iroi The Wrong Gate with Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus. |
+| Reason | Chaos is not recommended here: his passive does not suit Elyms. |
+| Tip | With Hathor, plan the rotation with care: Elyms's Remora passive counts down in real time and Ultimates cannot be avoided, so it does not combine with Hathor's 12 s Remora passive into full 19.5 s Remora coverage. |
+| Reason | Akane Rin comes first because her permanent Remora lets both Esper Cycles of the loop go to Blossom, so Shinku's Passive 1 hits more often and her ceiling rises; Akane Rin also adds the damage of her Ultimate's 「摔炮」 and of her Remora passive, and makes changing waves in Beyond the Rails smoother. |
+
+### Shinku, Akane Rin/Skia, Elyms, Iroi/Nanally (思考喵星人)
+
+#### Opener (1-2-3-4-2-1)
+
+|  | Character | Keys (PC) | When and how ([思考喵星人](https://www.bilibili.com/video/BV11exf65Eqi/)) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E ×2 | on entry, stand still without Basic Attacks until Menacing Gaze reaches 8 stacks, then the Skill; keep still, dodging in between, and once her passive shows 5 stacks the second Skill fills the Esper Cycle |
+| 2 | Akane Rin | E → Q | sets off Remora; tap the Skill against one target, hold it against groups; the Ultimate once the damage shows |
+| 3 | Elyms | E ×2 → Q | two Skills in a row; wait for the light wave to deal damage, then the Ultimate |
+| 4 | Iroi | E → Q → hold left click | after the Ultimate's animation, hold attack through the dive, release as she bounces up from landing, tap attack once more and switch out: she finishes the remaining hits off the field |
+| 5 | Akane Rin | Q | the second part of the Ultimate |
+| 6 | Shinku | Q → E ×5 → Q ×3 | five Enhanced Skills, then the Ultimate pressed three times to dash between targets, ending with the dragon breath; a Skill before she leaves the field adds a little damage |
+| Note |  |  | the creator's pinned comment: the demo carries no Arcs and shows the flow only, not damage |
+
+#### Loop (4-2-3-4-2-1)
+
+|  | Character | Keys (PC) | When and how (思考喵星人) |
+| --- | --- | --- | --- |
+| 1 | Iroi | swap in only | Shinku fills the Esper Cycle before leaving the field; the switch sets off Blossom |
+| 2 | Akane Rin | E → Q | as in the opener |
+| 3 | Elyms | E ×2 → Q |  |
+| 4 | Iroi | E → Q → hold left click |  |
+| 5 | Akane Rin | Q |  |
+| 6 | Shinku | E → left click → Q → E ×5 → Q ×3 |  |
+| Note |  |  | then repeat 4-2-3-4-2-1 |
+
+|  | 思考喵星人 |
+| --- | --- |
+| Tip | A loop of about 27–29 s is normal; if Shinku cannot reach five Skills or the damage is clearly low, and no skill is left unlocked, the swaps are usually too slow and stretch a loop past 30 s. |
+| Tip | Without Akane Rin, take Skia or Hathor; Chaos does not suit the team. |
+| Tip | In place of Iroi: with Iroi counted as 100%, Nanally reaches about 80% and Jiuyuan about 60%. |
+| Tip | At 0+1, Elyms casts two Skills and her Ultimate at Medium Connection, as in the video; at 3+1 she needs three Skills and her Ultimate at Strong Connection, or the team does not get the full buff. The demo Elyms has the Resonance of three Awakenings but plays the 0+1 rotation. |
+| Tip | Do not bring Elyms back for Basic Attacks after Iroi: Blossom runs short of time, Shinku's Charge passive drops and she cannot reach five Skills. To reach Strong Connection, do it in Elyms's own turn: Skill twice, three Basic Attacks, Skill, Ultimate. |
+
+### Charge team (带侠虎)
+
+|  | [带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/) |
+| --- | --- |
+| Tip | With Elyms in the team, Shinku does not strictly need the Awakening that raises Menacing Gaze to 16 stacks; the creator moves her three Awakenings to the damage ones, 1, 2 and 3. |
+| Reason | In the creator's test against the Lv. 90 boss of stop 12 on the Special Route of Beyond the Rails, the team cleared in about 20 s with Elyms against about 27–28 s without her, which he puts at 25% less time; both runs at 100% CRIT Rate (Shinku's CRIT Rate main stat plus Hathor), so without CRIT variance. |
+| Reason | In the same test one full Ultimate of Shinku left the boss at about a third of its HP without Elyms, while with her the boss died before the first Ultimate ended: at least 30% more damage, about 30–40% by the creator's feel. |
+| Reason | Before Elyms, only Shinku's first Ultimate easily fitted five E-skill casts and later ones sometimes fell short; with her the later Ultimates reach five as well. |
+
+### Akane Rin, Sakiri, Blackbird, Elyms/Hotori/Iroi/Daffodill (带侠虎)
+
+|  | [带侠虎](https://www.bilibili.com/video/BV1xS4t6oEeE/) |
+| --- | --- |
+| Reason | In the creator's test against the Lv. 90 boss of the first half of stop 12 in Beyond the Rails, the team cleared in 25 s with Elyms, 25 s with Hotori, about 25 s with Iroi and 28 s with Daffodill, each at 0+1 as he puts it: much the same, with no leap in quality. |
+| Reason | The Daffodill run used an advanced swap-combo technique that alternates three elements, and the boss is weak to Cosmos and Lakshana, which puts that line-up at a slight disadvantage against the others; it still took about the same time, because the team's strength lies mainly in its other three members. |
+| Reason | A 0+1 Elyms cannot replace Sakiri: free-to-play players reach 1+5 Sakiri easily, as the Awakening comes easily from a selector and players who have played long easily get her Arc Good Boy's Grand Adventure to its top tier from lost 50/50s (the creator's monthly-card account has); against 1+5 Sakiri, a 0+1 Elyms's buffs are no match. |
+| Reason | In Akane Rin's team Elyms's Charge passive, worth 30% Cosmos DMG, does not work, and her Arc's 8% Cosmos RES ignore goes unused. |
+| Reason | Iroi's Awakenings hold few buffs: one gives ATK based on 15% of her base ATK, which is very low, and her six-Awakening Resonance gives 25% CRIT DMG, far below Elyms. |
+| Reason | Blackbird does have some buffing Awakenings: one raises damage, one lowers Psyche RES, and her six-Awakening Resonance adds team CRIT DMG. |
+
+### Akane Rin, Elyms, Blackbird, Iroi/Sakiri (异环攻略组)
+
+|  | 异环攻略组 |
+| --- | --- |
+| Reason | With Akane Rin as main DPS, Elyms solves the team's need for both Sakiri and Iroi; her mechanics do not fully fit, but she is strong enough to earn the slot. |
+| Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus; Elyms as in Shinku's team (Echoes on Hold, Lost Radiance, main stat CRIT DMG, Cycle Intensity above Iroi's); Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi as in Shinku's team (The Wrong Gate, Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus). |
 
 ## Pulls and Awakenings
 
@@ -69,18 +368,6 @@ sources:
 | --- |
 | The team needs Shinku's Awakening 1, which stacks Menacing Gaze off-field; Akane Rin is not required. |
 | With Shinku at three Awakenings and her signature Arc (the creator's own, “3+1”), pick Awakenings 1, 2 and 3, or 2, 3 and 6; with Elyms at Awakening 3, who starts the team at once, Shinku needs the Awakening that raises Menacing Gaze to 16 stacks. |
-
-## Teams and rotations
-
-### Charge team
-
-|  | [带侠虎](https://www.bilibili.com/video/BV1Js486QECh/) |
-| --- | --- |
-| Rotation | opener, starting with 8 Menacing Gaze stacks (Awakening 4 not taken): Shinku: Skill; Iroi: Skill (buffs); Elyms: Skill → Enhanced Skill → Basic Attack → Enhanced Skill → Ultimate (Basic Attacks until the pink Enhanced Skill, three Skills in all; the Ultimate once its icon turns pink, which marks Strong Connection); Hathor: Ultimate (swap in with the Esper Cycle; the Ultimate on landing sets off Speedy Hedgehog's ATK bonus); Shinku: Skill (stacks built off-field; fills the Esper Cycle); Iroi: Ultimate → hold Basic Attack → Basic Attack (swapping in sets off Blossom and Charge; after the Ultimate's animation hold attack, release as she lifts off, tap attack once more); Shinku: Ultimate → Skill → Basic Attack → Ultimate (the Skill whenever ready and Basic Attacks between, five Skills in all; then the Ultimate again to finish) |
-| Rotation | if the boss survives the Ultimate's finisher, without setting off the Esper Cycle at once: Elyms: Skill → Enhanced Skill → Basic Attack → Enhanced Skill → Ultimate (up to the pink Enhanced Skill, as in the opener); Hathor: Ultimate (swapping in sets off Remora); Shinku: Skill; Iroi: Skill → Ultimate (swapping in sets off Blossom; swap combo as in the opener); Shinku: Skill → Ultimate (Charge on the field gives Ultimate energy at once; the second Ultimate still reaches five Skills). the loop repeats from here |
-| Tip | The rotation shown is for Elyms below Awakening 3; with her Resonance 3, Skill, Skill, Ultimate already reaches Strong Connection. |
-| Reason | Remora first, then Blossom: Elyms's passive keeps Remora going without end, so Blossom can cover all 13 s of Shinku's Ultimate. |
-| Tip | Against a boss that changes phase and brings in a new boss, keep Remora and the Esper Cycle the fight starts with for the new boss. |
 
 ## Arcs and cartridges
 
@@ -112,26 +399,6 @@ sources:
 | Awakening 6 (301: Moved Permanently) | about +25.1% to Elyms's own damage | with Awakening 3, +100% Follow-up Attack DMG, and her off-field attacks are a main damage source; without Awakening 3 it is not recommended on its own |
 | Resonance 3: For Auld Lang Syne, My Dear | about +8% to Elyms's own damage | the +1 skill levels; it also skips the three Basic Attacks before the second Enhanced Skill and fills her Connection at once, about 1 s shorter per rotation |
 | Resonance 6: Until Next Time, New Friend | about +17.1% for the team in theory; about +32.1% in total to Elyms's own damage | the team figure comes from 12% all-element RES ignore under that calculation's conditions and changes if allies have other RES ignore; her total includes the second Enhanced Skill's extra multiplier per stack (about +20.6%), with all Awakenings |
-
-## Teams and rotations
-
-### Charge team
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1Czxo6AEBF/) |
-| --- | --- |
-| Rotation | Shinku: Basic Attack (Basic Attacks until the Esper Cycle gauge is full); Akane Rin: Ultimate → Skill (enters through the Esper Cycle; first Ultimate stage); Elyms: Skill → Enhanced Skill → Basic Attack ×3 → Enhanced Skill → Ultimate (Skill when ready, Basic Attack otherwise; Ultimate at Connection level 3); Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (enters through the Esper Cycle; after holding Basic Attack, tap it once more and swap out); Akane Rin: Ultimate (second Ultimate stage); Shinku: Ultimate → Basic Attack (after her Ultimate, keep tapping Basic Attack, use Skill when ready and the second Ultimate stage when it lights up). since Shinku's passive was improved, she enters Beyond the Rails at full stacks with no wait |
-| Rotation | Later rounds: Iroi: Skill (enters through the Esper Cycle after Shinku's Ultimate ends); Akane Rin: Ultimate → Skill (first Ultimate stage); Elyms: Skill → Enhanced Skill → Basic Attack ×3 → Enhanced Skill → Ultimate (Ultimate at Connection level 3); Iroi: Ultimate → hold Basic Attack → Basic Attack (enters through the Esper Cycle); Akane Rin: Ultimate (second Ultimate stage); Shinku: Basic Attack → Ultimate (Basic Attack to full energy, then Ultimate) |
-| Reason | The Charge team comes first: Elyms's passive gives the team up to 30% Cosmos DMG, and with an Ascension 1 signature Arc's 8% Cosmos RES ignore it lifts Shinku a lot. |
-| Reason | Shinku is the main DPS, Iroi keeps Blossom flowers coming, and a Lakshana character sets off Remora, preferably Akane Rin, who keeps refreshing Remora and deals off-field damage. |
-| Reason | Shinku fills the Esper Cycle and swaps to Akane Rin for Cosmos plus Lakshana Remora, then Elyms swaps to Iroi for Cosmos plus Anima Blossom, and the two together set off Charge. |
-| Tip | Akane Rin's two Ultimate stages cannot be used back to back: after Iroi finishes, swap back to Akane Rin for the second. |
-
-### Blossom team
-
-|  | 叫我棉被, 零号攻略组 |
-| --- | --- |
-| Rotation | Elyms: Skill; Iroi: Skill (enters through the Esper Cycle); Elyms: Enhanced Skill → Basic Attack ×3 → Enhanced Skill → Ultimate (Ultimate once her Connection is full); Iroi: Ultimate → hold Basic Attack → Basic Attack (after holding Basic Attack, tap it once more); Jiuyuan: Ultimate → Skill; Nanally: Skill → Ultimate → Basic Attack (stays on the field with Basic Attacks until the Esper Cycle gauge is full; the field time is hers). swap back to Elyms through the Esper Cycle for the next round; two Blossom flowers per round, more with parries |
-| Reason | With her signature Arc, she can join Iroi, Jiuyuan and Nanally in a Blossom team: the Blossom flowers also get the Arc's and Cosmos set's DEF and RES ignore, so her flowers hit much harder than Esper Zero's. |
 
 ## Arcs and cartridges
 
@@ -185,24 +452,6 @@ sources:
 | Awakening 6 (301: Moved Permanently) | +7.63% at 1 stack; +28.71% at 4 | after the Ultimate her follow-up attack damage +25% per Optical Illusion stack spent before it, for 20 s |
 | Resonance 6: Until Next Time, New Friend | RES shred alone about 12.24%–15.38%; for her own damage about 30%–40%, by the length of the rotation | while she is alive in the team, the team ignores 12% of all RES; her third Skill's last hit adds a hit when it spent Optical Illusion stacks |
 
-## Teams and rotations
-
-### Elyms, Iroi, Akane Rin/Hathor/Skia, Shinku
-
-|  | [卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/) |
-| --- | --- |
-| Rotation | demonstration: Shinku: Basic Attack (stands still at the start, then one swipe); Iroi: Skill (then Shinku stands still a few more seconds until the Esper Cycle gauge is full); Akane Rin: Skill → Ultimate (applies Remora and buffs); Elyms: Skill ×2 → Basic Attack → Skill → Ultimate (the third Skill is the enhanced one); Iroi: Skill (tops up the buff); Shinku: Ultimate (deals the damage); Iroi: Skill; Akane Rin: Skill → Ultimate (she can also stay for a round before leaving; then back to Elyms for the second round) |
-| Reason | Use her as you would Esper Zero: any team that takes Esper Zero can take her. |
-| Tip | Elyms can quick-swap or stay for a burst round: whoever has the higher Awakenings stays on the field longer; with a high-Awakening Akane Rin, Elyms just uses Skill twice and the Ultimate and leaves, and Akane Rin stays on longer. |
-
-### Elyms, Iroi, Blackbird, Akane Rin
-
-|  | 卡特亚 |
-| --- | --- |
-| Rotation | demonstration: Iroi: Skill; Elyms: Skill ×2 → Ultimate (the short rotation: out at once); Akane Rin: Skill (applies Remora); Blackbird: Skill → Ultimate (adds the ATK buff); Akane Rin: Ultimate → Basic Attack → Enhanced Skill → Basic Attack (enters by Support Skill, applies Stain); Blackbird: Basic Attack → Skill → Basic Attack → Ultimate; Akane Rin: Skill (end of the first round) |
-| Reason | Two characters with instant Esper Cycles make it a lively team to play. |
-| Tip | The second round again starts with Iroi; since Remora is now kept up, from then on Elyms can swap to Iroi for a little Blossom. |
-
 ## Arcs and cartridges
 
 | Item | Gain ([卡特亚](https://www.bilibili.com/video/BV1Fkxo6wERc/)) | Conditions |
@@ -242,23 +491,6 @@ sources:
 | Resonance 3: For Auld Lang Syne, My Dear | about +6.5% to her own damage | from the skill levels; its main value is that her Support Skill or second Skill at Weak Connection jumps straight to Strong Connection and the third Skill can follow at once, skipping the Basic Attack string, which shortens the rotation so she finishes her support faster |
 | Resonance 6: Until Next Time, New Friend | about +15% to the team in practice | the team ignores 12% of all RES while she is in the team and alive, counted against enemies of differing RES; her third Skill also adds a hit when it spends Optical Illusion stacks |
 
-## Teams and rotations
-
-### Charge team (Shinku)
-
-|  | [梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/) |
-| --- | --- |
-| Rotation | opening rotation (27 s standard rotation in Beyond the Rails): Shinku: Skill ×2 (she starts with her Passive full, so open with the Skill; stare and dodge to build 5 stacks, then the second Skill fills the Esper Cycle); Akane Rin: Skill → Ultimate (tap the Skill against one target, hold it against groups; holding it every time is more forgiving); Elyms: Skill; Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (as she slams down after the Ultimate animation, hold for the heavy attack and tap Basic Attack to fire the floating cannons quickly); Elyms: Skill → Ultimate (her second Skill; use the Ultimate the moment the light wave appears); Akane Rin: Ultimate (about 4 s have passed, so her second-stage Ultimate is ready); Shinku: Ultimate → Enhanced Skill ×5 (stays on the field: 5 Enhanced Skills, 3 shuttle attacks and the dragon breath) |
-| Rotation | loop: Akane Rin: Skill → Ultimate (first, once Shinku's dragon breath fills the Esper Cycle, switch to Iroi for Blossom with no input; with Akane Rin in the team Remora need not be set off again); Elyms: Skill; Iroi: Skill → Ultimate → hold Basic Attack; Elyms: Skill → Ultimate; Akane Rin: Ultimate; Shinku: Skill → Ultimate → Enhanced Skill ×5 (fill her energy, then the Ultimate; 5 Enhanced Skills and 3 shuttle attacks, ending on the dragon breath; then repeat) |
-| Reason | Elyms at Awakening 0 with her signature Arc at Ascension 1, taking the place of Esper Zero in the Shinku Charge team, raises the team's damage by at least 30%; it is the team she suits best and lifts most. |
-
-### Elyms, Akane Rin, Blackbird, Iroi
-
-|  | 梦轩dada |
-| --- | --- |
-| Rotation | Elyms: Skill ×2 → Ultimate; Akane Rin: Skill (starts Remora); Blackbird: Skill (after the instant Esper Cycle, switch back to Akane Rin with no input, to apply Stain); Iroi: Skill → Ultimate → hold Basic Attack (pre-input the heavy attack during the slam after the Ultimate animation for the floating cannons); Blackbird: Ultimate → Basic Attack → Enhanced Skill → Ultimate (keep using Basic Attacks after the Ultimate until the Enhanced Skill lights up, then the second-stage Ultimate); Akane Rin: Basic Attack → Enhanced Skill → Ultimate (stays on the field with Blackbird's Ultimate ATK buff: two full four-hit Basic Attack strings (for speed, dodge after the third hit to cancel its recovery), then the Enhanced Skill and second-stage Ultimate before leaving; back to Elyms to repeat) |
-| Reason | If you have Akane Rin, Elyms can join as a general support; the drawback is that there is no Cosmos main DPS, so some of her buff is lost, but without Shinku it serves as a stopgap, and it is simpler to play. |
-
 ## Arcs and cartridges
 
 | Item | Gain ([梦轩dada](https://www.bilibili.com/video/BV14gxd6PEMB/)) | Conditions |
@@ -292,17 +524,6 @@ sources:
 | The signature Arc Echoes on Hold is worth getting; about 20 pulls short, top up with Annulith. |
 | With Elyms at 0+1, Shinku needs only the off-field stacking Awakening; with Elyms at Awakening 3, Shinku needs the 16-stack one as well, so set aside pulls for Elyms ahead of Shinku's rerun: as a support she holds her value better. |
 
-## Teams and rotations
-
-### Charge team
-
-|  | [带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/) |
-| --- | --- |
-| Tip | With Elyms in the team, Shinku does not strictly need the Awakening that raises Menacing Gaze to 16 stacks; the creator moves her three Awakenings to the damage ones, 1, 2 and 3. |
-| Reason | In the creator's test against the Lv. 90 boss of stop 12 on the Special Route of Beyond the Rails, the team cleared in about 20 s with Elyms against about 27–28 s without her, which he puts at 25% less time; both runs at 100% CRIT Rate (Shinku's CRIT Rate main stat plus Hathor), so without CRIT variance. |
-| Reason | In the same test one full Ultimate of Shinku left the boss at about a third of its HP without Elyms, while with her the boss died before the first Ultimate ended: at least 30% more damage, about 30–40% by the creator's feel. |
-| Reason | Before Elyms, only Shinku's first Ultimate easily fitted five E-skill casts and later ones sometimes fell short; with her the later Ultimates reach five as well. |
-
 ## Arcs and cartridges
 
 | Item | Gain ([带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/)) | Conditions |
@@ -333,19 +554,6 @@ sources:
 | Resonance 3: For Auld Lang Syne, My Dear | no Basic Attacks needed: Skill, Skill, Ultimate (“EEQ”) and swap out | at 3+1, in Akane Rin's team |
 | Resonance 6: Until Next Time, New Friend | the team ignores RES of every element, plus an extra Cosmos DMG hit and more damage of her own | six Awakenings; the panel on screen reads 12% all-element RES ignore while she is in the team and alive |
 
-## Teams and rotations
-
-### Akane Rin, Sakiri, Blackbird, Elyms/Hotori/Iroi/Daffodill
-
-|  | [带侠虎](https://www.bilibili.com/video/BV1xS4t6oEeE/) |
-| --- | --- |
-| Reason | In the creator's test against the Lv. 90 boss of the first half of stop 12 in Beyond the Rails, the team cleared in 25 s with Elyms, 25 s with Hotori, about 25 s with Iroi and 28 s with Daffodill, each at 0+1 as he puts it: much the same, with no leap in quality. |
-| Reason | The Daffodill run used an advanced swap-combo technique that alternates three elements, and the boss is weak to Cosmos and Lakshana, which puts that line-up at a slight disadvantage against the others; it still took about the same time, because the team's strength lies mainly in its other three members. |
-| Reason | A 0+1 Elyms cannot replace Sakiri: free-to-play players reach 1+5 Sakiri easily, as the Awakening comes easily from a selector and players who have played long easily get her Arc Good Boy's Grand Adventure to its top tier from lost 50/50s (the creator's monthly-card account has); against 1+5 Sakiri, a 0+1 Elyms's buffs are no match. |
-| Reason | In Akane Rin's team Elyms's Charge passive, worth 30% Cosmos DMG, does not work, and her Arc's 8% Cosmos RES ignore goes unused. |
-| Reason | Iroi's Awakenings hold few buffs: one gives ATK based on 15% of her base ATK, which is very low, and her six-Awakening Resonance gives 25% CRIT DMG, far below Elyms. |
-| Reason | Blackbird does have some buffing Awakenings: one raises damage, one lowers Psyche RES, and her six-Awakening Resonance adds team CRIT DMG. |
-
 ## Arcs and cartridges
 
 | Item | Gain ([带侠虎](https://www.bilibili.com/video/BV1xS4t6oEeE/)) | Conditions |
@@ -363,26 +571,6 @@ sources:
 | Awakenings to unlock by count, with the team's total-damage gain: one, Awakening 4 (+7%); two, 1 and 3 (+14.5%; in practice it requires a swap combo on A3 (合轴A3), a higher gain but less easy play); three, 1, 3 and 4 (+25.3%); four, 1, 3, 4 and 6 (+29.8%); five, 1, 2, 3, 4 and 6 (+31.1%); six, all (+57.7%, which, as the creator replied under the video, counts Awakening 6 together with the Resonance effect of six Awakenings). |
 | Her Awakening 5 can stand in for Shinku's Awakening 4 for a more comfortable start: it adds almost no damage but makes play much better. |
 | Asked under the video whether she is needed when two teams do not compete for Esper Zero: in a Blossom team, putting Elyms in place of Esper Zero gains a little, but not much. |
-
-## Teams and rotations
-
-### Shinku, Elyms, Iroi, Akane Rin/Hathor/Skia
-
-|  | [异环攻略组](https://www.bilibili.com/video/BV1mSxZ6LEZe/) |
-| --- | --- |
-| Rotation | opener: Shinku: Skill (enters first); Elyms: Skill ×2 → Ultimate; Akane Rin: Ultimate → Skill (the first part of the Ultimate; sets off Remora); Shinku: Skill; Iroi: Skill → Ultimate → hold Basic Attack (enters by Support Skill); Akane Rin: Ultimate (the second part of the Ultimate, slotted in); Shinku: Ultimate (then into the loop). a simplified version of the play of Shinku's full team: as few swaps as possible without dragging out the rotation, with every main multiplier landed; the demo has all four at 0+1 |
-| Rotation | loop: Shinku: Skill ×5 → Ultimate (a standard five-Skill burst, then the Ultimate); Iroi: Skill; Akane Rin: Ultimate → Skill (the first part of the Ultimate); Elyms: Skill ×2 → Ultimate; Iroi: Ultimate → hold Basic Attack (enters by Support Skill); Shinku: Basic Attack (Basic Attacks until her Ultimate energy is full, without casting it yet); Akane Rin: Ultimate (the second part of the Ultimate); Shinku: Ultimate (then the next loop) |
-| Tip | The team card: Shinku Blushing Mirage with Lost Radiance, main stat CRIT Rate / Cosmos DMG bonus / CRIT DMG, sub-stats CRIT DMG = CRIT Rate > DMG bonus of any kind > ATK Bonus; Elyms Echoes on Hold with Lost Radiance, main stat CRIT DMG, sub-stats CRIT DMG > DMG bonus of any kind = CRIT Rate > ATK Bonus, her Cycle Intensity above Iroi's; Iroi The Wrong Gate with Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus. |
-| Reason | Chaos is not recommended here: his passive does not suit Elyms. |
-| Tip | With Hathor, plan the rotation with care: Elyms's Remora passive counts down in real time and Ultimates cannot be avoided, so it does not combine with Hathor's 12 s Remora passive into full 19.5 s Remora coverage. |
-| Reason | Akane Rin comes first because her permanent Remora lets both Esper Cycles of the loop go to Blossom, so Shinku's Passive 1 hits more often and her ceiling rises; Akane Rin also adds the damage of her Ultimate's 「摔炮」 and of her Remora passive, and makes changing waves in Beyond the Rails smoother. |
-
-### Akane Rin, Elyms, Blackbird, Iroi/Sakiri
-
-|  | 异环攻略组 |
-| --- | --- |
-| Reason | With Akane Rin as main DPS, Elyms solves the team's need for both Sakiri and Iroi; her mechanics do not fully fit, but she is strong enough to earn the slot. |
-| Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus; Elyms as in Shinku's team (Echoes on Hold, Lost Radiance, main stat CRIT DMG, Cycle Intensity above Iroi's); Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi as in Shinku's team (The Wrong Gate, Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus). |
 
 ## Arcs and cartridges
 
@@ -423,20 +611,6 @@ sources:
 | Item | Gain (思考喵星人) | Conditions |
 | --- | --- | --- |
 | Awakening 4 (302: Wish Redirected) | +20% CRIT DMG for the whole team, steadily | at 1+1 (one Awakening and her signature Arc), take Awakening 4 alone |
-
-## Teams and rotations
-
-### Shinku, Akane Rin/Skia, Elyms, Iroi/Nanally
-
-|  | [思考喵星人](https://www.bilibili.com/video/BV11exf65Eqi/) |
-| --- | --- |
-| Rotation | opener (1-2-3-4-2-1): Shinku: Skill ×2 (on entry, stand still without Basic Attacks until Menacing Gaze reaches 8 stacks, then the Skill; keep still, dodging in between, and once her passive shows 5 stacks the second Skill fills the Esper Cycle); Akane Rin: Skill → Ultimate (sets off Remora; tap the Skill against one target, hold it against groups; the Ultimate once the damage shows); Elyms: Skill ×2 → Ultimate (two Skills in a row; wait for the light wave to deal damage, then the Ultimate); Iroi: Skill → Ultimate → hold Basic Attack (after the Ultimate's animation, hold attack through the dive, release as she bounces up from landing, tap attack once more and switch out: she finishes the remaining hits off the field); Akane Rin: Ultimate (the second part of the Ultimate); Shinku: Ultimate → Skill ×5 → Ultimate ×3 (five Enhanced Skills, then the Ultimate pressed three times to dash between targets, ending with the dragon breath; a Skill before she leaves the field adds a little damage). the creator's pinned comment: the demo carries no Arcs and shows the flow only, not damage |
-| Rotation | loop (4-2-3-4-2-1): Shinku fills the Esper Cycle before leaving the field; switch to Iroi, who sets off Blossom and casts nothing, then straight to Akane Rin: Akane Rin: Skill → Ultimate (as in the opener); Elyms: Skill ×2 → Ultimate; Iroi: Skill → Ultimate → hold Basic Attack; Akane Rin: Ultimate; Shinku: Skill → Basic Attack → Ultimate → Skill ×5 → Ultimate ×3. then repeat 4-2-3-4-2-1 |
-| Tip | A loop of about 27–29 s is normal; if Shinku cannot reach five Skills or the damage is clearly low, and no skill is left unlocked, the swaps are usually too slow and stretch a loop past 30 s. |
-| Tip | Without Akane Rin, take Skia or Hathor; Chaos does not suit the team. |
-| Tip | In place of Iroi: with Iroi counted as 100%, Nanally reaches about 80% and Jiuyuan about 60%. |
-| Tip | At 0+1, Elyms casts two Skills and her Ultimate at Medium Connection, as in the video; at 3+1 she needs three Skills and her Ultimate at Strong Connection, or the team does not get the full buff. The demo Elyms has the Resonance of three Awakenings but plays the 0+1 rotation. |
-| Tip | Do not bring Elyms back for Basic Attacks after Iroi: Blossom runs short of time, Shinku's Charge passive drops and she cannot reach five Skills. To reach Strong Connection, do it in Elyms's own turn: Skill twice, three Basic Attacks, Skill, Ultimate. |
 
 ## Arcs and cartridges
 

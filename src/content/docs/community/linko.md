@@ -32,7 +32,80 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Hexed team
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV19rtS6vEg7/)) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | Q → E |  |
+| 2 | Iroi | E → Q → hold left click | swapped in through the Esper Cycle from Zankou, setting off Hexed first so the supports' skills benefit too |
+| 3 | Linko | Q → E ×3 → E | wait for Iroi's charged attack to finish before the three strikes; after the Skill, swap out at once and the Synced Strike fires by itself |
+| 4 | Zankou | hold left click → E (Enhanced Skill) → left click → E (Enhanced Skill) → Q → Q | stays on the field until Sakiri's Ultimate is ready again |
+| Note |  |  | Sakiri, Iroi and Linko put up their buffs in turn, then Zankou takes the field; when Sakiri's portrait shows a ready Ultimate, Zankou's Esper Cycle gauge is full too, so swap straight to Sakiri: both are Incantation, no Esper Cycle fires early, and you are back at the opening state |
+
+#### Advanced: opener
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Iroi | left click ×3 | two hits and the third buffered |
+| 2 | Linko | E |  |
+| 3 | Sakiri | Q → E |  |
+| 4 | Iroi | E |  |
+
+#### Advanced: loop
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Zankou | hold left click |  |
+| 2 | Iroi | hold left click | swapped in through the Esper Cycle |
+| 3 | Zankou | hold left click |  |
+| 4 | Linko | Q → E ×3 | use the time stop to let Iroi finish her charged attack |
+| 5 | Zankou | hold left click |  |
+| 6 | Iroi | Q → hold left click |  |
+| 7 | Zankou | hold left click → E (Enhanced Skill) → left click → E (Enhanced Skill) → Q → Q → hold left click | the Illusion Form loop and both Ultimate stages, then one more charged attack |
+| 8 | Sakiri | swap in only | a quick swap that keeps the Esper Cycle |
+| 9 | Linko | E | choose Zankou for the joint strike to apply RES shred |
+| 10 | Zankou | hold left click |  |
+| 11 | Iroi | left click ×3 | two hits and the third buffered |
+| 12 | Zankou | hold left click |  |
+| 13 | Sakiri | Q | covers the motion |
+| 14 | Iroi | E |  |
+| Note |  |  | this rotation fits six charged attacks; if that is too demanding, drop one for five; it ends back at the start of the loop |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | Zankou is the first-choice main DPS for Hexed: she drops her Chaos teammate and plays pure Hexed with Linko, Iroi and Sakiri. |
+| Reason | Pulling Nanally into a Hexed team is not worth it: her strength is Blossom flowers, which deal Esper Cycle damage and cannot trigger Hexed, so she gains little, and she already has a steady place in Blossom teams. |
+| Reason | In the advanced Hexed team, the third slot is all but fixed for Iroi: Linko can hold the selection without choosing, and in that stopped time Iroi easily fits two charged attacks per rotation; the last slot goes to Sakiri for the usual buffs. |
+| Reason | The advanced rotation centres on Zankou on the field: the others' Ultimates, Esper Cycles and Linko's time stop are all used to fit in Zankou's charged attacks, while keeping Hexed and Incantation RES shred up as much as possible. |
+| Tip | Zankou's five charged attacks: four go into the Ultimates of Linko, Iroi and Sakiri and the time stop of Linko's Skill, the last into the Esper Cycle between Zankou and Iroi. |
+| Tip | Linko's RES shred lasts 12 s, so use her Ultimate and Skill at different times to keep Incantation RES shred on Zankou's targets throughout. |
+
+### Plug-and-play team
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Lacrimosa | E (copied monster skill) | used at the start so it does not drag later |
+| 2 | Sakiri | Q → E |  |
+| 3 | Adler | E | Ultimate too if ready |
+| 4 | Linko | Q → E ×3 → E |  |
+| 5 | Lacrimosa | Q → left click | the swap fires Xiaozhen's Synced Strike by itself; after her Ultimate she stays on the field with Basic Attacks |
+| Note |  |  | when the Esper Cycle gauge is full, swap to Sakiri to set it off and back to Lacrimosa; once Sakiri's Ultimate is ready, repeat the loop |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | Without Zankou, Linko works as a plug-in like Sakiri or Haniel, filling any open slot; for example Lacrimosa with Linko, Adler and Sakiri, three supports for one carry. |
 
 ## Pulls and Awakenings
 
@@ -51,29 +124,6 @@ sources:
 | Awakening 6 (The World Answers) | under +5% in pure damage | even at the most generous estimate; Synced Strikes use Linko's stats, and a normally built Linko already has high CRIT Rate, so the 25% CRIT Rate hits diminishing returns; its energy refund makes the loop much smoother |
 | Resonance 3: Shared Pulse | about +15.4% combined | skill levels +1 alone about 8.2%, +20% to her own ATK alone about 6.6% |
 | Resonance 6: Perfect Reception | about +15.5% to Linko's own damage | counting only Linko's own damage; the 5 s longer Resonance Field is a utility gain, and the direct gain comes mainly from the 30% Anima and Incantation DMG bonus |
-
-## Teams and rotations
-
-### Hexed team
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV19rtS6vEg7/) |
-| --- | --- |
-| Rotation | Sakiri: Ultimate → Skill; Iroi: Skill → Ultimate → hold Basic Attack (swapped in through the Esper Cycle from Zankou, setting off Hexed first so the supports' skills benefit too); Linko: Ultimate → Skill ×3 → Skill (wait for Iroi's charged attack to finish before the three strikes; after the Skill, swap out at once and the Synced Strike fires by itself); Zankou: hold Basic Attack → Enhanced Skill → Basic Attack → Enhanced Skill → Ultimate → Ultimate (stays on the field until Sakiri's Ultimate is ready again). Sakiri, Iroi and Linko put up their buffs in turn, then Zankou takes the field; when Sakiri's portrait shows a ready Ultimate, Zankou's Esper Cycle gauge is full too, so swap straight to Sakiri: both are Incantation, no Esper Cycle fires early, and you are back at the opening state |
-| Rotation | advanced: opener: Iroi: Basic Attack ×3 (two hits and the third buffered); Linko: Skill; Sakiri: Ultimate → Skill; Iroi: Skill |
-| Rotation | advanced: loop: Zankou: hold Basic Attack; Iroi: hold Basic Attack (swapped in through the Esper Cycle); Zankou: hold Basic Attack; Linko: Ultimate → Skill ×3 (use the time stop to let Iroi finish her charged attack); Zankou: hold Basic Attack; Iroi: Ultimate → hold Basic Attack; Zankou: hold Basic Attack → Enhanced Skill → Basic Attack → Enhanced Skill → Ultimate → Ultimate → hold Basic Attack (the Illusion Form loop and both Ultimate stages, then one more charged attack); Linko: Skill (first a quick swap to Sakiri keeping the Esper Cycle, then Linko, choosing Zankou for the strike to apply RES shred); Zankou: hold Basic Attack; Iroi: Basic Attack ×3 (two hits and the third buffered); Zankou: hold Basic Attack; Sakiri: Ultimate (covers the motion); Iroi: Skill. this rotation fits six charged attacks; if that is too demanding, drop one for five; it ends back at the start of the loop |
-| Reason | Zankou is the first-choice main DPS for Hexed: she drops her Chaos teammate and plays pure Hexed with Linko, Iroi and Sakiri. |
-| Reason | Pulling Nanally into a Hexed team is not worth it: her strength is Blossom flowers, which deal Esper Cycle damage and cannot trigger Hexed, so she gains little, and she already has a steady place in Blossom teams. |
-| Reason | In the advanced Hexed team, the third slot is all but fixed for Iroi: Linko can hold the selection without choosing, and in that stopped time Iroi easily fits two charged attacks per rotation; the last slot goes to Sakiri for the usual buffs. |
-| Reason | The advanced rotation centres on Zankou on the field: the others' Ultimates, Esper Cycles and Linko's time stop are all used to fit in Zankou's charged attacks, while keeping Hexed and Incantation RES shred up as much as possible. |
-| Tip | Zankou's five charged attacks: four go into the Ultimates of Linko, Iroi and Sakiri and the time stop of Linko's Skill, the last into the Esper Cycle between Zankou and Iroi. |
-| Tip | Linko's RES shred lasts 12 s, so use her Ultimate and Skill at different times to keep Incantation RES shred on Zankou's targets throughout. |
-
-### Plug-and-play team
-
-|  | 叫我棉被, 零号攻略组 |
-| --- | --- |
-| Rotation | Lacrimosa: copied monster skill (used at the start so it does not drag later); Sakiri: Ultimate → Skill; Adler: Skill (Ultimate too if ready); Linko: Ultimate → Skill ×3 → Skill; Lacrimosa: Ultimate → Basic Attack (the swap fires Xiaozhen's Synced Strike by itself; after her Ultimate she stays on the field with Basic Attacks). when the Esper Cycle gauge is full, swap to Sakiri to set it off and back to Lacrimosa; once Sakiri's Ultimate is ready, repeat the loop |
-| Reason | Without Zankou, Linko works as a plug-in like Sakiri or Haniel, filling any open slot; for example Lacrimosa with Linko, Adler and Sakiri, three supports for one carry. |
 
 ## Arcs and cartridges
 
