@@ -2,6 +2,17 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-24: unattended guide watch, four version 1.6 Nitsa guides taken
+
+- Tools: agy answered but was not used; Codex could not start in the sandbox (read-only file system). Claims were written by Claude Opus 5.6 from frames at 1280 px every 2 s, the summary pictures and the creators' replies; the speech subtitles were a lead only.
+- 叫我棉被's guide (`BV1wwmQzSEF2`, 42 claims, 6 of them build cards): checked by Claude Sonnet 5.6 against frames (mostly on contact sheets), the picture and the replies: no wrong number, card entry or step; 9 findings of lost or bent conditions, 8 applied. Not applied: the name of the mode 争锋赏宴, which has no official translation on the site; the page describes it.
+- 异环攻略组 (`BV1t5mRzMEnh`, 21 claims), 思考喵星人 (`BV14LmRzqEro`, 17) and 零号攻略组 (`BV12eUxzRE6z`, 5): checked by a second Claude Sonnet 5.6 agent the same way: no wrong number; 9 findings, 8 applied. Not applied: "no swap combos needed", which is the video's own title (无需合轴). Two readings it could not confirm stay: 显现惧形 as Nitsa's enhanced state, and 161 as Iroi in one reply.
+- The fixes were read again by the writer only; no third reader.
+- Not recorded as build cards: 异环攻略组's and 思考喵星人's pictures give no passives or skill order, and Nitsa's own card cannot name the Arc `e8=Q#` in `arcs`, which the script splits at `=`; their content is in tip claims.
+- `community/builds` shows only the newest version's cards per character, so the 1.6 cards replace the older ones of Blackbird, Linko, Zankou, Daffodill and Sakiri.
+- `pipeline/community_zh_cn.py` rewrote three older zh-cn claims (图示 to 图标).
+- Prose ledger: about 420 units read by Claude Sonnet (`claude -p`); 11 flagged, 7 rewritten, 4 accepted (the script's description line in en and ja, two community cells read without their header).
+
 ## 2026-12-23: rotations as key tables on the guide pages
 
 - Writer: Claude, a cloud session. `build_community.py` prints each rotation as a table, a row per step (whom to switch to, the default PC keys, when); all teams of a page stand in one section after the keys, plain orders before the ones the guide calls advanced. No new claim. Swaps that only a step's note named became steps of their own (`切入`, 11 rotations). Korean particles after a name now follow its last syllable (`josa`).

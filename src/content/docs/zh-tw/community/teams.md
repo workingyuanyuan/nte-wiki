@@ -1,6 +1,6 @@
 ---
 title: "配隊"
-description: "《異環》Bilibili 攻略創作者為 17 名角色推薦的配隊。"
+description: "《異環》Bilibili 攻略創作者為 18 名角色推薦的配隊。"
 aliases:
   - "Teams"
   - "配队"
@@ -9,10 +9,18 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，國服、國服創作體驗服；19 部 Bilibili 影片（2026-04-28 至 2026-12-18 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22 讀取）"
-lastVerified: 2026-12-22
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，國服、國服創作體驗服；23 部 Bilibili 影片（2026-04-28 至 2026-12-20 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24 讀取）"
+lastVerified: 2026-12-24
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
+  - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili，零號攻略組，2026-12-20）"
+    url: https://www.bilibili.com/video/BV12eUxzRE6z/
+  - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1wwmQzSEF2/
+  - title: "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感（Bilibili，異環攻略組，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1t5mRzMEnh/
+  - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐（Bilibili，思考喵星人，2026-12-17）"
+    url: https://www.bilibili.com/video/BV14LmRzqEro/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili，思考喵星人，2026-11-26）"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili，思考喵星人，2026-11-26）"
@@ -200,3 +208,24 @@ sources:
 | --- | --- |
 | 盈蓄大招隊 | [異能者·零](/zh-tw/characters/zero/) + [九原](/zh-tw/characters/jiuyuan/) + [哈索爾](/zh-tw/characters/hathor/) + [卡厄斯](/zh-tw/characters/chaos/) |
 | 低配版盈蓄大招隊 | [異能者·零](/zh-tw/characters/zero/) + [薄荷](/zh-tw/characters/mint/) + [翳](/zh-tw/characters/skia/) + [卡厄斯](/zh-tw/characters/chaos/) |
+
+## 妮夏
+
+| [零號攻略組，妮夏攻略](https://www.bilibili.com/video/BV12eUxzRE6z/) | 成員 |
+| --- | --- |
+| 隊伍 | 妮夏 + [黑羽](/zh-tw/characters/blackbird/) + [達芙蒂爾](/zh-tw/characters/daffodill/) + [早霧](/zh-tw/characters/sakiri/) |
+
+| [叫我棉被、零號攻略組，妮夏攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 成員 | 備註 |
+| --- | --- | --- |
+| 黯星隊 | 妮夏 + [黑羽](/zh-tw/characters/blackbird/) + [達芙蒂爾](/zh-tw/characters/daffodill/) + [早霧](/zh-tw/characters/sakiri/) | 首選隊伍 |
+| 隊伍 | 妮夏 + [殘虹](/zh-tw/characters/zankou/) + [達芙蒂爾](/zh-tw/characters/daffodill/) + [靈可](/zh-tw/characters/linko/) | 不帶黑羽的傾陷隊 |
+
+| [異環攻略組，妮夏攻略](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | 妮夏 + [安魂曲](/zh-tw/characters/lacrimosa/)或[達芙蒂爾](/zh-tw/characters/daffodill/) + [伊洛伊](/zh-tw/characters/iroi/)或[哈尼婭](/zh-tw/characters/haniel/) + [早霧](/zh-tw/characters/sakiri/)或[黑羽](/zh-tw/characters/blackbird/) | 哈尼婭是沒有伊洛伊時的替代 |
+| 隊伍 | 妮夏 + [達芙蒂爾](/zh-tw/characters/daffodill/) + [伊洛伊](/zh-tw/characters/iroi/) + [早霧](/zh-tw/characters/sakiri/) | 實戰示範的隊伍 |
+
+| [思考喵星人，妮夏攻略](https://www.bilibili.com/video/BV14LmRzqEro/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | 妮夏 + [黑羽](/zh-tw/characters/blackbird/) + [達芙蒂爾](/zh-tw/characters/daffodill/) + [伊洛伊](/zh-tw/characters/iroi/) | 0 覺醒加專屬弧盤；隊伍順序為黑羽、達芙蒂爾、伊洛伊、妮夏 |
+| 隊伍 | 妮夏 + [伊洛伊](/zh-tw/characters/iroi/) + [早霧](/zh-tw/characters/sakiri/) + [達芙蒂爾](/zh-tw/characters/daffodill/) | 覺醒 1 加專屬弧盤，不帶黑羽；隊伍順序為伊洛伊、早霧、達芙蒂爾、妮夏 |

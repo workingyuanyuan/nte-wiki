@@ -493,6 +493,14 @@
    "reason": "Pre-release prediction of Exe's kit; not a guide to the released character"
   },
   {
+   "id": "BV13GySzWEEA",
+   "published": "2026-11-26",
+   "decided": "2026-12-24 06:01",
+   "creator": "江小荣解说",
+   "title": "",
+   "reason": "Pull session: no advice"
+  },
+  {
    "id": "BV1ESyyzXEq5",
    "published": "2026-11-26",
    "decided": "2026-12-02 12:01",
@@ -824,12 +832,36 @@
    "reason": "Not a guide: a pitch for an upcoming version to new players, no character advice"
   },
   {
+   "id": "BV16kmSzCEX6",
+   "published": "2026-12-16",
+   "decided": "2026-12-24 06:02",
+   "creator": "零号攻略组",
+   "title": "",
+   "reason": "Prediction made before Nitsa's release; the creator's guides after release (BV1wwmQzSEF2, BV12eUxzRE6z) are taken"
+  },
+  {
    "id": "BV1LhmUzAEr5",
    "published": "2026-12-16",
    "decided": "2026-12-21 06:06",
    "creator": "",
    "title": "",
    "reason": "Not a guide: a recap of events around the game's versions (news)"
+  },
+  {
+   "id": "BV1jKmmzhE5L",
+   "published": "2026-12-16",
+   "decided": "2026-12-24 06:02",
+   "creator": "叮咣一顿炫",
+   "title": "妮夏强绑EXE？击碎抽取妮夏和EXE的焦虑和节奏！EXE最后一天抽取指南！【咣定不翻车】异环篇",
+   "reason": "Pull advice for the last day of the Exe banner: time-limited"
+  },
+  {
+   "id": "BV1wEU3z6Eec",
+   "published": "2026-12-16",
+   "decided": "2026-12-24 06:02",
+   "creator": "异环残虹厨跳抽哥",
+   "title": "异环妮夏最终抽取建议:1命起抽强绑暗角,贷款队友氪点过多",
+   "reason": "Pull advice made before Nitsa's release that rests on the expected 2.0 schedule and unreleased characters"
   },
   {
    "id": "BV17dm9zHE8M",
@@ -970,6 +1002,14 @@
    "held": true
   },
   {
+   "id": "BV14TUpz2EAN",
+   "published": "2026-12-20",
+   "decided": "2026-12-24 06:01",
+   "creator": "莫凡的退休生活",
+   "title": "",
+   "reason": "Traversal showcase: no advice for a team, build or rotation"
+  },
+  {
    "id": "BV1k1Uxz7E5G",
    "published": "2026-12-20",
    "decided": "2026-12-22 06:42",
@@ -977,6 +1017,30 @@
    "title": "【异环】速拿进化称号！异象竞逐轮椅DOT流 挑战赛无脑通关攻略 轻松拿称号",
    "reason": "Game-mode guide (a clear of one mode, 异象竞逐, not a character); the section has no page for game modes and no decision on them",
    "held": true
+  },
+  {
+   "id": "BV1qvUfzPEtn",
+   "published": "2026-12-21",
+   "decided": "2026-12-24 06:01",
+   "creator": "叮咣一顿炫",
+   "title": "",
+   "reason": "Opinion on an award vote: no advice for playing"
+  },
+  {
+   "id": "BV1u4UZzDEvj",
+   "published": "2026-12-21",
+   "decided": "2026-12-24 06:01",
+   "creator": "叫我棉被",
+   "title": "",
+   "reason": "Outfits: no combat or pull advice"
+  },
+  {
+   "id": "BV1AxU6ztE44",
+   "published": "2026-12-22",
+   "decided": "2026-12-24 06:01",
+   "creator": "异环攻略组",
+   "title": "",
+   "reason": "Story cutscene film: no advice"
   }
  ]
 }

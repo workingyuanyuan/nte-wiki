@@ -9,10 +9,12 @@ aliases:
   - "NTE builds"
   - "異環養成"
   - "异环养成"
-appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, CN server; 10 Bilibili videos (2026-04-23 to 2026-11-26, read 2026-11-28)"
-lastVerified: 2026-11-28
+appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server; 10 Bilibili videos (2026-04-23 to 2026-12-17, read 2026-11-28, 2026-12-24)"
+lastVerified: 2026-12-24
 caveat: "Operators are the creator's: > ranks before, ≈ and = rank about equal, / means either; Arcs listed with commas are not ranked."
 sources:
+  - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1wwmQzSEF2/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -23,8 +25,6 @@ sources:
     url: https://www.bilibili.com/video/BV1DaaF6AEay/
   - title: "【异环】灵可全面攻略 轮椅覆纹队怎么玩？大世界原地起飞！覆纹队/插件玩法详解 (Bilibili, 叫我棉被, 零号攻略组, 2026-09-03)"
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
-  - title: "【异环】残虹全面测评！T0级DOT队核心  主C副C双手法法+配队弧盘空幕养成教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-08-13)"
-    url: https://www.bilibili.com/video/BV1ksg76LETE/
   - title: "【异环】卡厄斯攻略！相属性主C养成推荐+实战配队手法详解 (Bilibili, 叫我棉被, 零号攻略组, 2026-06-18)"
     url: https://www.bilibili.com/video/BV1bFLd6yEmD/
   - title: "【异环】安魂曲攻略！最强复制技能怎么选  细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 零号攻略组, 2026-05-28)"
@@ -76,42 +76,44 @@ sources:
 
 ## Blackbird
 
-|  | 叫我棉被, 零号攻略组 ([Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745)) |
+|  | 叫我棉被, 零号攻略组 ([Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/#reply323423104465)) |
 | --- | --- |
 | Team | Nova team |
-| Role | Main DPS |
+| Role | Sub-DPS |
 | Arcs | Crime and Punishment > Ravenous Blade > Good Boy's Grand Adventure |
 | Cartridge set | Devil's Blood: Curse |
 | Cartridge main stat | CRIT DMG > Psyche DMG |
 | Sub-stats | CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus |
-| Passives | Passive 1 (Thrushsong) > Passive 2 (Ever Onward) |
+| Passives | Passive 2 (Ever Onward) > Passive 1 (Thrushsong) |
 | Skill levels | Basic Attack > Skill > Ultimate > Support Skill |
 
 ## Linko
 
-|  | 叫我棉被, 零号攻略组 ([Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745)) |
+|  | 叫我棉被, 零号攻略组 ([Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/#reply323423104465)) |
 | --- | --- |
-| Team | Nova team |
+| Team | — |
 | Role | Burst DPS |
 | Arcs | Voice of the Voyager > Fluff of Fortitude > Ready-Ready |
 | Cartridge set | Fireflies and the Forest |
 | Cartridge main stat | Anima DMG > CRIT DMG |
 | Sub-stats | CRIT Rate > DMG bonus of any kind ≈ CRIT DMG > ATK Bonus |
-| Passives | Passive 2 (Precision Tuning) > Passive 1 (Weakness Radar) |
+| Passives | Passive 1 (Weakness Radar) > Passive 2 (Precision Tuning) |
 | Skill levels | Support Skill > Ultimate > Skill > Basic Attack |
+| Note | for the Break team with Zankou, Daffodill and Linko |
 
 ## Zankou
 
-|  | 叫我棉被, 零号攻略组 ([Linko guide](https://www.bilibili.com/video/BV19rtS6vEg7/#reply312765530609), [Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) | 叫我棉被, 零号攻略组 (Zankou guide) |
-| --- | --- | --- |
-| Team | Hexed team, Zankou as main DPS | Lacrimosa DoT team |
-| Role | Main DPS | Sub-DPS |
-| Arcs | Ravenous Blade > Fluff of Finesse > Watch Your Heads! | Ravenous Blade > Fluff of Finesse > Watch Your Heads! |
-| Cartridge set | Crimson: Twin Butterflies | Lost Radiance |
-| Cartridge main stat | Incantation DMG / CRIT DMG | CRIT DMG > element DMG bonus |
-| Sub-stats | CRIT Rate and CRIT DMG > DMG bonus of any kind > Cycle Intensity ≈ ATK | CRIT DMG, Cycle Intensity > CRIT Rate > DMG bonus of any kind |
-| Passives | Passive 1 (Silent Sunset) = Passive 2 (Crimson Reverie) | Passive 1 (Silent Sunset) = Passive 2 (Crimson Reverie) |
-| Skill levels | Basic Attack > Ultimate > Skill | without swap combos: Ultimate > Basic Attack / Skill; with swap combos: Basic Attack > Ultimate > Skill |
+|  | 叫我棉被, 零号攻略组 ([Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/#reply323423104465)) |
+| --- | --- |
+| Team | — |
+| Role | Main DPS |
+| Arcs | Ravenous Blade > Crime and Punishment > Contemplative Cat > Watch Your Heads! |
+| Cartridge set | Crimson: Twin Butterflies |
+| Cartridge main stat | Incantation DMG > CRIT DMG |
+| Sub-stats | CRIT Rate > CRIT DMG ≈ DMG bonus of any kind > ATK Bonus > Cycle Intensity |
+| Passives | Passive 1 (Silent Sunset) > Passive 2 (Crimson Reverie) |
+| Skill levels | Basic Attack > Ultimate > Skill > Support Skill |
+| Note | for the Break team with Zankou, Daffodill and Linko |
 
 ## Iroi
 
@@ -271,16 +273,17 @@ sources:
 
 ## Daffodill
 
-|  | 叫我棉被, 零号攻略组 ([Zankou guide](https://www.bilibili.com/video/BV1ksg76LETE/#reply310045143601)) |
-| --- | --- |
-| Team | Zankou as main DPS |
-| Role | Burst DPS |
-| Arcs | Youthful Fantasy |
-| Cartridge set | Diabolos |
-| Cartridge main stat | Break Intensity |
-| Sub-stats | Break Intensity > CRIT Rate / CRIT DMG > DMG bonus of any kind > ATK Bonus > ATK |
-| Passives | Passive 1 (Blade Draw) > Passive 2 (Cicada Shell) |
-| Skill levels | Ultimate > Skill > Basic Attack > Support Skill |
+|  | 叫我棉被, 零号攻略组 ([Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/#reply323423104465)) | 叫我棉被, 零号攻略组 (Nitsa guide) |
+| --- | --- | --- |
+| Team | Nova team | — |
+| Role | Burst DPS | Burst DPS |
+| Arcs | The Last Rose > Youthful Fantasy > Far Side of the Moon | Youthful Fantasy > Far Side of the Moon > The Last Rose |
+| Cartridge set | Diabolos | Diabolos |
+| Cartridge main stat | CRIT Rate > CRIT DMG > Chaos DMG | CRIT Rate > CRIT DMG > Chaos DMG |
+| Sub-stats | CRIT Rate > CRIT DMG ≈ DMG bonus of any kind > ATK Bonus > Break Intensity | CRIT Rate > CRIT DMG ≈ DMG bonus of any kind > ATK Bonus > Break Intensity |
+| Passives | Passive 1 (Blade Draw) > Passive 2 (Cicada Shell) | Passive 1 (Blade Draw) > Passive 2 (Cicada Shell) |
+| Skill levels | Basic Attack > Ultimate > Skill > Support Skill | Basic Attack > Ultimate > Skill > Support Skill |
+| Note |  | for the Break team with Zankou, Daffodill and Linko |
 
 ## Fadia
 
@@ -311,7 +314,7 @@ sources:
 
 ## Sakiri
 
-|  | 叫我棉被, 零号攻略组 ([Exe guide](https://www.bilibili.com/video/BV1zMyyzDEyG/#reply321328711745)) |
+|  | 叫我棉被, 零号攻略组 ([Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/#reply323423104465)) |
 | --- | --- |
 | Team | Nova team |
 | Role | Support |

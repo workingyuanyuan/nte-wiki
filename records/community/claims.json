@@ -338,7 +338,7 @@
       "zh-tw": "普攻打出粉紅色的強化技能，共三個技能；大招圖示變成粉紅色就是「強信號」，此時開大招",
       "ja": "ピンクの強化スキルが出るまで通常攻撃、スキルは計3回。終結のアイコンがピンクになれば「電波：強」なので発動",
       "ko": "분홍색 강화 스킬이 나올 때까지 일반 공격, 스킬은 모두 3회. 울티메이트 아이콘이 분홍색이 되면 「강한 신호」이므로 발동",
-      "zh-cn": "普攻打出粉红色的强化技能，共三个技能；大招图示变成粉红色就是「强信号」，此时开大招"
+      "zh-cn": "普攻打出粉红色的强化技能，共三个技能；大招图标变成粉红色就是「强信号」，此时开大招"
      }
     },
     {
@@ -6309,7 +6309,7 @@
     "en": "After pressing Aim, the mode switch is done only when the icon below changes; in Beyond the Rails you cannot switch before meeting enemies, so set the mode in the open world first.",
     "ja": "照準キーを押した後、下のアイコンが変わって初めてモードの切り替えが完了する。「軌道外領域」では敵と遭遇する前に切り替えられないので、事前にフィールドで切り替えておく。",
     "ko": "조준 키를 누른 뒤 아래 아이콘이 바뀌어야 모드 전환이 끝난다. 「궤도 너머」에서는 적과 만나기 전에 바꿀 수 없으니 미리 오픈 월드에서 바꿔 둔다.",
-    "zh-cn": "按瞄准键后要等下方图示变化才算切换完模组；轨外之境中未遇敌不能切换，实战前先在大世界切好。"
+    "zh-cn": "按瞄准键后要等下方图标变化才算切换完模组；轨外之境中未遇敌不能切换，实战前先在大世界切好。"
    }
   },
   {
@@ -10614,7 +10614,7 @@
     "en": "The basic loop: Basic Attack (or hold it) into the highlighted Skill, repeat until the Ultimate icon turns purple, then both Ultimate stages; if the Ultimate is not charged, do another Basic Attack and highlighted Skill round.",
     "ja": "基本の流れ：通常攻撃（または長押し）から光ったスキルを繰り返し、EXレール終結のアイコンが紫になったら2段とも撃つ。エネルギーが足りなければもう1セット通常攻撃と光ったスキルを打つ。",
     "ko": "기본 흐름: 일반 공격(또는 길게 누르기) 후 빛나는 스킬을 반복해 울티메이트 아이콘이 보라색이 되면 2단 모두 쓴다. 에너지가 부족하면 일반 공격과 빛나는 스킬을 한 세트 더 친다.",
-    "zh-cn": "基本流程：普攻（或长按普攻）接高亮技能，重复到大招图示变紫，再打出两段大招；大招能量没满就再打一套普攻接高亮技能。"
+    "zh-cn": "基本流程：普攻（或长按普攻）接高亮技能，重复到大招图标变紫，再打出两段大招；大招能量没满就再打一套普攻接高亮技能。"
    }
   },
   {
@@ -20969,6 +20969,2071 @@
     "ja": "自選で{char:早雾}を選んで育てるのはよいとする。どこかで必ず使い道がある。",
     "ko": "선택권으로 {char:早雾}를 골라 키우는 것은 괜찮다고 본다. 어디선가 반드시 쓸 곳이 있다.",
     "zh-cn": "用自选换{char:早雾}来练，创作者认为可以，总有能用到的地方。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "team",
+   "at": 204,
+   "label": "黯星队",
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "达芙蒂尔"
+    ],
+    [
+     "早雾"
+    ]
+   ],
+   "note": {
+    "zh-tw": "首選隊伍",
+    "en": "first choice",
+    "ja": "第一候補",
+    "ko": "1순위"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "team",
+   "at": 286,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "残虹"
+    ],
+    [
+     "达芙蒂尔"
+    ],
+    [
+     "灵可"
+    ]
+   ],
+   "note": {
+    "zh-tw": "不帶{char:黑羽}的傾陷隊",
+    "en": "Break team without {char:黑羽}",
+    "ja": "{char:黑羽}なしのブレイク編成",
+    "ko": "{char:黑羽} 없는 붕괴 파티"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "build",
+   "reply": 323423104465,
+   "team": "黯星队",
+   "character": "黑羽",
+   "role": "副C",
+   "arcs": "罪与罚 > 噬心诡刃 > 好狗狗走四方",
+   "cartridge": "恶魔之血：诅咒",
+   "main": "暴伤 > 魂属性增伤",
+   "sub": "暴击 ≈ 爆伤 > 通用增伤 > 攻击力%",
+   "talents": "天赋2 > 天赋1",
+   "skills": "普攻 > 技能 > 大招 > 援护技"
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "build",
+   "reply": 323423104465,
+   "team": "黯星队",
+   "character": "达芙蒂尔",
+   "role": "爆发输出",
+   "arcs": "最后一朵玫瑰 > 漆黑青春妄想 > 月的对跖点",
+   "cartridge": "迪亚波罗斯",
+   "main": "暴击 > 暴伤 > 暗属性增伤",
+   "sub": "暴击 > 暴伤 ≈ 通用增伤 > 攻击力% > 倾陷强度",
+   "talents": "天赋1 > 天赋2",
+   "skills": "普攻 > 大招 > 技能 > 援护技"
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "build",
+   "reply": 323423104465,
+   "team": "黯星队",
+   "character": "早雾",
+   "role": "辅助",
+   "arcs": "好狗狗走四方 > 挂你在心口难开",
+   "cartridge": "音速蓝刺猬",
+   "main": "暴击 > 暴伤",
+   "sub": "暴击 > 暴伤 > 通用增伤 > 攻击力%",
+   "talents": "天赋2 > 天赋1",
+   "skills": "大招 > 技能 > 普攻 > 援护技"
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "build",
+   "reply": 323423104465,
+   "character": "残虹",
+   "role": "主力输出",
+   "arcs": "噬心诡刃 > 罪与罚 > 思考喵 > 当心头顶",
+   "cartridge": "真红：双生蝶",
+   "main": "咒属性增伤 > 暴伤",
+   "sub": "暴击 > 暴伤 ≈ 通用增伤 > 攻击力% > 环合强度",
+   "talents": "天赋1 > 天赋2",
+   "skills": "普攻 > 大招 > 技能 > 援护技",
+   "note": {
+    "zh-tw": "用於{char:残虹}、{char:达芙蒂尔}、{char:灵可}的傾陷隊",
+    "en": "for the Break team with {char:残虹}, {char:达芙蒂尔} and {char:灵可}",
+    "ja": "{char:残虹}、{char:达芙蒂尔}、{char:灵可}のブレイク編成用",
+    "ko": "{char:残虹}, {char:达芙蒂尔}, {char:灵可}의 붕괴 파티용"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "build",
+   "reply": 323423104465,
+   "character": "达芙蒂尔",
+   "role": "爆发输出",
+   "arcs": "漆黑青春妄想 > 月的对跖点 > 最后一朵玫瑰",
+   "cartridge": "迪亚波罗斯",
+   "main": "暴击 > 暴伤 > 暗属性增伤",
+   "sub": "暴击 > 暴伤 ≈ 通用增伤 > 攻击力% > 倾陷强度",
+   "talents": "天赋1 > 天赋2",
+   "skills": "普攻 > 大招 > 技能 > 援护技",
+   "note": {
+    "zh-tw": "用於{char:残虹}、{char:达芙蒂尔}、{char:灵可}的傾陷隊",
+    "en": "for the Break team with {char:残虹}, {char:达芙蒂尔} and {char:灵可}",
+    "ja": "{char:残虹}、{char:达芙蒂尔}、{char:灵可}のブレイク編成用",
+    "ko": "{char:残虹}, {char:达芙蒂尔}, {char:灵可}의 붕괴 파티용"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "build",
+   "reply": 323423104465,
+   "character": "灵可",
+   "role": "爆发输出",
+   "arcs": "远行者之声 > 不屈之绵 > 预备备",
+   "cartridge": "森林萤火之心",
+   "main": "灵属性增伤 > 暴伤",
+   "sub": "暴击率 > 通用增伤 ≈ 暴伤 > 攻击力%",
+   "talents": "天赋1 > 天赋2",
+   "skills": "援护技 > 大招 > 技能 > 普攻",
+   "note": {
+    "zh-tw": "用於{char:残虹}、{char:达芙蒂尔}、{char:灵可}的傾陷隊",
+    "en": "for the Break team with {char:残虹}, {char:达芙蒂尔} and {char:灵可}",
+    "ja": "{char:残虹}、{char:达芙蒂尔}、{char:灵可}のブレイク編成用",
+    "ko": "{char:残虹}, {char:达芙蒂尔}, {char:灵可}의 붕괴 파티용"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "reason",
+   "at": 208,
+   "topic": "team:黯星队",
+   "text": {
+    "zh-tw": "{char:妮夏}負責站場，{char:达芙蒂尔}主要用來觸發黯星。",
+    "en": "{char:妮夏} holds the field; {char:达芙蒂尔} is there mainly to set off Nova.",
+    "ja": "{char:妮夏}がフィールドに立ち、{char:达芙蒂尔}は主に暗星を起こす役。",
+    "ko": "{char:妮夏}가 필드를 맡고, {char:达芙蒂尔}는 주로 노바를 일으키는 역할이다.",
+    "zh-cn": "{char:妮夏}负责站场，{char:达芙蒂尔}主要用来触发黯星。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "reason",
+   "at": 212,
+   "topic": "team:黯星队",
+   "text": {
+    "zh-tw": "{char:黑羽}切入後很快打完爆發，補足隊伍傷害。",
+    "en": "{char:黑羽} bursts quickly on a short swap in and fills out the team damage.",
+    "ja": "{char:黑羽}は短い交代で素早くバーストを終え、チームの火力を補う。",
+    "ko": "{char:黑羽}는 짧게 교체해 빠르게 폭딜을 끝내고 파티 화력을 채운다.",
+    "zh-cn": "{char:黑羽}切入后很快打完爆发，补足队伍伤害。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "reason",
+   "reply": 323425177505,
+   "topic": "team:黯星队",
+   "text": {
+    "zh-tw": "{char:妮夏}與{char:黑羽}都強化黯星，定位有衝突；但{char:黑羽}自身爆發高、能立即觸發環合又能輔助，{char:妮夏}的增益也對{char:黑羽}有效，所以仍然同隊。",
+    "en": "{char:妮夏} and {char:黑羽} both strengthen Nova, so they overlap; {char:黑羽} still earns the slot with a strong burst, an instant Esper Cycle and support, and {char:妮夏}'s buff works on {char:黑羽} too.",
+    "ja": "{char:妮夏}と{char:黑羽}はどちらも暗星を強めるため役割が重なる。それでも{char:黑羽}は自身のバーストが高く、すぐに連環を起こせて支援もでき、{char:妮夏}のバフも{char:黑羽}に乗るので同じ編成に入る。",
+    "ko": "{char:妮夏}와 {char:黑羽}는 둘 다 노바를 강화해 역할이 겹친다. 그래도 {char:黑羽}는 자체 폭딜이 높고 사이클을 바로 일으키며 지원도 하고, {char:妮夏}의 버프도 {char:黑羽}에게 적용되므로 같은 파티에 넣는다.",
+    "zh-cn": "{char:妮夏}与{char:黑羽}都强化黯星，定位有冲突；但{char:黑羽}自身爆发高、能立即触发环合又能辅助，{char:妮夏}的增益也对{char:黑羽}有效，所以仍然同队。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "reason",
+   "at": 292,
+   "topic": "team:@286",
+   "text": {
+    "zh-tw": "適合開場時環合值就是滿的玩法。",
+    "en": "It suits modes where the Esper Cycle gauge starts full.",
+    "ja": "連環ゲージが最初から満タンのコンテンツに向く。",
+    "ko": "사이클 게이지가 처음부터 가득 찬 콘텐츠에 어울린다.",
+    "zh-cn": "适合开场时环合值就是满的玩法。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "reply": 323423104465,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{char:妮夏}自己的配裝：弧盤{arc:e8=Q#}，其次{arc:行进于时间之外}、{arc:海特洛的安宁}、{arc:无畏之绵}；卡帶{cart:恶魔之血：诅咒}，主詞條暴擊率優先於暴擊傷害；副詞條依序為暴擊率、暴擊傷害、通用增傷、攻擊力%。",
+    "en": "{char:妮夏}'s own setup: {arc:e8=Q#}, then {arc:行进于时间之外}, {arc:海特洛的安宁} and {arc:无畏之绵}; {cart:恶魔之血：诅咒} with CRIT Rate over CRIT DMG as the main stat; sub-stats CRIT Rate, CRIT DMG, universal DMG bonus, then ATK%.",
+    "ja": "{char:妮夏}自身の装備：弧盤は{arc:e8=Q#}、次に{arc:行进于时间之外}、{arc:海特洛的安宁}、{arc:无畏之绵}。カートリッジは{cart:恶魔之血：诅咒}で、メインはクリティカル率をクリティカルダメージより優先。サブはクリティカル率、クリティカルダメージ、汎用ダメージアップ、攻撃力％の順。",
+    "ko": "{char:妮夏} 본인의 세팅: 아크는 {arc:e8=Q#}, 다음으로 {arc:行进于时间之外}, {arc:海特洛的安宁}, {arc:无畏之绵}. 카트리지는 {cart:恶魔之血：诅咒}이며 주 옵션은 치명 확률을 치명 피해보다 우선한다. 부옵션은 치명 확률, 치명 피해, 통용 피해 증가, 공격력% 순이다.",
+    "zh-cn": "{char:妮夏}自己的配装：弧盘{arc:e8=Q#}，其次{arc:行进于时间之外}、{arc:海特洛的安宁}、{arc:无畏之绵}；卡带{cart:恶魔之血：诅咒}，主词条暴击率优先于暴击伤害；副词条依序为暴击率、暴击伤害、通用增伤、攻击力%。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 174,
+   "topic": "build",
+   "text": {
+    "zh-tw": "副詞條的另一種排序：暴擊傷害、暴擊率、通用增傷、攻擊力%。",
+    "en": "A second order for the sub-stats: CRIT DMG, CRIT Rate, universal DMG bonus, ATK%.",
+    "ja": "サブステータスのもう一つの優先順：クリティカルダメージ、クリティカル率、汎用ダメージアップ、攻撃力％。",
+    "ko": "부옵션의 또 다른 우선순위: 치명 피해, 치명 확률, 통용 피해 증가, 공격력%.",
+    "zh-cn": "副词条的另一种排序：暴击伤害、暴击率、通用增伤、攻击力%。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 180,
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能升級：變軌技能最優先，其次極軌終結、普通攻擊、援護技。消耗豆子（{char:妮夏}能量條上方的點數）的長按普攻吃變軌技能等級，再加上 4 次強化技能，傷害都集中在這裡。",
+    "en": "Skill levels: Skill first, then Ultimate, Basic Attack and Support Skill. The held Basic Attack that spends the beads (the points above {char:妮夏}'s energy bar) scales with the Skill's level, as do the four Enhanced Skills.",
+    "ja": "スキルのレベル上げはスキルが最優先、次にEXレール終結、通常攻撃、サポートスキル。豆（{char:妮夏}のエネルギーバー上の点）を消費する長押し攻撃はスキルのレベルで伸び、4回の強化スキルも加わるため。",
+    "ko": "스킬 레벨은 바이레일 스킬이 먼저, 다음으로 울티메이트, 일반 공격, 서포트 스킬 순이다. 콩({char:妮夏} 에너지 바 위의 점)을 소모하는 길게 누르기 공격이 바이레일 스킬 레벨을 따르고, 강화 스킬 4회도 더해지기 때문이다.",
+    "zh-cn": "技能升级：变轨技能最优先，其次极轨终结、普通攻击、援护技。消耗豆子（{char:妮夏}能量条上方的点数）的长按普攻吃变轨技能等级，再加上 4 次强化技能，伤害都集中在这里。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 196,
+   "topic": "build",
+   "text": {
+    "zh-tw": "天賦先點天賦 1，再點天賦 2。",
+    "en": "Unlock Passive 1 first, then Passive 2.",
+    "ja": "パッシブはパッシブ1、次にパッシブ2の順に解放する。",
+    "ko": "패시브는 패시브 1을 먼저, 그다음 패시브 2를 연다.",
+    "zh-cn": "天赋先点天赋 1，再点天赋 2。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "reply": 323427552689,
+   "topic": "build",
+   "text": {
+    "zh-tw": "解鎖加暴擊率的覺醒後，詞條往暴擊傷害調整，讓兩者平衡。",
+    "en": "Once the Awakening that adds CRIT Rate is unlocked, shift stats toward CRIT DMG to keep the two balanced.",
+    "ja": "クリティカル率が上がる覚醒を解放したら、ステータスをクリティカルダメージ寄りにして両者のバランスを取る。",
+    "ko": "치명 확률을 올리는 각성을 열었다면 옵션을 치명 피해 쪽으로 옮겨 둘의 균형을 맞춘다.",
+    "zh-cn": "解锁加暴击率的觉醒后，词条往暴击伤害调整，让两者平衡。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 144,
+   "item": {
+    "arc": "e8=Q#"
+   },
+   "value": {
+    "zh-tw": "5 階 129.2%、1 階 100%",
+    "en": "Ascension 5: 129.2%; Ascension 1: 100%",
+    "ja": "5段階129.2%、1段階100%",
+    "ko": "5단계 129.2%, 1단계 100%",
+    "zh-cn": "5 阶 129.2%、1 阶 100%"
+   },
+   "cond": {
+    "zh-tw": "相對的自身傷害，1 階{arc:e8=Q#}記為 100%；提供暴擊率、心靈與魂增傷，造成心靈傷害時再加大量暴擊傷害，容易觸發，幾乎常駐",
+    "en": "relative own damage, Ascension 1 {arc:e8=Q#} counted as 100%; it gives CRIT Rate and Mental and Psyche DMG bonuses, and high CRIT DMG when dealing Mental damage, easy to trigger and nearly permanent",
+    "ja": "自身ダメージの相対値で、1段階の{arc:e8=Q#}を100%とする。クリティカル率と、精神・魂のダメージアップに加え、精神ダメージを与えるとクリティカルダメージが大きく上がり、発動しやすくほぼ常時維持できる",
+    "ko": "자신 피해의 상대값이며 1단계 {arc:e8=Q#}을 100%로 둔다. 치명 확률과 정신·혼 피해 증가에 더해 정신 피해를 주면 치명 피해가 크게 오르며, 발동이 쉬워 거의 상시 유지된다",
+    "zh-cn": "相对的自身伤害，1 阶{arc:e8=Q#}记为 100%；提供暴击率、心灵与魂增伤，造成心灵伤害时再加大量暴击伤害，容易触发，几乎常驻"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 148,
+   "item": {
+    "arc": "行进于时间之外"
+   },
+   "value": {
+    "zh-tw": "1 階 79.8%",
+    "en": "Ascension 1: 79.8%",
+    "ja": "1段階79.8%",
+    "ko": "1단계 79.8%",
+    "zh-cn": "1 阶 79.8%"
+   },
+   "cond": {
+    "zh-tw": "相對於 1 階{arc:e8=Q#}的自身傷害",
+    "en": "own damage relative to Ascension 1 {arc:e8=Q#}",
+    "ja": "1段階の{arc:e8=Q#}に対する自身ダメージ",
+    "ko": "1단계 {arc:e8=Q#} 대비 자신 피해",
+    "zh-cn": "相对于 1 阶{arc:e8=Q#}的自身伤害"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 154,
+   "item": {
+    "arc": "海特洛的安宁"
+   },
+   "value": {
+    "zh-tw": "1 階 72.9%",
+    "en": "Ascension 1: 72.9%",
+    "ja": "1段階72.9%",
+    "ko": "1단계 72.9%",
+    "zh-cn": "1 阶 72.9%"
+   },
+   "cond": {
+    "zh-tw": "對首領時的自身傷害",
+    "en": "own damage in boss fights",
+    "ja": "ボス戦での自身ダメージ",
+    "ko": "보스전에서의 자신 피해",
+    "zh-cn": "对首领时的自身伤害"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 160,
+   "item": {
+    "arc": "无畏之绵"
+   },
+   "value": {
+    "zh-tw": "1 階 72.1%",
+    "en": "Ascension 1: 72.1%",
+    "ja": "1段階72.1%",
+    "ko": "1단계 72.1%",
+    "zh-cn": "1 阶 72.1%"
+   },
+   "cond": {
+    "zh-tw": "相對於 1 階{arc:e8=Q#}的自身傷害",
+    "en": "own damage relative to Ascension 1 {arc:e8=Q#}",
+    "ja": "1段階の{arc:e8=Q#}に対する自身ダメージ",
+    "ko": "1단계 {arc:e8=Q#} 대비 자신 피해",
+    "zh-cn": "相对于 1 阶{arc:e8=Q#}的自身伤害"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 164,
+   "topic": "build",
+   "text": {
+    "zh-tw": "其餘弧盤差距更大，不推薦。",
+    "en": "Other Arcs fall further behind and are not recommended.",
+    "ja": "その他の弧盤はさらに差が大きく、勧めない。",
+    "ko": "그 밖의 아크는 차이가 더 커서 권하지 않는다.",
+    "zh-cn": "其余弧盘差距更大，不推荐。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "pull",
+   "at": 366,
+   "text": {
+    "zh-tw": "打群怪或短軸，先選覺醒 1；打單體先選覺醒 3。",
+    "en": "Against groups or in short rotations take Awakening 1 first; against a single target take Awakening 3 first.",
+    "ja": "集団戦や短い戦闘なら覚醒1、単体相手なら覚醒3を先に選ぶ。",
+    "ko": "다수나 짧은 로테이션이라면 각성 1을, 단일 대상이라면 각성 3을 먼저 고른다.",
+    "zh-cn": "打群怪或短轴，先选觉醒 1；打单体先选觉醒 3。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "pull",
+   "reply": 323430914209,
+   "text": {
+    "zh-tw": "有三個覺醒時選 1、3、4；覺醒 4 比覺醒 2 略高，而覺醒 2 的收益取決於自身雙暴。",
+    "en": "With three Awakenings take 1, 3 and 4; Awakening 4 is slightly ahead of Awakening 2, whose value depends on your own CRIT stats.",
+    "ja": "覚醒が3つなら1、3、4を選ぶ。覚醒4は覚醒2よりわずかに上で、覚醒2の効果は自分のクリティカル系ステータス次第。",
+    "ko": "각성이 세 개라면 1, 3, 4를 고른다. 각성 4가 각성 2보다 조금 높고, 각성 2의 효율은 자신의 치명 옵션에 달려 있다.",
+    "zh-cn": "有三个觉醒时选 1、3、4；觉醒 4 比觉醒 2 略高，而觉醒 2 的收益取决于自身双暴。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 388,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身：長軸約 +12.7%，短軸 +16.7% 至 +19.4%",
+    "en": "{char:妮夏}'s own damage: about +12.7% in a long rotation, +16.7% to +19.4% in a short one",
+    "ja": "{char:妮夏}自身：長期戦で約+12.7%、短期戦で+16.7%〜+19.4%",
+    "ko": "{char:妮夏} 자신: 긴 로테이션 약 +12.7%, 짧은 로테이션 +16.7%–+19.4%",
+    "zh-cn": "{char:妮夏}自身：长轴约 +12.7%，短轴 +16.7% 至 +19.4%"
+   },
+   "cond": {
+    "zh-tw": "開戰即滿能量；消耗豆子時降低敵人的心靈抗性（長按普攻）或魂抗性（後台）",
+    "en": "full energy at the start of combat; spending beads lowers the enemy's Mental RES (held Basic Attack) or Psyche RES (off-field)",
+    "ja": "戦闘開始時にエネルギー満タン。豆を消費すると敵の精神耐性（長押し攻撃）か魂耐性（控え）が下がる",
+    "ko": "전투 시작 시 에너지가 가득 찬다. 콩을 소모하면 적의 정신 저항(길게 누르기 공격)이나 혼 저항(오프필드)이 낮아진다",
+    "zh-cn": "开战即满能量；消耗豆子时降低敌人的心灵抗性（长按普攻）或魂抗性（后台）"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 400,
+   "item": {
+    "awakening": 2
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身約 +10.4%",
+    "en": "about +10.4% to {char:妮夏}'s own damage",
+    "ja": "{char:妮夏}自身 約+10.4%",
+    "ko": "{char:妮夏} 자신 약 +10.4%",
+    "zh-cn": "{char:妮夏}自身约 +10.4%"
+   },
+   "cond": {
+    "zh-tw": "暴擊率 +12%，並能聚怪",
+    "en": "+12% CRIT Rate, and it pulls enemies together",
+    "ja": "クリティカル率+12%、敵を集める効果もある",
+    "ko": "치명 확률 +12%, 적을 모으는 효과도 있다",
+    "zh-cn": "暴击率 +12%，并能聚怪"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 412,
+   "item": {
+    "awakening": 3
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身約 +16.1%",
+    "en": "about +16.1% to {char:妮夏}'s own damage",
+    "ja": "{char:妮夏}自身 約+16.1%",
+    "ko": "{char:妮夏} 자신 약 +16.1%",
+    "zh-cn": "{char:妮夏}自身约 +16.1%"
+   },
+   "cond": {
+    "zh-tw": "單體目標",
+    "en": "against a single target",
+    "ja": "単体相手の値",
+    "ko": "단일 대상 기준",
+    "zh-cn": "单体目标"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 422,
+   "item": {
+    "awakening": 4
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身約 +10.6%",
+    "en": "about +10.6% to {char:妮夏}'s own damage",
+    "ja": "{char:妮夏}自身 約+10.6%",
+    "ko": "{char:妮夏} 자신 약 +10.6%",
+    "zh-cn": "{char:妮夏}自身约 +10.6%"
+   },
+   "cond": {
+    "zh-tw": "解鎖三個覺醒後可直接疊滿層數，收益更高",
+    "en": "worth more once three Awakenings are unlocked, since its stacks then fill at once",
+    "ja": "覚醒を3つ解放した後はスタックがすぐ最大になり、効果がさらに高い",
+    "ko": "각성 세 개를 연 뒤에는 중첩이 바로 최대가 되어 효율이 더 높다",
+    "zh-cn": "解锁三个觉醒后可直接叠满层数，收益更高"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 430,
+   "item": {
+    "awakening": 5
+   },
+   "value": {
+    "zh-tw": "不加傷害",
+    "en": "no damage gain",
+    "ja": "火力は上がらない",
+    "ko": "피해 증가 없음",
+    "zh-cn": "不加伤害"
+   },
+   "cond": {
+    "zh-tw": "提升生存與抗打斷，優先度最低",
+    "en": "survival and resistance to interruption; lowest priority",
+    "ja": "生存力と中断への耐性が上がる。優先度は最も低い",
+    "ko": "생존력과 경직 저항이 오른다. 우선순위는 가장 낮다",
+    "zh-cn": "提升生存与抗打断，优先度最低"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 444,
+   "item": {
+    "awakening": 6
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身約 +8.7%",
+    "en": "about +8.7% to {char:妮夏}'s own damage",
+    "ja": "{char:妮夏}自身 約+8.7%",
+    "ko": "{char:妮夏} 자신 약 +8.7%",
+    "zh-cn": "{char:妮夏}自身约 +8.7%"
+   },
+   "cond": {
+    "zh-tw": "計算時考慮了覺醒 1 {char:早雾}的持有率",
+    "en": "the figure takes into account how many players own an Awakening 1 {char:早雾}",
+    "ja": "覚醒1の{char:早雾}の所持率を考慮した値",
+    "ko": "각성 1 {char:早雾}의 보유율을 고려한 값",
+    "zh-cn": "计算时考虑了觉醒 1 {char:早雾}的持有率"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 470,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身約 +21.7%",
+    "en": "about +21.7% to {char:妮夏}'s own damage",
+    "ja": "{char:妮夏}自身 約+21.7%",
+    "ko": "{char:妮夏} 자신 약 +21.7%",
+    "zh-cn": "{char:妮夏}自身约 +21.7%"
+   },
+   "cond": {
+    "zh-tw": "普攻、技能、大招各升 1 級，大招傷害倍率提高 40%，開戰即有兩種增益各 3 層",
+    "en": "Basic Attack, Skill and Ultimate gain 1 level each, the Ultimate multipliers rise by 40%, and combat starts with 3 stacks of each of the two buffs",
+    "ja": "通常攻撃、スキル、EXレール終結が各1レベル上がり、EXレール終結の倍率が40%上がり、戦闘開始時に2種のバフを3スタックずつ得る",
+    "ko": "일반 공격, 바이레일 스킬, 울티메이트가 각 1레벨, 울티메이트 배율이 40% 오르고, 전투 시작 시 두 버프를 3중첩씩 얻는다",
+    "zh-cn": "普攻、技能、大招各升 1 级，大招伤害倍率提高 40%，开战即有两种增益各 3 层"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "gain",
+   "at": 482,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "zh-tw": "{char:妮夏}自身約 +41.5%",
+    "en": "about +41.5% to {char:妮夏}'s own damage",
+    "ja": "{char:妮夏}自身 約+41.5%",
+    "ko": "{char:妮夏} 자신 약 +41.5%",
+    "zh-cn": "{char:妮夏}自身约 +41.5%"
+   },
+   "cond": {
+    "zh-tw": "疊層更快，開大時另有最多 50% 暴擊傷害",
+    "en": "stacks build faster, and the Ultimate adds up to 50% CRIT DMG",
+    "ja": "スタックが早く溜まり、EXレール終結時にクリティカルダメージが最大50%加わる",
+    "ko": "중첩이 더 빨리 쌓이고, 울티메이트 사용 시 치명 피해가 최대 50% 더해진다",
+    "zh-cn": "叠层更快，开大时另有最多 50% 暴击伤害"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 77,
+   "topic": "play",
+   "text": {
+    "zh-tw": "基本打法：技能好了就放，否則用普攻攢能量；技能亮起後連按 4 次，攢滿 3 顆豆子，再長按普攻全部打出，接著開大，最後切到暗屬性隊友觸發黯星。",
+    "en": "Basic play: use the Skill when ready, otherwise Basic Attacks to build energy; when the Skill lights up press it four times to fill three beads, hold Basic Attack to spend them all, use the Ultimate, then swap to a Chaos teammate for Nova.",
+    "ja": "基本の流れ：スキルが使えれば使い、なければ通常攻撃でエネルギーを溜める。スキルが光ったら4回押して豆を3つ溜め、通常攻撃を長押しして全部使い、EXレール終結を撃ち、最後に闇属性の味方に交代して暗星を起こす。",
+    "ko": "기본 흐름: 바이레일 스킬이 준비되면 쓰고, 아니면 일반 공격으로 에너지를 모은다. 스킬이 빛나면 네 번 눌러 콩 3개를 채우고, 일반 공격을 길게 눌러 모두 쓴 뒤 울티메이트를 쓰고, 암속성 동료로 교체해 노바를 일으킨다.",
+    "zh-cn": "基本打法：技能好了就放，否则用普攻攒能量；技能亮起后连按 4 次，攒满 3 颗豆子，再长按普攻全部打出，接着开大，最后切到暗属性队友触发黯星。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 102,
+   "topic": "play",
+   "text": {
+    "zh-tw": "後台打法：攢滿豆子後切人，隊友每次放援護技或變軌技能都會消耗 1 顆豆子。0 覺醒時，兩種打法一輪的總傷害相差不大。",
+    "en": "Off-field play: swap out with full beads, and each Support Skill or Skill of a teammate spends one. At Awakening 0 the two styles deal about the same damage per round.",
+    "ja": "控えでの戦い方：豆を溜め切って交代すると、味方がサポートスキルかスキルを使うたびに豆を1つ消費する。覚醒0では、1周の総ダメージは2つの戦い方でほとんど変わらない。",
+    "ko": "오프필드 방식: 콩을 가득 채우고 교체하면 동료가 서포트 스킬이나 바이레일 스킬을 쓸 때마다 콩을 하나 소모한다. 각성 0에서는 두 방식의 한 바퀴 총 피해가 거의 같다.",
+    "zh-cn": "后台打法：攒满豆子后切人，队友每次放援护技或变轨技能都会消耗 1 颗豆子。0 觉醒时，两种打法一轮的总伤害相差不大。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 612,
+   "topic": "play",
+   "text": {
+    "zh-tw": "最後一次強化技能期間就按住普攻，長按普攻會預輸入。",
+    "en": "Hold Basic Attack during the last Enhanced Skill to pre-input the held attack.",
+    "ja": "最後の強化スキルの間に通常攻撃を押し続けると、長押し攻撃を先行入力できる。",
+    "ko": "마지막 강화 스킬 도중 일반 공격을 누르고 있으면 길게 누르기 공격이 선입력된다.",
+    "zh-cn": "最后一次强化技能期间就按住普攻，长按普攻会预输入。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 624,
+   "topic": "play",
+   "text": {
+    "zh-tw": "普攻第三段時再點一次普攻就切人，第四段會在後台自動打出；第四段不能預輸入第五段，所以建議只在第三段切人。",
+    "en": "Tap Basic Attack again during the third hit, then swap: the fourth hit comes out off-field. The fourth cannot pre-input the fifth, so it is best to swap only on the third.",
+    "ja": "通常攻撃3段目の間にもう一度押して交代すると、4段目が控えで自動的に出る。4段目から5段目は先行入力できないため、交代は3段目だけにするのがよい。",
+    "ko": "일반 공격 3타 중에 한 번 더 누르고 교체하면 4타가 오프필드에서 저절로 나온다. 4타에서는 5타를 선입력할 수 없으므로 3타에서만 교체하는 것이 좋다.",
+    "zh-cn": "普攻第三段时再点一次普攻就切人，第四段会在后台自动打出；第四段不能预输入第五段，所以建议只在第三段切人。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "reply": 323437000241,
+   "topic": "play",
+   "text": {
+    "zh-tw": "{char:妮夏}只需要一名暗屬性隊友觸發黯星，{char:安魂曲}也可以；需要長時間站場的{char:Exe}不適合。",
+    "en": "{char:妮夏} needs only one Chaos teammate to set off Nova, so {char:安魂曲} also works; {char:Exe}, who needs long field time, does not fit.",
+    "ja": "{char:妮夏}に必要なのは暗星を起こす闇属性の味方1人だけなので、{char:安魂曲}でもよい。長く出場する必要がある{char:Exe}は合わない。",
+    "ko": "{char:妮夏}는 노바를 일으킬 암속성 동료 한 명만 있으면 되므로 {char:安魂曲}도 된다. 필드에 오래 있어야 하는 {char:Exe}는 맞지 않는다.",
+    "zh-cn": "{char:妮夏}只需要一名暗属性队友触发黯星，{char:安魂曲}也可以；需要长时间站场的{char:Exe}不适合。"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "rotation",
+   "at": 216,
+   "team": "黯星队",
+   "steps": [
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "妮夏",
+     "do": "技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招>普攻",
+     "note": {
+      "zh-tw": "大招第一段",
+      "en": "first-stage Ultimate",
+      "ja": "EXレール終結の1段目",
+      "ko": "울티메이트 1단",
+      "zh-cn": "大招第一段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻*5>技能>强化技能*4>长按普攻>大招>普攻>技能",
+     "note": {
+      "zh-tw": "最後一次強化技能期間按住普攻；豆子打完再開大，之後普攻到技能轉好",
+      "en": "hold Basic Attack during the last Enhanced Skill; Ultimate once the beads are spent, then Basic Attacks until the Skill is back",
+      "ja": "最後の強化スキルの間に通常攻撃を押し続ける。豆を使い切ってからEXレール終結、その後はスキルが戻るまで通常攻撃",
+      "ko": "마지막 강화 스킬 도중 일반 공격을 누르고 있는다. 콩을 다 쓴 뒤 울티메이트, 이후 스킬이 돌아올 때까지 일반 공격",
+      "zh-cn": "最后一次强化技能期间按住普攻；豆子打完再开大，之后普攻到技能转好"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招",
+     "note": {
+      "zh-tw": "大招第二段",
+      "en": "second-stage Ultimate",
+      "ja": "EXレール終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "大招第二段"
+     }
+    }
+   ],
+   "variant": {
+    "zh-tw": "基礎流程",
+    "en": "basic rotation",
+    "ja": "基本ローテーション",
+    "ko": "기본 로테이션",
+    "zh-cn": "基础流程"
+   },
+   "note": {
+    "zh-tw": "打完後從頭循環",
+    "en": "then repeat from the start",
+    "ja": "終わったら最初から繰り返す",
+    "ko": "끝나면 처음부터 반복한다",
+    "zh-cn": "打完后从头循环"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "rotation",
+   "at": 670,
+   "team": "黯星队",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招>普攻*2",
+     "note": {
+      "zh-tw": "大招第一段；普攻第一段並預輸入第二段",
+      "en": "first-stage Ultimate; first Basic Attack hit, pre-input the second",
+      "ja": "EXレール終結の1段目。通常攻撃1段目を出し2段目を先行入力",
+      "ko": "울티메이트 1단. 일반 공격 1타 후 2타 선입력",
+      "zh-cn": "大招第一段；普攻第一段并预输入第二段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技"
+    },
+    {
+     "who": "黑羽",
+     "do": "普攻>技能",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻*5>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招",
+     "note": {
+      "zh-tw": "大招第二段",
+      "en": "second-stage Ultimate",
+      "ja": "EXレール終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "大招第二段"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "强化技能*4>长按普攻>大招>普攻*2",
+     "note": {
+      "zh-tw": "長按普攻用預輸入；最後兩下是普攻第三段與預輸入的第四段",
+      "en": "pre-input the held attack; the last two presses are the third hit and the pre-input fourth",
+      "ja": "長押し攻撃は先行入力。最後の2回は3段目と先行入力の4段目",
+      "ko": "길게 누르기 공격은 선입력. 마지막 두 번은 3타와 선입력한 4타",
+      "zh-cn": "长按普攻用预输入；最后两下是普攻第三段与预输入的第四段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技"
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    }
+   ],
+   "variant": {
+    "zh-tw": "進階：開場",
+    "en": "advanced: opener",
+    "ja": "上級：開幕",
+    "ko": "심화: 시작",
+    "zh-cn": "进阶：开场"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "rotation",
+   "at": 720,
+   "team": "黯星队",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招>普攻*2",
+     "note": {
+      "zh-tw": "大招第一段；普攻第一段並預輸入第二段",
+      "en": "first-stage Ultimate; first Basic Attack hit, pre-input the second",
+      "ja": "EXレール終結の1段目。通常攻撃1段目を出し2段目を先行入力",
+      "ko": "울티메이트 1단. 일반 공격 1타 후 2타 선입력",
+      "zh-cn": "大招第一段；普攻第一段并预输入第二段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技"
+    },
+    {
+     "who": "黑羽",
+     "do": "普攻>技能",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻*5>强化技能*4>长按普攻>技能",
+     "note": {
+      "zh-tw": "長按普攻用預輸入",
+      "en": "pre-input the held attack",
+      "ja": "長押し攻撃は先行入力",
+      "ko": "길게 누르기 공격은 선입력",
+      "zh-cn": "长按普攻用预输入"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招",
+     "note": {
+      "zh-tw": "大招第二段",
+      "en": "second-stage Ultimate",
+      "ja": "EXレール終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "大招第二段"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "大招>普攻*2",
+     "note": {
+      "zh-tw": "普攻第三段並預輸入第四段",
+      "en": "third Basic Attack hit, pre-input the fourth",
+      "ja": "通常攻撃3段目を出し4段目を先行入力",
+      "ko": "일반 공격 3타 후 4타 선입력",
+      "zh-cn": "普攻第三段并预输入第四段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技"
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    }
+   ],
+   "variant": {
+    "zh-tw": "進階：循環",
+    "en": "advanced: loop",
+    "ja": "上級：ループ",
+    "ko": "심화: 루프",
+    "zh-cn": "进阶：循环"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "rotation",
+   "at": 300,
+   "team": "@286",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "大招>普攻*2",
+     "note": {
+      "zh-tw": "普攻第三段並預輸入第四段",
+      "en": "third Basic Attack hit, pre-input the fourth",
+      "ja": "通常攻撃3段目を出し4段目を先行入力",
+      "ko": "일반 공격 3타 후 4타 선입력",
+      "zh-cn": "普攻第三段并预输入第四段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技"
+    },
+    {
+     "who": "残虹",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發傾陷",
+      "en": "triggers Break",
+      "ja": "ブレイクを起こす",
+      "ko": "붕괴를 일으킨다",
+      "zh-cn": "触发倾陷"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "灵可",
+     "do": "大招"
+    },
+    {
+     "who": "残虹",
+     "do": "大招>技能"
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻*5>技能"
+    },
+    {
+     "who": "灵可",
+     "do": "技能",
+     "note": {
+      "zh-tw": "選擇{char:达芙蒂尔}",
+      "en": "choose {char:达芙蒂尔}",
+      "ja": "{char:达芙蒂尔}を選ぶ",
+      "ko": "{char:达芙蒂尔} 선택",
+      "zh-cn": "选择{char:达芙蒂尔}"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "强化技能*4>长按普攻>大招>普攻*2",
+     "note": {
+      "zh-tw": "普攻第三段並預輸入第四段",
+      "en": "third Basic Attack hit, pre-input the fourth",
+      "ja": "通常攻撃3段目を出し4段目を先行入力",
+      "ko": "일반 공격 3타 후 4타 선입력",
+      "zh-cn": "普攻第三段并预输入第四段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻>技能",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    }
+   ],
+   "note": {
+    "zh-tw": "以開場環合值全滿為前提；之後重複同一循環",
+    "en": "assumes the Esper Cycle gauge is full at the start; then repeat the same loop",
+    "ja": "開始時に連環ゲージが満タンであることが前提。以降は同じループを繰り返す",
+    "ko": "시작할 때 사이클 게이지가 가득 찬 것을 전제로 한다. 이후 같은 루프를 반복한다",
+    "zh-cn": "以开场环合值全满为前提；之后重复同一循环"
+   }
+  },
+  {
+   "source": "mianbei-nitsa",
+   "kind": "tip",
+   "at": 664,
+   "topic": "team:黯星队",
+   "text": {
+    "zh-tw": "進階循環的關鍵是打滿兩輪普攻，因為普攻會縮短技能冷卻；{char:黑羽}每輪要打一次強化技能；{char:达芙蒂尔}兩次都用援護技入場，可省下操作。新手不必追求每個合軸。",
+    "en": "The key to the advanced loop is two full Basic Attack strings, since they shorten the Skill cooldown; {char:黑羽} has to use one Enhanced Skill per round, and bringing {char:达芙蒂尔} in by Support Skill both times saves inputs. Beginners need not chase every swap combo.",
+    "ja": "上級ループの要は通常攻撃を2セット打ち切ること。通常攻撃がスキルのクールダウンを縮めるため。{char:黑羽}は1周に1回強化スキルを使う必要があり、{char:达芙蒂尔}は2回ともサポートスキルで入れると操作が減る。初心者がすべてのスワップコンボを狙う必要はない。",
+    "ko": "심화 루프의 핵심은 일반 공격 두 세트를 모두 치는 것이다. 일반 공격이 바이레일 스킬 쿨타임을 줄이기 때문이다. {char:黑羽}는 한 바퀴에 한 번 강화 스킬을 써야 하고, {char:达芙蒂尔}는 두 번 모두 서포트 스킬로 들어오면 조작이 준다. 초보자가 모든 스왑 콤보를 노릴 필요는 없다.",
+    "zh-cn": "进阶循环的关键是打满两轮普攻，因为普攻会缩短技能冷却；{char:黑羽}每轮要打一次强化技能；{char:达芙蒂尔}两次都用援护技入场，可省下操作。新手不必追求每个合轴。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "team",
+   "at": 218,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "安魂曲",
+     "达芙蒂尔"
+    ],
+    [
+     "伊洛伊",
+     "哈尼娅"
+    ],
+    [
+     "早雾",
+     "黑羽"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{char:哈尼娅}是沒有{char:伊洛伊}時的替代",
+    "en": "{char:哈尼娅} stands in when you have no {char:伊洛伊}",
+    "ja": "{char:哈尼娅}は{char:伊洛伊}がいない場合の代わり",
+    "ko": "{char:哈尼娅}는 {char:伊洛伊}가 없을 때의 대체"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "team",
+   "at": 386,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "达芙蒂尔"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "早雾"
+    ]
+   ],
+   "note": {
+    "zh-tw": "實戰示範的隊伍",
+    "en": "the team of the demonstration",
+    "ja": "実戦で使った編成",
+    "ko": "실전 시연 파티"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "pull",
+   "at": 48,
+   "text": {
+    "zh-tw": "推薦資源充裕的玩家抽{char:妮夏}本體加專屬弧盤；喜歡這個角色或擺盪移動的，可以再到三或六覺醒。",
+    "en": "Recommended to players with ample resources: {char:妮夏} plus the signature Arc; those who love the character or the swinging can go on to three or six Awakenings.",
+    "ja": "資源に余裕のあるプレイヤーには{char:妮夏}本体と専用弧盤を勧める。キャラクターやスイング移動が好きなら3つか6つの覚醒まで。",
+    "ko": "재화가 넉넉한 플레이어에게 {char:妮夏} 본체와 전용 아크를 권한다. 캐릭터나 스윙 이동이 좋다면 각성 3개나 6개까지 올리는 것도 좋다.",
+    "zh-cn": "推荐资源充裕的玩家抽{char:妮夏}本体加专属弧盘；喜欢这个角色或摆荡移动的，可以再到三或六觉醒。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "pull",
+   "at": 349,
+   "text": {
+    "zh-tw": "關鍵的覺醒數量是三個與六個。",
+    "en": "The counts that matter are three and six Awakenings.",
+    "ja": "重要な覚醒数は3つと6つ。",
+    "ko": "중요한 각성 수는 3개와 6개다.",
+    "zh-cn": "关键的觉醒数量是三个与六个。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "pull",
+   "at": 349,
+   "text": {
+    "zh-tw": "相對 0 覺醒的累計提升（自身／全隊）：一個（3） 16.1%／11.1%；兩個（1、3） 29.6%／21.1%；三個（1、3、4） 61.8%／43.5%；四個（1 至 4） 72.4%／50.4%；五個（1 至 4、6） 82.8%／57.6%；六個 125%／86.5% 以上。",
+    "en": "Total gain over Awakening 0 (own / team): one (3) 16.1% / 11.1%; two (1, 3) 29.6% / 21.1%; three (1, 3, 4) 61.8% / 43.5%; four (1 to 4) 72.4% / 50.4%; five (1 to 4, 6) 82.8% / 57.6%; all six 125% / 86.5% or more.",
+    "ja": "覚醒0に対する累計の上昇（自身／チーム）：1つ（3）16.1%／11.1%、2つ（1、3）29.6%／21.1%、3つ（1、3、4）61.8%／43.5%、4つ（1〜4）72.4%／50.4%、5つ（1〜4、6）82.8%／57.6%、6つ125%／86.5%以上。",
+    "ko": "각성 0 대비 누적 상승(자신 / 파티): 1개(3) 16.1% / 11.1%, 2개(1, 3) 29.6% / 21.1%, 3개(1, 3, 4) 61.8% / 43.5%, 4개(1–4) 72.4% / 50.4%, 5개(1–4, 6) 82.8% / 57.6%, 6개 모두 125% / 86.5% 이상.",
+    "zh-cn": "相对 0 觉醒的累计提升（自身／全队）：一个（3） 16.1%／11.1%；两个（1、3） 29.6%／21.1%；三个（1、3、4） 61.8%／43.5%；四个（1 至 4） 72.4%／50.4%；五个（1 至 4、6） 82.8%／57.6%；六个 125%／86.5% 以上。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "pull",
+   "reply": 327276290304,
+   "text": {
+    "zh-tw": "六覺醒才適合當快速切換的爆發副 C，少於六個做不到。",
+    "en": "Only with all six Awakenings does a quick-swap burst sub-DPS role work; below that it cannot.",
+    "ja": "素早く交代するバースト型サブアタッカーとして使えるのは6つの覚醒が揃ってから。それ未満ではできない。",
+    "ko": "빠르게 교체하는 폭딜 서브 딜러 운용은 각성 6개가 모두 있어야 가능하며, 그 아래로는 불가능하다.",
+    "zh-cn": "六觉醒才适合当快速切换的爆发副 C，少于六个做不到。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "at": 73,
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能升級：先變軌技能，再極軌終結與普通攻擊；當主力長期使用就三個都升滿，援護技可以晚點升。兩個天賦都要解鎖。",
+    "en": "Skill levels: Skill first, then Ultimate and Basic Attack; max all three for a regular main DPS, and leave the Support Skill for later. Unlock both Passives.",
+    "ja": "スキルのレベル上げはスキルが先、次にEXレール終結と通常攻撃。メインアタッカーとして長く使うなら3つとも最大にし、サポートスキルは後でよい。パッシブは2つとも解放する。",
+    "ko": "스킬 레벨은 바이레일 스킬이 먼저, 다음이 울티메이트와 일반 공격이다. 메인 딜러로 오래 쓴다면 셋 다 최대로 올리고 서포트 스킬은 나중에 올린다. 패시브는 둘 다 연다.",
+    "zh-cn": "技能升级：先变轨技能，再极轨终结与普通攻击；当主力长期使用就三个都升满，援护技可以晚点升。两个天赋都要解锁。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "gain",
+   "at": 87,
+   "item": {
+    "arc": "e8=Q#"
+   },
+   "value": {
+    "zh-tw": "5 階（覺醒 2）自身 129.4%、全隊 124.2%；1 階 100%",
+    "en": "Ascension 5 (with Awakening 2): own 129.4%, team 124.2%; Ascension 1: 100%",
+    "ja": "5段階（覚醒2）自身129.4%、チーム124.2%、1段階100%",
+    "ko": "5단계(각성 2) 자신 129.4%, 파티 124.2%, 1단계 100%",
+    "zh-cn": "5 阶（觉醒 2）自身 129.4%、全队 124.2%；1 阶 100%"
+   },
+   "cond": {
+    "zh-tw": "相對值，1 階{arc:e8=Q#}記為 100%；沒有好的替代，推薦專屬弧盤",
+    "en": "relative figures, Ascension 1 {arc:e8=Q#} counted as 100%; nothing replaces it well, so the signature Arc is recommended",
+    "ja": "相対値で、1段階の{arc:e8=Q#}を100%とする。よい代替がなく、専用弧盤を勧める",
+    "ko": "상대값이며 1단계 {arc:e8=Q#}을 100%로 둔다. 마땅한 대체가 없어 전용 아크를 권한다",
+    "zh-cn": "相对值，1 阶{arc:e8=Q#}记为 100%；没有好的替代，推荐专属弧盘"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "gain",
+   "at": 87,
+   "item": {
+    "arc": "行进于时间之外"
+   },
+   "value": {
+    "zh-tw": "1 階：自身 80.2%、全隊 86.5%",
+    "en": "Ascension 1: own 80.2%, team 86.5%",
+    "ja": "1段階：自身80.2%、チーム86.5%",
+    "ko": "1단계: 자신 80.2%, 파티 86.5%",
+    "zh-cn": "1 阶：自身 80.2%、全队 86.5%"
+   },
+   "cond": {
+    "zh-tw": "相對於 1 階{arc:e8=Q#}",
+    "en": "relative to Ascension 1 {arc:e8=Q#}",
+    "ja": "1段階の{arc:e8=Q#}に対する値",
+    "ko": "1단계 {arc:e8=Q#} 대비",
+    "zh-cn": "相对于 1 阶{arc:e8=Q#}"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "gain",
+   "at": 87,
+   "item": {
+    "arc": "倾世之雨"
+   },
+   "value": {
+    "zh-tw": "1 階：自身 77.6%、全隊 85.1%",
+    "en": "Ascension 1: own 77.6%, team 85.1%",
+    "ja": "1段階：自身77.6%、チーム85.1%",
+    "ko": "1단계: 자신 77.6%, 파티 85.1%",
+    "zh-cn": "1 阶：自身 77.6%、全队 85.1%"
+   },
+   "cond": {
+    "zh-tw": "相對於 1 階{arc:e8=Q#}",
+    "en": "relative to Ascension 1 {arc:e8=Q#}",
+    "ja": "1段階の{arc:e8=Q#}に対する値",
+    "ko": "1단계 {arc:e8=Q#} 대비",
+    "zh-cn": "相对于 1 阶{arc:e8=Q#}"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "gain",
+   "at": 87,
+   "item": {
+    "arc": "海特洛的安宁"
+   },
+   "value": {
+    "zh-tw": "1 階：自身 73.1%、全隊 81.7%",
+    "en": "Ascension 1: own 73.1%, team 81.7%",
+    "ja": "1段階：自身73.1%、チーム81.7%",
+    "ko": "1단계: 자신 73.1%, 파티 81.7%",
+    "zh-cn": "1 阶：自身 73.1%、全队 81.7%"
+   },
+   "cond": {
+    "zh-tw": "對首領時的數值",
+    "en": "in boss fights",
+    "ja": "ボス戦での値",
+    "ko": "보스전 기준",
+    "zh-cn": "对首领时的数值"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "gain",
+   "at": 87,
+   "item": {
+    "arc": "无畏之绵"
+   },
+   "value": {
+    "zh-tw": "1 階：自身 72.6%、全隊 81.4%",
+    "en": "Ascension 1: own 72.6%, team 81.4%",
+    "ja": "1段階：自身72.6%、チーム81.4%",
+    "ko": "1단계: 자신 72.6%, 파티 81.4%",
+    "zh-cn": "1 阶：自身 72.6%、全队 81.4%"
+   },
+   "cond": {
+    "zh-tw": "相對於 1 階{arc:e8=Q#}",
+    "en": "relative to Ascension 1 {arc:e8=Q#}",
+    "ja": "1段階の{arc:e8=Q#}に対する値",
+    "ko": "1단계 {arc:e8=Q#} 대비",
+    "zh-cn": "相对于 1 阶{arc:e8=Q#}"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "at": 335,
+   "topic": "build",
+   "text": {
+    "zh-tw": "主詞條看弧盤：5 階{arc:e8=Q#}加覺醒 2 用暴擊傷害，副詞條暴擊率優先；1 階的{arc:e8=Q#}、{arc:行进于时间之外}、{arc:倾世之雨}、{arc:无畏之绵}用暴擊率，副詞條暴擊傷害優先；{arc:海特洛的安宁}對首領時用暴擊率，副詞條兩者相當。之後都是通用增傷，再來攻擊力。",
+    "en": "The main stat depends on the Arc: Ascension 5 {arc:e8=Q#} with Awakening 2 takes CRIT DMG, with CRIT Rate first among sub-stats; {arc:e8=Q#}, {arc:行进于时间之外}, {arc:倾世之雨} and {arc:无畏之绵} at Ascension 1 take CRIT Rate, with CRIT DMG first among sub-stats; {arc:海特洛的安宁} against bosses takes CRIT Rate, with both equal among sub-stats. Universal DMG bonus and then ATK follow in every case.",
+    "ja": "メインステータスは弧盤で変わる。5段階の{arc:e8=Q#}と覚醒2ならクリティカルダメージで、サブはクリティカル率優先。1段階の{arc:e8=Q#}、{arc:行进于时间之外}、{arc:倾世之雨}、{arc:无畏之绵}ならクリティカル率で、サブはクリティカルダメージ優先。ボス相手の{arc:海特洛的安宁}はクリティカル率で、サブは両方同じ。どの場合もその次は汎用ダメージアップ、攻撃力。",
+    "ko": "주 옵션은 아크에 따라 다르다. 5단계 {arc:e8=Q#}에 각성 2라면 치명 피해이고 부옵션은 치명 확률 우선이다. 1단계의 {arc:e8=Q#}, {arc:行进于时间之外}, {arc:倾世之雨}, {arc:无畏之绵}라면 치명 확률이고 부옵션은 치명 피해 우선이다. 보스 상대의 {arc:海特洛的安宁}은 치명 확률이고 부옵션은 둘이 같다. 어느 경우든 그다음은 통용 피해 증가, 공격력 순이다.",
+    "zh-cn": "主词条看弧盘：5 阶{arc:e8=Q#}加觉醒 2 用暴击伤害，副词条暴击率优先；1 阶的{arc:e8=Q#}、{arc:行进于时间之外}、{arc:倾世之雨}、{arc:无畏之绵}用暴击率，副词条暴击伤害优先；{arc:海特洛的安宁}对首领时用暴击率，副词条两者相当。之后都是通用增伤，再来攻击力。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "at": 292,
+   "topic": "build",
+   "text": {
+    "zh-tw": "卡帶選{cart:恶魔之血：诅咒}，比{cart:静谧山庄}高約 5%（心靈打法）或 6%（魂打法）：它的通用增傷對兩種傷害都有效。前提是隊友能觸發黯星或浸染。",
+    "en": "Take {cart:恶魔之血：诅咒}: about 5% (Mental style) or 6% (Psyche style) ahead of {cart:静谧山庄}, because its universal DMG bonus helps both kinds of damage. It needs a teammate who sets off Nova or Stain.",
+    "ja": "カートリッジは{cart:恶魔之血：诅咒}。汎用ダメージアップが両方のダメージに効くため、{cart:静谧山庄}より約5%（精神型）または約6%（魂型）高い。味方が暗星か浸染を起こせることが前提。",
+    "ko": "카트리지는 {cart:恶魔之血：诅咒}이다. 통용 피해 증가가 두 가지 피해에 모두 적용되어 {cart:静谧山庄}보다 약 5%(정신형) 또는 6%(혼형) 높다. 동료가 노바나 스테인을 일으킬 수 있어야 한다.",
+    "zh-cn": "卡带选{cart:恶魔之血：诅咒}，比{cart:静谧山庄}高约 5%（心灵打法）或 6%（魂打法）：它的通用增伤对两种伤害都有效。前提是队友能触发黯星或浸染。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "reply": 327275484288,
+   "topic": "build",
+   "text": {
+    "zh-tw": "隊友配裝：{char:达芙蒂尔}用{arc:漆黑青春妄想}與{cart:迪亚波罗斯}，主詞條暴擊率；{char:伊洛伊}用{arc:错误的门}與{cart:森林萤火之心}，主詞條靈屬性增傷或暴擊率；{char:早雾}用{arc:好狗狗走四方}與{cart:音速蓝刺猬}，主詞條暴擊率優先於咒屬性增傷。",
+    "en": "Teammates: {char:达芙蒂尔} with {arc:漆黑青春妄想} and {cart:迪亚波罗斯}, main stat CRIT Rate; {char:伊洛伊} with {arc:错误的门} and {cart:森林萤火之心}, main stat Anima DMG bonus or CRIT Rate; {char:早雾} with {arc:好狗狗走四方} and {cart:音速蓝刺猬}, main stat CRIT Rate over Incantation DMG bonus.",
+    "ja": "味方の装備：{char:达芙蒂尔}は{arc:漆黑青春妄想}と{cart:迪亚波罗斯}、メインはクリティカル率。{char:伊洛伊}は{arc:错误的门}と{cart:森林萤火之心}、メインは霊ダメージアップかクリティカル率。{char:早雾}は{arc:好狗狗走四方}と{cart:音速蓝刺猬}、メインは呪ダメージアップよりクリティカル率を優先。",
+    "ko": "동료 세팅: {char:达芙蒂尔}는 {arc:漆黑青春妄想}과 {cart:迪亚波罗斯}, 주 옵션 치명 확률. {char:伊洛伊}는 {arc:错误的门}과 {cart:森林萤火之心}, 주 옵션 령속성 피해 증가 또는 치명 확률. {char:早雾}는 {arc:好狗狗走四方}과 {cart:音速蓝刺猬}, 주 옵션은 주속성 피해 증가보다 치명 확률 우선.",
+    "zh-cn": "队友配装：{char:达芙蒂尔}用{arc:漆黑青春妄想}与{cart:迪亚波罗斯}，主词条暴击率；{char:伊洛伊}用{arc:错误的门}与{cart:森林萤火之心}，主词条灵属性增伤或暴击率；{char:早雾}用{arc:好狗狗走四方}与{cart:音速蓝刺猬}，主词条暴击率优先于咒属性增伤。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "at": 203,
+   "topic": "play",
+   "text": {
+    "zh-tw": "推薦長按普攻的心靈打法：同一隊伍的全隊 DPS 比魂打法高約 6%（20 秒一輪，135,806 對 128,067），操作更簡單，倍率也更高。",
+    "en": "The Mental style, built on the held Basic Attack, is recommended over the Psyche style: about 6% more team DPS with the same team (135,806 against 128,067 over a 20 s rotation), simpler, and with higher multipliers.",
+    "ja": "通常攻撃の長押しを軸にした精神型を勧める。同じ編成でチームDPSが魂型より約6%高く（1周20秒で135,806対128,067）、操作も簡単で倍率も高い。",
+    "ko": "일반 공격 길게 누르기를 쓰는 정신형을 권한다. 같은 파티에서 혼형보다 파티 DPS가 약 6% 높고(20초 로테이션, 135,806 대 128,067) 조작도 쉬우며 배율도 높다.",
+    "zh-cn": "推荐长按普攻的心灵打法：同一队伍的全队 DPS 比魂打法高约 6%（20 秒一轮，135,806 对 128,067），操作更简单，倍率也更高。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "reason",
+   "at": 230,
+   "topic": "team:@218",
+   "text": {
+    "zh-tw": "{char:达芙蒂尔}的全隊 DPS 只比{char:安魂曲}低約 6%；{char:安魂曲}要配{char:残虹}或在別隊當主力時，就用{char:达芙蒂尔}。",
+    "en": "{char:达芙蒂尔} gives only about 6% less team DPS than {char:安魂曲}; use {char:达芙蒂尔} when {char:安魂曲} goes with {char:残虹} or is the main DPS of another team.",
+    "ja": "{char:达芙蒂尔}のチームDPSは{char:安魂曲}より約6%低いだけ。{char:安魂曲}を{char:残虹}と組ませるか、別の編成のメインアタッカーにするなら{char:达芙蒂尔}を使う。",
+    "ko": "{char:达芙蒂尔}의 파티 DPS는 {char:安魂曲}보다 약 6% 낮을 뿐이다. {char:安魂曲}를 {char:残虹}과 쓰거나 다른 파티의 메인 딜러로 쓴다면 {char:达芙蒂尔}를 쓴다.",
+    "zh-cn": "{char:达芙蒂尔}的全队 DPS 只比{char:安魂曲}低约 6%；{char:安魂曲}要配{char:残虹}或在别队当主力时，就用{char:达芙蒂尔}。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "reason",
+   "at": 236,
+   "topic": "team:@218",
+   "text": {
+    "zh-tw": "{char:伊洛伊}能保住強化狀態中的{char:妮夏}。",
+    "en": "{char:伊洛伊} keeps {char:妮夏} alive during the enhanced state.",
+    "ja": "{char:伊洛伊}は強化状態中の{char:妮夏}の生存を支える。",
+    "ko": "{char:伊洛伊}는 강화 상태의 {char:妮夏}가 버티게 해 준다.",
+    "zh-cn": "{char:伊洛伊}能保住强化状态中的{char:妮夏}。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "at": 246,
+   "topic": "team:@218",
+   "text": {
+    "zh-tw": "沒有暗屬性角色時，2 號位可用相屬性的{char:明音凛}、{char:哈索尔}或{char:翳}，略弱於暗屬性；三者差距小，{char:明音凛}稍高。",
+    "en": "Without a Chaos character, slot 2 can go to {char:明音凛}, {char:哈索尔} or {char:翳} (Lakshana), slightly weaker than with Chaos; the three are close, {char:明音凛} a little ahead.",
+    "ja": "闇属性のキャラがいなければ、2枠目は相属性の{char:明音凛}、{char:哈索尔}、{char:翳}でもよく、闇属性よりやや弱い。3人の差は小さく、{char:明音凛}が少し上。",
+    "ko": "암속성 캐릭터가 없다면 2번 자리에 상속성인 {char:明音凛}, {char:哈索尔}, {char:翳}를 쓸 수 있으며 암속성보다 조금 약하다. 셋의 차이는 작고 {char:明音凛}이 약간 높다.",
+    "zh-cn": "没有暗属性角色时，2 号位可用相属性的{char:明音凛}、{char:哈索尔}或{char:翳}，略弱于暗属性；三者差距小，{char:明音凛}稍高。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "tip",
+   "at": 269,
+   "topic": "team:@218",
+   "text": {
+    "zh-tw": "{char:明音凛}更適合自己帶一隊；兩隊都需要{char:黑羽}時，把{char:黑羽}給{char:明音凛}，{char:妮夏}隊用{char:早雾}。",
+    "en": "{char:明音凛} is better off leading a separate team; if both teams want {char:黑羽}, give {char:黑羽} to {char:明音凛} and use {char:早雾} with {char:妮夏}.",
+    "ja": "{char:明音凛}は別の編成のメインにするほうがよい。両方の編成が{char:黑羽}を必要とするなら、{char:黑羽}は{char:明音凛}に回し、{char:妮夏}には{char:早雾}を使う。",
+    "ko": "{char:明音凛}은 따로 자기 파티를 이끄는 편이 낫다. 두 파티 모두 {char:黑羽}가 필요하면 {char:黑羽}는 {char:明音凛}에게 주고 {char:妮夏}에게는 {char:早雾}를 쓴다.",
+    "zh-cn": "{char:明音凛}更适合自己带一队；两队都需要{char:黑羽}时，把{char:黑羽}给{char:明音凛}，{char:妮夏}队用{char:早雾}。"
+   }
+  },
+  {
+   "source": "yihuangonglue-nitsa",
+   "kind": "rotation",
+   "at": 386,
+   "team": "@386",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能>大招>长按普攻",
+     "note": {
+      "zh-tw": "「清明夢」的蓄力普攻用合軸打出",
+      "en": "the Lucid Dream charged attack, done as a swap combo",
+      "ja": "「明晰夢」の長押し攻撃をスワップコンボで出す",
+      "ko": "「자각몽」 차지 공격을 스왑 콤보로 쓴다",
+      "zh-cn": "「清明梦」的蓄力普攻用合轴打出"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "切入",
+     "note": {
+      "zh-tw": "觸發大招的效果",
+      "en": "sets off the Ultimate's effect",
+      "ja": "EXレール終結の効果を起こす",
+      "ko": "울티메이트의 효과를 일으킨다",
+      "zh-cn": "触发大招的效果"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻*5>技能>强化技能*4>长按普攻>大招>普攻",
+     "note": {
+      "zh-tw": "第一下技能後等能量滿了再按第二下，進入強化狀態；最後普攻到技能冷卻剩約 2 秒",
+      "en": "after the first Skill wait for full energy before the second press, which enters the enhanced state; Basic Attacks at the end until about 2 s are left on the Skill cooldown",
+      "ja": "1回目のスキルの後、エネルギーが満ちてから2回目を押して強化状態に入る。最後はスキルのクールダウンが残り約2秒になるまで通常攻撃",
+      "ko": "첫 스킬 뒤 에너지가 가득 차면 두 번째를 눌러 강화 상태에 들어간다. 마지막에는 스킬 쿨타임이 약 2초 남을 때까지 일반 공격",
+      "zh-cn": "第一下技能后等能量满了再按第二下，进入强化状态；最后普攻到技能冷却剩约 2 秒"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "切入"
+    }
+   ],
+   "note": {
+    "zh-tw": "接著從{char:妮夏}的技能開始下一輪",
+    "en": "then start again from {char:妮夏}'s Skill",
+    "ja": "次の周は{char:妮夏}のスキルから始める",
+    "ko": "다음 바퀴는 {char:妮夏}의 스킬부터 시작한다",
+    "zh-cn": "接着从{char:妮夏}的技能开始下一轮"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "team",
+   "at": 28,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "达芙蒂尔"
+    ],
+    [
+     "伊洛伊"
+    ]
+   ],
+   "note": {
+    "zh-tw": "0 覺醒加專屬弧盤；隊伍順序為{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}",
+    "en": "for Awakening 0 with the signature Arc; slot order {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}",
+    "ja": "覚醒0と専用弧盤の構成。並び順は{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}",
+    "ko": "각성 0과 전용 아크 기준. 자리 순서는 {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "team",
+   "at": 174,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "伊洛伊"
+    ],
+    [
+     "早雾"
+    ],
+    [
+     "达芙蒂尔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "覺醒 1 加專屬弧盤，不帶{char:黑羽}；隊伍順序為{char:伊洛伊}、{char:早雾}、{char:达芙蒂尔}、{char:妮夏}",
+    "en": "for Awakening 1 with the signature Arc, without {char:黑羽}; slot order {char:伊洛伊}, {char:早雾}, {char:达芙蒂尔}, {char:妮夏}",
+    "ja": "覚醒1と専用弧盤、{char:黑羽}なしの構成。並び順は{char:伊洛伊}、{char:早雾}、{char:达芙蒂尔}、{char:妮夏}",
+    "ko": "각성 1과 전용 아크, {char:黑羽} 없는 기준. 자리 순서는 {char:伊洛伊}, {char:早雾}, {char:达芙蒂尔}, {char:妮夏}"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "rotation",
+   "at": 58,
+   "team": "@28",
+   "steps": [
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "技能",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    },
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "妮夏",
+     "do": "技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招*2",
+     "note": {
+      "zh-tw": "兩段大招",
+      "en": "both stages of the Ultimate",
+      "ja": "EXレール終結を2段とも",
+      "ko": "울티메이트 두 단 모두",
+      "zh-cn": "两段大招"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>长按普攻>普攻",
+     "note": {
+      "zh-tw": "下落時按住，落地彈起時放開並點一下，再切人；這一步一定要做到，否則之後能量不夠",
+      "en": "hold while falling, release and tap once as she lands and bounces up, then swap; do not skip it, or energy falls short later",
+      "ja": "落下中に押し続け、着地して跳ね上がる時に離して1回押し、交代する。省くと後でエネルギーが足りなくなるので必ず行う",
+      "ko": "떨어지는 동안 누르고 있다가 착지해 튀어 오를 때 떼고 한 번 누른 뒤 교체한다. 빠뜨리면 나중에 에너지가 모자라므로 반드시 한다",
+      "zh-cn": "下落时按住，落地弹起时放开并点一下，再切人；这一步一定要做到，否则之后能量不够"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "大招>普攻*5>技能>强化技能*4>长按普攻",
+     "note": {
+      "zh-tw": "{char:妮夏}頭往後仰時按住普攻",
+      "en": "hold Basic Attack when {char:妮夏} tilts her head back",
+      "ja": "{char:妮夏}が頭を後ろに反らしたら通常攻撃を長押し",
+      "ko": "{char:妮夏}가 고개를 뒤로 젖힐 때 일반 공격을 길게 누른다",
+      "zh-cn": "{char:妮夏}头往后仰时按住普攻"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "一輪約 20 秒，不需要合軸；之後重複",
+    "en": "about 20 s per round, no swap combos needed; then repeat",
+    "ja": "1周約20秒、スワップコンボ不要。以降は繰り返す",
+    "ko": "한 바퀴 약 20초, 스왑 콤보 불필요. 이후 반복한다",
+    "zh-cn": "一轮约 20 秒，不需要合轴；之后重复"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "reason",
+   "at": 104,
+   "topic": "team:@28",
+   "text": {
+    "zh-tw": "{char:妮夏}一入場就開大：0 覺醒時啟動慢，等下去會浪費冷卻、能量與增益，而只有第一輪會少 3 層「決心」。",
+    "en": "{char:妮夏} uses the Ultimate right on entry: at Awakening 0 the start-up is slow, and waiting wastes cooldown, energy and buffs, while only the first round loses 3 stacks of one of the two buffs.",
+    "ja": "{char:妮夏}は入場してすぐEXレール終結を撃つ。覚醒0では始動が遅く、待つとクールダウン、エネルギー、バフを無駄にする。2種のバフの一方を3スタック失うのは最初の1周だけ。",
+    "ko": "{char:妮夏}는 들어오자마자 울티메이트를 쓴다. 각성 0에서는 시동이 느려 기다리면 쿨타임, 에너지, 버프를 낭비하며, 두 버프 중 하나를 3중첩 잃는 것은 첫 바퀴뿐이다.",
+    "zh-cn": "{char:妮夏}一入场就开大：0 觉醒时启动慢，等下去会浪费冷却、能量与增益，而只有第一轮会少 3 层「决心」。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "gain",
+   "at": 164,
+   "item": {
+    "awakening": 1
+   },
+   "value": {
+    "zh-tw": "實際提升約 9% 至 15%",
+    "en": "about 9% to 15% in practice",
+    "ja": "実際の上昇は約9%〜15%",
+    "ko": "실제 상승 약 9%–15%",
+    "zh-cn": "实际提升约 9% 至 15%"
+   },
+   "cond": {
+    "zh-tw": "依敵人抗性而定；啟動更快，並降低心靈與魂抗性。沒有{char:黑羽}，或別隊需要{char:黑羽}時可以考慮",
+    "en": "by enemy RES; faster start, and lower Mental and Psyche RES. An option if you have no {char:黑羽}, or another team needs {char:黑羽}",
+    "ja": "敵の耐性による。始動が速くなり、精神耐性と魂耐性も下がる。{char:黑羽}がいないか、別の編成で必要な場合の選択肢",
+    "ko": "적의 저항에 따라 다르다. 시동이 빨라지고 정신·혼 저항도 낮춘다. {char:黑羽}가 없거나 다른 파티에 필요할 때의 선택지다",
+    "zh-cn": "依敌人抗性而定；启动更快，并降低心灵与魂抗性。没有{char:黑羽}，或别队需要{char:黑羽}时可以考虑"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "rotation",
+   "at": 180,
+   "team": "@174",
+   "steps": [
+    {
+     "who": "伊洛伊",
+     "do": "技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "伊洛伊",
+     "do": "大招>长按普攻>普攻"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "切入",
+     "note": {
+      "zh-tw": "不需要任何操作",
+      "en": "no action needed",
+      "ja": "操作は不要",
+      "ko": "조작 불필요",
+      "zh-cn": "不需要任何操作"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "强化技能*4>长按普攻>大招>普攻>技能",
+     "note": {
+      "zh-tw": "頭往後仰時按住普攻，重擊命中後再開大；接著普攻或閃避反擊並放一次技能，直到環合打滿",
+      "en": "hold Basic Attack when her head tilts back, Ultimate after the held attack lands; then Basic Attacks or dodge counters and one Skill until the Esper Cycle is full",
+      "ja": "頭を後ろに反らしたら長押し、当たってからEXレール終結。その後は通常攻撃か回避反撃とスキル1回で連環を満たす",
+      "ko": "고개를 뒤로 젖힐 때 길게 누르고, 그 공격이 맞은 뒤 울티메이트. 이후 일반 공격이나 회피 반격과 스킬 한 번으로 사이클을 채운다",
+      "zh-cn": "头往后仰时按住普攻，重击命中后再开大；接着普攻或闪避反击并放一次技能，直到环合打满"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "一輪約 20 秒；之後幾輪若{char:妮夏}入場時強化技能用的特殊能量未滿，先放技能與普攻",
+    "en": "about 20 s per round; in later rounds, if {char:妮夏} enters without the special energy for the Enhanced Skill full, use the Skill and Basic Attacks first",
+    "ja": "1周約20秒。以降の周で{char:妮夏}の入場時に強化スキル用の特殊エネルギーが満タンでなければ、先にスキルと通常攻撃を使う",
+    "ko": "한 바퀴 약 20초. 이후 바퀴에서 {char:妮夏}가 들어올 때 강화 스킬용 특수 에너지가 가득하지 않으면 스킬과 일반 공격을 먼저 쓴다",
+    "zh-cn": "一轮约 20 秒；之后几轮若{char:妮夏}入场时强化技能用的特殊能量未满，先放技能与普攻"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "at": 232,
+   "topic": "build",
+   "text": {
+    "zh-tw": "兩個天賦都解鎖；普通攻擊、變軌技能、極軌終結都升滿，資源不夠時普通攻擊最後升。",
+    "en": "Unlock both Passives and max Basic Attack, Skill and Ultimate; if short of materials, raise Basic Attack last.",
+    "ja": "パッシブは2つとも解放し、通常攻撃、スキル、EXレール終結を最大まで上げる。素材が足りなければ通常攻撃を最後にする。",
+    "ko": "패시브를 둘 다 열고 일반 공격, 바이레일 스킬, 울티메이트를 최대로 올린다. 재료가 모자라면 일반 공격을 마지막에 올린다.",
+    "zh-cn": "两个天赋都解锁；普通攻击、变轨技能、极轨终结都升满，资源不够时普通攻击最后升。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "at": 242,
+   "topic": "build",
+   "text": {
+    "zh-tw": "弧盤首選{arc:e8=Q#}，裝上後面板暴擊率剛好能到 100%。",
+    "en": "{arc:e8=Q#} is the first choice; with it the CRIT Rate shown on the panel just reaches 100%.",
+    "ja": "弧盤の第一候補は{arc:e8=Q#}。装備するとステータス画面のクリティカル率がちょうど100%に届く。",
+    "ko": "아크 1순위는 {arc:e8=Q#}이다. 장착하면 스탯 화면의 치명 확률이 딱 100%에 닿는다.",
+    "zh-cn": "弧盘首选{arc:e8=Q#}，装上后面板暴击率刚好能到 100%。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "gain",
+   "at": 260,
+   "item": {
+    "arc": "引爆全场"
+   },
+   "value": {
+    "zh-tw": "約為專屬弧盤的 73%",
+    "en": "about 73% of the signature Arc",
+    "ja": "専用弧盤の約73%",
+    "ko": "전용 아크의 약 73%",
+    "zh-cn": "约为专属弧盘的 73%"
+   },
+   "cond": {
+    "zh-tw": "免費取得的常駐 S 級；不加暴擊率，面板只有約 66%",
+    "en": "a free standard S-Class Arc; it adds no CRIT Rate, so the panel stays at about 66%",
+    "ja": "無料で手に入る恒常S級。クリティカル率が上がらず、ステータス画面では約66%にとどまる",
+    "ko": "무료로 얻는 상시 S급. 치명 확률이 붙지 않아 스탯 화면에서 약 66%에 그친다",
+    "zh-cn": "免费取得的常驻 S 级；不加暴击率，面板只有约 66%"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "gain",
+   "at": 276,
+   "item": {
+    "arc": "无畏之绵"
+   },
+   "value": {
+    "zh-tw": "約為專屬弧盤的 73%",
+    "en": "about 73% of the signature Arc",
+    "ja": "専用弧盤の約73%",
+    "ko": "전용 아크의 약 73%",
+    "zh-cn": "约为专属弧盘的 73%"
+   },
+   "cond": {
+    "zh-tw": "表現更穩定",
+    "en": "the steadier of the two substitutes",
+    "ja": "代替の2つのうち安定している方",
+    "ko": "두 대체 중 더 안정적이다",
+    "zh-cn": "表现更稳定"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "gain",
+   "at": 294,
+   "item": {
+    "arc": "行进于时间之外"
+   },
+   "value": {
+    "zh-tw": "約為專屬弧盤的 82%",
+    "en": "about 82% of the signature Arc",
+    "ja": "専用弧盤の約82%",
+    "ko": "전용 아크의 약 82%",
+    "zh-cn": "约为专属弧盘的 82%"
+   },
+   "cond": {
+    "zh-tw": "只有用特殊循環才達得到；開場後再放技能就會失去增益，無視防禦對心靈傷害也沒有作用。不推薦一般玩家",
+    "en": "only with a special rotation: the buff is lost when the Skill is used again after the opener, and ignoring DEF does nothing for Mental damage; not recommended to ordinary players",
+    "ja": "特別なローテーションでのみ届く値。開幕後にもう一度スキルを使うとバフが消え、防御無視は精神ダメージに効かない。一般のプレイヤーには勧めない",
+    "ko": "특수 로테이션에서만 나오는 값이다. 시작 뒤 스킬을 다시 쓰면 버프가 사라지고, 방어 무시는 정신 피해에 효과가 없다. 일반 플레이어에게는 권하지 않는다",
+    "zh-cn": "只有用特殊循环才达得到；开场后再放技能就会失去增益，无视防御对心灵伤害也没有作用。不推荐一般玩家"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "at": 314,
+   "topic": "build",
+   "text": {
+    "zh-tw": "沒有其他增加暴擊率的手段時，主詞條多數情況用暴擊率。覺醒少於三個時，{cart:静谧山庄}與{cart:恶魔之血：诅咒}差距不大，哪套副詞條好就用哪套；三個以上用{cart:恶魔之血：诅咒}。副詞條與驅動看暴擊率、暴擊傷害、各類增傷、攻擊力%。",
+    "en": "Without another source of CRIT Rate, it is the main stat to take in most cases. Below three Awakenings {cart:静谧山庄} and {cart:恶魔之血：诅咒} are close, so wear whichever has the better sub-stats; from three on take {cart:恶魔之血：诅咒}. Sub-stats and drives: CRIT Rate, CRIT DMG, any DMG bonus, ATK%.",
+    "ja": "ほかにクリティカル率を上げる手段がなければ、メインステータスは多くの場合クリティカル率。覚醒が3つ未満なら{cart:静谧山庄}と{cart:恶魔之血：诅咒}の差は小さく、サブステータスのよい方を使う。3つ以上なら{cart:恶魔之血：诅咒}。サブと駆動ブロックはクリティカル率、クリティカルダメージ、各種ダメージアップ、攻撃力％。",
+    "ko": "치명 확률을 올릴 다른 수단이 없다면 주 옵션은 대부분 치명 확률이다. 각성이 세 개 미만이면 {cart:静谧山庄}과 {cart:恶魔之血：诅咒}의 차이가 작으니 부옵션이 좋은 쪽을 쓰고, 세 개부터는 {cart:恶魔之血：诅咒}를 쓴다. 부옵션과 드라이브는 치명 확률, 치명 피해, 각종 피해 증가, 공격력%를 본다.",
+    "zh-cn": "没有其他增加暴击率的手段时，主词条多数情况用暴击率。觉醒少于三个时，{cart:静谧山庄}与{cart:恶魔之血：诅咒}差距不大，哪套副词条好就用哪套；三个以上用{cart:恶魔之血：诅咒}。副词条与驱动看暴击率、暴击伤害、各类增伤、攻击力%。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "reply": 327273364720,
+   "topic": "team:@28",
+   "text": {
+    "zh-tw": "隊友配裝：{char:黑羽}用{arc:罪与罚}（替代{arc:好狗狗走四方}）與{cart:恶魔之血：诅咒}；{char:达芙蒂尔}用{arc:漆黑青春妄想}與{cart:迪亚波罗斯}，主詞條暴擊率，三覺醒以上改傾陷強度；{char:伊洛伊}用{arc:错误的门}與{cart:音速蓝刺猬}，主詞條暴擊率。",
+    "en": "Teammates: {char:黑羽} with {arc:罪与罚} (or {arc:好狗狗走四方}) and {cart:恶魔之血：诅咒}; {char:达芙蒂尔} with {arc:漆黑青春妄想} and {cart:迪亚波罗斯}, main stat CRIT Rate, or Break Intensity from three Awakenings; {char:伊洛伊} with {arc:错误的门} and {cart:音速蓝刺猬}, main stat CRIT Rate.",
+    "ja": "味方の装備：{char:黑羽}は{arc:罪与罚}（代替は{arc:好狗狗走四方}）と{cart:恶魔之血：诅咒}。{char:达芙蒂尔}は{arc:漆黑青春妄想}と{cart:迪亚波罗斯}、メインはクリティカル率、覚醒3つ以上ならブレイクパワー。{char:伊洛伊}は{arc:错误的门}と{cart:音速蓝刺猬}、メインはクリティカル率。",
+    "ko": "동료 세팅: {char:黑羽}는 {arc:罪与罚}(대체 {arc:好狗狗走四方})과 {cart:恶魔之血：诅咒}. {char:达芙蒂尔}는 {arc:漆黑青春妄想}과 {cart:迪亚波罗斯}, 주 옵션 치명 확률, 각성 세 개부터는 붕괴 강도. {char:伊洛伊}는 {arc:错误的门}과 {cart:音速蓝刺猬}, 주 옵션 치명 확률.",
+    "zh-cn": "队友配装：{char:黑羽}用{arc:罪与罚}（替代{arc:好狗狗走四方}）与{cart:恶魔之血：诅咒}；{char:达芙蒂尔}用{arc:漆黑青春妄想}与{cart:迪亚波罗斯}，主词条暴击率，三觉醒以上改倾陷强度；{char:伊洛伊}用{arc:错误的门}与{cart:音速蓝刺猬}，主词条暴击率。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "reply": 327273364720,
+   "topic": "team:@174",
+   "text": {
+    "zh-tw": "隊友配裝：{char:早雾}用{arc:好狗狗走四方}與{cart:音速蓝刺猬}（效果不疊加，為了充能），主詞條暴擊率；{char:达芙蒂尔}用{arc:灵感大逃杀}與{cart:迪亚波罗斯}；{char:伊洛伊}想提高生存可用攻擊力主詞條。",
+    "en": "Teammates: {char:早雾} with {arc:好狗狗走四方} and {cart:音速蓝刺猬} (its effect does not stack; it is for energy), main stat CRIT Rate; {char:达芙蒂尔} with {arc:灵感大逃杀} and {cart:迪亚波罗斯}; {char:伊洛伊} can take ATK as the main stat for survival.",
+    "ja": "味方の装備：{char:早雾}は{arc:好狗狗走四方}と{cart:音速蓝刺猬}（効果は重複せず、エネルギーのため）、メインはクリティカル率。{char:达芙蒂尔}は{arc:灵感大逃杀}と{cart:迪亚波罗斯}。{char:伊洛伊}は生存を高めたいならメインを攻撃力にしてもよい。",
+    "ko": "동료 세팅: {char:早雾}는 {arc:好狗狗走四方}과 {cart:音速蓝刺猬}(효과는 중첩되지 않으며 에너지용), 주 옵션 치명 확률. {char:达芙蒂尔}는 {arc:灵感大逃杀}과 {cart:迪亚波罗斯}. {char:伊洛伊}는 생존을 높이려면 주 옵션을 공격력으로 해도 된다.",
+    "zh-cn": "队友配装：{char:早雾}用{arc:好狗狗走四方}与{cart:音速蓝刺猬}（效果不叠加，为了充能），主词条暴击率；{char:达芙蒂尔}用{arc:灵感大逃杀}与{cart:迪亚波罗斯}；{char:伊洛伊}想提高生存可用攻击力主词条。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "reply": 327550286800,
+   "topic": "play",
+   "text": {
+    "zh-tw": "能量不夠時，檢查{char:伊洛伊}的蓄力普攻有沒有打出；也可以給{char:达芙蒂尔}滿階的{arc:灵感大逃杀}。",
+    "en": "Short of energy? Check that {char:伊洛伊}'s charged attack came out, or give {char:达芙蒂尔} {arc:灵感大逃杀} at max Ascension.",
+    "ja": "エネルギーが足りない場合は{char:伊洛伊}の長押し攻撃が出ているか確認する。{char:达芙蒂尔}に最大段階の{arc:灵感大逃杀}を持たせてもよい。",
+    "ko": "에너지가 모자라면 {char:伊洛伊}의 차지 공격이 나갔는지 확인한다. {char:达芙蒂尔}에게 최대 단계 {arc:灵感大逃杀}을 줘도 된다.",
+    "zh-cn": "能量不够时，检查{char:伊洛伊}的蓄力普攻有没有打出；也可以给{char:达芙蒂尔}满阶的{arc:灵感大逃杀}。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "reply": 327533128832,
+   "topic": "play",
+   "text": {
+    "zh-tw": "沒有{char:伊洛伊}可用{char:早雾}加{char:哈尼娅}，配合一些合軸；第二輪前大招能轉好就夠用。",
+    "en": "Without {char:伊洛伊}, use {char:早雾} and {char:哈尼娅} with some swap combos; it is enough if the Ultimates are ready by the second round.",
+    "ja": "{char:伊洛伊}がいなければ{char:早雾}と{char:哈尼娅}を使い、スワップコンボを少し混ぜる。2周目までにEXレール終結が溜まれば十分。",
+    "ko": "{char:伊洛伊}가 없으면 {char:早雾}와 {char:哈尼娅}를 쓰고 스왑 콤보를 조금 섞는다. 두 번째 바퀴 전까지 울티메이트가 준비되면 충분하다.",
+    "zh-cn": "没有{char:伊洛伊}可用{char:早雾}加{char:哈尼娅}，配合一些合轴；第二轮前大招能转好就够用。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa",
+   "kind": "tip",
+   "reply": 327798751008,
+   "topic": "play",
+   "text": {
+    "zh-tw": "覺醒 1 又有{char:黑羽}時，用 0 覺醒的循環，但{char:妮夏}先打 4 次強化技能與長按普攻再開大。",
+    "en": "With Awakening 1 and {char:黑羽}, play the Awakening 0 rotation, but {char:妮夏} does the four Enhanced Skills and the held attack before the Ultimate.",
+    "ja": "覚醒1で{char:黑羽}もいるなら、覚醒0のローテーションを使い、{char:妮夏}は強化スキル4回と長押し攻撃の後にEXレール終結を撃つ。",
+    "ko": "각성 1에 {char:黑羽}까지 있다면 각성 0 로테이션을 쓰되, {char:妮夏}는 강화 스킬 4회와 길게 누르기 공격을 먼저 하고 울티메이트를 쓴다.",
+    "zh-cn": "觉醒 1 又有{char:黑羽}时，用 0 觉醒的循环，但{char:妮夏}先打 4 次强化技能与长按普攻再开大。"
+   }
+  },
+  {
+   "source": "linghao-nitsa",
+   "kind": "team",
+   "at": 2,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "达芙蒂尔"
+    ],
+    [
+     "早雾"
+    ]
+   ]
+  },
+  {
+   "source": "linghao-nitsa",
+   "kind": "tip",
+   "at": 0,
+   "topic": "play",
+   "text": {
+    "zh-tw": "在 20 秒一輪的標準內，多出來的動作來自普攻預輸入與穿插大招；但{char:妮夏}需要站場，{char:黑羽}塞不進太多動作，進階合軸的提升有限。",
+    "en": "Within the 20 s standard, the extra actions come from pre-input Basic Attacks and slipped-in Ultimates; but {char:妮夏} has to hold the field, so {char:黑羽} cannot fit much more and the advanced swap combo gains only so much.",
+    "ja": "1周20秒の基準の中で、増やせる行動は通常攻撃の先行入力と、合間に挟むEXレール終結から来る。ただし{char:妮夏}がフィールドに立つ必要があり、{char:黑羽}の行動はあまり増やせないため、上級スワップコンボの伸びは限られる。",
+    "ko": "20초 한 바퀴 기준에서 늘어나는 행동은 일반 공격 선입력과 사이에 끼우는 울티메이트에서 나온다. 다만 {char:妮夏}가 필드를 지켜야 해 {char:黑羽}의 행동을 많이 넣을 수 없으므로 심화 스왑 콤보의 이득은 제한적이다.",
+    "zh-cn": "在 20 秒一轮的标准内，多出来的动作来自普攻预输入与穿插大招；但{char:妮夏}需要站场，{char:黑羽}塞不进太多动作，进阶合轴的提升有限。"
+   }
+  },
+  {
+   "source": "linghao-nitsa",
+   "kind": "tip",
+   "at": 18,
+   "topic": "play",
+   "text": {
+    "zh-tw": "預輸入：{char:黑羽}普攻第二段時再點一下就切人，第二、三段會在後台打出；{char:黑羽}的第三段可以預輸入第四段，{char:妮夏}的第三段也一樣。",
+    "en": "Pre-input: tap during {char:黑羽}'s second Basic Attack hit, then swap, and the second and third hits come out off-field; {char:黑羽}'s third hit can pre-input the fourth, and so can {char:妮夏}'s.",
+    "ja": "先行入力：{char:黑羽}の通常攻撃2段目の間に押して交代すると、2段目と3段目が控えで出る。{char:黑羽}の3段目は4段目を先行入力でき、{char:妮夏}の3段目も同じ。",
+    "ko": "선입력: {char:黑羽}의 일반 공격 2타 중에 누르고 교체하면 2타와 3타가 오프필드에서 나온다. {char:黑羽}의 3타는 4타를 선입력할 수 있고 {char:妮夏}의 3타도 같다.",
+    "zh-cn": "预输入：{char:黑羽}普攻第二段时再点一下就切人，第二、三段会在后台打出；{char:黑羽}的第三段可以预输入第四段，{char:妮夏}的第三段也一样。"
+   }
+  },
+  {
+   "source": "linghao-nitsa",
+   "kind": "tip",
+   "at": 42,
+   "topic": "play",
+   "text": {
+    "zh-tw": "一輪 20 秒的循環裡，{char:黑羽}可放 2 次強化技能。",
+    "en": "{char:黑羽} fits two Enhanced Skills into one 20 s loop.",
+    "ja": "20秒のループ1周に、{char:黑羽}の強化スキルは2回入る。",
+    "ko": "20초 루프 한 바퀴에 {char:黑羽}의 강화 스킬이 두 번 들어간다.",
+    "zh-cn": "一轮 20 秒的循环里，{char:黑羽}可放 2 次强化技能。"
+   }
+  },
+  {
+   "source": "linghao-nitsa",
+   "kind": "rotation",
+   "at": 44,
+   "team": "@2",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能>大招>普攻*2",
+     "note": {
+      "zh-tw": "第二下為預輸入",
+      "en": "the second press is a pre-input",
+      "ja": "2回目は先行入力",
+      "ko": "두 번째는 선입력",
+      "zh-cn": "第二下为预输入"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻*2",
+     "note": {
+      "zh-tw": "第二下為預輸入",
+      "en": "the second press is a pre-input",
+      "ja": "2回目は先行入力",
+      "ko": "두 번째는 선입력",
+      "zh-cn": "第二下为预输入"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "普攻*2",
+     "note": {
+      "zh-tw": "第二下為預輸入",
+      "en": "the second press is a pre-input",
+      "ja": "2回目は先行入力",
+      "ko": "두 번째는 선입력",
+      "zh-cn": "第二下为预输入"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "普攻*2",
+     "note": {
+      "zh-tw": "第二下為預輸入",
+      "en": "the second press is a pre-input",
+      "ja": "2回目は先行入力",
+      "ko": "두 번째는 선입력",
+      "zh-cn": "第二下为预输入"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能"
+    },
+    {
+     "who": "妮夏",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "切入"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招",
+     "note": {
+      "zh-tw": "大招第二段",
+      "en": "second-stage Ultimate",
+      "ja": "EXレール終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "大招第二段"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "强化技能*4>长按普攻>普攻*3>普攻",
+     "note": {
+      "zh-tw": "長按普攻與最後一下普攻用預輸入",
+      "en": "pre-input the held attack and the last Basic Attack",
+      "ja": "長押し攻撃と最後の通常攻撃は先行入力",
+      "ko": "길게 누르기 공격과 마지막 일반 공격은 선입력",
+      "zh-cn": "长按普攻与最后一下普攻用预输入"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技"
+    },
+    {
+     "who": "妮夏",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "普攻第五段",
+      "en": "fifth Basic Attack hit",
+      "ja": "通常攻撃5段目",
+      "ko": "일반 공격 5타",
+      "zh-cn": "普攻第五段"
+     }
+    }
+   ],
+   "variant": {
+    "zh-tw": "進階合軸循環",
+    "en": "advanced swap-combo loop",
+    "ja": "上級スワップコンボのループ",
+    "ko": "심화 스왑 콤보 루프",
+    "zh-cn": "进阶合轴循环"
+   },
+   "note": {
+    "zh-tw": "打完回到開頭",
+    "en": "then back to the start",
+    "ja": "終わったら最初に戻る",
+    "ko": "끝나면 처음으로 돌아간다",
+    "zh-cn": "打完回到开头"
    }
   }
  ]

@@ -2,6 +2,64 @@
  "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played (`cn`, or `cn_creator` for the CN creator test server 创作体验服, which a video's watermark names), the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
   {
+   "id": "linghao-nitsa",
+   "creator": "零号攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限",
+   "url": "https://www.bilibili.com/video/BV12eUxzRE6z/",
+   "published": "2026-12-20",
+   "read": "2026-12-24",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa"
+  },
+  {
+   "id": "mianbei-nitsa",
+   "creator": "叫我棉被",
+   "with": [
+    "零号攻略组"
+   ],
+   "platform": "Bilibili",
+   "title": "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学",
+   "url": "https://www.bilibili.com/video/BV1wwmQzSEF2/",
+   "published": "2026-12-17",
+   "read": "2026-12-24",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa",
+   "picture_comment": 323423104465,
+   "picture_by": "零号攻略组"
+  },
+  {
+   "id": "yihuangonglue-nitsa",
+   "creator": "异环攻略组",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感",
+   "url": "https://www.bilibili.com/video/BV1t5mRzMEnh/",
+   "published": "2026-12-17",
+   "read": "2026-12-24",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa",
+   "picture_comment": 327275484288
+  },
+  {
+   "id": "sikaomiao-nitsa",
+   "creator": "思考喵星人",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐",
+   "url": "https://www.bilibili.com/video/BV14LmRzqEro/",
+   "published": "2026-12-17",
+   "read": "2026-12-24",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa",
+   "picture_comment": 327273364720
+  },
+  {
    "id": "dingguang-zankou",
    "creator": "叮咣一顿炫",
    "with": [],
