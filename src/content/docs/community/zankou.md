@@ -13,7 +13,27 @@ sources:
     url: https://www.bilibili.com/video/BV1DnUWzdEZC/
   - title: "残虹依然强得离谱！为什么第一次复刻我却不推荐抽？各觉醒档位补充建议！【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1AfUezrEHE/
+  - title: "LearnLite Express, PC keybind settings screen, YouTube, in English (2026-05-01)"
+    url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
+  - title: "Sadeqe Mac, PC keybind settings screen, YouTube, in English (2026-04-29)"
+    url: https://www.youtube.com/watch?v=DUnCW-eUG9o
+  - title: "Jason's Video Games Source, PS5 default button layout, YouTube, in English (2026-05-09)"
+    url: https://www.youtube.com/watch?v=G5C-V6F4pww
+  - title: "GameWith, controller actions"
+    url: https://gamewith.net/nte/74367
+  - title: "零号攻略组, Shinku guide video, Bilibili, in Simplified Chinese (2026-11-05)"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
+
+## Default keys
+
+| Device | Basic Attack | Hold Basic Attack | Skill | Ultimate | Dodge | Switch to Character 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Left click | Hold left click | E | Q | Right click or Left Shift | 1, 2, 3, 4 |
+| PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
+| Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
+
+"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Pulls and Awakenings
 

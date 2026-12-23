@@ -8,7 +8,7 @@ aliases:
   - 시스템
 appliesTo: Version 1.5
 caveat: Dates and times follow the global official site in UTC+8; mainland China has its own schedule.
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 sidebar:
   order: -1
 sources:
@@ -22,6 +22,7 @@ sources:
     url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
 ---
 
+- [Controls](/systems/controls/)
 - [Boards and Arc Research](/systems/boards/)
 - [Esper Cycles](/systems/esper-cycles/)
 - [Combat formulas](/systems/combat/)

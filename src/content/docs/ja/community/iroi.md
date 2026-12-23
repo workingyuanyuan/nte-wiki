@@ -13,7 +13,27 @@ sources:
     url: https://www.bilibili.com/video/BV19DUhzJEhW/
   - title: "伊洛伊抽了不亏 不抽也不亏？最考验游戏理解的抽卡规划！只推荐0+0！【咣定不翻车】异环篇（Bilibili、叮咣一顿炫、2026-12-17）"
     url: https://www.bilibili.com/video/BV11CmdzTEJy/
+  - title: "LearnLite Express、PCのキー設定画面、YouTube、英語（2026-05-01）"
+    url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
+  - title: "Sadeqe Mac、PCのキー設定画面、YouTube、英語（2026-04-29）"
+    url: https://www.youtube.com/watch?v=DUnCW-eUG9o
+  - title: "Jason's Video Games Source、PS5の初期ボタン配置、YouTube、英語（2026-05-09）"
+    url: https://www.youtube.com/watch?v=G5C-V6F4pww
+  - title: "GameWith、コントローラーの操作一覧（英語）"
+    url: https://gamewith.net/nte/74367
+  - title: "零号攻略组、真紅攻略動画、Bilibili、簡体字中国語（2026-11-05）"
+    url: https://www.bilibili.com/video/BV1va4t6uE81/
 ---
+
+## 初期設定のキー
+
+| 機器 | 通常攻撃 | 通常攻撃長押し | バイレールスキル | EXレール終結 | 回避 | キャラ切替1〜4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 左クリック | 左クリック長押し | E | Q | 右クリックまたは左Shift | 1、2、3、4 |
+| PlayStation | □ | □長押し | R2 | △ | R1 | 方向キーの上、右、下、左 |
+| Xbox | X | X長押し | RT | Y | RB | 方向キーの上、右、下、左 |
+
+「キャラクター：動作」は、まずそのキャラクターの数字キー（チーム内の位置。すでに場にいれば不要）を押し、続けて左から順に動作を行う。×3は同じキーを3回、毎回動作が使えるようになってから押す。手順の後の括弧に回数があれば、その回数だけ繰り返す。サポートスキルはそのキャラクターのアイコンの点滅中に数字キーを押す。「サポートスキルで登場」とある手順は、登場してからその手順の動作を行う。強化スキルも同じくEである。略語は1文字につき1回押す（Eバイレールスキル、A通常攻撃、Z通常攻撃長押し、Q EXレール終結）。EEAAAEはE、E、左クリック3回、Eとなる。赤い警戒シグナルの輪が出たら、いつでもE、または二つの輪が完全に重なった瞬間に左クリックを押す（[操作方法](/ja/systems/controls/)）。
 
 ## 入手と覚醒
 

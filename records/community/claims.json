@@ -17099,11 +17099,11 @@
     "zh-cn": "8 层变 16 层，直接改轴：可以让{char:哈索尔}或{char:明音凛}站场，每轮循环都是{char:真红}的 4 段或 5 段技能接 3 段大招，再接{char:明音凛}或{char:哈索尔}的一套完整爆发；他认为这个觉醒也很优质"
    },
    "cond": {
-    "en": "the rotation with {char:哈索尔} is harder to put together; with {char:明音凛} it is simply Basic Attack, Skill, Ultimate, which also leaves time for {char:曳尔沐}'s Skill, Skill, four Basic Attacks, Skill and Ultimate",
-    "zh-tw": "{char:哈索尔}的軸比較難排；{char:明音凛}就簡單，普攻、技能、大招即可，同時也留出{char:曳尔沐}「EEAAAAEQ」的時間",
-    "ja": "{char:哈索尔}のローテーションは組みにくい。{char:明音凛}なら通常攻撃・スキル・終結だけで簡単で、{char:曳尔沐}の「EEAAAAEQ」の時間も確保できる",
-    "ko": "{char:哈索尔} 로테이션은 짜기 어렵다. {char:明音凛}은 일반 공격, 스킬, 울티메이트면 돼서 간단하고, {char:曳尔沐}의 「EEAAAAEQ」 시간도 확보된다",
-    "zh-cn": "{char:哈索尔}的轴比较难排；{char:明音凛}就简单，普攻、技能、大招即可，同时也留出{char:曳尔沐}「EEAAAAEQ」的时间"
+    "en": "the rotation with {char:哈索尔} is harder to put together; with {char:明音凛} it is simply Basic Attack, Skill, Ultimate, which also leaves time for {char:曳尔沐}'s Skill, Skill, three Basic Attacks, Skill and Ultimate",
+    "zh-tw": "{char:哈索尔}的軸比較難排；{char:明音凛}就簡單，普攻、技能、大招即可，同時也留出{char:曳尔沐}「EEAAAEQ」的時間",
+    "ja": "{char:哈索尔}のローテーションは組みにくい。{char:明音凛}なら通常攻撃・スキル・終結だけで簡単で、{char:曳尔沐}の「EEAAAEQ」の時間も確保できる",
+    "ko": "{char:哈索尔} 로테이션은 짜기 어렵다. {char:明音凛}은 일반 공격, 스킬, 울티메이트면 돼서 간단하고, {char:曳尔沐}의 「EEAAAEQ」 시간도 확보된다",
+    "zh-cn": "{char:哈索尔}的轴比较难排；{char:明音凛}就简单，普攻、技能、大招即可，同时也留出{char:曳尔沐}「EEAAAEQ」的时间"
    }
   },
   {

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "k1",
+    "answer": "1 → E; 2 → E; portrait pulses, 3 → E; 2 → E; 1 → E; portrait pulses, 4 → E; 2 → Q; 3 → Q; 4 → Q → hold left click; 1 → Q; (left click → E) ×5; Q, Q, Q; Q. (The first 1 is not needed when 真紅 is already on the field.)",
+    "score": "pass",
+    "note": "Asked whether E follows the Support Skill on entry; the guide pages' key section now says that the step's own actions follow."
+  },
+  {
+    "id": "k2",
+    "answer": "E → E → left click ×3 → E → Q",
+    "score": "pass",
+    "note": ""
+  },
+  {
+    "id": "k3",
+    "answer": "Rings: E, or the number key of a pulsing portrait, at any moment while they are shown; left click when the two rings overlap completely; the attack must hit. Red light: right click or Left Shift the moment it appears.",
+    "score": "pass",
+    "note": ""
+  },
+  {
+    "id": "k4",
+    "answer": "Basic Attack cannot be changed on PC (it can on a controller); Redirect Skill can. Esc → gear at the bottom of the phone → fourth tab from the left (keyboard icon).",
+    "score": "pass",
+    "note": ""
+  },
+  {
+    "id": "k5",
+    "answer": "A teammate's portrait pulses with sparks around it: that number key. E: icon bright, a number is the seconds left. Q: icon lit and ring full, with the energy full and the cooldown over.",
+    "score": "pass",
+    "note": ""
+  }
+]

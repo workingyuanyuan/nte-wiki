@@ -8,7 +8,7 @@ aliases:
   - 시스템
 appliesTo: 1.5 版
 caveat: 日期與時間皆依國際版官網的 UTC+8 為準；中國大陸伺服器另有排程。
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 sidebar:
   order: -1
 sources:
@@ -22,6 +22,7 @@ sources:
     url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
 ---
 
+- [操作方法](/zh-tw/systems/controls/)
 - [棋盤與弧盤研募](/zh-tw/systems/boards/)
 - [異能環合](/zh-tw/systems/esper-cycles/)
 - [戰鬥數值](/zh-tw/systems/combat/)

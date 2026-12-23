@@ -8,7 +8,7 @@ aliases:
   - システム
 appliesTo: 버전 1.5
 caveat: 날짜와 시간은 글로벌 공식 사이트의 UTC+8을 따른다. 중국 본토 서버는 일정이 따로 있다.
-lastVerified: 2026-12-11
+lastVerified: 2026-12-23
 sidebar:
   order: -1
 sources:
@@ -22,6 +22,7 @@ sources:
     url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
 ---
 
+- [조작법](/ko/systems/controls/)
 - [보드와 아크 연구 모집](/ko/systems/boards/)
 - [에스퍼 사이클](/ko/systems/esper-cycles/)
 - [전투 공식](/ko/systems/combat/)

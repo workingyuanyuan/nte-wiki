@@ -63,6 +63,7 @@ export default defineConfig({
 					translations: { 'zh-TW': '系統與名稱', 'zh-CN': '系统与名称', ja: 'システムと名前', ko: '시스템과 이름' },
 					items: [
 						{ slug: 'systems' },
+						{ slug: 'systems/controls' },
 						{ slug: 'systems/boards' },
 						{ slug: 'systems/esper-cycles' },
 						{ slug: 'systems/combat' },
