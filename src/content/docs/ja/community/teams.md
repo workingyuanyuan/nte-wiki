@@ -9,18 +9,20 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 23 本（2026-04-28〜2026-11-26 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-17、2026-12-18 確認）"
-lastVerified: 2026-12-18
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 19 本（2026-04-28〜2026-12-18 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22 確認）"
+lastVerified: 2026-12-22
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
-  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-05）"
-    url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili、思考喵星人、2026-11-26）"
+    url: https://www.bilibili.com/video/BV1wtymzvEpb/
+  - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili、思考喵星人、2026-11-26）"
+    url: https://www.bilibili.com/video/BV17QyyzHE8F/
+  - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略（Bilibili、零号攻略组、2026-12-18）"
+    url: https://www.bilibili.com/video/BV19DUhzJEhW/
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略（Bilibili、零号攻略组、2026-11-26）"
     url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！（Bilibili、大宅鱼儿、2026-11-26）"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
-  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流（Bilibili、带侠虎、2026-11-05）"
-    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-11-26）"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili、叫我棉被、零号攻略组、2026-11-05）"
@@ -41,24 +43,14 @@ sources:
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解（Bilibili、零号攻略组、2026-11-12）"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
-  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇（Bilibili、叮咣一顿炫、2026-11-08）"
-    url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！（Bilibili、梦轩dada、2026-11-26）"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
   - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！（Bilibili、梦轩dada、2026-11-05）"
     url: https://www.bilibili.com/video/BV14gxd6PEMB/
   - title: "【异环1.5】Exe详细攻略（Bilibili、打游戏的老二、2026-11-26）"
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
-  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测（Bilibili、带侠虎、2026-11-05）"
-    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
-  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏（Bilibili、带侠虎、2026-11-05）"
-    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
-  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感（Bilibili、异环攻略组、2026-11-05）"
-    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
   - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法（Bilibili、异环攻略组、2026-11-26）"
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
-  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级（Bilibili、思考喵星人、2026-11-05）"
-    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -101,13 +93,9 @@ sources:
 
 ## 明音凛
 
-| [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1xS4t6oEeE/) | メンバー | 注記 |
+| [零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV19DUhzJEhW/) | メンバー | 注記 |
 | --- | --- | --- |
-| チーム | [明音凛](/ja/characters/akane-rin/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [イェルム](/ja/characters/elyms/)または[潯](/ja/characters/hotori/)または[イロヒ](/ja/characters/iroi/)または[ダフォディール](/ja/characters/daffodill/) | 投稿者が「軌道外領域」で検証した編成。4枠目をこの4人で入れ替え、全員覚醒0と専用弧盤（「0+1」）とするが、画面のダフォディールの弧盤は2段階。検証のため潯の覚醒はわざと外しており、選択枠の多いプレイヤーならダフォディールへの投資は彼より多くなるという |
-
-| [异环攻略组，イェルム攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/) | 明音凛がメインアタッカー。最後の枠はイロヒか早霧のどちらか |
+| 明音凛メインアタッカー編成 | [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | イロヒはクロバネ・早霧と組んで明音凛かExeを支援できる。実演は全員覚醒0 |
 
 ## クロバネ
 
@@ -134,38 +122,9 @@ sources:
 
 ## 真紅
 
-| [叮咣一顿炫，真紅攻略](https://www.bilibili.com/video/BV12sW76pErY/) | メンバー |
-| --- | --- |
-| チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
-
-| [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | メンバー | 注記 |
+| [零号攻略组，イロヒ攻略](https://www.bilibili.com/video/BV19DUhzJEhW/) | メンバー | 注記 |
 | --- | --- | --- |
-| 充蓄チーム | [真紅](/ja/characters/shinku/) + [イロヒ](/ja/characters/iroi/) + [イェルム](/ja/characters/elyms/) + [ハソール](/ja/characters/hathor/)または[明音凛](/ja/characters/akane-rin/) | 4枠目は明音凛でもよい（固定コメント）。この編成に彼女は必須ではない |
-
-| [叫我棉被、零号攻略组，イェルム攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | メンバー |
-| --- | --- |
-| 充蓄チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) |
-
-| [零号攻略组，真紅攻略](https://www.bilibili.com/video/BV1va4t6uE81/) | メンバー |
-| --- | --- |
-| チーム | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [明音凛](/ja/characters/akane-rin/) + [イロヒ](/ja/characters/iroi/) |
-| チーム | [真紅](/ja/characters/shinku/) + [翳](/ja/characters/skia/) + [異能者・零](/ja/characters/zero/) + [イロヒ](/ja/characters/iroi/) |
-
-| [梦轩dada，イェルム攻略](https://www.bilibili.com/video/BV14gxd6PEMB/) | メンバー | 注記 |
-| --- | --- | --- |
-| 充蓄チーム（真紅） | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/)または[翳](/ja/characters/skia/)または[ハソール](/ja/characters/hathor/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/)または[ナナリ](/ja/characters/nanally/) | 明音凛がいなければ、その枠のカードは翳とハソール。イロヒはナナリに替えられる |
-
-| [带侠虎，イェルム攻略](https://www.bilibili.com/video/BV1xM4t6REpQ/) | メンバー | 注記 |
-| --- | --- | --- |
-| 充蓄チーム | [真紅](/ja/characters/shinku/) + [イロヒ](/ja/characters/iroi/) + [イェルム](/ja/characters/elyms/) + [ハソール](/ja/characters/hathor/) | 投稿者の検証編成：真紅は覚醒3つと専用弧盤（「3+1」）、イェルムは覚醒0と専用弧盤（「0+1」） |
-
-| [异环攻略组，イェルム攻略](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) | 真紅、イェルム、イロヒの3枠は固定。最後の相属性枠は明音凛が第一候補、次にハソールと翳 |
-
-| [思考喵星人，イェルム攻略](https://www.bilibili.com/video/BV11exf65Eqi/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | [真紅](/ja/characters/shinku/) + [明音凛](/ja/characters/akane-rin/)または[翳](/ja/characters/skia/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/)または[ナナリ](/ja/characters/nanally/) | この順に1〜4番に置く。明音凛がいなければ翳、イロヒがいなければナナリ |
+| 充蓄チーム（真紅） | [真紅](/ja/characters/shinku/) + [イェルム](/ja/characters/elyms/) + [イロヒ](/ja/characters/iroi/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/) | 投稿者は明音凛入り、全員覚醒0で実演 |
 
 ## カオス
 
@@ -200,6 +159,14 @@ sources:
 | [梦轩dada，Exe攻略](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | メンバー |
 | --- | --- |
 | チーム | [ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) |
+
+| [思考喵星人，Exe攻略](https://www.bilibili.com/video/BV1wtymzvEpb/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ハニア](/ja/characters/haniel/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) + [ファルディーヤ](/ja/characters/fadia/) | 0+1のExe。この順で1〜4番に編成 |
+
+| [思考喵星人，Exe攻略](https://www.bilibili.com/video/BV17QyyzHE8F/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/) + [クロバネ](/ja/characters/blackbird/) + [Exe](/ja/characters/exe/) | この順に1〜4番に置く。0+1のExe向けの低コストな完成編成 |
 
 ## ダフォディール
 

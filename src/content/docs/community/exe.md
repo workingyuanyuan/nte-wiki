@@ -4,8 +4,8 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 7 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.5, CN server, CN creator test server; 9 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-22)"
+lastVerified: 2026-12-22
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
@@ -22,6 +22,10 @@ sources:
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
   - title: "EXE各觉醒档位究竟怎么选？抽取甜品区推荐及角色机制深度解析【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1z9y2zZE5g/
+  - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1wtymzvEpb/
+  - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV17QyyzHE8F/
 ---
 
 ## Pulls and Awakenings
@@ -369,3 +373,110 @@ sources:
 | --- | --- | --- |
 | Resonance 3: save A Future We Never Imagined | very weak in his view: no damage numbers, and the gain for the whole team is tiny | his reason: the team's Nova already lifts Exe's rating to SS and his own Basic Attacks reach SSS fairly quickly, so the 25% Charge Efficiency adds little |
 | Resonance 6: load The Unprovable Treasure | "certainly enough" in his view | for a player who weighs both attachment and strength, he is 70–80% confident in a 6+1 Exe (six Awakenings and the signature Arc), and only that confident |
+
+## Pulls and Awakenings
+
+| Advice ([思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/)) |
+| --- |
+| For a player who owns every character but Exe, the creator finds him fine to pull to complete the collection, and otherwise does not recommend him. |
+| With both at 0+1 in the same team, Exe with tight swap combos is only slightly stronger than Lacrimosa, still at the level of version 1.1. |
+| For a player who already runs Blackbird as main DPS with Daffodill, the creator does not recommend pulling Exe, though he is usable for a player who urgently needs a team to progress with. |
+
+## Teams and rotations
+
+### Haniel, Blackbird, Exe, Fadia
+
+|  | [思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/) |
+| --- | --- |
+| Rotation | full loop (1-2-3, then 2-3-2-3-4): Haniel: Ultimate → Skill (opens the fight and gives the team an ATK bonus); Blackbird: Skill (an instant Cycle (瞬环合); swap out right away); Exe: Skill (sets off Nova; his rating goes straight to SS); Blackbird: Ultimate → Basic Attack → Enhanced Skill → hold Basic Attack (the Ultimate also gives the team 15 s of ATK; tap through a Basic Attack string, use the Enhanced Skill as soon as it lights up and keep attack held to pre-input the heavy attack, then swap: the loop's only swap combo); Exe: Ultimate → Basic Attack → Skill (his Skill cooldown recovers fast: a few Basic Attacks and it is ready again); Blackbird: Basic Attack → Enhanced Skill → Ultimate (a full Basic Attack string, the Enhanced Skill and the second-stage Ultimate fit inside her buff; stay on until the Esper Cycle gauge left of the HP bar is full); Exe: Skill (entering sets off Nova; use the Skill if it is ready); Fadia: Skill → Basic Attack ×3 → Ultimate → Basic Attack (three Basic Attacks before the Ultimate, then a full Basic Attack string in her Ultimate form). then Haniel again and repeat; with practice a loop takes under 30 s |
+| Reason | The team leaves Sakiri and Iroi free for other teams, so it costs less, and it balances strength with room for error. |
+| Reason | It is not a classic three-supports-and-one-DPS team and does not aim at a speedrun damage ceiling, but Haniel's and Blackbird's support plus Blackbird's high numbers keep up its strength floor to a degree. |
+| Reason | Besides its own damage, each Nova lifts Exe's rating to SS and sets off Fadia's HP steal, Haniel's ATK steal and Blackbird's extra damage. |
+| Reason | Fadia is the survival slot: she shares the damage taken across the team, so no one drops suddenly and the boss's attacks can be all but ignored through the whole fight. |
+| Tip | Without Blackbird the creator does not recommend the team: there really is no lesser stand-in for her. For a new player without her, though, it is enough for early progression. |
+| Tip | As a stopgap for the open world, for a player who truly lacks Blackbird, the creator suggests Sakiri or another support in her place. |
+| Tip | Without Blackbird, Exe has to stay on the field longer to build his rating to SS or above. |
+| Tip | In place of Fadia: Adler, Iroi, Linko or Elyms. |
+| Tip | With Blackbird at Awakening 1 the rotation stays the same; it is meant as the simplest one possible. |
+| Reason | The creator's reason for setting off Nova even though Basic Attacks alone reach SS: the passives of Blackbird, Fadia and Haniel all tie to Nova, and the team is built around it. |
+| Reason | The creator's own Fadia, a highly built 3+1 with the Mental set, deals close to 10% of this team's damage (Haniel about 3%), more than the 5–6% supports reach in other teams. |
+| Reason | With both at 0+1, if Blackbird deals half of the team's damage, Exe deals under 30–40%. |
+| Reason | For a damage ceiling, Linko and Sakiri teams do more, but this team is comfortable: at 0+1 without swap combos it clears Mammon on floor 12 of Beyond the Rails in about a minute. |
+| Tip | For a player whose Akane Rin team also needs Blackbird, the creator suggests keeping the Akane Rin–Blackbird team: simple to play and high damage. |
+
+## Arcs and cartridges
+
+|  | [思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/) |
+| --- | --- |
+| Tip | Exe: both passives come first; the level order is Basic Attack > Ultimate > Skill > Support Skill, since the Basic Attack level sets his clones' multiplier. For a finished build the first three are best maxed; the Support Skill to about level 6 is enough, it adds little. |
+| Reason | Dotted Horizon comes first: 570 base ATK and 48% CRIT DMG, at Ascension 1 +28% CRIT DMG and +28% ATK, and Chaos damage stacks a summon DMG bonus up to 10 stacks (20%), which covers all of Exe's damage; but it adds to the common DMG bonus pool, so it is worth about 12% in practice. |
+| Tip | Lesser stand-ins: Ready-Ready or the premium battle pass Arc Fluff of Fortitude (大月卡), each at about 75% of Dotted Horizon. |
+| Tip | Cartridge set Diabolos. For Beyond the Rails and a quick finish, main stat CRIT Rate ≥ Chaos DMG > CRIT DMG; in Hunter's Crucible, the open world and other content where buff potions and the Witch's buff apply, Chaos DMG ≥ CRIT DMG > CRIT Rate. |
+| Tip | A 0+0 Exe on a lesser Arc such as Ready-Ready gains more from a CRIT DMG main stat. Sub-stats and drive blocks: only CRIT Rate, CRIT DMG, DMG bonus of any kind and ATK Bonus count. |
+| Tip | Haniel's Ultimate needs 120 energy, so to keep each loop under 30 s she must carry Day Off to make up her energy regen, with Speedy Hedgehog, which gives energy regen and adds to her support. |
+| Tip | A 0+1 Blackbird takes her usual build: CRIT Rate, CRIT DMG, DMG bonus of any kind and ATK Bonus; no need to farm Cycle Intensity. |
+| Tip | Fadia: Eternal Waltz; for more damage, Quiet Manor, as her Ultimate and the hits in her Ultimate form, her main damage, count as Mental damage, and three Basic Attacks before the Ultimate fill the set's 36% Mental DMG bonus. Main stat Mental DMG bonus; sub-stats and drive blocks CRIT Rate, CRIT DMG, HP% and DMG bonus of any kind. |
+| Tip | Haniel (support): Day Off at Ascension 1, Lv. 80; Speedy Hedgehog; main stats 1 Cycle Intensity, 2 CRIT Rate, 3 any. |
+| Tip | Blackbird (sub-DPS): Crime and Punishment at Ascension 1, Lv. 80; Devil's Blood: Curse; main stats 1 CRIT DMG, 2 Psyche DMG, 3 CRIT Rate. |
+| Tip | Exe (DPS): Dotted Horizon at Ascension 1 (570 ATK, 48% CRIT DMG); Diabolos (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats 1 Chaos DMG, 2 CRIT DMG, 3 CRIT Rate (for a quick finish; also an option while progressing). |
+| Tip | Fadia (survival): Eternal Waltz at Ascension 1, Lv. 80; Quiet Manor; main stats 1 Mental DMG, 2 HP, 3 CRIT DMG / CRIT Rate. |
+| Tip | Day Off for Haniel is free, from a side quest. |
+| Tip | Fadia's Ultimate gains from Mental DMG bonus, not from Psyche DMG bonus. |
+
+## Playing tips
+
+|  | [思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/#reply325218446736) |
+| --- | --- |
+| Tip | An SS rating for Exe is normal here; staying on the field to force SSS costs the team more DPS than it gains, so the creator prefers to have Blackbird deal the damage. |
+
+## Pulls and Awakenings
+
+| Advice ([思考喵星人](https://www.bilibili.com/video/BV17QyyzHE8F/)) |
+| --- |
+| Exe is not really strong in himself, and without Blackbird he struggles even more. |
+| For a player who already has Lacrimosa at 4+1, the creator rates Exe below her and says he can be skipped. |
+| For Exe at 4+1, going on to 6+1 is not weak, but it is hard to say it pays; the creator would not pull further. |
+| Blackbird is a top-tier must-have who fits many teams; for a player without her, the creator thinks it best to add her when she reruns. |
+| Taking Sakiri with a character selector and building her is fine by the creator: she always finds a use somewhere. |
+
+## Teams and rotations
+
+### Haniel, Sakiri, Blackbird, Exe
+
+|  | [思考喵星人](https://www.bilibili.com/video/BV17QyyzHE8F/) |
+| --- | --- |
+| Rotation | 30 s loop (1234 3434): Haniel: Ultimate → Skill (team ATK buff); Sakiri: Ultimate → Skill (team ATK buff); Blackbird: Skill (instant Esper Cycle; swap to Exe at once); Exe: Skill (sets off Nova; rating to SS); Blackbird: Ultimate → Basic Attack → Enhanced Skill → hold Basic Attack (the Ultimate gives the team a 15 s ATK buff; tap Basic Attack until the Enhanced Skill lights up, use it, then at once hold Basic Attack to pre-input the heavy attack and swap: she finishes the hits off the field); Exe: Ultimate → Basic Attack → Skill (Blackbird's Enhanced Skill and heavy attack finish during this Ultimate's animation, so no damage is lost; half or a full Basic Attack string, while his passive quickly brings the Skill back); Blackbird: Basic Attack → Enhanced Skill → Ultimate → Basic Attack (a Basic Attack string, the Enhanced Skill and the second-stage Ultimate, all before her ATK buff ends; then a few Basic Attacks to fill the Esper Cycle gauge before she leaves); Exe: Skill → Basic Attack (sets off Nova again; once Haniel's and Sakiri's Ultimate energy is nearly full, start over from 1234). demonstrated on floor 12 of Beyond the Rails against a boss without weakness; then repeat 1234 3434 |
+| Reason | Exe needs only one limited teammate: Blackbird, as of version 1.5 the only Psyche character with an instant Esper Cycle. |
+| Reason | When Exe comes on after Nova, Passive 1 lifts his rating straight to SS if it is lower, which saves the warm-up time. |
+| Reason | Besides the instant Esper Cycle, Blackbird brings very high multipliers, a stronger Nova and a team ATK buff, so Exe can do without anyone but her. |
+| Reason | The other two slots take buffers to max out the support: Sakiri, the most valuable standard 5-star, who pulls enemies together and gives team ATK with her Ultimate, and Haniel, a 4-star most players own. |
+| Tip | The flow has only one swap-combo point, so even newcomers should try it: a basic swap combo is easier than it looks, and enough to collect the full rewards of hard events such as Beyond the Rails. |
+| Reason | With Exe and Blackbird both at 1+1 the rotation is the same; Blackbird is no quick-swap Nova trigger here but the core damage dealer, far above Exe. |
+| Reason | In this team Blackbird deals over 50% of the damage. |
+| Tip | Taking Exe along clears a few seconds faster than Blackbird as the sole damage dealer; the sole-dealer team in that comparison had only three characters: Blackbird, Sakiri, and Iroi or Linko. |
+| Tip | Without Blackbird, the creator really does not recommend this team. |
+| Tip | Lacrimosa at six Awakenings with Haniel can set off Nova in place of Blackbird, but the two need more swap combos. |
+
+## Arcs and cartridges
+
+| Item | Gain ([思考喵星人](https://www.bilibili.com/video/BV17QyyzHE8F/)) | Conditions |
+| --- | --- | --- |
+| Ready-Ready | about 75% | relative to Dotted Horizon at 100%; the stand-in when the signature Arc is out of reach |
+| Fluff of Fortitude | about 75% | relative to Dotted Horizon at 100%; the premium battle pass Arc (大月卡), a stand-in |
+
+|  | 思考喵星人 |
+| --- | --- |
+| Tip | Haniel needs 120 energy for her Ultimate, so to cast it together with Sakiri in a loop of 30 s or less she must carry Day Off (Ascension 1, Lv. 80: 512 base ATK, 33% Energy Regen); she wears Speedy Hedgehog like Sakiri, even though the set effects do not stack, for the Energy Regen. |
+| Tip | Sakiri's Arc is Good Boy's Grand Adventure: Ascension 1 is enough, and a higher Ascension is better where extra copies have dropped. |
+| Tip | Both of Exe's Passives come first; the level order is Basic Attack > Ultimate > Skill > Support Skill: for a finished build the first three are best maxed, while Support Skill at about level 6 is enough, its gain being small. |
+| Reason | Basic Attack comes first because it sets the multiplier of the clones (Digital Echoes). |
+| Tip | Exe's first choice is his signature Arc Dotted Horizon: 570 base ATK and 48% CRIT DMG; at Ascension 1, +28% CRIT DMG, +28% ATK, and each Chaos hit adds 2% summon DMG, up to 10 stacks (20%). |
+| Reason | All of Exe's damage counts as summon damage, but the Arc's 20% is added into the DMG bonus multiplier rather than being a separate one, so the real gain on the clones is about 12%. |
+| Tip | Cartridge set: the Chaos set Diabolos; for a quick finished build aimed at Beyond the Rails, main stat CRIT Rate ≥ Chaos DMG bonus > CRIT DMG. |
+| Tip | Where buff potions and the Witch's buff apply, as in Hunter's Crucible or the open world, a Chaos DMG bonus main stat is best, then CRIT DMG, with CRIT Rate last. |
+| Tip | An Exe at 0+0 on a stand-in Arc gains more from a CRIT DMG main stat, which then comes first. |
+| Tip | Sub-stats and drive blocks: CRIT Rate, CRIT DMG, DMG bonus of any kind and ATK Bonus are the four useful stats. |
+| Tip | Summary card, slot 1 Haniel (support): Day Off at Ascension 1, Lv. 80; Speedy Hedgehog, mainly for Energy Regen; main stats Cycle Intensity, CRIT Rate, then anything. |
+| Tip | Summary card, slot 2 Sakiri (support): Good Boy's Grand Adventure at Ascension 1, Lv. 80; Speedy Hedgehog; main stats CRIT Rate, Incantation DMG bonus, ATK Bonus. |
+| Tip | Summary card, slot 3 Blackbird (damage, core): Crime and Punishment at Ascension 1, Lv. 80; Devil's Blood: Curse; main stats CRIT DMG, Psyche DMG bonus, CRIT Rate. |
+| Tip | Summary card, slot 4 Exe (damage): Dotted Horizon at Ascension 1 (570 ATK, 48% CRIT DMG); the Chaos set Diabolos (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats Chaos DMG bonus, CRIT DMG, CRIT Rate (for a quick finished build, also an option in the early game). |
