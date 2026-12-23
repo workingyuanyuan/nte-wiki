@@ -2,6 +2,17 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-23: combat formulas and Esper Cycles, a basis for each rule
+
+- Pages: `systems/combat` and `systems/esper-cycles`, five languages, written by Claude Opus 5.6 from the game text and game data at the pinned NTE_Assets commit, nanoka.cc 1.5.4, the NGA analysis (tid 46659382), two videos of 零号攻略组 and the video of Beware the Raddish. Each formula and coefficient is marked game text, game data or player test. `SOURCES.md` lists the tables read.
+- Fact check by Claude Opus 5.6 (a separate agent, English and Traditional Chinese, every formula and number against its source; the two Bilibili videos from captions only). First pass, about 140 statements: 125 right, 5 wrong, 8 without a needed qualifier, 2 on the wrong basis. Fixed: open-world RES (most of those enemies have no weakness), the skill type of the Underboss's moves, Zankou's Break DMG bonus, who receives energy from Charge and from Awakenings, the two-Nova rule (the sources disagree; both are stated), and the qualifiers. Second pass on the corrections, about 45 statements: 39 right, 1 wrong, 3 without a qualifier, 2 without a basis; all fixed. The main agent checked the last fixes against the same sources; they had no third pass.
+- Added from the first pass: Elyms and Exe in the Ultimate cost table (`DT_GameplayAbilityCostData`), the damage cap, Final DMG, Instant Cycle. Not added: the Break gauge maximum of enemies in Beyond the Rails.
+- Parity check by Claude Sonnet 5.6 (109 and 92 blocks per language, footnotes, links, numbers, game terms): 16 points, 14 fixed; "Special Route" stays in English in ja and ko, as on `systems/endgame`. A second pass on the corrections found 3 points, all fixed.
+- Worked example recomputed by a second Claude Sonnet 5.6 agent that read the values off the video and did not open the page: 1,518.14 and 1,592.01 against 1,518 and 1,592 on screen, an error below 0.15 before rounding down and 0 after. The non-critical value is not on screen. Teehee Bear has no Beyond the Rails entry in the 1.5.4 data: its DEF 1,080 follows from the level rule of all 484 entries there, its 10% RES from the video and the season's pattern.
+- Not found in any source, so not on a page: a healing or shield formula, the extra Break of a Support Skill of the weakness attribute, the size of the Rain-Sweeping Maid's DEF loss.
+- `pnpm upstream`: differences on other pages only (Boards that closed on 2026-12-23, new notices).
+- Prose ledger: 653 unit readings in three runs by Codex (gpt-6.3-astra), 507, 116 and 30; 10 flagged in the first run, all rewritten; none flagged after that.
+
 ## 2026-12-23: attended review of the two unattended runs of 2026-12-21 and 2026-12-22 (pull request 25)
 
 - Scope: every claim the pull request adds, 120 at the start, 119 now (Iroi: 零号攻略组 `BV19DUhzJEhW`, 叮咣一顿炫 `BV11CmdzTEJy`; Zankou: 叮咣一顿炫 `BV1AfUezrEHE`, `BV1DnUWzdEZC`; Exe: 思考喵星人 `BV1wtymzvEpb`, `BV17QyyzHE8F`), in all five languages. Reviewed and corrected by Claude Opus 5.6, which wrote none of the claims, from the burned-in captions of every second of the six videos, the panels, the pinned pictures and the replies.
