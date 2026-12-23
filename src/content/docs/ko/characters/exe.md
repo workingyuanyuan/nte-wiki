@@ -2,9 +2,9 @@
 title: Exe
 description: Exe는 1.5 버전에 추가된 암속성 한정 S급 캐릭터이다.
 appliesTo: 1.5 버전, 2026-12-02 출시 시점의 Exe
-caveat: Exe는 한정 캐릭터로, 「오프라인 알고리즘」 보드가 열려 있는 동안에만 얻을 수 있다. 첫 기간은 2026-12-02부터 2026-12-23 05:59 (UTC+8)까지다.
+caveat: Exe는 한정 캐릭터로, 「오프라인 알고리즘」 보드가 열려 있는 동안에만 얻을 수 있다. 가장 최근 기간은 2026-12-23 05:59 (UTC+8)에 끝났다.
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=21

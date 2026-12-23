@@ -2,9 +2,9 @@
 title: Exe
 description: Exe is a limited S-Class character of the Chaos attribute, added in Version 1.5.
 appliesTo: Version 1.5, Exe as released on 2026-12-02
-caveat: 'Exe is limited: obtainable only while the "Offline Equations" Board is open. Its first run is from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8).'
+caveat: 'Exe is limited: obtainable only while the "Offline Equations" Board is open. It last closed on 2026-12-23 at 05:59 (UTC+8).'
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=21

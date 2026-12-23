@@ -5,9 +5,9 @@ aliases:
   - Aurelia
   - 海月
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 우미츠키는 2026-12-02부터 2026-12-23 05:59 (UTC+8)까지 열리는 두 한정 보드, Exe의 「오프라인 알고리즘」과 카오스의 「돌아올 수 없는 길」에 모두 등장한다.
+caveat: 우미츠키는 2026-12-02부터 2026-12-23 05:59 (UTC+8)까지 열린 두 한정 보드, Exe의 「오프라인 알고리즘」과 카오스의 「돌아올 수 없는 길」에 모두 등장했다.
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 sources:
   - title: 2026-11-30 점검 공지(1.5 버전 후반)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html

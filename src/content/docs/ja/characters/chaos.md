@@ -6,9 +6,9 @@ aliases:
   - 卡厄斯
   - 카오스
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: カオスは限定キャラであり、「還らざる路」ボードの開催中にのみ入手できる。復刻は2026-12-02から2026-12-23 05:59 (UTC+8) まで開催される。
+caveat: カオスは限定キャラであり、「還らざる路」ボードの開催中にのみ入手できる。直近の開催は2026-12-23 05:59 (UTC+8) に終了した。
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: キャラクター紹介
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
