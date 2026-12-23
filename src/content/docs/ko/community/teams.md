@@ -9,18 +9,20 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 23편(2026-04-28~2026-11-26 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18 확인)"
-lastVerified: 2026-12-18
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 19편(2026-04-28~2026-12-18 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22 확인)"
+lastVerified: 2026-12-22
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
-  - title: "【异环】真红复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1va4t6uE81/
+  - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1wtymzvEpb/
+  - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV17QyyzHE8F/
+  - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略 (Bilibili, 零号攻略组, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV19DUhzJEhW/
   - title: "【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略 (Bilibili, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV15AymzQEDP/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
-  - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1Js486QECh/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zMyyzDEyG/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -41,24 +43,14 @@ sources:
     url: https://www.bilibili.com/video/BV1Fkxo6wERc/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
-  - title: "不是哥们！我研究半天的真红神轴，居然被轮椅轴薄纱了！无敌轮椅轴教学神轴思路分享【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-11-08)"
-    url: https://www.bilibili.com/video/BV12sW76pErY/
   - title: "【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！ (Bilibili, 梦轩dada, 2026-11-26)"
     url: https://www.bilibili.com/video/BV16Fy6z6EjZ/
   - title: "【异环】曳尔沐攻略！真红大加强！主角promax！1.5大拐技能/弧盘/空幕/养成材料/配队/抽取建议！ (Bilibili, 梦轩dada, 2026-11-05)"
     url: https://www.bilibili.com/video/BV14gxd6PEMB/
   - title: "【异环1.5】Exe详细攻略 (Bilibili, 打游戏的老二, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
-  - title: "【异环】01曳尔沐对真红提升有多大？曳尔沐实战对比评测 (Bilibili, 带侠虎, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1xM4t6REpQ/
-  - title: "【异环】明音主C刚需曳尔沐辅助吗？实战对比看完不亏 (Bilibili, 带侠虎, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1xS4t6oEeE/
-  - title: "【异环】真红队大加强！曳尔沐角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市好感 (Bilibili, 异环攻略组, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1mSxZ6LEZe/
   - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
-  - title: "【0+1官方配队】真红x明音x曳尔沐x伊洛伊 27s轮椅轴教学 养成配装推荐/抽取建议/觉醒优先级 (Bilibili, 思考喵星人, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV11exf65Eqi/
 ---
 
 ## Exe
@@ -101,13 +93,9 @@ sources:
 
 ## 아카네 린
 
-| [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1xS4t6oEeE/) | 멤버 | 비고 |
+| [零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV19DUhzJEhW/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 파티 | [아카네 린](/ko/characters/akane-rin/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [엘림](/ko/characters/elyms/) 또는 [호토리](/ko/characters/hotori/) 또는 [일로이](/ko/characters/iroi/) 또는 [다포딜](/ko/characters/daffodill/) | 제작자가 「궤도 너머」에서 검증한 파티. 4번째 자리를 이 네 명으로 바꿔 가며 썼고, 모두 각성 0과 전용 아크("0+1")라고 하지만, 화면 속 다포딜의 아크는 2단계다. 검증을 위해 호토리의 각성은 일부러 해제했으며, 선택권이 많은 플레이어라면 다포딜에 대한 투자가 그보다 많을 것이라고 한다 |
-
-| [异环攻略组, 엘림 공략](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) | 아카네 린가 메인 딜러. 마지막 자리는 일로이나 사키리 중 하나 |
+| 아카네 린 메인 딜러 파티 | [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 일로이는 레이븐·사키리와 함께 아카네 린이나 Exe를 지원할 수 있다. 시연은 전원 각성 0 |
 
 ## 레이븐
 
@@ -134,38 +122,9 @@ sources:
 
 ## 신쿠
 
-| [叮咣一顿炫, 신쿠 공략](https://www.bilibili.com/video/BV12sW76pErY/) | 멤버 |
-| --- | --- |
-| 파티 | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
-
-| [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1Js486QECh/#reply319269610097) | 멤버 | 비고 |
+| [零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV19DUhzJEhW/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 차지 파티 | [신쿠](/ko/characters/shinku/) + [일로이](/ko/characters/iroi/) + [엘림](/ko/characters/elyms/) + [하토르](/ko/characters/hathor/) 또는 [아카네 린](/ko/characters/akane-rin/) | 4번 자리는 아카네 린도 된다(고정 댓글). 이 파티에 그녀가 꼭 필요하지는 않다 |
-
-| [叫我棉被, 零号攻略组, 엘림 공략](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 멤버 |
-| --- | --- |
-| 차지 파티 | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) |
-
-| [零号攻略组, 신쿠 공략](https://www.bilibili.com/video/BV1va4t6uE81/) | 멤버 |
-| --- | --- |
-| 파티 | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [아카네 린](/ko/characters/akane-rin/) + [일로이](/ko/characters/iroi/) |
-| 파티 | [신쿠](/ko/characters/shinku/) + [스키아](/ko/characters/skia/) + [이능력자·제로](/ko/characters/zero/) + [일로이](/ko/characters/iroi/) |
-
-| [梦轩dada, 엘림 공략](https://www.bilibili.com/video/BV14gxd6PEMB/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 차지 파티 (신쿠) | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) 또는 [스키아](/ko/characters/skia/) 또는 [하토르](/ko/characters/hathor/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) 또는 [나나리](/ko/characters/nanally/) | 아카네 린가 없으면 그 자리 카드에는 스키아와 하토르가 적혀 있다. 일로이는 나나리로 바꿀 수 있다 |
-
-| [带侠虎, 엘림 공략](https://www.bilibili.com/video/BV1xM4t6REpQ/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 차지 파티 | [신쿠](/ko/characters/shinku/) + [일로이](/ko/characters/iroi/) + [엘림](/ko/characters/elyms/) + [하토르](/ko/characters/hathor/) | 제작자의 검증 파티: 신쿠는 각성 3개와 전용 아크("3+1"), 엘림는 각성 0과 전용 아크("0+1") |
-
-| [异环攻略组, 엘림 공략](https://www.bilibili.com/video/BV1mSxZ6LEZe/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) | 신쿠, 엘림, 일로이 세 자리는 고정. 마지막 상속성 자리는 아카네 린가 1순위, 그다음 하토르와 스키아 |
-
-| [思考喵星人, 엘림 공략](https://www.bilibili.com/video/BV11exf65Eqi/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | [신쿠](/ko/characters/shinku/) + [아카네 린](/ko/characters/akane-rin/) 또는 [스키아](/ko/characters/skia/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) 또는 [나나리](/ko/characters/nanally/) | 이 순서로 1~4번에 둔다. 아카네 린이 없으면 스키아, 일로이가 없으면 나나리 |
+| 차지 파티 (신쿠) | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) | 제작자는 아카네 린를 넣고 전원 각성 0으로 시연 |
 
 ## 카오스
 
@@ -200,6 +159,14 @@ sources:
 | [梦轩dada, Exe 공략](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 멤버 |
 | --- | --- |
 | 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) |
+
+| [思考喵星人, Exe 공략](https://www.bilibili.com/video/BV1wtymzvEpb/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [하니엘](/ko/characters/haniel/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) + [파디아](/ko/characters/fadia/) | 0+1 Exe. 이 순서대로 1~4번 슬롯 |
+
+| [思考喵星人, Exe 공략](https://www.bilibili.com/video/BV17QyyzHE8F/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [레이븐](/ko/characters/blackbird/) + [Exe](/ko/characters/exe/) | 이 순서로 1~4번에 둔다. 0+1 Exe를 위한 저투자 완성 파티 |
 
 ## 다포딜
 
