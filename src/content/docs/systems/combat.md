@@ -26,6 +26,14 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
   - title: 'nanoka.cc game data 1.5.4, enemy files in Korean (DEF and RES by level; example: Empty Shell)'
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
+  - title: 'nanoka.cc game data 1.5.4, enemy files in English (DEF and RES by level; example: Empty Shell)'
+    url: https://static.nanoka.cc/nte/1.5.4/en/monster/mon_020_BP.json
+  - title: 'nanoka.cc game data 1.5.4, enemy files in Chinese (DEF and RES by level; example: Empty Shell)'
+    url: https://static.nanoka.cc/nte/1.5.4/zh/monster/mon_020_BP.json
+  - title: 'nanoka.cc game data 1.5.4, enemy files in Japanese (DEF and RES by level; example: Empty Shell)'
+    url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
+  - title: 'nanoka.cc game data 1.5.4, enemy files in Korean (DEF and RES by level; example: Empty Shell)'
+    url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
   - title: NTE_Assets, game text (Localization/en, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets, game text (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
@@ -38,6 +46,8 @@ sources:
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
   - title: 'NTE_Assets, game data table DT_SkillDamageData (commit c457cb6, game version 1.5.4): base energy, Cycle gauge, Break value, fixed CRIT Rate and skill type of each hit'
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/DataTable/Skill/DT_SkillDamageData.json
+  - title: 'NTE_Assets, game data table DT_GameplayAbilityCostData (commit c457cb6, game version 1.5.4): cost of each Ultimate'
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/DataTable/Skill/DT_GameplayAbilityCostData.json
   - title: 'NTE_Assets, game data table DT_GlobalCommonData (commit c457cb6, game version 1.5.4): level base of Break Damage'
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/DataTable/Skill/GlobalCharacterData/DT_GlobalCommonData.json
   - title: 'NTE_Assets, game data table DT_SkillTeamChargeRelationData (commit c457cb6, game version 1.5.4): share of Ultimate Energy for the rest of the team'
@@ -64,9 +74,9 @@ sources:
 
 Damage = skill multiplier × scaling stat × DMG Bonus × Crit × DEF × RES × independent multipliers.
 
-Bonuses inside one multiplier add up; separate multipliers multiply. The number on screen is rounded down, but the calculation keeps the fraction, ATK included.[^1]
+Bonuses inside one multiplier add up; separate multipliers multiply. The number on screen is rounded down, but the calculation keeps the fraction, ATK included.[^4] By default one hit deals at most 9,999,999.[^1]
 
-A rule has one of three bases. Game text is wording that the game shows. Game data is a value read from the game's files. Player test is a relation that players worked out from the numbers on screen.
+Game text is wording that the game shows. Game data is a value read from the game's files. Player test is a relation that players worked out from the numbers on screen.
 
 | Multiplier | How it works | Basis |
 | --- | --- | --- |
@@ -76,8 +86,8 @@ A rule has one of three bases. Game text is wording that the game shows. Game da
 | Starting Crit | Every character starts with 5% CRIT Rate and 50% CRIT DMG; enemies have 0% of both | Game data |
 | Crit | A critical hit multiplies damage by 1 + CRIT DMG. The average over many hits is 1 + CRIT Rate × CRIT DMG | Player test[^1] |
 | DEF | (600 + 6 × attacker level) ÷ (target DEF + 600 + 6 × attacker level) | Player test[^1][^2] |
-| RES | 1 − RES, for RES from 0% to 60%; other values follow the curve below | Player test[^1][^2] |
-| Independent | Effects that multiply on their own: two 10% effects give 1.1 × 1.1 = 1.21, not 1.2. Stain and [Sakiri](/characters/sakiri/)'s Scorch passive are two of them; the game does not mark which effects are | Player test[^1][^2] |
+| RES | 1 − RES, for RES from 0% to 60%; above and below that range the curve is less steep | Player test[^1][^2] |
+| Independent | Effects that multiply on their own: two 10% effects give 1.1 × 1.1 = 1.21, not 1.2. Among them are Stain, [Sakiri](/characters/sakiri/)'s Scorch passive and the bonus that [Adler](/characters/adler/)'s Redirect Skill gets from Karma. Skill texts rarely mark them; one that does says "Final DMG" | Player test[^1][^2] |
 
 ## Enemy DEF
 
@@ -101,11 +111,12 @@ DEF reductions on the enemy add up; DEF ignore on the attacker multiplies with t
 
 ## Weakness and RES
 
-Attacks of an enemy's weakness attribute deal more damage because the enemy has less RES to that attribute. There is no weakness multiplier beside it: in the game data every attribute has the same damage coefficient, 1, against each of the seven types of Break gauge.
+Attacks of an enemy's weakness attribute deal more damage because the enemy has less RES to that attribute. There is no weakness multiplier beside it: every attribute has the same damage coefficient, 1, against each of the seven types of Break gauge (game data).
 
 | Enemy | RES to its weakness | RES to other attributes | Basis |
 | --- | --- | --- | --- |
-| Most enemies in the open world | 16% | 20% | Game data |
+| Open-world enemies with a weakness | 16% | 20% | Game data |
+| Most open-world enemies without a weakness | No weakness | 20% | Game data |
 | Empty Shell in the open world | No weakness | 28% | Game data |
 | Beyond the Rails, Fracture Circle | 0% | 20% | Game data |
 | Beyond the Rails, Special Routes after the first | 10% | 30% | Game data |
@@ -126,15 +137,16 @@ RES reduction on the enemy and RES ignore on the attacker add up, and both are s
 | --- | --- | --- | --- | --- |
 | Skill hit | Universal, the hit's attribute, its skill type | The character's own | DEF; RES to the attribute | Player test[^1] |
 | Follow-up attack | As a skill hit, plus bonuses to Follow-up Attack DMG | The character's own | As a skill hit | Game text for those bonuses; Game data for the skill type |
-| Damage over time (DoT) | As a skill hit, plus bonuses to DoT | CRIT Rate fixed at 50% | As a skill hit | Player test[^2]; Game data for the CRIT Rate |
-| Mental damage of [Fadia](/characters/fadia/)'s Ultimate | Universal and Mental | — | No DEF; Mental RES | Player test[^3] |
-| [Esper Cycle](/systems/esper-cycles/) reactions | None | Scorch only, CRIT Rate fixed at 50% | Nova: no DEF, Mental RES | Player test[^1][^3] |
+| Damage over time (DoT) other than Scorch | As a skill hit, plus bonuses to DoT | CRIT Rate fixed at 50% | As a skill hit | Player test[^1]; Game text for DoT bonuses; Game data for the CRIT Rate |
+| Mental damage of [Fadia](/characters/fadia/)'s Ultimate | Universal and Mental | The character's own | No DEF; Mental RES | Player test[^3]; Game data for Crit |
+| [Esper Cycle](/systems/esper-cycles/) reactions | None | Scorch only, CRIT Rate fixed at 50% | Blossom, Scorch: as a skill hit. Nova: no DEF, Mental RES | Player test[^1][^3] |
 | Break Damage | Break DMG bonuses only | None | DEF; RES to each character's attribute | Player test[^1] |
 
-- Every hit has one skill type in the game data, follow-up attacks included. All hits of the Underboss that [Nanally](/characters/nanally/) summons are Basic Attack hits, those of its Skill and Ultimate moves too, and give no Ultimate Energy, Cycle gauge or Break.
+- Every hit has one skill type, follow-up attacks included (game data). All hits of the Underboss that [Nanally](/characters/nanally/) summons are Basic Attack hits, those of its Redirect Skill and Support Skill moves too, and give no Ultimate Energy, Cycle gauge or Break.
 - [Linko](/characters/linko/)'s Synced Strike is a Support Skill whose damage counts as Follow-up Attack DMG. It uses Linko's stats and her Support Skill level, whoever strikes (game text).
 - The DoT hits with the fixed 50% CRIT Rate are Scorch, [Lacrimosa](/characters/lacrimosa/)'s Nightmare, the DoT of [Adler](/characters/adler/)'s Redirect Skill, the DoT of [Baicang](/characters/baicang/)'s Ultimate and the two DoTs of [Zankou](/characters/zankou/) (game data). More CRIT Rate does nothing for them; CRIT DMG does.
-- Those four characters carry the role tag "DoT". A skill that hurts every second is not DoT by that alone:[^2] [Jiuyuan](/characters/jiuyuan/)'s Lethal Rose Pact is not DoT.[^1]
+- The bonus damage that [Chiz](/characters/chiz/)'s Redirect Skills deal from Grains cannot crit (game text).
+- Lacrimosa, Adler, Baicang and Zankou carry the role tag "DoT". A skill that hurts every second is not DoT by that alone:[^2] [Jiuyuan](/characters/jiuyuan/)'s Lethal Rose Pact is not DoT.[^1]
 
 ## Worked example
 
@@ -155,7 +167,7 @@ The game showed 1,518 for this critical hit. The next one came with 8% more CRIT
 
 ## Break
 
-The white bar under an enemy's HP is its Break gauge. Hits take Break from it. At zero the enemy is Broken: it cannot act for a while and takes one hit of Break Damage, based on the whole team (game text). Broken enemies do not take more damage from other hits.[^1] One enemy is an exception: in the commission Clearing After Snowfall, breaking the [Rain-Sweeping Maid](/anomalies/rain-sweeping-maid/) greatly reduces its DEF (game text).
+The white bar under an enemy's HP is its Break gauge. Hits take Break from it. At zero the enemy is Broken: it cannot act for a while and takes one hit of Break Damage, based on the whole team (game text). Being Broken does not by itself raise the damage of other hits.[^1] Some enemies have special effects while Broken: in the commission Clearing After Snowfall, breaking the [Rain-Sweeping Maid](/anomalies/rain-sweeping-maid/) greatly reduces its DEF (game text).
 
 Break taken by a hit = the hit's Break value × (1 + the attacker's Break Efficiency) × the enemy's Break Efficiency taken.[^1] [Daffodill](/characters/daffodill/)'s Resonance stacks raise the first, [Adler](/characters/adler/)'s Scorch enhancement the second, so the two multiply.
 
@@ -173,10 +185,10 @@ Break Damage = level base × (1 + Break Intensity ÷ 300 + Break DMG bonus) × (
 
 | Term | Value | Basis |
 | --- | --- | --- |
-| Level base | By character level, in the table below | Game data |
+| Level base | Grows with character level: 91 at Lv. 1, 3,603 at Lv. 80 | Game data |
 | Break Intensity | Raises only that character's own share | Game text |
 | Break Intensity ÷ 300 | Fits the bonus that the stats screen shows | Player test[^1] |
-| Break DMG bonus | From Daffodill's kit | Game text |
+| Break DMG bonus | From Daffodill's kit, and 300% for the whole party from [Zankou](/characters/zankou/)'s Awakening Bloom in Blood | Game text |
 | Break gauge maximum ÷ 3 | The enemy's original maximum: Daffodill's Discord enhancement, which lowers it for a time, makes Break come sooner without lowering this term | Player test[^1] |
 | DEF, RES | As for damage, with the character's own level and attribute | Player test[^1] |
 
@@ -192,10 +204,10 @@ Most Ultimates cost 100 or 120 Ultimate Energy (game data). [Hotori](/characters
 
 | Cost | Characters |
 | --- | --- |
-| 100 | [Akane Rin](/characters/akane-rin/), [Blackbird](/characters/blackbird/), [Chaos](/characters/chaos/), [Chiz](/characters/chiz/), [Edgar](/characters/edgar/), [Esper Zero](/characters/zero/), [Hathor](/characters/hathor/), [Iroi](/characters/iroi/), [Jiuyuan](/characters/jiuyuan/), [Linko](/characters/linko/), [Mint](/characters/mint/), [Nanally](/characters/nanally/), [Skia](/characters/skia/) |
+| 100 | [Akane Rin](/characters/akane-rin/), [Blackbird](/characters/blackbird/), [Chaos](/characters/chaos/), [Chiz](/characters/chiz/), [Edgar](/characters/edgar/), [Elyms](/characters/elyms/), [Esper Zero](/characters/zero/), [Exe](/characters/exe/), [Hathor](/characters/hathor/), [Iroi](/characters/iroi/), [Jiuyuan](/characters/jiuyuan/), [Linko](/characters/linko/), [Mint](/characters/mint/), [Nanally](/characters/nanally/), [Skia](/characters/skia/) |
 | 120 | [Adler](/characters/adler/), [Aurelia](/characters/aurelia/), [Baicang](/characters/baicang/), [Daffodill](/characters/daffodill/), [Fadia](/characters/fadia/), [Haniel](/characters/haniel/), [Lacrimosa](/characters/lacrimosa/), [Sakiri](/characters/sakiri/), [Zankou](/characters/zankou/) |
 
-Of the characters with a cost, Cosmos, Anima and Lakshana characters cost 100; Incantation, Chaos and Psyche characters cost 120, except Blackbird at 100.
+Of the characters with a cost, Cosmos, Anima and Lakshana characters cost 100; Incantation, Chaos and Psyche characters cost 120, except Blackbird and Exe at 100.
 
 Energy gained from a hit = the hit's base energy × Charge Efficiency × team share.[^1]
 
@@ -206,7 +218,7 @@ Energy gained from a hit = the hit's base energy × Charge Efficiency × team sh
 | Team share | 100% for the attacker, 60% for every other party member, whatever the party size | Game data for the 60%; Player test[^1] |
 | Charge Efficiency | Each character's own; it raises only the energy that character gains | Player test[^1][^3] |
 
-Energy from Charge goes only to the character that triggers it and ignores Charge Efficiency; energy from Awakenings does the same.[^1]
+Energy from Charge goes to the active character; with [Shinku](/characters/shinku/) on the team, the others gain the same amount (game text). Energy from Awakenings goes to the character that the Awakening names. Charge Efficiency raises neither.[^1]
 
 ## Co-op and Pink Paws Heist
 

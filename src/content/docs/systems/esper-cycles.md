@@ -48,7 +48,7 @@ The six attributes sit on a ring in this order: Cosmos, Anima, Incantation, Chao
 
 When the Cycle gauge is full and the player switches to a character whose attribute borders the one on the field, the incoming character makes an Entry Attack and the gauge of the character who leaves is emptied. The reaction takes effect on the enemies that the Entry Attack hits (game text).
 
-The gauge holds 100.[^1] Basic Attacks, Redirect Skills, Plunge Attacks and Critical Ripostes fill it, each hit by a fixed amount. Support Skills and Ultimates do not, except [Linko](/characters/linko/)'s own Synced Strike and some Ultimate hits of [Elyms](/characters/elyms/), [Fadia](/characters/fadia/) and [Shinku](/characters/shinku/) (game data).
+The gauge holds 100.[^1] Most hits of Basic Attacks, Redirect Skills, Plunge Attacks and Critical Ripostes fill it, each by a fixed amount. Support Skills and Ultimates do not, except [Linko](/characters/linko/)'s own Synced Strike and some Ultimate hits of [Elyms](/characters/elyms/), [Fadia](/characters/fadia/) and [Shinku](/characters/shinku/) (game data). The Redirect Skill of a character with the role tag "Instant Cycle" gives all 100 at once.[^1]
 
 ## Reactions
 
@@ -86,7 +86,7 @@ The final effect of Blossom, Scorch and Nova is the character's base reaction da
 | Hexed, the follow-up attack | Damage of the hit × (20% + 24% × Cycle Intensity ÷ (Cycle Intensity + 180)) | Game text for the 20%; Player test[^1][^2] |
 | Stain, on Psyche and Lakshana damage | Damage × (1 + 20% + 24% × Cycle Intensity ÷ (Cycle Intensity + 180)) | Game text for the 20%; Player test[^1][^2] |
 
-[Combat formulas](/systems/combat/) gives the DEF, RES and Crit multipliers. Blossom and Scorch deal the attribute of the character whose stats count, so that character's level and RES ignore apply. Nova always deals Mental damage. The Cycle Intensity terms fit the increases that the stats screen shows.[^1]
+Blossom and Scorch deal the attribute of the character whose stats count, so that character's level and RES ignore set the [DEF and RES multipliers](/systems/combat/). Nova always deals Mental damage. The Cycle Intensity terms fit the increases that the stats screen shows.[^1] The passives of [Linko](/characters/linko/) and [Blackbird](/characters/blackbird/) raise the 20% base to 30%, Linko for Hexed and Blackbird for Stain (game text).
 
 | Cycle Intensity | Factor for Blossom, Scorch and Nova | Hexed and Stain |
 | --- | --- | --- |
@@ -123,7 +123,7 @@ No reaction takes DMG bonuses.[^2] [Sakiri](/characters/sakiri/)'s passive still
 
 - Vita Pistils do not set off Hexed.[^2]
 - A new Scorch replaces the one on the target instead of stacking ([Zankou](/characters/zankou/)'s passive aside).[^2]
-- Two Novas on one target coexist and burst separately when their stats come from different characters; from the same character, the new Nova bursts the old one at once.[^2]
+- Two Novas on one target coexist and burst separately when their stats come from different characters; from the same character, the new Nova bursts the old one at once.[^2] A second analysis differs: a new Nova always bursts the old one.[^1]
 - Effects that apply "when Nova ends" wait until the last Nova on the target runs out and bursts; a Nova burst early does not count.[^2]
 
 ## Character enhancements

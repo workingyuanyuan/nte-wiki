@@ -26,6 +26,14 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
   - title: nanoka.cc 游戏资料 1.5.4，敌人档案（韩文：各等级的防御力与抗性，例：空铠甲）
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
+  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（英文：各等级的防御力与抗性，例：空铠甲）
+    url: https://static.nanoka.cc/nte/1.5.4/en/monster/mon_020_BP.json
+  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（中文：各等级的防御力与抗性，例：空铠甲）
+    url: https://static.nanoka.cc/nte/1.5.4/zh/monster/mon_020_BP.json
+  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（日文：各等级的防御力与抗性，例：空铠甲）
+    url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
+  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（韩文：各等级的防御力与抗性，例：空铠甲）
+    url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
   - title: NTE_Assets，游戏文字（Localization/en，commit c457cb6，游戏版本 1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets，游戏文字（Localization/zh-Hant，commit c457cb6，游戏版本 1.5.4）
@@ -38,6 +46,8 @@ sources:
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/ko/game.json
   - title: NTE_Assets，游戏资料表 DT_SkillDamageData（commit c457cb6，游戏版本 1.5.4）：每次命中的基础能量、环合值、倾陷值、固定暴击率与技能类型
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/DataTable/Skill/DT_SkillDamageData.json
+  - title: NTE_Assets，游戏资料表 DT_GameplayAbilityCostData（commit c457cb6，游戏版本 1.5.4）：各极轨终结的消耗
+    url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/DataTable/Skill/DT_GameplayAbilityCostData.json
   - title: NTE_Assets，游戏资料表 DT_GlobalCommonData（commit c457cb6，游戏版本 1.5.4）：倾陷伤害的等级基础值
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/DataTable/Skill/GlobalCharacterData/DT_GlobalCommonData.json
   - title: NTE_Assets，游戏资料表 DT_SkillTeamChargeRelationData（commit c457cb6，游戏版本 1.5.4）：其余队友获得的终结能量比例
@@ -64,9 +74,9 @@ sources:
 
 伤害 = 倍率 × 对应属性 × 增伤区 × 暴击区 × 防御区 × 抗性区 × 独立乘区。
 
-同一乘区内的加成相加，不同乘区之间相乘。画面上的数字无条件舍去小数，计算时则保留小数，攻击力也是如此。[^1]
+同一乘区内的加成相加，不同乘区之间相乘。画面上的数字无条件舍去小数，计算时则保留小数，攻击力也是如此。[^4]单次伤害默认上限为 9,999,999。[^1]
 
-每条规则的依据有三种：「游戏文字」是游戏内显示的说明；「游戏资料」是游戏档案中的数值；「玩家实测」是玩家由画面上的数字推得的关系。
+「游戏文字」是游戏内显示的说明；「游戏资料」是游戏文件中的数值；「玩家实测」是玩家由画面上的数字推得的关系。
 
 | 乘区 | 计算方式 | 依据 |
 | --- | --- | --- |
@@ -76,8 +86,8 @@ sources:
 | 初始暴击 | 每名角色基础暴击率为 5%、基础暴击伤害为 50%；敌人两者皆为 0% | 游戏资料 |
 | 暴击区 | 暴击时伤害乘以 1 + 暴击伤害。多次命中的平均为 1 + 暴击率 × 暴击伤害 | 玩家实测[^1] |
 | 防御区 | (600 + 6 × 攻击者等级) ÷ (目标防御力 + 600 + 6 × 攻击者等级) | 玩家实测[^1][^2] |
-| 抗性区 | 抗性为 0% 至 60% 时为 1 − 抗性，其余依下方的抗性曲线 | 玩家实测[^1][^2] |
-| 独立乘区 | 各自独立相乘的效果：两个 10% 效果合计为 1.1 × 1.1 = 1.21，而非 1.2。「浸染」与[早雾](/zh-cn/characters/sakiri/)的「浊燃」强化属于此类；游戏内未标注哪些效果属于独立乘区 | 玩家实测[^1][^2] |
+| 抗性区 | 抗性为 0% 至 60% 时为 1 − 抗性；超出此范围时曲线较平缓 | 玩家实测[^1][^2] |
+| 独立乘区 | 各自独立相乘的效果：两个 10% 效果合计为 1.1 × 1.1 = 1.21，而非 1.2。「浸染」、[早雾](/zh-cn/characters/sakiri/)的「浊燃」强化，以及[阿德勒](/zh-cn/characters/adler/)变轨技能消耗「业」的增伤属于此类；技能说明很少标明，有标明的写作「最终伤害」 | 玩家实测[^1][^2] |
 
 ## 敌人防御力
 
@@ -101,11 +111,12 @@ sources:
 
 ## 弱点与抗性
 
-以敌人的弱点属性攻击会造成更高伤害，是因为敌人对该属性的抗性较低。弱点没有另外的乘区：在游戏资料中，每种属性对七种倾陷条的伤害系数都是 1。
+以敌人的弱点属性攻击会造成更高伤害，是因为敌人对该属性的抗性较低。弱点没有另外的乘区：每种属性对七种倾陷条的伤害系数都是 1（游戏资料）。
 
 | 敌人 | 对弱点属性的抗性 | 对其他属性的抗性 | 依据 |
 | --- | --- | --- | --- |
-| 开放世界的多数敌人 | 16% | 20% | 游戏资料 |
+| 开放世界有弱点的敌人 | 16% | 20% | 游戏资料 |
+| 开放世界没有弱点的多数敌人 | 无弱点 | 20% | 游戏资料 |
 | 开放世界的空铠甲 | 无弱点 | 28% | 游戏资料 |
 | 「轨外之境」节理环线 | 0% | 20% | 游戏资料 |
 | 「轨外之境」第二条起的特别路线 | 10% | 30% | 游戏资料 |
@@ -126,15 +137,16 @@ sources:
 | --- | --- | --- | --- | --- |
 | 技能命中 | 通用增伤、该次命中的属性增伤与技能类型增伤 | 依角色 | 防御区；对该属性的抗性 | 玩家实测[^1] |
 | 追加攻击 | 与技能命中相同，另加追加攻击伤害加成 | 依角色 | 与技能命中相同 | 追加攻击加成为游戏文字；技能类型为游戏资料 |
-| 持续伤害 | 与技能命中相同，另加持续伤害加成 | 暴击率固定 50% | 与技能命中相同 | 玩家实测[^2]；暴击率为游戏资料 |
-| [法帝娅](/zh-cn/characters/fadia/)极轨终结的心灵伤害 | 通用增伤与心灵伤害增强 | — | 无防御区；心灵伤害抗性 | 玩家实测[^3] |
-| [异能环合](/zh-cn/systems/esper-cycles/)反应 | 无 | 仅「浊燃」，暴击率固定 50% | 「黯星」无防御区，依心灵伤害抗性 | 玩家实测[^1][^3] |
+| 「浊燃」以外的持续伤害 | 与技能命中相同，另加持续伤害加成 | 暴击率固定 50% | 与技能命中相同 | 玩家实测[^1]；持续伤害加成为游戏文字；暴击率为游戏资料 |
+| [法帝娅](/zh-cn/characters/fadia/)极轨终结的心灵伤害 | 通用增伤与心灵伤害增强 | 依角色 | 无防御区；心灵伤害抗性 | 玩家实测[^3]；暴击区为游戏资料 |
+| [异能环合](/zh-cn/systems/esper-cycles/)反应 | 无 | 仅「浊燃」，暴击率固定 50% | 「创生」与「浊燃」与技能命中相同；「黯星」无防御区，依心灵伤害抗性 | 玩家实测[^1][^3] |
 | 倾陷伤害 | 仅倾陷伤害加成 | 无 | 防御区；对各角色自身属性的抗性 | 玩家实测[^1] |
 
-- 在游戏资料中，每次命中都属于一种技能类型，追加攻击也是。[娜娜莉](/zh-cn/characters/nanally/)召唤的「副手」所有命中都属于普通攻击，连副手的变轨技能与极轨终结招式也不例外，且不提供终结能量、环合值，也不扣除倾陷值。
+- 每次命中都属于一种技能类型，追加攻击也是（游戏资料）。[娜娜莉](/zh-cn/characters/nanally/)召唤的「副手」所有命中都属于普通攻击，连副手的变轨技能与援护技招式也不例外，且不提供终结能量、环合值，也不扣除倾陷值。
 - [灵可](/zh-cn/characters/linko/)的「同频合击」是援护技，伤害视为追加攻击伤害；不论由谁出手，都依灵可的面板与灵可的援护技等级计算（游戏文字）。
 - 暴击率固定 50% 的持续伤害有：「浊燃」、[安魂曲](/zh-cn/characters/lacrimosa/)的「噩梦」、[阿德勒](/zh-cn/characters/adler/)变轨技能的持续伤害、[白藏](/zh-cn/characters/baicang/)极轨终结的持续伤害，以及[残虹](/zh-cn/characters/zankou/)的两种持续伤害（游戏资料）。提高暴击率对这些伤害没有收益，提高暴击伤害则有。
-- 上述四名角色带有「持续伤害」角色标签。技能每秒造成伤害本身不代表它属于持续伤害：[^2][九原](/zh-cn/characters/jiuyuan/)的「致命玫约」就不是持续伤害。[^1]
+- [小吱](/zh-cn/characters/chiz/)的变轨技能依「金谷」数造成的额外伤害不可暴击（游戏文字）。
+- 安魂曲、阿德勒、白藏与残虹带有「持续伤害」角色标签。技能每秒造成伤害本身不代表它属于持续伤害：[^2][九原](/zh-cn/characters/jiuyuan/)的「致命玫约」就不是持续伤害。[^1]
 
 ## 计算实例
 
@@ -155,7 +167,7 @@ sources:
 
 ## 倾陷
 
-敌人血条下方的白色条即为倾陷值，受到攻击时会被扣除。归零时敌人进入倾陷状态，暂时无法行动，并受到一次与全队角色相关的倾陷伤害（游戏文字）。倾陷状态不会提高敌人受到的其他伤害。[^1]有一名敌人例外：在委托「骤雪初霁」中，使[扫晴娘](/zh-cn/anomalies/rain-sweeping-maid/)进入倾陷状态后，其防御力会大幅降低（游戏文字）。
+敌人血条下方的白色条即为倾陷值，受到攻击时会被扣除。归零时敌人进入倾陷状态，暂时无法行动，并受到一次与全队角色相关的倾陷伤害（游戏文字）。倾陷状态本身不会提高敌人受到的其他伤害。[^1]部分敌人的倾陷状态有特殊效果：在委托「骤雪初霁」中，使[扫晴娘](/zh-cn/anomalies/rain-sweeping-maid/)进入倾陷状态后，其防御力会大幅降低（游戏文字）。
 
 扣除的倾陷值 = 该次命中的倾陷值 × (1 + 攻击者的倾陷效率加成) × 敌人承受的倾陷效率。[^1][达芙蒂尔](/zh-cn/characters/daffodill/)的「同振」层数提高前者，[阿德勒](/zh-cn/characters/adler/)的「浊燃」强化提高后者，因此两者相乘。
 
@@ -173,10 +185,10 @@ sources:
 
 | 项目 | 数值 | 依据 |
 | --- | --- | --- |
-| 等级基础值 | 依角色等级，见下表 | 游戏资料 |
+| 等级基础值 | 随角色等级成长：1 级为 91，80 级为 3,603 | 游戏资料 |
 | 倾陷强度 | 只提高该角色自己的份额 | 游戏文字 |
 | 倾陷强度 ÷ 300 | 与属性面板显示的提升幅度相符 | 玩家实测[^1] |
-| 倾陷伤害加成 | 来自达芙蒂尔的技能 | 游戏文字 |
+| 倾陷伤害加成 | 来自达芙蒂尔的技能，以及[残虹](/zh-cn/characters/zankou/)的觉醒「花开见血」（全队 300%） | 游戏文字 |
 | 倾陷值上限 ÷ 3 | 采用敌人原本的上限：达芙蒂尔的「失谐」强化暂时降低上限，会让倾陷更早触发，但不会降低此项 | 玩家实测[^1] |
 | 防御区、抗性区 | 与一般伤害相同，依各角色自己的等级与属性 | 玩家实测[^1] |
 
@@ -192,10 +204,10 @@ sources:
 
 | 消耗 | 角色 |
 | --- | --- |
-| 100 | [明音凛](/zh-cn/characters/akane-rin/)、[黑羽](/zh-cn/characters/blackbird/)、[卡厄斯](/zh-cn/characters/chaos/)、[小吱](/zh-cn/characters/chiz/)、[埃德嘉](/zh-cn/characters/edgar/)、[异能者·零](/zh-cn/characters/zero/)、[哈索尔](/zh-cn/characters/hathor/)、[伊洛伊](/zh-cn/characters/iroi/)、[九原](/zh-cn/characters/jiuyuan/)、[灵可](/zh-cn/characters/linko/)、[薄荷](/zh-cn/characters/mint/)、[娜娜莉](/zh-cn/characters/nanally/)、[翳](/zh-cn/characters/skia/) |
+| 100 | [明音凛](/zh-cn/characters/akane-rin/)、[黑羽](/zh-cn/characters/blackbird/)、[卡厄斯](/zh-cn/characters/chaos/)、[小吱](/zh-cn/characters/chiz/)、[埃德嘉](/zh-cn/characters/edgar/)、[曳尔沐](/zh-cn/characters/elyms/)、[异能者·零](/zh-cn/characters/zero/)、[Exe](/zh-cn/characters/exe/)、[哈索尔](/zh-cn/characters/hathor/)、[伊洛伊](/zh-cn/characters/iroi/)、[九原](/zh-cn/characters/jiuyuan/)、[灵可](/zh-cn/characters/linko/)、[薄荷](/zh-cn/characters/mint/)、[娜娜莉](/zh-cn/characters/nanally/)、[翳](/zh-cn/characters/skia/) |
 | 120 | [阿德勒](/zh-cn/characters/adler/)、[海月](/zh-cn/characters/aurelia/)、[白藏](/zh-cn/characters/baicang/)、[达芙蒂尔](/zh-cn/characters/daffodill/)、[法帝娅](/zh-cn/characters/fadia/)、[哈尼娅](/zh-cn/characters/haniel/)、[安魂曲](/zh-cn/characters/lacrimosa/)、[早雾](/zh-cn/characters/sakiri/)、[残虹](/zh-cn/characters/zankou/) |
 
-有消耗的角色中，光、灵、相属性角色消耗 100 点；咒、暗、魂属性角色消耗 120 点，唯独黑羽为 100 点。
+有消耗的角色中，光、灵、相属性角色消耗 100 点；咒、暗、魂属性角色消耗 120 点，唯独黑羽与 Exe 为 100 点。
 
 命中获得的终结能量 = 该次命中的基础能量 × 充能效率 × 队伍分配。[^1]
 
@@ -206,7 +218,7 @@ sources:
 | 队伍分配 | 攻击者 100%，其余每名队友各 60%，不论队伍人数多寡 | 60% 为游戏资料；玩家实测[^1] |
 | 充能效率 | 依各角色自己的数值，只提高该角色获得的能量 | 玩家实测[^1][^3] |
 
-来自「盈蓄」的能量只给予触发效果的角色，且不受充能效率影响；觉醒给予的能量也是如此。[^1]
+来自「盈蓄」的能量给予当前驻场角色；[真红](/zh-cn/characters/shinku/)在队伍中时，后台角色也获得等量能量（游戏文字）。觉醒给予的能量归该觉醒指定的角色。两者都不受充能效率影响。[^1]
 
 ## 联机与粉爪大劫案
 
