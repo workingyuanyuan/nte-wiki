@@ -124,7 +124,7 @@ sources:
 
 | [零号攻略组, 일로이 공략](https://www.bilibili.com/video/BV19DUhzJEhW/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 차지 파티 (신쿠) | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) | 제작자는 아카네 린를 넣고 전원 각성 0으로 시연 |
+| 차지 파티 (신쿠) | [신쿠](/ko/characters/shinku/) + [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) | 제작자는 아카네 린을 넣고 전원 각성 0으로 시연 |
 
 ## 카오스
 

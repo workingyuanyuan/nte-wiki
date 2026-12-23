@@ -33,7 +33,11 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Pulls and Awakenings
 

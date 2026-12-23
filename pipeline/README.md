@@ -45,6 +45,7 @@ uv run --with opencc-python-reimplemented pipeline/check_skill_text.py        # 
 - `systems/progression`: the Hunter Level section (label `hunter_h`) is hand-written; `set_desc_section` keeps it after the item-description table and `item_names` skips it.
 - `everness_keys.py` needs `pipeline/cache/<version>/weapon.json`. Run `fetch_nanoka.py` without slug arguments to fetch it.
 
+- `community/<character>`: a rotation claim is written as a table, a row per step: whom to switch to, the default PC keys (`press`), and when (the step's note). All teams of the page stand in one section right after the keys, those with a key order first; an order the guide calls advanced (swap combos) comes after the plain ones.
 - `community/<character>`: every guide page opens with the default keys (`KEYS`, `key_section` in `build_community.py`), so that one page is enough to go from a rotation to the keys; they repeat `systems/controls`, which holds the sources. Change both together. `checkCommunity` takes that section as game facts because it links the controls page.
 
 ## Fixed renderings

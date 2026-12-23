@@ -46,7 +46,245 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Nova team (叫我棉被, 零号攻略组)
+
+#### Basic rotation with Iroi
+
+|  | Character | Keys (PC) | When and how ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1zMyyzDEyG/)) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | Q → E |  |
+| 2 | Iroi | E → Q → hold left click |  |
+| 3 | Blackbird | E |  |
+| 4 | Exe | E | sets off Nova, rating to SS |
+| 5 | Blackbird | Q → left click ×3 → E (Enhanced Skill) |  |
+| 6 | Exe | Q → left click ×4 → hold left click → E → left click ×4 → hold left click → E | hold Basic Attack during the fourth hit to skip the fifth; use the Skill whenever ready, and repeat until the Esper Cycle is full |
+| 7 | Blackbird | Q | second-stage Ultimate to finish |
+
+#### Advanced swap combo with Linko
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Exe | E |  |
+| 2 | Blackbird | E |  |
+| 3 | Linko | E | choose Exe |
+| 4 | Blackbird | Q → left click ×2 | third Basic Attack hit, pre-input the fourth |
+| 5 | Linko | swap in only |  |
+| 6 | Exe | left click ×3 |  |
+| 7 | Blackbird | left click | fifth Basic Attack hit |
+| 8 | Sakiri | Q → E |  |
+| 9 | Exe | Q → left click ×2 | first hit, pre-input the second |
+| 10 | Blackbird | E → hold left click → left click | after the heavy attack, pre-input the third hit and swap out |
+| 11 | Exe | Support Skill (number key while the portrait pulses) → E |  |
+| 12 | Blackbird | left click ×2 | fourth hit, pre-input the fifth |
+| 13 | Linko | Q | keeps the RES shred up |
+| 14 | Blackbird | E → hold left click → left click | after the heavy attack, pre-input the third hit and swap out |
+| 15 | Exe | left click ×3 → E |  |
+| 16 | Blackbird | left click ×2 | fourth hit, pre-input the fifth |
+| 17 | Linko | E | choose Exe |
+| 18 | Blackbird | E |  |
+| 19 | Exe | left click ×4 |  |
+| 20 | Blackbird | Q → E | second-stage Ultimate |
+| 21 | Linko | swap in only |  |
+| 22 | Exe | left click ×4 → E |  |
+| 23 | Blackbird | Support Skill (number key while the portrait pulses) |  |
+| Note |  |  | the first three steps are the opener only; the loop starts at Blackbird's Ultimate and returns there after her Support Skill entry |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | The Nova team comes first: Passive 1 lifts the rating straight to SS once Nova triggers, so one Psyche ally is a must; Passive 2's DMG bonus needs two kinds of summons in the team, and Exe counts as one. |
+| Reason | Blackbird, with an instant Esper Cycle and summons, is the best partner; the support slots take the all-round Sakiri plus Iroi or Linko. |
+| Reason | Linko gives the higher ceiling: her Skill and Ultimate let Exe use two more Support Skills, raising Frame gain and rating. |
+| Reason | The advanced rotation is built around Linko, who also lowers enemy RES for the whole team. |
+
+### Exe, Blackbird, Sakiri, Iroi (卡特亚)
+
+#### Demonstration
+
+|  | Character | Keys (PC) | When and how ([卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/)) |
+| --- | --- | --- | --- |
+| 1 | Exe | E → left click | a Basic Attack string first, to store some Frames |
+| 2 | Sakiri | Q → E | buffs |
+| 3 | Iroi | E | buffs |
+| 4 | Blackbird | E → Q | sets off Nova |
+| 5 | Exe | E → Q | the Skill is ready again on entry; after the Ultimate use the Skill whenever ready and Basic Attack otherwise; Exe can stay on the field, or Blackbird can come out for a round |
+| 6 | Blackbird | Q | second-stage Ultimate to finish |
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Summons that count, as the creator lists them: Nanally's deputy, Iroi's three sheep, Blackbird's bird, Chaos's Tindalos, Haniel's Guguzi, Adler's Kongruo and all of Exe's own damage; the Arc summons Black Tome, 「静默庭院」 and Justice Executioner; and the Vita Pistils of Blossom, which take no DMG bonus. |
+| Reason | Pair Exe with a teammate who has summons, such as Blackbird, whose bird counts as one, so that Passive 2 is fully stacked. |
+| Reason | With Blackbird and two buffers such as Sakiri and Iroi the team needs little thought: they buff, Blackbird's Ultimate buffs too, Exe stays on the field to deal damage, and her second-stage Ultimate finishes; her instant Esper Cycle also raises Exe's rating; just swap in turn. |
+| Tip | From the second round, Sakiri and Iroi buff first, then Blackbird uses Skill and Ultimate, then swap to Exe. |
+
+### Haniel, Sakiri, Blackbird, Exe (梦轩dada)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([梦轩dada](https://www.bilibili.com/video/BV16Fy6z6EjZ/)) |
+| --- | --- | --- | --- |
+| 1 | Haniel | Q → E | switch out as soon as the Skill starts |
+| 2 | Sakiri | Q → E |  |
+| 3 | Blackbird | E | fills the Cycle gauge |
+| 4 | Exe | E | switch in at once to set off Nova, which lifts the rating to SS; the Skill summons a first round of clones |
+| 5 | Blackbird | Q → left click | first-stage Ultimate, an ATK bonus for the team; Basic Attack under the Ultimate's interruption resistance |
+| 6 | Blackbird | E (Enhanced Skill) → hold left click | once the Enhanced Skill lights up; hold Basic Attack to pre-input the heavy attack |
+| 7 | Exe | Q → left click → E | the Skill's cooldown recovers fast; one Basic Attack string brings it back |
+| 8 | Blackbird | left click → E (Enhanced Skill) → Q | second-stage Ultimate; if the Cycle gauge is still a little short, a few more Basic Attacks to fill it |
+| 9 | Exe | E → left click | sets off Nova again; watch the energy of Haniel and Sakiri and go back to Haniel when it is full |
+
+|  | 梦轩dada |
+| --- | --- |
+| Reason | Blackbird is Exe's best teammate: she sets off Nova quickly for Passive 1, and her bird summons trigger Passive 2's DMG bonus. |
+| Reason | A good-value team: with Blackbird and Exe fixed, Blackbird is the only limited teammate it needs. |
+| Tip | With practice a round takes about 30 s. Haniel should carry a maxed Day Off: her Ultimate needs 120 energy, and with it she can use it together with Sakiri's, otherwise the rotation drags on; in the second round Exe may be a little short of energy for his Ultimate and needs a few Basic Attacks. |
+
+### Iroi, Sakiri, Blackbird, Exe (梦轩dada)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (梦轩dada) |
+| --- | --- | --- | --- |
+| 1 | Iroi | E |  |
+| 2 | Sakiri | Q → E |  |
+| 3 | Iroi | Q → hold left click | pre-input the heavy attack to fire the floating cannons |
+| 4 | Blackbird | E |  |
+| 5 | Exe | E | the Cycle sets off Nova |
+| 6 | Blackbird | Q → left click → E (Enhanced Skill) → hold left click | switch back quickly after Exe's Skill |
+| 7 | Exe | Q → left click → E | Skill as soon as it lights up |
+| 8 | Blackbird | left click → E (Enhanced Skill) → Q | second-stage Ultimate; once the Cycle gauge is full, switch to Exe to set off Nova, then back to Iroi to repeat |
+
+|  | 梦轩dada |
+| --- | --- |
+| Reason | Swapping Haniel for Iroi: her floating cannons restore energy to the whole team, which shortens the rotation, fits more rounds into a time limit and leaves more slack if the first team feels too tight; with practice, about 25 s a round, with no extra time on the field for energy. |
+
+### Exe, Blackbird, Iroi, Sakiri (打游戏的老二)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/)) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | E → Q | Exe starts at rating B; ignore it |
+| 2 | Iroi | E → Q → hold left click → left click | hold Basic Attack until she lands, release as she jumps up and tap it again; she then fires the floating cannons on her own |
+| 3 | Blackbird | E → Q → left click → E → Q | the Skill fills the Cycle gauge; after the first-stage Ultimate, Basic Attacks (the creator says both "three Basic Attack hits" and "once the fifth hit is done the Skill lights up"), then the Skill and the second-stage Ultimate |
+| 4 | Exe | Support Skill (number key while the portrait pulses) → E → Q → left click → E → left click → E → left click | the Support Skill sets off Nova and lifts the rating from B to SS with the 4 DMG bonus stacks already full; Skill first so its cooldown starts, then the Ultimate, whose clones cut that cooldown; keep up Basic Attack strings and use the Skill each time it is ready, about three Skills a round; finish filling the Cycle gauge with Basic Attacks |
+| 5 | Sakiri | E → Q | switching in after Exe sets off Scorch (Chaos and Incantation); from here every member repeats the same steps |
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Reason | Exe's summon DMG bonus (up to 4 stacks of 2.5%) takes only 2 stacks from each character, so he needs a teammate with summon damage for the other 2: Blackbird's bird, Iroi's lambs, Adler's Ultimate, Chaos's hounds, Nanally's helper after her Ultimate and Haniel's ensemble all count. |
+| Reason | Blackbird is the core: her instant Esper Cycle sets off Nova every time, so Exe comes in at SS, gets the full DMG bonus and makes more clones. |
+| Reason | Sakiri sets off Scorch with Exe at the end of each round, for a little more damage; Iroi keeps the team alive, which matters a lot in 争锋赏宴. |
+| Tip | Without Sakiri, Haniel can take her slot, or take Iroi's instead; Linko or Elyms can also join the team. |
+
+### Exe, Blackbird, Iroi, Sakiri/Linko (异环攻略组)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([异环攻略组](https://www.bilibili.com/video/BV1jRyyzJEiP/)) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | Q → E |  |
+| 2 | Blackbird | E |  |
+| 3 | Exe | Support Skill (number key while the portrait pulses) → E |  |
+| 4 | Blackbird | Q | the first part of the Ultimate (Q1) |
+| 5 | Iroi | E → Q → hold left click | swap combo; she then fires her floating cannons off the field on her own |
+| 6 | Exe | Q → left click ×4 → hold left click → E → left click ×4 → hold left click → E → left click ×4 → hold left click | the damage phase: four-hit Basic Attack strings into a heavy attack, with the Skill between them |
+| 7 | Blackbird | Q | the second part of the Ultimate (Q2); then Sakiri again for the next round |
+
+|  | 异环攻略组 |
+| --- | --- |
+| Tip | The team card: Exe Dotted Horizon with Diabolos, main stat CRIT Rate, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi The Wrong Gate with Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; Sakiri Good Boy's Grand Adventure with Speedy Hedgehog, main stat CRIT Rate > Incantation DMG bonus, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Linko Voice of the Voyager with Fireflies and the Forest, main stat Anima DMG bonus, sub-stats CRIT Rate > DMG bonus of any kind ≈ CRIT DMG > ATK Bonus. |
+| Reason | Blackbird is a must: Exe currently needs her instant Esper Cycle for a quick start; she also gives key buffs and swap-combo damage, and her 失乐鸟, a summon, stacks the DMG bonus of Exe's Passive 2. |
+| Reason | Iroi comes first for slot 3: except with the tightest swap combos, Exe cannot refill his Ultimate energy within a 20 s rotation, so Iroi swap-combos her Lucid Dream, whose automatic attacks off the field give the whole team extra energy. |
+
+### Haniel, Blackbird, Exe, Fadia (思考喵星人)
+
+#### Full loop (1-2-3, then 2-3-2-3-4)
+
+|  | Character | Keys (PC) | When and how ([思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/)) |
+| --- | --- | --- | --- |
+| 1 | Haniel | Q → E | opens the fight and gives the team an ATK bonus |
+| 2 | Blackbird | E | an instant Cycle (瞬环合); swap out right away |
+| 3 | Exe | E | sets off Nova; his rating goes straight to SS |
+| 4 | Blackbird | Q → left click → E (Enhanced Skill) → hold left click | the Ultimate also gives the team 15 s of ATK; tap through a Basic Attack string, use the Enhanced Skill as soon as it lights up and keep attack held to pre-input the heavy attack, then swap: the loop's only swap combo |
+| 5 | Exe | Q → left click → E | his Skill cooldown recovers fast: a few Basic Attacks and it is ready again |
+| 6 | Blackbird | left click → E (Enhanced Skill) → Q | a full Basic Attack string, the Enhanced Skill and the second-stage Ultimate fit inside her buff; stay on until the Esper Cycle gauge left of the HP bar is full |
+| 7 | Exe | E | entering sets off Nova; use the Skill if it is ready |
+| 8 | Fadia | E → left click ×3 → Q → left click | three Basic Attacks before the Ultimate, then a full Basic Attack string in her Ultimate form |
+| Note |  |  | then Haniel again and repeat; with practice a loop takes under 30 s |
+
+|  | 思考喵星人 |
+| --- | --- |
+| Reason | The team leaves Sakiri and Iroi free for other teams, so it costs less, and it balances strength with room for error. |
+| Reason | It is not a classic three-supports-and-one-DPS team and does not aim at a speedrun damage ceiling, but Haniel's and Blackbird's support plus Blackbird's high numbers keep up its strength floor to a degree. |
+| Reason | Besides its own damage, each Nova lifts Exe's rating to SS and sets off Fadia's HP steal, Haniel's ATK steal and Blackbird's extra damage. |
+| Reason | Fadia is the survival slot: she shares the damage taken across the team, so no one drops suddenly and the boss's attacks can be all but ignored through the whole fight. |
+| Tip | Without Blackbird the creator does not recommend the team: there really is no lesser stand-in for her. For a new player without her, though, it is enough for early progression. |
+| Tip | As a stopgap for the open world, for a player who truly lacks Blackbird, the creator suggests Sakiri or another support in her place. |
+| Tip | Without Blackbird, Exe has to stay on the field longer to build his rating to SS or above. |
+| Tip | In place of Fadia: Adler, Iroi, Linko or Elyms. |
+| Tip | With Blackbird at Awakening 1 the rotation stays the same; it is meant as the simplest one possible. |
+| Reason | The creator's reason for setting off Nova even though Basic Attacks alone reach SS: the passives of Blackbird, Fadia and Haniel all tie to Nova, and the team is built around it. |
+| Reason | The creator's own Fadia, a highly built 3+1 with the Mental set, deals close to 10% of this team's damage (Haniel about 3%), more than the 5–6% supports reach in other teams. |
+| Reason | With both at 0+1, if Blackbird deals half of the team's damage, Exe deals under 30–40%. |
+| Reason | For a damage ceiling, Linko and Sakiri teams do more, but this team is comfortable: at 0+1 without swap combos it clears Mammon on floor 12 of Beyond the Rails in about a minute. |
+| Tip | For a player whose Akane Rin team also needs Blackbird, the creator suggests keeping the Akane Rin–Blackbird team: simple to play and high damage. |
+
+### Haniel, Sakiri, Blackbird, Exe (思考喵星人)
+
+#### 30 s loop (1234 3434)
+
+|  | Character | Keys (PC) | When and how ([思考喵星人](https://www.bilibili.com/video/BV17QyyzHE8F/)) |
+| --- | --- | --- | --- |
+| 1 | Haniel | Q → E | team ATK buff |
+| 2 | Sakiri | Q → E | team ATK buff |
+| 3 | Blackbird | E | instant Esper Cycle; swap to Exe at once |
+| 4 | Exe | E | sets off Nova; rating to SS |
+| 5 | Blackbird | Q → left click → E (Enhanced Skill) → hold left click | the Ultimate gives the team a 15 s ATK buff; tap Basic Attack until the Enhanced Skill lights up, use it, then at once hold Basic Attack to pre-input the heavy attack and swap: she finishes the hits off the field |
+| 6 | Exe | Q → left click → E | Blackbird's Enhanced Skill and heavy attack finish during this Ultimate's animation, so no damage is lost; half or a full Basic Attack string, while his passive quickly brings the Skill back |
+| 7 | Blackbird | left click → E (Enhanced Skill) → Q → left click | a Basic Attack string, the Enhanced Skill and the second-stage Ultimate, all before her ATK buff ends; then a few Basic Attacks to fill the Esper Cycle gauge before she leaves |
+| 8 | Exe | E → left click | sets off Nova again; once Haniel's and Sakiri's Ultimate energy is nearly full, start over from 1234 |
+| Note |  |  | demonstrated on floor 12 of Beyond the Rails against a boss without weakness; then repeat 1234 3434 |
+
+|  | 思考喵星人 |
+| --- | --- |
+| Reason | Exe needs only one limited teammate: Blackbird, as of version 1.5 the only Psyche character with an instant Esper Cycle. |
+| Reason | When Exe comes on after Nova, Passive 1 lifts his rating straight to SS if it is lower, which saves the warm-up time. |
+| Reason | Besides the instant Esper Cycle, Blackbird brings very high multipliers, a stronger Nova and a team ATK buff, so Exe can do without anyone but her. |
+| Reason | The other two slots take buffers to max out the support: Sakiri, the most valuable standard 5-star, who pulls enemies together and gives team ATK with her Ultimate, and Haniel, a 4-star most players own. |
+| Tip | The flow has only one swap-combo point, so even newcomers should try it: a basic swap combo is easier than it looks, and enough to collect the full rewards of hard events such as Beyond the Rails. |
+| Reason | With Exe and Blackbird both at 1+1 the rotation is the same; Blackbird is no quick-swap Nova trigger here but the core damage dealer, far above Exe. |
+| Reason | In this team Blackbird deals over 50% of the damage. |
+| Tip | Taking Exe along clears a few seconds faster than Blackbird as the sole damage dealer; the sole-dealer team in that comparison had only three characters: Blackbird, Sakiri, and Iroi or Linko. |
+| Tip | Without Blackbird, the creator really does not recommend this team. |
+| Tip | Lacrimosa at six Awakenings with Haniel can set off Nova in place of Blackbird, but the two need more swap combos. |
+
+### Exe, Blackbird, Iroi/Linko, Sakiri (大宅鱼儿)
+
+|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
+| --- | --- |
+| Reason | The team is built to fill Exe's energy gauge fast, so that after starting his Ultimate he can attack rapidly. |
+| Reason | Passive 1 lifts Exe's rating straight to SS when the team sets off Nova, and a higher rating fills the gauge faster, so the team wants a character who sets off Nova quickly. |
+| Reason | Blackbird fits best: she sets off Nova quickly, and her summons stack Passive 2's DMG bonus, which needs a summoner besides Exe; the other two slots take supports. |
+
+### Daffodill, Zankou, Exe, Blackbird (卡特亚)
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Zankou warms up first; after Nova, her two Ultimate stages, Blackbird's Ultimate and a round of Exe on the field deal concentrated damage. |
+
+### Exe, Akane Rin, Elyms, Iroi (卡特亚)
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Exe's share of Esper Cycles is not high and he still works at a lower rating, so another way is a team of the "upper three" Esper Cycles (上三环), here Akane Rin, Elyms and Iroi: they buff and burst, then Exe comes out alone for a round. |
 
 ## Pulls and Awakenings
 
@@ -57,16 +295,6 @@ sources:
 | Next, without Blackbird pick Awakening 2, an ATK bonus at every rating; with her, pick Awakening 1 instead: 20% Chaos DMG bonus at a high rating (the creator says SSS or above; the Awakening text shown says SS or above), which she keeps up with far shorter gaps. |
 | Resonance 3 adds little damage: it mainly raises energy gain and keeps the rating from dropping (the Resonance text shown: until the battle is left), so the gauge refills fast; worth it without Blackbird, much less so with her. |
 | Resonance 6 is very strong: faster rating gain, 50% more interruption resistance, a new rating with an extra 50% ATK, and Basic Attacks after the Ultimate execute bosses below 5% HP; a large gain that matters for speedrunners. |
-
-## Teams and rotations
-
-### Exe, Blackbird, Iroi/Linko, Sakiri
-
-|  | [大宅鱼儿](https://www.bilibili.com/video/BV1Y4y2zjEeH/) |
-| --- | --- |
-| Reason | The team is built to fill Exe's energy gauge fast, so that after starting his Ultimate he can attack rapidly. |
-| Reason | Passive 1 lifts Exe's rating straight to SS when the team sets off Nova, and a higher rating fills the gauge faster, so the team wants a character who sets off Nova quickly. |
-| Reason | Blackbird fits best: she sets off Nova quickly, and her summons stack Passive 2's DMG bonus, which needs a summoner besides Exe; the other two slots take supports. |
 
 ## Arcs and cartridges
 
@@ -103,19 +331,6 @@ sources:
 | Awakening 6 (log Bone-Animating Code) | survival and faster rating gain; a small effect | a mechanical improvement: healing eases survival on the field, and the extra rating makes SS to SSS easier; lowest priority |
 | Resonance 3: save A Future We Never Imagined | +8% to Exe's own damage | Basic Attack, Skill and Ultimate +1 level; the rating no longer drops in battle, so it stays at SSS throughout |
 | Resonance 6: load The Unprovable Treasure | 80.99% in all | rating gain and interruption resistance +50%; the Ω rating with an extra 50% ATK; during the Ultimate the branch heavy attack executes bosses under 5% HP |
-
-## Teams and rotations
-
-### Nova team
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1zMyyzDEyG/) |
-| --- | --- |
-| Rotation | basic rotation with Iroi: Sakiri: Ultimate → Skill; Iroi: Skill → Ultimate → hold Basic Attack; Blackbird: Skill; Exe: Skill (sets off Nova, rating to SS); Blackbird: Ultimate → Basic Attack ×3 → Enhanced Skill; Exe: Ultimate → Basic Attack ×4 → hold Basic Attack → Skill → Basic Attack ×4 → hold Basic Attack → Skill (hold Basic Attack during the fourth hit to skip the fifth; use the Skill whenever ready, and repeat until the Esper Cycle is full); Blackbird: Ultimate (second-stage Ultimate to finish) |
-| Rotation | advanced swap combo with Linko: Exe: Skill; Blackbird: Skill; Linko: Skill (choose Exe); Blackbird: Ultimate → Basic Attack ×2 (third Basic Attack hit, pre-input the fourth; then swap to Linko and do nothing); Exe: Basic Attack ×3; Blackbird: Basic Attack (fifth Basic Attack hit); Sakiri: Ultimate → Skill; Exe: Ultimate → Basic Attack ×2 (first hit, pre-input the second); Blackbird: Skill → hold Basic Attack → Basic Attack (after the heavy attack, pre-input the third hit and swap out); Exe: Support Skill → Skill; Blackbird: Basic Attack ×2 (fourth hit, pre-input the fifth); Linko: Ultimate (keeps the RES shred up); Blackbird: Skill → hold Basic Attack → Basic Attack (after the heavy attack, pre-input the third hit and swap out); Exe: Basic Attack ×3 → Skill; Blackbird: Basic Attack ×2 (fourth hit, pre-input the fifth); Linko: Skill (choose Exe); Blackbird: Skill; Exe: Basic Attack ×4; Blackbird: Ultimate → Skill (second-stage Ultimate; then swap to Linko and do nothing); Exe: Basic Attack ×4 → Skill; Blackbird: Support Skill. the first three steps are the opener only; the loop starts at Blackbird's Ultimate and returns there after her Support Skill entry |
-| Reason | The Nova team comes first: Passive 1 lifts the rating straight to SS once Nova triggers, so one Psyche ally is a must; Passive 2's DMG bonus needs two kinds of summons in the team, and Exe counts as one. |
-| Reason | Blackbird, with an instant Esper Cycle and summons, is the best partner; the support slots take the all-round Sakiri plus Iroi or Linko. |
-| Reason | Linko gives the higher ceiling: her Skill and Ultimate let Exe use two more Support Skills, raising Frame gain and rating. |
-| Reason | The advanced rotation is built around Linko, who also lowers enemy RES for the whole team. |
 
 ## Arcs and cartridges
 
@@ -164,30 +379,6 @@ sources:
 | Resonance 3: save A Future We Never Imagined | no figure given | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration; the rating does not drop until the battle is left, in effect locking it |
 | Resonance 6: load The Unprovable Treasure | roughly 30%, by the creator's feel | hard to tabulate, since it turns on the rating and on clone summoning; rating gain and interruption resistance +50%, which changes how play feels a lot; the Ω rating, with faster Frame gain and Awakening 2 giving 50% ATK instead; during the Ultimate the branch attack executes bosses below 5% HP |
 
-## Teams and rotations
-
-### Exe, Blackbird, Sakiri, Iroi
-
-|  | [卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/) |
-| --- | --- |
-| Rotation | demonstration: Exe: Skill → Basic Attack (a Basic Attack string first, to store some Frames); Sakiri: Ultimate → Skill (buffs); Iroi: Skill (buffs); Blackbird: Skill → Ultimate (sets off Nova); Exe: Skill → Ultimate (the Skill is ready again on entry; after the Ultimate use the Skill whenever ready and Basic Attack otherwise; Exe can stay on the field, or Blackbird can come out for a round); Blackbird: Ultimate (second-stage Ultimate to finish) |
-| Reason | Summons that count, as the creator lists them: Nanally's deputy, Iroi's three sheep, Blackbird's bird, Chaos's Tindalos, Haniel's Guguzi, Adler's Kongruo and all of Exe's own damage; the Arc summons Black Tome, 「静默庭院」 and Justice Executioner; and the Vita Pistils of Blossom, which take no DMG bonus. |
-| Reason | Pair Exe with a teammate who has summons, such as Blackbird, whose bird counts as one, so that Passive 2 is fully stacked. |
-| Reason | With Blackbird and two buffers such as Sakiri and Iroi the team needs little thought: they buff, Blackbird's Ultimate buffs too, Exe stays on the field to deal damage, and her second-stage Ultimate finishes; her instant Esper Cycle also raises Exe's rating; just swap in turn. |
-| Tip | From the second round, Sakiri and Iroi buff first, then Blackbird uses Skill and Ultimate, then swap to Exe. |
-
-### Daffodill, Zankou, Exe, Blackbird
-
-|  | 卡特亚 |
-| --- | --- |
-| Reason | Zankou warms up first; after Nova, her two Ultimate stages, Blackbird's Ultimate and a round of Exe on the field deal concentrated damage. |
-
-### Exe, Akane Rin, Elyms, Iroi
-
-|  | 卡特亚 |
-| --- | --- |
-| Reason | Exe's share of Esper Cycles is not high and he still works at a lower rating, so another way is a team of the "upper three" Esper Cycles (上三环), here Akane Rin, Elyms and Iroi: they buff and burst, then Exe comes out alone for a round. |
-
 ## Arcs and cartridges
 
 | Item | Gain ([卡特亚](https://www.bilibili.com/video/BV1DyyCzTEw9/)) | Conditions |
@@ -229,24 +420,6 @@ sources:
 | Awakening 4 (kill Process) | about +14.1–15.3% in practice | with two Awakenings, 3 plus 4: summons on the field deal 10% more, clones another 30% on top; RES shred plus DMG bonus |
 | Resonance 3: save A Future We Never Imagined | about +8% from the skill levels; about +14.35% in the ideal case | Basic Attack, Skill and Ultimate +1 level and 25% more energy regeneration, which smooths the rotation; the rating does not drop until the battle is left, so Awakening 2's ATK bonus is higher and steadier |
 | Resonance 6: load The Unprovable Treasure | about +18% overall | rating gain and interruption resistance +50%, so the rating fills faster; a sixth rating, with Awakening 2's top ATK bonus raised from 30% to 50%; during the Ultimate, bosses below 5% HP can be executed; may work well in speedrun teams |
-
-## Teams and rotations
-
-### Haniel, Sakiri, Blackbird, Exe
-
-|  | [梦轩dada](https://www.bilibili.com/video/BV16Fy6z6EjZ/) |
-| --- | --- |
-| Rotation | Haniel: Ultimate → Skill (switch out as soon as the Skill starts); Sakiri: Ultimate → Skill; Blackbird: Skill (fills the Cycle gauge); Exe: Skill (switch in at once to set off Nova, which lifts the rating to SS; the Skill summons a first round of clones); Blackbird: Ultimate → Basic Attack (first-stage Ultimate, an ATK bonus for the team; Basic Attack under the Ultimate's interruption resistance); Blackbird: Enhanced Skill → hold Basic Attack (once the Enhanced Skill lights up; hold Basic Attack to pre-input the heavy attack); Exe: Ultimate → Basic Attack → Skill (the Skill's cooldown recovers fast; one Basic Attack string brings it back); Blackbird: Basic Attack → Enhanced Skill → Ultimate (second-stage Ultimate; if the Cycle gauge is still a little short, a few more Basic Attacks to fill it); Exe: Skill → Basic Attack (sets off Nova again; watch the energy of Haniel and Sakiri and go back to Haniel when it is full) |
-| Reason | Blackbird is Exe's best teammate: she sets off Nova quickly for Passive 1, and her bird summons trigger Passive 2's DMG bonus. |
-| Reason | A good-value team: with Blackbird and Exe fixed, Blackbird is the only limited teammate it needs. |
-| Tip | With practice a round takes about 30 s. Haniel should carry a maxed Day Off: her Ultimate needs 120 energy, and with it she can use it together with Sakiri's, otherwise the rotation drags on; in the second round Exe may be a little short of energy for his Ultimate and needs a few Basic Attacks. |
-
-### Iroi, Sakiri, Blackbird, Exe
-
-|  | 梦轩dada |
-| --- | --- |
-| Rotation | Iroi: Skill; Sakiri: Ultimate → Skill; Iroi: Ultimate → hold Basic Attack (pre-input the heavy attack to fire the floating cannons); Blackbird: Skill; Exe: Skill (the Cycle sets off Nova); Blackbird: Ultimate → Basic Attack → Enhanced Skill → hold Basic Attack (switch back quickly after Exe's Skill); Exe: Ultimate → Basic Attack → Skill (Skill as soon as it lights up); Blackbird: Basic Attack → Enhanced Skill → Ultimate (second-stage Ultimate; once the Cycle gauge is full, switch to Exe to set off Nova, then back to Iroi to repeat) |
-| Reason | Swapping Haniel for Iroi: her floating cannons restore energy to the whole team, which shortens the rotation, fits more rounds into a time limit and leaves more slack if the first team feels too tight; with practice, about 25 s a round, with no extra time on the field for energy. |
 
 ## Arcs and cartridges
 
@@ -290,18 +463,6 @@ sources:
 | Awakening 5 (null Pointer) | an extra 1163 hit when a clone vanishes | in the Ultimate state; next to a Basic Attack hit of 3663 and its clone's 6996 |
 | Awakening 6 (log Bone-Animating Code) | the rating rises fast during the Ultimate and SSS is easy to reach | heals on gaining Frames; spending Frames (each clone) raises the rating |
 
-## Teams and rotations
-
-### Exe, Blackbird, Iroi, Sakiri
-
-|  | [打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/) |
-| --- | --- |
-| Rotation | Sakiri: Skill → Ultimate (Exe starts at rating B; ignore it); Iroi: Skill → Ultimate → hold Basic Attack → Basic Attack (hold Basic Attack until she lands, release as she jumps up and tap it again; she then fires the floating cannons on her own); Blackbird: Skill → Ultimate → Basic Attack → Skill → Ultimate (the Skill fills the Cycle gauge; after the first-stage Ultimate, Basic Attacks (the creator says both "three Basic Attack hits" and "once the fifth hit is done the Skill lights up"), then the Skill and the second-stage Ultimate); Exe: Support Skill → Skill → Ultimate → Basic Attack → Skill → Basic Attack → Skill → Basic Attack (the Support Skill sets off Nova and lifts the rating from B to SS with the 4 DMG bonus stacks already full; Skill first so its cooldown starts, then the Ultimate, whose clones cut that cooldown; keep up Basic Attack strings and use the Skill each time it is ready, about three Skills a round; finish filling the Cycle gauge with Basic Attacks); Sakiri: Skill → Ultimate (switching in after Exe sets off Scorch (Chaos and Incantation); from here every member repeats the same steps) |
-| Reason | Exe's summon DMG bonus (up to 4 stacks of 2.5%) takes only 2 stacks from each character, so he needs a teammate with summon damage for the other 2: Blackbird's bird, Iroi's lambs, Adler's Ultimate, Chaos's hounds, Nanally's helper after her Ultimate and Haniel's ensemble all count. |
-| Reason | Blackbird is the core: her instant Esper Cycle sets off Nova every time, so Exe comes in at SS, gets the full DMG bonus and makes more clones. |
-| Reason | Sakiri sets off Scorch with Exe at the end of each round, for a little more damage; Iroi keeps the team alive, which matters a lot in 争锋赏宴. |
-| Tip | Without Sakiri, Haniel can take her slot, or take Iroi's instead; Linko or Elyms can also join the team. |
-
 ## Arcs and cartridges
 
 | Item | Gain ([打游戏的老二](https://www.bilibili.com/video/BV1WtymzvEEf/)) | Conditions |
@@ -341,17 +502,6 @@ sources:
 | Exe is the Chaos main DPS of the summon system; in fights that do not start with a full Cycle gauge, he needs Blackbird for a quick start. |
 | Players who like the character or want every character are recommended to pull Exe himself when they have resources to spare. |
 | Awakenings to unlock by count, with the team's total-damage gain: one, Awakening 3 (+9.4%); two, 3 and 4 (+20.8%); three, 1, 3 and 4 (+36.6%); four, 1, 2, 3 and 4 (+45.8%); five, 1 to 5 (+55.3%); six, all (+63.5%; Awakening 6 helps the start and gives survival). |
-
-## Teams and rotations
-
-### Exe, Blackbird, Iroi, Sakiri/Linko
-
-|  | [异环攻略组](https://www.bilibili.com/video/BV1jRyyzJEiP/) |
-| --- | --- |
-| Rotation | Sakiri: Ultimate → Skill; Blackbird: Skill; Exe: Support Skill → Skill; Blackbird: Ultimate (the first part of the Ultimate (Q1)); Iroi: Skill → Ultimate → hold Basic Attack (swap combo; she then fires her floating cannons off the field on her own); Exe: Ultimate → Basic Attack ×4 → hold Basic Attack → Skill → Basic Attack ×4 → hold Basic Attack → Skill → Basic Attack ×4 → hold Basic Attack (the damage phase: four-hit Basic Attack strings into a heavy attack, with the Skill between them); Blackbird: Ultimate (the second part of the Ultimate (Q2); then Sakiri again for the next round) |
-| Tip | The team card: Exe Dotted Horizon with Diabolos, main stat CRIT Rate, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi The Wrong Gate with Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK; Sakiri Good Boy's Grand Adventure with Speedy Hedgehog, main stat CRIT Rate > Incantation DMG bonus, sub-stats CRIT Rate > CRIT DMG > DMG bonus of any kind > ATK Bonus; Linko Voice of the Voyager with Fireflies and the Forest, main stat Anima DMG bonus, sub-stats CRIT Rate > DMG bonus of any kind ≈ CRIT DMG > ATK Bonus. |
-| Reason | Blackbird is a must: Exe currently needs her instant Esper Cycle for a quick start; she also gives key buffs and swap-combo damage, and her 失乐鸟, a summon, stacks the DMG bonus of Exe's Passive 2. |
-| Reason | Iroi comes first for slot 3: except with the tightest swap combos, Exe cannot refill his Ultimate energy within a 20 s rotation, so Iroi swap-combos her Lucid Dream, whose automatic attacks off the field give the whole team extra energy. |
 
 ## Arcs and cartridges
 
@@ -402,28 +552,6 @@ sources:
 | With both at 0+1 in the same team, Exe with tight swap combos is only slightly stronger than Lacrimosa, still at the level of version 1.1. |
 | For a player who already runs Blackbird as main DPS with Daffodill, the creator does not recommend pulling Exe, though he is usable for a player who urgently needs a team to progress with. |
 
-## Teams and rotations
-
-### Haniel, Blackbird, Exe, Fadia
-
-|  | [思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/) |
-| --- | --- |
-| Rotation | full loop (1-2-3, then 2-3-2-3-4): Haniel: Ultimate → Skill (opens the fight and gives the team an ATK bonus); Blackbird: Skill (an instant Cycle (瞬环合); swap out right away); Exe: Skill (sets off Nova; his rating goes straight to SS); Blackbird: Ultimate → Basic Attack → Enhanced Skill → hold Basic Attack (the Ultimate also gives the team 15 s of ATK; tap through a Basic Attack string, use the Enhanced Skill as soon as it lights up and keep attack held to pre-input the heavy attack, then swap: the loop's only swap combo); Exe: Ultimate → Basic Attack → Skill (his Skill cooldown recovers fast: a few Basic Attacks and it is ready again); Blackbird: Basic Attack → Enhanced Skill → Ultimate (a full Basic Attack string, the Enhanced Skill and the second-stage Ultimate fit inside her buff; stay on until the Esper Cycle gauge left of the HP bar is full); Exe: Skill (entering sets off Nova; use the Skill if it is ready); Fadia: Skill → Basic Attack ×3 → Ultimate → Basic Attack (three Basic Attacks before the Ultimate, then a full Basic Attack string in her Ultimate form). then Haniel again and repeat; with practice a loop takes under 30 s |
-| Reason | The team leaves Sakiri and Iroi free for other teams, so it costs less, and it balances strength with room for error. |
-| Reason | It is not a classic three-supports-and-one-DPS team and does not aim at a speedrun damage ceiling, but Haniel's and Blackbird's support plus Blackbird's high numbers keep up its strength floor to a degree. |
-| Reason | Besides its own damage, each Nova lifts Exe's rating to SS and sets off Fadia's HP steal, Haniel's ATK steal and Blackbird's extra damage. |
-| Reason | Fadia is the survival slot: she shares the damage taken across the team, so no one drops suddenly and the boss's attacks can be all but ignored through the whole fight. |
-| Tip | Without Blackbird the creator does not recommend the team: there really is no lesser stand-in for her. For a new player without her, though, it is enough for early progression. |
-| Tip | As a stopgap for the open world, for a player who truly lacks Blackbird, the creator suggests Sakiri or another support in her place. |
-| Tip | Without Blackbird, Exe has to stay on the field longer to build his rating to SS or above. |
-| Tip | In place of Fadia: Adler, Iroi, Linko or Elyms. |
-| Tip | With Blackbird at Awakening 1 the rotation stays the same; it is meant as the simplest one possible. |
-| Reason | The creator's reason for setting off Nova even though Basic Attacks alone reach SS: the passives of Blackbird, Fadia and Haniel all tie to Nova, and the team is built around it. |
-| Reason | The creator's own Fadia, a highly built 3+1 with the Mental set, deals close to 10% of this team's damage (Haniel about 3%), more than the 5–6% supports reach in other teams. |
-| Reason | With both at 0+1, if Blackbird deals half of the team's damage, Exe deals under 30–40%. |
-| Reason | For a damage ceiling, Linko and Sakiri teams do more, but this team is comfortable: at 0+1 without swap combos it clears Mammon on floor 12 of Beyond the Rails in about a minute. |
-| Tip | For a player whose Akane Rin team also needs Blackbird, the creator suggests keeping the Akane Rin–Blackbird team: simple to play and high damage. |
-
 ## Arcs and cartridges
 
 |  | [思考喵星人](https://www.bilibili.com/video/BV1wtymzvEpb/) |
@@ -458,24 +586,6 @@ sources:
 | For Exe at 4+1, going on to 6+1 is not weak, but it is hard to say it pays; the creator would not pull further. |
 | Blackbird is a top-tier must-have who fits many teams; for a player without her, the creator thinks it best to add her when she reruns. |
 | Taking Sakiri with a character selector and building her is fine by the creator: she always finds a use somewhere. |
-
-## Teams and rotations
-
-### Haniel, Sakiri, Blackbird, Exe
-
-|  | [思考喵星人](https://www.bilibili.com/video/BV17QyyzHE8F/) |
-| --- | --- |
-| Rotation | 30 s loop (1234 3434): Haniel: Ultimate → Skill (team ATK buff); Sakiri: Ultimate → Skill (team ATK buff); Blackbird: Skill (instant Esper Cycle; swap to Exe at once); Exe: Skill (sets off Nova; rating to SS); Blackbird: Ultimate → Basic Attack → Enhanced Skill → hold Basic Attack (the Ultimate gives the team a 15 s ATK buff; tap Basic Attack until the Enhanced Skill lights up, use it, then at once hold Basic Attack to pre-input the heavy attack and swap: she finishes the hits off the field); Exe: Ultimate → Basic Attack → Skill (Blackbird's Enhanced Skill and heavy attack finish during this Ultimate's animation, so no damage is lost; half or a full Basic Attack string, while his passive quickly brings the Skill back); Blackbird: Basic Attack → Enhanced Skill → Ultimate → Basic Attack (a Basic Attack string, the Enhanced Skill and the second-stage Ultimate, all before her ATK buff ends; then a few Basic Attacks to fill the Esper Cycle gauge before she leaves); Exe: Skill → Basic Attack (sets off Nova again; once Haniel's and Sakiri's Ultimate energy is nearly full, start over from 1234). demonstrated on floor 12 of Beyond the Rails against a boss without weakness; then repeat 1234 3434 |
-| Reason | Exe needs only one limited teammate: Blackbird, as of version 1.5 the only Psyche character with an instant Esper Cycle. |
-| Reason | When Exe comes on after Nova, Passive 1 lifts his rating straight to SS if it is lower, which saves the warm-up time. |
-| Reason | Besides the instant Esper Cycle, Blackbird brings very high multipliers, a stronger Nova and a team ATK buff, so Exe can do without anyone but her. |
-| Reason | The other two slots take buffers to max out the support: Sakiri, the most valuable standard 5-star, who pulls enemies together and gives team ATK with her Ultimate, and Haniel, a 4-star most players own. |
-| Tip | The flow has only one swap-combo point, so even newcomers should try it: a basic swap combo is easier than it looks, and enough to collect the full rewards of hard events such as Beyond the Rails. |
-| Reason | With Exe and Blackbird both at 1+1 the rotation is the same; Blackbird is no quick-swap Nova trigger here but the core damage dealer, far above Exe. |
-| Reason | In this team Blackbird deals over 50% of the damage. |
-| Tip | Taking Exe along clears a few seconds faster than Blackbird as the sole damage dealer; the sole-dealer team in that comparison had only three characters: Blackbird, Sakiri, and Iroi or Linko. |
-| Tip | Without Blackbird, the creator really does not recommend this team. |
-| Tip | Lacrimosa at six Awakenings with Haniel can set off Nova in place of Blackbird, but the two need more swap combos. |
 
 ## Arcs and cartridges
 

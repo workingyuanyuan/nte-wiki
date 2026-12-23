@@ -31,7 +31,53 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Charge team
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([叫我棉被](https://www.bilibili.com/video/BV1yXokBKEj4/)) |
+| --- | --- | --- | --- |
+| 1 | Hathor | E |  |
+| 2 | Esper Zero | Q → E | fills the Esper Cycle |
+| 3 | Jiuyuan | Q → E → hold left click | swap once the bullets increase and rapid fire starts; Jiuyuan finishes the bullets alone |
+| 4 | Chiz | Q → left click → E ×3 | Skill at the peaks, Basic Attack in the troughs; after the Ultimate, alternate Basic Attacks and Skills until the Esper Cycle is full |
+| 5 | Hathor | E → Q → E ×3 | hold the Skill and take hits; release at 6 feathers above the HP bar |
+| Note |  |  | then Esper Zero again to loop; if Hathor's or Chiz's Ultimate is not charged, attack until it lights up |
+
+#### Nanally takes the Charge energy
+
+|  | Character | Keys (PC) | When and how (叫我棉被) |
+| --- | --- | --- | --- |
+| 1 | Hathor | E → Q → E ×3 | hold the Skill and take hits; release for the counter at 6 feathers; the Esper Cycle is then about 3/4 full: swap out if energy is fine, or attack one more string to fill it |
+| 2 | Esper Zero | Q → E |  |
+| 3 | Nanally | E → Q → left click | enters by Esper Cycle; keep attacking until the Ultimate state ends |
+| 4 | Chiz | Q → left click | Ultimate straight away, then the usual damage |
+
+|  | 叫我棉被 |
+| --- | --- |
+| Reason | Since Chiz fits any team, a team built around her demands specific characters; with Hathor at Awakening 1, build a Charge team around Chiz. |
+| Reason | Charge needs Lakshana + Cosmos for Remora and Anima + Cosmos for Blossom, hence Hathor, Jiuyuan and Esper Zero; Jiuyuan spends little time on the field, so most of the energy goes to Chiz. |
+| Reason | Hathor's Esper Cycle passive stretches Remora to 12 s, which matters greatly for Charge; whoever comes on after Charge starts hardly lacks energy, so let Nanally or Chiz take it. |
+
+### Chiz, Edgar, Fadia, Adler
+
+|  | 叫我棉被 |
+| --- | --- |
+| Reason | Chiz is not picky about teammates: a few survival picks for margin are enough for any content. |
+
+### Chiz, Hathor, Edgar, Jiuyuan/Nanally
+
+|  | 叫我棉被 |
+| --- | --- |
+| Reason | In harsh content, Esper Zero can give way to the 4-star survival pick Adler or Edgar, who only need their Ultimate and Skill before swapping out. |
 
 ## Pulls and Awakenings
 
@@ -49,30 +95,6 @@ sources:
 | Awakening 6 (Thirty-Three Days) | 5.28% gain | the next pick for damage (T1) |
 | Resonance 3: Friends and Family | practically zero | in combat you avoid Debt anyway |
 | Resonance 6: Homecoming | roughly +12.5% damage | counting the 10% RES shred in the RES multiplier, the real gain is higher |
-
-## Teams and rotations
-
-### Chiz, Edgar, Fadia, Adler
-
-|  | [叫我棉被](https://www.bilibili.com/video/BV1yXokBKEj4/) |
-| --- | --- |
-| Reason | Chiz is not picky about teammates: a few survival picks for margin are enough for any content. |
-
-### Charge team
-
-|  | 叫我棉被 |
-| --- | --- |
-| Rotation | Hathor: Skill; Esper Zero: Ultimate → Skill (fills the Esper Cycle); Jiuyuan: Ultimate → Skill → hold Basic Attack (swap once the bullets increase and rapid fire starts; Jiuyuan finishes the bullets alone); Chiz: Ultimate → Basic Attack → Skill ×3 (Skill at the peaks, Basic Attack in the troughs; after the Ultimate, alternate Basic Attacks and Skills until the Esper Cycle is full); Hathor: Skill → Ultimate → Skill ×3 (hold the Skill and take hits; release at 6 feathers above the HP bar). then Esper Zero again to loop; if Hathor's or Chiz's Ultimate is not charged, attack until it lights up |
-| Rotation | Nanally takes the Charge energy: Hathor: Skill → Ultimate → Skill ×3 (hold the Skill and take hits; release for the counter at 6 feathers; the Esper Cycle is then about 3/4 full: swap out if energy is fine, or attack one more string to fill it); Esper Zero: Ultimate → Skill; Nanally: Skill → Ultimate → Basic Attack (enters by Esper Cycle; keep attacking until the Ultimate state ends); Chiz: Ultimate → Basic Attack (Ultimate straight away, then the usual damage) |
-| Reason | Since Chiz fits any team, a team built around her demands specific characters; with Hathor at Awakening 1, build a Charge team around Chiz. |
-| Reason | Charge needs Lakshana + Cosmos for Remora and Anima + Cosmos for Blossom, hence Hathor, Jiuyuan and Esper Zero; Jiuyuan spends little time on the field, so most of the energy goes to Chiz. |
-| Reason | Hathor's Esper Cycle passive stretches Remora to 12 s, which matters greatly for Charge; whoever comes on after Charge starts hardly lacks energy, so let Nanally or Chiz take it. |
-
-### Chiz, Hathor, Edgar, Jiuyuan/Nanally
-
-|  | 叫我棉被 |
-| --- | --- |
-| Reason | In harsh content, Esper Zero can give way to the 4-star survival pick Adler or Edgar, who only need their Ultimate and Skill before swapping out. |
 
 ## Arcs and cartridges
 

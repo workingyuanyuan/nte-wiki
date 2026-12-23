@@ -31,7 +31,93 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### High-ceiling burst team
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1BNGS6KEXm/)) |
+| --- | --- | --- | --- |
+| 1 | Hotori | E | starts recording |
+| 2 | Lacrimosa | E (copied monster skill) |  |
+| 3 | Jiuyuan | E |  |
+| 4 | Sakiri | Q → E |  |
+| 5 | Jiuyuan | Q → hold left click |  |
+| 6 | Lacrimosa | Q → left click → E → left click → E (copied monster skill) | Basic Attacks while nothing is ready; once the Esper Cycle gauge is full, cast the copied skill and swap straight to Sakiri to set off the Esper Cycle |
+| 7 | Sakiri | E |  |
+| 8 | Jiuyuan | E |  |
+| 9 | Hotori | Q → left click ×11 | her Ultimate replays the recorded skills |
+| 10 | Jiuyuan | Q → hold left click |  |
+| 11 | Sakiri | Q | if her energy is short, Basic Attack until it is full |
+| Note |  |  | melee mode, no swap combos; after Sakiri's Ultimate ends, back to Lacrimosa for the next round; from then on Hotori records nothing and just uses her Ultimate |
+
+#### Advanced
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Hotori | E | starts recording |
+| 2 | Lacrimosa | E |  |
+| 3 | Jiuyuan | E |  |
+| 4 | Sakiri | Q → E |  |
+| 5 | Lacrimosa | left click ×4 → Q → left click ×4 → E |  |
+| 6 | Lacrimosa | left click ×4 → right click or Left Shift → left click ×4 → right click or Left Shift → left click ×4 → E | loop four Basic Attacks and a dodge until her Skill is nearly ready, add one or two more loops, then cast it and swap to Sakiri through the Esper Cycle |
+| 7 | Sakiri | Q → E |  |
+| 8 | Jiuyuan | Q → hold left click |  |
+| 9 | Hotori | Q → left click ×11 | her Ultimate replays the recorded skills |
+| 10 | Jiuyuan | E |  |
+| 11 | Lacrimosa | left click ×4 → Q | back to the start of the loop |
+| Note |  |  | switch Lacrimosa to ranged mode before the fight; over 25% more damage than the basic rotation |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | There is no need to force a Discord team: Daffodill is the only Discord character for now. |
+| Reason | Sakiri comes first: she is the most versatile 5-star support, and her passive pairs with Lacrimosa, since under Scorch Lacrimosa's Chaos DoT plus Scorch itself give 50% DoT bonus in a separate multiplier. |
+| Reason | For the other two slots: short on burst, bring a quick-starting sub-DPS such as Hotori, Jiuyuan or Daffodill at Awakening 1; short on survival, a shield or damage reduction such as Fadia; for a higher ceiling, a buffer such as Haniel. |
+| Tip | In this team Hotori is a direct-damage sub-DPS: only the opener uses her Skill to record, and every later round she just uses her Ultimate for burst. |
+
+### Lacrimosa as the only DPS
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Lacrimosa | E (copied monster skill) |  |
+| 2 | Sakiri | Q → E |  |
+| 3 | Haniel | Q → E |  |
+| 4 | Adler | Q → E |  |
+| 5 | Lacrimosa | Q → left click → E → left click → left click → E (copied monster skill) | Basic Attacks when nothing is ready; once the copied skill is back, do one more Basic Attack string before casting it, then swap to Sakiri through the full Esper Cycle |
+| 6 | Sakiri | E |  |
+| 7 | Haniel | Q → E | Ultimate if ready, otherwise Skill |
+| 8 | Adler | Q → E | Ultimate if ready, otherwise Skill |
+| 9 | Sakiri | left click → Q | if her energy is short, Basic Attack on the field until it is full |
+| Note |  |  | melee mode, no swap combos; the round ends when Sakiri's Ultimate ends |
+
+#### Advanced
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Adler | E | shield and DoT |
+| 2 | Haniel | E | her Ultimate too if ready |
+| 3 | Sakiri | Q → E |  |
+| 4 | Lacrimosa | left click ×4 | starts her time on the field, built around the first four ranged Basic Attacks |
+| Note |  |  | no fixed loop after the opener |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | When Jiuyuan and Hotori both go to a Blossom team, or no other sub-DPS is built, use the solo-DPS team, again with Sakiri. |
+| Reason | Haniel adds off-field damage and buffs, and with Sakiri already on Speedy Hedgehog she takes a damage set; Adler's shield adds margin for error, and his own DoT lifts Sakiri's passive bonus to 75%. |
+| Tip | Allies use whatever is ready; Lacrimosa stays on the field with Basic Attacks and whatever else is up, and allies' Ultimates cover her animations where possible. |
+| Reason | Without Sakiri, a direct-damage character such as Chiz can fill in: not for any synergy, only because the roster is small for now. |
+| Tip | When the copied skill comes back, do one more Basic Attack string first (two if time allows): Sakiri's Ultimate buff and cooldown are 20 s, the copied skill returns in 15 s, so casting at once breaks the timing. |
+| Tip | In the advanced play, weave in her Ultimate and Skill whenever ready; when the fifth Basic Attack is about to come out, break the string with a dodge, Skill or Ultimate. |
+| Tip | Give the Esper Cycle to Sakiri first, or to Haniel if the enemy already has Scorch; when an ally's portrait shows a ready Ultimate, swap after the first four ranged Basic Attacks, use it, then return to Lacrimosa. |
 
 ## Pulls and Awakenings
 
@@ -51,33 +137,6 @@ sources:
 | Awakening 6 (Morning Spell) | about +5.5% per rotation | the extra Esper Cycle computed as a max-level Nova with the team's supports fully built for Esper Cycles; it also speeds up the team's start, such as triggering Diabolos's RES shred earlier |
 | Resonance 3: The Heart's Drowsy Flames | about +8% | the +1 skill levels unlocked at 3 Awakenings in total, alone, against Awakening 0 |
 | Resonance 6: Lullaby | about +10.7% | the 20% DEF ignore unlocked at 6 Awakenings in total, alone, against Awakening 0 |
-
-## Teams and rotations
-
-### High-ceiling burst team
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1BNGS6KEXm/) |
-| --- | --- |
-| Rotation | Hotori: Skill (starts recording); Lacrimosa: copied monster skill; Jiuyuan: Skill; Sakiri: Ultimate → Skill; Jiuyuan: Ultimate → hold Basic Attack; Lacrimosa: Ultimate → Basic Attack → Skill → Basic Attack → copied monster skill (Basic Attacks while nothing is ready; once the Esper Cycle gauge is full, cast the copied skill and swap straight to Sakiri to set off the Esper Cycle); Sakiri: Skill; Jiuyuan: Skill; Hotori: Ultimate → Basic Attack ×11 (her Ultimate replays the recorded skills); Jiuyuan: Ultimate → hold Basic Attack; Sakiri: Ultimate (if her energy is short, Basic Attack until it is full). melee mode, no swap combos; after Sakiri's Ultimate ends, back to Lacrimosa for the next round; from then on Hotori records nothing and just uses her Ultimate |
-| Rotation | Advanced: Hotori: Skill (starts recording); Lacrimosa: Skill; Jiuyuan: Skill; Sakiri: Ultimate → Skill; Lacrimosa: Basic Attack ×4 → Ultimate → Basic Attack ×4 → Skill; Lacrimosa: Basic Attack ×4 → dodge → Basic Attack ×4 → dodge → Basic Attack ×4 → Skill (loop four Basic Attacks and a dodge until her Skill is nearly ready, add one or two more loops, then cast it and swap to Sakiri through the Esper Cycle); Sakiri: Ultimate → Skill; Jiuyuan: Ultimate → hold Basic Attack; Hotori: Ultimate → Basic Attack ×11 (her Ultimate replays the recorded skills); Jiuyuan: Skill; Lacrimosa: Basic Attack ×4 → Ultimate (back to the start of the loop). switch Lacrimosa to ranged mode before the fight; over 25% more damage than the basic rotation |
-| Reason | There is no need to force a Discord team: Daffodill is the only Discord character for now. |
-| Reason | Sakiri comes first: she is the most versatile 5-star support, and her passive pairs with Lacrimosa, since under Scorch Lacrimosa's Chaos DoT plus Scorch itself give 50% DoT bonus in a separate multiplier. |
-| Reason | For the other two slots: short on burst, bring a quick-starting sub-DPS such as Hotori, Jiuyuan or Daffodill at Awakening 1; short on survival, a shield or damage reduction such as Fadia; for a higher ceiling, a buffer such as Haniel. |
-| Tip | In this team Hotori is a direct-damage sub-DPS: only the opener uses her Skill to record, and every later round she just uses her Ultimate for burst. |
-
-### Lacrimosa as the only DPS
-
-|  | 叫我棉被, 零号攻略组 |
-| --- | --- |
-| Rotation | Lacrimosa: copied monster skill; Sakiri: Ultimate → Skill; Haniel: Ultimate → Skill; Adler: Ultimate → Skill; Lacrimosa: Ultimate → Basic Attack → Skill → Basic Attack → Basic Attack → copied monster skill (Basic Attacks when nothing is ready; once the copied skill is back, do one more Basic Attack string before casting it, then swap to Sakiri through the full Esper Cycle); Sakiri: Skill; Haniel: Ultimate → Skill (Ultimate if ready, otherwise Skill); Adler: Ultimate → Skill (Ultimate if ready, otherwise Skill); Sakiri: Basic Attack → Ultimate (if her energy is short, Basic Attack on the field until it is full). melee mode, no swap combos; the round ends when Sakiri's Ultimate ends |
-| Rotation | Advanced: Adler: Skill (shield and DoT); Haniel: Skill (her Ultimate too if ready); Sakiri: Ultimate → Skill; Lacrimosa: Basic Attack ×4 (starts her time on the field, built around the first four ranged Basic Attacks). no fixed loop after the opener |
-| Reason | When Jiuyuan and Hotori both go to a Blossom team, or no other sub-DPS is built, use the solo-DPS team, again with Sakiri. |
-| Reason | Haniel adds off-field damage and buffs, and with Sakiri already on Speedy Hedgehog she takes a damage set; Adler's shield adds margin for error, and his own DoT lifts Sakiri's passive bonus to 75%. |
-| Tip | Allies use whatever is ready; Lacrimosa stays on the field with Basic Attacks and whatever else is up, and allies' Ultimates cover her animations where possible. |
-| Reason | Without Sakiri, a direct-damage character such as Chiz can fill in: not for any synergy, only because the roster is small for now. |
-| Tip | When the copied skill comes back, do one more Basic Attack string first (two if time allows): Sakiri's Ultimate buff and cooldown are 20 s, the copied skill returns in 15 s, so casting at once breaks the timing. |
-| Tip | In the advanced play, weave in her Ultimate and Skill whenever ready; when the fifth Basic Attack is about to come out, break the string with a dodge, Skill or Ultimate. |
-| Tip | Give the Esper Cycle to Sakiri first, or to Haniel if the enemy already has Scorch; when an ally's portrait shows a ready Ultimate, swap after the first four ranged Basic Attacks, use it, then return to Lacrimosa. |
 
 ## Arcs and cartridges
 

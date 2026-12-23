@@ -92,6 +92,7 @@ The numbers 1 to 4 are the places in the team, top to bottom beside the portrait
 | --- | --- | --- | --- |
 | Redirect Skill | Its cooldown is over | The E icon is bright; a number on it is the seconds left to wait | E |
 | Ultimate | Ultimate Energy is at its maximum and the cooldown is over; damage dealt to enemies builds the energy. [Hotori](/characters/hotori/)'s needs neither, and [Shinku](/characters/shinku/)'s spends Defiant Spirit instead of energy | The Q icon is lit inside a full ring; a number on it is the seconds of cooldown left | Q |
+| Second stage of the Ultimate | [Akane Rin](/characters/akane-rin/): from 4 seconds after the first stage and within 20 seconds of it. [Blackbird](/characters/blackbird/): any time while transformed | The Q icon alone counts, not a full ring: Akane Rin's changes from rainbow to dark, Blackbird's stays lit while her ring runs down | Q |
 | Support Skill | The active character's Cycle Energy is full, and the teammate can form an [Esper Cycle](/systems/esper-cycles/) with that character | The teammate's portrait pulses, with sparks around it | That teammate's number key |
 
 ## When to switch characters
@@ -197,6 +198,7 @@ Letters are pressed from left to right, one press for each letter: EEAAAE is E, 
 | E, 技能, 变轨 | Redirect Skill | E |
 | E1, E2, E3 | The first, second, third Skill of a character with a chain, such as Elyms | E each time |
 | 强化E, Enhanced Skill | The stronger Skill that a character's own condition unlocks | E |
+| 怪物技能, copied monster skill | The technique that [Lacrimosa](/characters/lacrimosa/) has learned, in place of her Skill | E |
 | Q, 大招, 开大 | Ultimate | Q |
 | Q1, Q2, 一段大招, 二段大招 | The first and the second part of the Ultimate | Q, and Q again later |
 | 闪避 | Dodge | Right click or Left Shift |

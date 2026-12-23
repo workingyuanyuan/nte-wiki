@@ -26,14 +26,6 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
   - title: 'nanoka.cc game data 1.5.4, enemy files in Korean (DEF and RES by level; example: Empty Shell)'
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
-  - title: 'nanoka.cc game data 1.5.4, enemy files in English (DEF and RES by level; example: Empty Shell)'
-    url: https://static.nanoka.cc/nte/1.5.4/en/monster/mon_020_BP.json
-  - title: 'nanoka.cc game data 1.5.4, enemy files in Chinese (DEF and RES by level; example: Empty Shell)'
-    url: https://static.nanoka.cc/nte/1.5.4/zh/monster/mon_020_BP.json
-  - title: 'nanoka.cc game data 1.5.4, enemy files in Japanese (DEF and RES by level; example: Empty Shell)'
-    url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
-  - title: 'nanoka.cc game data 1.5.4, enemy files in Korean (DEF and RES by level; example: Empty Shell)'
-    url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
   - title: NTE_Assets, game text (Localization/en, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets, game text (Localization/zh-Hant, commit c457cb6, game version 1.5.4)

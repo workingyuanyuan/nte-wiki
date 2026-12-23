@@ -31,7 +31,64 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Blossom team
+
+#### Four-member team with Sakiri
+
+|  | Character | Keys (PC) | When and how ([叫我棉被](https://www.bilibili.com/video/BV1ybo8BPEpx/)) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | Q → E | hold the Skill to group enemies |
+| 2 | Jiuyuan | Q → E → hold left click | once the bullets increase, hold Basic Attack until they run out |
+| 3 | Esper Zero | Q → E | fills the Esper Cycle |
+| 4 | Nanally | E → Q → left click | keep attacking until the Skill buff ends and the Esper Cycle is full |
+| Note |  |  | then back to Sakiri to close the loop; if an Ultimate is not charged, attack until it lights up |
+
+|  | 叫我棉被 |
+| --- | --- |
+| Reason | Blossom and Hexed are the usual picks: Charge needs too many attributes and is hard to trigger in this version; Nanally's Passive adds Vita Pistils, so a Blossom team comes first. |
+| Reason | Esper Zero fills the Esper Cycle with one Skill, so Nanally gets Blossom fast; Jiuyuan's Passive adds Vita Pistils, the Skill groups enemies, and as sub-DPS adds damage. |
+| Reason | Sakiri sets off Hexed follow-ups with Nanally, gives strong buffs, groups and controls enemies, and generates plenty of Ultimate energy, easing Nanally's energy needs. |
+| Tip | Nanally stays on the field longest and faces the most danger in the team, so watch your dodges. |
+| Reason | In harsh content, Sakiri can give way to the 4-star survival pick Adler or Edgar, who only need their Ultimate and Skill before swapping out. |
+| Reason | Haniel can also replace Sakiri, likewise adding ATK. |
+
+### Nanally, Sakiri, Esper Zero, Edgar/Adler
+
+#### Sakiri and Esper Zero plus a survival pick
+
+|  | Character | Keys (PC) | When and how (叫我棉被) |
+| --- | --- | --- | --- |
+| 1 | Adler | Q → E | or Edgar |
+| 2 | Sakiri | Q → E |  |
+| Note |  |  | then Esper Zero, then Nanally, then back to the survival pick |
+
+|  | 叫我棉被 |
+| --- | --- |
+| Tip | The 4-star characters need little investment. |
+
+### Nanally, Hathor, Sakiri, Esper Zero
+
+#### Charge team with Hathor
+
+|  | Character | Keys (PC) | When and how (叫我棉被) |
+| --- | --- | --- | --- |
+| 1 | Sakiri | Q → E | hold the Skill to group enemies |
+| 2 | Hathor | E → Q → E ×3 | hold the Skill and take hits; release for the counter at 6 feathers; the Esper Cycle is then about 3/4 full: swap out if energy is fine, or attack one more string to fill it |
+| 3 | Esper Zero | Q → E |  |
+| 4 | Nanally | E → Q → left click | enters by Esper Cycle; attack until the Esper Cycle is full |
+| Note |  |  | then back to Sakiri |
+
+|  | 叫我棉被 |
+| --- | --- |
+| Reason | Without Jiuyuan but with Hathor from the standard banner, try a Charge team: Hathor's repeated Skills generate lots of energy, a full Esper Cycle also sets off Charge and Remora to ease the team's energy, and Hathor controls enemies and raises the team's CRIT. |
 
 ## Pulls and Awakenings
 
@@ -50,34 +107,6 @@ sources:
 | Awakening 6 (Because We're Family) | very little gain in combat | the Skill effect lasts 15 s, but the original 12 s already covers the rotation; outside combat it lasts 20 s, handy for open-world exploration (not rated) |
 | Resonance 3: Colucci Secrets - Part 1 | equivalent to +8% multiplier | Basic Attack, Skill and Ultimate +1 level |
 | Resonance 6: Colucci Secrets - Part 2 | a modest effect | a permanent 15% DMG bonus |
-
-## Teams and rotations
-
-### Blossom team
-
-|  | [叫我棉被](https://www.bilibili.com/video/BV1ybo8BPEpx/) |
-| --- | --- |
-| Rotation | four-member team with Sakiri: Sakiri: Ultimate → Skill (hold the Skill to group enemies); Jiuyuan: Ultimate → Skill → hold Basic Attack (once the bullets increase, hold Basic Attack until they run out); Esper Zero: Ultimate → Skill (fills the Esper Cycle); Nanally: Skill → Ultimate → Basic Attack (keep attacking until the Skill buff ends and the Esper Cycle is full). then back to Sakiri to close the loop; if an Ultimate is not charged, attack until it lights up |
-| Reason | Blossom and Hexed are the usual picks: Charge needs too many attributes and is hard to trigger in this version; Nanally's Passive adds Vita Pistils, so a Blossom team comes first. |
-| Reason | Esper Zero fills the Esper Cycle with one Skill, so Nanally gets Blossom fast; Jiuyuan's Passive adds Vita Pistils, the Skill groups enemies, and as sub-DPS adds damage. |
-| Reason | Sakiri sets off Hexed follow-ups with Nanally, gives strong buffs, groups and controls enemies, and generates plenty of Ultimate energy, easing Nanally's energy needs. |
-| Tip | Nanally stays on the field longest and faces the most danger in the team, so watch your dodges. |
-| Reason | In harsh content, Sakiri can give way to the 4-star survival pick Adler or Edgar, who only need their Ultimate and Skill before swapping out. |
-| Reason | Haniel can also replace Sakiri, likewise adding ATK. |
-
-### Nanally, Sakiri, Esper Zero, Edgar/Adler
-
-|  | 叫我棉被 |
-| --- | --- |
-| Rotation | Sakiri and Esper Zero plus a survival pick: Adler: Ultimate → Skill (or Edgar); Sakiri: Ultimate → Skill. then Esper Zero, then Nanally, then back to the survival pick |
-| Tip | The 4-star characters need little investment. |
-
-### Nanally, Hathor, Sakiri, Esper Zero
-
-|  | 叫我棉被 |
-| --- | --- |
-| Rotation | Charge team with Hathor: Sakiri: Ultimate → Skill (hold the Skill to group enemies); Hathor: Skill → Ultimate → Skill ×3 (hold the Skill and take hits; release for the counter at 6 feathers; the Esper Cycle is then about 3/4 full: swap out if energy is fine, or attack one more string to fill it); Esper Zero: Ultimate → Skill; Nanally: Skill → Ultimate → Basic Attack (enters by Esper Cycle; attack until the Esper Cycle is full). then back to Sakiri |
-| Reason | Without Jiuyuan but with Hathor from the standard banner, try a Charge team: Hathor's repeated Skills generate lots of energy, a full Esper Cycle also sets off Charge and Remora to ease the team's energy, and Hathor controls enemies and raises the team's CRIT. |
 
 ## Arcs and cartridges
 

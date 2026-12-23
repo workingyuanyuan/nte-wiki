@@ -31,7 +31,74 @@ sources:
 | PlayStation | □ | Hold □ | R2 | △ | R1 | D-pad up, right, down, left |
 | Xbox | X | Hold X | RT | Y | RB | D-pad up, right, down, left |
 
-"Character: actions" is that character's number key (their place in the team; not needed when they are already on the field), then the actions from left to right; ×3 is the same key three times, each time the action is ready, and a count in the parentheses after a step repeats it as well. A Support Skill is the number key while that character's portrait pulses; when a step says that the character enters with it, the step's own actions follow. An Enhanced Skill is E as well. In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E. Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+- At each step press the character's number key first (their place in the team; not needed when they are already on the field), then the keys from left to right. ×3 is the same key three times, each time the action is ready.
+- E can be pressed when its icon is lit, Q when its icon is lit inside a full ring; the second stage of an Ultimate needs the lit icon only. A number on an icon is the seconds left. A key is tapped unless it says hold.
+- A Support Skill is the number key while that character's portrait pulses. When a step says that the character enters with it, the step's own keys follow.
+- In abbreviations each letter is one press (E Skill, A Basic Attack, Z held Basic Attack, Q Ultimate): EEAAAE is E, E, left click three times, E.
+- Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
+
+## Teams and rotations
+
+### Blackbird as main DPS
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1DaaF6AEay/)) |
+| --- | --- | --- | --- |
+| 1 | Blackbird | E | fills Malice together with the 20 she starts the battle with |
+| 2 | Skia | Q | the instant Esper Cycle sets off Stain first |
+| 3 | Lacrimosa | E (copied monster skill) | copy Black Tome against groups |
+| 4 | Sakiri | Q → E |  |
+| 5 | Lacrimosa | Q |  |
+| 6 | Blackbird | Q → left click ×5 → E (Enhanced Skill) → left click ×5 → E (Enhanced Skill) → left click ×5 → E (Enhanced Skill) | once transformed, the Enhanced Skill after each fifth hit, three sets |
+| 7 | Skia | swap in only | with the Esper Cycle gauge full, to refresh Stain |
+| 8 | Blackbird | Q → E | second-stage Ultimate to leave the transformation, then her normal Skill for the next instant Esper Cycle |
+| 9 | Lacrimosa | E | sets off Nova; Skill if ready |
+| 10 | Blackbird | left click ×5 | one normal Basic Attack set for the remaining 20 Malice |
+| 11 | Sakiri | Q → E |  |
+| Note |  |  | add Lacrimosa's Ultimate if it is charged, skip it if not, then Blackbird's Ultimate starts the next round; Daffodill as the Chaos teammate works the same way |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | The key is Blackbird's two Esper Cycles per rotation, the instant one from her normal Skill and one built on the field, setting off Nova and Stain; at Awakening 0 she still needs 20 Malice each loop, so after Nova go back to her for a normal Basic Attack set. |
+| Tip | During Blackbird's Enhanced Skill, hold Basic Attack for a multi-hit attack, then tap Basic Attack to start straight from the third hit, saving a little time. |
+
+### Blackbird as sub-DPS 1
+
+#### With the signature Arc, Ultimate stages split
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Blackbird | E |  |
+| 2 | Chaos | swap in only | the instant Esper Cycle sets off Stain |
+| 3 | Sakiri | Q → E |  |
+| 4 | Iroi | E → Q → hold left click |  |
+| 5 | Blackbird | Q → left click → E (Enhanced Skill) | first-stage Ultimate; start tapping Basic Attack while airborne |
+| 6 | Chaos | Q → left click → hold left click → left click → hold left click | keep tapping Basic Attack and hold it whenever the energy is full, twice in all |
+| 7 | Blackbird | Q → E | back through the Esper Cycle; the second stage triggers Crime and Punishment's CRIT DMG again; her normal Skill's instant Esper Cycle to Chaos refreshes Stain |
+| Note |  |  | then Sakiri and Iroi renew their buffs in the same order and the next round begins |
+
+|  | 叫我棉被, 零号攻略组 |
+| --- | --- |
+| Reason | Chaos and Blackbird are the core, and the other two slots take general supports such as Linko, Iroi, Haniel or Sakiri; with Blackbird's generous numbers, two supports lift the team more than Esper Zero and Hathor do. |
+| Reason | Without the signature Arc, or when damage is already more than enough, the basic rotation is close to the main-DPS one; with the signature Arc and a higher ceiling in mind, splitting her two Ultimate stages is strongly recommended. |
+| Reason | Why split the Ultimate: the CRIT DMG from Crime and Punishment lasts 15 s and both stages trigger it; after the first stage Blackbird's Basic Attack set and Enhanced Skill take about 2 s and Chaos's rotation about 12 s, so both fit in 15 s, and the second stage on return both uses that buff and triggers it again, wasting less overlap. |
+| Reason | Even if the CRIT DMG buff runs out before the second stage, the advanced rotation still beats the basic one: in the basic one you wait for the Enhanced Skill to land before the second stage so as not to cut it off, while in the advanced one you swap right after it and she still finishes it, a rotation 1 s shorter. |
+
+### Blackbird as sub-DPS 2
+
+#### With the signature Arc, Ultimate stages split
+
+|  | Character | Keys (PC) | When and how (叫我棉被, 零号攻略组) |
+| --- | --- | --- | --- |
+| 1 | Blackbird | E |  |
+| 2 | Chaos | swap in only | the instant Esper Cycle sets off Stain |
+| 3 | Esper Zero | Q → E | then on to Hathor through the Esper Cycle |
+| 4 | Hathor | Q → E |  |
+| 5 | Blackbird | Q → left click → E (Enhanced Skill) | first-stage Ultimate |
+| 6 | Chaos | Q → left click → hold left click → left click → hold left click | hold Basic Attack whenever the energy is full, twice in all |
+| 7 | Blackbird | Q | back through the Esper Cycle; the second stage finishes |
+| Note |  |  | close to the general-support team, with the buff phase replaced by Esper Zero passing the Esper Cycle to Hathor |
 
 ## Pulls and Awakenings
 
@@ -49,32 +116,6 @@ sources:
 | Awakening 6 (Mortal Coil) | about +12.8% to Blackbird's own damage | from the 25% Psyche DMG bonus for 25 s after her Ultimate; the 4 Malice per coordinated attack in her normal form overlaps with the Malice that Resonance 3 gives on her Ultimate, so it is only a bonus |
 | Resonance 3: Atonement Unveiled | about +19.1% overall to Blackbird's own damage | the Resonance's own gain: skill levels +1 alone about 8.2%; +100% first-stage and +50% second-stage Ultimate multipliers alone about 10.1%; the 20 Malice on her Ultimate adds nothing if she already opens it with full Malice |
 | Resonance 6: When the Stars Mourn | about +8.8% to Blackbird's own damage | while Blackbird is in the team, the whole team has +30% CRIT DMG; each ally's gain depends on their own stats |
-
-## Teams and rotations
-
-### Blackbird as main DPS
-
-|  | [叫我棉被, 零号攻略组](https://www.bilibili.com/video/BV1DaaF6AEay/) |
-| --- | --- |
-| Rotation | Blackbird: Skill (fills Malice together with the 20 she starts the battle with); Skia: Ultimate (the instant Esper Cycle sets off Stain first); Lacrimosa: copied monster skill (copy Black Tome against groups); Sakiri: Ultimate → Skill; Lacrimosa: Ultimate; Blackbird: Ultimate → Basic Attack ×5 → Enhanced Skill → Basic Attack ×5 → Enhanced Skill → Basic Attack ×5 → Enhanced Skill (once transformed, the Enhanced Skill after each fifth hit, three sets; with the Esper Cycle gauge full, swap to Skia to refresh Stain); Blackbird: Ultimate → Skill (second-stage Ultimate to leave the transformation, then her normal Skill for the next instant Esper Cycle); Lacrimosa: Skill (sets off Nova; Skill if ready); Blackbird: Basic Attack ×5 (one normal Basic Attack set for the remaining 20 Malice); Sakiri: Ultimate → Skill. add Lacrimosa's Ultimate if it is charged, skip it if not, then Blackbird's Ultimate starts the next round; Daffodill as the Chaos teammate works the same way |
-| Reason | The key is Blackbird's two Esper Cycles per rotation, the instant one from her normal Skill and one built on the field, setting off Nova and Stain; at Awakening 0 she still needs 20 Malice each loop, so after Nova go back to her for a normal Basic Attack set. |
-| Tip | During Blackbird's Enhanced Skill, hold Basic Attack for a multi-hit attack, then tap Basic Attack to start straight from the third hit, saving a little time. |
-
-### Blackbird as sub-DPS 1
-
-|  | 叫我棉被, 零号攻略组 |
-| --- | --- |
-| Rotation | With the signature Arc, Ultimate stages split: Blackbird: Skill (then swap to Chaos, whose instant Esper Cycle sets off Stain); Sakiri: Ultimate → Skill; Iroi: Skill → Ultimate → hold Basic Attack; Blackbird: Ultimate → Basic Attack → Enhanced Skill (first-stage Ultimate; start tapping Basic Attack while airborne); Chaos: Ultimate → Basic Attack → hold Basic Attack → Basic Attack → hold Basic Attack (keep tapping Basic Attack and hold it whenever the energy is full, twice in all); Blackbird: Ultimate → Skill (back through the Esper Cycle; the second stage triggers Crime and Punishment's CRIT DMG again; her normal Skill's instant Esper Cycle to Chaos refreshes Stain). then Sakiri and Iroi renew their buffs in the same order and the next round begins |
-| Reason | Chaos and Blackbird are the core, and the other two slots take general supports such as Linko, Iroi, Haniel or Sakiri; with Blackbird's generous numbers, two supports lift the team more than Esper Zero and Hathor do. |
-| Reason | Without the signature Arc, or when damage is already more than enough, the basic rotation is close to the main-DPS one; with the signature Arc and a higher ceiling in mind, splitting her two Ultimate stages is strongly recommended. |
-| Reason | Why split the Ultimate: the CRIT DMG from Crime and Punishment lasts 15 s and both stages trigger it; after the first stage Blackbird's Basic Attack set and Enhanced Skill take about 2 s and Chaos's rotation about 12 s, so both fit in 15 s, and the second stage on return both uses that buff and triggers it again, wasting less overlap. |
-| Reason | Even if the CRIT DMG buff runs out before the second stage, the advanced rotation still beats the basic one: in the basic one you wait for the Enhanced Skill to land before the second stage so as not to cut it off, while in the advanced one you swap right after it and she still finishes it, a rotation 1 s shorter. |
-
-### Blackbird as sub-DPS 2
-
-|  | 叫我棉被, 零号攻略组 |
-| --- | --- |
-| Rotation | With the signature Arc, Ultimate stages split: Blackbird: Skill (then swap to Chaos, whose instant Esper Cycle sets off Stain); Esper Zero: Ultimate → Skill (then on to Hathor through the Esper Cycle); Hathor: Ultimate → Skill; Blackbird: Ultimate → Basic Attack → Enhanced Skill (first-stage Ultimate); Chaos: Ultimate → Basic Attack → hold Basic Attack → Basic Attack → hold Basic Attack (hold Basic Attack whenever the energy is full, twice in all); Blackbird: Ultimate (back through the Esper Cycle; the second stage finishes). close to the general-support team, with the buff phase replaced by Esper Zero passing the Esper Cycle to Hathor |
 
 ## Arcs and cartridges
 
