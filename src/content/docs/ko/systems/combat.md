@@ -26,14 +26,6 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
   - title: 'nanoka.cc 게임 데이터 1.5.4, 한국어 적 파일(레벨별 방어력과 저항, 예: 텅 빈 갑옷)'
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
-  - title: 'nanoka.cc 게임 데이터 1.5.4, 영어 적 파일(레벨별 방어력과 저항, 예: 텅 빈 갑옷)'
-    url: https://static.nanoka.cc/nte/1.5.4/en/monster/mon_020_BP.json
-  - title: 'nanoka.cc 게임 데이터 1.5.4, 중국어 적 파일(레벨별 방어력과 저항, 예: 텅 빈 갑옷)'
-    url: https://static.nanoka.cc/nte/1.5.4/zh/monster/mon_020_BP.json
-  - title: 'nanoka.cc 게임 데이터 1.5.4, 일본어 적 파일(레벨별 방어력과 저항, 예: 텅 빈 갑옷)'
-    url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
-  - title: 'nanoka.cc 게임 데이터 1.5.4, 한국어 적 파일(레벨별 방어력과 저항, 예: 텅 빈 갑옷)'
-    url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
   - title: NTE_Assets, 게임 텍스트(Localization/en, 커밋 c457cb6, 게임 버전 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets, 게임 텍스트(Localization/zh-Hant, 커밋 c457cb6, 게임 버전 1.5.4)

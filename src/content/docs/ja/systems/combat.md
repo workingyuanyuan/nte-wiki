@@ -26,14 +26,6 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
   - title: nanoka.ccのゲームデータ1.5.4、韓国語の敵ファイル（レベルごとの防御力と耐性、例：空骸甲）
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
-  - title: nanoka.ccのゲームデータ1.5.4、英語の敵ファイル（レベルごとの防御力と耐性、例：空骸甲）
-    url: https://static.nanoka.cc/nte/1.5.4/en/monster/mon_020_BP.json
-  - title: nanoka.ccのゲームデータ1.5.4、中国語の敵ファイル（レベルごとの防御力と耐性、例：空骸甲）
-    url: https://static.nanoka.cc/nte/1.5.4/zh/monster/mon_020_BP.json
-  - title: nanoka.ccのゲームデータ1.5.4、日本語の敵ファイル（レベルごとの防御力と耐性、例：空骸甲）
-    url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
-  - title: nanoka.ccのゲームデータ1.5.4、韓国語の敵ファイル（レベルごとの防御力と耐性、例：空骸甲）
-    url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
   - title: NTE_Assets、ゲーム内テキスト（Localization/en、コミットc457cb6、ゲームバージョン1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets、ゲーム内テキスト（Localization/zh-Hant、コミットc457cb6、ゲームバージョン1.5.4）

@@ -26,14 +26,6 @@ sources:
     url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
   - title: nanoka.cc 游戏资料 1.5.4，敌人档案（韩文：各等级的防御力与抗性，例：空铠甲）
     url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
-  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（英文：各等级的防御力与抗性，例：空铠甲）
-    url: https://static.nanoka.cc/nte/1.5.4/en/monster/mon_020_BP.json
-  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（中文：各等级的防御力与抗性，例：空铠甲）
-    url: https://static.nanoka.cc/nte/1.5.4/zh/monster/mon_020_BP.json
-  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（日文：各等级的防御力与抗性，例：空铠甲）
-    url: https://static.nanoka.cc/nte/1.5.4/ja/monster/mon_020_BP.json
-  - title: nanoka.cc 游戏资料 1.5.4，敌人档案（韩文：各等级的防御力与抗性，例：空铠甲）
-    url: https://static.nanoka.cc/nte/1.5.4/ko/monster/mon_020_BP.json
   - title: NTE_Assets，游戏文字（Localization/en，commit c457cb6，游戏版本 1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets，游戏文字（Localization/zh-Hant，commit c457cb6，游戏版本 1.5.4）
