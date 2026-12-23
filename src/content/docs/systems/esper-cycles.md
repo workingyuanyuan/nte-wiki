@@ -48,7 +48,7 @@ The six attributes sit on a ring in this order: Cosmos, Anima, Incantation, Chao
 
 When the Cycle gauge is full and the player switches to a character whose attribute borders the one on the field, the incoming character makes an Entry Attack and the gauge of the character who leaves is emptied. The reaction takes effect on the enemies that the Entry Attack hits (game text).
 
-The gauge holds 100.[^1] Most hits of Basic Attacks, Redirect Skills, Plunge Attacks and Critical Ripostes fill it, each by a fixed amount. Support Skills and Ultimates do not, except [Linko](/characters/linko/)'s own Synced Strike and some Ultimate hits of [Elyms](/characters/elyms/), [Fadia](/characters/fadia/) and [Shinku](/characters/shinku/) (game data). The Redirect Skill of a character with the role tag "Instant Cycle" gives all 100 at once.[^1]
+The gauge holds 100.[^1] Most hits of Basic Attacks, Redirect Skills, Plunge Attacks and Critical Ripostes fill it, each by a fixed amount. Support Skills and Ultimates do not, except [Linko](/characters/linko/)'s own Synced Strike and some Ultimate hits of [Elyms](/characters/elyms/), [Fadia](/characters/fadia/) and [Shinku](/characters/shinku/) (game data). Characters with the role tag "Instant Cycle" have a Redirect Skill that gives all 100 at once,[^1] though not every form of it does: of those of Elyms, only The Ones Who Left (game text).
 
 ## Reactions
 

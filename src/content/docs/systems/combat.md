@@ -68,6 +68,8 @@ sources:
     url: https://www.bilibili.com/video/BV1BNGS6KEXm/
   - title: 叫我棉被 and 零号攻略组, Linko guide video, Bilibili, in Simplified Chinese (2026-09-03)
     url: https://www.bilibili.com/video/BV19rtS6vEg7/
+  - title: 叫我棉被 and 零号攻略组, Zankou guide video, Bilibili, in Simplified Chinese (2026-08-13)
+    url: https://www.bilibili.com/video/BV1ksg76LETE/
 ---
 
 ## Damage
@@ -87,7 +89,7 @@ Game text is wording that the game shows. Game data is a value read from the gam
 | Crit | A critical hit multiplies damage by 1 + CRIT DMG. The average over many hits is 1 + CRIT Rate × CRIT DMG | Player test[^1] |
 | DEF | (600 + 6 × attacker level) ÷ (target DEF + 600 + 6 × attacker level) | Player test[^1][^2] |
 | RES | 1 − RES, for RES from 0% to 60%; above and below that range the curve is less steep | Player test[^1][^2] |
-| Independent | Effects that multiply on their own: two 10% effects give 1.1 × 1.1 = 1.21, not 1.2. Among them are Stain, [Sakiri](/characters/sakiri/)'s Scorch passive and the bonus that [Adler](/characters/adler/)'s Redirect Skill gets from Karma. Skill texts rarely mark them; one that does says "Final DMG" | Player test[^1][^2] |
+| Independent | Effects that multiply on their own: two 10% effects give 1.1 × 1.1 = 1.21, not 1.2. Stain is one. Final DMG is another: [Sakiri](/characters/sakiri/)'s Scorch passive and the bonus that [Adler](/characters/adler/)'s Redirect Skill gets from Karma both belong to it and add up inside it.[^1] Skill texts rarely call a bonus Final DMG | Player test[^1][^2]; Game text for the name |
 
 ## Enemy DEF
 
@@ -145,7 +147,7 @@ RES reduction on the enemy and RES ignore on the attacker add up, and both are s
 - Every hit has one skill type, follow-up attacks included (game data). All hits of the Underboss that [Nanally](/characters/nanally/) summons are Basic Attack hits, those of its Redirect Skill and Support Skill moves too, and give no Ultimate Energy, Cycle gauge or Break.
 - [Linko](/characters/linko/)'s Synced Strike is a Support Skill whose damage counts as Follow-up Attack DMG. It uses Linko's stats and her Support Skill level, whoever strikes (game text).
 - The DoT hits with the fixed 50% CRIT Rate are Scorch, [Lacrimosa](/characters/lacrimosa/)'s Nightmare, the DoT of [Adler](/characters/adler/)'s Redirect Skill, the DoT of [Baicang](/characters/baicang/)'s Ultimate and the two DoTs of [Zankou](/characters/zankou/) (game data). More CRIT Rate does nothing for them; CRIT DMG does.
-- The bonus damage that [Chiz](/characters/chiz/)'s Redirect Skills deal from Grains cannot crit (game text).
+- The bonus damage that [Chiz](/characters/chiz/)'s Redirect Skills deal from Grains cannot crit, except that the first Grain Settlement in Grain Market always does (game text). It is an amount per Grain × the number of Grains instead of skill multiplier × scaling stat, so ATK does not raise it.[^1]
 - Lacrimosa, Adler, Baicang and Zankou carry the role tag "DoT". A skill that hurts every second is not DoT by that alone:[^2] [Jiuyuan](/characters/jiuyuan/)'s Lethal Rose Pact is not DoT.[^1]
 
 ## Worked example
@@ -188,7 +190,7 @@ Break Damage = level base × (1 + Break Intensity ÷ 300 + Break DMG bonus) × (
 | Level base | Grows with character level: 91 at Lv. 1, 3,603 at Lv. 80 | Game data |
 | Break Intensity | Raises only that character's own share | Game text |
 | Break Intensity ÷ 300 | Fits the bonus that the stats screen shows | Player test[^1] |
-| Break DMG bonus | From Daffodill's kit, and 300% for the whole party from [Zankou](/characters/zankou/)'s Awakening Bloom in Blood | Game text |
+| Break DMG bonus | From Daffodill's kit, and 300% for the whole party from [Zankou](/characters/zankou/)'s Awakening Bloom in Blood, added to Break Intensity ÷ 300 | Game text; Player test[^8] for the adding |
 | Break gauge maximum ÷ 3 | The enemy's original maximum: Daffodill's Discord enhancement, which lowers it for a time, makes Break come sooner without lowering this term | Player test[^1] |
 | DEF, RES | As for damage, with the character's own level and attribute | Player test[^1] |
 
@@ -238,3 +240,4 @@ While an Ultimate's animation plays, enemies' actions, timers, buff durations an
 [^5]: [叫我棉被, Nanally guide video, Bilibili, in Simplified Chinese (2026-04-23)](https://www.bilibili.com/video/BV1ybo8BPEpx/)
 [^6]: [叫我棉被 and 零号攻略组, Lacrimosa guide video, Bilibili, in Simplified Chinese (2026-05-28)](https://www.bilibili.com/video/BV1BNGS6KEXm/)
 [^7]: [叫我棉被 and 零号攻略组, Linko guide video, Bilibili, in Simplified Chinese (2026-09-03)](https://www.bilibili.com/video/BV19rtS6vEg7/)
+[^8]: [叫我棉被 and 零号攻略组, Zankou guide video, Bilibili, in Simplified Chinese (2026-08-13)](https://www.bilibili.com/video/BV1ksg76LETE/)
