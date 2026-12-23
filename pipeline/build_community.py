@@ -10,8 +10,9 @@ game's Simplified names.
 records/community/sources.json holds one record per guide video; records/community/claims.json one
 record per team and per character card of a guide's summary picture (一图流), and per piece of
 advice, with the id of the creator's comment under the video that carries it (`reply`) or the second
-of the video (`at`). A page links each source once per section, not each claim: the second stays in
-the records. A claim keeps the creator's own text in Simplified Chinese (arcs, stats, skill order, with the
+of the video (`at`); `also` lists the ids of the creator's further comments that the same piece of
+advice rests on. A page links each source once per section, not each claim: the second stays in the
+records. A claim keeps the creator's own text in Simplified Chinese (arcs, stats, skill order, with the
 creator's operators > ≈ = ≥ /), and every name in it must resolve here against the site's records:
 characters against the character pages, Arcs against records/arcs.json, cartridge sets and Exe
 (no page yet) against records/community/names.json. An unknown name stops the build.
@@ -413,7 +414,7 @@ def table(head, rows):
 def where(s, cs):
     """The one link of a section to a source: the creator's comment when every claim of the section
     comes from that comment, else the video. Each claim's second stays in the records only."""
-    replies = {c.get('reply') for c in cs}
+    replies = {r for c in cs for r in (c.get('reply'), *c.get('also', []))}
     return f"{s['url']}#reply{replies.pop()}" if len(replies) == 1 and None not in replies else s['url']
 
 
@@ -468,10 +469,18 @@ def main():
         return out
 
     def acts(do, lang):
-        """'大招>技能>普攻*2' -> the actions in order, in the page's language."""
+        """'大招>技能>普攻*2' -> the actions in order, in the page's language. Actions done as a group, one
+        after the other, stand in parentheses, with the number of times when the source gives one:
+        '大招>(普攻>强化技能)*5>大招*3', '技能>(普攻*4>技能)' (the step's note says until when)."""
         out = []
-        for w in do.split('>'):
+        for w in re.split(r'>(?![^()]*\))', do):
             w = w.strip()
+            m = re.fullmatch(r'\(([^()]+)\)(?:\*(\d+))?', w)
+            if m:
+                out.append(('（{}）' if lang in ZH else '({})').format(acts(m.group(1), lang)) + (f' ×{m.group(2)}' if m.group(2) else ''))
+                continue
+            if '(' in w or ')' in w:
+                raise SystemExit(f'records/community/claims.json: unbalanced or nested parentheses in {do!r}')
             m = re.fullmatch(r'(.+?)\*(\d+)', w)
             w, n = (m.group(1), m.group(2)) if m else (w, '')
             w = {'重击': '长按普攻'}.get(w, w)  # a heavy attack is Basic Attack held, for every character that has one
@@ -486,6 +495,8 @@ def main():
             raise SystemExit(f"records/community/claims.json: unknown source {c['source']}")
         if ('at' in c) == ('reply' in c):
             raise SystemExit(f'records/community/claims.json: a claim needs one of at, reply: {c}')
+        if 'also' in c and ('reply' not in c or not c['also'] or not all(isinstance(r, int) for r in c['also']) or c['reply'] in c['also']):
+            raise SystemExit(f'records/community/claims.json: also lists the ids of further comments beside reply: {c}')
         if c['kind'] == 'team':
             c['slugs'] = [[slug_of(n) for n in m] for m in c['members']]
         elif c['kind'] == 'build':

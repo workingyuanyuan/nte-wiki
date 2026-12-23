@@ -2,6 +2,17 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-23: attended review of the two unattended runs of 2026-12-21 and 2026-12-22 (pull request 25)
+
+- Scope: every claim the pull request adds, 120 at the start, 119 now (Iroi: 零号攻略组 `BV19DUhzJEhW`, 叮咣一顿炫 `BV11CmdzTEJy`; Zankou: 叮咣一顿炫 `BV1AfUezrEHE`, `BV1DnUWzdEZC`; Exe: 思考喵星人 `BV1wtymzvEpb`, `BV17QyyzHE8F`), in all five languages. Reviewed and corrected by Claude Opus 5.6, which wrote none of the claims, from the burned-in captions of every second of the six videos, the panels, the pinned pictures and the replies.
+- Generator: a rotation step in `pipeline/build_community.py` can repeat a group, `大招>(普攻>强化技能)*5>大招*3>大招`; an unbalanced or nested group stops the build. Shinku's opener and loop in 零号攻略组's Charge team now say what their note said. A claim can cite further replies (`also`). With the records as they were, the regenerated pages did not change.
+- First round of corrections, by the main agent: time words without a version, commands and "you", advice stated as the site's own, conditions the English dropped, `ignore the rest`, and reply claims that carried a statement from another reply.
+- Second-model check after it: four Claude Sonnet 5.6 agents, none a writer of a claim, read all 120 claims against the captions, frames, pinned pictures and replies: 99 right, 20 wrong, 1 unsure. All 21 were settled; the unsure one (`BV1DnUWzdEZC`, second 10, whose caption can be read more than one way) was removed. Typical faults: a dropped condition (the Iroi plug-in advice holds only once the pulls the creator puts first are assured), a hedge made firm ("probably five" selectors), a reason the creator does not give, a mode or enemy without the game's name.
+- Third check: two new Claude Sonnet 5.6 agents read the 62 claims whose record then differed from the pull request's first head: 58 right, 4 wrong (two in English only). Fixed, and the same agents read the changed claims again: all right but one time word in the Iroi plug-in advice, now bound to version 1.6 in the checker's wording. That last wording had no further check.
+- Added in the review: the creator's reply that the Exe Nova team without Blackbird is enough for a new player's early progression, beside the reply that does not recommend it without her.
+- Not checked: the audio (captions only); the Japanese and Korean wording by a native reader. Left as it was: 思考喵星人's reply 325156832384, whose subject the thread does not show, is not recorded; `linghao-shinku`, a guide taken earlier, still has the ungrouped steps 大招>普攻>技能>大招*3>大招 with a note.
+- Prose ledger: 170 units read by Claude Sonnet 5.6 (`claude -p`); none flagged.
+
 ## 2026-12-22: unattended guide watch, two Zankou guides (version 1.6) and two Exe guides (version 1.5) taken
 
 - Tools: agy answered; each video was transcribed by Gemini (through agy), one 60-second chunk at a time (captions, `[SCREEN]` lines); the last 20 s of `BV1DnUWzdEZC` were refused by the model and read from the burned-in captions on frames. The transcript was a lead only; frames at 1280 px every 2 s.

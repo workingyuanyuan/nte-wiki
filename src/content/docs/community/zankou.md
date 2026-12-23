@@ -19,22 +19,21 @@ sources:
 
 | Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1DnUWzdEZC/)) |
 | --- |
-| If the new mode stays permanent, he would play her at one Awakening or more. |
-| After playing the new mode he raises the priority of her first Awakening again; his reason: the more bosses she fights there, the more her one line-clearing strike deals, especially with six Awakenings. |
-| His card after playing the new mode: with Zankou and Daffodill, Zankou still your core main DPS and enough budget for later banners, none to one Awakening is strongly recommended; without her, pulling from none is still not recommended (a character's strength is not her current pull value). |
-| As long as you have Daffodill and Zankou leads one of your two strongest teams, take her from none to one Awakening without overthinking it; he puts this at SSS priority. |
-| Only in an extreme case, with resources really short and other must-have characters still to pull, should you give up her first Awakening for now. |
-| Her strength does not make her worth pulling from none to one Awakening: if you have her, add the first Awakening; if you do not, stay without her. |
+| After playing the new mode of version 1.6 the creator raises the priority of her first Awakening again, and remarks that the more bosses are fought there, the more her line-clearing strike deals, above all at six Awakenings. |
+| The creator's card after playing the new mode of version 1.6: with Zankou and Daffodill owned, Zankou still the core main DPS and enough budget for later banners, Awakening 0 to 1 is strongly recommended; without her, pulling her from scratch is still not recommended (a character's strength is not her current pull value). |
+| For any player who has Daffodill and whose Zankou team is one of their two strongest, the creator advises going from Awakening 0 to 1 without overthinking it, and puts this at SSS priority. |
+| The creator would give up her first Awakening only in an extreme case, such as resources being really short while other must-have characters still have to be pulled. |
+| The creator adds that her strength does not make it worth pulling her up to one Awakening for a player who does not have her: a player who has her adds the first Awakening, and a player who does not goes without. |
 
 ## Pulls and Awakenings
 
 | Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1AfUezrEHE/)) |
 | --- |
-| His summary card: starting from none, skip her; from none to one Awakening, only once the conditions are met; two to three, a priority; four to six, only with plentiful resources; five to six, a priority. |
-| His reason for calling her the best-supported main DPS: every player has had at least three standard-banner selectors (five for players since launch), so Daffodill is at two Awakenings or more; a player who must spend one selector on Sakiri still has Daffodill at one Awakening, or two if one standard pull lands on her; one Awakening each on Daffodill and Zankou makes the game feel ten times better, in his words. |
-| A player who does not have her should skip her rather than pull from none; among his reasons: starting from none she needs Daffodill at two Awakenings, she should start at one Awakening of her own, and her team may compete with others for Blackbird and Linko. |
-| For a new player his answer is also to skip her: a new player cannot yet build up Sakiri and Daffodill. |
-| A player who cares only about the open world, not strength, could pull her at one Awakening, but he does not recommend that either; a player who likes her decides for themselves. |
-| From none to one Awakening he highly recommends if Blackbird is relatively free, Daffodill has two Awakenings or more, and your open-world experience is not great; if these three are not met, wait and see. |
-| From two Awakenings to three, add it without a second thought: if she is at two now, take her to three soon; from five to six needs no thought either. |
-| From four Awakenings to six needs thought, since two limited S-Class copies are costly: with plentiful resources go ahead; with tight resources he would stay at four, since four Awakenings already face no match in any mode and take the top-difficulty rewards with room to spare. |
+| The creator's summary card: starting without her, skip her; from Awakening 0 to 1, only once the conditions are met; 2 to 3, a priority; 4 to 6, only with plentiful resources; 5 to 6, a priority. |
+| The creator's reason for calling her the best-supported main DPS: every player has had at least three standard-character selectors (probably five for players since launch), so Daffodill is at two Awakenings or more; a player who must spend one selector on Sakiri still has Daffodill at one Awakening, or at two if a single off-target pull lands on her; one Awakening each on Daffodill and Zankou makes the game feel ten times better, in the creator's words. |
+| For a player who does not have her, the creator's answer is to skip her rather than start from scratch; among the reasons: from scratch she needs Daffodill at two Awakenings, she should start at one Awakening of her own, and her team may compete with others for Blackbird and Linko. |
+| For a new player the creator's answer is also to skip her: a new player cannot yet build up Sakiri and Daffodill. |
+| A player who cares only about the open world, not strength, could pull her at one Awakening, but the creator does not recommend that either; for a player who really likes her, the creator leaves it to their own judgment. |
+| From Awakening 0 to 1 the creator highly recommends it if Blackbird is relatively free, Daffodill has two Awakenings or more, and the player's open-world experience is not great; if these three are not met, the advice is to wait and see. |
+| The creator advises any player who has her at two Awakenings to go on to three, and thinks that step needs no deliberation; the same goes for five to six. |
+| From four Awakenings to six the creator says needs thought, since two limited S-Class copies are costly: with plentiful resources there is no question; with tight resources the creator would stay at four, since four Awakenings already face no match in any mode and take the top-difficulty rewards with room to spare. |

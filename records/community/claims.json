@@ -18734,9 +18734,9 @@
    "topic": "build",
    "at": 41,
    "text": {
-    "en": "The stand-in is the free open-world Arc {arc:漆黑青春妄想}: like her signature Arc it has 570 base ATK and a 30% ATK sub-stat, and since her Skill's ATK buff depends only on her own base ATK, the ATK she gives teammates does not drop; if it is already levelled, keep using it.",
-    "zh-tw": "下位替代優先推薦大世界免費取得的{arc:漆黑青春妄想}：與專屬弧盤一樣滿級有 570 點白值、副詞條 30% 攻擊力，而伊洛伊技能的加攻量只跟自身基礎攻擊力有關，換上後給隊友的加攻並不會減少；已經練了就繼續用。",
-    "zh-cn": "下位替代优先推荐大世界免费取得的{arc:漆黑青春妄想}：与专属弧盘一样满级有 570 点白值、副词条 30% 攻击力，而伊洛伊技能的加攻量只跟自身基础攻击力有关，换上后给队友的加攻并不会减少；已经练了就继续用。",
+    "en": "The stand-in is the free open-world Arc {arc:漆黑青春妄想}: like her signature Arc it has 570 base ATK and a 30% ATK sub-stat at max level, and since her Skill's ATK buff depends only on her own base ATK, the ATK she gives teammates does not drop; one that is already levelled can stay in use.",
+    "zh-tw": "下位替代優先推薦大世界免費取得的{arc:漆黑青春妄想}：與專屬弧盤一樣滿級有 570 點白值、副詞條 30% 攻擊力，而伊洛伊技能的加攻量只跟自身基礎攻擊力有關，換上後給隊友的加攻並不會減少；已經練好的可以繼續用。",
+    "zh-cn": "下位替代优先推荐大世界免费取得的{arc:漆黑青春妄想}：与专属弧盘一样满级有 570 点白值、副词条 30% 攻击力，而伊洛伊技能的加攻量只跟自身基础攻击力有关，换上后给队友的加攻并不会减少；已经练好的可以继续用。",
     "ja": "代替の第一候補はフィールドで無料入手できる{arc:漆黑青春妄想}。専用弧盤と同じく最大レベルで基礎攻撃力570、サブステータスは攻撃力30%。イロヒのスキルの攻撃力アップは自身の基礎攻撃力だけで決まるため、付け替えても味方への攻撃力アップは減らない。育成済みならそのまま使えばよい。",
     "ko": "대체로는 오픈 월드에서 무료로 얻는 {arc:漆黑青春妄想}을 먼저 권한다. 전용 아크처럼 최대 레벨 기초 공격력 570에 부 옵션 공격력 30%이고, 일로이 스킬의 공격력 버프는 자신의 기초 공격력에만 좌우되므로 바꿔 껴도 아군에게 주는 공격력 버프가 줄지 않는다. 이미 키웠다면 계속 쓰면 된다."
    }
@@ -18795,7 +18795,7 @@
    "topic": "build",
    "at": 88,
    "text": {
-    "en": "Do not buy the paid Circle Bounty Arc {arc:极速之绵} just for her: she swaps out often in both rotations, and the ATK it stacks is cleared when she leaves the field.",
+    "en": "The creators do not recommend getting the paid Circle Bounty Arc {arc:极速之绵} just for her: she swaps out often in both rotations, and the ATK it stacks is cleared when she leaves the field.",
     "zh-tw": "不推薦專門給她兌換大月卡弧盤{arc:极速之绵}：伊洛伊在這兩套流程裡都要頻繁切人，離場後疊加的攻擊力又會清空。",
     "zh-cn": "不推荐专门给她兑换大月卡弧盘{arc:极速之绵}：伊洛伊在这两套流程里都要频繁切人，离场后叠加的攻击力又会清空。",
     "ja": "ハンター褒章の有料弧盤{arc:极速之绵}を彼女のために交換するのは勧めない。2つの立ち回りのどちらでも頻繁に交代し、場を離れると重ねた攻撃力が消えるため。",
@@ -18834,7 +18834,7 @@
    "topic": "build",
    "at": 128,
    "text": {
-    "en": "Counting her Ascension 1 signature Arc and the {cart:音速蓝刺猬} set, cartridge main stat: CRIT Rate > Anima DMG bonus ≈ CRIT DMG > ATK Bonus > the others, but these main stats change team damage very little, so take whichever piece has the better sub-stats; sub-stats: CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others, ATK also raising her healing. The {cart:森林萤火之心} panel shows the same order.",
+    "en": "Counting her Ascension 1 signature Arc and the {cart:音速蓝刺猬} set, cartridge main stat: CRIT Rate > Anima DMG bonus ≈ CRIT DMG > ATK Bonus > the others, but these main stats change team damage very little, so in practice the piece with the better sub-stats is the one to use; sub-stats: CRIT Rate ≈ CRIT DMG > DMG bonus of any kind > ATK Bonus > the others, ATK also raising her healing. The {cart:森林萤火之心} panel shows the same order.",
     "zh-tw": "以帶 1 階專屬弧盤和刺蝟套為準，卡帶主詞條：暴擊率 > 靈屬性傷害加成 ≈ 暴擊傷害 > 攻擊力% > 其他，但這幾個主詞條對全隊傷害的影響很小，實際配裝時哪個副詞條好就選哪個；副詞條：暴擊率 ≈ 暴擊傷害 > 通用傷害加成 > 攻擊力% > 其他，攻擊力還能提高她的治療量。{cart:森林萤火之心}的推薦面板也是同樣的順序。",
     "zh-cn": "以带 1 阶专属弧盘和刺猬套为准，卡带主词条：暴击率 > 灵属性伤害加成 ≈ 暴击伤害 > 攻击力% > 其他，但这几个主词条对全队伤害的影响很小，实际配装时哪个副词条好就选哪个；副词条：暴击率 ≈ 暴击伤害 > 通用伤害加成 > 攻击力% > 其他，攻击力还能提高她的治疗量。{cart:森林萤火之心}的推荐面板也是同样的顺序。",
     "ja": "1段階の専用弧盤と{cart:音速蓝刺猬}を前提に、カートリッジのメインステータスはクリティカル率 > 霊ダメージアップ ≈ クリティカルダメージ > 攻撃力％ > その他。ただしメインステータスによるチーム全体のダメージ差はごく小さいので、実際にはサブステータスの良いほうを選ぶ。サブステータスはクリティカル率 ≈ クリティカルダメージ > 汎用のダメージアップ > 攻撃力％ > その他で、攻撃力は回復量も上げる。{cart:森林萤火之心}の推奨パネルも同じ順。",
@@ -18858,7 +18858,7 @@
    "kind": "pull",
    "at": 174,
    "text": {
-    "en": "Awakening order: 5, 1, 2, 3, 6, 4; Awakening 5 gives the most noticeable team-wide gain.",
+    "en": "Awakening order: 5, 1, 2, 3, 6, 4; Awakening 5 gives a fairly noticeable team-wide gain.",
     "zh-tw": "覺醒推薦順序為 5、1、2、3、6、4；覺醒 5 對全隊傷害的提升比較明顯。",
     "zh-cn": "觉醒推荐顺序为 5、1、2、3、6、4；觉醒 5 对全队伤害的提升比较明显。",
     "ja": "覚醒の推奨順は5、1、2、3、6、4。覚醒5はチーム全体のダメージの伸びが比較的大きい。",
@@ -18873,14 +18873,14 @@
     "awakening": 1
    },
    "value": {
-    "en": "about +14.6% to 21.3%, alone",
-    "zh-tw": "單人約 +14.6%～21.3%",
-    "zh-cn": "单人约 +14.6%～21.3%",
-    "ja": "単体で約+14.6〜21.3%",
-    "ko": "단독 약 +14.6~21.3%"
+    "en": "about +14.6% to 21.3% to her own damage",
+    "zh-tw": "她自身傷害約 +14.6%～21.3%",
+    "zh-cn": "她自身伤害约 +14.6%～21.3%",
+    "ja": "自身のダメージ約+14.6〜21.3%",
+    "ko": "자신의 피해 약 +14.6~21.3%"
    },
    "cond": {
-    "en": "it smooths her loop: full Imagination on entering battle, so her Ultimate lands its full multiplier from the start, and more Imagination off the field, so her charged-attack stages come more often",
+    "en": "it smooths her loop: full Imagination on entering battle, so her Ultimate lands its full multiplier from the start, and more Imagination off the field, so Daydream and Lucid Dream come more often",
     "zh-tw": "主要改善循環：進戰就有滿額臆想，開局就能打滿大招倍率；後台回復臆想、積攢效率提高，實戰能更頻繁打出「白日夢」和「清明夢」",
     "zh-cn": "主要改善循环：进战就有满额臆想，开局就能打满大招倍率；后台回复臆想、积攒效率提高，实战能更频繁打出「白日梦」和「清明梦」",
     "ja": "主にループを改善する。戦闘開始時から白昼夢が満タンで、最初からEXレール終結の倍率を満たせる。控えでも白昼夢が回復し蓄積効率も上がるので、「まどろみの刻」と「明晰夢」をより頻繁に出せる",
@@ -18895,11 +18895,11 @@
     "awakening": 2
    },
    "value": {
-    "en": "about +5.35% to 10.7%, alone",
-    "zh-tw": "單人約 +5.35%～10.7%",
-    "zh-cn": "单人约 +5.35%～10.7%",
-    "ja": "単体で約+5.35〜10.7%",
-    "ko": "단독 약 +5.35~10.7%"
+    "en": "about +5.35% to 10.7% to her own damage",
+    "zh-tw": "她自身傷害約 +5.35%～10.7%",
+    "zh-cn": "她自身伤害约 +5.35%～10.7%",
+    "ja": "自身のダメージ約+5.35〜10.7%",
+    "ko": "자신의 피해 약 +5.35~10.7%"
    },
    "cond": {
     "en": "a lamb joins the attack and heals the team when a teammate uses a Skill, at most once every 5 s; it also adds off-field healing",
@@ -19005,11 +19005,11 @@
     "resonance": 3
    },
    "value": {
-    "en": "about +8%, alone",
-    "zh-tw": "單人約 +8%",
-    "zh-cn": "单人约 +8%",
-    "ja": "単体で約+8%",
-    "ko": "단독 약 +8%"
+    "en": "about +8% to her own damage",
+    "zh-tw": "她自身傷害約 +8%",
+    "zh-cn": "她自身伤害约 +8%",
+    "ja": "自身のダメージ約+8%",
+    "ko": "자신의 피해 약 +8%"
    },
    "cond": {
     "en": "Basic Attack, Skill and Ultimate levels +1; while she is in the team, the whole team also has +30% DEF",
@@ -19034,11 +19034,11 @@
     "ko": "파티 전체 약 +9.31~12.5%"
    },
    "cond": {
-    "en": "from the team's permanent +25% CRIT DMG while she is in the team; the higher teammates' own CRIT DMG, the lower the gain",
-    "zh-tw": "伊洛伊在隊時全隊暴傷常駐提高 25%；隊友本身的暴傷越高，這部分收益越低",
-    "zh-cn": "伊洛伊在队时全队暴伤常驻提高 25%；队友本身的暴伤越高，这部分收益越低",
-    "ja": "イロヒが編成にいる間、チーム全体のクリティカルダメージが常に25%上がる。味方自身のクリティカルダメージが高いほど効果は下がる",
-    "ko": "일로이가 파티에 있으면 파티 전체 치명 피해가 상시 25% 오른다. 아군 자신의 치명 피해가 높을수록 이 효과는 낮아진다"
+    "en": "from the team's permanent +25% CRIT DMG while she is in the team; the higher teammates' own CRIT DMG, the lower the gain; besides, each ally in Regression gives her +15% DMG and +5% CRIT Rate",
+    "zh-tw": "伊洛伊在隊時全隊暴傷常駐提高 25%；隊友本身的暴傷越高，這部分收益越低；另外每有一名隊友處於「退行」，她自身再得 15% 傷害加成和 5% 暴擊率",
+    "zh-cn": "伊洛伊在队时全队暴伤常驻提高 25%；队友本身的暴伤越高，这部分收益越低；另外每有一名队友处于「退行」，她自身再得 15% 伤害加成和 5% 暴击率",
+    "ja": "イロヒが編成にいる間、チーム全体のクリティカルダメージが常に25%上がる。味方自身のクリティカルダメージが高いほど効果は下がる。さらに「トランス」中の味方1人につき、自身のダメージ+15%、クリティカル率+5%",
+    "ko": "일로이가 파티에 있으면 파티 전체 치명 피해가 상시 25% 오른다. 아군 자신의 치명 피해가 높을수록 이 효과는 낮아진다. 또한 「퇴행」 상태의 아군 1명마다 자신의 피해 +15%, 치명 확률 +5%"
    }
   },
   {
@@ -19102,11 +19102,11 @@
    "topic": "play",
    "at": 300,
    "text": {
-    "en": "For swap combos: after her Support Skill, Skill or Ultimate, hold Basic Attack to skip the first two stages straight into the third, hold it once more, and swap as soon as she starts shooting; all 35 hits still land.",
-    "zh-tw": "合軸操作：伊洛伊放完援護技、技能或大招後，長按普攻就能跳過前兩段直接打出第三段，再長按一次普攻，等開始射擊就可以切人，35 段傷害依舊能打滿。",
-    "zh-cn": "合轴操作：伊洛伊放完援护技、技能或大招后，长按普攻就能跳过前两段直接打出第三段，再长按一次普攻，等开始射击就可以切人，35 段伤害依旧能打满。",
-    "ja": "スワップコンボ：サポートスキル、スキル、EXレール終結の後に通常攻撃を長押しすると前の2段を飛ばして3段目が出る。もう一度長押しし、射撃が始まったら交代してよい。35ヒットはすべて入る。",
-    "ko": "스왑 콤보: 서포트 스킬, 스킬, 울티메이트 뒤에 일반 공격을 길게 누르면 앞의 두 단계를 건너뛰고 3단계가 바로 나간다. 한 번 더 길게 누르고 사격이 시작되면 교체해도 된다. 35타는 그대로 다 들어간다."
+    "en": "For swap combos: after her Support Skill, Skill or Ultimate, hold Basic Attack to skip the first two stages of Daydream straight into the third, hold it once more, and swap as soon as Lucid Dream starts shooting; all 35 hits still land.",
+    "zh-tw": "合軸操作：伊洛伊放完援護技、技能或大招後，長按普攻就能跳過前兩段直接打出「白日夢」第三段，再長按一次普攻，等「清明夢」開始射擊就可以切人，35 段傷害依舊能打滿。",
+    "zh-cn": "合轴操作：伊洛伊放完援护技、技能或大招后，长按普攻就能跳过前两段直接打出「白日梦」第三段，再长按一次普攻，等「清明梦」开始射击就可以切人，35 段伤害依旧能打满。",
+    "ja": "スワップコンボ：サポートスキル、スキル、EXレール終結の後に通常攻撃を長押しすると「まどろみの刻」の前の2段を飛ばして3段目が出る。もう一度長押しし、「明晰夢」の射撃が始まったら交代してよい。35ヒットはすべて入る。",
+    "ko": "스왑 콤보: 서포트 스킬, 스킬, 울티메이트 뒤에 일반 공격을 길게 누르면 「백일몽」의 앞 두 단계를 건너뛰고 3단계가 바로 나간다. 한 번 더 길게 누르고 「자각몽」 사격이 시작되면 교체해도 된다. 35타는 그대로 다 들어간다."
    }
   },
   {
@@ -19222,7 +19222,7 @@
     },
     {
      "who": "真红",
-     "do": "大招>普攻>技能>大招*3>大招",
+     "do": "大招>(普攻>强化技能)*5>大招*3>大招",
      "note": {
       "en": "the first part of the Ultimate, Basic Attack then Enhanced Skill five times, the Ultimate key three times, and its second part to finish; a dodge after each Enhanced Skill returns her Basic Attack string to its first hit, raising team DPS slightly",
       "zh-tw": "第一段大招後，普攻一下接強化技能共五組，再連按三次大招鍵，最後放第二段大招收尾；每次強化技能後接一次閃避讓普攻回到第一段，能略微提高隊伍秒傷",
@@ -19281,13 +19281,13 @@
     },
     {
      "who": "真红",
-     "do": "技能>普攻*4>技能",
+     "do": "技能>(普攻*4>技能)",
      "note": {
-      "en": "four Basic Attacks and a Skill, repeated until the energy is full",
-      "zh-tw": "四下普攻接一次技能，重複到能量回滿",
-      "zh-cn": "四下普攻接一次技能，重复到能量回满",
-      "ja": "通常攻撃4回とスキルを、エネルギーが満タンになるまで繰り返す",
-      "ko": "일반 공격 4회와 스킬을 에너지가 가득 찰 때까지 반복"
+      "en": "the group in parentheses is repeated until the energy is full",
+      "zh-tw": "括號內的四下普攻接一次技能，重複到能量回滿",
+      "zh-cn": "括号内的四下普攻接一次技能，重复到能量回满",
+      "ja": "かっこ内の通常攻撃4回とスキルを、エネルギーが満タンになるまで繰り返す",
+      "ko": "괄호 안의 일반 공격 4회와 스킬을 에너지가 가득 찰 때까지 반복"
      }
     },
     {
@@ -19333,7 +19333,7 @@
     },
     {
      "who": "真红",
-     "do": "大招>普攻>技能>大招*3>大招",
+     "do": "大招>(普攻>强化技能)*5>大招*3>大招",
      "note": {
       "en": "as in the opener",
       "zh-tw": "同第一輪",
@@ -19494,9 +19494,9 @@
    "kind": "pull",
    "at": 68,
    "text": {
-    "en": "A player who has both {char:真红} and {char:曳尔沐} should pull one copy of {char:伊洛伊} whatever the other conditions.",
-    "zh-tw": "同時擁有{char:真红}和{char:曳尔沐}的玩家，不看其他條件，抽一隻{char:伊洛伊}本體。",
-    "zh-cn": "同时拥有{char:真红}和{char:曳尔沐}的玩家，不看其他条件，抽一只{char:伊洛伊}本体。",
+    "en": "The creator advises a player who has both {char:真红} and {char:曳尔沐} to pull one copy of {char:伊洛伊} whatever the other conditions.",
+    "zh-tw": "同時擁有{char:真红}和{char:曳尔沐}的玩家，創作者建議不看其他條件，抽一隻{char:伊洛伊}本體。",
+    "zh-cn": "同时拥有{char:真红}和{char:曳尔沐}的玩家，创作者建议不看其他条件，抽一只{char:伊洛伊}本体。",
     "ja": "{char:真红}と{char:曳尔沐}を両方持っているプレイヤーは、ほかの条件にかかわらず{char:伊洛伊}本体を1体引くべきだという。",
     "ko": "{char:真红}와 {char:曳尔沐}를 모두 가진 플레이어는 다른 조건과 상관없이 {char:伊洛伊} 본체를 하나 뽑으라고 한다."
    }
@@ -19506,9 +19506,9 @@
    "kind": "pull",
    "at": 73,
    "text": {
-    "en": "He recommends only 0+0 (no Awakening, no signature Arc): her complete form as a buffer is 1+1, which is surely stronger, but in his view it is not worth the spending.",
-    "zh-tw": "他只推薦 0+0（不加覺醒、不抽專屬弧盤）：她的完全體輔助是 1+1，當然比 0+0 強，但他認為完全不值得，錢要花在刀刃上。",
-    "zh-cn": "他只推荐 0+0（不加觉醒、不抽专属弧盘）：她的完全体辅助是 1+1，当然比 0+0 强，但他认为完全不值得，钱要花在刀刃上。",
+    "en": "The creator recommends only 0+0 (no Awakening, no signature Arc): her complete form as a buffer is 1+1, which is surely stronger, but in the creator's view it is not worth the spending at all.",
+    "zh-tw": "創作者只推薦 0+0（不加覺醒、不抽專屬弧盤）：她的完全體輔助是 1+1，當然比 0+0 強，但創作者認為完全不值得，錢要花在刀刃上。",
+    "zh-cn": "创作者只推荐 0+0（不加觉醒、不抽专属弧盘）：她的完全体辅助是 1+1，当然比 0+0 强，但创作者认为完全不值得，钱要花在刀刃上。",
     "ja": "投稿者が勧めるのは0+0（覚醒なし、専用弧盤なし）だけ。バッファーとしての完成形は1+1で、0+0より強いのは確かだが、つぎ込む価値はまったくないという。",
     "ko": "제작자는 0+0(각성 없음, 전용 아크 없음)만 추천한다. 버퍼로서의 완전체는 1+1이고 0+0보다 확실히 강하지만, 그만큼 쓸 가치는 전혀 없다고 본다."
    }
@@ -19518,9 +19518,9 @@
    "kind": "pull",
    "at": 85,
    "text": {
-    "en": "He does not consider 0+1 even with a great many keys for her signature Arc; he considers only 0+0.",
-    "zh-tw": "即使專武鑰匙非常多，他也不考慮 0+1，只考慮 0+0。",
-    "zh-cn": "即使专武钥匙非常多，他也不考虑 0+1，只考虑 0+0。",
+    "en": "The creator does not consider 0+1 even with a great many keys for her signature Arc, and considers only 0+0.",
+    "zh-tw": "即使專武鑰匙非常多，創作者也不考慮 0+1，只考慮 0+0。",
+    "zh-cn": "即使专武钥匙非常多，创作者也不考虑 0+1，只考虑 0+0。",
     "ja": "専用弧盤の鍵がとても多くても0+1は考えず、0+0だけを考える。",
     "ko": "전용 아크 열쇠가 아주 많아도 0+1은 고려하지 않고 0+0만 고려한다."
    }
@@ -19542,11 +19542,11 @@
    "kind": "pull",
    "at": 110,
    "text": {
-    "en": "His reason that she is a universal plug-in: her Esper Cycle reactions hardly matter, since for now, with anyone other than {char:真红}, she can only set off the most basic Blossom.",
-    "zh-tw": "他認為她的價值就是萬能插件：她的環合反應無所謂，因為短期內除了給{char:真红}，給其他角色只能觸發最基本的創生。",
-    "zh-cn": "他认为她的价值就是万能插件：她的环合反应无所谓，因为短期内除了给{char:真红}，给其他角色只能触发最基本的创生。",
-    "ja": "投稿者が彼女を万能な汎用枠とする理由：異能連環の反応はほぼ関係ない。当面、{char:真红}以外と組むと最も基本的な創生しか起こせないからだという。",
-    "ko": "제작자가 그녀를 만능 범용 서포터로 보는 이유: 에스퍼 사이클 반응은 거의 상관없다. 당분간 {char:真红} 외의 캐릭터와는 가장 기본적인 블라썸만 일으킬 수 있기 때문이라고 한다."
+    "en": "The creator's reason that she is a universal plug-in: her Esper Cycle reactions hardly matter, since in version 1.6, with anyone other than {char:真红}, she can only set off the most basic Blossom; the other team the creator names, {char:残虹}'s Hexed team, has {char:灵可} as its core and does not lack Esper Cycle reactions, so she would only be filling in there.",
+    "zh-tw": "創作者認為她的價值就是萬能插件：她的環合反應無所謂，因為在 1.6 版，除了給{char:真红}，給其他角色只能觸發最基本的創生；創作者提到的另一隊，{char:残虹}的覆紋隊，核心是{char:灵可}，本來就不缺環合反應，她過去只是湊一個。",
+    "zh-cn": "创作者认为她的价值就是万能插件：她的环合反应无所谓，因为在 1.6 版，除了给{char:真红}，给其他角色只能触发最基本的创生；创作者提到的另一队，{char:残虹}的覆纹队，核心是{char:灵可}，本来就不缺环合反应，她过去只是凑一个。",
+    "ja": "投稿者が彼女を万能な汎用枠とする理由：異能連環の反応はほぼ関係ない。バージョン1.6では、{char:真红}以外と組むと最も基本的な創生しか起こせないからだという。もう一つ挙げる{char:残虹}の覆紋編成は{char:灵可}が核で、異能連環の反応には困っておらず、彼女は数合わせになるだけとする。",
+    "ko": "제작자가 그녀를 만능 범용 서포터로 보는 이유: 에스퍼 사이클 반응은 거의 상관없다. 1.6 버전에서는 {char:真红} 외의 캐릭터와는 가장 기본적인 블라썸만 일으킬 수 있기 때문이라고 한다. 함께 언급한 {char:残虹}의 헥스 파티는 {char:灵可}가 핵심이고 사이클 반응이 부족하지 않아, 그녀는 머릿수를 채울 뿐이라고 본다."
    }
   },
   {
@@ -19554,9 +19554,9 @@
    "kind": "pull",
    "at": 135,
    "text": {
-    "en": "What she is pulled for is gathering enemies, DMG bonus and healing; that is why, he notes, character guides keep suggesting {char:黑羽}, {char:早雾} and {char:伊洛伊} as teammates: those teams need no Esper Cycle reaction, and she is a fairly OK plug-in.",
-    "zh-tw": "抽她主要是為了聚怪、增傷和治療；他指出，所以各個角色攻略都推薦隊友帶{char:黑羽}、{char:早雾}、{char:伊洛伊}：這些隊伍不需要環合反應，她本體就是一個還算 OK 的插件。",
-    "zh-cn": "抽她主要是为了聚怪、增伤和治疗；他指出，所以各个角色攻略都推荐队友带{char:黑羽}、{char:早雾}、{char:伊洛伊}：这些队伍不需要环合反应，她本体就是一个还算 OK 的插件。",
+    "en": "What she is pulled for is gathering enemies, DMG bonus and healing; that is why, the creator notes, character guides keep suggesting {char:黑羽}, {char:早雾} and {char:伊洛伊} as teammates: those teams need no Esper Cycle reaction, and she is a fairly OK plug-in.",
+    "zh-tw": "抽她主要是為了聚怪、增傷和治療；創作者指出，所以各個角色攻略都推薦隊友帶{char:黑羽}、{char:早雾}、{char:伊洛伊}：這些隊伍不需要環合反應，她本體就是一個還算 OK 的插件。",
+    "zh-cn": "抽她主要是为了聚怪、增伤和治疗；创作者指出，所以各个角色攻略都推荐队友带{char:黑羽}、{char:早雾}、{char:伊洛伊}：这些队伍不需要环合反应，她本体就是一个还算 OK 的插件。",
     "ja": "彼女を引く目的は敵を集めること、ダメージアップ、回復。だからどのキャラ攻略も味方に{char:黑羽}、{char:早雾}、{char:伊洛伊}を勧めるのだと投稿者は言う。その編成は異能連環の反応を必要とせず、彼女自身がそこそこ使える汎用枠だからだという。",
     "ko": "그녀를 뽑는 목적은 적 모으기, 피해 증가, 힐이다. 그래서 어느 캐릭터 공략이든 파티원으로 {char:黑羽}, {char:早雾}, {char:伊洛伊}를 추천한다고 제작자는 말한다. 그런 파티는 에스퍼 사이클 반응이 필요 없고, 그녀 자체가 꽤 괜찮은 범용 서포터이기 때문이다."
    }
@@ -19566,11 +19566,11 @@
    "kind": "pull",
    "at": 168,
    "text": {
-    "en": "Lower down is pulling her purely as a plug-in, for {char:明音凛}, {char:黑羽} as main DPS or {char:EXE} for example; he calls such a plug-in marginal (鸡肋): pulling her is no loss, and neither is skipping her.",
-    "zh-tw": "再下一檔是單純把她當插件來抽，例如給{char:明音凛}、主 C 模式的{char:黑羽}或{char:EXE}用；他說插件其實就是「雞肋」：抽了應該不虧，不抽應該也不虧。",
-    "zh-cn": "再下一档是单纯把她当插件来抽，例如给{char:明音凛}、主 C 模式的{char:黑羽}或{char:EXE}用；他说插件其实就是「鸡肋」：抽了应该不亏，不抽应该也不亏。",
-    "ja": "その下の段階は、純粋に汎用枠として引く場合で、例えば{char:明音凛}、メインアタッカー型の{char:黑羽}、{char:EXE}向け。投稿者はそうした汎用枠を「鶏肋」（あってもなくてもよいもの）と呼び、引いても損はなく、引かなくても損はないという。",
-    "ko": "그다음 단계는 순수하게 범용 서포터로 뽑는 경우로, 예를 들어 {char:明音凛}, 메인 딜러 모드의 {char:黑羽}, {char:EXE}용이다. 제작자는 그런 범용 서포터를 「계륵」이라 부르며, 뽑아도 손해는 없고 안 뽑아도 손해는 없다고 한다."
+    "en": "Lower down is pulling her purely as a plug-in, for {char:明音凛}, {char:黑羽} as main DPS or {char:EXE} for example; the creator calls such a plug-in marginal (鸡肋): pulling her is probably no loss, and neither is skipping her. This holds only for a player who can be sure of still getting the pulls the creator put first among those upcoming as of version 1.6; otherwise the creator does not recommend pulling her.",
+    "zh-tw": "再下一檔是單純把她當插件來抽，例如給{char:明音凛}、主 C 模式的{char:黑羽}或{char:EXE}用；創作者說插件其實就是「雞肋」：抽了應該不虧，不抽應該也不虧。前提是能確保拿下創作者在 1.6 版時列為優先的後續抽取目標；做不到的玩家，創作者不推薦抽{char:伊洛伊}。",
+    "zh-cn": "再下一档是单纯把她当插件来抽，例如给{char:明音凛}、主 C 模式的{char:黑羽}或{char:EXE}用；创作者说插件其实就是「鸡肋」：抽了应该不亏，不抽应该也不亏。前提是能确保拿下创作者在 1.6 版时列为优先的后续抽取目标；做不到的玩家，创作者不推荐抽{char:伊洛伊}。",
+    "ja": "その下の段階は、純粋に汎用枠として引く場合で、例えば{char:明音凛}、メインアタッカー型の{char:黑羽}、{char:EXE}向け。投稿者はそうした汎用枠を「鶏肋」（あってもなくてもよいもの）と呼び、引いてもおそらく損はなく、引かなくても損はないという。ただし、バージョン1.6時点で投稿者が優先とする今後の入手対象をすべて確実に引けることが前提で、そうでなければ勧めない。",
+    "ko": "그다음 단계는 순수하게 범용 서포터로 뽑는 경우로, 예를 들어 {char:明音凛}, 메인 딜러 모드의 {char:黑羽}, {char:EXE}용이다. 제작자는 그런 범용 서포터를 「계륵」이라 부르며, 뽑아도 아마 손해는 없고 안 뽑아도 손해는 없다고 한다. 단, 1.6 버전 시점에 제작자가 우선으로 꼽은 앞으로의 뽑기 대상을 모두 확실히 뽑을 수 있는 것이 전제이며, 그렇지 않으면 추천하지 않는다."
    }
   },
   {
@@ -19578,9 +19578,9 @@
    "kind": "pull",
    "at": 218,
    "text": {
-    "en": "The case for pulling her rises if every character you want is already built and you have little else to do, and her weekly-boss materials are reasonably sufficient, since building a character, from her level to her skills, takes time.",
-    "zh-tw": "如果想養的角色都已養完、這段時間也沒什麼事做，而且{char:伊洛伊}的週本材料相對夠用，她的抽取推薦值就能明顯加分；一個角色從升級到技能都需要時間養成。",
-    "zh-cn": "如果想养的角色都已养完、这段时间也没什么事做，而且{char:伊洛伊}的周本材料相对够用，她的抽取推荐值就能明显加分；一个角色从升级到技能都需要时间养成。",
+    "en": "The creator rates pulling her higher for a player who has finished building every character they want and has little else to do, provided her weekly-boss materials are reasonably sufficient, since building a character, from level to skills, takes time.",
+    "zh-tw": "想養的角色都已養完、手邊也沒什麼事做，而且{char:伊洛伊}的週本材料相對夠用的玩家，她的抽取推薦值能明顯加分；創作者的理由是一個角色從升級到技能都需要時間養成。",
+    "zh-cn": "想养的角色都已养完、手边也没什么事做，而且{char:伊洛伊}的周本材料相对够用的玩家，她的抽取推荐值能明显加分；创作者的理由是一个角色从升级到技能都需要时间养成。",
     "ja": "育てたいキャラを全員育て終えてほかにすることがなく、{char:伊洛伊}の週ボス素材もある程度足りているなら、彼女を引く推奨度ははっきり上がるという。キャラはレベル上げからスキルまで育成に時間がかかるため。",
     "ko": "키우고 싶은 캐릭터를 모두 다 키워서 달리 할 일이 없고, {char:伊洛伊}의 주간 보스 재료도 어느 정도 충분하다면 그녀의 뽑기 추천도는 확실히 올라간다고 한다. 캐릭터는 레벨업부터 스킬까지 육성에 시간이 걸리기 때문이다."
    }
@@ -19590,9 +19590,9 @@
    "kind": "pull",
    "at": 248,
    "text": {
-    "en": "The case for pulling her falls if many of your characters are not fully built in the basics (weapon level, character level, skill levels, cartridges aside): pulling her only adds to the building load.",
-    "zh-tw": "如果你有很多角色連最基礎的武器等級、角色等級、角色技能等級都沒養滿（卡帶先不算），她的抽取推薦值就會降低：抽一隻{char:伊洛伊}只會讓養成壓力更大。",
-    "zh-cn": "如果你有很多角色连最基础的武器等级、角色等级、角色技能等级都没养满（卡带先不算），她的抽取推荐值就会降低：抽一只{char:伊洛伊}只会让养成压力更大。",
+    "en": "The creator rates pulling her lower for a player with many characters not fully built in the basics (weapon level, character level, skill levels, cartridges aside): pulling her only adds to the building load.",
+    "zh-tw": "有很多角色連最基礎的武器等級、角色等級、角色技能等級都沒養滿（卡帶先不算）的玩家，她的抽取推薦值會降低；創作者的理由是抽一隻{char:伊洛伊}只會讓養成壓力更大。",
+    "zh-cn": "有很多角色连最基础的武器等级、角色等级、角色技能等级都没养满（卡带先不算）的玩家，她的抽取推荐值会降低；创作者的理由是抽一只{char:伊洛伊}只会让养成压力更大。",
     "ja": "多くのキャラが最も基本的な武器レベル、キャラレベル、スキルレベル（カートリッジは別として）を育て切れていないなら、推奨度は下がるという。{char:伊洛伊}を引けば育成の負担が増すだけだから。",
     "ko": "많은 캐릭터가 가장 기본적인 무기 레벨, 캐릭터 레벨, 스킬 레벨(카트리지는 제외)조차 다 키우지 못했다면 추천도는 내려간다고 한다. {char:伊洛伊}를 뽑으면 육성 부담만 커지기 때문이다."
    }
@@ -19602,11 +19602,11 @@
    "kind": "pull",
    "at": 7,
    "text": {
-    "en": "His summary card: starting from none, skip her; from none to one Awakening, only once the conditions are met; two to three, a priority; four to six, only with plentiful resources; five to six, a priority.",
-    "zh-tw": "他的總結卡：從零抽取「優先跳過」；0 補 1「滿足條件再補」；2 補 3「優先補強」；4 補 6「資源充裕再補」；5 補 6「優先補強」。",
+    "en": "The creator's summary card: starting without her, skip her; from Awakening 0 to 1, only once the conditions are met; 2 to 3, a priority; 4 to 6, only with plentiful resources; 5 to 6, a priority.",
+    "zh-tw": "創作者的總結卡：從零抽取「優先跳過」；0 補 1「滿足條件再補」；2 補 3「優先補強」；4 補 6「資源充裕再補」；5 補 6「優先補強」。",
     "ja": "投稿者のまとめカード：ゼロから引くのは「優先して見送り」、覚醒0→1は「条件を満たしてから」、2→3は「優先して強化」、4→6は「資源に余裕があれば」、5→6は「優先して強化」。",
     "ko": "제작자의 요약 카드: 0에서 뽑기는 「우선 건너뛰기」, 각성 0→1은 「조건을 갖춘 뒤」, 2→3은 「우선 보강」, 4→6은 「자원이 넉넉하면」, 5→6은 「우선 보강」.",
-    "zh-cn": "他的总结卡：从零抽取「优先跳过」；0 补 1「满足条件再补」；2 补 3「优先补强」；4 补 6「资源充裕再补」；5 补 6「优先补强」。"
+    "zh-cn": "创作者的总结卡：从零抽取「优先跳过」；0 补 1「满足条件再补」；2 补 3「优先补强」；4 补 6「资源充裕再补」；5 补 6「优先补强」。"
    }
   },
   {
@@ -19614,11 +19614,11 @@
    "kind": "pull",
    "at": 9,
    "text": {
-    "en": "His reason for calling her the best-supported main DPS: every player has had at least three standard-banner selectors (five for players since launch), so {char:达芙蒂尔} is at two Awakenings or more; a player who must spend one selector on {char:早雾} still has {char:达芙蒂尔} at one Awakening, or two if one standard pull lands on her; one Awakening each on {char:达芙蒂尔} and {char:残虹} makes the game feel ten times better, in his words.",
-    "zh-tw": "他說她是待遇最好的主 C 的理由：官方至少送了 3 個常駐自選（開服玩家應該是 5 個），所以{char:达芙蒂尔}最少是二覺；即使必須自選一個{char:早雾}，{char:达芙蒂尔}只要歪到一個就是二覺，一個都沒歪到最低也是一覺；他說一覺{char:达芙蒂尔}配一覺{char:残虹}，遊戲體驗「翻了 10 倍」。",
-    "ja": "彼女を最も優遇されたメインアタッカーとする理由：どのプレイヤーも恒常の自選を最低3回（リリース時からのプレイヤーは5回）もらっているので、{char:达芙蒂尔}は覚醒2以上になる。自選を1回{char:早雾}に使う必要があっても、恒常ガチャで{char:达芙蒂尔}が1体出れば覚醒2、出なくても最低覚醒1。覚醒1の{char:达芙蒂尔}と覚醒1の{char:残虹}でゲーム体験は「10倍」になると投稿者は言う。",
-    "ko": "그녀를 가장 대우받는 메인 딜러로 보는 이유: 모든 플레이어가 상시 선택권을 최소 3개(출시 때부터 한 플레이어는 5개) 받았으니 {char:达芙蒂尔}는 각성 2 이상이다. 선택권 하나를 {char:早雾}에 써야 해도, 상시 뽑기에서 {char:达芙蒂尔}가 하나 나오면 각성 2, 하나도 안 나와도 최소 각성 1이다. 각성 1 {char:达芙蒂尔}와 각성 1 {char:残虹}면 게임 체감이 「10배」가 된다고 제작자는 말한다.",
-    "zh-cn": "他说她是待遇最好的主 C 的理由：官方至少送了 3 个常驻自选（开服玩家应该是 5 个），所以{char:达芙蒂尔}最少是二觉；即使必须自选一个{char:早雾}，{char:达芙蒂尔}只要歪到一个就是二觉，一个都没歪到最低也是一觉；他说一觉{char:达芙蒂尔}配一觉{char:残虹}，游戏体验「翻了 10 倍」。"
+    "en": "The creator's reason for calling her the best-supported main DPS: every player has had at least three standard-character selectors (probably five for players since launch), so {char:达芙蒂尔} is at two Awakenings or more; a player who must spend one selector on {char:早雾} still has {char:达芙蒂尔} at one Awakening, or at two if a single off-target pull lands on her; one Awakening each on {char:达芙蒂尔} and {char:残虹} makes the game feel ten times better, in the creator's words.",
+    "zh-tw": "創作者說她是待遇最好的主 C 的理由：官方至少送了 3 個常駐自選（開服玩家應該是 5 個），所以{char:达芙蒂尔}最少是二覺；即使必須自選一個{char:早雾}，{char:达芙蒂尔}只要歪到一個就是二覺，一個都沒歪到最低也是一覺；一覺{char:达芙蒂尔}配一覺{char:残虹}，用創作者的話說，遊戲體驗「翻了 10 倍」。",
+    "ja": "彼女を最も優遇されたメインアタッカーとする理由：どのプレイヤーも恒常キャラの自選を最低3回（リリース時からのプレイヤーはおそらく5回）もらっているので、{char:达芙蒂尔}は覚醒2以上になる。自選を1回{char:早雾}に使う必要があっても、すり抜けで{char:达芙蒂尔}が1体出れば覚醒2、出なくても最低覚醒1。覚醒1の{char:达芙蒂尔}と覚醒1の{char:残虹}でゲーム体験は「10倍」になると投稿者は言う。",
+    "ko": "그녀를 가장 대우받는 메인 딜러로 보는 이유: 모든 플레이어가 상시 캐릭터 선택권을 최소 3개(출시 때부터 한 플레이어는 아마 5개) 받았으니 {char:达芙蒂尔}는 각성 2 이상이다. 선택권 하나를 {char:早雾}에 써야 해도, 픽뚫로 {char:达芙蒂尔}가 하나 나오면 각성 2, 하나도 안 나와도 최소 각성 1이다. 각성 1 {char:达芙蒂尔}와 각성 1 {char:残虹}면 게임 체감이 「10배」가 된다고 제작자는 말한다.",
+    "zh-cn": "创作者说她是待遇最好的主 C 的理由：官方至少送了 3 个常驻自选（开服玩家应该是 5 个），所以{char:达芙蒂尔}最少是二觉；即使必须自选一个{char:早雾}，{char:达芙蒂尔}只要歪到一个就是二觉，一个都没歪到最低也是一觉；一觉{char:达芙蒂尔}配一觉{char:残虹}，用创作者的话说，游戏体验「翻了 10 倍」。"
    }
   },
   {
@@ -19626,11 +19626,11 @@
    "kind": "pull",
    "at": 42,
    "text": {
-    "en": "A player who does not have her should skip her rather than pull from none; among his reasons: starting from none she needs {char:达芙蒂尔} at two Awakenings, she should start at one Awakening of her own, and her team may compete with others for {char:黑羽} and {char:灵可}.",
-    "zh-tw": "沒有{char:残虹}的玩家，他的答案是跳過、不要從 0 抽起；理由之一是從 0 抽起時，你剛需二覺{char:达芙蒂尔}，她本身要一覺起抽，還可能和其他隊伍搶{char:黑羽}、搶{char:灵可}。",
-    "ja": "{char:残虹}を持っていないプレイヤーへの答えは、ゼロから引かずに見送ること。理由の一つは、ゼロから引く場合、覚醒2の{char:达芙蒂尔}が必須で、本人も覚醒1から引く必要があり、さらにほかの編成と{char:黑羽}や{char:灵可}を取り合うかもしれないから。",
+    "en": "For a player who does not have her, the creator's answer is to skip her rather than start from scratch; among the reasons: from scratch she needs {char:达芙蒂尔} at two Awakenings, she should start at one Awakening of her own, and her team may compete with others for {char:黑羽} and {char:灵可}.",
+    "zh-tw": "沒有{char:残虹}的玩家，創作者的答案是跳過，不建議從 0 抽起；理由之一是從 0 抽起時剛需二覺{char:达芙蒂尔}，她本身要一覺起抽，還可能和其他隊伍搶{char:黑羽}、搶{char:灵可}。",
+    "ja": "{char:残虹}を持っていないプレイヤーへの投稿者の答えは、ゼロから引かずに見送るというもの。理由の一つは、ゼロから引く場合、覚醒2の{char:达芙蒂尔}が必須で、本人も覚醒1から引く必要があり、さらにほかの編成と{char:黑羽}や{char:灵可}を取り合うかもしれないから。",
     "ko": "{char:残虹}가 없는 플레이어에게 제작자의 답은 0에서 뽑지 말고 건너뛰라는 것이다. 이유 중 하나는 0에서 뽑으면 각성 2 {char:达芙蒂尔}가 필수이고, 그녀 자신도 각성 1부터 뽑아야 하며, 다른 파티와 {char:黑羽}, {char:灵可}를 두고 경쟁할 수 있기 때문이다.",
-    "zh-cn": "没有{char:残虹}的玩家，他的答案是跳过、不要从 0 抽起；理由之一是从 0 抽起时，你刚需二觉{char:达芙蒂尔}，她本身要一觉起抽，还可能和其他队伍抢{char:黑羽}、抢{char:灵可}。"
+    "zh-cn": "没有{char:残虹}的玩家，创作者的答案是跳过，不建议从 0 抽起；理由之一是从 0 抽起时刚需二觉{char:达芙蒂尔}，她本身要一觉起抽，还可能和其他队伍抢{char:黑羽}、抢{char:灵可}。"
    }
   },
   {
@@ -19638,11 +19638,11 @@
    "kind": "pull",
    "at": 103,
    "text": {
-    "en": "For a new player his answer is also to skip her: a new player cannot yet build up {char:早雾} and {char:达芙蒂尔}.",
-    "zh-tw": "新手能不能抽？他的答案也是跳過：新手也養不起{char:早雾}和{char:达芙蒂尔}。",
+    "en": "For a new player the creator's answer is also to skip her: a new player cannot yet build up {char:早雾} and {char:达芙蒂尔}.",
+    "zh-tw": "新手能不能抽？創作者的答案也是跳過：新手也養不起{char:早雾}和{char:达芙蒂尔}。",
     "ja": "新規プレイヤーが引くべきかについても答えは見送り：新規プレイヤーは{char:早雾}も{char:达芙蒂尔}もまだ育てきれないから。",
     "ko": "신규 플레이어도 답은 건너뛰기다: 신규 플레이어는 아직 {char:早雾}와 {char:达芙蒂尔}를 키우지 못하기 때문이다.",
-    "zh-cn": "新手能不能抽？他的答案也是跳过：新手也养不起{char:早雾}和{char:达芙蒂尔}。"
+    "zh-cn": "新手能不能抽？创作者的答案也是跳过：新手也养不起{char:早雾}和{char:达芙蒂尔}。"
    }
   },
   {
@@ -19650,11 +19650,11 @@
    "kind": "pull",
    "at": 144,
    "text": {
-    "en": "A player who cares only about the open world, not strength, could pull her at one Awakening, but he does not recommend that either; a player who likes her decides for themselves.",
-    "zh-tw": "不考慮強度、只考慮大世界體驗的玩家可以抽一覺，但他也不推薦；真的喜歡她就自己取捨。",
-    "ja": "強さを考えず、オープンワールドの体験だけを求めるなら覚醒1で引く手もあるが、それも勧めない。どうしても好きなら自分で判断すること。",
-    "ko": "강함은 신경 쓰지 않고 오픈 월드 체감만 원한다면 각성 1로 뽑을 수도 있지만, 그것도 추천하지 않는다. 그녀가 정말 좋다면 스스로 판단하라고 한다.",
-    "zh-cn": "不考虑强度、只考虑大世界体验的玩家可以抽一觉，但他也不推荐；真的喜欢她就自己取舍。"
+    "en": "A player who cares only about the open world, not strength, could pull her at one Awakening, but the creator does not recommend that either; for a player who really likes her, the creator leaves it to their own judgment.",
+    "zh-tw": "不考慮強度、只考慮大世界體驗的玩家可以抽一覺，但創作者也不推薦；真的喜歡她的玩家，創作者說由自己取捨。",
+    "ja": "強さを考えず、オープンワールドの体験だけを求めるなら覚醒1で引く手もあるが、投稿者はそれも勧めない。どうしても好きなプレイヤーは自分の判断に任せるという。",
+    "ko": "강함은 신경 쓰지 않고 오픈 월드 체감만 원한다면 각성 1로 뽑을 수도 있지만, 제작자는 그것도 추천하지 않는다. 그녀를 정말 좋아하는 플레이어는 각자의 판단에 맡긴다고 한다.",
+    "zh-cn": "不考虑强度、只考虑大世界体验的玩家可以抽一觉，但创作者也不推荐；真的喜欢她的玩家，创作者说由自己取舍。"
    }
   },
   {
@@ -19662,11 +19662,11 @@
    "kind": "pull",
    "at": 166,
    "text": {
-    "en": "From none to one Awakening he highly recommends if {char:黑羽} is relatively free, {char:达芙蒂尔} has two Awakenings or more, and your open-world experience is not great; if these three are not met, wait and see.",
-    "zh-tw": "0 補 1：如果{char:黑羽}相對閒置、{char:达芙蒂尔}二覺起步，同時你的大世界體驗並不優質，非常推薦；以上三點沒滿足就觀望。",
+    "en": "From Awakening 0 to 1 the creator highly recommends it if {char:黑羽} is relatively free, {char:达芙蒂尔} has two Awakenings or more, and the player's open-world experience is not great; if these three are not met, the advice is to wait and see.",
+    "zh-tw": "0 補 1：如果{char:黑羽}相對閒置、{char:达芙蒂尔}二覺起步，同時玩家的大世界體驗不是很優質，創作者非常推薦；以上三點沒滿足，創作者建議觀望。",
     "ja": "覚醒0→1は、{char:黑羽}が比較的空いていて、{char:达芙蒂尔}が覚醒2以上、しかもオープンワールドの体験があまり良くないなら強く勧める。この3点を満たさないなら様子見。",
     "ko": "각성 0→1은 {char:黑羽}가 비교적 남아 있고, {char:达芙蒂尔}가 각성 2 이상이며, 오픈 월드 체감이 별로 좋지 않다면 매우 추천한다. 이 세 가지를 갖추지 못했다면 관망한다.",
-    "zh-cn": "0 补 1：如果{char:黑羽}相对闲置、{char:达芙蒂尔}二觉起步，同时你的大世界体验并不优质，非常推荐；以上三点没满足就观望。"
+    "zh-cn": "0 补 1：如果{char:黑羽}相对闲置、{char:达芙蒂尔}二觉起步，同时玩家的大世界体验不是很优质，创作者非常推荐；以上三点没满足，创作者建议观望。"
    }
   },
   {
@@ -19674,11 +19674,11 @@
    "kind": "pull",
    "at": 196,
    "text": {
-    "en": "From two Awakenings to three, add it without a second thought: if she is at two now, take her to three soon; from five to six needs no thought either.",
-    "zh-tw": "2 補 3 無腦補，現在是二覺就趕緊補到三覺；5 補 6 也不需要思考。",
-    "ja": "覚醒2→3は迷わず足す。今覚醒2なら早く3にすること。5→6も考える必要はない。",
-    "ko": "각성 2→3은 고민 없이 올린다. 지금 각성 2라면 서둘러 3으로 올린다. 5→6도 고민할 필요가 없다.",
-    "zh-cn": "2 补 3 无脑补，现在是二觉就赶紧补到三觉；5 补 6 也不需要思考。"
+    "en": "The creator advises any player who has her at two Awakenings to go on to three, and thinks that step needs no deliberation; the same goes for five to six.",
+    "zh-tw": "{char:残虹}已有二覺的玩家，創作者建議補到三覺，認為 2 補 3 不需要多想；5 補 6 也一樣不需要思考。",
+    "ja": "{char:残虹}が覚醒2のプレイヤーには覚醒3まで進めることを勧め、2→3は迷う必要がないとする。5→6も同じく考える必要はないという。",
+    "ko": "{char:残虹}가 각성 2인 플레이어에게 제작자는 각성 3까지 올리기를 권하며, 2→3은 고민할 필요가 없다고 본다. 5→6도 마찬가지로 고민할 필요가 없다고 한다.",
+    "zh-cn": "{char:残虹}已有二觉的玩家，创作者建议补到三觉，认为 2 补 3 不需要多想；5 补 6 也一样不需要思考。"
    }
   },
   {
@@ -19686,23 +19686,11 @@
    "kind": "pull",
    "at": 204,
    "text": {
-    "en": "From four Awakenings to six needs thought, since two limited S-Class copies are costly: with plentiful resources go ahead; with tight resources he would stay at four, since four Awakenings already face no match in any mode and take the top-difficulty rewards with room to spare.",
-    "zh-tw": "4 補 6 要思考一下，兩個金還是有點貴：資源非常充裕就不用多說；資源緊張的話，他自己會用著四覺{char:残虹}，因為四覺已經天下無敵，打哪個模式都能綽綽有餘地拿到最高難度的獎勵。",
+    "en": "From four Awakenings to six the creator says needs thought, since two limited S-Class copies are costly: with plentiful resources there is no question; with tight resources the creator would stay at four, since four Awakenings already face no match in any mode and take the top-difficulty rewards with room to spare.",
+    "zh-tw": "4 補 6 創作者認為要思考一下，兩個金還是有點貴：資源非常充裕就不用多說；資源緊張的話，創作者自己會用著四覺{char:残虹}，因為四覺已經天下無敵，打哪個模式都能綽綽有餘地拿到最高難度的獎勵。",
     "ja": "覚醒4→6は考えどころ。限定Sクラス2体はやはり高いから。資源が十分なら問題ないが、資源が厳しいなら投稿者自身は覚醒4の{char:残虹}で止める。覚醒4でもうどのモードでも敵なしで、最高難度の報酬を余裕で取れるから。",
     "ko": "각성 4→6은 생각해 볼 일이다. 한정 S급 두 개는 꽤 비싸기 때문이다. 자원이 넉넉하면 상관없지만, 자원이 빠듯하면 제작자 자신은 각성 4 {char:残虹}로 만족한다. 각성 4로도 어느 모드에서든 적수가 없고 최고 난도 보상을 여유 있게 받기 때문이다.",
-    "zh-cn": "4 补 6 要思考一下，两个金还是有点贵：资源非常充裕就不用多说；资源紧张的话，他自己会用着四觉{char:残虹}，因为四觉已经天下无敌，打哪个模式都能绰绰有余地拿到最高难度的奖励。"
-   }
-  },
-  {
-   "source": "dingguang-zankou-awakening",
-   "kind": "pull",
-   "at": 10,
-   "text": {
-    "en": "If the new mode stays permanent, he would play her at one Awakening or more.",
-    "zh-tw": "這新模式如果常駐，他會玩一覺{char:残虹}甚至以上。",
-    "ja": "この新モードが常設になるなら、覚醒1以上の{char:残虹}で遊ぶという。",
-    "ko": "이 새 모드가 상시화되면 각성 1 이상 {char:残虹}로 플레이하겠다고 한다.",
-    "zh-cn": "这新模式如果常驻，他会玩一觉{char:残虹}甚至以上。"
+    "zh-cn": "4 补 6 创作者认为要思考一下，两个金还是有点贵：资源非常充裕就不用多说；资源紧张的话，创作者自己会用着四觉{char:残虹}，因为四觉已经天下无敌，打哪个模式都能绰绰有余地拿到最高难度的奖励。"
    }
   },
   {
@@ -19710,11 +19698,11 @@
    "kind": "pull",
    "at": 33,
    "text": {
-    "en": "After playing the new mode he raises the priority of her first Awakening again; his reason: the more bosses she fights there, the more her one line-clearing strike deals, especially with six Awakenings.",
-    "zh-tw": "實戰新模式後，他再次調高{char:残虹}一覺的優先級；理由是在新模式裡打的 boss 越多，她清線這一刀打出的傷害就越多，六覺尤其如此。",
-    "ja": "新モードを実戦で試した後、{char:残虹}の覚醒1の優先度をさらに上げた。理由：そこで戦うボスが多いほど、彼女の一撃の掃討ダメージが増え、覚醒6では特にそうだという。",
-    "ko": "새 모드를 실전으로 해 본 뒤 {char:残虹}의 각성 1 우선순위를 다시 올렸다. 이유: 거기서 상대하는 보스가 많을수록 그녀의 한 방 정리 공격 피해가 커지며, 각성 6이면 더욱 그렇다고 한다.",
-    "zh-cn": "实战新模式后，他再次调高{char:残虹}一觉的优先级；理由是在新模式里打的 boss 越多，她清线这一刀打出的伤害就越多，六觉尤其如此。"
+    "en": "After playing the new mode of version 1.6 the creator raises the priority of her first Awakening again, and remarks that the more bosses are fought there, the more her line-clearing strike deals, above all at six Awakenings.",
+    "zh-tw": "實戰 1.6 版的新模式後，創作者再次調高{char:残虹}一覺的優先級；另外提到在新模式裡打的 boss 越多，她清線這一刀打出的傷害就越多，六覺尤其如此。",
+    "ja": "バージョン1.6の新モードを実戦で試した後、投稿者は{char:残虹}の覚醒1の優先度をさらに上げた。また、そこで戦うボスが多いほど彼女の一撃の掃討ダメージが増え、覚醒6では特にそうだと述べる。",
+    "ko": "1.6 버전의 새 모드를 실전으로 해 본 뒤 제작자는 {char:残虹}의 각성 1 우선순위를 다시 올렸다. 또한 거기서 상대하는 보스가 많을수록 그녀의 한 방 정리 공격 피해가 커지며, 각성 6이면 더욱 그렇다고 말한다.",
+    "zh-cn": "实战 1.6 版的新模式后，创作者再次调高{char:残虹}一觉的优先级；另外提到在新模式里打的 boss 越多，她清线这一刀打出的伤害就越多，六觉尤其如此。"
    }
   },
   {
@@ -19722,11 +19710,11 @@
    "kind": "pull",
    "at": 68,
    "text": {
-    "en": "His card after playing the new mode: with {char:残虹} and {char:达芙蒂尔}, {char:残虹} still your core main DPS and enough budget for later banners, none to one Awakening is strongly recommended; without her, pulling from none is still not recommended (a character's strength is not her current pull value).",
-    "zh-tw": "他實戰新玩法後的卡片：已有{char:残虹}和{char:达芙蒂尔}、{char:残虹}仍是核心主 C、後續卡池預算充足，0 覺到 1 覺「強烈推薦」；沒有本體則「仍不推薦從零抽」（角色強度 ≠ 當前抽取價值）。",
-    "ja": "新モードを実戦で試した後のカード：{char:残虹}と{char:达芙蒂尔}がいて、{char:残虹}が今も中核のメインアタッカーで、今後のガチャの予算が十分なら、覚醒0→1は「強く推奨」。本体がいなければ「やはりゼロからは推奨しない」（キャラの強さ ≠ 今引く価値）。",
-    "ko": "새 모드를 실전으로 해 본 뒤의 카드: {char:残虹}와 {char:达芙蒂尔}가 있고, {char:残虹}가 여전히 핵심 메인 딜러이며, 이후 뽑기 예산이 충분하면 각성 0→1은 「강력 추천」. 본체가 없으면 「여전히 0에서 뽑기는 비추천」(캐릭터의 강함 ≠ 지금 뽑을 가치).",
-    "zh-cn": "他实战新玩法后的卡片：已有{char:残虹}和{char:达芙蒂尔}、{char:残虹}仍是核心主 C、后续卡池预算充足，0 觉到 1 觉「强烈推荐」；没有本体则「仍不推荐从零抽」（角色强度 ≠ 当前抽取价值）。"
+    "en": "The creator's card after playing the new mode of version 1.6: with {char:残虹} and {char:达芙蒂尔} owned, {char:残虹} still the core main DPS and enough budget for later banners, Awakening 0 to 1 is strongly recommended; without her, pulling her from scratch is still not recommended (a character's strength is not her current pull value).",
+    "zh-tw": "創作者實戰 1.6 版新玩法後的卡片：已有{char:残虹}和{char:达芙蒂尔}、{char:残虹}仍是核心主 C、後續卡池預算充足，0 覺到 1 覺「強烈推薦」；沒有本體則「仍不推薦從零抽」（角色強度 ≠ 當前抽取價值）。",
+    "ja": "バージョン1.6の新モードを実戦で試した後の投稿者のカード：{char:残虹}と{char:达芙蒂尔}がいて、{char:残虹}が今も中核のメインアタッカーで、今後のガチャの予算が十分なら、覚醒0→1は「強く推奨」。本体がいなければ「やはりゼロからは推奨しない」（キャラの強さ ≠ 今引く価値）。",
+    "ko": "1.6 버전의 새 모드를 실전으로 해 본 뒤의 제작자 카드: {char:残虹}와 {char:达芙蒂尔}가 있고, {char:残虹}가 여전히 핵심 메인 딜러이며, 이후 뽑기 예산이 충분하면 각성 0→1은 「강력 추천」. 본체가 없으면 「여전히 0에서 뽑기는 비추천」(캐릭터의 강함 ≠ 지금 뽑을 가치).",
+    "zh-cn": "创作者实战 1.6 版新玩法后的卡片：已有{char:残虹}和{char:达芙蒂尔}、{char:残虹}仍是核心主 C、后续卡池预算充足，0 觉到 1 觉「强烈推荐」；没有本体则「仍不推荐从零抽」（角色强度 ≠ 当前抽取价值）。"
    }
   },
   {
@@ -19734,11 +19722,11 @@
    "kind": "pull",
    "at": 70,
    "text": {
-    "en": "As long as you have {char:达芙蒂尔} and {char:残虹} leads one of your two strongest teams, take her from none to one Awakening without overthinking it; he puts this at SSS priority.",
-    "zh-tw": "只要你有{char:达芙蒂尔}，而且{char:残虹}是你最強的兩隊之一，他都建議無腦從零覺補到一覺；優先級排到 SSS。",
+    "en": "For any player who has {char:达芙蒂尔} and whose {char:残虹} team is one of their two strongest, the creator advises going from Awakening 0 to 1 without overthinking it, and puts this at SSS priority.",
+    "zh-tw": "有{char:达芙蒂尔}，而且{char:残虹}隊是自己最強兩隊之一的玩家，創作者都建議從零覺補到一覺，不必多想；優先級排到 SSS。",
     "ja": "{char:达芙蒂尔}がいて、{char:残虹}が最強の2編成の一つなら、深く考えず覚醒0→1にすることを勧める。優先度はSSS。",
     "ko": "{char:达芙蒂尔}가 있고 {char:残虹}가 가장 강한 두 파티 중 하나라면, 고민 없이 각성 0→1로 올리라고 권한다. 우선순위는 SSS.",
-    "zh-cn": "只要你有{char:达芙蒂尔}，而且{char:残虹}是你最强的两队之一，他都建议无脑从零觉补到一觉；优先级排到 SSS。"
+    "zh-cn": "有{char:达芙蒂尔}，而且{char:残虹}队是自己最强两队之一的玩家，创作者都建议从零觉补到一觉，不必多想；优先级排到 SSS。"
    }
   },
   {
@@ -19746,11 +19734,11 @@
    "kind": "pull",
    "at": 85,
    "text": {
-    "en": "Only in an extreme case, with resources really short and other must-have characters still to pull, should you give up her first Awakening for now.",
-    "zh-tw": "只有在極端情況下，資源實在太少、又必須抽其他人權卡時，才只能先捨棄她的一覺。",
-    "ja": "資源が本当に足りず、ほかの必須キャラも引かなければならないという極端な場合に限り、覚醒1をひとまず諦める。",
-    "ko": "자원이 정말 부족하고 다른 필수 캐릭터도 뽑아야 하는 극단적인 경우에만 그녀의 각성 1을 일단 포기한다.",
-    "zh-cn": "只有在极端情况下，资源实在太少、又必须抽其他人权卡时，才只能先舍弃她的一觉。"
+    "en": "The creator would give up her first Awakening only in an extreme case, such as resources being really short while other must-have characters still have to be pulled.",
+    "zh-tw": "創作者認為只有在極端情況下，例如資源實在太少、又必須抽其他人權卡時，才先捨棄她的一覺。",
+    "ja": "投稿者が覚醒1をひとまず諦めるとするのは、資源が本当に足りず、ほかの必須キャラも引かなければならないといった極端な場合だけ。",
+    "ko": "제작자가 그녀의 각성 1을 일단 포기한다고 보는 것은, 자원이 정말 부족한데 다른 필수 캐릭터도 뽑아야 하는 것과 같은 극단적인 경우뿐이다.",
+    "zh-cn": "创作者认为只有在极端情况下，例如资源实在太少、又必须抽其他人权卡时，才先舍弃她的一觉。"
    }
   },
   {
@@ -19758,11 +19746,11 @@
    "kind": "pull",
    "at": 102,
    "text": {
-    "en": "Her strength does not make her worth pulling from none to one Awakening: if you have her, add the first Awakening; if you do not, stay without her.",
-    "zh-tw": "她強，但不代表她值得從沒有補到一覺：有本體就補一覺，沒有就算了。",
+    "en": "The creator adds that her strength does not make it worth pulling her up to one Awakening for a player who does not have her: a player who has her adds the first Awakening, and a player who does not goes without.",
+    "zh-tw": "創作者補充，她強不代表值得從沒有補到一覺：有本體的玩家補一覺，沒有的就算了。",
     "ja": "彼女は強いが、持っていない状態から覚醒1まで引く価値があるわけではない。本体がいれば覚醒1を足し、いなければそのままでよい。",
     "ko": "그녀가 강하다고 해서 없는 상태에서 각성 1까지 뽑을 가치가 있는 것은 아니다. 본체가 있으면 각성 1을 더하고, 없으면 그대로 둔다.",
-    "zh-cn": "她强，但不代表她值得从没有补到一觉：有本体就补一觉，没有就算了。"
+    "zh-cn": "创作者补充，她强不代表值得从没有补到一觉：有本体的玩家补一觉，没有的就算了。"
    }
   },
   {
@@ -19810,11 +19798,11 @@
    "topic": "team:@33",
    "at": 34,
    "text": {
-    "en": "It is not a classic three-supports-and-one-DPS team and does not aim at a speedrun damage ceiling, but {char:哈尼娅}'s and {char:黑羽}'s support plus {char:黑羽}'s high numbers keep a solid floor.",
-    "zh-tw": "這不是傳統的三拐一隊，優勢也不在競速的傷害上限，但{char:哈尼娅}和{char:黑羽}的拐力，加上{char:黑羽}本身的高數值，足以保住強度下限。",
-    "ja": "伝統的な3サポート1アタッカー編成ではなく、スピードクリアの火力上限が強みでもないが、{char:哈尼娅}と{char:黑羽}のバフに{char:黑羽}自身の高い数値が加わり、最低限の強さは保てる。",
-    "ko": "전통적인 서포터 셋에 딜러 하나 파티가 아니고 스피드런 딜 상한이 강점도 아니지만, {char:哈尼娅}와 {char:黑羽}의 버프에 {char:黑羽} 자신의 높은 수치가 더해져 강함의 하한은 지킨다.",
-    "zh-cn": "这不是传统的三拐一队，优势也不在竞速的伤害上限，但{char:哈尼娅}和{char:黑羽}的拐力，加上{char:黑羽}本身的高数值，足以保住强度下限。"
+    "en": "It is not a classic three-supports-and-one-DPS team and does not aim at a speedrun damage ceiling, but {char:哈尼娅}'s and {char:黑羽}'s support plus {char:黑羽}'s high numbers keep up its strength floor to a degree.",
+    "zh-tw": "這不是傳統的三拐一隊，優勢也不在競速的傷害上限，但{char:哈尼娅}和{char:黑羽}的拐力，加上{char:黑羽}本身的高數值，在一定程度上能保住強度下限。",
+    "ja": "伝統的な3サポート1アタッカー編成ではなく、スピードクリアの火力上限が強みでもないが、{char:哈尼娅}と{char:黑羽}のバフに{char:黑羽}自身の高い数値が加わり、ある程度は最低限の強さを保てる。",
+    "ko": "전통적인 서포터 셋에 딜러 하나 파티가 아니고 스피드런 딜 상한이 강점도 아니지만, {char:哈尼娅}와 {char:黑羽}의 버프에 {char:黑羽} 자신의 높은 수치가 더해져 어느 정도 강함의 하한을 지킨다.",
+    "zh-cn": "这不是传统的三拐一队，优势也不在竞速的伤害上限，但{char:哈尼娅}和{char:黑羽}的拐力，加上{char:黑羽}本身的高数值，在一定程度上能保住强度下限。"
    }
   },
   {
@@ -19836,10 +19824,10 @@
    "topic": "team:@33",
    "at": 58,
    "text": {
-    "en": "{char:法帝娅} is the survival slot: she shares the damage taken across the team, so no one drops suddenly and you can avoid dealing with the boss almost the whole fight.",
+    "en": "{char:法帝娅} is the survival slot: she shares the damage taken across the team, so no one drops suddenly and the boss's attacks can be all but ignored through the whole fight.",
     "zh-tw": "{char:法帝娅}是全隊分攤承傷的生存位，有她就不用擔心哪個角色突然倒下，幾乎可以全程不跟 Boss 周旋。",
-    "ja": "{char:法帝娅}は被ダメージをチーム全体で分担する生存枠で、誰かが急に倒れる心配がなく、ほぼ最後までボスの相手をせずに済む。",
-    "ko": "{char:法帝娅}는 받는 피해를 파티 전체가 나눠 받게 하는 생존 담당이라, 누가 갑자기 쓰러질 걱정이 없고 거의 끝까지 보스를 상대하지 않아도 된다.",
+    "ja": "{char:法帝娅}は被ダメージをチーム全体で分担する生存枠で、誰かが急に倒れる心配がなく、戦闘中ほぼずっとボスの攻撃に対処しなくて済む。",
+    "ko": "{char:法帝娅}는 받는 피해를 파티 전체가 나눠 받게 하는 생존 담당이라, 누가 갑자기 쓰러질 걱정이 없고 전투 내내 보스의 공격에 거의 대응하지 않아도 된다.",
     "zh-cn": "{char:法帝娅}是全队分摊承伤的生存位，有她就不用担心哪个角色突然倒下，几乎可以全程不跟 Boss 周旋。"
    }
   },
@@ -19959,7 +19947,7 @@
    "topic": "build",
    "at": 166,
    "text": {
-    "en": "{char:EXE}: unlock both passives first; level Basic Attack > Ultimate > Skill > Support Skill, since the Basic Attack level sets his clones' multiplier. For a finished build max the first three; the Support Skill to about level 6 is enough, it adds little.",
+    "en": "{char:EXE}: both passives come first; the level order is Basic Attack > Ultimate > Skill > Support Skill, since the Basic Attack level sets his clones' multiplier. For a finished build the first three are best maxed; the Support Skill to about level 6 is enough, it adds little.",
     "zh-tw": "{char:EXE}：兩個被動優先點亮；技能按普通攻擊 > 極軌終結 > 變軌技能 > 援護技升級，因為普攻等級影響數字殘像分身的倍率。追求畢業前三個最好升滿，援護技點到 6 級左右即可，提升不大。",
     "ja": "{char:EXE}：パッシブ2つを先に解放。通常攻撃 > EXレール終結 > バイレールスキル > サポートスキルの順に上げる。通常攻撃のレベルが分身の倍率に影響するため。完成を目指すなら上位3つは最大まで、サポートスキルは6前後で十分で伸びは小さい。",
     "ko": "{char:EXE}: 패시브 2개를 먼저 연다. 일반 공격 > 울티메이트 > 바이레일 스킬 > 서포트 스킬 순으로 올린다. 일반 공격 레벨이 분신 배율에 영향을 주기 때문이다. 졸업을 노린다면 앞의 셋은 최대로, 서포트 스킬은 6레벨 정도면 충분하고 상승폭이 작다.",
@@ -19985,11 +19973,11 @@
    "topic": "build",
    "at": 218,
    "text": {
-    "en": "Lesser stand-ins: {arc:预备备} or {arc:不屈之绵}, each at about 75% of {arc:虚线彼方}.",
-    "zh-tw": "下位替代可用{arc:预备备}或{arc:不屈之绵}，都有專屬弧盤約 75% 的水準。",
-    "ja": "下位の代用は{arc:预备备}か{arc:不屈之绵}で、どちらも{arc:虚线彼方}の約75%の水準。",
-    "ko": "하위 대체로는 {arc:预备备}나 {arc:不屈之绵}를 쓰며, 둘 다 {arc:虚线彼方}의 약 75% 수준이다.",
-    "zh-cn": "下位替代可用{arc:预备备}或{arc:不屈之绵}，都有专属弧盘约 75% 的水准。"
+    "en": "Lesser stand-ins: {arc:预备备} or the premium battle pass Arc {arc:不屈之绵} (大月卡), each at about 75% of {arc:虚线彼方}.",
+    "zh-tw": "下位替代可用{arc:预备备}或大月卡弧盤{arc:不屈之绵}，都有專屬弧盤約 75% 的水準。",
+    "ja": "下位の代用は{arc:预备备}か有料バトルパス（大月卡）の弧盤{arc:不屈之绵}で、どちらも{arc:虚线彼方}の約75%の水準。",
+    "ko": "하위 대체로는 {arc:预备备}나 유료 시즌 패스 아크 {arc:不屈之绵}를 쓰며, 둘 다 {arc:虚线彼方}의 약 75% 수준이다.",
+    "zh-cn": "下位替代可用{arc:预备备}或大月卡弧盘{arc:不屈之绵}，都有专属弧盘约 75% 的水准。"
    }
   },
   {
@@ -19998,10 +19986,10 @@
    "topic": "build",
    "at": 224,
    "text": {
-    "en": "Cartridge set {cart:迪亚波罗斯}. For Beyond the Rails and a quick finish, main stat CRIT Rate ≥ Chaos DMG > CRIT DMG; in 争锋赏宴, the open world and other content where buff potions and the Witch's buff apply, Chaos DMG ≥ CRIT DMG > CRIT Rate.",
+    "en": "Cartridge set {cart:迪亚波罗斯}. For Beyond the Rails and a quick finish, main stat CRIT Rate ≥ Chaos DMG > CRIT DMG; in Hunter's Crucible, the open world and other content where buff potions and the Witch's buff apply, Chaos DMG ≥ CRIT DMG > CRIT Rate.",
     "zh-tw": "卡帶用暗套{cart:迪亚波罗斯}。主打軌外之境、想快速畢業時，主詞條暴擊率 ≥ 暗屬性傷害 > 暴擊傷害；在爭鋒賞宴、大世界等可吃 BUFF 藥、女巫生效的環境，改為暗屬性傷害 ≥ 暴擊傷害 > 暴擊率。",
-    "ja": "カートリッジは闇セット{cart:迪亚波罗斯}。軌道外領域で早く完成させるなら、メインステータスはクリティカル率 ≥ 闇異能ダメージ > クリティカルダメージ。争鋒賞宴やオープンワールドなどバフ薬と魔女のバフが効く場面では、闇異能ダメージ ≥ クリティカルダメージ > クリティカル率。",
-    "ko": "카트리지는 암속성 세트 {cart:迪亚波罗斯}. 궤도 너머에서 빨리 졸업하려면 주 옵션은 치명 확률 ≥ 암속성 이능력 피해 > 치명 피해. 쟁봉상연이나 오픈 월드처럼 버프 약과 마녀 버프가 적용되는 곳에서는 암속성 이능력 피해 ≥ 치명 피해 > 치명 확률.",
+    "ja": "カートリッジは闇セット{cart:迪亚波罗斯}。軌道外領域で早く完成させるなら、メインステータスはクリティカル率 ≥ 闇異能ダメージ > クリティカルダメージ。「バトル・バンケット」やオープンワールドなどバフ薬と魔女のバフが効く場面では、闇異能ダメージ ≥ クリティカルダメージ > クリティカル率。",
+    "ko": "카트리지는 암속성 세트 {cart:迪亚波罗斯}. 궤도 너머에서 빨리 졸업하려면 주 옵션은 치명 확률 ≥ 암속성 이능력 피해 > 치명 피해. 「시련의 연회」나 오픈 월드처럼 버프 약과 마녀 버프가 적용되는 곳에서는 암속성 이능력 피해 ≥ 치명 피해 > 치명 확률.",
     "zh-cn": "卡带用暗套{cart:迪亚波罗斯}。主打轨外之境、想快速毕业时，主词条暴击率 ≥ 暗属性伤害 > 暴击伤害；在争锋赏宴、大世界等可吃 BUFF 药、女巫生效的环境，改为暗属性伤害 ≥ 暴击伤害 > 暴击率。"
    }
   },
@@ -20089,10 +20077,10 @@
    "topic": "build",
    "reply": 325149427984,
    "text": {
-    "en": "{char:EXE} (DPS): {arc:虚线彼方} at Ascension 1 (570 ATK, 48% CRIT DMG); {cart:迪亚波罗斯} (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats 1 Chaos DMG, 2 CRIT DMG, 3 CRIT Rate (for a quick finish; optional while progressing).",
+    "en": "{char:EXE} (DPS): {arc:虚线彼方} at Ascension 1 (570 ATK, 48% CRIT DMG); {cart:迪亚波罗斯} (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats 1 Chaos DMG, 2 CRIT DMG, 3 CRIT Rate (for a quick finish; also an option while progressing).",
     "zh-tw": "{char:EXE}（輸出）：{arc:虚线彼方}1 階（攻擊力 570、暴擊傷害 48%）；{cart:迪亚波罗斯}（2 件暗傷、4 件無視暗抗）；主詞條 1 暗屬性傷害、2 暴擊傷害、3 暴擊率（快速畢業，開荒可選）。",
-    "ja": "{char:EXE}（アタッカー）：{arc:虚线彼方} 1段階（攻撃力570、クリティカルダメージ48%）、{cart:迪亚波罗斯}（2セットで闇ダメージ、4セットで闇耐性無視）、メインステータス 1 闇異能ダメージ、2 クリティカルダメージ、3 クリティカル率（早く完成させる場合。攻略序盤は任意）。",
-    "ko": "{char:EXE}(딜러): {arc:虚线彼方} 1단계(공격력 570, 치명 피해 48%), {cart:迪亚波罗斯}(2세트 암속성 피해, 4세트 암속성 저항 무시), 주 옵션 1 암속성 이능력 피해, 2 치명 피해, 3 치명 확률(빠른 졸업용, 초반 공략 중에는 선택).",
+    "ja": "{char:EXE}（アタッカー）：{arc:虚线彼方} 1段階（攻撃力570、クリティカルダメージ48%）、{cart:迪亚波罗斯}（2セットで闇ダメージ、4セットで闇耐性無視）、メインステータス 1 闇異能ダメージ、2 クリティカルダメージ、3 クリティカル率（早く完成させる場合。攻略序盤の選択肢にもなる）。",
+    "ko": "{char:EXE}(딜러): {arc:虚线彼方} 1단계(공격력 570, 치명 피해 48%), {cart:迪亚波罗斯}(2세트 암속성 피해, 4세트 암속성 저항 무시), 주 옵션 1 암속성 이능력 피해, 2 치명 피해, 3 치명 확률(빠른 졸업용, 초반 공략 중에도 선택지가 됨).",
     "zh-cn": "{char:EXE}（输出）：{arc:虚线彼方}1 阶（攻击力 570、暴击伤害 48%）；{cart:迪亚波罗斯}（2 件暗伤、4 件无视暗抗）；主词条 1 暗属性伤害、2 暴击伤害、3 暴击率（快速毕业，开荒可选）。"
    }
   },
@@ -20141,12 +20129,15 @@
    "topic": "team:@33",
    "reply": 325184269648,
    "text": {
-    "en": "Without {char:黑羽} the creator does not recommend the team: she is its core and has no lesser stand-in.",
-    "zh-tw": "沒有{char:黑羽}不推薦玩這隊：她是核心，真的沒有下位替代。",
-    "ja": "{char:黑羽}がいないならこの編成は勧めない：彼女が核で、下位の代わりはいない。",
-    "ko": "{char:黑羽}가 없다면 이 파티를 추천하지 않는다: 그녀가 핵심이고 하위 대체가 없다.",
-    "zh-cn": "没有{char:黑羽}不推荐玩这队：她是核心，真的没有下位替代。"
-   }
+    "en": "Without {char:黑羽} the creator does not recommend the team: there really is no lesser stand-in for her. For a new player without her, though, it is enough for early progression.",
+    "zh-tw": "沒有{char:黑羽}不推薦玩這隊：真的沒有下位替代。不過對沒有她的新手，用來開荒夠用。",
+    "ja": "{char:黑羽}がいないならこの編成は勧めない：彼女に代わる下位の候補は本当にいない。ただし、彼女を持たない初心者が序盤攻略に使うなら足りる。",
+    "ko": "{char:黑羽}가 없다면 이 파티를 추천하지 않는다: 그녀를 대신할 하위 대체가 정말 없다. 다만 그녀가 없는 신규 플레이어가 초반 진행에 쓰기에는 충분하다.",
+    "zh-cn": "没有{char:黑羽}不推荐玩这队：真的没有下位替代。不过对没有她的新手，用来开荒够用。"
+   },
+   "also": [
+    325628852656
+   ]
   },
   {
    "source": "sikaomiao-exe-nova",
@@ -20154,11 +20145,11 @@
    "topic": "team:@33",
    "reply": 326757194512,
    "text": {
-    "en": "If you truly lack {char:黑羽}, put {char:早雾} or another support in her place.",
-    "zh-tw": "真的沒有{char:黑羽}，就拿{char:早雾}或其他輔助頂上。",
-    "ja": "どうしても{char:黑羽}がいなければ、{char:早雾}か他のサポートで代わりに埋める。",
-    "ko": "정말 {char:黑羽}가 없다면 {char:早雾}나 다른 서포터로 자리를 메운다.",
-    "zh-cn": "真的没有{char:黑羽}，就拿{char:早雾}或其他辅助顶上。"
+    "en": "As a stopgap for the open world, for a player who truly lacks {char:黑羽}, the creator suggests {char:早雾} or another support in her place.",
+    "zh-tw": "真的沒有{char:黑羽}、要在大世界過渡的玩家，創作者建議拿{char:早雾}或其他輔助頂上。",
+    "ja": "どうしても{char:黑羽}がいない場合のオープンワールドでのつなぎとしては、{char:早雾}か他のサポートで埋めることを勧める。",
+    "ko": "정말 {char:黑羽}가 없는 플레이어가 오픈 월드에서 임시로 쓸 파티라면, 제작자는 {char:早雾}나 다른 서포터로 자리를 메우기를 권한다.",
+    "zh-cn": "真的没有{char:黑羽}、要在大世界过渡的玩家，创作者建议拿{char:早雾}或其他辅助顶上。"
    }
   },
   {
@@ -20206,11 +20197,11 @@
    "topic": "team:@33",
    "reply": 325632121280,
    "text": {
-    "en": "Set off Nova even though Basic Attacks alone reach SS: the passives of {char:黑羽}, {char:法帝娅} and {char:哈尼娅} all tie to Nova, and the team is built around it.",
-    "zh-tw": "即使普攻幾下就能到 SS 也要打黯星：這隊{char:黑羽}、{char:法帝娅}、{char:哈尼娅}的被動都跟黯星有關，整隊就是圍繞這個體系來玩的。",
+    "en": "The creator's reason for setting off Nova even though Basic Attacks alone reach SS: the passives of {char:黑羽}, {char:法帝娅} and {char:哈尼娅} all tie to Nova, and the team is built around it.",
+    "zh-tw": "普攻幾下就能到 SS 仍要打黯星，創作者的理由是：這隊{char:黑羽}、{char:法帝娅}、{char:哈尼娅}的被動都跟黯星有關，整隊就是圍繞這個體系來玩的。",
     "ja": "通常攻撃だけでSSに届いても暗星は起こす：{char:黑羽}、{char:法帝娅}、{char:哈尼娅}のパッシブはどれも暗星に関わり、編成全体がそれを軸に組まれている。",
     "ko": "일반 공격만으로 SS에 닿아도 노바는 일으킨다: {char:黑羽}, {char:法帝娅}, {char:哈尼娅}의 패시브가 모두 노바와 관련되어 있고, 파티 전체가 이를 중심으로 짜여 있다.",
-    "zh-cn": "即使普攻几下就能到 SS 也要打黯星：这队{char:黑羽}、{char:法帝娅}、{char:哈尼娅}的被动都跟黯星有关，整队就是围绕这个体系来玩的。"
+    "zh-cn": "普攻几下就能到 SS 仍要打黯星，创作者的理由是：这队{char:黑羽}、{char:法帝娅}、{char:哈尼娅}的被动都跟黯星有关，整队就是围绕这个体系来玩的。"
    }
   },
   {
@@ -20219,12 +20210,15 @@
    "topic": "team:@33",
    "reply": 325223993424,
    "text": {
-    "en": "With the Mental set, {char:法帝娅} deals close to 10% of this team's damage ({char:哈尼娅} about 3%), more than the 5–6% supports reach in other teams.",
-    "zh-tw": "帶心靈套的{char:法帝娅}在這隊傷害佔比接近 10%（{char:哈尼娅}約 3%），比其他隊伍輔助約 5～6% 的佔比還高。",
-    "ja": "精神セットの{char:法帝娅}はこの編成でダメージの10%近く（{char:哈尼娅}は約3%）を占め、他の編成のサポートの5〜6%より高い。",
-    "ko": "정신 세트를 낀 {char:法帝娅}는 이 파티에서 피해의 10% 가까이({char:哈尼娅}는 약 3%)를 차지해, 다른 파티 서포터의 5~6%보다 높다.",
-    "zh-cn": "带心灵套的{char:法帝娅}在这队伤害占比接近 10%（{char:哈尼娅}约 3%），比其他队伍辅助约 5～6% 的占比还高。"
-   }
+    "en": "The creator's own {char:法帝娅}, a highly built 3+1 with the Mental set, deals close to 10% of this team's damage ({char:哈尼娅} about 3%), more than the 5–6% supports reach in other teams.",
+    "zh-tw": "創作者自己練度較高的 3+1 {char:法帝娅}帶心靈套，在這隊傷害佔比接近 10%（{char:哈尼娅}約 3%），比其他隊伍輔助約 5～6% 的佔比還高。",
+    "ja": "投稿者自身のよく育った3+1の{char:法帝娅}は、精神セットでこの編成のダメージの10%近く（{char:哈尼娅}は約3%）を占め、他の編成のサポートの5〜6%より高い。",
+    "ko": "제작자 본인의 육성도 높은 3+1 {char:法帝娅}는 정신 세트를 끼고 이 파티에서 피해의 10% 가까이({char:哈尼娅}는 약 3%)를 차지해, 다른 파티 서포터의 5~6%보다 높다.",
+    "zh-cn": "创作者自己练度较高的 3+1 {char:法帝娅}带心灵套，在这队伤害占比接近 10%（{char:哈尼娅}约 3%），比其他队伍辅助约 5～6% 的占比还高。"
+   },
+   "also": [
+    325201281248
+   ]
   },
   {
    "source": "sikaomiao-exe-nova",
@@ -20232,11 +20226,11 @@
    "topic": "team:@33",
    "reply": 325172181488,
    "text": {
-    "en": "{char:黑羽} deals most of this team's damage: with both at 0+1, if she deals half, {char:EXE} deals under 30–40%.",
-    "zh-tw": "這隊主要是{char:黑羽}在輸出：兩人都是 0+1 時，假如{char:黑羽}佔全隊五成傷害，{char:EXE}則不到三到四成。",
-    "ja": "この編成のダメージは主に{char:黑羽}が出す：2人とも0+1で、彼女が全体の5割なら{char:EXE}は3〜4割に届かない。",
-    "ko": "이 파티의 딜은 주로 {char:黑羽}가 넣는다: 둘 다 0+1일 때 그녀가 절반이라면 {char:EXE}는 30~40%에 못 미친다.",
-    "zh-cn": "这队主要是{char:黑羽}在输出：两人都是 0+1 时，假如{char:黑羽}占全队五成伤害，{char:EXE}则不到三到四成。"
+    "en": "With both at 0+1, if {char:黑羽} deals half of the team's damage, {char:EXE} deals under 30–40%.",
+    "zh-tw": "兩人都是 0+1 時，假如{char:黑羽}佔全隊五成傷害，{char:EXE}則不到三到四成。",
+    "ja": "2人とも0+1で、{char:黑羽}がチーム全体のダメージの5割を出すとすれば、{char:EXE}は3〜4割に届かない。",
+    "ko": "둘 다 0+1일 때 {char:黑羽}가 파티 피해의 절반을 낸다면 {char:EXE}는 30~40%에 못 미친다.",
+    "zh-cn": "两人都是 0+1 时，假如{char:黑羽}占全队五成伤害，{char:EXE}则不到三到四成。"
    }
   },
   {
@@ -20245,7 +20239,7 @@
    "topic": "play",
    "reply": 325218446736,
    "text": {
-    "en": "An SS rating for {char:EXE} is normal here; staying on the field to force SSS costs the team more DPS than it gains, so let {char:黑羽} deal the damage.",
+    "en": "An SS rating for {char:EXE} is normal here; staying on the field to force SSS costs the team more DPS than it gains, so the creator prefers to have {char:黑羽} deal the damage.",
     "zh-tw": "{char:EXE}評分停在 SS 是正常的；硬要多站場衝 SSS，全隊損失的 DPS 會更多，不如讓{char:黑羽}多打傷害。",
     "ja": "{char:EXE}の評価がSSなのは普通。SSSのために長く場に出るとチーム全体のDPSがかえって落ちるので、{char:黑羽}にダメージを出させる方がよい。",
     "ko": "{char:EXE}의 평가가 SS인 것은 정상이다. SSS를 위해 필드에 오래 있으면 파티 전체 DPS 손실이 더 크니, {char:黑羽}에게 딜을 맡기는 편이 낫다.",
@@ -20258,11 +20252,11 @@
    "topic": "team:@33",
    "reply": 325221077408,
    "text": {
-    "en": "For a damage ceiling, {char:灵可} and {char:早雾} teams do more, but this team is comfortable: at 0+1 without swap combos it clears the floor-12 boss of Beyond the Rails in about a minute.",
-    "zh-tw": "論傷害上限，{char:灵可}{char:早雾}的隊伍更強；但這隊玩起來舒服，0+1 不合軸大約一分鐘也能打完軌外之境 12 層的 Boss。",
-    "ja": "火力上限なら{char:灵可}と{char:早雾}の編成が上だが、この編成は快適で、0+1・合軸なしでも軌道外領域12層のボスを約1分で倒せる。",
-    "ko": "딜 상한은 {char:灵可}와 {char:早雾} 파티가 더 높지만, 이 파티는 편하다: 0+1·합축 없이도 궤도 너머 12층 보스를 약 1분에 잡는다.",
-    "zh-cn": "论伤害上限，{char:灵可}{char:早雾}的队伍更强；但这队玩起来舒服，0+1 不合轴大约一分钟也能打完轨外之境 12 层的 Boss。"
+    "en": "For a damage ceiling, {char:灵可} and {char:早雾} teams do more, but this team is comfortable: at 0+1 without swap combos it clears Mammon on floor 12 of Beyond the Rails in about a minute.",
+    "zh-tw": "論傷害上限，{char:灵可}{char:早雾}的隊伍更強；但這隊玩起來舒服，0+1 不合軸大約一分鐘也能打完軌外之境 12 層的瑪門。",
+    "ja": "火力上限なら{char:灵可}と{char:早雾}の編成が上だが、この編成は快適で、0+1・合軸なしでも軌道外領域12層のマモンを約1分で倒せる。",
+    "ko": "딜 상한은 {char:灵可}와 {char:早雾} 파티가 더 높지만, 이 파티는 편하다: 0+1·합축 없이도 궤도 너머 12층 마몬을 약 1분에 잡는다.",
+    "zh-cn": "论伤害上限，{char:灵可}{char:早雾}的队伍更强；但这队玩起来舒服，0+1 不合轴大约一分钟也能打完轨外之境 12 层的玛门。"
    }
   },
   {
@@ -20271,7 +20265,7 @@
    "topic": "team:@33",
    "reply": 325306887904,
    "text": {
-    "en": "If your {char:明音凛} team also needs {char:黑羽}, the creator suggests keeping the {char:明音凛}–{char:黑羽} team: simple to play and high damage.",
+    "en": "For a player whose {char:明音凛} team also needs {char:黑羽}, the creator suggests keeping the {char:明音凛}–{char:黑羽} team: simple to play and high damage.",
     "zh-tw": "如果{char:明音凛}隊也需要{char:黑羽}，建議繼續玩{char:明音凛}{char:黑羽}隊，操作簡單、傷害高。",
     "ja": "{char:明音凛}の編成にも{char:黑羽}が要るなら、{char:明音凛}と{char:黑羽}の編成を続けるのがおすすめ：操作が簡単で火力も高い。",
     "ko": "{char:明音凛} 파티에도 {char:黑羽}가 필요하다면 {char:明音凛}·{char:黑羽} 파티를 계속 쓰기를 권한다: 조작이 쉽고 딜이 높다.",
@@ -20283,11 +20277,11 @@
    "kind": "pull",
    "reply": 325151543376,
    "text": {
-    "en": "Pull {char:EXE} only to complete your character collection; otherwise the creator does not recommend him.",
-    "zh-tw": "只為了開圖鑑可以抽{char:EXE}，否則不推薦。",
-    "ja": "{char:EXE}は図鑑を埋めるためなら引いてもよいが、それ以外では勧めない。",
-    "ko": "{char:EXE}는 도감을 채우려는 목적이라면 뽑아도 되지만, 그 외에는 추천하지 않는다.",
-    "zh-cn": "只为了开图鉴可以抽{char:EXE}，否则不推荐。"
+    "en": "For a player who owns every character but {char:EXE}, the creator finds him fine to pull to complete the collection, and otherwise does not recommend him.",
+    "zh-tw": "除{char:EXE}外角色都已擁有的玩家：只為了開圖鑑可以抽，否則不推薦。",
+    "ja": "{char:EXE}以外のキャラをすべて持っているプレイヤーの場合、図鑑を埋めるためなら引いてもよいが、それ以外では勧めない。",
+    "ko": "{char:EXE} 외의 캐릭터를 모두 가진 플레이어라면 도감을 채우려는 목적으로는 뽑아도 되지만, 그 외에는 추천하지 않는다.",
+    "zh-cn": "除{char:EXE}外角色都已拥有的玩家：只为了开图鉴可以抽，否则不推荐。"
    }
   },
   {
@@ -20307,12 +20301,15 @@
    "kind": "pull",
    "reply": 325251661840,
    "text": {
-    "en": "For a player who already runs {char:黑羽} as main DPS with {char:达芙蒂尔}, the creator does not recommend pulling {char:EXE}, though he is usable if you urgently need a team to progress with.",
+    "en": "For a player who already runs {char:黑羽} as main DPS with {char:达芙蒂尔}, the creator does not recommend pulling {char:EXE}, though he is usable for a player who urgently needs a team to progress with.",
     "zh-tw": "對已經用{char:黑羽}主 C 搭{char:达芙蒂尔}的玩家，不建議抽{char:EXE}；但如果急需一支開荒用的隊伍，他也夠用能玩。",
     "ja": "すでに{char:黑羽}をメインアタッカーにして{char:达芙蒂尔}と組んでいるなら{char:EXE}は勧めない。ただ、攻略用の編成が急ぎで要るなら十分使える。",
     "ko": "이미 {char:黑羽}를 메인 딜러로 {char:达芙蒂尔}와 쓰고 있다면 {char:EXE}는 추천하지 않는다. 다만 공략용 파티가 급히 필요하다면 충분히 쓸 만하다.",
     "zh-cn": "对已经用{char:黑羽}主 C 搭{char:达芙蒂尔}的玩家，不建议抽{char:EXE}；但如果急需一支开荒用的队伍，他也够用能玩。"
-   }
+   },
+   "also": [
+    325251488176
+   ]
   },
   {
    "source": "sikaomiao-exe",
@@ -20346,11 +20343,11 @@
    "topic": "team:@62",
    "at": 21,
    "text": {
-    "en": "Exe needs only one limited teammate: {char:黑羽}, the only Psyche character with an instant Esper Cycle.",
-    "zh-tw": "{char:Exe}只剛需一位限定隊友：唯一擁有即瞬環合的魂屬性角色{char:黑羽}。",
-    "ja": "{char:Exe}に必須の限定キャラは1人だけ：即時連環を持つ唯一の魂属性キャラクター{char:黑羽}。",
-    "ko": "{char:Exe}에게 꼭 필요한 한정 동료는 한 명뿐이다. 즉시 사이클을 가진 유일한 혼속성 캐릭터 {char:黑羽}.",
-    "zh-cn": "{char:Exe}只刚需一位限定队友：唯一拥有即瞬环合的魂属性角色{char:黑羽}。"
+    "en": "Exe needs only one limited teammate: {char:黑羽}, as of version 1.5 the only Psyche character with an instant Esper Cycle.",
+    "zh-tw": "{char:Exe}只剛需一位限定隊友：1.5 版唯一擁有即瞬環合的魂屬性角色{char:黑羽}。",
+    "ja": "{char:Exe}に必須の限定キャラは1人だけ：バージョン1.5時点で即時連環を持つ唯一の魂属性キャラクター{char:黑羽}。",
+    "ko": "{char:Exe}에게 꼭 필요한 한정 동료는 한 명뿐이다. 1.5 버전 기준으로 즉시 사이클을 가진 유일한 혼속성 캐릭터 {char:黑羽}.",
+    "zh-cn": "{char:Exe}只刚需一位限定队友：1.5 版唯一拥有即瞬环合的魂属性角色{char:黑羽}。"
    }
   },
   {
@@ -20521,7 +20518,7 @@
    "topic": "build",
    "at": 206,
    "text": {
-    "en": "{char:哈尼娅} needs 120 energy for her Ultimate, so to cast it together with {char:早雾} in a loop of 30 s or less she must carry {arc:休息日} (Ascension 1, Lv. 80: 512 base ATK, 33% Energy Regen); give her {cart:音速蓝刺猬} like {char:早雾}, even though the set effects do not stack, for the Energy Regen.",
+    "en": "{char:哈尼娅} needs 120 energy for her Ultimate, so to cast it together with {char:早雾} in a loop of 30 s or less she must carry {arc:休息日} (Ascension 1, Lv. 80: 512 base ATK, 33% Energy Regen); she wears {cart:音速蓝刺猬} like {char:早雾}, even though the set effects do not stack, for the Energy Regen.",
     "zh-tw": "{char:哈尼娅}大招需要 120 點能量，想在每輪 30 秒以內跟{char:早雾}同步開大，就一定要帶{arc:休息日}（1 階、80 級：基礎攻擊力 512、充能效率 33%）補充能短板；卡帶跟{char:早雾}一起帶{cart:音速蓝刺猬}，套裝效果不疊加也沒關係，為的是充能效率。",
     "ja": "{char:哈尼娅}の終結にはエネルギー120が必要なので、30秒以内のループで{char:早雾}と同時に終結を使うには{arc:休息日}（1段階・Lv.80：基礎攻撃力512、チャージ効率33%）が必須。カートリッジは{char:早雾}と同じ{cart:音速蓝刺猬}で、セット効果が重複しなくてもチャージ効率のために付ける。",
     "ko": "{char:哈尼娅}의 울티메이트에는 에너지 120이 필요해, 30초 이내 순환에서 {char:早雾}와 함께 울티메이트를 쓰려면 {arc:休息日}(1단계·Lv.80: 기본 공격력 512, 충전 효율 33%)가 필수다. 카트리지는 {char:早雾}와 같은 {cart:音速蓝刺猬}로, 세트 효과가 중첩되지 않아도 충전 효율 때문에 낀다.",
@@ -20534,7 +20531,7 @@
    "topic": "build",
    "at": 225,
    "text": {
-    "en": "{char:早雾}'s Arc is {arc:好狗狗走四方}: Ascension 1 is enough, and a higher Ascension is better if you have pulled extra copies.",
+    "en": "{char:早雾}'s Arc is {arc:好狗狗走四方}: Ascension 1 is enough, and a higher Ascension is better where extra copies have dropped.",
     "zh-tw": "{char:早雾}的弧盤帶{arc:好狗狗走四方}，1 階就能用；歪得多、能疊到高階會更好。",
     "ja": "{char:早雾}の弧盤は{arc:好狗狗走四方}。1段階で使え、すり抜けで多く手に入り高段階まで重ねられればなお良い。",
     "ko": "{char:早雾}의 아크는 {arc:好狗狗走四方}. 1단계로도 쓸 만하고, 픽뚫로 많이 얻어 높은 단계까지 올리면 더 좋다.",
@@ -20547,7 +20544,7 @@
    "topic": "build",
    "at": 234,
    "text": {
-    "en": "Unlock both of Exe's Passives first; then level Basic Attack > Ultimate > Skill > Support Skill: max the first three for a finished build, while Support Skill at about level 6 is enough, its gain being small.",
+    "en": "Both of Exe's Passives come first; the level order is Basic Attack > Ultimate > Skill > Support Skill: for a finished build the first three are best maxed, while Support Skill at about level 6 is enough, its gain being small.",
     "zh-tw": "{char:Exe}兩個被動技能優先點亮；技能按普攻 > 極軌終結 > 變軌技能 > 援護技升級：追求畢業前三個最好都點滿，援護技提升不大，點到 6 級左右就夠用。",
     "ja": "{char:Exe}はまずパッシブ2つを解放。スキルは通常攻撃 > EXレール終結 > バイレールスキル > サポートスキルの順で、完成を目指すなら前の3つは最大に。サポートスキルは伸びが小さく6レベル前後で十分。",
     "ko": "{char:Exe}는 먼저 패시브 두 개를 해금한다. 스킬은 일반 공격 > 울티메이트 > 바이레일 스킬 > 서포트 스킬 순으로, 졸업을 노린다면 앞의 셋은 최대로. 서포트 스킬은 효과가 작아 6레벨 정도면 충분하다.",
@@ -20560,10 +20557,10 @@
    "topic": "build",
    "at": 236,
    "text": {
-    "en": "Basic Attack comes first because it sets the multiplier of the clones (数字残像).",
+    "en": "Basic Attack comes first because it sets the multiplier of the clones (Digital Echoes).",
     "zh-tw": "普攻優先，因為普攻會影響「數字殘像」分身的倍率。",
-    "ja": "通常攻撃が最優先なのは、分身（数字残像）の倍率に影響するため。",
-    "ko": "일반 공격이 먼저인 이유는 분신(数字残像)의 배율에 영향을 주기 때문이다.",
+    "ja": "通常攻撃が最優先なのは、分身（「デジタル残像」）の倍率に影響するため。",
+    "ko": "일반 공격이 먼저인 이유는 분신(「디지털 스펙트럼」)의 배율에 영향을 주기 때문이다.",
     "zh-cn": "普攻优先，因为普攻会影响「数字残像」分身的倍率。"
    }
   },
@@ -20656,11 +20653,11 @@
    "topic": "build",
    "at": 297,
    "text": {
-    "en": "Where buff potions and the Witch's House buff apply, as in 争锋赏宴 or the open world, a Chaos DMG bonus main stat is best, then CRIT DMG, with CRIT Rate last.",
-    "zh-tw": "爭鋒賞宴、大世界這類允許吃 BUFF 藥、魔女之家增益生效的環境，主詞條首選暗屬性傷害，其次暴擊傷害，暴擊率排到最後。",
-    "ja": "争鋒賞宴やフィールドのようにバフ薬と魔女の家のバフが使える環境では、メインは闇ダメージアップが第一、次にクリティカルダメージ、クリティカル率は最後。",
-    "ko": "쟁봉상연이나 필드처럼 버프 약과 마녀의 집 버프가 적용되는 환경에서는 주 옵션은 암속성 피해 증가가 1순위, 다음이 치명 피해, 치명 확률은 마지막.",
-    "zh-cn": "争锋赏宴、大世界这类允许吃 BUFF 药、魔女之家增益生效的环境，主词条首选暗属性伤害，其次暴击伤害，暴击率排到最后。"
+    "en": "Where buff potions and the Witch's buff apply, as in Hunter's Crucible or the open world, a Chaos DMG bonus main stat is best, then CRIT DMG, with CRIT Rate last.",
+    "zh-tw": "爭鋒賞宴、大世界這類允許吃 BUFF 藥、女巫生效的環境，主詞條首選暗屬性傷害，其次暴擊傷害，暴擊率排到最後。",
+    "ja": "「バトル・バンケット」やフィールドのようにバフ薬と魔女のバフが使える環境では、メインは闇ダメージアップが第一、次にクリティカルダメージ、クリティカル率は最後。",
+    "ko": "「시련의 연회」나 필드처럼 버프 약과 마녀 버프가 적용되는 환경에서는 주 옵션은 암속성 피해 증가가 1순위, 다음이 치명 피해, 치명 확률은 마지막.",
+    "zh-cn": "争锋赏宴、大世界这类允许吃 BUFF 药、女巫生效的环境，主词条首选暗属性伤害，其次暴击伤害，暴击率排到最后。"
    }
   },
   {
@@ -20669,7 +20666,7 @@
    "topic": "build",
    "at": 307,
    "text": {
-    "en": "An Exe at 0+0 on a stand-in Arc gains more from a CRIT DMG main stat, so take that first.",
+    "en": "An Exe at 0+0 on a stand-in Arc gains more from a CRIT DMG main stat, which then comes first.",
     "zh-tw": "0+0 的{char:Exe}用下位弧盤時，主詞條優先選暴擊傷害，這時提升更大。",
     "ja": "0+0の{char:Exe}が代替の弧盤を使うなら、メインはクリティカルダメージを優先するほうが伸びが大きい。",
     "ko": "0+0 {char:Exe}가 대체 아크를 쓸 때는 주 옵션으로 치명 피해를 우선하는 편이 상승이 크다.",
@@ -20682,11 +20679,11 @@
    "topic": "build",
    "at": 313,
    "text": {
-    "en": "Sub-stats and drive blocks: CRIT Rate, CRIT DMG, DMG bonus of any kind and ATK Bonus are the four useful stats; ignore the rest.",
-    "zh-tw": "副詞條與驅動塊：暴擊率、暴擊傷害、通用增傷、攻擊力% 這四條是有效詞條，其餘不用看。",
-    "ja": "サブステータスと駆動ブロック：クリティカル率、クリティカルダメージ、汎用のダメージアップ、攻撃力％の4つが有効で、ほかは見なくてよい。",
-    "ko": "부 옵션과 드라이브 블록: 치명 확률, 치명 피해, 범용 피해 증가, 공격력% 네 가지가 유효 옵션이고 나머지는 볼 필요 없다.",
-    "zh-cn": "副词条与驱动块：暴击率、暴击伤害、通用增伤、攻击力% 这四条是有效词条，其余不用看。"
+    "en": "Sub-stats and drive blocks: CRIT Rate, CRIT DMG, DMG bonus of any kind and ATK Bonus are the four useful stats.",
+    "zh-tw": "副詞條與驅動塊：暴擊率、暴擊傷害、通用增傷、攻擊力% 這四條是有效詞條。",
+    "ja": "サブステータスと駆動ブロック：クリティカル率、クリティカルダメージ、汎用のダメージアップ、攻撃力％の4つが有効。",
+    "ko": "부 옵션과 드라이브 블록: 치명 확률, 치명 피해, 범용 피해 증가, 공격력% 네 가지가 유효 옵션이다.",
+    "zh-cn": "副词条与驱动块：暴击率、暴击伤害、通用增伤、攻击力% 这四条是有效词条。"
    }
   },
   {
@@ -20734,10 +20731,10 @@
    "topic": "build",
    "reply": 325147974928,
    "text": {
-    "en": "Summary card, slot 4 Exe (damage): {arc:虚线彼方} at Ascension 1 (570 ATK, 48% CRIT DMG); the Chaos set {cart:迪亚波罗斯} (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats Chaos DMG bonus, CRIT DMG, CRIT Rate (for a quick finished build, optional in the early game).",
+    "en": "Summary card, slot 4 Exe (damage): {arc:虚线彼方} at Ascension 1 (570 ATK, 48% CRIT DMG); the Chaos set {cart:迪亚波罗斯} (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats Chaos DMG bonus, CRIT DMG, CRIT Rate (for a quick finished build, also an option in the early game).",
     "zh-tw": "一圖流 4 號{char:Exe}（輸出）：{arc:虚线彼方} 1 階（攻擊力 570、暴擊傷害 48%）；暗套{cart:迪亚波罗斯}（2 件暗傷、4 件無視暗抗）；主詞條暗屬性傷害、暴擊傷害、暴擊率（快速畢業，開荒可選）。",
-    "ja": "まとめ画像の4番{char:Exe}（アタッカー）：{arc:虚线彼方}1段階（攻撃力570、クリティカルダメージ48%）。闇セット{cart:迪亚波罗斯}（2セット闇ダメージ、4セット闇耐性無視）。メインは闇ダメージアップ、クリティカルダメージ、クリティカル率（早く仕上げる場合、序盤は任意）。",
-    "ko": "요약 이미지 4번 {char:Exe}(딜러): {arc:虚线彼方} 1단계(공격력 570, 치명 피해 48%). 암속성 세트 {cart:迪亚波罗斯}(2세트 암속성 피해, 4세트 암속성 저항 무시). 주 옵션은 암속성 피해 증가, 치명 피해, 치명 확률(빠른 졸업용, 초반에는 선택).",
+    "ja": "まとめ画像の4番{char:Exe}（アタッカー）：{arc:虚线彼方}1段階（攻撃力570、クリティカルダメージ48%）。闇セット{cart:迪亚波罗斯}（2セット闇ダメージ、4セット闇耐性無視）。メインは闇ダメージアップ、クリティカルダメージ、クリティカル率（早く仕上げる場合、序盤の選択肢にもなる）。",
+    "ko": "요약 이미지 4번 {char:Exe}(딜러): {arc:虚线彼方} 1단계(공격력 570, 치명 피해 48%). 암속성 세트 {cart:迪亚波罗斯}(2세트 암속성 피해, 4세트 암속성 저항 무시). 주 옵션은 암속성 피해 증가, 치명 피해, 치명 확률(빠른 졸업용, 초반에도 선택지가 됨).",
     "zh-cn": "一图流 4 号{char:Exe}（输出）：{arc:虚线彼方} 1 阶（攻击力 570、暴击伤害 48%）；暗套{cart:迪亚波罗斯}（2 件暗伤、4 件无视暗抗）；主词条暗属性伤害、暴击伤害、暴击率（快速毕业，开荒可选）。"
    }
   },
@@ -20773,12 +20770,15 @@
    "topic": "team:@62",
    "reply": 325373568208,
    "text": {
-    "en": "Taking Exe along clears a few seconds faster than {char:黑羽} as the sole damage dealer; that comparison used only {char:黑羽}, {char:早雾} and {char:伊洛伊} or {char:灵可}.",
+    "en": "Taking Exe along clears a few seconds faster than {char:黑羽} as the sole damage dealer; the sole-dealer team in that comparison had only three characters: {char:黑羽}, {char:早雾}, and {char:伊洛伊} or {char:灵可}.",
     "zh-tw": "帶上{char:Exe}一起打，會比{char:黑羽}單 C 快幾秒；比較時單 C 隊只有{char:黑羽}、{char:早雾}、{char:伊洛伊}或{char:灵可}三個人。",
     "ja": "{char:Exe}を入れると、{char:黑羽}単独アタッカーより数秒速い。比較した単独アタッカー編成は{char:黑羽}、{char:早雾}、{char:伊洛伊}か{char:灵可}の3人だけ。",
     "ko": "{char:Exe}를 함께 데려가면 {char:黑羽} 원딜보다 몇 초 빠르다. 비교한 원딜 파티는 {char:黑羽}, {char:早雾}, {char:伊洛伊} 또는 {char:灵可} 세 명뿐이었다.",
     "zh-cn": "带上{char:Exe}一起打，会比{char:黑羽}单 C 快几秒；比较时单 C 队只有{char:黑羽}、{char:早雾}、{char:伊洛伊}或{char:灵可}三个人。"
-   }
+   },
+   "also": [
+    325375719616
+   ]
   },
   {
    "source": "sikaomiao-exe",
@@ -20823,11 +20823,11 @@
    "kind": "pull",
    "reply": 325153395088,
    "text": {
-    "en": "If you already have {char:安魂曲} at 4+1, Exe is weaker than her and can be skipped.",
-    "zh-tw": "已有 4+1 {char:安魂曲}的話，{char:Exe}不如{char:安魂曲}，可以跳過。",
+    "en": "For a player who already has {char:安魂曲} at 4+1, the creator rates Exe below her and says he can be skipped.",
+    "zh-tw": "已有 4+1 {char:安魂曲}的玩家，創作者認為{char:Exe}不如{char:安魂曲}，可以跳過。",
     "ja": "4+1の{char:安魂曲}がいるなら、{char:Exe}は彼女に及ばず見送ってよい。",
     "ko": "4+1 {char:安魂曲}가 있다면 {char:Exe}는 그녀만 못하니 건너뛰어도 된다.",
-    "zh-cn": "已有 4+1 {char:安魂曲}的话，{char:Exe}不如{char:安魂曲}，可以跳过。"
+    "zh-cn": "已有 4+1 {char:安魂曲}的玩家，创作者认为{char:Exe}不如{char:安魂曲}，可以跳过。"
    }
   },
   {
@@ -20835,11 +20835,11 @@
    "kind": "pull",
    "reply": 325415058752,
    "text": {
-    "en": "From 4+1, going on to 6+1 is not weak, but it is hard to say it pays; the creator would not pull further.",
-    "zh-tw": "已有 4+1 時，6+1 雖然不弱，但不好說；問創作者的話就不抽了。",
-    "ja": "4+1からさらに6+1まで進めるのは弱くはないが何とも言えず、投稿者ならもう引かない。",
-    "ko": "4+1에서 6+1까지 가는 것은 약하지는 않지만 장담하기 어렵고, 제작자라면 더 뽑지 않는다.",
-    "zh-cn": "已有 4+1 时，6+1 虽然不弱，但不好说；问创作者的话就不抽了。"
+    "en": "For {char:Exe} at 4+1, going on to 6+1 is not weak, but it is hard to say it pays; the creator would not pull further.",
+    "zh-tw": "{char:Exe}已有 4+1 時，6+1 雖然不弱，但不好說；問創作者的話就不抽了。",
+    "ja": "{char:Exe}を4+1からさらに6+1まで進めるのは弱くはないが何とも言えず、投稿者ならもう引かない。",
+    "ko": "{char:Exe}를 4+1에서 6+1까지 올리는 것은 약하지는 않지만 장담하기 어렵고, 제작자라면 더 뽑지 않는다.",
+    "zh-cn": "{char:Exe}已有 4+1 时，6+1 虽然不弱，但不好说；问创作者的话就不抽了。"
    }
   },
   {
@@ -20847,11 +20847,11 @@
    "kind": "pull",
    "reply": 325153441856,
    "text": {
-    "en": "{char:黑羽} is a top-tier must-have who fits many teams; it is best to add her at a later rerun.",
-    "zh-tw": "{char:黑羽}是強無敵的人權卡，很多隊都能進，之後復刻最好還是補上。",
-    "ja": "{char:黑羽}は非常に強い必須級キャラで多くの編成に入れるため、のちの復刻で確保するのがよい。",
-    "ko": "{char:黑羽}는 매우 강한 필수급 캐릭터로 여러 파티에 들어가니, 나중 복각 때 확보하는 것이 좋다.",
-    "zh-cn": "{char:黑羽}是强无敌的人权卡，很多队都能进，之后复刻最好还是补上。"
+    "en": "{char:黑羽} is a top-tier must-have who fits many teams; for a player without her, the creator thinks it best to add her when she reruns.",
+    "zh-tw": "{char:黑羽}是強無敵的人權卡，很多隊都能進；沒有她的玩家，創作者認為等她復刻時最好補上。",
+    "ja": "{char:黑羽}は非常に強い必須級キャラで多くの編成に入れるため、持っていないプレイヤーは復刻の際に確保するのがよいという。",
+    "ko": "{char:黑羽}는 매우 강한 필수급 캐릭터로 여러 파티에 들어가니, 없는 플레이어는 복각할 때 확보하는 것이 좋다고 한다.",
+    "zh-cn": "{char:黑羽}是强无敌的人权卡，很多队都能进；没有她的玩家，创作者认为等她复刻时最好补上。"
    }
   },
   {
@@ -20859,11 +20859,11 @@
    "kind": "pull",
    "reply": 326219800512,
    "text": {
-    "en": "{char:早雾} is worth choosing and building: she always finds a use somewhere.",
-    "zh-tw": "{char:早雾}可選可練，總有能用到的地方。",
-    "ja": "{char:早雾}は選んで育てる価値があり、どこかで必ず使い道がある。",
-    "ko": "{char:早雾}는 골라서 키울 만하며, 어디선가 반드시 쓸 곳이 있다.",
-    "zh-cn": "{char:早雾}可选可练，总有能用到的地方。"
+    "en": "Taking {char:早雾} with a character selector and building her is fine by the creator: she always finds a use somewhere.",
+    "zh-tw": "用自選換{char:早雾}來練，創作者認為可以，總有能用到的地方。",
+    "ja": "自選で{char:早雾}を選んで育てるのはよいとする。どこかで必ず使い道がある。",
+    "ko": "선택권으로 {char:早雾}를 골라 키우는 것은 괜찮다고 본다. 어디선가 반드시 쓸 곳이 있다.",
+    "zh-cn": "用自选换{char:早雾}来练，创作者认为可以，总有能用到的地方。"
    }
   }
  ]
