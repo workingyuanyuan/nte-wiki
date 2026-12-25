@@ -1,6 +1,6 @@
 ---
 title: "파티 구성"
-description: "이환(NTE) Bilibili 공략 제작자가 캐릭터 17명에게 추천하는 파티 구성."
+description: "이환(NTE) Bilibili 공략 제작자가 캐릭터 18명에게 추천하는 파티 구성."
 aliases:
   - "Teams"
   - "配隊"
@@ -9,10 +9,18 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 19편(2026-04-28~2026-12-18 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22 확인)"
-lastVerified: 2026-12-22
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 23편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24 확인)"
+lastVerified: 2026-12-24
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
+  - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
+    url: https://www.bilibili.com/video/BV12eUxzRE6z/
+  - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1wwmQzSEF2/
+  - title: "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感 (Bilibili, 异环攻略组, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1t5mRzMEnh/
+  - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐 (Bilibili, 思考喵星人, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV14LmRzqEro/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
@@ -200,3 +208,24 @@ sources:
 | --- | --- |
 | 차지 울티메이트 파티 | [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
 | 차지 울티메이트 파티(저비용판) | [이능력자·제로](/ko/characters/zero/) + [민트](/ko/characters/mint/) + [스키아](/ko/characters/skia/) + [카오스](/ko/characters/chaos/) |
+
+## 니샤
+
+| [零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV12eUxzRE6z/) | 멤버 |
+| --- | --- |
+| 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) |
+
+| [叫我棉被, 零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 노바 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) | 1순위 |
+| 파티 | 니샤 + [잔홍](/ko/characters/zankou/) + [다포딜](/ko/characters/daffodill/) + [링코](/ko/characters/linko/) | 레이븐 없는 붕괴 파티 |
+
+| [异环攻略组, 니샤 공략](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | 니샤 + [라크리모사](/ko/characters/lacrimosa/) 또는 [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) 또는 [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) 또는 [레이븐](/ko/characters/blackbird/) | 하니엘은 일로이가 없을 때의 대체 |
+| 파티 | 니샤 + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 실전 시연 파티 |
+
+| [思考喵星人, 니샤 공략](https://www.bilibili.com/video/BV14LmRzqEro/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) | 각성 0과 전용 아크 기준. 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
+| 파티 | 니샤 + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 각성 1과 전용 아크, 레이븐 없는 기준. 자리 순서는 일로이, 사키리, 다포딜, 니샤 |

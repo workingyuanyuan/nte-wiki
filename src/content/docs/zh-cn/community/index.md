@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《异环》玩家攻略：23 部 Bilibili 攻略视频为 24 名角色排的配队与养成。"
+description: "《异环》玩家攻略：27 部 Bilibili 攻略视频为 25 名角色排的配队与养成。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,12 +8,20 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版，国服、国服创作体验服；23 部 Bilibili 视频（2026-04-23 至 2026-12-18 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22 读取）"
-lastVerified: 2026-12-22
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版，国服、国服创作体验服；27 部 Bilibili 视频（2026-04-23 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24 读取）"
+lastVerified: 2026-12-24
 caveat: "每支队伍与每份养成都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
 sources:
+  - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili，零号攻略组，2026-12-20）"
+    url: https://www.bilibili.com/video/BV12eUxzRE6z/
   - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略（Bilibili，零号攻略组，2026-12-18）"
     url: https://www.bilibili.com/video/BV19DUhzJEhW/
+  - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1wwmQzSEF2/
+  - title: "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感（Bilibili，异环攻略组，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1t5mRzMEnh/
+  - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐（Bilibili，思考喵星人，2026-12-17）"
+    url: https://www.bilibili.com/video/BV14LmRzqEro/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili，思考喵星人，2026-11-26）"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili，思考喵星人，2026-11-26）"
@@ -76,12 +84,17 @@ sources:
 - [安魂曲攻略](/zh-cn/community/lacrimosa/)
 - [娜娜莉攻略](/zh-cn/community/nanally/)
 - [小吱攻略](/zh-cn/community/chiz/)
+- [妮夏攻略](/zh-cn/community/nitsa/)
 
 ## 来源
 
 | 创作者 | 视频 | 发布日期 | 服务器 | 游戏版本 | 角色 |
 | --- | --- | --- | --- | --- | --- |
+| 零号攻略组 | [【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限](https://www.bilibili.com/video/BV12eUxzRE6z/) | 2026-12-20 | 国服 | 1.6 版 | 妮夏 |
 | 零号攻略组 | [【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略](https://www.bilibili.com/video/BV19DUhzJEhW/) | 2026-12-18 | 国服 | 1.6 版 | 伊洛伊 |
+| 叫我棉被、零号攻略组 | [【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 2026-12-17 | 国服 | 1.6 版 | 妮夏 |
+| 异环攻略组 | [【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 2026-12-17 | 国服 | 1.6 版 | 妮夏 |
+| 思考喵星人 | [【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐](https://www.bilibili.com/video/BV14LmRzqEro/) | 2026-12-17 | 国服 | 1.6 版 | 妮夏 |
 | 思考喵星人 | [【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐](https://www.bilibili.com/video/BV1wtymzvEpb/) | 2026-11-26 | 国服 | 1.5 版 | Exe |
 | 思考喵星人 | [【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐](https://www.bilibili.com/video/BV17QyyzHE8F/) | 2026-11-26 | 国服 | 1.5 版 | Exe |
 | 零号攻略组 | [【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV15AymzQEDP/) | 2026-11-26 | 国服 | 1.5 版 | 卡厄斯 |

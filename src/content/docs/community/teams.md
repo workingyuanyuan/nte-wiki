@@ -1,6 +1,6 @@
 ---
 title: "Teams"
-description: "NTE teams that Bilibili guide creators recommend for 17 characters."
+description: "NTE teams that Bilibili guide creators recommend for 18 characters."
 aliases:
   - "配隊"
   - "配队"
@@ -9,10 +9,18 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 19 Bilibili videos (2026-04-28 to 2026-12-18, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 23 Bilibili videos (2026-04-28 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24)"
+lastVerified: 2026-12-24
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
+  - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
+    url: https://www.bilibili.com/video/BV12eUxzRE6z/
+  - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1wwmQzSEF2/
+  - title: "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感 (Bilibili, 异环攻略组, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1t5mRzMEnh/
+  - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐 (Bilibili, 思考喵星人, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV14LmRzqEro/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
@@ -200,3 +208,24 @@ sources:
 | --- | --- |
 | Charge Ultimate team | [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
 | Charge Ultimate team, budget version | [Esper Zero](/characters/zero/) + [Mint](/characters/mint/) + [Skia](/characters/skia/) + [Chaos](/characters/chaos/) |
+
+## Nitsa
+
+| [零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV12eUxzRE6z/) | Members |
+| --- | --- |
+| Team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) |
+
+| [叫我棉被, 零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/) | Members | Note |
+| --- | --- | --- |
+| Nova team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) | first choice |
+| Team | Nitsa + [Zankou](/characters/zankou/) + [Daffodill](/characters/daffodill/) + [Linko](/characters/linko/) | Break team without Blackbird |
+
+| [异环攻略组, Nitsa guide](https://www.bilibili.com/video/BV1t5mRzMEnh/) | Members | Note |
+| --- | --- | --- |
+| Team | Nitsa + [Lacrimosa](/characters/lacrimosa/) or [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) or [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) or [Blackbird](/characters/blackbird/) | Haniel stands in when you have no Iroi |
+| Team | Nitsa + [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | the team of the demonstration |
+
+| [思考喵星人, Nitsa guide](https://www.bilibili.com/video/BV14LmRzqEro/) | Members | Note |
+| --- | --- | --- |
+| Team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) | for Awakening 0 with the signature Arc; slot order Blackbird, Daffodill, Iroi, Nitsa |
+| Team | Nitsa + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | for Awakening 1 with the signature Arc, without Blackbird; slot order Iroi, Sakiri, Daffodill, Nitsa |

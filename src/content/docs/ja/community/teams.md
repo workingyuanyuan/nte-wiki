@@ -1,6 +1,6 @@
 ---
 title: "編成"
-description: "NTE（異環）の Bilibili 攻略投稿者が 17 キャラクターに推奨する編成。"
+description: "NTE（異環）の Bilibili 攻略投稿者が 18 キャラクターに推奨する編成。"
 aliases:
   - "Teams"
   - "配隊"
@@ -9,10 +9,18 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 19 本（2026-04-28〜2026-12-18 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22 確認）"
-lastVerified: 2026-12-22
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 23 本（2026-04-28〜2026-12-20 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24 確認）"
+lastVerified: 2026-12-24
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
+  - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili、零号攻略组、2026-12-20）"
+    url: https://www.bilibili.com/video/BV12eUxzRE6z/
+  - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-12-17）"
+    url: https://www.bilibili.com/video/BV1wwmQzSEF2/
+  - title: "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感（Bilibili、异环攻略组、2026-12-17）"
+    url: https://www.bilibili.com/video/BV1t5mRzMEnh/
+  - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐（Bilibili、思考喵星人、2026-12-17）"
+    url: https://www.bilibili.com/video/BV14LmRzqEro/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili、思考喵星人、2026-11-26）"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili、思考喵星人、2026-11-26）"
@@ -200,3 +208,24 @@ sources:
 | --- | --- |
 | 充蓄必殺チーム | [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
 | 充蓄必殺チーム（低コスト版） | [異能者・零](/ja/characters/zero/) + [ミント](/ja/characters/mint/) + [翳](/ja/characters/skia/) + [カオス](/ja/characters/chaos/) |
+
+## ニーシャ
+
+| [零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV12eUxzRE6z/) | メンバー |
+| --- | --- |
+| チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) |
+
+| [叫我棉被、零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | メンバー | 注記 |
+| --- | --- | --- |
+| 暗星チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) | 第一候補 |
+| チーム | ニーシャ + [残虹](/ja/characters/zankou/) + [ダフォディール](/ja/characters/daffodill/) + [リンコ](/ja/characters/linko/) | クロバネなしのブレイク編成 |
+
+| [异环攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1t5mRzMEnh/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | ニーシャ + [レクイエム](/ja/characters/lacrimosa/)または[ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/)または[ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/)または[クロバネ](/ja/characters/blackbird/) | ハニアはイロヒがいない場合の代わり |
+| チーム | ニーシャ + [ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | 実戦で使った編成 |
+
+| [思考喵星人，ニーシャ攻略](https://www.bilibili.com/video/BV14LmRzqEro/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/) | 覚醒0と専用弧盤の構成。並び順はクロバネ、ダフォディール、イロヒ、ニーシャ |
+| チーム | ニーシャ + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) | 覚醒1と専用弧盤、クロバネなしの構成。並び順はイロヒ、早霧、ダフォディール、ニーシャ |
