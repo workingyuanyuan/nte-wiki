@@ -11,7 +11,7 @@ import os
 import re
 from pathlib import Path
 
-from build_pages import DOCS, LANGS, PREFIX, TODAY, write_archive, yaml_str
+from build_pages import DOCS, LANGS, PREFIX, frontmatter_of, write_archive
 
 # The system pages in the order of the sidebar group "Systems and names" (astro.config.mjs).
 SYSTEMS = ['controls', 'boards', 'esper-cycles', 'combat', 'arcs', 'consoles', 'progression', 'affection', 'exploration',
@@ -142,19 +142,10 @@ def page(section, lang, version, notes=None):
     lab = LL[lang]
     fields = counts(lang) if section == 'items' else {'v': version}
     desc = lab['desc'][section].format(**fields)
-    fm = ['---', 'title: ' + yaml_str(lab['title'][section]), 'description: ' + yaml_str(desc), 'aliases:']
-    seen = {lab['title'][section]}
-    for k in LANGS:
-        t = LL[k]['title'][section]
-        if t not in seen:
-            fm.append('  - ' + yaml_str(t))
-            seen.add(t)
-    fm += ['appliesTo: ' + yaml_str(lab['applies'][section].format(v=version)), 'caveat: ' + yaml_str(lab['caveat'][section]),
-           f'lastVerified: {TODAY}', 'sidebar:', '  order: -1', 'sources:']
-    for t, u in sources(section, lang, version, notes):
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
+    fm = frontmatter_of({k: LL[k]['title'][section] for k in LANGS}, lang, desc, lab['applies'][section].format(v=version), lab['caveat'][section],
+                           sources(section, lang, version, notes), ['sidebar:', '  order: -1'])
     body = [f'- [{t}](/{PREFIX[lang]}{section}/{s}/)' for s, t in pages(section, lang)]
-    return '\n'.join(fm + ['---', '']) + '\n' + '\n'.join(body) + '\n'
+    return fm + '\n\n' + '\n'.join(body) + '\n'
 
 
 def build_indexes():
