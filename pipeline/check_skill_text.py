@@ -9,7 +9,6 @@
 #
 #   uv run --with opencc-python-reimplemented pipeline/check_skill_text.py
 
-import json
 import os
 import re
 import sys
