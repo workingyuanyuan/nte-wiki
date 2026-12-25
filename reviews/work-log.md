@@ -197,3 +197,10 @@ Who wrote and checked what, with which model, and how much was checked.
 - `SOURCES.md` said that 梦轩dada gives the heavy attack 4 layers, CRIT Rate and ignored DEF. The video does not: that was the transcript. Sentence removed.
 - Another reader checked the corrected records in five languages and read 47 prose units (0 flagged); the last wording of one optional step (3 units) was read by the session that wrote it.
 - A second reader compared the five language versions of all 83: ja and ko had dropped the names of two cartridges and the signature Arc of one pull tier; "Awakening 3" as a count now says three Awakenings; the subject of one sentence was restored.
+
+## 2026-12-25: Version 1.6 and Nitsa
+
+- Why late: the notice of Version 1.6 is titled "… Update Notice"; `VERSION_TITLE` knew only "patch notes" and "update notes", so the watch filed it as an ordinary notice. The pattern now takes "Version X.Y … Update Notice"; a test holds the titles the list has shown.
+- Written in a cloud session: `versions/1-6` and `characters/nitsa` (en, zh-tw, ja, ko; zh-cn by script), and the home page, character list, Boards, Names, Iroi, Mint, Edgar and Adler. The community pages were rebuilt, so that they link Nitsa's page and name her Awakenings. `SOURCES.md` says what was read, how, and what was left out.
+- Checked by two readers who did not write the pages: one read all five notices in a browser against every row of the version page and the notice facts of Nitsa's page (no wrong date, price or number; one Taiwan name, one doubled row, unclear qualifiers and the missing launch prices corrected), the other compared about 500 texts and values of Nitsa's page with Everness in five languages (no error on the page). Other readers read the 665 changed units of prose (0 flagged), and one more checked the sentences rewritten after the first check against the notices.
+- Not done: `upstream/manifest.json` does not hold the new notice's fingerprint, because the session's shell could not reach the official site; the next watch run records it. `pipeline/build_pages.py` ran only for the character lists and the section indexes, for want of `pipeline/cache/`.

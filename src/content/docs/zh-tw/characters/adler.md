@@ -5,11 +5,17 @@ aliases:
   - Adler
   - アドレー
   - 아들러
-appliesTo: Version 1.5, game data 1.5.4
-caveat: 2026-12-02 開放的兩個限定棋盤皆不包含阿德勒，兩者都收錄哈尼婭、海月與翳。最後收錄阿德勒的棋盤已於 2026-12-02 05:59 (UTC+8) 結束。
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+appliesTo: Version 1.6, game data 1.5.4
+caveat: 2026-12-23 開放的兩個限定棋盤「流形理論」與「生命線」都收錄阿德勒，兩者皆於 2027-01-13 05:59 (UTC+8) 結束。
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sources:
+  - title: 1.6 版更新公告，2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告，2026-12-21（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告，2026-12-21（韓文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30 停服維護公告（1.5 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30 停服維護公告（1.5 版下半，日文）
@@ -84,6 +90,8 @@ sources:
 | 「預言終幕時」 | [黑羽](/zh-tw/characters/blackbird/) | 2026-09-30 維護後至 2026-10-21 05:59 (UTC+8) |
 | 「破曉前」 | [真紅](/zh-tw/characters/shinku/) | 2026-11-11 維護後至 2026-12-02 05:59 (UTC+8) |
 | 「電子人之夢」 | [曳爾沐](/zh-tw/characters/elyms/) | 2026-11-11 維護後至 2026-12-02 05:59 (UTC+8) |
+| 「流形理論」 | [妮夏](/zh-tw/characters/nitsa/) | 2026-12-23 維護後至 2027-01-13 05:59 (UTC+8) |
+| 「生命線」 | [伊洛伊](/zh-tw/characters/iroi/) | 2026-12-23 維護後至 2027-01-13 05:59 (UTC+8) |
 
 ## 技能
 

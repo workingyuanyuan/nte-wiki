@@ -43,6 +43,35 @@ test('a patch announcement and a first build at .4 both trigger version review',
 	assert.ok(lines.some((line) => line.startsWith('note: new notice: 999002:')));
 });
 
+test('the titles that announce a version, and those that only name one', async (t) => {
+	const known = JSON.parse(read('upstream/manifest.json')).notices[0].url;
+	const titles = [
+		// Titles the site's notice list has shown.
+		['Version 1.5 [Once Upon a Glitched Call] Patch Notes', 'new version notice'],
+		['Version 1.6 Crimson Vows and Final Bows Update Notice', 'new version notice'],
+		['Server Maintenance Notice: December 2', 'new maintenance notice'],
+		['Version 1.6 PC Pre-Download Available', 'note: new notice'],
+		['Version 1.4 NTE x Porsche Fan Creation Contest', 'note: new notice'],
+		['NTE V1.6 Fan Creation Event: Enter to Win $1,000 + Annulith x6,480!', 'note: new notice'],
+		['Account Action Notice: 2026-12-21 (UTC+8)', 'note: new notice'],
+		// Made up: the older wording, and an update notice of something other than a version.
+		['Version 1.1 Update Notes', 'new version notice'],
+		['Privacy Policy Update Notice', 'note: new notice'],
+	];
+	const list = (items) => '<div class="listNews">' + items.map(([url, title]) =>
+		`<a href="${url}"><span class="title">${title}</span><span class="date">2099-01-01</span></a>`).join('') + '</div>';
+	t.mock.method(globalThis, 'fetch', async (url, { method }) => {
+		if (method === 'HEAD') return new Response(null, { status: 404 });
+		if (url.endsWith('/index.html')) return new Response(list(titles.map(([title], i) => [`/${888001 + i}.html`, title])));
+		if (url.endsWith('/index1.html')) return new Response(list([[known, 'known']]));
+		return new Response('<div class="articleCont">fixture</div>');
+	});
+	const lines = [];
+	t.mock.method(console, 'log', (line) => lines.push(line));
+	assert.equal(await main(), 1);
+	assert.deepEqual(titles.map(([title], i) => [title, lines.find((line) => line.includes(`: ${888001 + i}: ${title} `))?.split(`: ${888001 + i}: `)[0]]), titles);
+});
+
 test('the watch accepts complete data and localisation pins only', () => {
 	for (const file of [nanoka, assets]) {
 		const pattern = new RegExp(pins[file]);

@@ -1,17 +1,23 @@
 ---
 title: 캐릭터 목록
-description: 1.5 버전의 플레이 가능 캐릭터는 26명이며, S급 20명, A급 6명이다.
+description: 1.6 버전의 플레이 가능 캐릭터는 27명이며, S급 21명, A급 6명이다.
 aliases:
   - Characters
   - 角色列表
   - キャラクター一覧
-appliesTo: 1.5 버전, 게임 데이터 1.5.4
+appliesTo: 1.6 버전, 게임 데이터 1.5.4
 caveat: 이능력자·제로는 모든 플레이어가 처음부터 보유하는 캐릭터다.
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sidebar:
   order: 0
 sources:
+  - title: 1.6 버전 업데이트 공지, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 버전 업데이트 공지, 2026-12-21(일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 버전 업데이트 공지, 2026-12-21(한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30 점검 공지(1.5 버전 후반)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
@@ -32,6 +38,7 @@ sources:
 
 | 캐릭터 | 등급 | 속성 |
 | --- | --- | --- |
+| [니샤](/ko/characters/nitsa/) | S급, 한정 | 혼 |
 | [Exe](/ko/characters/exe/) | S급, 한정 | 암 |
 | [엘림](/ko/characters/elyms/) | S급, 한정 | 빛 |
 | [아카네 린](/ko/characters/akane-rin/) | S급, 한정 | 상 |

@@ -1,17 +1,6 @@
 {
  "_about": "Names the community section needs beyond the site's pages and records/arcs.json. `characters`: a character with no page yet, with its two passives (Passive 1 and 2, in the order of the game data), from the nanoka.cc game data in each language; the name from the official 1.6 update notice of each language, and no passives until the game data has them (nitsa). `arcs`: Arcs missing from records/arcs.json, from nanoka.cc weapon.json 1.5.4, or from the 1.6 update notices (`fork_nitsa`, a key of our own). `cartridges`: cartridge sets, from nanoka.cc console.json 1.5.4 in each language, Traditional Chinese from the site's consoles page. `aliases`: other spellings the guides use for a character -> slug.",
- "characters": {
-  "nitsa": {
-   "name": {
-    "en": "Nitsa",
-    "zh-tw": "妮夏",
-    "zh-cn": "妮夏",
-    "ja": "ニーシャ",
-    "ko": "니샤"
-   },
-   "passives": {}
-  }
- },
+ "characters": {},
  "arcs": {
   "fork_exe": {
    "en": "Dotted Horizon",

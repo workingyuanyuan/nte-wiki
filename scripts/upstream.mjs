@@ -40,8 +40,9 @@ const LIST_PAGES = 5;
 const NOTICE_URL = /^https:\/\/nte\.perfectworld\.com\/en\/article\/news\/[a-z]+\/(\d{8})\/(\d+)\.html$/;
 const GAME_DATA = 'https://static.nanoka.cc/nte/';
 const GAME_DATA_URL = /^https:\/\/static\.nanoka\.cc\/nte\/(\d+)\.(\d+)\.(\d+)\//;
-// Only these words mark a version: "Version 1.4 NTE x Porsche Fan Creation Contest" also starts with a version number.
-const VERSION_TITLE = /\bpatch notes\b|\bupdate notes\b/i;
+// "Version 1.4 NTE x Porsche Fan Creation Contest" also starts with a version number, so a number alone marks no
+// version. "Update Notice" counts only behind one: "Version 1.6 Crimson Vows and Final Bows Update Notice".
+const VERSION_TITLE = /\bpatch notes\b|\bupdate notes\b|^\s*Version \d+\.\d+\b.*\bupdate notice\s*$/i;
 const MAINTENANCE_TITLE = /\bmaintenance\b/i;
 const LANGUAGE_DIRS = new Set(['zh-tw', 'zh-cn', 'ja', 'ko']);
 // A plain client name, without personal details (see the root AGENTS.md).

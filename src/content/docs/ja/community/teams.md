@@ -67,6 +67,42 @@ sources:
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
 ---
 
+## ニーシャ
+
+| [零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV12eUxzRE6z/) | メンバー |
+| --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) |
+
+| [叫我棉被、零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | メンバー | 注記 |
+| --- | --- | --- |
+| 暗星チーム | [ニーシャ](/ja/characters/nitsa/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) | 第一候補 |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [残虹](/ja/characters/zankou/) + [ダフォディール](/ja/characters/daffodill/) + [リンコ](/ja/characters/linko/) | クロバネなしのブレイク編成 |
+
+| [异环攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1t5mRzMEnh/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [レクイエム](/ja/characters/lacrimosa/)または[ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/)または[ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/)または[クロバネ](/ja/characters/blackbird/) | ハニアはイロヒがいない場合の代わり |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | 実戦で使った編成 |
+
+| [思考喵星人，ニーシャ攻略](https://www.bilibili.com/video/BV14LmRzqEro/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/) | 覚醒0と専用弧盤の構成。並び順はクロバネ、ダフォディール、イロヒ、ニーシャ |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) | 覚醒1と専用弧盤、クロバネなしの構成。並び順はイロヒ、早霧、ダフォディール、ニーシャ |
+
+| [卡特亚，ニーシャ攻略](https://www.bilibili.com/video/BV1GBmDzKEhc/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [ダフォディール](/ja/characters/daffodill/) + [クロバネ](/ja/characters/blackbird/) + [残虹](/ja/characters/zankou/)または[早霧](/ja/characters/sakiri/) | 失諧編成の変形。残虹がいなければ早霧を検討し、クロバネがいなければその枠は誰でもよい |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) | 浸染を軸にした編成 |
+
+| [梦轩dada，ニーシャ攻略](https://www.bilibili.com/video/BV1hTmXzNE4g/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/)または[レクイエム](/ja/characters/lacrimosa/)または[Exe](/ja/characters/exe/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/)または[リンコ](/ja/characters/linko/)または[ハニア](/ja/characters/haniel/) | 覚醒0と専用弧盤の構成。実演の並び順はクロバネ、ダフォディール、イロヒ、ニーシャ |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [イロヒ](/ja/characters/iroi/) + [ダフォディール](/ja/characters/daffodill/) + [ハニア](/ja/characters/haniel/)または[早霧](/ja/characters/sakiri/) | クロバネがいない間のつなぎの編成。早霧が空いていれば替えるとバフ量も維持率も上がる |
+
+| [打游戏的老二，ニーシャ攻略](https://www.bilibili.com/video/BV1NAmdzvEAc/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 浸染編成で、ニーシャは控えから魂ダメージを出す。相属性枠は明音凛が最も強く、他のキャラでは大きく落ちる |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [ダフォディール](/ja/characters/daffodill/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 暗星編成で、ニーシャが場に出て精神ダメージを出す |
+
 ## Exe
 
 | [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | メンバー |
@@ -214,39 +250,3 @@ sources:
 | --- | --- |
 | 充蓄必殺チーム | [異能者・零](/ja/characters/zero/) + [九原](/ja/characters/jiuyuan/) + [ハソール](/ja/characters/hathor/) + [カオス](/ja/characters/chaos/) |
 | 充蓄必殺チーム（低コスト版） | [異能者・零](/ja/characters/zero/) + [ミント](/ja/characters/mint/) + [翳](/ja/characters/skia/) + [カオス](/ja/characters/chaos/) |
-
-## ニーシャ
-
-| [零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV12eUxzRE6z/) | メンバー |
-| --- | --- |
-| チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) |
-
-| [叫我棉被、零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | メンバー | 注記 |
-| --- | --- | --- |
-| 暗星チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) | 第一候補 |
-| チーム | ニーシャ + [残虹](/ja/characters/zankou/) + [ダフォディール](/ja/characters/daffodill/) + [リンコ](/ja/characters/linko/) | クロバネなしのブレイク編成 |
-
-| [异环攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1t5mRzMEnh/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | ニーシャ + [レクイエム](/ja/characters/lacrimosa/)または[ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/)または[ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/)または[クロバネ](/ja/characters/blackbird/) | ハニアはイロヒがいない場合の代わり |
-| チーム | ニーシャ + [ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) | 実戦で使った編成 |
-
-| [思考喵星人，ニーシャ攻略](https://www.bilibili.com/video/BV14LmRzqEro/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [イロヒ](/ja/characters/iroi/) | 覚醒0と専用弧盤の構成。並び順はクロバネ、ダフォディール、イロヒ、ニーシャ |
-| チーム | ニーシャ + [イロヒ](/ja/characters/iroi/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) | 覚醒1と専用弧盤、クロバネなしの構成。並び順はイロヒ、早霧、ダフォディール、ニーシャ |
-
-| [卡特亚，ニーシャ攻略](https://www.bilibili.com/video/BV1GBmDzKEhc/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | ニーシャ + [ダフォディール](/ja/characters/daffodill/) + [クロバネ](/ja/characters/blackbird/) + [残虹](/ja/characters/zankou/)または[早霧](/ja/characters/sakiri/) | 失諧編成の変形。残虹がいなければ早霧を検討し、クロバネがいなければその枠は誰でもよい |
-| チーム | ニーシャ + [明音凛](/ja/characters/akane-rin/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) | 浸染を軸にした編成 |
-
-| [梦轩dada，ニーシャ攻略](https://www.bilibili.com/video/BV1hTmXzNE4g/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | ニーシャ + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/)または[レクイエム](/ja/characters/lacrimosa/)または[Exe](/ja/characters/exe/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/)または[リンコ](/ja/characters/linko/)または[ハニア](/ja/characters/haniel/) | 覚醒0と専用弧盤の構成。実演の並び順はクロバネ、ダフォディール、イロヒ、ニーシャ |
-| チーム | ニーシャ + [イロヒ](/ja/characters/iroi/) + [ダフォディール](/ja/characters/daffodill/) + [ハニア](/ja/characters/haniel/)または[早霧](/ja/characters/sakiri/) | クロバネがいない間のつなぎの編成。早霧が空いていれば替えるとバフ量も維持率も上がる |
-
-| [打游戏的老二，ニーシャ攻略](https://www.bilibili.com/video/BV1NAmdzvEAc/) | メンバー | 注記 |
-| --- | --- | --- |
-| チーム | ニーシャ + [明音凛](/ja/characters/akane-rin/)または[ハソール](/ja/characters/hathor/)または[翳](/ja/characters/skia/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 浸染編成で、ニーシャは控えから魂ダメージを出す。相属性枠は明音凛が最も強く、他のキャラでは大きく落ちる |
-| チーム | ニーシャ + [ダフォディール](/ja/characters/daffodill/) + [クロバネ](/ja/characters/blackbird/) + [イロヒ](/ja/characters/iroi/)または[早霧](/ja/characters/sakiri/)または[ハニア](/ja/characters/haniel/) | 暗星編成で、ニーシャが場に出て精神ダメージを出す |

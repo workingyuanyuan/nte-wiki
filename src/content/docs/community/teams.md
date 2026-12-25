@@ -67,6 +67,42 @@ sources:
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
 ---
 
+## Nitsa
+
+| [零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV12eUxzRE6z/) | Members |
+| --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) |
+
+| [叫我棉被, 零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/) | Members | Note |
+| --- | --- | --- |
+| Nova team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) | first choice |
+| Team | [Nitsa](/characters/nitsa/) + [Zankou](/characters/zankou/) + [Daffodill](/characters/daffodill/) + [Linko](/characters/linko/) | Break team without Blackbird |
+
+| [异环攻略组, Nitsa guide](https://www.bilibili.com/video/BV1t5mRzMEnh/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Lacrimosa](/characters/lacrimosa/) or [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) or [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) or [Blackbird](/characters/blackbird/) | Haniel stands in when you have no Iroi |
+| Team | [Nitsa](/characters/nitsa/) + [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | the team of the demonstration |
+
+| [思考喵星人, Nitsa guide](https://www.bilibili.com/video/BV14LmRzqEro/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) | for Awakening 0 with the signature Arc; slot order Blackbird, Daffodill, Iroi, Nitsa |
+| Team | [Nitsa](/characters/nitsa/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | for Awakening 1 with the signature Arc, without Blackbird; slot order Iroi, Sakiri, Daffodill, Nitsa |
+
+| [卡特亚, Nitsa guide](https://www.bilibili.com/video/BV1GBmDzKEhc/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Daffodill](/characters/daffodill/) + [Blackbird](/characters/blackbird/) + [Zankou](/characters/zankou/) or [Sakiri](/characters/sakiri/) | a variant of the Discord team; without Zankou consider Sakiri, and without Blackbird anyone can take that slot |
+| Team | [Nitsa](/characters/nitsa/) + [Akane Rin](/characters/akane-rin/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) | the Stain route |
+
+| [梦轩dada, Nitsa guide](https://www.bilibili.com/video/BV1hTmXzNE4g/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) or [Lacrimosa](/characters/lacrimosa/) or [Exe](/characters/exe/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Linko](/characters/linko/) or [Haniel](/characters/haniel/) | for Awakening 0 with the signature Arc; slot order in the demonstration: Blackbird, Daffodill, Iroi, Nitsa |
+| Team | [Nitsa](/characters/nitsa/) + [Iroi](/characters/iroi/) + [Daffodill](/characters/daffodill/) + [Haniel](/characters/haniel/) or [Sakiri](/characters/sakiri/) | a stopgap without Blackbird; Sakiri, if free, buffs more and with better uptime |
+
+| [打游戏的老二, Nitsa guide](https://www.bilibili.com/video/BV1NAmdzvEAc/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | a Stain team with Nitsa played off-field for Psyche damage; Akane Rin is by far the best Lakshana pick |
+| Team | [Nitsa](/characters/nitsa/) + [Daffodill](/characters/daffodill/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | a Nova team with Nitsa on the field for Mental damage |
+
 ## Exe
 
 | [大宅鱼儿, Exe guide](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | Members |
@@ -214,39 +250,3 @@ sources:
 | --- | --- |
 | Charge Ultimate team | [Esper Zero](/characters/zero/) + [Jiuyuan](/characters/jiuyuan/) + [Hathor](/characters/hathor/) + [Chaos](/characters/chaos/) |
 | Charge Ultimate team, budget version | [Esper Zero](/characters/zero/) + [Mint](/characters/mint/) + [Skia](/characters/skia/) + [Chaos](/characters/chaos/) |
-
-## Nitsa
-
-| [零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV12eUxzRE6z/) | Members |
-| --- | --- |
-| Team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) |
-
-| [叫我棉被, 零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/) | Members | Note |
-| --- | --- | --- |
-| Nova team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) | first choice |
-| Team | Nitsa + [Zankou](/characters/zankou/) + [Daffodill](/characters/daffodill/) + [Linko](/characters/linko/) | Break team without Blackbird |
-
-| [异环攻略组, Nitsa guide](https://www.bilibili.com/video/BV1t5mRzMEnh/) | Members | Note |
-| --- | --- | --- |
-| Team | Nitsa + [Lacrimosa](/characters/lacrimosa/) or [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) or [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) or [Blackbird](/characters/blackbird/) | Haniel stands in when you have no Iroi |
-| Team | Nitsa + [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) | the team of the demonstration |
-
-| [思考喵星人, Nitsa guide](https://www.bilibili.com/video/BV14LmRzqEro/) | Members | Note |
-| --- | --- | --- |
-| Team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Iroi](/characters/iroi/) | for Awakening 0 with the signature Arc; slot order Blackbird, Daffodill, Iroi, Nitsa |
-| Team | Nitsa + [Iroi](/characters/iroi/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | for Awakening 1 with the signature Arc, without Blackbird; slot order Iroi, Sakiri, Daffodill, Nitsa |
-
-| [卡特亚, Nitsa guide](https://www.bilibili.com/video/BV1GBmDzKEhc/) | Members | Note |
-| --- | --- | --- |
-| Team | Nitsa + [Daffodill](/characters/daffodill/) + [Blackbird](/characters/blackbird/) + [Zankou](/characters/zankou/) or [Sakiri](/characters/sakiri/) | a variant of the Discord team; without Zankou consider Sakiri, and without Blackbird anyone can take that slot |
-| Team | Nitsa + [Akane Rin](/characters/akane-rin/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) | the Stain route |
-
-| [梦轩dada, Nitsa guide](https://www.bilibili.com/video/BV1hTmXzNE4g/) | Members | Note |
-| --- | --- | --- |
-| Team | Nitsa + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) or [Lacrimosa](/characters/lacrimosa/) or [Exe](/characters/exe/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Linko](/characters/linko/) or [Haniel](/characters/haniel/) | for Awakening 0 with the signature Arc; slot order in the demonstration: Blackbird, Daffodill, Iroi, Nitsa |
-| Team | Nitsa + [Iroi](/characters/iroi/) + [Daffodill](/characters/daffodill/) + [Haniel](/characters/haniel/) or [Sakiri](/characters/sakiri/) | a stopgap without Blackbird; Sakiri, if free, buffs more and with better uptime |
-
-| [打游戏的老二, Nitsa guide](https://www.bilibili.com/video/BV1NAmdzvEAc/) | Members | Note |
-| --- | --- | --- |
-| Team | Nitsa + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | a Stain team with Nitsa played off-field for Psyche damage; Akane Rin is by far the best Lakshana pick |
-| Team | Nitsa + [Daffodill](/characters/daffodill/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | a Nova team with Nitsa on the field for Mental damage |

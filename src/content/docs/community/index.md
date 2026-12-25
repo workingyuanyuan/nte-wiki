@@ -78,6 +78,7 @@ sources:
 
 - [Teams](/community/teams/)
 - [Character builds](/community/builds/)
+- [Nitsa guide](/community/nitsa/)
 - [Exe guide](/community/exe/)
 - [Elyms guide](/community/elyms/)
 - [Akane Rin guide](/community/akane-rin/)
@@ -90,7 +91,6 @@ sources:
 - [Lacrimosa guide](/community/lacrimosa/)
 - [Nanally guide](/community/nanally/)
 - [Chiz guide](/community/chiz/)
-- [Nitsa guide](/community/nitsa/)
 
 ## Source
 

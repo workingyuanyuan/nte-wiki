@@ -1,3 +1,0 @@
-{
-	"new version notice: 265734": "the Version 1.6 patch notes (2026-12-21), titled \"Update Notice\", which VERSION_TITLE in scripts/upstream.mjs does not match, so the line prints as \"note: new notice\"; waits on that pattern and then on the version update of upstream/README.md. Do not remove while 265734 is not in the pages: --write would record it as known and Version 1.6 would never be reported"
-}

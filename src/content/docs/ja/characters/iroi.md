@@ -5,14 +5,20 @@ aliases:
   - Iroi
   - 伊洛伊
   - 일로이
-appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: イロヒは限定キャラで、「ラスト・リゾート」ボードの開催中にのみ入手できる。前回の開催は2026-08-19 05:59 (UTC+8) に終了した。
-effectiveDate: 2026-07-28
-lastVerified: 2026-11-22
+appliesTo: バージョン1.6、ゲームデータ1.5.4
+caveat: イロヒは限定キャラで、「ラスト・リゾート」ボードの開催中にのみ入手できる。復刻は2027-01-13 05:59 (UTC+8) に終了する。
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 art:
   - title: キャラクター紹介
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: Ver1.6アップデートのお知らせ、2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Ver1.6アップデートのお知らせ、2026-12-21（日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Ver1.6アップデートのお知らせ、2026-12-21（韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-07-28のメンテナンスのお知らせ（バージョン1.2後半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260728/263296.html
   - title: 2026-07-28のメンテナンスのお知らせ（バージョン1.2後半、日本語）
@@ -75,9 +81,12 @@ sources:
 | --- | --- |
 | ボード | スカボロー市場の限定ボード「ラスト・リゾート」 |
 | 初回開催 | 2026-07-29のメンテナンス終了後から2026-08-19 05:59 (UTC+8) まで |
+| 復刻 | 2026-12-23のメンテナンス終了後から2027-01-13 05:59 (UTC+8) まで |
 | 開放条件 | 本編クエスト「序章 - 新たな目的地 - 『骨董品屋エイボン』へ」をクリア |
-| ボードのAランクキャラ | [ハニア](/ja/characters/haniel/)、[海月](/ja/characters/aurelia/)、[翳](/ja/characters/skia/) |
+| ボードのAランクキャラ | 初回開催：[ハニア](/ja/characters/haniel/)、[海月](/ja/characters/aurelia/)、[翳](/ja/characters/skia/)。復刻：[ミント](/ja/characters/mint/)、[エドガー](/ja/characters/edgar/)、[アドレー](/ja/characters/adler/) |
 | サイコロ報酬 | グライダースキン「子羊ヘリ」、B100の乗り物スキン「トリプル・メイツ」、コスチューム「アークメイジ」。「旅路ギフト」画面で累計50、120、200回で受け取れるほか、マスに止まって先に手に入ることもある |
+
+サイコロの回数はボード名ごとに数えられ、初回開催での旅路ギフトの進行状況は復刻に引き継がれる。
 
 ## スキル
 

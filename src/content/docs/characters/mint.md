@@ -5,14 +5,20 @@ aliases:
   - 薄荷
   - ミント
   - 민트
-appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Neither Limited Board that opened on 2026-12-02 carries Mint; both carry Haniel, Aurelia and Skia. The last Boards with Mint closed on 2026-12-02 at 05:59 (UTC+8).'
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+appliesTo: Version 1.6, game data 1.5.4
+caveat: 'Mint is on the two Limited Boards that opened on 2026-12-23, "Theory of Fluidity" and "The Lifeline"; both close on 2027-01-13 at 05:59 (UTC+8).'
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: Version 1.6 patch notes, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
@@ -110,6 +116,8 @@ Mint is one of three A-Class characters that share a place on Limited Boards, be
 | "Foretold Finale" | [Blackbird](/characters/blackbird/) | 2026-09-30, after maintenance, to 2026-10-21 05:59 (UTC+8) |
 | "Before the Dawn" | [Shinku](/characters/shinku/) | 2026-11-11, after maintenance, to 2026-12-02 05:59 (UTC+8) |
 | "Android Dreams" | [Elyms](/characters/elyms/) | 2026-11-11, after maintenance, to 2026-12-02 05:59 (UTC+8) |
+| "Theory of Fluidity" | [Nitsa](/characters/nitsa/) | 2026-12-23, after maintenance, to 2027-01-13 05:59 (UTC+8) |
+| "The Lifeline" | [Iroi](/characters/iroi/) | 2026-12-23, after maintenance, to 2027-01-13 05:59 (UTC+8) |
 
 ## Skills
 
