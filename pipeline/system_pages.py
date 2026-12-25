@@ -652,9 +652,6 @@ RECORD_OF = {'affection': 'bond', 'exploration': 'exploration', 'bosses': 'bosse
 
 
 def build_systems():
-    if not os.path.exists(OUT):
-        print(OUT, 'missing: run pipeline/build_records.py --systems')
-        return
     rec = load(OUT)
     for page, parts in PAGES.items():
         ev = rec['everness'][page]
