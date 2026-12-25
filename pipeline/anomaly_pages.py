@@ -222,8 +222,6 @@ def manual_page(rec, lang, anomaly_of, drop):
 
 def build_anomalies():
     path = 'records/anomalies.json'
-    if not os.path.exists(path):
-        return
     rec = json.load(open(path, encoding='utf-8'))
     rec['by_id'] = {a['id']: a for a in rec['anomalies']}
     by_name = {a['en']['name']: a['id'] for a in rec['anomalies']}
