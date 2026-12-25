@@ -102,7 +102,6 @@ DISTRICTS = {
 }
 
 ELEMENT = {'UNBAL_BAR_' + k: k for k in ('COSMOS', 'NATURE', 'INCANTATION', 'PSYCHE', 'CHAOS', 'LAKSHANA')}
-RES_KEY = {'COSMOS': 'Cosmos', 'NATURE': 'Nature', 'INCANTATION': 'Incantation', 'PSYCHE': 'Psyche', 'CHAOS': 'Chaos', 'LAKSHANA': 'Lakshana'}
 # Attribute names: Chinese as pipeline/README.md fixes them; Japanese and Korean from the game data.
 ATTR = {
     'en': {'COSMOS': 'Cosmos', 'NATURE': 'Anima', 'INCANTATION': 'Incantation', 'PSYCHE': 'Psyche', 'CHAOS': 'Chaos', 'LAKSHANA': 'Lakshana'},
@@ -375,7 +374,7 @@ def bosses_record(data, cc, gloss, read):
         mat = next(k for k in data['en'] if k.startswith('Worldboss_material_0') and en['DropID'] and
                    any(mode_boss(s, 'en') == clean(en['MonsterName']) for s in data['en'][k]['sources']))
         e = enemies[key]
-        res = {k: st['DamageResist' + RES_KEY[k] + 'Base'] for k in RES_KEY}
+        res = {k: st['DamageResist' + k.capitalize() + 'Base'] for k in ELEMENT.values()}
         others = sorted(set(v for k, v in res.items() if k != weak))
         hunts.append({'id': key, 'sort': en['Sort'], 'names': {lang: e[lang]['name'] for lang in LANGS}, 'place': {lang: e[lang]['place'] for lang in LANGS},
                       'tw_from': {f: e['tw_from'][f] for f in ('name', 'place')},
