@@ -35,11 +35,11 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, cells, characters, md_escape, section, set_nte_source, set_source, table_rows, tw_origins  # noqa: E402
+from build_pages import DOCS, LANGS, NANOKA, PREFIX, cell, cells, characters, md_escape, section, set_nte_source, set_source, table_rows, tw_origins  # noqa: E402
+from build_records import EVERNESS, load  # noqa: E402
 from fetch_nanoka import BASE, CACHE, LANGS as NLANGS, VERSION, character_ids, get  # noqa: E402
+from skill_text import clean  # noqa: E402
 
-NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
-EVERNESS = os.path.join(os.path.dirname(__file__), 'cache', 'everness')
 OUT = 'records/systems.json'
 
 # Bond Level at which each stage item is given: the drop tables behind each level's reward, as
@@ -112,14 +112,6 @@ ATTR = {
 }
 
 PLACEHOLDER = re.compile(r'<!>|暂无|普通礼物|特殊礼物|测试|background description|Background Description')
-
-
-def load(path):
-    return json.load(open(path, encoding='utf-8'))
-
-
-def clean(s):
-    return (s or '').replace('\r\n', '\n').replace('\r', '\n').strip()
 
 
 def strip_tags(s):
@@ -519,10 +511,6 @@ LS = {
         risk='고위험 의뢰', commission='의뢰', code='코드', enemy='적', hunter='헌터 레벨', rules_for='난이도 {d}, {who}:', all='모든 의뢰', rules='난이도별 규칙', diff='난이도', rule='규칙',
         and_=', ', or_=', ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
 }
-
-def cell(text):
-    return md_escape(' '.join(clean(text).split())) if text else '—'
-
 
 def link(c, lang):
     n = md_escape(c['names'][lang])
