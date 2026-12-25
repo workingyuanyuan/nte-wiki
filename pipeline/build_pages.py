@@ -159,6 +159,16 @@ def cell(text):
     return md_escape(' '.join(text.split())) if text else '—'
 
 
+def frontmatter_of(titles, lang, desc, applies, caveat, src, more):
+    # The front matter of a page written whole from records; `more`: lines before the sources.
+    fm = ['---', 'title: ' + yaml_str(titles[lang]), 'description: ' + yaml_str(desc), 'aliases:']
+    fm += ['  - ' + yaml_str(t) for t in dict.fromkeys(titles.values()) if t != titles[lang]]
+    fm += ['appliesTo: ' + yaml_str(applies), 'caveat: ' + yaml_str(caveat), f'lastVerified: {TODAY}', *more, 'sources:']
+    for t, u in src:
+        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
+    return '\n'.join(fm + ['---'])
+
+
 def characters():
     out = {}
     for f in sorted(glob.glob(f'{DOCS}/characters/*.md')):

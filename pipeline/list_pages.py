@@ -22,7 +22,7 @@
 import json
 import os
 
-from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, TODAY, L, align_dates, cell, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, L, align_dates, cell, characters, frontmatter_of, md_escape, nte_source, taiwan_share, tw_origins, write_archive
 
 LL = {
     'en': dict(
@@ -94,19 +94,9 @@ NONE = '—'
 
 
 def frontmatter(lang, kind, desc, rec, src, taiwan):
-    fm = ['---', 'title: ' + yaml_str(LL[lang]['titles'][kind]), 'description: ' + yaml_str(desc), 'aliases:']
-    seen = {LL[lang]['titles'][kind]}
-    for k in LANGS:
-        t = LL[k]['titles'][kind]
-        if t not in seen:
-            fm.append('  - ' + yaml_str(t))
-            seen.add(t)
-    fm += ['appliesTo: ' + yaml_str(L[lang]['applies'].format(v=rec['version'])),
-           'caveat: ' + yaml_str(L[lang]['caveat'] if lang != 'zh-tw' or taiwan == 1 else LL['zh-tw']['caveat_tw' if taiwan >= 0.5 else 'caveat_cn']),
-           f'lastVerified: {TODAY}', 'sidebar:', f'  order: {ORDER.index(kind)}', 'sources:']
-    for t, u in src:
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    return '\n'.join(fm + ['---'])
+    caveat = L[lang]['caveat'] if lang != 'zh-tw' or taiwan == 1 else LL['zh-tw']['caveat_tw' if taiwan >= 0.5 else 'caveat_cn']
+    return frontmatter_of({k: LL[k]['titles'][kind] for k in LANGS}, lang, desc, L[lang]['applies'].format(v=rec['version']), caveat, src,
+                             ['sidebar:', f'  order: {ORDER.index(kind)}'])
 
 
 def sources(lang, rec, kind, rows, extra=()):
