@@ -5,9 +5,9 @@ aliases:
   - 翳
   - 스키아
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Skia is on both Limited Boards that run from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8): Exe''s "Offline Equations" and Chaos''s "Forsaken Path".'
+caveat: 'Skia was on both Limited Boards that ran from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8): Exe''s "Offline Equations" and Chaos''s "Forsaken Path".'
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 sources:
   - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html

@@ -5,9 +5,9 @@ aliases:
   - Aurelia
   - 우미츠키
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 海月出现在 2026-12-02 至 2026-12-23 05:59 (UTC+8) 开放的两个限定棋盘：Exe 的「离线的算式」与卡厄斯的「无归路」。
+caveat: 海月曾出现在已于 2026-12-23 05:59 (UTC+8) 结束的两个限定棋盘（2026-12-02 开放）：Exe 的「离线的算式」与卡厄斯的「无归路」。
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 sources:
   - title: 2026-11-30 停服维护公告（1.5 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html

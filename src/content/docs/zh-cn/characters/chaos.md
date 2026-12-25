@@ -6,9 +6,9 @@ aliases:
   - カオス
   - 카오스
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 卡厄斯是限定角色，只能在「无归路」限定棋盘开放期间取得。返场期间为 2026-12-02 至 2026-12-23 05:59 (UTC+8)。
+caveat: 卡厄斯是限定角色，只能在「无归路」限定棋盘开放期间取得。该棋盘上一次开放已于 2026-12-23 05:59 (UTC+8) 结束。
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: 角色介绍
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20

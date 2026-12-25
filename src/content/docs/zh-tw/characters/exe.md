@@ -2,9 +2,9 @@
 title: Exe
 description: Exe 是 1.5 版加入的限定 S 級角色，屬性為暗。
 appliesTo: 1.5 版，2026-12-02 上線時的 Exe
-caveat: 'Exe 是限定角色：僅可在「離線的算式」棋盤開放期間取得。該棋盤首次開放為 2026-12-02 至 2026-12-23 05:59 (UTC+8)。'
+caveat: 'Exe 是限定角色：僅可在「離線的算式」棋盤開放期間取得。該棋盤上一次開放已於 2026-12-23 05:59 (UTC+8) 結束。'
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: 官方角色介紹
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=21

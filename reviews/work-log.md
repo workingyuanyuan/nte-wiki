@@ -23,6 +23,13 @@ Who wrote and checked what, with which model, and how much was checked.
 - `community/builds` shows only the newest version's cards per character, so the 1.6 cards replace the older ones of Blackbird, Linko, Zankou, Daffodill and Sakiri.
 - `pipeline/community_zh_cn.py` rewrote three older zh-cn claims (图示 to 图标).
 - Prose ledger: about 420 units read by Claude Sonnet (`claude -p`); 11 flagged, 7 rewritten, 4 accepted (the script's description line in en and ja, two community cells read without their header).
+## 2026-12-24: unattended upstream watch, the Boards of Version 1.5's second half closed
+
+- Writer: Claude Opus 5.6. The caveats of Exe, Chaos, Haniel, Aurelia, Skia and `versions/1-5` now give 2026-12-23 05:59 (UTC+8) as past, in five languages (`zh-cn` by script), with the sentence on the second-half A-Class characters in `versions/1-5` (en, ja, ko). No new source.
+- Checks: the closing times and A-Class characters were read again in the 2026-11-30 maintenance notice (en, jp, kr, cn and the Taiwan post), the event periods of `versions/1-5` in the two English notices. `lastVerified` moved on these pages; their skill text, values and other sections were not read again.
+- Second model: Claude Sonnet, which had not written it, checked the changed sentences against the notices fetched afresh (en, jp, kr, cn, Taiwan): no factual error; one Korean wording (`마지막 기간`, which can read as the final run) changed on Chaos and Exe.
+- Held: notice 265734, the Version 1.6 patch notes, titled "Update Notice". `VERSION_TITLE` in `scripts/upstream.mjs` does not match it, so it was reported only as a note. `upstream/held.json` keeps `--write` from recording it as known. No page has Version 1.6 yet; Mint, Edgar and Adler are on its first Boards, so their caveats and `systems/boards` are behind.
+- `build_pages.py` ran without the everness.info cache: the Taiwan names of its example items came from `records/systems.json`; every page under `systems/` came out identical to `main`.
 
 ## 2026-12-23: rotations as key tables on the guide pages
 
