@@ -155,6 +155,10 @@ def paragraphs(text):
 NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 
 
+def cell(text):
+    return md_escape(' '.join(text.split())) if text else '—'
+
+
 def characters():
     out = {}
     for f in sorted(glob.glob(f'{DOCS}/characters/*.md')):

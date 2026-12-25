@@ -23,7 +23,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, example, md_escape, section, set_nte_source, set_source, tw_origins  # noqa: E402
+from build_pages import DOCS, LANGS, PREFIX, cell, example, section, set_nte_source, set_source, tw_origins  # noqa: E402
 
 PAGE = 'systems/minigames.md'
 RECORD = 'records/minigames.json'
@@ -118,10 +118,6 @@ def record():
             'everness': read, 'groups': groups,
             # the page's own name for each mini-game, which an item can share (the tile face "Little Sparrow")
             'labels': {lang: LM[lang]['groups'] for lang in LM}}
-
-
-def cell(text):
-    return md_escape(' '.join(text.split())) if text else '—'
 
 
 def build_minigames():

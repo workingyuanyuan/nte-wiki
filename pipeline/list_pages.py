@@ -22,7 +22,7 @@
 import json
 import os
 
-from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, TODAY, L, align_dates, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, TODAY, L, align_dates, cell, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
 
 LL = {
     'en': dict(
@@ -91,10 +91,6 @@ LL = {
 }
 ORDER = ['gliders', 'mod-parts', 'figurines', 'gifts', 'achievements', 'profile', 'furniture', 'food']
 NONE = '—'
-
-
-def cell(text):
-    return md_escape(' '.join(text.split())) if text else NONE
 
 
 def frontmatter(lang, kind, desc, rec, src, taiwan):
