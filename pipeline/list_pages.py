@@ -23,6 +23,7 @@ import json
 import os
 
 from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, L, align_dates, cell, characters, frontmatter_of, md_escape, nte_source, taiwan_share, tw_origins, write_archive
+from fetch_nanoka import character_ids
 
 LL = {
     'en': dict(
@@ -114,7 +115,7 @@ def sources(lang, rec, kind, rows, extra=()):
     if kind == 'gifts':
         chars = characters()
         slug = next(s for r in rows for s in r['fans'])
-        cid = character_id(slug)
+        cid = character_ids()[slug]
         out += [(lab['src_char'].format(v=v, lang=langs[k], name=chars[slug][lang]), f'{base}/{SRC[k]}/character/{cid}.json') for k in SRC]
         out += [(video_title(lang, lab, x, chars), x['url']) for x in videos()[1]]
     # The Traditional Chinese text's source, in every language, as on the progression page.
@@ -125,11 +126,6 @@ def sources(lang, rec, kind, rows, extra=()):
     if tw_origins(rows, *extra)['nte']:
         out.append(nte_source(lang))
     return out
-
-
-def character_id(slug):
-    from fetch_nanoka import character_ids
-    return character_ids()[slug]
 
 
 def item_page(rec, kind, lang):
