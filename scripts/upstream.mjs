@@ -51,7 +51,7 @@ const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-che
 
 /** The key a line is held by: its kind and id, the first two fields. */
 const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
-const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
+const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex') });
 const day = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? ''));
 
 /** Fetches a URL. Returns null for a 404, throws for any other failure; tries once more after a network error or a 5xx. */
@@ -267,7 +267,7 @@ export async function main() {
 			else delete cited[url];
 		}
 		const notices = [...byUrl.values()].sort((a, b) => b.date.localeCompare(a.date) || b.url.localeCompare(a.url));
-		const manifest = { origin: OFFICIAL, list: LIST, read: new Date().toISOString().slice(0, 10), notices, cited };
+		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited };
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;

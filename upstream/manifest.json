@@ -1,6 +1,4 @@
 {
-	"origin": "https://nte.perfectworld.com",
-	"list": "/en/article/news/",
 	"read": "2026-12-25",
 	"notices": [
 		{
@@ -108,12 +106,10 @@
 	],
 	"cited": {
 		"https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html": {
-			"sha256": "bd9e531a6554061965fe37e990052add2f68e1a4b305f87f62604bc3e3a5673f",
-			"characters": 14835
+			"sha256": "bd9e531a6554061965fe37e990052add2f68e1a4b305f87f62604bc3e3a5673f"
 		},
 		"https://nte.perfectworld.com/en/article/news/gameevent/20261218/265692.html": {
-			"sha256": "8cce13084e5f6eea91b74e520e153d2e2d29a496f1e54c397e28a867216f2e9f",
-			"characters": 2334
+			"sha256": "8cce13084e5f6eea91b74e520e153d2e2d29a496f1e54c397e28a867216f2e9f"
 		}
 	}
 }
