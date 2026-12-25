@@ -2,6 +2,17 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-25: unattended guide watch, four more version 1.6 Nitsa guides taken
+
+- 83 claims, written by Claude Opus 5.6: 卡特亚 (`BV1GBmDzKEhc`, 32), 梦轩dada (`BV1hTmXzNE4g`, 25), 打游戏的老二 (`BV1NAmdzvEAc`, 18) and 叮咣一顿炫 (`BV1L1mozREY1`, 8). Leads were Gemini Neon (medium) transcripts of 60-second chunks; the writer checked the main tables, cards and team demos on frames.
+- First check, the draft of 81 claims against the cited clips and across the four written languages: Gemini Neon (high, through agy). It flagged 20 claims against the video; the errors it found were fixed and three tips it missed were added. Not applied: its objections to the site's own terms and to dating "for now" as version 1.6. The two claims from a pinned comment had no video check.
+- Second check with the same model: 8 of 43 jobs, then its quota ran out. In its place a Claude Sonnet subagent checked the 25 claims changed or added since the first check, against frames, transcripts and the pinned comment, and compared the languages of all 83: 24 right, 1 wrong (a heavy attack that is two held strings), fixed. It did not listen to the audio.
+- The last fixes, and one reason reworded after the build because it is shown under one team only, were read again by the writer only.
+- Not certain: what 打游戏的老二 means by 3层怪; the claims say "three layers of enemies". A step that names a skill of 黑之书 for Daffodill is left out as unclear.
+- No build cards recorded for the four; their build advice is in tips and gains.
+- Two candidates declined from title, description and pinned comment, without watching: Arc lore (`BV1YeUCzUEPi`) and a ranking of Esper Cycles (`BV1HXUrzZELd`).
+- Prose ledger: 428 units read by Claude Sonnet (`claude -p`), 10 flagged, all for a missing player name: 4 rewritten; 6 accepted, cells whose table header names the creator (2 read without the header, 4 with 卡特亚 taken for a character).
+
 ## 2026-12-24: unattended guide watch, four version 1.6 Nitsa guides taken
 
 - Tools: agy answered but was not used; Codex could not start in the sandbox (read-only file system). Claims were written by Claude Opus 5.6 from frames at 1280 px every 2 s, the summary pictures and the creators' replies; the speech subtitles were a lead only.

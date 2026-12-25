@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，国服、国服创作体验服；23 部 Bilibili 视频（2026-04-28 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24 读取）"
-lastVerified: 2026-12-24
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，国服、国服创作体验服；26 部 Bilibili 视频（2026-04-28 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25 读取）"
+lastVerified: 2026-12-25
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili，零号攻略组，2026-12-20）"
@@ -21,6 +21,12 @@ sources:
     url: https://www.bilibili.com/video/BV1t5mRzMEnh/
   - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐（Bilibili，思考喵星人，2026-12-17）"
     url: https://www.bilibili.com/video/BV14LmRzqEro/
+  - title: "【异环】妮夏综合测评：双马尾荡秋千飞行！武器对比+技能解读+空幕选择+觉醒提升！（Bilibili，卡特亚，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1GBmDzKEhc/
+  - title: "【异环】妮夏攻略！首个心灵系大C值得抽吗？特效最华丽的角色？技能/弧盘/空幕/配队强度/养成/抽取建议！异环1.6（Bilibili，梦轩dada，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1hTmXzNE4g/
+  - title: "【异环1.6】妮夏详细攻略（Bilibili，打游戏的老二，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1NAmdzvEAc/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili，思考喵星人，2026-11-26）"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili，思考喵星人，2026-11-26）"
@@ -229,3 +235,18 @@ sources:
 | --- | --- | --- |
 | 队伍 | 妮夏 + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/) |  |
 | 队伍 | 妮夏 + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) |  |
+
+| [卡特亚，妮夏攻略](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | 妮夏 + [达芙蒂尔](/zh-cn/characters/daffodill/) + [黑羽](/zh-cn/characters/blackbird/) + [残虹](/zh-cn/characters/zankou/)或[早雾](/zh-cn/characters/sakiri/) |  |
+| 队伍 | 妮夏 + [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) |  |
+
+| [梦轩dada，妮夏攻略](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | 妮夏 + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/)或[安魂曲](/zh-cn/characters/lacrimosa/)或[Exe](/zh-cn/characters/exe/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[灵可](/zh-cn/characters/linko/)或[哈尼娅](/zh-cn/characters/haniel/) |  |
+| 队伍 | 妮夏 + [伊洛伊](/zh-cn/characters/iroi/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [哈尼娅](/zh-cn/characters/haniel/)或[早雾](/zh-cn/characters/sakiri/) |  |
+
+| [打游戏的老二，妮夏攻略](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | 妮夏 + [明音凛](/zh-cn/characters/akane-rin/)或[哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) |  |
+| 队伍 | 妮夏 + [达芙蒂尔](/zh-cn/characters/daffodill/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) |  |
