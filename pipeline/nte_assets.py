@@ -26,6 +26,8 @@ import re
 import sys
 import urllib.request
 
+from skill_text import clean as norm
+
 COMMIT = 'c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e'
 VERSION = '1.5.4'
 REPO = 'https://github.com/Waifus-Grace/NTE_Assets'
@@ -103,10 +105,6 @@ def ui_labels(keys):
                 sys.exit(f'NTE_Assets {UI_FILE[lang]} ST_Ui/{k}: no label ({t!r})')
             out[k][lang] = t
     return out
-
-
-def norm(s):
-    return (s or '').replace('\r\n', '\n').replace('\r', '\n').strip()
 
 
 PLACEHOLDER = re.compile(r'^(?:\d|暂无|暫無)?$|<!>')
