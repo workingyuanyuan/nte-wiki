@@ -68,10 +68,6 @@ def segments(text):
     return [(s, it) for s, it in merged]
 
 
-def tags(text):
-    return {m.group(1) for m in TAG.finditer(text) if m.group(1)}
-
-
 def plain(text):
     # The text without any markup.
     return ''.join(s for s, _ in segments(text))
@@ -107,14 +103,6 @@ def phase_name(name, zh, kind):
     return m.group(1) if m else name
 
 
-def md_line(parts, escape):
-    out = ''
-    for p, it in parts:
-        e = escape(p)
-        out += f'<em>{e}</em>' if it else e
-    return out
-
-
 def md_lines(text, escape):
     # [Markdown line] for each line of the text (empty lines kept as '').
     lines = [[]]
@@ -130,7 +118,7 @@ def md_lines(text, escape):
         if line:
             line[0] = (line[0][0].lstrip(), line[0][1])
             line[-1] = (line[-1][0].rstrip(), line[-1][1])
-        out.append(md_line([x for x in line if x[0]], escape))
+        out.append(''.join(f'<em>{escape(p)}</em>' if it else escape(p) for p, it in line if p))
     return out
 
 

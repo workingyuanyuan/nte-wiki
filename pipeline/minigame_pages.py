@@ -23,7 +23,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, example, md_escape, section, set_nte_source, set_source, tw_origins  # noqa: E402
+from build_pages import DOCS, LANGS, PREFIX, cell, example, section, set_nte_source, set_source, tw_origins  # noqa: E402
 
 PAGE = 'systems/minigames.md'
 RECORD = 'records/minigames.json'
@@ -120,19 +120,11 @@ def record():
             'labels': {lang: LM[lang]['groups'] for lang in LM}}
 
 
-def cell(text):
-    return md_escape(' '.join(text.split())) if text else '—'
-
-
 def build_minigames():
     # The section with one table per mini-game, after the page's last section.
-    if not os.path.exists(RECORD):
-        return
     rec = json.load(open(RECORD, encoding='utf-8'))
     for lang in LANGS:
         path = f'{DOCS}/{PREFIX[lang]}{PAGE}'
-        if not os.path.exists(path):
-            continue
         lab = LM[lang]
         md = open(path, encoding='utf-8').read()
         s = section(md, lab['h'])

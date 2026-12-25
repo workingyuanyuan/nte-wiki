@@ -22,7 +22,8 @@
 import json
 import os
 
-from build_pages import DOCS, LANGS, PREFIX, TODAY, L, align_dates, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, L, align_dates, cell, characters, frontmatter_of, md_escape, nte_source, taiwan_share, tw_origins, write_archive
+from fetch_nanoka import character_ids
 
 LL = {
     'en': dict(
@@ -90,28 +91,13 @@ LL = {
         src_evach='Everness, 업적 페이지(번체 중국어, {read} 확인)'),
 }
 ORDER = ['gliders', 'mod-parts', 'figurines', 'gifts', 'achievements', 'profile', 'furniture', 'food']
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 NONE = '—'
 
 
-def cell(text):
-    return md_escape(' '.join(text.split())) if text else NONE
-
-
 def frontmatter(lang, kind, desc, rec, src, taiwan):
-    fm = ['---', 'title: ' + yaml_str(LL[lang]['titles'][kind]), 'description: ' + yaml_str(desc), 'aliases:']
-    seen = {LL[lang]['titles'][kind]}
-    for k in LANGS:
-        t = LL[k]['titles'][kind]
-        if t not in seen:
-            fm.append('  - ' + yaml_str(t))
-            seen.add(t)
-    fm += ['appliesTo: ' + yaml_str(L[lang]['applies'].format(v=rec['version'])),
-           'caveat: ' + yaml_str(L[lang]['caveat'] if lang != 'zh-tw' or taiwan == 1 else LL['zh-tw']['caveat_tw' if taiwan >= 0.5 else 'caveat_cn']),
-           f'lastVerified: {TODAY}', 'sidebar:', f'  order: {ORDER.index(kind)}', 'sources:']
-    for t, u in src:
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    return '\n'.join(fm + ['---'])
+    caveat = L[lang]['caveat'] if lang != 'zh-tw' or taiwan == 1 else LL['zh-tw']['caveat_tw' if taiwan >= 0.5 else 'caveat_cn']
+    return frontmatter_of({k: LL[k]['titles'][kind] for k in LANGS}, lang, desc, L[lang]['applies'].format(v=rec['version']), caveat, src,
+                             ['sidebar:', f'  order: {ORDER.index(kind)}'])
 
 
 def sources(lang, rec, kind, rows, extra=()):
@@ -129,7 +115,7 @@ def sources(lang, rec, kind, rows, extra=()):
     if kind == 'gifts':
         chars = characters()
         slug = next(s for r in rows for s in r['fans'])
-        cid = character_id(slug)
+        cid = character_ids()[slug]
         out += [(lab['src_char'].format(v=v, lang=langs[k], name=chars[slug][lang]), f'{base}/{SRC[k]}/character/{cid}.json') for k in SRC]
         out += [(video_title(lang, lab, x, chars), x['url']) for x in videos()[1]]
     # The Traditional Chinese text's source, in every language, as on the progression page.
@@ -140,11 +126,6 @@ def sources(lang, rec, kind, rows, extra=()):
     if tw_origins(rows, *extra)['nte']:
         out.append(nte_source(lang))
     return out
-
-
-def character_id(slug):
-    from fetch_nanoka import character_ids
-    return character_ids()[slug]
 
 
 def item_page(rec, kind, lang):
@@ -178,8 +159,6 @@ def item_page(rec, kind, lang):
 
 def videos():
     """The guide videos that give gift prices, in the order of records/gift-prices.json."""
-    if not os.path.exists('records/gift-prices.json'):
-        return [], []
     prices = json.load(open('records/gift-prices.json', encoding='utf-8'))['prices']
     srcs = {s['id']: s for s in json.load(open('records/community/sources.json', encoding='utf-8'))['sources']}
     return prices, [srcs[i] for i in dict.fromkeys(p['source'] for p in prices)]
@@ -193,8 +172,6 @@ def prices(lang, lab, rows, chars):
     # Prices rest on one guide video each, so each row carries a footnote to that video at its gift table
     # (../AGENTS.md, Visible page); the section comes after the game data's tables.
     ps, vids = videos()
-    if not ps:
-        return []
     name = {r['id']: r[lang]['name'] for r in rows}
     num = {v['id']: i + 1 for i, v in enumerate(vids)}
     out = ['', '## ' + lab['prices'], '', f"| {lab['name']['gifts']} | {lab['price']} |", '| --- | --- |']
@@ -254,8 +231,6 @@ def achievements_page(rec, lang):
 
 def build_lists():
     path = 'records/lists.json'
-    if not os.path.exists(path):
-        return
     rec = json.load(open(path, encoding='utf-8'))
     for lang in LANGS:
         d = f'{DOCS}/{PREFIX[lang]}items'
@@ -264,8 +239,7 @@ def build_lists():
             write_archive(f'{d}/{kind}.md', item_page(rec, kind, lang))
         write_archive(f'{d}/achievements.md', achievements_page(rec, lang))
         for kind in SECTIONED:
-            if all(k in rec for k, _ in SECTIONED[kind]):
-                write_archive(f'{d}/{kind}.md', sectioned_page(rec, kind, lang))
+            write_archive(f'{d}/{kind}.md', sectioned_page(rec, kind, lang))
     for kind in [*ORDER[:4], 'achievements', *SECTIONED]:
         align_dates(f'items/{kind}.md')
     print(len(ORDER), 'item and achievement lists written per language')

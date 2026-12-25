@@ -128,8 +128,6 @@ T = {
         builds_caveat='Operators are the creator\'s: > ranks before, ≈ and = rank about equal, / means either; Arcs listed with commas are not ranked.',
         applies='{versions}, {server}; {n} Bilibili video{s} ({first} to {last}, read {read})',
         applies1='{versions}, {server}; {n} Bilibili video{s} (published {first}, read {read})',
-        teams_row='[{creator}]({url})', idx_teams='Teams that {creators} recommend for {n} characters',
-        idx_builds='Arcs, cartridge sets, main stats, sub-stats, passives and skill order for {n} characters',
         src_title='{title} (Bilibili, {creator}, {date})'),
     'zh-tw': dict(
         section='社群攻略', teams='配隊', builds='角色養成', topic='主題', holds='內容',
@@ -147,8 +145,6 @@ T = {
         builds_caveat='符號照創作者的寫法：> 表示優先，≈ 與 = 表示相近，/ 表示擇一；以頓號並列的弧盤不分先後。',
         applies='{versions}，{server}；{n} 部 Bilibili 影片（{first} 至 {last} 發布，{read} 讀取）',
         applies1='{versions}，{server}；{n} 部 Bilibili 影片（{first} 發布，{read} 讀取）',
-        idx_teams='{creators}為 {n} 名角色推薦的隊伍',
-        idx_builds='{n} 名角色的弧盤、卡帶套裝、主詞條、副詞條、被動技能與技能升級順序',
         src_title='{title}（Bilibili，{creator}，{date}）'),
     'zh-cn': dict(
         section='社群攻略', teams='配队', builds='角色养成', topic='主题', holds='内容',
@@ -166,8 +162,6 @@ T = {
         builds_caveat='符号照创作者的写法：> 表示优先，≈ 与 = 表示相近，/ 表示择一；以顿号并列的弧盘不分先后。',
         applies='{versions}，{server}；{n} 部 Bilibili 视频（{first} 至 {last} 发布，{read} 读取）',
         applies1='{versions}，{server}；{n} 部 Bilibili 视频（{first} 发布，{read} 读取）',
-        idx_teams='{creators}为 {n} 名角色推荐的队伍',
-        idx_builds='{n} 名角色的弧盘、卡带套装、主词条、副词条、被动技能与技能升级顺序',
         src_title='{title}（Bilibili，{creator}，{date}）'),
     'ja': dict(
         section='コミュニティ攻略', teams='編成', builds='キャラクター育成', topic='項目', holds='内容',
@@ -185,8 +179,6 @@ T = {
         builds_caveat='記号は投稿者の書き方のまま：> は優先、≈ と = はほぼ同等、/ はいずれか。読点で並べた弧盤は順位なし。',
         applies='{versions}、{server}；Bilibili の動画 {n} 本（{first}〜{last} 投稿、{read} 確認）',
         applies1='{versions}、{server}；Bilibili の動画 {n} 本（{first} 投稿、{read} 確認）',
-        idx_teams='{creators}が {n} キャラクターに推奨するチーム',
-        idx_builds='{n} キャラクターの弧盤、カートリッジセット、メインステータス、サブステータス、パッシブ、スキル順',
         src_title='{title}（Bilibili、{creator}、{date}）'),
     'ko': dict(
         section='커뮤니티 공략', teams='파티 구성', builds='캐릭터 육성', topic='항목', holds='내용',
@@ -204,8 +196,6 @@ T = {
         builds_caveat='기호는 제작자의 표기 그대로: > 는 우선, ≈ 와 = 는 비슷함, / 는 둘 중 하나. 쉼표로 나열한 아크는 순서가 없다.',
         applies='{versions}, {server}; Bilibili 영상 {n}편({first}~{last} 게시, {read} 확인)',
         applies1='{versions}, {server}; Bilibili 영상 {n}편({first} 게시, {read} 확인)',
-        idx_teams='{creators}이(가) 캐릭터 {n}명에게 추천한 파티',
-        idx_builds='캐릭터 {n}명의 아크, 카트리지 세트, 주 능력치, 부 능력치, 패시브, 스킬 순서',
         src_title='{title} (Bilibili, {creator}, {date})'),
 }
 # Title and aliases name the same set of strings in every language: every language's title plus these.
@@ -221,15 +211,12 @@ def aliases(kind, lang):
 
 
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'zh-cn': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
-CREATORS = {}  # a creator's name that a language writes otherwise than below, {name: {lang: name}}
 _s2t = []
 
 
 def creator(name, lang):
     """A creator's name as the channel writes it; zh-tw converts its characters to Traditional (OpenCC
     s2t, characters only), so a creator the unattended watch adds needs no entry here."""
-    if lang in CREATORS.get(name, {}):
-        return CREATORS[name][lang]
     if lang != 'zh-tw':
         return name
     if not _s2t:
@@ -968,7 +955,6 @@ def main():
         # ---- index
         srcs = sorted({s['id']: s for s in team_srcs + build_srcs}.values(), key=lambda s: s['published'], reverse=True)
         covered = sorted({x for c in shown for alt in c['slugs'] for x in alt} | set(subjects), key=order.index)
-        creators_ = t['sep'].join(dict.fromkeys(who(s) for s in team_srcs))
         topics = [f'- [{t["teams"]}](/{p}community/teams/)', f'- [{t["builds"]}](/{p}community/builds/)']
         topics += [f"- [{G[lang]['title'].format(name=plain(x))}](/{p}community/{x}/)" for x in guide_pages]
         rows = [[who(s), f"[{s['title']}]({s['url']})", s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), plain(s['subject'])] for s in srcs]

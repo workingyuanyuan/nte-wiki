@@ -98,14 +98,14 @@ for _k, _v in VL.items():
     L[_k].update(_v)
 
 
-# Labels of the skill sections. `old_details_h`: the section's former name. The slot labels are the
+# Labels of the skill sections. The slot labels are the
 # game's UI text (slot_label).
 SK = {
-    'en': dict(skills_h='Skills', details_h='Skill details', old_details_h='Skill multipliers', slot='Slot', skill='Skill', terms_h='Terms', term='Term', colon=': '),
-    'zh-tw': dict(skills_h='技能', details_h='技能詳情', old_details_h='技能倍率', slot='欄位', skill='技能', terms_h='用語', term='名稱', colon='：'),
-    'zh-cn': dict(skills_h='技能', details_h='技能详情', old_details_h='技能倍率', slot='栏位', skill='技能', terms_h='用语', term='名称', colon='：'),
-    'ja': dict(skills_h='スキル', details_h='スキル詳細', old_details_h='スキル倍率', slot='枠', skill='スキル', terms_h='用語', term='名称', colon='：'),
-    'ko': dict(skills_h='스킬', details_h='스킬 상세', old_details_h='스킬 배율', slot='슬롯', skill='스킬', terms_h='용어', term='이름', colon=': '),
+    'en': dict(skills_h='Skills', details_h='Skill details', slot='Slot', skill='Skill', terms_h='Terms', term='Term', colon=': '),
+    'zh-tw': dict(skills_h='技能', details_h='技能詳情', slot='欄位', skill='技能', terms_h='用語', term='名稱', colon='：'),
+    'zh-cn': dict(skills_h='技能', details_h='技能详情', slot='栏位', skill='技能', terms_h='用语', term='名称', colon='：'),
+    'ja': dict(skills_h='スキル', details_h='スキル詳細', slot='枠', skill='スキル', terms_h='用語', term='名称', colon='：'),
+    'ko': dict(skills_h='스킬', details_h='스킬 상세', slot='슬롯', skill='스킬', terms_h='용어', term='이름', colon=': '),
 }
 
 _UI = {}
@@ -150,6 +150,23 @@ def md_escape(line):
 def paragraphs(text):
     # Each line of the game text becomes a paragraph; empty lines are dropped.
     return '\n\n'.join(md_escape(l.strip()) for l in text.split('\n') if l.strip())
+
+
+NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
+
+
+def cell(text):
+    return md_escape(' '.join(text.split())) if text else '—'
+
+
+def frontmatter_of(titles, lang, desc, applies, caveat, src, more):
+    # The front matter of a page written whole from records; `more`: lines before the sources.
+    fm = ['---', 'title: ' + yaml_str(titles[lang]), 'description: ' + yaml_str(desc), 'aliases:']
+    fm += ['  - ' + yaml_str(t) for t in dict.fromkeys(titles.values()) if t != titles[lang]]
+    fm += ['appliesTo: ' + yaml_str(applies), 'caveat: ' + yaml_str(caveat), f'lastVerified: {TODAY}', *more, 'sources:']
+    for t, u in src:
+        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
+    return '\n'.join(fm + ['---'])
 
 
 def characters():
@@ -200,14 +217,9 @@ def align_dates(rel):
             open(p, 'w', encoding='utf-8').write(date.sub(f'lastVerified: {max(dates)}', md, count=1))
 
 
-def archive_page(rec, chars, lang):
-    lab, slug, v = L[lang], rec['slug'], rec['version']
-    name = chars[slug][lang]
-    titles = {k: L[k]['title'].format(name=chars[slug][k]) for k in LANGS}
-    entries = rec['archive'][lang]
-    who = named(rec, chars, slug)
-    p = PREFIX[lang]
-    src = []
+def text_frontmatter(rec, chars, lang, titles, desc):
+    lab, v = L[lang], rec['version']
+    name, src = chars[rec['slug']][lang], []
     for k in ['en', 'zh-cn', 'ja', 'ko', 'zh-tw']:
         u = rec['sources'][k]
         if 'everness.info' in u:
@@ -215,7 +227,7 @@ def archive_page(rec, chars, lang):
         else:
             src.append((lab['src'].format(v=v, lang=lab['langs'][k]), u))
     fm = ['---', 'title: ' + yaml_str(titles[lang]),
-          'description: ' + yaml_str(lab['description'].format(name=name, n=len(entries), v=v)),
+          'description: ' + yaml_str(desc),
           'aliases:'] + ['  - ' + yaml_str(titles[k]) for k in LANGS if k != lang] + [
           'appliesTo: ' + yaml_str(lab['applies'].format(v=v)),
           'caveat: ' + yaml_str(lab['caveat']),
@@ -225,7 +237,17 @@ def archive_page(rec, chars, lang):
           'sources:']
     for t, u in src:
         fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    fm.append('---')
+    return fm + ['---']
+
+
+def archive_page(rec, chars, lang):
+    lab, slug, v = L[lang], rec['slug'], rec['version']
+    name = chars[slug][lang]
+    titles = {k: L[k]['title'].format(name=chars[slug][k]) for k in LANGS}
+    entries = rec['archive'][lang]
+    who = named(rec, chars, slug)
+    p = PREFIX[lang]
+    fm = text_frontmatter(rec, chars, lang, titles, lab['description'].format(name=name, n=len(entries), v=v))
     rows = [f"| {lab['no']} | {lab['entry']} | {lab['named']} |", '| --- | --- | --- |']
     for i, (e, w) in enumerate(zip(entries, who), 1):
         links = lab['sep'].join(f'[{chars[s][lang]}](/{p}characters/{s}/)' for s in w) or lab['none']
@@ -265,30 +287,12 @@ def voice_names(chars):
 
 
 def voice_page(rec, chars, lang):
-    lab, slug, v = L[lang], rec['slug'], rec['version']
+    lab, slug = L[lang], rec['slug']
     name = chars[slug][lang]
     titles = {k: L[k]['v_title'].format(name=chars[slug][k]) for k in LANGS}
     lines = rec['lines'][lang]
     p = PREFIX[lang]
-    src = []
-    for k in ['en', 'zh-cn', 'ja', 'ko', 'zh-tw']:
-        u = rec['sources'][k]
-        if 'everness.info' in u:
-            src.append((lab['ev'].format(name=name, lang=lab['langs'][k], read=rec['reads'][k]), u))
-        else:
-            src.append((lab['src'].format(v=v, lang=lab['langs'][k]), u))
-    fm = ['---', 'title: ' + yaml_str(titles[lang]),
-          'description: ' + yaml_str(lab['v_desc'].format(name=name, d=len(lines['daily']), b=len(lines['battle']))),
-          'aliases:'] + ['  - ' + yaml_str(titles[k]) for k in LANGS if k != lang] + [
-          'appliesTo: ' + yaml_str(lab['applies'].format(v=v)),
-          'caveat: ' + yaml_str(lab['caveat']),
-          f'lastVerified: {TODAY}',
-          'hideAnswer: true',
-          'sidebar:', '  hidden: true',
-          'sources:']
-    for t, u in src:
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    fm.append('---')
+    fm = text_frontmatter(rec, chars, lang, titles, lab['v_desc'].format(name=name, d=len(lines['daily']), b=len(lines['battle'])))
     body = ['']
     who = voice_named(rec, chars, slug)
     if who:
@@ -399,29 +403,33 @@ def set_outfit_column(md, rec, lang, order):
     return md[:s[0]] + '\n'.join(lines) + md[s[1]:], len(order)
 
 
-def set_source(md, lang, kind, example, drop=None):
-    # One source entry for the Traditional Chinese pages of a kind (outfit, Arc, item), naming
-    # one page as the example. Entries this script wrote before are replaced.
-    lab = L[lang]
+def replace_source(md, lang, old, entry):
+    # Drops the source entries whose URL `old` accepts and appends `entry` (title, url), if any.
     end = md.index('\n---\n', 4)
-    front, rest = md[:end], md[end:]
-    lines = front.split('\n')
+    lines = md[:end].split('\n')
     out, i = [], 0
     while i < len(lines):
-        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and re.match(r'    url: https://everness\.info/[^/]+/' + drop, lines[i + 1]):
+        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and old(lines[i + 1].removeprefix('    url: ')):
             i += 2
             continue
         out.append(lines[i])
         i += 1
     front = '\n'.join(out)
-    if example:
-        title = lab['evx'].format(kind=lab['kinds'][kind], name=example['name'], read=example['read'])
+    if entry:
         m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
         if not m:
             sys.exit(f'{lang}: no sources in the frontmatter')
         cut = min(m.end(), len(front))
-        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {example['url']}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
-    return front + rest
+        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(entry[0])}\n    url: {entry[1]}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
+    return front + md[end:]
+
+
+def set_source(md, lang, kind, example, drop=None):
+    # One source entry for the Traditional Chinese pages of a kind (outfit, Arc, item), naming
+    # one page as the example. Entries this script wrote before are replaced.
+    lab = L[lang]
+    entry = example and (lab['evx'].format(kind=lab['kinds'][kind], name=example['name'], read=example['read']), example['url'])
+    return replace_source(md, lang, lambda url: re.match(r'https://everness\.info/[^/]+/' + drop, url), entry)
 
 
 def tw_origins(*objs):
@@ -463,23 +471,7 @@ def nte_source(lang):
 def set_nte_source(md, lang, used):
     # The NTE_Assets source entry, after the other sources, when the page shows text from it.
     from nte_assets import REPO
-    end = md.index('\n---\n', 4)
-    lines, out, i = md[:end].split('\n'), [], 0
-    while i < len(lines):
-        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1].startswith('    url: ' + REPO):
-            i += 2
-            continue
-        out.append(lines[i])
-        i += 1
-    front = '\n'.join(out)
-    if used:
-        title, url = nte_source(lang)
-        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
-        if not m:
-            sys.exit(f'{lang}: no sources in the frontmatter')
-        cut = min(m.end(), len(front))
-        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
-    return front + md[end:]
+    return replace_source(md, lang, lambda url: url.startswith(REPO), nte_source(lang) if used else None)
 
 
 def example(o, lang):
@@ -535,8 +527,7 @@ def set_skills(md, rec, lang):
         body += f"\n### {lab['terms_h']}\n\n" + '\n'.join(t) + '\n'
     md = md[:s[0]] + body + '\n' + md[s[1]:]
 
-    # The skill details: renamed from its former name; the full text under each skill's heading.
-    md = re.sub(r'^## ' + re.escape(lab['old_details_h']) + r'$', '## ' + lab['details_h'], md, flags=re.M)
+    # The skill details: the full text under each skill's heading.
     s = section(md, lab['details_h'])
     if not s:
         sys.exit(f"{lang}/{rec['slug']}: no \"{lab['details_h']}\" section")
@@ -583,22 +574,11 @@ def set_skill_source(md, rec, chars, lang):
     # The everness.info page whose skill tab gives the Traditional Chinese skill text, in every language.
     sk = rec.get('skills') or {}
     url = sk.get('sources', {}).get('zh-tw')
-    end = md.index('\n---\n', 4)
-    lines, out, i = md[:end].split('\n'), [], 0
-    while i < len(lines):
-        if url and lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1] == '    url: ' + url:
-            i += 2
-            continue
-        out.append(lines[i])
-        i += 1
-    front = '\n'.join(out)
-    if url:
-        lab = L[lang]
-        title = lab['ev'].format(name=chars[rec['slug']][lang], lang=lab['langs']['zh-tw'], read=sk['reads']['zh-tw'])
-        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
-        cut = min(m.end(), len(front))
-        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
-    return front + md[end:]
+    if not url:
+        return md
+    lab = L[lang]
+    title = lab['ev'].format(name=chars[rec['slug']][lang], lang=lab['langs']['zh-tw'], read=sk['reads']['zh-tw'])
+    return replace_source(md, lang, lambda u: u == url, (title, url))
 
 
 def set_ui_sources(md, lang, has_skills):

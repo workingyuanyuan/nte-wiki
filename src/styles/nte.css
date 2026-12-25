@@ -783,8 +783,7 @@ site-search button[data-open-modal] kbd {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--nte-display);
 	font-size: 14px;
 	font-weight: 900;

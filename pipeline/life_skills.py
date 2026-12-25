@@ -14,11 +14,10 @@ import glob
 import json
 import os
 
-from build_pages import DOCS, LANGS, PREFIX, SK, TODAY, L, characters, md_escape, nte_source, ui_label, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, SK, L, characters, frontmatter_of, md_escape, nte_source, ui_label, write_archive
 
 PAGE = 'systems/life-skills.md'
 DATA = 'https://static.nanoka.cc/nte/{v}/{l}/character/{cid}.json'
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # Other names people search the page by, the same set in every language (with the titles).
 ALIASES = ['City Skills']
 
@@ -67,7 +66,6 @@ def page(lang, recs, chars):
     version, = versions
     lab, ll = L[lang], LL[lang]
     n = sum(len(r['skills']['city']) for _, _, r in recs)
-    title = ui_label(CITY_KEY, lang)
     names = [ui_label(CITY_KEY, k) for k in LANGS] + ALIASES
     slug0, cid0, _ = recs[0]
     src = [(ll['src'].format(v=version, lang=lab['langs'][k], name=chars[slug0][lang]),
@@ -82,20 +80,14 @@ def page(lang, recs, chars):
         src.append(nte_source(lang))
     have = {u for _, u in src}
     src += [s for s in ui_sources(lang) if s[1] not in have]
-    fm = ['---', 'title: ' + yaml_str(title), 'description: ' + yaml_str(ll['desc'].format(c=len(recs), n=n)), 'aliases:']
-    fm += ['  - ' + yaml_str(a) for a in dict.fromkeys(names) if a != title]
-    fm += ['appliesTo: ' + yaml_str(lab['applies'].format(v=version)), 'caveat: ' + yaml_str(lab['caveat']),
-           f'lastVerified: {TODAY}', 'sources:']
-    for t, u in src:
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    fm.append('---')
+    fm = frontmatter_of(dict(zip([*LANGS, *ALIASES], names)), lang, ll['desc'].format(c=len(recs), n=n), lab['applies'].format(v=version), lab['caveat'], src, [])
     rows = [f"| {ll['char']} | {SK[lang]['skill']} | {ll['lv']} | {ll['effect']} |", '| --- | --- | --- | --- |']
     for slug, _, rec in recs:
         link = f"[{md_escape(chars[slug][lang])}](/{PREFIX[lang]}characters/{slug}/)"
         for c in rec['skills']['city']:
             for x in c['levels']:
                 rows.append(f"| {link} | {md_escape(c['name'][lang])} | {x['lv']} | {md_cell(x['text'][lang], md_escape)} |")
-    return '\n'.join(fm) + '\n\n' + '\n'.join(rows) + '\n'
+    return fm + '\n\n' + '\n'.join(rows) + '\n'
 
 
 def build_life_skills():

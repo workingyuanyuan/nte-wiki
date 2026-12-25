@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-from build_pages import DOCS, LANGS, align_dates, PREFIX, TODAY, L, cells, md_escape, nte_source, paragraphs, table_rows, taiwan_share, tw_origins, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, align_dates, PREFIX, L, cells, frontmatter_of, md_escape, nte_source, paragraphs, table_rows, taiwan_share, tw_origins, write_archive
 
 AL = {
     'en': dict(
@@ -78,7 +78,6 @@ AL = {
         src_ax='nanoka.cc 게임 데이터 {v}, {lang} 이상 파일 (예: {name})',
         src_ex='nanoka.cc 게임 데이터 {v}, {lang} 적 파일 (예: {name})'),
 }
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # The enemy manual's two kinds of boss are the bosses of two activities: the progression page
 # names each boss with its activity (build_anomalies checks that they agree), and its tables
 # give the activity's name in each language.
@@ -118,21 +117,9 @@ def frontmatter(lang, titles, desc, rec, src, order, objs, hide=False):
     lab = {**L[lang], **AL[lang]}
     if tw_origins(*objs)['nte']:
         src = src + [nte_source(lang)]
-    fm = ['---', 'title: ' + yaml_str(titles[lang]), 'description: ' + yaml_str(desc), 'aliases:']
-    seen = {titles[lang]}
-    for k in LANGS:
-        if titles[k] not in seen:
-            fm.append('  - ' + yaml_str(titles[k]))
-            seen.add(titles[k])
-    fm += ['appliesTo: ' + yaml_str(lab['applies'].format(v=rec['version'])),
-           'caveat: ' + yaml_str(AL['zh-tw']['caveat'] if lang == 'zh-tw' and taiwan_share(*objs) < 1 else L[lang]['caveat']),
-           f'lastVerified: {TODAY}']
-    if hide:
-        fm.append('hideAnswer: true')
-    fm += ['sidebar:', f'  order: {order}', 'sources:']
-    for t, u in src:
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    return '\n'.join(fm + ['---'])
+    caveat = AL['zh-tw']['caveat'] if lang == 'zh-tw' and taiwan_share(*objs) < 1 else L[lang]['caveat']
+    more = ['hideAnswer: true'] * hide + ['sidebar:', f'  order: {order}']
+    return frontmatter_of(titles, lang, desc, lab['applies'].format(v=rec['version']), caveat, src, more)
 
 
 def index_page(rec, lang):
@@ -222,8 +209,6 @@ def manual_page(rec, lang, anomaly_of, drop):
 
 def build_anomalies():
     path = 'records/anomalies.json'
-    if not os.path.exists(path):
-        return
     rec = json.load(open(path, encoding='utf-8'))
     rec['by_id'] = {a['id']: a for a in rec['anomalies']}
     by_name = {a['en']['name']: a['id'] for a in rec['anomalies']}

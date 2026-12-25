@@ -35,11 +35,11 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, cells, characters, md_escape, section, set_nte_source, set_source, table_rows, tw_origins  # noqa: E402
+from build_pages import DOCS, LANGS, NANOKA, PREFIX, cell, cells, characters, md_escape, section, set_nte_source, set_source, table_rows, tw_origins  # noqa: E402
+from build_records import EVERNESS, load  # noqa: E402
 from fetch_nanoka import BASE, CACHE, LANGS as NLANGS, VERSION, character_ids, get  # noqa: E402
+from skill_text import clean  # noqa: E402
 
-NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
-EVERNESS = os.path.join(os.path.dirname(__file__), 'cache', 'everness')
 OUT = 'records/systems.json'
 
 # Bond Level at which each stage item is given: the drop tables behind each level's reward, as
@@ -102,7 +102,6 @@ DISTRICTS = {
 }
 
 ELEMENT = {'UNBAL_BAR_' + k: k for k in ('COSMOS', 'NATURE', 'INCANTATION', 'PSYCHE', 'CHAOS', 'LAKSHANA')}
-RES_KEY = {'COSMOS': 'Cosmos', 'NATURE': 'Nature', 'INCANTATION': 'Incantation', 'PSYCHE': 'Psyche', 'CHAOS': 'Chaos', 'LAKSHANA': 'Lakshana'}
 # Attribute names: Chinese as pipeline/README.md fixes them; Japanese and Korean from the game data.
 ATTR = {
     'en': {'COSMOS': 'Cosmos', 'NATURE': 'Anima', 'INCANTATION': 'Incantation', 'PSYCHE': 'Psyche', 'CHAOS': 'Chaos', 'LAKSHANA': 'Lakshana'},
@@ -113,14 +112,6 @@ ATTR = {
 }
 
 PLACEHOLDER = re.compile(r'<!>|暂无|普通礼物|特殊礼物|测试|background description|Background Description')
-
-
-def load(path):
-    return json.load(open(path, encoding='utf-8'))
-
-
-def clean(s):
-    return (s or '').replace('\r\n', '\n').replace('\r', '\n').strip()
 
 
 def strip_tags(s):
@@ -375,7 +366,7 @@ def bosses_record(data, cc, gloss, read):
         mat = next(k for k in data['en'] if k.startswith('Worldboss_material_0') and en['DropID'] and
                    any(mode_boss(s, 'en') == clean(en['MonsterName']) for s in data['en'][k]['sources']))
         e = enemies[key]
-        res = {k: st['DamageResist' + RES_KEY[k] + 'Base'] for k in RES_KEY}
+        res = {k: st['DamageResist' + k.capitalize() + 'Base'] for k in ELEMENT.values()}
         others = sorted(set(v for k, v in res.items() if k != weak))
         hunts.append({'id': key, 'sort': en['Sort'], 'names': {lang: e[lang]['name'] for lang in LANGS}, 'place': {lang: e[lang]['place'] for lang in LANGS},
                       'tw_from': {f: e['tw_from'][f] for f in ('name', 'place')},
@@ -434,8 +425,7 @@ def bosses_record(data, cc, gloss, read):
                 cond = a['FirstLvlUnlockConditionArray']
                 info = {'code': clean(a['VisionCode']), 'levels': [x['Value'] for x in a['CharacterMinLvls']],
                         'seconds': a['ChallengeSecondMap'][0]['Value'], 'difficulties': a['DiffLvlNums'],
-                        'hunter': next((c['HunterLevel'] for c in cond if 'HunterLevel' in c), None),
-                        'after': 'commission' if any('VisionID' in c for c in cond) else 'quest'}
+                        'hunter': next((c['HunterLevel'] for c in cond if 'HunterLevel' in c), None)}
         for lang in ('en', 'ja', 'ko'):
             if han_original(per[lang]['name'], lang, per['zh-cn']['name']) or any(han_original(r['text'], lang, z['text']) for r, z in zip(per[lang]['rules'], per['zh-cn']['rules'])):
                 sys.exit(f'{key}: {lang} text is the Simplified original')
@@ -521,16 +511,6 @@ LS = {
         risk='고위험 의뢰', commission='의뢰', code='코드', enemy='적', hunter='헌터 레벨', rules_for='난이도 {d}, {who}:', all='모든 의뢰', rules='난이도별 규칙', diff='난이도', rule='규칙',
         and_=', ', or_=', ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
 }
-
-GAME_SRC = {
-    'en': 'nanoka.cc game data {v}, {what} in {lang}', 'zh-tw': 'nanoka.cc 遊戲資料 {v}，{what}（{lang}）', 'zh-cn': 'nanoka.cc 游戏数据 {v}，{what}（{lang}）',
-    'ja': 'nanoka.cc ゲームデータ{v}、{what}（{lang}）', 'ko': 'nanoka.cc 게임 데이터 {v}, {lang} {what}',
-}
-
-
-def cell(text):
-    return md_escape(' '.join(clean(text).split())) if text else '—'
-
 
 def link(c, lang):
     n = md_escape(c['names'][lang])
@@ -652,9 +632,6 @@ RECORD_OF = {'affection': 'bond', 'exploration': 'exploration', 'bosses': 'bosse
 
 
 def build_systems():
-    if not os.path.exists(OUT):
-        print(OUT, 'missing: run pipeline/build_records.py --systems')
-        return
     rec = load(OUT)
     for page, parts in PAGES.items():
         ev = rec['everness'][page]

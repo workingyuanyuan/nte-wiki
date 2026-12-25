@@ -16,11 +16,11 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, LANGS, PREFIX, L, md_escape, section, set_source  # noqa: E402
+from build_pages import DOCS, LANGS, NANOKA, PREFIX, L, cell, section, set_source  # noqa: E402
+from build_records import EVERNESS  # noqa: E402
+from skill_text import clean  # noqa: E402
 
 RECORD = 'records/endgame.json'
-EVERNESS = os.path.join(os.path.dirname(__file__), 'cache', 'everness')
-NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # Item ids (the `id` field of item.json, which is also the everness.info page name), in table order.
 ITEMS = ['Abyss_ticket', 'abysspoint_common', 'NewBieGoals_Display_04', 'Title_FinalTower_001', 'Title_FinalTower_002', 'Title_FinalTower_003']
 
@@ -31,10 +31,6 @@ LAB = {
     'ja': dict(head='アイテムの説明', item='アイテム', use='用途'),
     'ko': dict(head='아이템 설명', item='아이템', use='용도'),
 }
-
-
-def clean(s):
-    return re.sub(r'\r\n?', '\n', s or '').strip()
 
 
 def build_record():
@@ -67,18 +63,10 @@ def build_record():
     print(RECORD, 'written,', len(out), 'items')
 
 
-def cell(s):
-    return md_escape(' '.join(s.split())) if s else '—'
-
-
 def build_endgame():
-    if not os.path.exists(RECORD):
-        return
     items = json.load(open(RECORD, encoding='utf-8'))['items']
     for lang in LANGS:
         path = f'{DOCS}/{PREFIX[lang]}systems/endgame.md'
-        if not os.path.exists(path):
-            continue
         lab = LAB[lang]
         md = open(path, encoding='utf-8').read()
         # Footnote definitions stay at the end of the page, after the table: set them aside

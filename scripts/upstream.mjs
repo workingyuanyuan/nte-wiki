@@ -24,8 +24,8 @@
 // Prydwen and Game8 are not watched: their pages carry no version and change every week.
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -51,7 +51,7 @@ const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-che
 
 /** The key a line is held by: its kind and id, the first two fields. */
 const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
-const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex'), characters: text.length });
+const fingerprint = (text) => ({ sha256: createHash('sha256').update(text).digest('hex') });
 const day = (value) => (value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? ''));
 
 /** Fetches a URL. Returns null for a 404, throws for any other failure; tries once more after a network error or a 5xx. */
@@ -141,9 +141,7 @@ export async function main() {
 	const failures = [];
 
 	// 4. Caveat dates. First, because it needs no network.
-	// UPSTREAM_NOW (an ISO date and time) stands in for the present, to test this check.
-	const now = process.env.UPSTREAM_NOW ? Date.parse(process.env.UPSTREAM_NOW) : Date.now();
-	if (Number.isNaN(now)) throw new Error('UPSTREAM_NOW is not a date');
+	const now = Date.now();
 	for (const { id, data } of pages) {
 		const verified = day(data.lastVerified);
 		for (const moment of caveatMoments(data.caveat)) {
@@ -269,8 +267,7 @@ export async function main() {
 			else delete cited[url];
 		}
 		const notices = [...byUrl.values()].sort((a, b) => b.date.localeCompare(a.date) || b.url.localeCompare(a.url));
-		const manifest = { origin: OFFICIAL, list: LIST, read: new Date().toISOString().slice(0, 10), notices, cited };
-		mkdirSync(dirname(MANIFEST), { recursive: true });
+		const manifest = { read: new Date().toISOString().slice(0, 10), notices, cited };
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;
