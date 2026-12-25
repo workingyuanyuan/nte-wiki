@@ -211,15 +211,12 @@ def aliases(kind, lang):
 
 
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'zh-cn': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
-CREATORS = {}  # a creator's name that a language writes otherwise than below, {name: {lang: name}}
 _s2t = []
 
 
 def creator(name, lang):
     """A creator's name as the channel writes it; zh-tw converts its characters to Traditional (OpenCC
     s2t, characters only), so a creator the unattended watch adds needs no entry here."""
-    if lang in CREATORS.get(name, {}):
-        return CREATORS[name][lang]
     if lang != 'zh-tw':
         return name
     if not _s2t:
