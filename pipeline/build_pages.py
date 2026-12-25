@@ -98,14 +98,14 @@ for _k, _v in VL.items():
     L[_k].update(_v)
 
 
-# Labels of the skill sections. `old_details_h`: the section's former name. The slot labels are the
+# Labels of the skill sections. The slot labels are the
 # game's UI text (slot_label).
 SK = {
-    'en': dict(skills_h='Skills', details_h='Skill details', old_details_h='Skill multipliers', slot='Slot', skill='Skill', terms_h='Terms', term='Term', colon=': '),
-    'zh-tw': dict(skills_h='技能', details_h='技能詳情', old_details_h='技能倍率', slot='欄位', skill='技能', terms_h='用語', term='名稱', colon='：'),
-    'zh-cn': dict(skills_h='技能', details_h='技能详情', old_details_h='技能倍率', slot='栏位', skill='技能', terms_h='用语', term='名称', colon='：'),
-    'ja': dict(skills_h='スキル', details_h='スキル詳細', old_details_h='スキル倍率', slot='枠', skill='スキル', terms_h='用語', term='名称', colon='：'),
-    'ko': dict(skills_h='스킬', details_h='스킬 상세', old_details_h='스킬 배율', slot='슬롯', skill='스킬', terms_h='용어', term='이름', colon=': '),
+    'en': dict(skills_h='Skills', details_h='Skill details', slot='Slot', skill='Skill', terms_h='Terms', term='Term', colon=': '),
+    'zh-tw': dict(skills_h='技能', details_h='技能詳情', slot='欄位', skill='技能', terms_h='用語', term='名稱', colon='：'),
+    'zh-cn': dict(skills_h='技能', details_h='技能详情', slot='栏位', skill='技能', terms_h='用语', term='名称', colon='：'),
+    'ja': dict(skills_h='スキル', details_h='スキル詳細', slot='枠', skill='スキル', terms_h='用語', term='名称', colon='：'),
+    'ko': dict(skills_h='스킬', details_h='스킬 상세', slot='슬롯', skill='스킬', terms_h='용어', term='이름', colon=': '),
 }
 
 _UI = {}
@@ -535,8 +535,7 @@ def set_skills(md, rec, lang):
         body += f"\n### {lab['terms_h']}\n\n" + '\n'.join(t) + '\n'
     md = md[:s[0]] + body + '\n' + md[s[1]:]
 
-    # The skill details: renamed from its former name; the full text under each skill's heading.
-    md = re.sub(r'^## ' + re.escape(lab['old_details_h']) + r'$', '## ' + lab['details_h'], md, flags=re.M)
+    # The skill details: the full text under each skill's heading.
     s = section(md, lab['details_h'])
     if not s:
         sys.exit(f"{lang}/{rec['slug']}: no \"{lab['details_h']}\" section")
