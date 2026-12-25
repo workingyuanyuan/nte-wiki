@@ -23,6 +23,13 @@ Who wrote and checked what, with which model, and how much was checked.
 - `community/builds` shows only the newest version's cards per character, so the 1.6 cards replace the older ones of Blackbird, Linko, Zankou, Daffodill and Sakiri.
 - `pipeline/community_zh_cn.py` rewrote three older zh-cn claims (图示 to 图标).
 - Prose ledger: about 420 units read by Claude Sonnet (`claude -p`); 11 flagged, 7 rewritten, 4 accepted (the script's description line in en and ja, two community cells read without their header).
+## 2026-12-24: unattended upstream watch, the Boards of Version 1.5's second half closed
+
+- Writer: Claude Opus 5.6. The caveats of Exe, Chaos, Haniel, Aurelia, Skia and `versions/1-5` now give 2026-12-23 05:59 (UTC+8) as past, in five languages (`zh-cn` by script), with the sentence on the second-half A-Class characters in `versions/1-5` (en, ja, ko). No new source.
+- Checks: the closing times and A-Class characters were read again in the 2026-11-30 maintenance notice (en, jp, kr, cn and the Taiwan post), the event periods of `versions/1-5` in the two English notices. `lastVerified` moved on these pages; their skill text, values and other sections were not read again.
+- Second model: Claude Sonnet, which had not written it, checked the changed sentences against the notices fetched afresh (en, jp, kr, cn, Taiwan): no factual error; one Korean wording (`마지막 기간`, which can read as the final run) changed on Chaos and Exe.
+- Held: notice 265734, the Version 1.6 patch notes, titled "Update Notice". `VERSION_TITLE` in `scripts/upstream.mjs` does not match it, so it was reported only as a note. `upstream/held.json` keeps `--write` from recording it as known. No page has Version 1.6 yet; Mint, Edgar and Adler are on its first Boards, so their caveats and `systems/boards` are behind.
+- `build_pages.py` ran without the everness.info cache: the Taiwan names of its example items came from `records/systems.json`; every page under `systems/` came out identical to `main`.
 
 ## 2026-12-23: rotations as key tables on the guide pages
 
@@ -190,3 +197,21 @@ Who wrote and checked what, with which model, and how much was checked.
 - `SOURCES.md` said that 梦轩dada gives the heavy attack 4 layers, CRIT Rate and ignored DEF. The video does not: that was the transcript. Sentence removed.
 - Another reader checked the corrected records in five languages and read 47 prose units (0 flagged); the last wording of one optional step (3 units) was read by the session that wrote it.
 - A second reader compared the five language versions of all 83: ja and ko had dropped the names of two cartridges and the signature Arc of one pull tier; "Awakening 3" as a count now says three Awakenings; the subject of one sentence was restored.
+
+## 2026-12-25: Version 1.6 and Nitsa
+
+- Why late: the notice of Version 1.6 is titled "… Update Notice"; `VERSION_TITLE` knew only "patch notes" and "update notes", so the watch filed it as an ordinary notice. The pattern now takes "Version X.Y … Update Notice"; a test holds the titles the list has shown.
+- Written in a cloud session: `versions/1-6` and `characters/nitsa` (en, zh-tw, ja, ko; zh-cn by script), and the home page, character list, Boards, Names, Iroi, Mint, Edgar and Adler. The community pages were rebuilt, so that they link Nitsa's page and name her Awakenings. `SOURCES.md` says what was read, how, and what was left out.
+- Checked by two readers who did not write the pages: one read all five notices in a browser against every row of the version page and the notice facts of Nitsa's page (no wrong date, price or number; one Taiwan name, one doubled row, unclear qualifiers and the missing launch prices corrected), the other compared about 500 texts and values of Nitsa's page with Everness in five languages (no error on the page). Other readers read the 665 changed units of prose (0 flagged), and one more checked the sentences rewritten after the first check against the notices.
+- Not done: `upstream/manifest.json` does not hold the new notice's fingerprint, because the session's shell could not reach the official site; the next watch run records it. `pipeline/build_pages.py` ran only for the character lists and the section indexes, for want of `pipeline/cache/`.
+
+## 2026-12-25: attended corrections to the Version 1.6 pages
+
+- Written by Claude Opus 5.6, after GPT-6.2 Sol and Gemini 4 Neon reviewed the pull request (#36) independently. Each finding was checked against the five Version 1.6 notices, the top-up event notices of 2026-12-22 (en, jp, kr, cn), the Taiwan event post of 2026-12-23, and Nitsa's Awakening and console tabs on Everness in five editions, all read again.
+- "Pop Toys Selection" (`versions/1-6`): opens at 08:00 by the event notice, after maintenance by the patch notes and on the Taiwan service; 10 draws per RoleID, per account only in the English patch notes. The page takes the event notice and names the differences.
+- Nitsa: the English page was already the game's English text word for word; that text is looser than the other four editions on two Awakening effects, so a paragraph under the table gives the exact conditions in every language. The plunge multiplier carries a footnote with both readings (58% and 57%). The console bonus got no footnote: Prydwen gives it as well as Everness.
+- Also: Chaos's Board among those that ended on 2026-12-23; caveats of Adler, Edgar, Mint, Iroi and the version page give the run instead of a state; Resource Overview in `versions/1-5` dated; 7 login days in total; the archive and voice line counts name game data 1.5.4. `build_pages.py` ran in full and added Nitsa to Linko's voice line page.
+- `scripts/upstream.mjs`: a version title may end in a short qualifier; an update notice for the top-up center, a pre-download or known issues is none. `upstream/manifest.json` holds 265734 and 265692; `pnpm upstream` then reported 0 differences, exit 0.
+- Not changed: "Home Time invitations" for the missing voice lines (English and Korean write Bond scenes; `SOURCES.md`), and the English sentence on "Stamina Recharge", which already says that stamina spent and rewards both double.
+- Prose ledger: 80 units read by Claude Sonnet (`claude -p`), 0 flagged. Second-model check of the changed claims: see the pull request.
+- 2026-12-25, after a second check by GPT-6.2 Sol and Gemini 4 Neon: the row of "Pop Toys Selection" in `versions/1-6` gives the Taiwan service's own opening beside the global 08:00, in five languages. 3 prose units read by Claude Sonnet, 0 flagged.

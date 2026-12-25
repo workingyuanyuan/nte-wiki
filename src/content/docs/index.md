@@ -6,9 +6,9 @@ aliases:
   - 異環
   - 异环
   - 이환
-appliesTo: Version 1.5, as published on the global official site by 2026-11-18
+appliesTo: Version 1.6, as published on the global official site by 2026-12-21
 caveat: Dates and times follow the global official site in UTC+8; mainland China has its own schedule.
-lastVerified: 2026-11-18
+lastVerified: 2026-12-25
 art:
   - title: key visual
     url: https://nte.perfectworld.com/en/
@@ -27,6 +27,12 @@ sources:
     url: https://nte.perfectworld.com/jp/article/news/gamebroad/20260427/261937.html
   - title: Official launch FAQ, 2026-04-27 (Korean)
     url: https://nte.perfectworld.com/kr/article/news/gamebroad/20260426/261934.html
+  - title: Version 1.6 patch notes, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: Version 1.5 patch notes, 2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: Version 1.5 patch notes, 2026-11-09 (Japanese)
@@ -54,6 +60,7 @@ sources:
 
 | Version | Live from |
 | --- | --- |
+| [1.6 "Crimson Vows and Final Bows"](/versions/1-6/) | 2026-12-23 |
 | [1.5 "Once Upon a Glitched Call"](/versions/1-5/) | 2026-11-11 |
 | [1.4 "For Whom the Verses Mourn"](/versions/1-4/) | 2026-09-30 |
 | [1.3 "Rising from the Moonlit Fog"](/versions/1-3/) | 2026-08-19 |
@@ -74,11 +81,11 @@ sources:
 
 ## Characters
 
-Version 1.5 has [26 playable characters](/characters/).
+Version 1.6 has [27 playable characters](/characters/).
 
-[Exe](/characters/exe/), [Elyms](/characters/elyms/), [Akane Rin](/characters/akane-rin/), [Blackbird](/characters/blackbird/), [Linko](/characters/linko/), [Zankou](/characters/zankou/), [Iroi](/characters/iroi/), [Shinku](/characters/shinku/), [Chaos](/characters/chaos/), [Lacrimosa](/characters/lacrimosa/), [Hotori](/characters/hotori/), [Nanally](/characters/nanally/), [Skia](/characters/skia/), [Aurelia](/characters/aurelia/), [Haniel](/characters/haniel/), [Adler](/characters/adler/), [Edgar](/characters/edgar/), [Mint](/characters/mint/), [Jiuyuan](/characters/jiuyuan/), [Daffodill](/characters/daffodill/), [Fadia](/characters/fadia/), [Hathor](/characters/hathor/), [Baicang](/characters/baicang/), [Sakiri](/characters/sakiri/), [Chiz](/characters/chiz/), [Esper Zero](/characters/zero/).
+[Nitsa](/characters/nitsa/), [Exe](/characters/exe/), [Elyms](/characters/elyms/), [Akane Rin](/characters/akane-rin/), [Blackbird](/characters/blackbird/), [Linko](/characters/linko/), [Zankou](/characters/zankou/), [Iroi](/characters/iroi/), [Shinku](/characters/shinku/), [Chaos](/characters/chaos/), [Lacrimosa](/characters/lacrimosa/), [Hotori](/characters/hotori/), [Nanally](/characters/nanally/), [Skia](/characters/skia/), [Aurelia](/characters/aurelia/), [Haniel](/characters/haniel/), [Adler](/characters/adler/), [Edgar](/characters/edgar/), [Mint](/characters/mint/), [Jiuyuan](/characters/jiuyuan/), [Daffodill](/characters/daffodill/), [Fadia](/characters/fadia/), [Hathor](/characters/hathor/), [Baicang](/characters/baicang/), [Sakiri](/characters/sakiri/), [Chiz](/characters/chiz/), [Esper Zero](/characters/zero/).
 
-24 of them have an [archive](/characters/archives/), and 25 have [voice lines](/characters/voices/).
+In game data 1.5.4, 24 of them have an [archive](/characters/archives/) and 25 have [voice lines](/characters/voices/).
 
 ## Community guides
 

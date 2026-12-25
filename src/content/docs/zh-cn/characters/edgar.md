@@ -5,11 +5,17 @@ aliases:
   - Edgar
   - エドガー
   - 에드가
-appliesTo: Version 1.5, game data 1.5.4
-caveat: 2026-12-02 开放的两个限定棋盘皆不包含埃德嘉，两者都收录哈尼娅、海月与翳。最后收录埃德嘉的棋盘已于 2026-12-02 05:59 (UTC+8) 结束。
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+appliesTo: Version 1.6, game data 1.5.4
+caveat: 限定棋盘「流形理论」与「生命线」都收录埃德嘉，两者的开放时间皆为 2026-12-23 维护后至 2027-01-13 05:59 (UTC+8)。
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sources:
+  - title: 1.6 版更新公告，2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告，2026-12-21（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告，2026-12-21（韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30 停服维护公告（1.5 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30 停服维护公告（1.5 版下半，日文）
@@ -84,6 +90,8 @@ sources:
 | 「预言终幕时」 | [黑羽](/zh-cn/characters/blackbird/) | 2026-09-30 维护后至 2026-10-21 05:59 (UTC+8) |
 | 「破晓前」 | [真红](/zh-cn/characters/shinku/) | 2026-11-11 维护后至 2026-12-02 05:59 (UTC+8) |
 | 「电子人之梦」 | [曳尔沐](/zh-cn/characters/elyms/) | 2026-11-11 维护后至 2026-12-02 05:59 (UTC+8) |
+| 「流形理论」 | [妮夏](/zh-cn/characters/nitsa/) | 2026-12-23 维护后至 2027-01-13 05:59 (UTC+8) |
+| 「生命线」 | [伊洛伊](/zh-cn/characters/iroi/) | 2026-12-23 维护后至 2027-01-13 05:59 (UTC+8) |
 
 ## 技能
 

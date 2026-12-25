@@ -6,9 +6,9 @@ aliases:
   - カオス
   - 카오스
 appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Chaos is limited: obtainable only while the "Forsaken Path" Board is open. Its rerun runs from 2026-12-02 to 2026-12-23 at 05:59 (UTC+8).'
+caveat: 'Chaos is limited: obtainable only while the "Forsaken Path" Board is open. It last closed on 2026-12-23 at 05:59 (UTC+8).'
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20

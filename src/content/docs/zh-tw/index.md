@@ -6,9 +6,9 @@ aliases:
   - NTE
   - 异环
   - 이환
-appliesTo: 1.5 版，依國際版官方網站截至 2026-11-18 發布之資訊
+appliesTo: 1.6 版，依國際版官方網站截至 2026-12-21 發布之資訊
 caveat: 日期與時間皆依國際版官網的 UTC+8 為準；中國大陸伺服器另有排程。
-lastVerified: 2026-11-18
+lastVerified: 2026-12-25
 art:
   - title: 主視覺圖
     url: https://nte.perfectworld.com/en/
@@ -27,6 +27,12 @@ sources:
     url: https://nte.perfectworld.com/jp/article/news/gamebroad/20260427/261937.html
   - title: 公測常見問題 FAQ，2026-04-27（韓文）
     url: https://nte.perfectworld.com/kr/article/news/gamebroad/20260426/261934.html
+  - title: 1.6 版更新公告，2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告，2026-12-21（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告，2026-12-21（韓文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 1.5 版更新公告，2026-11-09
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
   - title: 1.5 版更新公告，2026-11-09（日文）
@@ -54,6 +60,7 @@ sources:
 
 | 版本 | 上線日期 |
 | --- | --- |
+| [1.6「緋願的終幕曲」](/zh-tw/versions/1-6/) | 2026-12-23 |
 | [1.5「致電，空想迷數」](/zh-tw/versions/1-5/) | 2026-11-11 |
 | [1.4「禱歌為誰而誦」](/zh-tw/versions/1-4/) | 2026-09-30 |
 | [1.3「霧中朔望星回」](/zh-tw/versions/1-3/) | 2026-08-19 |
@@ -74,11 +81,11 @@ sources:
 
 ## 角色
 
-1.5 版共有 [26 位可遊玩角色](/zh-tw/characters/)。
+1.6 版共有 [27 位可遊玩角色](/zh-tw/characters/)。
 
-[Exe](/zh-tw/characters/exe/)、[曳爾沐](/zh-tw/characters/elyms/)、[明音凜](/zh-tw/characters/akane-rin/)、[黑羽](/zh-tw/characters/blackbird/)、[靈可](/zh-tw/characters/linko/)、[殘虹](/zh-tw/characters/zankou/)、[伊洛伊](/zh-tw/characters/iroi/)、[真紅](/zh-tw/characters/shinku/)、[卡厄斯](/zh-tw/characters/chaos/)、[安魂曲](/zh-tw/characters/lacrimosa/)、[潯](/zh-tw/characters/hotori/)、[娜娜莉](/zh-tw/characters/nanally/)、[翳](/zh-tw/characters/skia/)、[海月](/zh-tw/characters/aurelia/)、[哈尼婭](/zh-tw/characters/haniel/)、[阿德勒](/zh-tw/characters/adler/)、[埃德嘉](/zh-tw/characters/edgar/)、[薄荷](/zh-tw/characters/mint/)、[九原](/zh-tw/characters/jiuyuan/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[法帝婭](/zh-tw/characters/fadia/)、[哈索爾](/zh-tw/characters/hathor/)、[白藏](/zh-tw/characters/baicang/)、[早霧](/zh-tw/characters/sakiri/)、[小吱](/zh-tw/characters/chiz/)、[異能者·零](/zh-tw/characters/zero/)。
+[妮夏](/zh-tw/characters/nitsa/)、[Exe](/zh-tw/characters/exe/)、[曳爾沐](/zh-tw/characters/elyms/)、[明音凜](/zh-tw/characters/akane-rin/)、[黑羽](/zh-tw/characters/blackbird/)、[靈可](/zh-tw/characters/linko/)、[殘虹](/zh-tw/characters/zankou/)、[伊洛伊](/zh-tw/characters/iroi/)、[真紅](/zh-tw/characters/shinku/)、[卡厄斯](/zh-tw/characters/chaos/)、[安魂曲](/zh-tw/characters/lacrimosa/)、[潯](/zh-tw/characters/hotori/)、[娜娜莉](/zh-tw/characters/nanally/)、[翳](/zh-tw/characters/skia/)、[海月](/zh-tw/characters/aurelia/)、[哈尼婭](/zh-tw/characters/haniel/)、[阿德勒](/zh-tw/characters/adler/)、[埃德嘉](/zh-tw/characters/edgar/)、[薄荷](/zh-tw/characters/mint/)、[九原](/zh-tw/characters/jiuyuan/)、[達芙蒂爾](/zh-tw/characters/daffodill/)、[法帝婭](/zh-tw/characters/fadia/)、[哈索爾](/zh-tw/characters/hathor/)、[白藏](/zh-tw/characters/baicang/)、[早霧](/zh-tw/characters/sakiri/)、[小吱](/zh-tw/characters/chiz/)、[異能者·零](/zh-tw/characters/zero/)。
 
-其中 24 位有[個人檔案](/zh-tw/characters/archives/)，25 位有[語音](/zh-tw/characters/voices/)。
+遊戲資料 1.5.4 中，24 位有[個人檔案](/zh-tw/characters/archives/)，25 位有[語音](/zh-tw/characters/voices/)。
 
 ## 社群攻略
 

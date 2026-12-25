@@ -1,6 +1,6 @@
 ---
 title: Voice lines
-description: 25 of the 26 playable characters in NTE have voice lines.
+description: 25 playable characters in NTE have voice lines in game data 1.5.4.
 aliases:
   - 語音列表
   - 语音列表

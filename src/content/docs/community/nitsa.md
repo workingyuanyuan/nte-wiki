@@ -366,14 +366,14 @@ sources:
 
 | Item | Gain (叫我棉被, 零号攻略组) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | Nitsa's own damage: about +12.7% in a long rotation, +16.7% to +19.4% in a short one | full energy at the start of combat; spending beads lowers the enemy's Mental RES (held Basic Attack) or Psyche RES (off-field) |
-| Awakening 2 | about +10.4% to Nitsa's own damage | +12% CRIT Rate, and it pulls enemies together |
-| Awakening 3 | about +16.1% to Nitsa's own damage | against a single target |
-| Awakening 4 | about +10.6% to Nitsa's own damage | worth more once three Awakenings are unlocked, since its stacks then fill at once |
-| Awakening 5 | no damage gain | survival and resistance to interruption; lowest priority |
-| Awakening 6 | about +8.7% to Nitsa's own damage | the figure takes into account how many players own an Awakening 1 Sakiri |
-| Resonance 3 | about +21.7% to Nitsa's own damage | Basic Attack, Skill and Ultimate gain 1 level each, the Ultimate multipliers rise by 40%, and combat starts with 3 stacks of each of the two buffs |
-| Resonance 6 | about +41.5% to Nitsa's own damage | stacks build faster, and the Ultimate adds up to 50% CRIT DMG |
+| Awakening 1 (Starfall in Spring Snow) | Nitsa's own damage: about +12.7% in a long rotation, +16.7% to +19.4% in a short one | full energy at the start of combat; spending beads lowers the enemy's Mental RES (held Basic Attack) or Psyche RES (off-field) |
+| Awakening 2 (A Beloved Empty Shell) | about +10.4% to Nitsa's own damage | +12% CRIT Rate, and it pulls enemies together |
+| Awakening 3 (We Meet, We Part) | about +16.1% to Nitsa's own damage | against a single target |
+| Awakening 4 (Born with a Cry) | about +10.6% to Nitsa's own damage | worth more once three Awakenings are unlocked, since its stacks then fill at once |
+| Awakening 5 (When Fairy Tales Fade) | no damage gain | survival and resistance to interruption; lowest priority |
+| Awakening 6 (See Me as I Am) | about +8.7% to Nitsa's own damage | the figure takes into account how many players own an Awakening 1 Sakiri |
+| Resonance 3: The Heart's Riddle | about +21.7% to Nitsa's own damage | Basic Attack, Skill and Ultimate gain 1 level each, the Ultimate multipliers rise by 40%, and combat starts with 3 stacks of each of the two buffs |
+| Resonance 6: Remaking Myself | about +41.5% to Nitsa's own damage | stacks build faster, and the Ultimate adds up to 50% CRIT DMG |
 
 ## Arcs and cartridges
 
@@ -439,7 +439,7 @@ sources:
 
 | Item | Gain ([思考喵星人](https://www.bilibili.com/video/BV14LmRzqEro/)) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | about 9% to 15% in practice | by enemy RES; faster start, and lower Mental and Psyche RES. An option if you have no Blackbird, or another team needs Blackbird |
+| Awakening 1 (Starfall in Spring Snow) | about 9% to 15% in practice | by enemy RES; faster start, and lower Mental and Psyche RES. An option if you have no Blackbird, or another team needs Blackbird |
 
 ## Arcs and cartridges
 
@@ -472,12 +472,12 @@ sources:
 
 | Item | Gain (卡特亚) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | +12.77% | counts only the RES reduction; the faster start is not included and is very noticeable in play |
-| Awakening 2 | +6.67% | with the cartridge main stat changed from CRIT Rate to CRIT DMG |
-| Awakening 3 | +23.40% against one target, +11.25% against several | a strong Awakening against a single target |
-| Awakening 4 | +6.04% at 3 stacks, +10.06% at 5 | by how far its DMG bonus has stacked |
-| Resonance 3 | +8.30% | counts only the damage multipliers |
-| Resonance 6 | +18.42% | counts only the 50% CRIT DMG |
+| Awakening 1 (Starfall in Spring Snow) | +12.77% | counts only the RES reduction; the faster start is not included and is very noticeable in play |
+| Awakening 2 (A Beloved Empty Shell) | +6.67% | with the cartridge main stat changed from CRIT Rate to CRIT DMG |
+| Awakening 3 (We Meet, We Part) | +23.40% against one target, +11.25% against several | a strong Awakening against a single target |
+| Awakening 4 (Born with a Cry) | +6.04% at 3 stacks, +10.06% at 5 | by how far its DMG bonus has stacked |
+| Resonance 3: The Heart's Riddle | +8.30% | counts only the damage multipliers |
+| Resonance 6: Remaking Myself | +18.42% | counts only the 50% CRIT DMG |
 
 ## Arcs and cartridges
 
@@ -519,14 +519,14 @@ sources:
 
 | Item | Gain (梦轩dada) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | about +9% to +16.7% | figures only; it also starts faster and frees Blackbird for another team |
-| Awakening 2 | about +8% to +10% | on top of Awakenings 1, 3, 4 and 6; change the main stat to CRIT DMG, or CRIT Rate overflows |
-| Awakening 3 | about +19.9% | on top of Awakening 1; clearer against a single target |
-| Awakening 4 | about +7.5% to +12.5% | on top of Awakenings 1, 3 and 6, with a CRIT Rate main stat |
-| Awakening 5 | healing and DEF | mainly some survivability; take it last |
-| Awakening 6 | about +9.8% | on top of Awakenings 1 and 3; more ATK, and harder to interrupt |
-| Resonance 3 | about +27% | you start with 3 stacks of each of the two buffs, so open the first round with the Ultimate or the stacks overflow |
-| Resonance 6 | about +32% | +50% CRIT DMG at 5 stacks, which every round reaches |
+| Awakening 1 (Starfall in Spring Snow) | about +9% to +16.7% | figures only; it also starts faster and frees Blackbird for another team |
+| Awakening 2 (A Beloved Empty Shell) | about +8% to +10% | on top of Awakenings 1, 3, 4 and 6; change the main stat to CRIT DMG, or CRIT Rate overflows |
+| Awakening 3 (We Meet, We Part) | about +19.9% | on top of Awakening 1; clearer against a single target |
+| Awakening 4 (Born with a Cry) | about +7.5% to +12.5% | on top of Awakenings 1, 3 and 6, with a CRIT Rate main stat |
+| Awakening 5 (When Fairy Tales Fade) | healing and DEF | mainly some survivability; take it last |
+| Awakening 6 (See Me as I Am) | about +9.8% | on top of Awakenings 1 and 3; more ATK, and harder to interrupt |
+| Resonance 3: The Heart's Riddle | about +27% | you start with 3 stacks of each of the two buffs, so open the first round with the Ultimate or the stacks overflow |
+| Resonance 6: Remaking Myself | about +32% | +50% CRIT DMG at 5 stacks, which every round reaches |
 
 ## Arcs and cartridges
 
@@ -575,10 +575,10 @@ sources:
 
 | Item | Gain (打游戏的老二) | Conditions |
 | --- | --- | --- |
-| Awakening 1 | off-field hit 37970→41767; Ultimate 47221→53301; the Ultimate's extra hit 192418→217194 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
-| Awakening 3 | off-field hit 37970→56956, plus an extra 20505 against a single target | single critical hits, off-field play with Akane Rin, against Awakening 0 |
-| Awakening 4 | off-field hit 37970→39603; Ultimate 47221→50026; the Ultimate's extra hit 192418→203849 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
-| Awakening 6 | last Enhanced Skill 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 1 (Starfall in Spring Snow) | off-field hit 37970→41767; Ultimate 47221→53301; the Ultimate's extra hit 192418→217194 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 3 (We Meet, We Part) | off-field hit 37970→56956, plus an extra 20505 against a single target | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 4 (Born with a Cry) | off-field hit 37970→39603; Ultimate 47221→50026; the Ultimate's extra hit 192418→203849 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 6 (See Me as I Am) | last Enhanced Skill 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
 
 ## Arcs and cartridges
 

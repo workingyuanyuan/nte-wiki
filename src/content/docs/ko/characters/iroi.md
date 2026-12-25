@@ -5,14 +5,20 @@ aliases:
   - Iroi
   - 伊洛伊
   - イロヒ
-appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 일로이는 한정 캐릭터로, 「생명선」 보드가 열려 있는 동안에만 얻을 수 있다. 이 보드는 마지막으로 2026-08-19 05:59 (UTC+8)에 닫혔다.
-effectiveDate: 2026-07-28
-lastVerified: 2026-11-22
+appliesTo: 1.6 버전, 게임 데이터 1.5.4
+caveat: 일로이는 한정 캐릭터로, 「생명선」 보드가 열려 있는 동안에만 얻을 수 있다. 이 보드의 복각 기간은 2026-12-23 점검 후부터 2027-01-13 05:59 (UTC+8)까지이다.
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 1.6 버전 업데이트 공지, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 버전 업데이트 공지, 2026-12-21(일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 버전 업데이트 공지, 2026-12-21(한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-07-28 점검 공지(1.2 버전 후반)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260728/263296.html
   - title: 2026-07-28 점검 공지(1.2 버전 후반, 일본어)
@@ -75,9 +81,12 @@ sources:
 | --- | --- |
 | 보드 | 스카버러 마켓의 한정 보드 「생명선」 |
 | 첫 기간 | 2026-07-29 점검 후부터 2026-08-19 05:59 (UTC+8)까지 |
+| 복각 | 2026-12-23 점검 후부터 2027-01-13 05:59 (UTC+8)까지 |
 | 오픈 조건 | 메인 임무 「프롤로그 - 새로운 목적지 - '에이본 골동품 가게'로 이동」 완료 |
-| 보드의 A급 캐릭터 | [하니엘](/ko/characters/haniel/), [우미츠키](/ko/characters/aurelia/), [스키아](/ko/characters/skia/) |
+| 보드의 A급 캐릭터 | 첫 기간: [하니엘](/ko/characters/haniel/), [우미츠키](/ko/characters/aurelia/), [스키아](/ko/characters/skia/). 복각: [민트](/ko/characters/mint/), [에드가](/ko/characters/edgar/), [아들러](/ko/characters/adler/) |
 | 주사위 보상 | 글라이더 리버리 「양 헬리콥터」, B100 리버리 「우리 셋」, 코스튬 「아크메이지」: 누적 주사위 50, 120, 200회에 발걸음 특전 화면에서 받거나, 일정 확률로 칸에서 먼저 얻는다 |
+
+주사위 횟수는 보드 이름별로 집계된다. 첫 기간에 쌓은 「발걸음 특전」 진행도는 복각으로 이어진다.
 
 ## 스킬
 

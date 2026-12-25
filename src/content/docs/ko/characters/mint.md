@@ -5,14 +5,20 @@ aliases:
   - Mint
   - 薄荷
   - ミント
-appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 2026-12-02에 열린 두 한정 보드에는 민트가 없고, 둘 다 하니엘, 우미츠키, 스키아가 등장한다. 민트가 있던 마지막 보드는 2026-12-02 05:59 (UTC+8)에 닫혔다.
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+appliesTo: 1.6 버전, 게임 데이터 1.5.4
+caveat: 한정 보드 「다양체 이론」과 「생명선」에 모두 민트가 등장하며, 두 보드의 기간은 2026-12-23 점검 후부터 2027-01-13 05:59 (UTC+8)까지이다.
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 1.6 버전 업데이트 공지, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 버전 업데이트 공지, 2026-12-21(일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 버전 업데이트 공지, 2026-12-21(한국어)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30 점검 공지(1.5 버전 후반)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30 점검 공지(1.5 버전 후반, 일본어)
@@ -110,6 +116,8 @@ sources:
 | 「예언의 마지막 순간」 | [레이븐](/ko/characters/blackbird/) | 2026-09-30 점검 후부터 2026-10-21 05:59 (UTC+8)까지 |
 | 「동틀 녘」 | [신쿠](/ko/characters/shinku/) | 2026-11-11 점검 후부터 2026-12-02 05:59 (UTC+8)까지 |
 | 「디지털 드림」 | [엘림](/ko/characters/elyms/) | 2026-11-11 점검 후부터 2026-12-02 05:59 (UTC+8)까지 |
+| 「다양체 이론」 | [니샤](/ko/characters/nitsa/) | 2026-12-23 점검 후부터 2027-01-13 05:59 (UTC+8)까지 |
+| 「생명선」 | [일로이](/ko/characters/iroi/) | 2026-12-23 점검 후부터 2027-01-13 05:59 (UTC+8)까지 |
 
 ## 스킬
 

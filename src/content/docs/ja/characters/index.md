@@ -1,17 +1,23 @@
 ---
 title: キャラクター一覧
-description: バージョン1.5のプレイアブルキャラは26名で、Sランク20名、Aランク6名である。
+description: バージョン1.6のプレイアブルキャラは27名で、Sランク21名、Aランク6名である。
 aliases:
   - Characters
   - 角色列表
   - 캐릭터 목록
-appliesTo: バージョン1.5、ゲームデータ1.5.4
+appliesTo: バージョン1.6、ゲームデータ1.5.4
 caveat: 異能者・零は全プレイヤーが最初から所持しているキャラクターである。
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sidebar:
   order: 0
 sources:
+  - title: Ver1.6アップデートのお知らせ、2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Ver1.6アップデートのお知らせ、2026-12-21（日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Ver1.6アップデートのお知らせ、2026-12-21（韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
@@ -32,6 +38,7 @@ sources:
 
 | キャラクター | ランク | 属性 |
 | --- | --- | --- |
+| [ニーシャ](/ja/characters/nitsa/) | S、限定 | 魂 |
 | [Exe](/ja/characters/exe/) | S、限定 | 闇 |
 | [イェルム](/ja/characters/elyms/) | S、限定 | 光 |
 | [明音凛](/ja/characters/akane-rin/) | S、限定 | 相 |

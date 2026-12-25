@@ -67,6 +67,42 @@ sources:
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
 ---
 
+## 니샤
+
+| [零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV12eUxzRE6z/) | 멤버 |
+| --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) |
+
+| [叫我棉被, 零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 노바 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) | 1순위 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [잔홍](/ko/characters/zankou/) + [다포딜](/ko/characters/daffodill/) + [링코](/ko/characters/linko/) | 레이븐 없는 붕괴 파티 |
+
+| [异环攻略组, 니샤 공략](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [라크리모사](/ko/characters/lacrimosa/) 또는 [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) 또는 [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) 또는 [레이븐](/ko/characters/blackbird/) | 하니엘은 일로이가 없을 때의 대체 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 실전 시연 파티 |
+
+| [思考喵星人, 니샤 공략](https://www.bilibili.com/video/BV14LmRzqEro/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) | 각성 0과 전용 아크 기준. 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 각성 1과 전용 아크, 레이븐 없는 기준. 자리 순서는 일로이, 사키리, 다포딜, 니샤 |
+
+| [卡特亚, 니샤 공략](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [잔홍](/ko/characters/zankou/) 또는 [사키리](/ko/characters/sakiri/) | 디스코드 파티의 변형. 잔홍이 없으면 사키리를 고려하고, 레이븐이 없으면 그 자리는 누구든 괜찮다 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) | 스테인 중심 구성 |
+
+| [梦轩dada, 니샤 공략](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) 또는 [라크리모사](/ko/characters/lacrimosa/) 또는 [Exe](/ko/characters/exe/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [링코](/ko/characters/linko/) 또는 [하니엘](/ko/characters/haniel/) | 각성 0과 전용 아크 기준. 시연의 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [일로이](/ko/characters/iroi/) + [다포딜](/ko/characters/daffodill/) + [하니엘](/ko/characters/haniel/) 또는 [사키리](/ko/characters/sakiri/) | 레이븐이 없을 때의 임시 파티. 사키리가 비어 있으면 바꾼다. 버프량과 유지율이 더 높다 |
+
+| [打游戏的老二, 니샤 공략](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 스테인 파티로, 니샤는 오프필드에서 혼 피해를 낸다. 상속성 자리는 아카네 린이 가장 강하고 다른 캐릭터는 크게 떨어진다 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 노바 파티로, 니샤가 필드에서 정신 피해를 낸다 |
+
 ## Exe
 
 | [大宅鱼儿, Exe 공략](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 멤버 |
@@ -214,39 +250,3 @@ sources:
 | --- | --- |
 | 차지 울티메이트 파티 | [이능력자·제로](/ko/characters/zero/) + [구원](/ko/characters/jiuyuan/) + [하토르](/ko/characters/hathor/) + [카오스](/ko/characters/chaos/) |
 | 차지 울티메이트 파티(저비용판) | [이능력자·제로](/ko/characters/zero/) + [민트](/ko/characters/mint/) + [스키아](/ko/characters/skia/) + [카오스](/ko/characters/chaos/) |
-
-## 니샤
-
-| [零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV12eUxzRE6z/) | 멤버 |
-| --- | --- |
-| 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) |
-
-| [叫我棉被, 零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 노바 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) | 1순위 |
-| 파티 | 니샤 + [잔홍](/ko/characters/zankou/) + [다포딜](/ko/characters/daffodill/) + [링코](/ko/characters/linko/) | 레이븐 없는 붕괴 파티 |
-
-| [异环攻略组, 니샤 공략](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | 니샤 + [라크리모사](/ko/characters/lacrimosa/) 또는 [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) 또는 [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) 또는 [레이븐](/ko/characters/blackbird/) | 하니엘은 일로이가 없을 때의 대체 |
-| 파티 | 니샤 + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) | 실전 시연 파티 |
-
-| [思考喵星人, 니샤 공략](https://www.bilibili.com/video/BV14LmRzqEro/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) | 각성 0과 전용 아크 기준. 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
-| 파티 | 니샤 + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 각성 1과 전용 아크, 레이븐 없는 기준. 자리 순서는 일로이, 사키리, 다포딜, 니샤 |
-
-| [卡特亚, 니샤 공략](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | 니샤 + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [잔홍](/ko/characters/zankou/) 또는 [사키리](/ko/characters/sakiri/) | 디스코드 파티의 변형. 잔홍이 없으면 사키리를 고려하고, 레이븐이 없으면 그 자리는 누구든 괜찮다 |
-| 파티 | 니샤 + [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) | 스테인 중심 구성 |
-
-| [梦轩dada, 니샤 공략](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) 또는 [라크리모사](/ko/characters/lacrimosa/) 또는 [Exe](/ko/characters/exe/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [링코](/ko/characters/linko/) 또는 [하니엘](/ko/characters/haniel/) | 각성 0과 전용 아크 기준. 시연의 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
-| 파티 | 니샤 + [일로이](/ko/characters/iroi/) + [다포딜](/ko/characters/daffodill/) + [하니엘](/ko/characters/haniel/) 또는 [사키리](/ko/characters/sakiri/) | 레이븐이 없을 때의 임시 파티. 사키리가 비어 있으면 바꾼다. 버프량과 유지율이 더 높다 |
-
-| [打游戏的老二, 니샤 공략](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 멤버 | 비고 |
-| --- | --- | --- |
-| 파티 | 니샤 + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 스테인 파티로, 니샤는 오프필드에서 혼 피해를 낸다. 상속성 자리는 아카네 린이 가장 강하고 다른 캐릭터는 크게 떨어진다 |
-| 파티 | 니샤 + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 노바 파티로, 니샤가 필드에서 정신 피해를 낸다 |

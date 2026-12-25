@@ -1,0 +1,117 @@
+{
+ "slug": "nitsa",
+ "id": "1078",
+ "version": "1.6",
+ "sources": {
+  "en": "https://everness.info/en/espers/1078",
+  "zh-cn": "https://everness.info/zh-Hans/espers/1078",
+  "ja": "https://everness.info/ja/espers/1078",
+  "ko": "https://everness.info/ko/espers/1078"
+ },
+ "reads": {
+  "en": "2026-12-25",
+  "zh-cn": "2026-12-25",
+  "ja": "2026-12-25",
+  "ko": "2026-12-25"
+ },
+ "archive": {},
+ "outfits": {
+  "Fashion_1078_1": {
+   "en": {
+    "name": "Stillwater Reverie",
+    "text": "An outfit Nitsa wore for a stage production at Pukaland. Deep in the lightless sea, the princess dreamed of the world above a thousand times. Yet nothing could compare to the joy of finally seeing it with her own eyes.\n\"In that moment, the boundary between fairy tales and reality falls away.\""
+   },
+   "zh-cn": {
+    "name": "静水奇想",
+    "text": "妮夏受邀参演噗卡乐园舞台剧时的装束。深海公主于无光处千百次幻想大地上的一切，却仍比不上亲眼所见时的震撼与喜悦。\n「童话与现实的壁障，于此刻被轻易打破。」"
+   },
+   "ja": {
+    "name": "アクア・ヴェール",
+    "text": "ニーシャがプカランドの舞台劇にゲスト出演した際の衣装。光の届かない深海の底で、姫君は地上の全てを何百何千回と夢想した。それでもなお、実際にその目で見た時の感動と喜びには及ばなかった。\n「おとぎ話と現実を隔てる壁は、この瞬間にたやすく打ち破られた」"
+   },
+   "ko": {
+    "name": "물속 몽상",
+    "text": "니샤가 초청을 받아 푸카 파라다이스 연극 무대에 올랐을 때 입은 의상. 심해의 공주는 한 줄기 빛도 없는 곳에서 육지의 모든 것을 수천 번 상상했다. 하지만 그 어떤 상상도 눈으로 직접 마주한 전율과 기쁨에는 미치지 못했다.\n「동화와 현실을 가로막던 장벽이, 이 순간 손쉽게 무너진다.」"
+   },
+   "zh-tw": {
+    "name": "靜水奇想",
+    "text": "妮夏受邀參演噗卡樂園舞台劇時的裝束。深海公主於無光處千百次幻想大地上的一切，卻仍比不上親眼所見時的震撼與喜悅。\n「童話與現實的壁障，於此刻被輕易打破。」",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1078_1",
+    "read": "2026-12-25"
+   }
+  },
+  "Fashion_1078_3": {
+   "en": {
+    "name": "Snowfall's Hush",
+    "text": "An outfit modeled after the traditional attire worn during winter festivals in Nitsa's hometown. On the coldest days of the year, people offer gifts and blessings to those dearest to them.\n\"Climbing chimneys is dangerous. Don't try it.\""
+   },
+   "zh-cn": {
+    "name": "雪停的夜",
+    "text": "按照妮夏家乡习俗仿制，于冬日的节庆上穿着的服饰。在妮夏的家乡，人们会在最寒冷的日子里，给最重要的人赠予礼物和祝福。\n「攀爬烟囱是危险行为，不要模仿。」"
+   },
+   "ja": {
+    "name": "白ゆきポンポン",
+    "text": "ニーシャの故郷の風習にならって仕立てられた、冬の祝祭で身につける衣装。彼女の故郷では、一年で最も寒い日に、一番大切な人へ贈り物を渡し、祝福を贈る習慣がある。\n「煙突を登るのは危険だから、絶対に真似しないで」"
+   },
+   "ko": {
+    "name": "눈이 그친 밤",
+    "text": "니샤의 고향 풍습을 본떠 만든 겨울 축제용 의상. 니샤의 고향에서는 일 년 중 가장 추운 날, 가장 소중한 사람에게 선물과 함께 축복을 전한다.\n「굴뚝 오르기는 위험하니 절대 따라 하지 마세요.」"
+   },
+   "zh-tw": {
+    "name": "雪停的夜",
+    "text": "按照妮夏家鄉習俗仿製，於冬日的節慶上穿著的服飾。在妮夏的家鄉，人們會在最寒冷的日子裡，給最重要的人贈予禮物和祝福。\n「攀爬煙囪是危險行為，不要模仿。」",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1078_3",
+    "read": "2026-12-25"
+   }
+  },
+  "Fashion_1078_2": {
+   "en": {
+    "name": "Indigo Moon",
+    "text": "One of Nitsa's attempts to change up her look. The green hills on the horizon and the moon reflected in the water now seem close enough to touch.\n\"Distant indigo hills, moonlit ripples stretching on.\""
+   },
+   "zh-cn": {
+    "name": "山黛月波",
+    "text": "妮夏为改变着装风格作出的尝试之一。天边青山，水中明月，此刻已近在眼前。\n「山黛远，月波长。」"
+   },
+   "ja": {
+    "name": "パールリボンチャイナ",
+    "text": "ニーシャがファッションスタイルを変えるために行った試みのひとつ。空の彼方の青き山々も、水面に映る明月も、今この瞬間にはすぐ目の前に広がっている。\n「山黛は遠く、月波は長し」"
+   },
+   "ko": {
+    "name": "산자락의 달빛",
+    "text": "니샤가 새로운 스타일에 도전하며 시도한 의상 중 하나. 하늘 끝의 푸른 산, 수면에 비친 밝은 달, 이 순간 그 모든 것이 눈앞에 있으리.\n「검푸른 산은 아스라이 멀고, 물결 따라 달빛은 길게 흐른다.」"
+   },
+   "zh-tw": {
+    "name": "山黛月波",
+    "text": "妮夏為改變著裝風格作出的嘗試之一。天邊青山，水中明月，此刻已近在眼前。\n「山黛遠，月波長。」",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1078_2",
+    "read": "2026-12-25"
+   }
+  },
+  "Fashion_1078_nighty": {
+   "en": {
+    "name": "Tender Thoughts",
+    "text": "Nitsa's loungewear, made from soft, comfortable fabric to help her body relax and her mind unwind.\n\"An outfit for a journey to the land of the unconscious.\""
+   },
+   "zh-cn": {
+    "name": "柔软的思绪",
+    "text": "妮夏的居家服饰。采用柔软舒适的材质，让紧绷的思绪随身体一同放松。\n「前往无意识国度的旅行装束。」"
+   },
+   "ja": {
+    "name": "みかづきフリル",
+    "text": "ニーシャのルームウェア。柔らかく心地よい素材が、張り詰めた思考を身体と共に解きほぐしてくれる。\n「無意識の国へと向かう旅行の装い」"
+   },
+   "ko": {
+    "name": "유연한 사고",
+    "text": "니샤의 홈웨어. 부드럽고 편안한 소재로 긴장했던 몸과 마음을 편안하게 풀어준다.\n「무의식의 나라로 여행을 떠나려면 이 정도는 입어야죠.」"
+   },
+   "zh-tw": {
+    "name": "柔軟的思緒",
+    "text": "妮夏的居家服飾。採用柔軟舒適的材質，讓緊繃的思緒隨身體一起放鬆。\n「前往無意識國度的旅行裝束。」",
+    "url": "https://everness.info/zh-Hant/cosmetics/Fashion_1078_nighty",
+    "read": "2026-12-25"
+   }
+  }
+ },
+ "skills": null
+}

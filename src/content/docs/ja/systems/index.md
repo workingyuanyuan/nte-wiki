@@ -1,12 +1,12 @@
 ---
 title: システム
-description: NTE（異環）のバージョン1.5のゲームシステム。ボードや戦闘の計算式から、絆、ボス、エンドコンテンツ、ミニゲームまで。
+description: NTE（異環）のバージョン1.6のゲームシステム。ボードや戦闘の計算式から、絆、ボス、エンドコンテンツ、ミニゲームまで。
 aliases:
   - Systems
   - 系統
   - 系统
   - 시스템
-appliesTo: バージョン1.5
+appliesTo: バージョン1.6
 caveat: 日時はグローバル版公式サイトのUTC+8に従う。中国本土のサーバーは別のスケジュールである。
 lastVerified: 2026-12-23
 sidebar:
@@ -14,12 +14,12 @@ sidebar:
 sources:
   - title: NTE公式サイト（グローバル版）
     url: https://nte.perfectworld.com/en/
-  - title: バージョン1.5アップデート情報、2026-11-09（英語）
-    url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
-  - title: バージョン1.5アップデート情報、2026-11-09
-    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261109/264951.html
-  - title: バージョン1.5アップデート情報、2026-11-09（韓国語）
-    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
+  - title: バージョン1.6アップデート情報、2026-12-21（英語）
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: バージョン1.6アップデート情報、2026-12-21
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: バージョン1.6アップデート情報、2026-12-21（韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
 ---
 
 - [操作方法](/ja/systems/controls/)

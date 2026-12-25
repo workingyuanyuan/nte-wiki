@@ -30,7 +30,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 
 | Line | Meaning | What to do |
 | --- | --- | --- |
-| `new version notice` | A notice titled "patch notes" or "update notes" | A new version: follow "A new version" below |
+| `new version notice` | A notice titled "patch notes", "update notes" or "Version X.Y … Update Notice" | A new version: follow "A new version" below |
 | `new maintenance notice` | A notice with "maintenance" in its title. The second Board of a version and mid-version changes are announced in "Server Maintenance Notice" | Read it. A new Board: follow "A new Board" below. Otherwise update what it changes |
 | `cited notice changed` | The text of a cited notice of the current version differs from the last `--write` (a corrected time, an added item) | Read the notice, update the pages it names in every language |
 | `cited notice gone` | A cited notice answers 404 | Find where it went in the notice list and update the URL in every language |
@@ -44,7 +44,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 ## A new version
 
 1. Read the patch notes in English, then in Simplified Chinese (`/cn/`), Japanese (`/jp/`), Korean (`/kr/`) and the Taiwan post, as `AGENTS.md` says for names (the sources are in `SOURCES.md`).
-2. Add the version page in every language. The Systems index reads the English page’s sources labelled `Version X.Y patch notes, YYYY-MM-DD` (or `update notes`), with ` (Japanese)` and ` (Korean)` on the translations. Add the Board to `systems/boards.md` and to the three A-Class pages that share it, add the new characters' pages, and update the home page (current version, current Boards, tables), the caveats that name the previous version, and `LLMS_NOTES` in `src/lib/site.mjs`.
+2. Add the version page in every language. The Systems index reads the English page’s sources labelled `Version X.Y patch notes, YYYY-MM-DD` (or `update notes`, also for a notice titled "Update Notice"), with ` (Japanese)` and ` (Korean)` on the translations. Add the Board to `systems/boards.md` and to the three A-Class pages that share it, add the new characters' pages, and update the home page (current version, current Boards, tables), the caveats that name the previous version, and `LLMS_NOTES` in `src/lib/site.mjs`.
 3. Run `scripts/to-zh-cn.py` for the Simplified Chinese pages.
 4. Follow [A new game data build](#a-new-game-data-build) when the matching files are available. If they arrive later, keep the existing data citations until that run.
 5. The community stage looks for guides separately after the version pull request is merged (`../COMMUNITY.md`).
@@ -53,7 +53,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 
 1. Check the released content against the global patch notes. Move `VERSION` in `pipeline/fetch_nanoka.py` and update the English character pages' nanoka.cc file URLs together, before fetching. `character_ids()` finds only URLs for that version. Check that the character list is complete and verify the files before updating all five editions' citations.
 2. When NTE_Assets has a commit for that build, move `COMMIT` and `VERSION` in `pipeline/nte_assets.py` together. Otherwise keep both pins and check which strings still match. Hold any step that lacks a required translation.
-3. Start with a fresh Everness cache. Run the game text sequence in `pipeline/README.md`, including the source checks. During the upstream stage skip `build_community.py`. Only the community stage may change those pages. A skills-only refresh cannot change the data version. For a former placeholder such as Exe, verify the character file and add the skill detail headings and value tables before generating the skill text. Check the generated indexes, Life Skills and the character pages for stale citations.
+3. Start with a fresh Everness cache. Run the game text sequence in `pipeline/README.md`, including the source checks. During the upstream stage skip `build_community.py`. Only the community stage may change those pages. A skills-only refresh cannot change the data version. For a character without skill records such as Exe or Nitsa, verify the character file and add the skill detail headings and value tables before generating the skill text. Check the generated indexes, Life Skills and the character pages for stale citations.
 4. Commit the data pins, records and citations together. Even one English citation at the new version advances the probe. If the refresh is blocked, leave all three at the previous version and report the blocker under [Held lines](#held-lines).
 
 ## A new Board

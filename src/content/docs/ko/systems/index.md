@@ -1,12 +1,12 @@
 ---
 title: 시스템
-description: 이환(NTE) 1.5 버전의 게임 시스템으로, 보드와 전투 공식부터 인연, 보스, 엔드 콘텐츠, 미니게임까지.
+description: 이환(NTE) 1.6 버전의 게임 시스템으로, 보드와 전투 공식부터 인연, 보스, 엔드 콘텐츠, 미니게임까지.
 aliases:
   - Systems
   - 系統
   - 系统
   - システム
-appliesTo: 버전 1.5
+appliesTo: 버전 1.6
 caveat: 날짜와 시간은 글로벌 공식 사이트의 UTC+8을 따른다. 중국 본토 서버는 일정이 따로 있다.
 lastVerified: 2026-12-23
 sidebar:
@@ -14,12 +14,12 @@ sidebar:
 sources:
   - title: NTE 공식 사이트(글로벌)
     url: https://nte.perfectworld.com/en/
-  - title: 버전 1.5 업데이트 안내, 2026-11-09(영어)
-    url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
-  - title: 버전 1.5 업데이트 안내, 2026-11-09(일본어)
-    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261109/264951.html
-  - title: 버전 1.5 업데이트 안내, 2026-11-09
-    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
+  - title: 버전 1.6 업데이트 안내, 2026-12-21(영어)
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 버전 1.6 업데이트 안내, 2026-12-21(일본어)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 버전 1.6 업데이트 안내, 2026-12-21
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
 ---
 
 - [조작법](/ko/systems/controls/)

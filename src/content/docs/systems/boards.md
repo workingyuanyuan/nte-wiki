@@ -6,11 +6,17 @@ aliases:
   - 棋盘与弧盘研募
   - ボードと弧盤研究プロジェクト
   - 보드와 아크 연구 모집
-appliesTo: Version 1.5, official notes from 2026-05-12 to 2026-11-30
+appliesTo: Version 1.6, official notes from 2026-05-12 to 2026-12-21
 caveat: Rolls count per Board name. Rolls on one Limited Board do not count toward the perks of another, and progress returns when a Board with the same name is rerun.
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sources:
+  - title: Version 1.6 patch notes, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: Maintenance notice of 2026-11-30
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: Maintenance notice of 2026-11-30 (Japanese)
@@ -123,6 +129,8 @@ All times are UTC+8. A run starts after the maintenance of its first day and end
 | 2026-11-11 to 2026-12-02 | Shinku, rerun | Before the Dawn | Resolve Perks | Mint, Edgar, Adler |
 | 2026-12-02 to 2026-12-23 | Exe | Offline Equations | Readout Perks | Haniel, Aurelia, Skia |
 | 2026-12-02 to 2026-12-23 | Chaos, rerun | Forsaken Path | Fogshroud Perks | Haniel, Aurelia, Skia |
+| 2026-12-23 to 2027-01-13 | [Nitsa](/characters/nitsa/) | Theory of Fluidity | Flux Perks | Mint, Edgar, Adler |
+| 2026-12-23 to 2027-01-13 | Iroi, rerun | The Lifeline | Wayfarer Perks | Mint, Edgar, Adler |
 
 ## Limited Arcs
 
@@ -142,6 +150,7 @@ Each Arc is open during the runs of its character's Board.
 | Far Side of the Moon | Akane Rin | Celestial Special | Celestial Keys |
 | Echoes on Hold | Elyms | Echo Special | Echo Keys |
 | Dotted Horizon | Exe | Encryption Special | Encrypted Keys |
+| e8=Q# | Nitsa | Endgame Special | Endgame Keys |
 
 The first runs of "Bright Moon Special", "Nocturne Special" and "Pursuit Special", in Versions 1.0 and 1.1, took Tri-Keys only; their own Keys appear in the reruns.
 

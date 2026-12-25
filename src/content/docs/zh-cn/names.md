@@ -6,11 +6,21 @@ aliases:
   - 名稱對照
   - 5言語の名称対照
   - 다섯 언어의 명칭
-appliesTo: 截至 1.5 版官方公告及 1.5.4 版游戏资料中所使用的名称
+appliesTo: 截至 1.6 版官方公告及 1.5.4 版游戏资料中所使用的名称
 caveat: 繁体中文一栏以港澳台服为准，简体中文一栏以国际版官网中文页面为准，日文与韩文则依游戏资料与国际版官网的日文、韩文公告。部分攻略网站将官方名称 Daffodill 写为 Daffodil。
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sources:
+  - title: 1.6 版更新公告（英文），2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告（日文），2026-12-21
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告（韩文），2026-12-21
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
+  - title: 1.6 版停服维护公告（繁体中文），2026-12-22
+    url: https://nte.iwplay.com.tw/news/view/20261222/f3ba03b5.html
+  - title: 1.6 版更新公告（简体中文），2026-12-21
+    url: https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html
   - title: 2026-11-30 停服维护公告（英文）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30 停服维护公告（日文）
@@ -115,6 +125,7 @@ sources:
 | [Akane Rin](/zh-cn/characters/akane-rin/) | 明音凜 | 明音凛 | 明音凛 | 아카네 린 |
 | [Elyms](/zh-cn/characters/elyms/) | 曳爾沐 | 曳尔沐 | イェルム | 엘림 |
 | Exe | Exe | Exe | Exe | Exe |
+| [Nitsa](/zh-cn/characters/nitsa/) | 妮夏 | 妮夏 | ニーシャ | 니샤 |
 
 港澳台服文本对 Fadia 有两种写法：法帝婭（官网角色介绍）与法蒂婭（2026-09-09 新闻稿）。
 
@@ -142,9 +153,11 @@ sources:
 | [Version 1.3 "Rising from the Moonlit Fog"](/zh-cn/versions/1-3/) | 1.3版本「霧中朔望星回」 | 1.3版本「雾中朔望星回」 | Ver.1.3「霧月夜に星還りて」 | 1.3 버전 「안개 너머의 별빛」 |
 | [Version 1.4 "For Whom the Verses Mourn"](/zh-cn/versions/1-4/) | 1.4版本「禱歌為誰而誦」 | 1.4版本「祷歌为谁而诵」 | Ver.1.4「名もなき祈歌」 | 1.4 버전 「누구를 위하여 기도를 올리나」 |
 | [Version 1.5 "Once Upon a Glitched Call"](/zh-cn/versions/1-5/) | 1.5版本「致電，空想迷數」 | 1.5版本「致电，空想迷数」 | Ver.1.5「リダイヤル#空想の君へ」 | 1.5 버전 「지금 거신 번호는」 |
+| [Version 1.6 "Crimson Vows and Final Bows"](/zh-cn/versions/1-6/) | 1.6版本「緋願的終幕曲」 | 1.6版本「绯愿的终幕曲」 | Ver.1.6「緋き願いの終曲」 | 1.6 버전 「인형의 아름다운 소원」 |
 | Fogden Game | 霧巢遊戲 | 雾巢游戏 | 霧の巣遊戯 | 안개 둥지 게임 |
 | The Witch | 魔女 | 魔女 | 魔女 | 마녀 |
 | Meet Me in the Data Stream | 再會於數海 | 再会于数海 | 再会の虚数解 | 디지털 바다: 다시 만나는 곳 |
+| A Carnival Night to Forget | 嘉年華不妙夜 | 嘉年华不妙夜 | 鏡の国のカーニバル | 뒤틀린 카니발의 밤 |
 | To Us, Back Then | 致那一天的我們 | | あの日の私たちへ | 그날의 우리에게 |
 
 日文与韩文名称出自日文与韩文公告。
@@ -185,18 +198,20 @@ sources:
 | Dazzling Star | 燦爛的星 | 灿烂的星 | 一番星 | 찬란한 별 |
 | Android Dreams | 電子人之夢 | 电子人之梦 | 電脳の夢 | 디지털 드림 |
 | Offline Equations | 離線的算式 | 离线的算式 | 圏外の数式 | 오프라인 알고리즘 |
+| Theory of Fluidity | 流形理論 | 流形理论 | 多様体理論 | 다양체 이론 |
 | Ready-Ready | 預備備 | 预备备 | プリペア | 준비, 준비 |
 | Marching Beyond Time | 行進於時間之外 | 行进于时间之外 | 時間外を行く | 시간 밖으로의 행진 |
 | The Last Rose | 最後一朵玫瑰 | 最后一朵玫瑰 | ラスト・ローズ | 마지막 장미 |
 | What's Desired | 眾人追尋之物 | 众人追寻之物 | オムニ・デザイア | 만인의 갈망 |
 | Blushing Mirage | 穿過胭紅蜃景 | 穿过胭红蜃景 | 紅き蜃気楼 | 홍염의 신기루 |
-| The Wrong Gate | | 错误的门 | 偽りの門 | 금기의 문 |
+| The Wrong Gate | 錯誤的門 | 错误的门 | 偽りの門 | 금기의 문 |
 | Ravenous Blade | 噬心詭刃 | 噬心诡刃 | 喰心刃 | 심장을 좀먹는 칼 |
 | Voice of the Voyager | 遠行者之聲 | 远行者之声 | アストロ・コーラー | 원행자의 목소리 |
 | Crime and Punishment | 罪與罰 | 罪与罚 | 罪と罰 | 죄와 벌 |
 | Far Side of the Moon | 月的對蹠點 | 月的对跖点 | 月のB面 | 달의 대척점 |
 | Echoes on Hold | 靜候彩鈴 | 静候彩铃 | あなたを待ってる | 연결음이 흐르는 동안 |
 | Dotted Horizon | 虛線彼方 | 虚线彼方 | 虚線の彼方 | 점선 너머 |
+| e8=Q# | e8=Q# | e8=Q# | e8=Q# | e8=Q# |
 
 日文与韩文名称出自游戏资料与公告，两者写法相同。
 

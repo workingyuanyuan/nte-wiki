@@ -6,9 +6,9 @@ aliases:
   - 卡厄斯
   - カオス
 appliesTo: 1.5 버전, 게임 데이터 1.5.4
-caveat: 카오스는 한정 캐릭터로, 「돌아올 수 없는 길」 보드가 열려 있는 동안에만 얻을 수 있다. 복각은 2026-12-02부터 2026-12-23 05:59 (UTC+8)까지 열린다.
+caveat: 카오스는 한정 캐릭터로, 「돌아올 수 없는 길」 보드가 열려 있는 동안에만 얻을 수 있다. 가장 최근 기간은 2026-12-23 05:59 (UTC+8)에 끝났다.
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 art:
   - title: 캐릭터 소개
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20

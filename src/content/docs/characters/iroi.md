@@ -5,14 +5,20 @@ aliases:
   - 伊洛伊
   - イロヒ
   - 일로이
-appliesTo: Version 1.5, game data 1.5.4
-caveat: 'Iroi is limited: obtainable only while the "The Lifeline" Board is open. It last closed on 2026-08-19 at 05:59 (UTC+8).'
-effectiveDate: 2026-07-28
-lastVerified: 2026-11-22
+appliesTo: Version 1.6, game data 1.5.4
+caveat: 'Iroi is limited: obtainable only while the "The Lifeline" Board is open. Its rerun is from 2026-12-23, after maintenance, to 2027-01-13 at 05:59 (UTC+8).'
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 art:
   - title: character profiles
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: Version 1.6 patch notes, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: Maintenance notice of 2026-07-28 (Version 1.2, second half)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260728/263296.html
   - title: Maintenance notice of 2026-07-28 (Version 1.2, second half, Japanese)
@@ -75,9 +81,12 @@ sources:
 | --- | --- |
 | Board | Limited Board "The Lifeline" in Scarborough Fair |
 | First run | 2026-07-29, after maintenance, to 2026-08-19 05:59 (UTC+8) |
+| Rerun | 2026-12-23, after maintenance, to 2027-01-13 05:59 (UTC+8) |
 | Requirement | Main story quest "Prologue - A New Destination - Head to Eibon Antique Shop" completed |
-| A-Class characters on the Board | [Haniel](/characters/haniel/), [Aurelia](/characters/aurelia/) and [Skia](/characters/skia/) |
+| A-Class characters on the Board | First run: [Haniel](/characters/haniel/), [Aurelia](/characters/aurelia/) and [Skia](/characters/skia/); rerun: [Mint](/characters/mint/), [Edgar](/characters/edgar/) and [Adler](/characters/adler/) |
 | Roll rewards | "Sheepcopter" glider livery, "Three's Company" B100 livery, outfit "Archmage": claimed on the Wayfarer Perks page at 50, 120 and 200 total rolls, or landed on earlier by chance |
+
+Rolls count per Board name: progress toward Wayfarer Perks from the first run carries over to the rerun.
 
 ## Skills
 

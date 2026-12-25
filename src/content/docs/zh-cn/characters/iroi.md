@@ -5,14 +5,20 @@ aliases:
   - Iroi
   - イロヒ
   - 일로이
-appliesTo: Version 1.5, game data 1.5.4
-caveat: 伊洛伊是限定角色，只能在「生命线」限定棋盘开放期间取得。最近一次开放已于 2026-08-19 05:59 (UTC+8) 结束。
-effectiveDate: 2026-07-28
-lastVerified: 2026-11-22
+appliesTo: Version 1.6, game data 1.5.4
+caveat: 伊洛伊是限定角色，只能在「生命线」限定棋盘开放期间取得。该棋盘的返场为 2026-12-23 维护后至 2027-01-13 05:59 (UTC+8)。
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 art:
   - title: 角色介绍
     url: https://nte.perfectworld.com/en/main.html?nav=2&role=20
 sources:
+  - title: 1.6 版更新公告，2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告，2026-12-21（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告，2026-12-21（韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-07-28 维护公告（1.2 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20260728/263296.html
   - title: 2026-07-28 维护公告（1.2 版下半，日文）
@@ -75,9 +81,12 @@ sources:
 | --- | --- |
 | 棋盘 | 「斯卡布罗集市」的限定棋盘「生命线」 |
 | 首次开放 | 2026-07-29 维护后至 2026-08-19 05:59 (UTC+8) |
+| 返场 | 2026-12-23 维护后至 2027-01-13 05:59 (UTC+8) |
 | 开放条件 | 完成正篇任务「序章 - 全新的目的地 - 前往『伊波恩古董店』」 |
-| 同棋盘 A 级角色 | [哈尼娅](/zh-cn/characters/haniel/)、[海月](/zh-cn/characters/aurelia/)、[翳](/zh-cn/characters/skia/) |
+| 同棋盘 A 级角色 | 首次开放：[哈尼娅](/zh-cn/characters/haniel/)、[海月](/zh-cn/characters/aurelia/)、[翳](/zh-cn/characters/skia/)；返场：[薄荷](/zh-cn/characters/mint/)、[埃德嘉](/zh-cn/characters/edgar/)、[阿德勒](/zh-cn/characters/adler/) |
 | 掷骰奖励 | 滑翔翼皮肤「小羊直升机」、B100 涂装「我们仨」、时装「大魔导师」：累计掷骰 50、120、200 次后于「行步礼遇」界面领取，也可能提前掷到对应格子 |
+
+掷骰次数依棋盘名称计算：首次开放时累积的行步礼遇进度会保留到返场。
 
 ## 技能
 

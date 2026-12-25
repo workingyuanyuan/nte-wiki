@@ -5,11 +5,17 @@ aliases:
   - Edgar
   - 埃德嘉
   - 에드가
-appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: 2026-12-02に始まった2つの限定ボードはどちらもエドガーを含まず、どちらにもハニア、海月、翳が登場する。エドガーが登場した最後のボードは2026-12-02 05:59 (UTC+8) に終了した。
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+appliesTo: バージョン1.6、ゲームデータ1.5.4
+caveat: 限定ボード「多様体理論」と「ラスト・リゾート」の両方にエドガーが登場し、開催期間はどちらも2026-12-23のメンテナンス終了後から2027-01-13 05:59 (UTC+8) まで。
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sources:
+  - title: Ver1.6アップデートのお知らせ、2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Ver1.6アップデートのお知らせ、2026-12-21（日本語）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Ver1.6アップデートのお知らせ、2026-12-21（韓国語）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半、日本語）
@@ -84,6 +90,8 @@ sources:
 | 「終局のオラクル」 | [クロバネ](/ja/characters/blackbird/) | 2026-09-30のメンテナンス終了後から2026-10-21 05:59 (UTC+8) まで |
 | 「夜明けの刻」 | [真紅](/ja/characters/shinku/) | 2026-11-11のメンテナンス終了後から2026-12-02 05:59 (UTC+8) まで |
 | 「電脳の夢」 | [イェルム](/ja/characters/elyms/) | 2026-11-11のメンテナンス終了後から2026-12-02 05:59 (UTC+8) まで |
+| 「多様体理論」 | [ニーシャ](/ja/characters/nitsa/) | 2026-12-23のメンテナンス終了後から2027-01-13 05:59 (UTC+8) まで |
+| 「ラスト・リゾート」 | [イロヒ](/ja/characters/iroi/) | 2026-12-23のメンテナンス終了後から2027-01-13 05:59 (UTC+8) まで |
 
 ## スキル
 

@@ -1,12 +1,12 @@
 ---
 title: 系統
-description: 《異環》1.5 版的遊戲系統，從棋盤、戰鬥數值到羈遇、首領、終局玩法與小遊戲。
+description: 《異環》1.6 版的遊戲系統，從棋盤、戰鬥數值到羈遇、首領、終局玩法與小遊戲。
 aliases:
   - Systems
   - 系统
   - システム
   - 시스템
-appliesTo: 1.5 版
+appliesTo: 1.6 版
 caveat: 日期與時間皆依國際版官網的 UTC+8 為準；中國大陸伺服器另有排程。
 lastVerified: 2026-12-23
 sidebar:
@@ -14,12 +14,12 @@ sidebar:
 sources:
   - title: 《異環》官方網站（國際版）
     url: https://nte.perfectworld.com/en/
-  - title: 1.5 版更新公告，2026-11-09
-    url: https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html
-  - title: 1.5 版更新公告，2026-11-09（日文）
-    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261109/264951.html
-  - title: 1.5 版更新公告，2026-11-09（韓文）
-    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261109/264952.html
+  - title: 1.6 版更新公告，2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告，2026-12-21（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告，2026-12-21（韓文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
 ---
 
 - [操作方法](/zh-tw/systems/controls/)

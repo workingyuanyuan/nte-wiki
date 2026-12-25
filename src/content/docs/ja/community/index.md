@@ -78,6 +78,7 @@ sources:
 
 - [編成](/ja/community/teams/)
 - [キャラクター育成](/ja/community/builds/)
+- [ニーシャ攻略](/ja/community/nitsa/)
 - [Exe攻略](/ja/community/exe/)
 - [イェルム攻略](/ja/community/elyms/)
 - [明音凛攻略](/ja/community/akane-rin/)
@@ -90,7 +91,6 @@ sources:
 - [レクイエム攻略](/ja/community/lacrimosa/)
 - [ナナリ攻略](/ja/community/nanally/)
 - [ちぃちゃん攻略](/ja/community/chiz/)
-- [ニーシャ攻略](/ja/community/nitsa/)
 
 ## 出典
 

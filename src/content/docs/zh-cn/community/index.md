@@ -78,6 +78,7 @@ sources:
 
 - [配队](/zh-cn/community/teams/)
 - [角色养成](/zh-cn/community/builds/)
+- [妮夏攻略](/zh-cn/community/nitsa/)
 - [Exe攻略](/zh-cn/community/exe/)
 - [曳尔沐攻略](/zh-cn/community/elyms/)
 - [明音凛攻略](/zh-cn/community/akane-rin/)
@@ -90,7 +91,6 @@ sources:
 - [安魂曲攻略](/zh-cn/community/lacrimosa/)
 - [娜娜莉攻略](/zh-cn/community/nanally/)
 - [小吱攻略](/zh-cn/community/chiz/)
-- [妮夏攻略](/zh-cn/community/nitsa/)
 
 ## 来源
 

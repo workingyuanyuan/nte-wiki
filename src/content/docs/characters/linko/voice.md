@@ -8,7 +8,7 @@ aliases:
   - 링코 보이스
 appliesTo: Game data 1.5.4
 caveat: The game's language editions can differ in wording and detail.
-lastVerified: 2026-12-09
+lastVerified: 2026-12-25
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | Character | Voice lines |
 | --- | --- |
+| [Nitsa](/characters/nitsa/) | About Nitsa |
 | [Chaos](/characters/chaos/) | About Chaos, Special Switch - Chaos, Teammate Down - Chaos |
 | [Elyms](/characters/elyms/) | About Elyms, Special Switch - Elyms, Teammate Down - Elyms |
 | [Exe](/characters/exe/) | About Exe, Special Switch - Exe, Teammate Down - Exe |

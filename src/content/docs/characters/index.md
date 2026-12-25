@@ -1,17 +1,23 @@
 ---
 title: Characters
-description: NTE has 26 playable characters in version 1.5, 20 of them S-Class and 6 A-Class.
+description: NTE has 27 playable characters in version 1.6, 21 of them S-Class and 6 A-Class.
 aliases:
   - 角色列表
   - キャラクター一覧
   - 캐릭터 목록
-appliesTo: Version 1.5, game data 1.5.4
+appliesTo: Version 1.6, game data 1.5.4
 caveat: Esper Zero is the character every player starts with.
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sidebar:
   order: 0
 sources:
+  - title: Version 1.6 patch notes, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Japanese)
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Version 1.6 patch notes, 2026-12-21 (Korean)
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: Maintenance notice of 2026-11-30 (Version 1.5, second half)
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: Maintenance notice of 2026-11-30 (Version 1.5, second half, Japanese)
@@ -32,6 +38,7 @@ sources:
 
 | Character | Class | Attribute |
 | --- | --- | --- |
+| [Nitsa](/characters/nitsa/) | S, limited | Psyche |
 | [Exe](/characters/exe/) | S, limited | Chaos |
 | [Elyms](/characters/elyms/) | S, limited | Cosmos |
 | [Akane Rin](/characters/akane-rin/) | S, limited | Lakshana |

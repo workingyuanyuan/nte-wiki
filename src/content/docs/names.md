@@ -6,11 +6,21 @@ aliases:
   - 名称对照
   - 5言語の名称対照
   - 다섯 언어의 명칭
-appliesTo: Names used in the official notes up to Version 1.5 and in the game data of version 1.5.4
+appliesTo: Names used in the official notes up to Version 1.6 and in the game data of version 1.5.4
 caveat: The Traditional Chinese column follows the Taiwan service, the Simplified column the global site's Chinese pages, and the Japanese and Korean columns the game data and the global site's Japanese and Korean notices. Guide sites write Daffodil for the official Daffodill.
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sources:
+  - title: Version 1.6 patch notes in English, 2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: Version 1.6 patch notes in Japanese, 2026-12-21
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: Version 1.6 patch notes in Korean, 2026-12-21
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
+  - title: Version 1.6 maintenance notice in Traditional Chinese, 2026-12-22
+    url: https://nte.iwplay.com.tw/news/view/20261222/f3ba03b5.html
+  - title: Version 1.6 patch notes in Simplified Chinese, 2026-12-21
+    url: https://nte.perfectworld.com/cn/article/news/gamenews/20261221/265732.html
   - title: Maintenance notice of 2026-11-30 in English
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: Maintenance notice of 2026-11-30 in Japanese
@@ -115,6 +125,7 @@ sources:
 | [Akane Rin](/characters/akane-rin/) | 明音凜 | 明音凛 | 明音凛 | 아카네 린 |
 | [Elyms](/characters/elyms/) | 曳爾沐 | 曳尔沐 | イェルム | 엘림 |
 | Exe | Exe | Exe | Exe | Exe |
+| [Nitsa](/characters/nitsa/) | 妮夏 | 妮夏 | ニーシャ | 니샤 |
 
 Taiwan texts write Fadia both as 法帝婭 (official site profile) and 法蒂婭 (news post of 2026-09-09).
 
@@ -142,9 +153,11 @@ The Japanese and Korean names are from the game data. In the game, Esper Zero is
 | [Version 1.3 "Rising from the Moonlit Fog"](/versions/1-3/) | 1.3版本「霧中朔望星回」 | 1.3版本「雾中朔望星回」 | Ver.1.3「霧月夜に星還りて」 | 1.3 버전 「안개 너머의 별빛」 |
 | [Version 1.4 "For Whom the Verses Mourn"](/versions/1-4/) | 1.4版本「禱歌為誰而誦」 | 1.4版本「祷歌为谁而诵」 | Ver.1.4「名もなき祈歌」 | 1.4 버전 「누구를 위하여 기도를 올리나」 |
 | [Version 1.5 "Once Upon a Glitched Call"](/versions/1-5/) | 1.5版本「致電，空想迷數」 | 1.5版本「致电，空想迷数」 | Ver.1.5「リダイヤル#空想の君へ」 | 1.5 버전 「지금 거신 번호는」 |
+| [Version 1.6 "Crimson Vows and Final Bows"](/versions/1-6/) | 1.6版本「緋願的終幕曲」 | 1.6版本「绯愿的终幕曲」 | Ver.1.6「緋き願いの終曲」 | 1.6 버전 「인형의 아름다운 소원」 |
 | Fogden Game | 霧巢遊戲 | 雾巢游戏 | 霧の巣遊戯 | 안개 둥지 게임 |
 | The Witch | 魔女 | 魔女 | 魔女 | 마녀 |
 | Meet Me in the Data Stream | 再會於數海 | 再会于数海 | 再会の虚数解 | 디지털 바다: 다시 만나는 곳 |
+| A Carnival Night to Forget | 嘉年華不妙夜 | 嘉年华不妙夜 | 鏡の国のカーニバル | 뒤틀린 카니발의 밤 |
 | To Us, Back Then | 致那一天的我們 | | あの日の私たちへ | 그날의 우리에게 |
 
 The Japanese and Korean names are from the Japanese and Korean notices.
@@ -185,18 +198,20 @@ The Japanese and Korean names of Hethereau, Eibon Antique Shop and Bureau of Ano
 | Dazzling Star | 燦爛的星 | 灿烂的星 | 一番星 | 찬란한 별 |
 | Android Dreams | 電子人之夢 | 电子人之梦 | 電脳の夢 | 디지털 드림 |
 | Offline Equations | 離線的算式 | 离线的算式 | 圏外の数式 | 오프라인 알고리즘 |
+| Theory of Fluidity | 流形理論 | 流形理论 | 多様体理論 | 다양체 이론 |
 | Ready-Ready | 預備備 | 预备备 | プリペア | 준비, 준비 |
 | Marching Beyond Time | 行進於時間之外 | 行进于时间之外 | 時間外を行く | 시간 밖으로의 행진 |
 | The Last Rose | 最後一朵玫瑰 | 最后一朵玫瑰 | ラスト・ローズ | 마지막 장미 |
 | What's Desired | 眾人追尋之物 | 众人追寻之物 | オムニ・デザイア | 만인의 갈망 |
 | Blushing Mirage | 穿過胭紅蜃景 | 穿过胭红蜃景 | 紅き蜃気楼 | 홍염의 신기루 |
-| The Wrong Gate | | 错误的门 | 偽りの門 | 금기의 문 |
+| The Wrong Gate | 錯誤的門 | 错误的门 | 偽りの門 | 금기의 문 |
 | Ravenous Blade | 噬心詭刃 | 噬心诡刃 | 喰心刃 | 심장을 좀먹는 칼 |
 | Voice of the Voyager | 遠行者之聲 | 远行者之声 | アストロ・コーラー | 원행자의 목소리 |
 | Crime and Punishment | 罪與罰 | 罪与罚 | 罪と罰 | 죄와 벌 |
 | Far Side of the Moon | 月的對蹠點 | 月的对跖点 | 月のB面 | 달의 대척점 |
 | Echoes on Hold | 靜候彩鈴 | 静候彩铃 | あなたを待ってる | 연결음이 흐르는 동안 |
 | Dotted Horizon | 虛線彼方 | 虚线彼方 | 虚線の彼方 | 점선 너머 |
+| e8=Q# | e8=Q# | e8=Q# | e8=Q# | e8=Q# |
 
 The Japanese and Korean names are from the game data and the notices, which write them the same way.
 

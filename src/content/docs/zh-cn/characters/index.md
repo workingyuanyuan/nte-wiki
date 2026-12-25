@@ -1,17 +1,23 @@
 ---
 title: 角色列表
-description: 《异环》1.5 版共有 26 位可游玩角色，其中 S 级 20 位、A 级 6 位。
+description: 《异环》1.6 版共有 27 位可游玩角色，其中 S 级 21 位、A 级 6 位。
 aliases:
   - Characters
   - キャラクター一覧
   - 캐릭터 목록
-appliesTo: 1.5 版，游戏资料 1.5.4
+appliesTo: 1.6 版，游戏资料 1.5.4
 caveat: 异能者·零是每位玩家一开始就拥有的角色。
-effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+effectiveDate: 2026-12-21
+lastVerified: 2026-12-25
 sidebar:
   order: 0
 sources:
+  - title: 1.6 版更新公告，2026-12-21
+    url: https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html
+  - title: 1.6 版更新公告，2026-12-21（日文）
+    url: https://nte.perfectworld.com/jp/article/news/gamenews/20261221/265737.html
+  - title: 1.6 版更新公告，2026-12-21（韩文）
+    url: https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html
   - title: 2026-11-30 停服维护公告（1.5 版下半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html
   - title: 2026-11-30 停服维护公告（1.5 版下半，日文）
@@ -32,6 +38,7 @@ sources:
 
 | 角色 | 等级 | 属性 |
 | --- | --- | --- |
+| [妮夏](/zh-cn/characters/nitsa/) | S 级，限定 | 魂 |
 | [Exe](/zh-cn/characters/exe/) | S 级，限定 | 暗 |
 | [曳尔沐](/zh-cn/characters/elyms/) | S 级，限定 | 光 |
 | [明音凛](/zh-cn/characters/akane-rin/) | S 级，限定 | 相 |

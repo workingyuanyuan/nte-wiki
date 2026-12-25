@@ -7,9 +7,9 @@ aliases:
   - 哈尼娅
   - 하니엘
 appliesTo: バージョン1.5、ゲームデータ1.5.4
-caveat: ハニアは2026-12-02から2026-12-23 05:59 (UTC+8) まで開催される2つの限定ボード、Exeの「圏外の数式」とカオスの「還らざる路」の両方に登場する。
+caveat: ハニアは2026-12-02から2026-12-23 05:59 (UTC+8) まで開催された2つの限定ボード、Exeの「圏外の数式」とカオスの「還らざる路」の両方に登場した。
 effectiveDate: 2026-11-30
-lastVerified: 2026-12-09
+lastVerified: 2026-12-24
 sources:
   - title: 2026-11-30のメンテナンスのお知らせ（バージョン1.5後半）
     url: https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html

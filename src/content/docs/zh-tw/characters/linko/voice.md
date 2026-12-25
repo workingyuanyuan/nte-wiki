@@ -8,7 +8,7 @@ aliases:
   - 링코 보이스
 appliesTo: 遊戲資料 1.5.4
 caveat: 遊戲各語言版本的用字與細節可能不同。
-lastVerified: 2026-12-09
+lastVerified: 2026-12-25
 hideAnswer: true
 sidebar:
   hidden: true
@@ -27,6 +27,7 @@ sources:
 
 | 角色 | 語音 |
 | --- | --- |
+| [妮夏](/zh-tw/characters/nitsa/) | 關於妮夏 |
 | [卡厄斯](/zh-tw/characters/chaos/) | 關於卡厄斯、特殊切換·卡厄斯、隊友倒下·卡厄斯 |
 | [曳爾沐](/zh-tw/characters/elyms/) | 關於曳爾沐、特殊切換·曳爾沐、隊友倒下·曳爾沐 |
 | [Exe](/zh-tw/characters/exe/) | 關於Exe、特殊切換·Exe、隊友倒下·EXE |
