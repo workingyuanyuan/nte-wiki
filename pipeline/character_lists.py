@@ -123,10 +123,6 @@ def build_character_lists():
     for kind, rows, name in (('a', arch, 'archives'), ('v', voice, 'voices')):
         for lang in LANGS:
             dst = f'{DOCS}/{PREFIX[lang]}characters/{name}.md'
-            if not rows:
-                if os.path.exists(dst):
-                    os.remove(dst)
-                continue
             v = rows[0][1]['version']
             write_archive(dst, page(lang, kind, rows, len(order), chars, v))
     print(len(arch), 'archives and', len(voice), 'voice line pages listed per language')
