@@ -224,11 +224,7 @@ EDITION = {'en': 'en', 'ja': 'ja'}
 def untranslated(text, lang):
     # True when English or Japanese game text is still the Simplified Chinese original
     # (Elyms's archive in 1.5.4): mostly Han characters, and no kana for Japanese.
-    if lang not in EDITION or not text:
-        return False
-    han = len(re.findall(r'[\u4e00-\u9fff]', text)) / len(text)
-    kana = len(re.findall(r'[\u3040-\u30ff]', text)) / len(text)
-    return han > 0.3 and (lang == 'en' or kana < 0.02)
+    return lang in EDITION and chinese(text, lang)
 
 
 def character_data(cid):
