@@ -66,7 +66,7 @@ uv run --with opencc-python-reimplemented pipeline/check_skill_text.py        # 
 
 ## The skin
 
-- The skin is `src/styles/nte.css`. Text drawn with CSS `content` (section names, counters, footnote marks) needs a pattern in check 5 of `scripts/check-dist.mjs`.
+- The skin is `src/styles/nte.css`. Text drawn with CSS `content` (section names, counters, footnote marks) needs a pattern in `DECORATION` in `scripts/check-page.mjs`.
 - Display type is Barlow Condensed and Noto Sans Black, cut before every build by `scripts/subset-font.mjs`, which names any heading character the sources lack; `pipeline/display_fonts.py` makes the sources. Body font stacks per script: Fonts, below.
 - Images sit on a rounded card. Screenshots need a wait of about half a second for the entrances, or reduced motion.
 - Overrides: `SiteTitle`, `MarkdownContent`, `ThemeSelect`. The header links the six sections in the sidebar's order, community guides last.

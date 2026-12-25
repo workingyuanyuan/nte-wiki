@@ -15,26 +15,29 @@ function walk(dir) {
 	);
 }
 
+/** The Markdown file of every page. */
+export const pageFiles = () => walk(DOCS_DIR);
+
 /**
  * Every page as `{ id, data }`, with ids matching the content collection ids. `cache`
  * (has, get, set by key; scripts/check-pool.mjs) keeps parsed frontmatter between runs, keyed by
- * its text; a value JSON cannot carry is parsed every time.
+ * `key(file)`, which must change with the file's text; then a kept page's file is not read. A value
+ * JSON cannot carry is parsed every time.
  */
-export function readPages({ cache, key = (text) => text } = {}) {
-	const frontmatter = (text) => {
-		if (!cache) return parse(text);
-		const k = 'frontmatter ' + key(text);
-		if (cache.has(k)) return cache.get(k);
-		const data = parse(text);
-		if (isDeepStrictEqual(JSON.parse(JSON.stringify(data)), data)) cache.set(k, data);
+export function readPages({ cache, key } = {}) {
+	const frontmatter = (file) => {
+		const k = cache && 'frontmatter ' + key(file);
+		if (cache?.has(k)) return cache.get(k);
+		const match = /^---\n([\s\S]*?)\n---/.exec(readFileSync(file, 'utf8'));
+		const data = match ? parse(match[1]) : {};
+		if (cache && isDeepStrictEqual(JSON.parse(JSON.stringify(data)), data)) cache.set(k, data);
 		return data;
 	};
-	return walk(DOCS_DIR)
+	return pageFiles()
 		.map((file) => {
 			const rel = relative(DOCS_DIR, file).replace(/\\/g, '/').replace(/\.md$/, '');
 			const id = rel === 'index' ? 'index' : rel.replace(/\/index$/, '');
-			const match = /^---\n([\s\S]*?)\n---/.exec(readFileSync(file, 'utf8'));
-			return { id, data: match ? frontmatter(match[1]) : {} };
+			return { id, data: frontmatter(file) };
 		})
 		.filter((page) => !page.data.draft)
 		.sort((a, b) => a.id.localeCompare(b.id));
