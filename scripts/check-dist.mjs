@@ -35,7 +35,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { SITE, LOCALES, LLMS_NOTES, localeOf, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
+import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPath, llmsPath, withBase } from '../src/lib/site.mjs';
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages } from '../src/lib/content-index.mjs';
 import { checkFound, headFacts } from './check-found.mjs';
@@ -187,8 +187,7 @@ function checkPageHtml({ id, data, sections }) {
 	checkOpening(doc, id, fail);
 	checkFootnotes(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
 	// The community section (../COMMUNITY.md): every judgment links its source or names one its h2 section linked.
-	const bare = localeOf(id).dir ? id.slice(localeOf(id).dir.length + 1) : id;
-	if (bare === 'community' || bare.startsWith('community/')) {
+	if (/^community(\/|$)/.test(bareId(id))) {
 		checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
 	}
 
@@ -361,10 +360,8 @@ async function main() {
 		// On a page about one thing (a character, a chapter), the answer line does not repeat the game's
 		// name: the reader is on that game's wiki (root AGENTS.md, Content contract).
 		{
-			const loc = localeOf(id);
-			const bare = loc.dir && id.startsWith(loc.dir + '/') ? id.slice(loc.dir.length + 1) : id;
-			const home = byId.get(loc.dir || 'index')?.data;
-			if (home && /^(characters|anomalies)\/(?!(archives|voices|enemies)$)./.test(bare)) {
+			const home = byId.get(localeOf(id).dir || 'index')?.data;
+			if (home && /^(characters|anomalies)\/(?!(archives|voices|enemies)$)./.test(bareId(id))) {
 				const names = [home.title, ...(home.aliases ?? [])].map((n) => String(n).replace(/\s*(wiki|위키)$/i, '')).filter((n) => n.length >= 3);
 				const hit = names.find((n) => String(data.description).includes(n));
 				if (hit) failHere(id, `the answer line repeats the game's name (${hit}); the page is about one thing of the game`);
