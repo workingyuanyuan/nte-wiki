@@ -126,13 +126,9 @@ def cell(text):
 
 def build_minigames():
     # The section with one table per mini-game, after the page's last section.
-    if not os.path.exists(RECORD):
-        return
     rec = json.load(open(RECORD, encoding='utf-8'))
     for lang in LANGS:
         path = f'{DOCS}/{PREFIX[lang]}{PAGE}'
-        if not os.path.exists(path):
-            continue
         lab = LM[lang]
         md = open(path, encoding='utf-8').read()
         s = section(md, lab['h'])
