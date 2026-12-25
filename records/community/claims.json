@@ -23160,7 +23160,7 @@
     },
     {
      "who": "妮夏",
-     "do": "强化技能*4>大招"
+     "do": "强化技能*4>长按普攻>大招"
     },
     {
      "who": "达芙蒂尔",
@@ -23257,7 +23257,7 @@
     },
     {
      "who": "黑羽",
-     "do": "普攻>大招",
+     "do": "普攻>技能>大招",
      "note": {
       "zh-tw": "輸出半套，以大招第二段收尾",
       "en": "half of her usual combo, ending with the second stage of the Ultimate",
@@ -23727,11 +23727,11 @@
    "at": 530,
    "topic": "build",
    "text": {
-    "zh-tw": "卡帶主詞條優先暴擊率；驅動副詞條找暴擊率、暴擊傷害與攻擊力。",
-    "en": "Cartridge main stat: CRIT Rate first. For drive sub-stats, look for CRIT Rate, CRIT DMG and ATK.",
-    "ja": "カートリッジのメインステータスはクリティカル率を優先。ドライブのサブステータスはクリティカル率、クリティカルダメージ、攻撃力を狙う。",
-    "ko": "카트리지 주 옵션은 치명 확률을 우선한다. 드라이브 부 옵션은 치명 확률, 치명 피해, 공격력을 노린다.",
-    "zh-cn": "卡带主词条优先暴击率；驱动副词条找暴击率、暴击伤害与攻击力。"
+    "zh-tw": "卡帶主詞條優先暴擊率；副詞條找暴擊傷害、暴擊率、通用增傷與攻擊力。",
+    "en": "Cartridge main stat: CRIT Rate first. For sub-stats, look for CRIT DMG, CRIT Rate, Universal DMG Bonus and ATK.",
+    "ja": "カートリッジのメインステータスはクリティカル率を優先。サブステータスはクリティカルダメージ、クリティカル率、汎用のダメージアップ、攻撃力を狙う。",
+    "ko": "카트리지 주 옵션은 치명 확률을 우선한다. 부 옵션은 치명 피해, 치명 확률, 범용 피해 증가, 공격력을 노린다.",
+    "zh-cn": "卡带主词条优先暴击率；副词条找暴击伤害、暴击率、通用增伤与攻击力。"
    }
   },
   {
@@ -23753,11 +23753,11 @@
    "at": 400,
    "topic": "play",
    "text": {
-    "zh-tw": "大招最後放傷害最高；但軌外之境這類進場能量通常就滿的內容，繼續攻擊會溢出，所以也可以開場放完技能就先開大。",
-    "en": "The Ultimate hits hardest when used last, but in content such as Beyond the Rails, where you usually enter with full energy, further attacks overflow it, so opening with Skill and then the Ultimate is also an option.",
-    "ja": "EXレール終結は最後に使うのが最も強い。ただし「軌道外領域」のように、たいてい最初からエネルギーが満タンのコンテンツでは攻撃を続けると溢れるため、開幕にスキルを使ってすぐ撃つ手もある。",
-    "ko": "울티메이트는 마지막에 쓸 때 가장 강하다. 다만 「궤도 너머」처럼 보통 처음부터 에너지가 가득한 콘텐츠에서는 계속 공격하면 넘치므로, 시작할 때 스킬을 쓰고 바로 울티메이트를 쓰는 방법도 있다.",
-    "zh-cn": "大招最后放伤害最高；但轨外之境这类进场能量通常就满的内容，继续攻击会溢出，所以也可以开场放完技能就先开大。"
+    "zh-tw": "大招最後放傷害最高；但軌外之境這類進場時大招能量通常就滿的內容，繼續攻擊會溢出，所以也可以開場放完技能就先開大。",
+    "en": "The Ultimate hits hardest when used last, but in content such as Beyond the Rails, where you usually enter with full Ultimate Energy, further attacks overflow it, so opening with Skill and then the Ultimate is also an option.",
+    "ja": "EXレール終結は最後に使うのが最も強い。ただし「軌道外領域」のように、たいてい最初から終結エネルギーが満タンのコンテンツでは攻撃を続けると溢れるため、開幕にスキルを使ってすぐ撃つ手もある。",
+    "ko": "울티메이트는 마지막에 쓸 때 가장 강하다. 다만 「궤도 너머」처럼 보통 처음부터 울티메이트 에너지가 가득한 콘텐츠에서는 계속 공격하면 넘치므로, 시작할 때 스킬을 쓰고 바로 울티메이트를 쓰는 방법도 있다.",
+    "zh-cn": "大招最后放伤害最高；但轨外之境这类进场时大招能量通常就满的内容，继续攻击会溢出，所以也可以开场放完技能就先开大。"
    }
   },
   {
@@ -24414,11 +24414,11 @@
    "kind": "pull",
    "at": 7,
    "text": {
-    "zh-tw": "只推薦三個檔位：0 覺醒、1 覺醒、6 覺醒，都配專屬弧盤；真正的甜品區是 0 覺醒加專屬弧盤，不推薦停在 3 覺醒。",
-    "en": "Only three stopping points are recommended, each with the signature Arc: Awakening 0, 1 or 6. The real sweet spot is Awakening 0 with that Arc; stopping at Awakening 3 is not recommended.",
-    "ja": "勧めるのは、いずれも専用弧盤ありで覚醒0・1・6の3段階だけ。本当のおすすめは覚醒0と専用弧盤で、覚醒3で止めるのは勧めない。",
-    "ko": "권하는 단계는 전용 아크를 갖춘 각성 0, 1, 6 세 가지뿐이다. 진짜 알맞은 구간은 각성 0에 전용 아크이며, 각성 3에서 멈추는 것은 권하지 않는다.",
-    "zh-cn": "只推荐三个档位：0 觉醒、1 觉醒、6 觉醒，都配专属弧盘；真正的甜品区是 0 觉醒加专属弧盘，不推荐停在 3 觉醒。"
+    "zh-tw": "只推薦三個檔位：0 覺醒、1 覺醒、6 覺醒，都配專屬弧盤；真正的甜品區是 0 覺醒加專屬弧盤，不推薦停在 3 個覺醒。",
+    "en": "Only three stopping points are recommended, each with the signature Arc: Awakening 0, 1 or 6. The real sweet spot is Awakening 0 with that Arc; stopping at three Awakenings is not recommended.",
+    "ja": "勧めるのは、いずれも専用弧盤ありで覚醒0・1・6の3段階だけ。本当のおすすめは覚醒0と専用弧盤で、覚醒3つで止めるのは勧めない。",
+    "ko": "권하는 단계는 전용 아크를 갖춘 각성 0, 1, 6 세 가지뿐이다. 진짜 알맞은 구간은 각성 0에 전용 아크이며, 각성 3개에서 멈추는 것은 권하지 않는다.",
+    "zh-cn": "只推荐三个档位：0 觉醒、1 觉醒、6 觉醒，都配专属弧盘；真正的甜品区是 0 觉醒加专属弧盘，不推荐停在 3 个觉醒。"
    }
   },
   {
@@ -24474,11 +24474,11 @@
    "kind": "pull",
    "at": 196,
    "text": {
-    "zh-tw": "不停在 3 覺醒的理由：三個覺醒解鎖的共鳴效果主要給啟動，數值吸引力不高，是在為 6 覺醒鋪路；6 覺醒的上限才真正高。",
+    "zh-tw": "不停在 3 個覺醒的理由：三個覺醒解鎖的共鳴效果主要給啟動，數值吸引力不高，是在為 6 覺醒鋪路；6 覺醒的上限才真正高。",
     "en": "Why not to stop at three Awakenings: the Resonance they unlock mainly gives a faster start and its figures are not compelling; it paves the way for six, where the ceiling really rises.",
-    "ja": "覚醒3で止めない理由：3つで解放される共振は主に始動を助けるもので数値の魅力は薄く、6つへの布石にあたる。上限が大きく上がるのは6つから。",
-    "ko": "각성 3에서 멈추지 않는 이유: 3개에서 열리는 공명은 주로 시동을 도울 뿐 수치의 매력이 크지 않고, 6개로 가는 발판이다. 고점이 크게 오르는 것은 6개부터다.",
-    "zh-cn": "不停在 3 觉醒的理由：三个觉醒解锁的共鸣效果主要给启动，数值吸引力不高，是在为 6 觉醒铺路；6 觉醒的上限才真正高。"
+    "ja": "覚醒3つで止めない理由：3つで解放される共振は主に始動を助けるもので数値の魅力は薄く、6つへの布石にあたる。上限が大きく上がるのは6つから。",
+    "ko": "각성 3개에서 멈추지 않는 이유: 3개에서 열리는 공명은 주로 시동을 도울 뿐 수치의 매력이 크지 않고, 6개로 가는 발판이다. 고점이 크게 오르는 것은 6개부터다.",
+    "zh-cn": "不停在 3 个觉醒的理由：三个觉醒解锁的共鸣效果主要给启动，数值吸引力不高，是在为 6 觉醒铺路；6 觉醒的上限才真正高。"
    }
   },
   {
@@ -24488,8 +24488,8 @@
    "text": {
     "zh-tw": "真心喜歡或預算充足再直接抽到 6 覺醒加專屬弧盤；否則就停在 0 或 1 覺醒加專屬弧盤，要不要第一個覺醒看資源。",
     "en": "Go to six Awakenings with the signature Arc only if you love her or money is no object; otherwise stay at Awakening 0 or 1 with that Arc, and let your resources decide on the first one.",
-    "ja": "覚醒6まで行くのは、本当に好きか予算に余裕がある場合だけ。それ以外は専用弧盤と覚醒0か1にとどめ、1つ目を取るかは資源次第で決める。",
-    "ko": "정말 좋아하거나 예산이 넉넉할 때만 각성 6까지 간다. 그렇지 않으면 전용 아크에 각성 0이나 1로 머물고, 첫 각성은 재화를 보고 정한다.",
+    "ja": "覚醒6と専用弧盤まで行くのは、本当に好きか予算に余裕がある場合だけ。それ以外は専用弧盤と覚醒0か1にとどめ、1つ目を取るかは資源次第で決める。",
+    "ko": "정말 좋아하거나 예산이 넉넉할 때만 각성 6에 전용 아크까지 간다. 그렇지 않으면 전용 아크에 각성 0이나 1로 머물고, 첫 각성은 재화를 보고 정한다.",
     "zh-cn": "真心喜欢或预算充足再直接抽到 6 觉醒加专属弧盘；否则就停在 0 或 1 觉醒加专属弧盘，要不要第一个觉醒看资源。"
    }
   },
@@ -24635,11 +24635,11 @@
     }
    ],
    "note": {
-    "zh-tw": "接著從{char:早雾}重複",
-    "en": "then repeat from {char:早雾}",
-    "ja": "続けて{char:早雾}から繰り返す",
-    "ko": "이어서 {char:早雾}부터 반복한다",
-    "zh-cn": "接着从{char:早雾}重复"
+    "zh-tw": "0 覺醒的手法；接著從{char:早雾}重複",
+    "en": "for Awakening 0; then repeat from {char:早雾}",
+    "ja": "覚醒0の手順。続けて{char:早雾}から繰り返す",
+    "ko": "각성 0 기준. 이어서 {char:早雾}부터 반복한다",
+    "zh-cn": "0 觉醒的手法；接着从{char:早雾}重复"
    }
   },
   {
@@ -24678,11 +24678,11 @@
      "who": "达芙蒂尔",
      "do": "援护技>大招>技能",
      "note": {
-      "zh-tw": "從第二輪起，先打兩下普攻補滿能量再開大",
-      "en": "from the second round, two Basic Attacks first to fill her Ultimate energy",
-      "ja": "2周目からは通常攻撃を2回入れてエネルギーを満たしてからEXレール終結",
-      "ko": "두 번째 바퀴부터는 일반 공격 두 번으로 에너지를 채운 뒤 울티메이트",
-      "zh-cn": "从第二轮起，先打两下普攻补满能量再开大"
+      "zh-tw": "從第二輪起，先打兩下普攻補滿能量再開大；帶{arc:漆黑青春妄想}且「黑之書」已解鎖時，也可放弧盤技能（R）",
+      "en": "from the second round, two Basic Attacks first to fill her Ultimate energy; with {arc:漆黑青春妄想} and Black Tome unlocked, you can also use the Arc Skill (R)",
+      "ja": "2周目からは通常攻撃を2回入れてエネルギーを満たしてからEXレール終結。{arc:漆黑青春妄想}装備で「魔の書」が解放済みなら、弧盤スキル（R）を使ってもよい",
+      "ko": "두 번째 바퀴부터는 일반 공격 두 번으로 에너지를 채운 뒤 울티메이트. {arc:漆黑青春妄想}을 장착하고 「검은 책」이 해제되어 있으면 아크 스킬(R)을 써도 된다",
+      "zh-cn": "从第二轮起，先打两下普攻补满能量再开大；带{arc:漆黑青春妄想}且「黑之书」已解锁时，也可放弧盘技能（R）"
      }
     },
     {
@@ -24728,11 +24728,11 @@
     }
    ],
    "note": {
-    "zh-tw": "接著從{char:早雾}重複",
-    "en": "then repeat from {char:早雾}",
-    "ja": "続けて{char:早雾}から繰り返す",
-    "ko": "이어서 {char:早雾}부터 반복한다",
-    "zh-cn": "接着从{char:早雾}重复"
+    "zh-tw": "0 覺醒的手法；接著從{char:早雾}重複",
+    "en": "for Awakening 0; then repeat from {char:早雾}",
+    "ja": "覚醒0の手順。続けて{char:早雾}から繰り返す",
+    "ko": "각성 0 기준. 이어서 {char:早雾}부터 반복한다",
+    "zh-cn": "0 觉醒的手法；接着从{char:早雾}重复"
    }
   },
   {
@@ -24741,11 +24741,11 @@
    "at": 1351,
    "topic": "team:@1778",
    "text": {
-    "zh-tw": "實測中，{char:妮夏}不論用{cart:恶魔之血：诅咒}或{cart:静谧山庄}，{char:明音凛}隊的傷害都高於{char:达芙蒂尔}隊。",
-    "en": "In the creator's tests, the team with {char:明音凛} out-damaged the team with {char:达芙蒂尔} whether {char:妮夏} wore {cart:恶魔之血：诅咒} or {cart:静谧山庄}.",
-    "ja": "投稿者の検証では、{char:妮夏}がどちらのカートリッジセットを使っても、{char:明音凛}の編成が{char:达芙蒂尔}の編成よりダメージが高かった。",
-    "ko": "제작자의 테스트에서는 {char:妮夏}가 두 카트리지 세트 중 무엇을 쓰든 {char:明音凛} 파티의 피해가 {char:达芙蒂尔} 파티보다 높았다.",
-    "zh-cn": "实测中，{char:妮夏}不论用{cart:恶魔之血：诅咒}或{cart:静谧山庄}，{char:明音凛}队的伤害都高于{char:达芙蒂尔}队。"
+    "zh-tw": "對單一首領（Lv. 72）的實測中，隊友同為{char:黑羽}與{char:伊洛伊}時，{char:妮夏}不論用{cart:恶魔之血：诅咒}或{cart:静谧山庄}，{char:明音凛}隊的傷害都高於{char:达芙蒂尔}隊。",
+    "en": "In the creator's tests on a single Lv. 72 boss, with {char:黑羽} and {char:伊洛伊} as the other two members, the team with {char:明音凛} out-damaged the team with {char:达芙蒂尔} whether {char:妮夏} wore {cart:恶魔之血：诅咒} or {cart:静谧山庄}.",
+    "ja": "Lv.72のボス1体を相手に、残り2枠を{char:黑羽}と{char:伊洛伊}にした投稿者の検証では、{char:妮夏}が{cart:恶魔之血：诅咒}と{cart:静谧山庄}のどちらを使っても、{char:明音凛}の編成が{char:达芙蒂尔}の編成よりダメージが高かった。",
+    "ko": "Lv.72 보스 하나를 상대로, 나머지 두 자리를 {char:黑羽}와 {char:伊洛伊}로 맞춘 제작자의 테스트에서는 {char:妮夏}가 {cart:恶魔之血：诅咒}와 {cart:静谧山庄} 중 무엇을 쓰든 {char:明音凛} 파티의 피해가 {char:达芙蒂尔} 파티보다 높았다.",
+    "zh-cn": "对单一首领（Lv. 72）的实测中，队友同为{char:黑羽}与{char:伊洛伊}时，{char:妮夏}不论用{cart:恶魔之血：诅咒}或{cart:静谧山庄}，{char:明音凛}队的伤害都高于{char:达芙蒂尔}队。"
    }
   },
   {
@@ -24754,11 +24754,11 @@
    "reply": 323414335249,
    "topic": "team:@1778",
    "text": {
-    "zh-tw": "創作者建議在軌外之境讓{char:明音凛}自己帶一隊，因為那裡有三層敵人。",
-    "en": "For Beyond the Rails the creator suggests giving {char:明音凛} a team of her own, because it has three layers of enemies.",
-    "ja": "「軌道外領域」では敵が3層あるため、{char:明音凛}には自分の編成を持たせるよう投稿者は勧めている。",
-    "ko": "「궤도 너머」에는 적이 세 층 있으므로 제작자는 {char:明音凛}에게 따로 파티를 맡기라고 권한다.",
-    "zh-cn": "创作者建议在轨外之境让{char:明音凛}自己带一队，因为那里有三层敌人。"
+    "zh-tw": "創作者建議在軌外之境讓{char:明音凛}自己帶一隊。",
+    "en": "For Beyond the Rails the creator suggests giving {char:明音凛} a team of her own.",
+    "ja": "「軌道外領域」では、{char:明音凛}には自分の編成を持たせるよう投稿者は勧めている。",
+    "ko": "제작자는 「궤도 너머」에서 {char:明音凛}에게 따로 파티를 맡기라고 권한다.",
+    "zh-cn": "创作者建议在轨外之境让{char:明音凛}自己带一队。"
    }
   },
   {
@@ -24860,11 +24860,11 @@
     "awakening": 6
    },
    "value": {
-    "zh-tw": "第三段強化技能 64470→71283；後台傷害 37970→41371；大招 47221→51102；大招額外傷害 192418→208233",
-    "en": "last Enhanced Skill hit 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233",
-    "ja": "強化スキルの最終段64470→71283、控えの攻撃37970→41371、EXレール終結47221→51102、終結の追加ダメージ192418→208233",
-    "ko": "강화 스킬 마지막 타 64470→71283, 오프필드 공격 37970→41371, 울티메이트 47221→51102, 울티메이트 추가 피해 192418→208233",
-    "zh-cn": "第三段强化技能 64470→71283；后台伤害 37970→41371；大招 47221→51102；大招额外伤害 192418→208233"
+    "zh-tw": "最後一次強化技能 64470→71283；後台傷害 37970→41371；大招 47221→51102；大招額外傷害 192418→208233",
+    "en": "last Enhanced Skill 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233",
+    "ja": "最後の強化スキル64470→71283、控えの攻撃37970→41371、EXレール終結47221→51102、終結の追加ダメージ192418→208233",
+    "ko": "마지막 강화 스킬 64470→71283, 오프필드 공격 37970→41371, 울티메이트 47221→51102, 울티메이트 추가 피해 192418→208233",
+    "zh-cn": "最后一次强化技能 64470→71283；后台伤害 37970→41371；大招 47221→51102；大招额外伤害 192418→208233"
    },
    "cond": {
     "zh-tw": "{char:明音凛}隊後台打法的單次暴擊傷害，與 0 覺醒相比",
@@ -24880,11 +24880,11 @@
    "at": 1471,
    "topic": "build",
    "text": {
-    "zh-tw": "實測的弧盤排序：{arc:e8=Q#}、{arc:行进于时间之外}、{arc:静候彩铃}、{arc:无畏之绵}、{arc:倾世之雨}、{arc:海特洛的安宁}、{arc:引爆全场}、{arc:现实避难所}、{arc:休息日}。測試用{cart:恶魔之血：诅咒}，比較單次暴擊傷害；弧盤加暴擊率時主詞條用暴擊傷害，加攻擊力或暴擊傷害時用暴擊率。",
-    "en": "Arcs in the order of the creator's tests: {arc:e8=Q#}, {arc:行进于时间之外}, {arc:静候彩铃}, {arc:无畏之绵}, {arc:倾世之雨}, {arc:海特洛的安宁}, {arc:引爆全场}, {arc:现实避难所}, {arc:休息日}. Tested with {cart:恶魔之血：诅咒}, comparing single critical hits, with a CRIT DMG main stat where the Arc gives CRIT Rate and a CRIT Rate main stat where it gives ATK or CRIT DMG.",
-    "ja": "検証での弧盤の順位：{arc:e8=Q#}、{arc:行进于时间之外}、{arc:静候彩铃}、{arc:无畏之绵}、{arc:倾世之雨}、{arc:海特洛的安宁}、{arc:引爆全场}、{arc:现实避难所}、{arc:休息日}。{cart:恶魔之血：诅咒}を使い、クリティカル1回のダメージを比べたもの。メインステータスは、弧盤でクリティカル率が上がるならクリティカルダメージ、攻撃力かクリティカルダメージが上がるならクリティカル率。",
-    "ko": "테스트에서의 아크 순서: {arc:e8=Q#}, {arc:行进于时间之外}, {arc:静候彩铃}, {arc:无畏之绵}, {arc:倾世之雨}, {arc:海特洛的安宁}, {arc:引爆全场}, {arc:现实避难所}, {arc:休息日}. {cart:恶魔之血：诅咒}를 끼고 치명타 한 번의 피해를 비교했다. 주 옵션은 아크가 치명 확률을 올리면 치명 피해, 공격력이나 치명 피해를 올리면 치명 확률로 했다.",
-    "zh-cn": "实测的弧盘排序：{arc:e8=Q#}、{arc:行进于时间之外}、{arc:静候彩铃}、{arc:无畏之绵}、{arc:倾世之雨}、{arc:海特洛的安宁}、{arc:引爆全场}、{arc:现实避难所}、{arc:休息日}。测试用{cart:恶魔之血：诅咒}，比较单次暴击伤害；弧盘加暴击率时主词条用暴击伤害，加攻击力或暴击伤害时用暴击率。"
+    "zh-tw": "實測的弧盤排序：{arc:e8=Q#}、{arc:行进于时间之外}、{arc:静候彩铃}、{arc:无畏之绵}、{arc:倾世之雨}、{arc:海特洛的安宁}、{arc:引爆全场}、{arc:现实避难所}、{arc:休息日}。測試用{cart:恶魔之血：诅咒}，比較最後一次強化技能、後台傷害、大招與大招額外傷害的單次暴擊傷害，不含重擊；弧盤加暴擊率時主詞條用暴擊傷害，加攻擊力或暴擊傷害時用暴擊率。",
+    "en": "Arcs in the order of the creator's tests: {arc:e8=Q#}, {arc:行进于时间之外}, {arc:静候彩铃}, {arc:无畏之绵}, {arc:倾世之雨}, {arc:海特洛的安宁}, {arc:引爆全场}, {arc:现实避难所}, {arc:休息日}. Tested with {cart:恶魔之血：诅咒}, comparing single critical hits of the last Enhanced Skill, the off-field attack, the Ultimate and its extra damage, without the held attack; with a CRIT DMG main stat where the Arc gives CRIT Rate and a CRIT Rate main stat where it gives ATK or CRIT DMG.",
+    "ja": "検証での弧盤の順位：{arc:e8=Q#}、{arc:行进于时间之外}、{arc:静候彩铃}、{arc:无畏之绵}、{arc:倾世之雨}、{arc:海特洛的安宁}、{arc:引爆全场}、{arc:现实避难所}、{arc:休息日}。{cart:恶魔之血：诅咒}を使い、最後の強化スキル、控えの攻撃、EXレール終結とその追加ダメージのクリティカル1回分を比べたもの（重撃は含まない）。メインステータスは、弧盤でクリティカル率が上がるならクリティカルダメージ、攻撃力かクリティカルダメージが上がるならクリティカル率。",
+    "ko": "테스트에서의 아크 순서: {arc:e8=Q#}, {arc:行进于时间之外}, {arc:静候彩铃}, {arc:无畏之绵}, {arc:倾世之雨}, {arc:海特洛的安宁}, {arc:引爆全场}, {arc:现实避难所}, {arc:休息日}. {cart:恶魔之血：诅咒}를 끼고 마지막 강화 스킬, 오프필드 공격, 울티메이트와 그 추가 피해의 치명타 한 번을 비교했다(강공격 제외). 주 옵션은 아크가 치명 확률을 올리면 치명 피해, 공격력이나 치명 피해를 올리면 치명 확률로 했다.",
+    "zh-cn": "实测的弧盘排序：{arc:e8=Q#}、{arc:行进于时间之外}、{arc:静候彩铃}、{arc:无畏之绵}、{arc:倾世之雨}、{arc:海特洛的安宁}、{arc:引爆全场}、{arc:现实避难所}、{arc:休息日}。测试用{cart:恶魔之血：诅咒}，比较最后一次强化技能、后台伤害、大招与大招额外伤害的单次暴击伤害，不含重击；弧盘加暴击率时主词条用暴击伤害，加攻击力或暴击伤害时用暴击率。"
    }
   },
   {
@@ -24932,11 +24932,11 @@
    "at": 198,
    "topic": "play",
    "text": {
-    "zh-tw": "進入強化狀態後，三段強化技能沒打完前不要切人，否則能量要重新攢；一開始的普通技能則可以放完就切人。",
-    "en": "Once in the enhanced state, do not swap out before the three enhanced hits are done, or the energy has to be built again; the ordinary Skill at the start can be swapped out of at once.",
-    "ja": "強化状態に入ったら、3段の強化スキルを打ち切るまで交代しない。交代するとエネルギーを溜め直すことになる。最初の通常のスキルは、使ってすぐ交代してよい。",
-    "ko": "강화 상태에 들어가면 강화 스킬 3타를 끝내기 전에 교체하지 않는다. 교체하면 에너지를 다시 모아야 한다. 처음의 일반 스킬은 쓰고 바로 교체해도 된다.",
-    "zh-cn": "进入强化状态后，三段强化技能没打完前不要切人，否则能量要重新攒；一开始的普通技能则可以放完就切人。"
+    "zh-tw": "進入強化狀態後，還要再放三次強化技能、點亮三顆豆子，打完前不要切人，否則能量要重新攢；一開始的普通技能則可以放完就切人。",
+    "en": "Once in the enhanced state, use the Enhanced Skill three more times to light the three beads and do not swap out before that, or the energy has to be built again; the ordinary Skill at the start can be swapped out of at once.",
+    "ja": "強化状態に入ったら、さらに強化スキルを3回使って豆を3つ点けるまで交代しない。交代するとエネルギーを溜め直すことになる。最初の通常のスキルは、使ってすぐ交代してよい。",
+    "ko": "강화 상태에 들어가면 강화 스킬을 세 번 더 써서 콩 세 개를 켜기 전에는 교체하지 않는다. 교체하면 에너지를 다시 모아야 한다. 처음의 일반 스킬은 쓰고 바로 교체해도 된다.",
+    "zh-cn": "进入强化状态后，还要再放三次强化技能、点亮三颗豆子，打完前不要切人，否则能量要重新攒；一开始的普通技能则可以放完就切人。"
    }
   },
   {
@@ -24945,11 +24945,11 @@
    "at": 1514,
    "topic": "play",
    "text": {
-    "zh-tw": "覺醒 1 的出招調整：{char:明音凛}隊仍以大招開場，接著直接進強化狀態；{char:妮夏}下次進場時大招能量會差一點，先放技能再開大。{char:达芙蒂尔}隊開場不要放大招，否則第二次進場打完重擊時大招還沒好。",
+    "zh-tw": "覺醒 1 的出招調整：{char:明音凛}隊仍以大招開場，接著直接進強化狀態；{char:妮夏}下次進場時大招能量會差一點，先放技能再開大。{char:达芙蒂尔}隊開場不要放大招，否則{char:妮夏}第二次進場打完重擊時大招還沒好。",
     "en": "What changes with Awakening 1: the {char:明音凛} team still opens with the Ultimate, then goes straight into the enhanced state; on {char:妮夏}'s next entry the Ultimate is slightly short of energy, so use Skill first. The {char:达芙蒂尔} team should not open with the Ultimate, or it will not be ready after the held attack of {char:妮夏}'s second entry.",
-    "ja": "覚醒1での変更点：{char:明音凛}編成は変わらずEXレール終結から始め、すぐ強化状態に入る。{char:妮夏}の次の登場ではエネルギーが少し足りないので、先にスキルを使ってからEXレール終結を撃つ。{char:达芙蒂尔}編成では開幕にEXレール終結を撃たない。撃つと、2回目の登場で重撃を終えたときに間に合わない。",
+    "ja": "覚醒1での変更点：{char:明音凛}編成は変わらずEXレール終結から始め、すぐ強化状態に入る。{char:妮夏}の次の登場ではエネルギーが少し足りないので、先にスキルを使ってからEXレール終結を撃つ。{char:达芙蒂尔}編成では開幕にEXレール終結を撃たない。撃つと、{char:妮夏}の2回目の登場で重撃を終えたときに間に合わない。",
     "ko": "각성 1에서 달라지는 점: {char:明音凛} 파티는 그대로 울티메이트로 시작해 바로 강화 상태에 들어간다. {char:妮夏}가 다음에 들어올 때는 에너지가 조금 모자라므로 스킬을 먼저 쓰고 울티메이트를 쓴다. {char:达芙蒂尔} 파티는 시작할 때 울티메이트를 쓰지 않는다. 쓰면 {char:妮夏}가 두 번째로 들어와 강공격을 마쳤을 때 울티메이트가 준비되지 않는다.",
-    "zh-cn": "觉醒 1 的出招调整：{char:明音凛}队仍以大招开场，接着直接进强化状态；{char:妮夏}下次进场时大招能量会差一点，先放技能再开大。{char:达芙蒂尔}队开场不要放大招，否则第二次进场打完重击时大招还没好。"
+    "zh-cn": "觉醒 1 的出招调整：{char:明音凛}队仍以大招开场，接着直接进强化状态；{char:妮夏}下次进场时大招能量会差一点，先放技能再开大。{char:达芙蒂尔}队开场不要放大招，否则{char:妮夏}第二次进场打完重击时大招还没好。"
    }
   }
  ]

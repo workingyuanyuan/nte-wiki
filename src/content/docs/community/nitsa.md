@@ -230,7 +230,7 @@ sources:
 | 5 | Blackbird | E → Q |  |
 | 6 | Daffodill | Support Skill (number key while the portrait pulses) → Q → E | sets off Nova; the burst starts here |
 | 7 | Zankou | Q ×2 | both stages of the Ultimate |
-| 8 | Nitsa | E (Enhanced Skill) ×4 → Q |  |
+| 8 | Nitsa | E (Enhanced Skill) ×4 → hold left click → Q |  |
 | 9 | Daffodill | Support Skill (number key while the portrait pulses) | when the Esper Cycle gauge is full |
 | 10 | Blackbird | Q | second stage of the Ultimate |
 | Note |  |  | the second round starts the same way, with Zankou warming up |
@@ -252,7 +252,7 @@ sources:
 | 5 | Nitsa | E (Enhanced Skill) ×4 → hold left click → Q | the first press already sets off Nova |
 | 6 | Daffodill | Support Skill (number key while the portrait pulses) | when the Esper Cycle gauge is full |
 | 7 | Akane Rin | Q | second stage of the Ultimate |
-| 8 | Blackbird | left click → Q | half of her usual combo, ending with the second stage of the Ultimate |
+| 8 | Blackbird | left click → E → Q | half of her usual combo, ending with the second stage of the Ultimate |
 | Note |  |  | the second round opens with Daffodill's Skill, then Nitsa's first step; the rest is the same |
 
 ### Nitsa, Blackbird, Daffodill/Lacrimosa/Exe, Iroi/Sakiri/Linko/Haniel (梦轩dada)
@@ -312,12 +312,12 @@ sources:
 | 5 | Nitsa | Q → E |  |
 | 6 | Akane Rin | Support Skill (number key while the portrait pulses) | one Esper Cycle, to keep Nitsa's buff going |
 | 7 | Nitsa | left click ×5 → E → E (Enhanced Skill) ×4 |  |
-| Note |  |  | then repeat from Sakiri |
+| Note |  |  | for Awakening 0; then repeat from Sakiri |
 
 |  | 打游戏的老二 |
 | --- | --- |
-| Reason | In the creator's tests, the team with Akane Rin out-damaged the team with Daffodill whether Nitsa wore Devil's Blood: Curse or Quiet Manor. |
-| Reason | For Beyond the Rails the creator suggests giving Akane Rin a team of her own, because it has three layers of enemies. |
+| Reason | In the creator's tests on a single Lv. 72 boss, with Blackbird and Iroi as the other two members, the team with Akane Rin out-damaged the team with Daffodill whether Nitsa wore Devil's Blood: Curse or Quiet Manor. |
+| Reason | For Beyond the Rails the creator suggests giving Akane Rin a team of her own. |
 
 ### Nitsa, Daffodill, Blackbird, Iroi/Sakiri/Haniel (打游戏的老二)
 
@@ -328,13 +328,13 @@ sources:
 | 1 | Nitsa | Q → E → left click ×5 → E | fill the energy, then swap |
 | 2 | Sakiri | E → Q |  |
 | 3 | Blackbird | E → Q → left click ×3 → E → Q | the two Ultimates are its first and second stage |
-| 4 | Daffodill | Support Skill (number key while the portrait pulses) → Q → E | from the second round, two Basic Attacks first to fill her Ultimate energy |
+| 4 | Daffodill | Support Skill (number key while the portrait pulses) → Q → E | from the second round, two Basic Attacks first to fill her Ultimate energy; with Youthful Fantasy and Black Tome unlocked, you can also use the Arc Skill (R) |
 | 5 | Nitsa | E (Enhanced Skill) ×4 → hold left click → Q | hold Basic Attack during the last Enhanced Skill; use the Ultimate once the held attack has dealt its damage |
 | 6 | Nitsa | E |  |
 | 7 | Daffodill | swap in only | her special entry attack |
 | 8 | Nitsa | left click ×5 → E |  |
 | 9 | Daffodill | swap in only | the special entry attack again |
-| Note |  |  | then repeat from Sakiri |
+| Note |  |  | for Awakening 0; then repeat from Sakiri |
 
 |  | 打游戏的老二 |
 | --- | --- |
@@ -499,7 +499,7 @@ sources:
 |  | 卡特亚 |
 | --- | --- |
 | Tip | Cartridge set: Quiet Manor or Devil's Blood: Curse. The first lasts only 6 s per stack and is triggered by Basic Attacks, so it tends to drop during the four Skill presses unless you weave Basic Attacks in; the second gives somewhat less total damage but is simpler, and is what the creator plans to use. |
-| Tip | Cartridge main stat: CRIT Rate first. For drive sub-stats, look for CRIT Rate, CRIT DMG and ATK. |
+| Tip | Cartridge main stat: CRIT Rate first. For sub-stats, look for CRIT DMG, CRIT Rate, Universal DMG Bonus and ATK. |
 
 ## Playing tips
 
@@ -507,7 +507,7 @@ sources:
 | --- | --- |
 | Tip | On-field order: Skill, a full Basic Attack string and Skill to fill the bar; press Skill four more times to light all three beads; hold Basic Attack, then finish with the Ultimate. |
 | Tip | The other style is half off-field: light all three beads with the Skill presses, swap out, let teammates spend them with Support Skills or Skills, then bring Nitsa back for the Ultimate. |
-| Tip | The Ultimate hits hardest when used last, but in content such as Beyond the Rails, where you usually enter with full energy, further attacks overflow it, so opening with Skill and then the Ultimate is also an option. |
+| Tip | The Ultimate hits hardest when used last, but in content such as Beyond the Rails, where you usually enter with full Ultimate Energy, further attacks overflow it, so opening with Skill and then the Ultimate is also an option. |
 | Tip | Keep setting off Esper Cycles: one that involves Psyche, triggered by a Support Skill, gives Nitsa and the active character a DMG bonus and also deals damage itself. |
 | Tip | With all six Awakenings, consider opening with the Ultimate: you start with stacks, so it gives the CRIT DMG and the Awakening 4 bonus right away. |
 
@@ -553,7 +553,7 @@ sources:
 
 | Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1L1mozREY1/)) |
 | --- |
-| Only three stopping points are recommended, each with the signature Arc: Awakening 0, 1 or 6. The real sweet spot is Awakening 0 with that Arc; stopping at Awakening 3 is not recommended. |
+| Only three stopping points are recommended, each with the signature Arc: Awakening 0, 1 or 6. The real sweet spot is Awakening 0 with that Arc; stopping at three Awakenings is not recommended. |
 | If Blackbird is free, go straight for Nitsa with the signature Arc; if Blackbird is busy but you have only one working team or none, pulling her is still fine. |
 | On strength alone, pulling her without Blackbird is not really recommended: her priority drops, but not to nothing, since Nitsa is strong in her own right. |
 | She has no dedicated teammate yet: her kit points to a Chaos support, and version 1.6 has none; the creator rates that support as important to her as Blackbird. |
@@ -578,7 +578,7 @@ sources:
 | Awakening 1 | off-field hit 37970→41767; Ultimate 47221→53301; the Ultimate's extra hit 192418→217194 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
 | Awakening 3 | off-field hit 37970→56956, plus an extra 20505 against a single target | single critical hits, off-field play with Akane Rin, against Awakening 0 |
 | Awakening 4 | off-field hit 37970→39603; Ultimate 47221→50026; the Ultimate's extra hit 192418→203849 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
-| Awakening 6 | last Enhanced Skill hit 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 6 | last Enhanced Skill 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
 
 ## Arcs and cartridges
 
@@ -587,11 +587,11 @@ sources:
 | Tip | Skill levels: both Passives first, then Skill and Ultimate; Basic Attack and the Support Skill can wait. |
 | Tip | Use Devil's Blood: Curse if you have it: it tested slightly higher in both teams; a well-rolled Quiet Manor is fine too. |
 | Tip | Main stats as tested: CRIT DMG is highest with Devil's Blood: Curse; with Quiet Manor, CRIT DMG and Mental DMG bonus are close. All compared hits were critical, so CRIT Rate is an option for steadier damage. |
-| Tip | Arcs in the order of the creator's tests: e8=Q#, Marching Beyond Time, Echoes on Hold, Fluff of Fearlessness, The Rain That Shook the World, Hethereau's Keeper, Blow up the Crowd, Reality Refuge, Day Off. Tested with Devil's Blood: Curse, comparing single critical hits, with a CRIT DMG main stat where the Arc gives CRIT Rate and a CRIT Rate main stat where it gives ATK or CRIT DMG. |
+| Tip | Arcs in the order of the creator's tests: e8=Q#, Marching Beyond Time, Echoes on Hold, Fluff of Fearlessness, The Rain That Shook the World, Hethereau's Keeper, Blow up the Crowd, Reality Refuge, Day Off. Tested with Devil's Blood: Curse, comparing single critical hits of the last Enhanced Skill, the off-field attack, the Ultimate and its extra damage, without the held attack; with a CRIT DMG main stat where the Arc gives CRIT Rate and a CRIT Rate main stat where it gives ATK or CRIT DMG. |
 
 ## Playing tips
 
 |  | [打游戏的老二](https://www.bilibili.com/video/BV1NAmdzvEAc/) |
 | --- | --- |
-| Tip | Once in the enhanced state, do not swap out before the three enhanced hits are done, or the energy has to be built again; the ordinary Skill at the start can be swapped out of at once. |
+| Tip | Once in the enhanced state, use the Enhanced Skill three more times to light the three beads and do not swap out before that, or the energy has to be built again; the ordinary Skill at the start can be swapped out of at once. |
 | Tip | What changes with Awakening 1: the Akane Rin team still opens with the Ultimate, then goes straight into the enhanced state; on Nitsa's next entry the Ultimate is slightly short of energy, so use Skill first. The Daffodill team should not open with the Ultimate, or it will not be ready after the held attack of Nitsa's second entry. |
