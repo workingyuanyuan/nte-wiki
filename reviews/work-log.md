@@ -214,3 +214,4 @@ Who wrote and checked what, with which model, and how much was checked.
 - `scripts/upstream.mjs`: a version title may end in a short qualifier; an update notice for the top-up center, a pre-download or known issues is none. `upstream/manifest.json` holds 265734 and 265692; `pnpm upstream` then reported 0 differences, exit 0.
 - Not changed: "Home Time invitations" for the missing voice lines (English and Korean write Bond scenes; `SOURCES.md`), and the English sentence on "Stamina Recharge", which already says that stamina spent and rewards both double.
 - Prose ledger: 80 units read by Claude Sonnet (`claude -p`), 0 flagged. Second-model check of the changed claims: see the pull request.
+- 2026-12-25, after a second check by GPT-6.2 Sol and Gemini 4 Neon: the row of "Pop Toys Selection" in `versions/1-6` gives the Taiwan service's own opening beside the global 08:00, in five languages. 3 prose units read by Claude Sonnet, 0 flagged.
