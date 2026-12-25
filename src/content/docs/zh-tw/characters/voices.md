@@ -1,6 +1,6 @@
 ---
 title: 語音列表
-description: 《異環》27 位可遊玩角色中有 25 位有語音。
+description: 《異環》遊戲資料 1.5.4 中，25 位可遊玩角色有語音。
 aliases:
   - Voice lines
   - 语音列表

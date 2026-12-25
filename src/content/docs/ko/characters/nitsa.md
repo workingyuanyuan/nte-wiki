@@ -29,7 +29,7 @@ sources:
     url: https://nte.perfectworld.com/jp/main.html?nav=2&role=22
   - title: 공식 사이트의 캐릭터 소개(한국어)
     url: https://nte.perfectworld.com/kr/main.html?nav=2&role=22
-  - title: Prydwen, 니샤 캐릭터 페이지(속성, 아크 타입, 스킬, 각성, 기본 공격력)
+  - title: Prydwen, 니샤 캐릭터 페이지(속성, 아크 타입, 스킬, 각성, 콘솔 보너스, 기본 공격력)
     url: https://www.prydwen.gg/neverness-to-everness/characters/nitsa
   - title: 'Prydwen, 아크 페이지(e8=Q#)'
     url: https://www.prydwen.gg/neverness-to-everness/arcs
@@ -47,10 +47,10 @@ sources:
     url: https://everness.info/ja/espers/1078
   - title: Everness, 니샤 페이지(한국어, 스킬, 각성, 재료, 2026-12-25 확인)
     url: https://everness.info/ko/espers/1078
-  - title: 'Everness, 코스튬 페이지(번체 중국어, 예: 물속 몽상, 2026-12-25 확인)'
-    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets, 게임 UI 텍스트(Localization/zh-Hant, commit c457cb6, 게임 버전 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: 'Everness, 코스튬 페이지(번체 중국어, 예: 물속 몽상, 2026-12-25 확인)'
+    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets, 게임 UI 텍스트(Localization/en, commit c457cb6, 게임 버전 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets, 게임 UI 텍스트(Localization/zh-Hans, commit c457cb6, 게임 버전 1.5.4)
@@ -138,6 +138,8 @@ sources:
 | 공명 3: 풀려지는 「마음」의 수수께끼 | 「일반 공격: 봉쇄」, 「바이레일 스킬: 공포 유발」, 「울티메이트: 심연의 무리」가 1레벨 오르고, 「울티메이트: 심연의 무리」의 기본 피해 배율, 「재구성된 자아」, 「새로운 결심」의 추가 피해 배율이 40% 증가한다. 전투 입장 시 니샤가 즉시 「재구성된 자아」를 3중첩, 「새로운 결심」을 3중첩 획득한다. 「공중 정찰」로 이동 중 체력 소모량이 80%로 감소한다. |
 | 공명 6: 재구성된 「자아」의 모습 | 「바이레일 스킬: 공포 유발」과 「서포트 스킬: 마지막 퍼즐」 발동 시, 니샤가 「새로운 결심」을 1중첩 획득한다. 파티 내 다른 캐릭터가 「서포트 스킬」과 「울티메이트」를 발동하면, 니샤가 「재구성된 자아」를 1중첩 획득한다. 「심연의 무리」 발동 시 「재구성된 자아」와 「새로운 결심」 1중첩당 니샤가 치명 피해 10% 증가 효과를 획득한다. (30초 지속, 최대 5중첩) 「공중 정찰」로 이동 중 체력 소모량이 60%로 감소한다. |
 
+두 효과에 대해 게임의 영어 텍스트는 중국어, 일본어, 한국어 텍스트만큼 정확하지 않다. 「지금, 있는 그대로의 나」: 공격력 +20%는 니샤가 「초공감 상태」에 돌입할 때 발동해 30초 지속되고, 경직 저항력은 그 상태인 동안 증가한다. 「풀려지는 『마음』의 수수께끼」: 40%는 「심연의 무리」의 기본 피해 배율과 「재구성된 자아」, 「새로운 결심」의 추가 피해 배율에 적용된다.
+
 ## 전용 아크
 
 | 항목 | 내용 |
@@ -166,7 +168,7 @@ sources:
 | 「집에 있는 시간」 초대 콘텐츠 | 니샤 획득 후 지정된 인연 레벨 달성 |
 | 조수석 탑승 | 지정된 인연 레벨 달성 |
 
-니샤의 인연 스토리와 전투 튜토리얼은 2026-12-23에 추가되었다. 「만남의 순간」과 「집에 있는 시간」 초대의 일본어 음성 일부는 1.6 버전 출시 때 빠졌으며 이후 업데이트에서 추가된다. 「공중 정찰」로 도시를 이동하면 체력이 소모된다.
+니샤의 인연 스토리와 전투 튜토리얼은 2026-12-23에 추가되었다. 「만남의 순간」과 「집에 있는 시간」 초대의 일본어 음성 일부는 1.6 버전 출시 때 빠졌고 이후 업데이트에서 추가하기로 했다. 「공중 정찰」로 도시를 이동하면 체력이 소모된다.
 
 ## 스킬 상세
 
@@ -198,7 +200,7 @@ sources:
 | 「봉쇄」 5단 피해 배율(정신) 및 획득하는 「확산적 사고」 | 205.7%, 7 |
 | 「봉쇄」 사이클 수치 | 37 |
 | 「봉쇄」로 감소한 「바이레일 스킬: 공포 유발」 쿨타임 합계 | 11.75초 |
-| 하강 피해 배율 및 획득하는 「확산적 사고」 | 58%, 2 |
+| 하강 피해 배율 및 획득하는 「확산적 사고」 | 58%[^3], 2 |
 | 극한 반격 배율 및 획득하는 「확산적 사고」 | 355.4%, 8 |
 | 극한 반격으로 감소한 「바이레일 스킬: 공포 유발」 쿨타임 | 2.15초 |
 
@@ -274,3 +276,5 @@ sources:
 [^1]: [Prydwen, 니샤 캐릭터 페이지](https://www.prydwen.gg/neverness-to-everness/characters/nitsa)
 
 [^2]: [Everness, 니샤 페이지](https://everness.info/ko/espers/1078)
+
+[^3]: [Icy Veins, 니샤 프로필과 스킬](https://www.icy-veins.com/neverness-to-everness/nitsa-profile-skills). Everness에서는 57%이다.

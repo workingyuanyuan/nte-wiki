@@ -1,13 +1,19 @@
 {
 	"origin": "https://nte.perfectworld.com",
 	"list": "/en/article/news/",
-	"read": "2026-12-23",
+	"read": "2026-12-25",
 	"notices": [
 		{
 			"url": "https://nte.perfectworld.com/en/article/news/gameevent/20261218/265692.html",
 			"title": "NTE Top-Up Center: Limited-Time Prize Draw Now Live!",
 			"date": "2026-12-22",
 			"type": "Events"
+		},
+		{
+			"url": "https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html",
+			"title": "Version 1.6 Crimson Vows and Final Bows Update Notice",
+			"date": "2026-12-21",
+			"type": "News"
 		},
 		{
 			"url": "https://nte.perfectworld.com/en/article/news/gamebroad/20261221/265724.html",
@@ -101,13 +107,13 @@
 		}
 	],
 	"cited": {
-		"https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html": {
-			"sha256": "8ba1d0b98983064da554a1ed6e9ef34bc61437f4d3af66880ed8639446439d63",
-			"characters": 8875
+		"https://nte.perfectworld.com/en/article/news/gamenews/20261221/265734.html": {
+			"sha256": "bd9e531a6554061965fe37e990052add2f68e1a4b305f87f62604bc3e3a5673f",
+			"characters": 14835
 		},
-		"https://nte.perfectworld.com/en/article/news/gamenews/20261109/264948.html": {
-			"sha256": "412ad0ec18f99f3370cc63a678c6efcadc86dd7f83c56001e3ec97161cdaa8f9",
-			"characters": 15503
+		"https://nte.perfectworld.com/en/article/news/gameevent/20261218/265692.html": {
+			"sha256": "8cce13084e5f6eea91b74e520e153d2e2d29a496f1e54c397e28a867216f2e9f",
+			"characters": 2334
 		}
 	}
 }

@@ -1,6 +1,6 @@
 ---
 title: Archives
-description: 24 of the 27 playable characters in NTE have an archive.
+description: 24 playable characters in NTE have an archive in game data 1.5.4.
 aliases:
   - 個人檔案列表
   - 个人档案列表

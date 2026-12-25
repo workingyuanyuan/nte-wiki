@@ -6,7 +6,7 @@ aliases:
   - ミント
   - 민트
 appliesTo: Version 1.6, game data 1.5.4
-caveat: 'Mint is on the two Limited Boards that opened on 2026-12-23, "Theory of Fluidity" and "The Lifeline"; both close on 2027-01-13 at 05:59 (UTC+8).'
+caveat: 'Mint shares two Limited Boards that run from 2026-12-23, after maintenance, to 2027-01-13 at 05:59 (UTC+8): "Theory of Fluidity" and "The Lifeline".'
 effectiveDate: 2026-12-21
 lastVerified: 2026-12-25
 art:

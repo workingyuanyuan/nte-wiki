@@ -85,7 +85,7 @@ Version 1.6 has [27 playable characters](/characters/).
 
 [Nitsa](/characters/nitsa/), [Exe](/characters/exe/), [Elyms](/characters/elyms/), [Akane Rin](/characters/akane-rin/), [Blackbird](/characters/blackbird/), [Linko](/characters/linko/), [Zankou](/characters/zankou/), [Iroi](/characters/iroi/), [Shinku](/characters/shinku/), [Chaos](/characters/chaos/), [Lacrimosa](/characters/lacrimosa/), [Hotori](/characters/hotori/), [Nanally](/characters/nanally/), [Skia](/characters/skia/), [Aurelia](/characters/aurelia/), [Haniel](/characters/haniel/), [Adler](/characters/adler/), [Edgar](/characters/edgar/), [Mint](/characters/mint/), [Jiuyuan](/characters/jiuyuan/), [Daffodill](/characters/daffodill/), [Fadia](/characters/fadia/), [Hathor](/characters/hathor/), [Baicang](/characters/baicang/), [Sakiri](/characters/sakiri/), [Chiz](/characters/chiz/), [Esper Zero](/characters/zero/).
 
-24 of them have an [archive](/characters/archives/), and 25 have [voice lines](/characters/voices/).
+In game data 1.5.4, 24 of them have an [archive](/characters/archives/) and 25 have [voice lines](/characters/voices/).
 
 ## Community guides
 

@@ -57,6 +57,14 @@ test('the titles that announce a version, and those that only name one', async (
 		// Made up: the older wording, and an update notice of something other than a version.
 		['Version 1.1 Update Notes', 'new version notice'],
 		['Privacy Policy Update Notice', 'note: new notice'],
+		// Made up: a short qualifier after the wording, and an update notice of one part of a version.
+		['Version 1.7 Some Name Update Notice (UTC+8)', 'new version notice'],
+		['Version 1.7 Some Name Update Notice (Revised)', 'new version notice'],
+		['Version 1.7 Some Name Update Notice - Revised', 'new version notice'],
+		['Version 1.7 Patch Notes and Known Issues', 'new version notice'],
+		['Version 1.7 Top-Up Center Update Notice', 'note: new notice'],
+		['Version 1.7 PC Pre-Download Update Notice', 'note: new notice'],
+		['Version 1.7 Known Issues Update Notice', 'note: new notice'],
 	];
 	const list = (items) => '<div class="listNews">' + items.map(([url, title]) =>
 		`<a href="${url}"><span class="title">${title}</span><span class="date">2099-01-01</span></a>`).join('') + '</div>';

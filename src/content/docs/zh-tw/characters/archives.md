@@ -1,6 +1,6 @@
 ---
 title: 個人檔案列表
-description: 《異環》27 位可遊玩角色中有 24 位有個人檔案。
+description: 《異環》遊戲資料 1.5.4 中，24 位可遊玩角色有個人檔案。
 aliases:
   - Archives
   - 个人档案列表

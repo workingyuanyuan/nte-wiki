@@ -1,6 +1,6 @@
 ---
 title: ボイス一覧
-description: NTE（異環）のプレイアブルキャラ27名のうち、25名にボイスがある。
+description: NTE（異環）のゲームデータ1.5.4では、プレイアブルキャラ25名にボイスがある。
 aliases:
   - Voice lines
   - 語音列表

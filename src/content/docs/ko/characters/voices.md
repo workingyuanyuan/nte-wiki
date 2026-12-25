@@ -1,6 +1,6 @@
 ---
 title: 보이스 목록
-description: 이환(NTE)의 플레이 가능 캐릭터 27명 중 25명에게 보이스가 있다.
+description: 이환(NTE)의 게임 데이터 1.5.4에는 플레이 가능 캐릭터 25명의 보이스가 있다.
 aliases:
   - Voice lines
   - 語音列表

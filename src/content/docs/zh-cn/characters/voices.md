@@ -1,6 +1,6 @@
 ---
 title: 语音列表
-description: 《异环》27 位可游玩角色中有 25 位有语音。
+description: 《异环》游戏数据 1.5.4 中，25 位可游玩角色有语音。
 aliases:
   - Voice lines
   - 語音列表

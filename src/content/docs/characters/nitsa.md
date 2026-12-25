@@ -29,7 +29,7 @@ sources:
     url: https://nte.perfectworld.com/jp/main.html?nav=2&role=22
   - title: Character profiles on the official site (Korean)
     url: https://nte.perfectworld.com/kr/main.html?nav=2&role=22
-  - title: Prydwen, Nitsa character page (attribute, Arc type, skills, Awakenings, base ATK)
+  - title: Prydwen, Nitsa character page (attribute, Arc type, skills, Awakenings, console bonus, base ATK)
     url: https://www.prydwen.gg/neverness-to-everness/characters/nitsa
   - title: 'Prydwen, Arcs (e8=Q#)'
     url: https://www.prydwen.gg/neverness-to-everness/arcs
@@ -47,10 +47,10 @@ sources:
     url: https://everness.info/ja/espers/1078
   - title: Everness, Nitsa page in Korean (skills, Awakenings, materials, read 2026-12-25)
     url: https://everness.info/ko/espers/1078
-  - title: 'Everness, outfit pages in Traditional Chinese (example: Stillwater Reverie, read 2026-12-25)'
-    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets, game UI text (Localization/zh-Hant, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: 'Everness, outfit pages in Traditional Chinese (example: Stillwater Reverie, read 2026-12-25)'
+    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets, game UI text (Localization/en, commit c457cb6, game version 1.5.4)
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets, game UI text (Localization/zh-Hans, commit c457cb6, game version 1.5.4)
@@ -138,6 +138,8 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Resonance 3: The Heart's Riddle | Increases the skill level of Lockdown, Sow Fear, and Unraveled Alter Ego by 1. Increases the base DMG Ratio of Unraveled Alter Ego, Reforged Self, and Renewed Resolve by 40%. Grants Nitsa 3 stacks of Reforged Self and 3 stacks of Renewed Resolve upon entering battle. Reduces stamina cost by 20% while Sky Patrol is active. |
 | Resonance 6: Remaking Myself | Grants Nitsa 1 stack of Renewed Resolve whenever she uses Sow Fear or Final Piece. Grants her 1 stack of Reforged Self whenever an ally uses a Support Skill or Ultimate. When casting Unraveled Alter Ego, each stack of Reforged Self or Renewed Resolve grants her 1 stack of a 10% Crit DMG bonus for 30s, up to 5 stacks. Reduces stamina cost by 40% while Sky Patrol is active. |
 
+The game's English text is less exact than its Chinese, Japanese and Korean texts on two effects. See Me as I Am: the ATK +20% starts when Nitsa enters Hyperempathy and lasts 30s; the Resistance to Interruptions holds while she is in it. The Heart's Riddle: the 40% applies to the base DMG Ratio of Unraveled Alter Ego and to the additional DMG Ratios of Reforged Self and Renewed Resolve.
+
 ## Signature Arc
 
 | Fact | Value |
@@ -166,7 +168,7 @@ Each duplicate unlocks one Awakening of the player's choice; Resonances unlock a
 | Home Time invitation mode | Nitsa obtained, required Bond Level reached |
 | Passenger seat ride-along | Required Bond Level reached |
 
-Nitsa's Bond Quests and combat tutorial were added on 2026-12-23. Some of her Japanese voice lines in Encounters and Home Time invitations were not in Version 1.6 at release and come in a later update. Swinging through the city with Sky Patrol uses stamina.
+Nitsa's Bond Quests and combat tutorial were added on 2026-12-23. Some of her Japanese voice lines in Encounters and Home Time invitations were not in Version 1.6 at release and were left to a later update. Swinging through the city with Sky Patrol uses stamina.
 
 ## Skill details
 
@@ -198,7 +200,7 @@ Triggers when Nitsa uses Lockdown after a Critical Dodge, attacking the target t
 | Lockdown: 5th Instance DMG Ratio (Mental) & Scattered Thoughts Gained | 205.7%, 7 |
 | Lockdown Cycle Energy | 37 |
 | Total Sow Fear Cooldown Reduction from Lockdown | 11.75s |
-| Plunge DMG Ratio & Scattered Thoughts Gained | 58%, 2 |
+| Plunge DMG Ratio & Scattered Thoughts Gained | 58%[^3], 2 |
 | Critical Riposte Ratio & Scattered Thoughts Gained | 355.4%, 8 |
 | Sow Fear Cooldown Reduction from Critical Riposte | 2.15s |
 
@@ -274,3 +276,5 @@ Pulls the target with Esper Locks and follows up with a kick, dealing 1 instance
 [^1]: [Prydwen, Nitsa character page](https://www.prydwen.gg/neverness-to-everness/characters/nitsa)
 
 [^2]: [Everness, Nitsa](https://everness.info/en/espers/1078)
+
+[^3]: [Icy Veins, Nitsa profile and skills](https://www.icy-veins.com/neverness-to-everness/nitsa-profile-skills); Everness gives 57%.

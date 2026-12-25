@@ -29,7 +29,7 @@ sources:
     url: https://nte.perfectworld.com/jp/main.html?nav=2&role=22
   - title: 官方網站的角色介紹（韓文）
     url: https://nte.perfectworld.com/kr/main.html?nav=2&role=22
-  - title: Prydwen 的 Nitsa 頁面（屬性、弧盤類型、技能、覺醒、基礎攻擊力）
+  - title: Prydwen 的 Nitsa 頁面（屬性、弧盤類型、技能、覺醒、空幕加成、基礎攻擊力）
     url: https://www.prydwen.gg/neverness-to-everness/characters/nitsa
   - title: 'Prydwen 的弧盤頁面（e8=Q#）'
     url: https://www.prydwen.gg/neverness-to-everness/arcs
@@ -47,10 +47,10 @@ sources:
     url: https://everness.info/ja/espers/1078
   - title: Everness，妮夏頁面（韓文，技能、覺醒、素材，2026-12-25 讀取）
     url: https://everness.info/ko/espers/1078
-  - title: Everness，時裝頁面（繁體中文，例：靜水奇想，2026-12-25 讀取）
-    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets，遊戲介面文字（Localization/zh-Hant，commit c457cb6，遊戲版本 1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: Everness，時裝頁面（繁體中文，例：靜水奇想，2026-12-25 讀取）
+    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets，遊戲介面文字（Localization/en，commit c457cb6，遊戲版本 1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets，遊戲介面文字（Localization/zh-Hans，commit c457cb6，遊戲版本 1.5.4）
@@ -138,6 +138,8 @@ sources:
 | 共鳴 3：解開「心」的謎題 | 「普通攻擊：封鎖」，「變軌技能：誘發恐懼」和「極軌終結：心淵的囚獸」等級提高1級，「極軌終結：心淵的囚獸」基礎傷害倍率，「重塑的自我」與「煥然的決心」額外傷害倍率提升40%。 進入戰鬥時，妮夏立即獲得3層「重塑的自我」和3層「煥然的決心」。 「天際巡邏」擺蕩期間耐力消耗降低至80%。 |
 | 共鳴 6：重塑「我」的模樣 | 釋放「變軌技能：誘發恐懼」和「援護技：最後的拼圖」時，妮夏獲得1層「煥然的決心」。隊伍中其他角色釋放「援護技」和「極軌終結」時，妮夏獲得1層「重塑的自我」。釋放「心淵的囚獸」時根據「重塑的自我」和「煥然的決心」的層數，每有1層使妮夏暴擊傷害提升10%，持續30秒，最多疊加5層。 「天際巡邏」擺蕩期間耐力消耗降低至60%。 |
 
+遊戲的英文文字對兩項效果寫得不如中文、日文與韓文精確。「此刻，見我如我」：攻擊力 +20% 在妮夏進入「超共感狀態」時觸發，持續 30 秒；抗打斷能力則在該狀態期間提升。「解開『心』的謎題」：40% 作用於「心淵的囚獸」的基礎傷害倍率，以及「重塑的自我」與「煥然的決心」的額外傷害倍率。
+
 ## 專屬弧盤
 
 | 項目 | 內容 |
@@ -166,7 +168,7 @@ sources:
 | 居家時刻邀約玩法 | 獲得妮夏，並達到指定羈遇等級 |
 | 副駕駛乘坐功能 | 達到指定羈遇等級 |
 
-妮夏的羈遇劇情與戰鬥教學於 2026-12-23 加入。她在偶遇與居家邀約中的部分日文配音未隨 1.6 版上線，會在後續更新補齊。以「天際巡邏」在城市中擺蕩會消耗耐力。
+妮夏的羈遇劇情與戰鬥教學於 2026-12-23 加入。她在偶遇與居家邀約中的部分日文配音未隨 1.6 版上線，留待後續更新補齊。以「天際巡邏」在城市中擺蕩會消耗耐力。
 
 ## 技能詳情
 
@@ -198,7 +200,7 @@ sources:
 | 「封鎖」五段傷害倍率（心靈）及獲得的「逸散思緒」 | 205.7%、7 |
 | 「封鎖」環合值 | 37 |
 | 「封鎖」減少「變軌技能：誘發恐懼」冷卻時間總和 | 11.75秒 |
-| 下落傷害倍率及獲得的「逸散思緒」 | 58%、2 |
+| 下落傷害倍率及獲得的「逸散思緒」 | 58%[^3]、2 |
 | 極限反擊倍率及獲得的「逸散思緒」 | 355.4%、8 |
 | 極限反擊減少「變軌技能：誘發恐懼」冷卻時間 | 2.15秒 |
 
@@ -274,3 +276,5 @@ sources:
 [^1]: [Prydwen 的 Nitsa 頁面](https://www.prydwen.gg/neverness-to-everness/characters/nitsa)
 
 [^2]: [Everness 的妮夏頁面](https://everness.info/zh-Hant/espers/1078)
+
+[^3]: [Icy Veins 的 Nitsa 技能頁面](https://www.icy-veins.com/neverness-to-everness/nitsa-profile-skills)；Everness 為 57%。

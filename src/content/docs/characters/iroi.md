@@ -6,7 +6,7 @@ aliases:
   - イロヒ
   - 일로이
 appliesTo: Version 1.6, game data 1.5.4
-caveat: 'Iroi is limited: obtainable only while the "The Lifeline" Board is open. Its rerun closes on 2027-01-13 at 05:59 (UTC+8).'
+caveat: 'Iroi is limited: obtainable only while the "The Lifeline" Board is open. Its rerun is from 2026-12-23, after maintenance, to 2027-01-13 at 05:59 (UTC+8).'
 effectiveDate: 2026-12-21
 lastVerified: 2026-12-25
 art:

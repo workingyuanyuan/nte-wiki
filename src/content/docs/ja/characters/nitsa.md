@@ -29,7 +29,7 @@ sources:
     url: https://nte.perfectworld.com/jp/main.html?nav=2&role=22
   - title: 公式サイトのキャラクター紹介（韓国語）
     url: https://nte.perfectworld.com/kr/main.html?nav=2&role=22
-  - title: Prydwen、ニーシャのキャラクターページ（属性、弧盤タイプ、スキル、覚醒、基礎攻撃力）
+  - title: Prydwen、ニーシャのキャラクターページ（属性、弧盤タイプ、スキル、覚醒、ギアボーナス、基礎攻撃力）
     url: https://www.prydwen.gg/neverness-to-everness/characters/nitsa
   - title: 'Prydwen、弧盤のページ（e8=Q#）'
     url: https://www.prydwen.gg/neverness-to-everness/arcs
@@ -47,10 +47,10 @@ sources:
     url: https://everness.info/ja/espers/1078
   - title: Everness、ニーシャのページ（韓国語、スキル、覚醒、素材、2026-12-25取得）
     url: https://everness.info/ko/espers/1078
-  - title: Everness、コスチュームのページ（繁体字中国語、例：アクア・ヴェール、2026-12-25取得）
-    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets、ゲームUIテキスト（Localization/zh-Hant、commit c457cb6、ゲームバージョン1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/zh-Hant/game.json
+  - title: Everness、コスチュームのページ（繁体字中国語、例：アクア・ヴェール、2026-12-25取得）
+    url: https://everness.info/zh-Hant/cosmetics/Fashion_1078_1
   - title: NTE_Assets、ゲームUIテキスト（Localization/en、commit c457cb6、ゲームバージョン1.5.4）
     url: https://github.com/Waifus-Grace/NTE_Assets/blob/c457cb6a549e5034fa2d8b7a808e8e6b49e8d00e/Localization/en/game.json
   - title: NTE_Assets、ゲームUIテキスト（Localization/zh-Hans、commit c457cb6、ゲームバージョン1.5.4）
@@ -138,6 +138,8 @@ sources:
 | 共振 3：「心」の解明 | 「通常攻撃：封鎖」、「バイレールスキル：恐怖誘発」、「EXレール終結：心の魔」のレベル+1。「EXレール終結：心の魔」の基礎ダメージ倍率、「再構築された自我」、「新たな決意」の追加ダメージ倍率+40％。 戦闘開始時、ニーシャは即座に「再構築された自我」を3スタック、「新たな決意」を3スタック獲得する。 「スカイパトロール」のスイング中、スタミナ消費量が通常の80％になる。 |
 | 共振 6：「自我」の再構築 | 「バイレールスキル：恐怖誘発」または「サポートスキル：ラストピース」の発動時、ニーシャは「新たな決意」を1スタック獲得する。チーム内の他のキャラが「サポートスキル」または「EXレール終結」を発動した時、ニーシャは「再構築された自我」を1スタック獲得する。「心の魔」の発動時、「再構築された自我」と「新たな決意」のスタック数に応じて、1スタックにつきニーシャのクリティカルダメージ+10％、30秒持続、最大5スタックまで。 「スカイパトロール」のスイング中、スタミナ消費量が通常の60％になる。 |
 
+2つの効果について、ゲームの英語テキストは中国語、日本語、韓国語のテキストほど正確ではない。「ありのままの自分」：攻撃力+20%はニーシャが「超共感状態」に入った時に発動して30秒持続し、よろめき耐性はその状態の間だけ上がる。「『心』の解明」：40%は「心の魔」の基礎ダメージ倍率と、「再構築された自我」と「新たな決意」の追加ダメージ倍率にかかる。
+
 ## 専用弧盤
 
 | 項目 | 内容 |
@@ -166,7 +168,7 @@ sources:
 | おうち時間の招待コンテンツ | ニーシャを獲得し、指定の絆レベルに到達 |
 | 助手席搭乗 | 指定の絆レベルに到達 |
 
-ニーシャの絆ストーリーと戦闘チュートリアルは2026-12-23に追加された。「遭遇タイム」とおうち時間の招待コンテンツの日本語ボイスの一部はバージョン1.6の開始時には未実装で、今後のアップデートで追加される。「スカイパトロール」で街中をスイング移動すると、スタミナを消費する。
+ニーシャの絆ストーリーと戦闘チュートリアルは2026-12-23に追加された。「遭遇タイム」とおうち時間の招待コンテンツの日本語ボイスの一部はバージョン1.6の開始時には未実装で、後のアップデートでの追加とされた。「スカイパトロール」で街中をスイング移動すると、スタミナを消費する。
 
 ## スキル詳細
 
@@ -198,7 +200,7 @@ sources:
 | 「封鎖」5段ダメージ倍率（精神）および獲得する「ぐるぐる思考」 | 205.7%、7 |
 | 「封鎖」連環値 | 37 |
 | 「封鎖」による「バイレールスキル：恐怖誘発」のクールダウン短縮合計 | 11.75秒 |
-| 落下ダメージ倍率および獲得する「ぐるぐる思考」 | 58%、2 |
+| 落下ダメージ倍率および獲得する「ぐるぐる思考」 | 58%[^3]、2 |
 | 極限反撃倍率および獲得する「ぐるぐる思考」 | 355.4%、8 |
 | 極限反撃による「バイレールスキル：恐怖誘発」のクールダウン短縮 | 2.15秒 |
 
@@ -274,3 +276,5 @@ EXレール終結の発動終了後、ニーシャは全ての「再構築され
 [^1]: [Prydwen、ニーシャのキャラクターページ](https://www.prydwen.gg/neverness-to-everness/characters/nitsa)
 
 [^2]: [Everness、ニーシャのページ](https://everness.info/ja/espers/1078)
+
+[^3]: [Icy Veins、ニーシャのプロフィールとスキル](https://www.icy-veins.com/neverness-to-everness/nitsa-profile-skills)。Evernessでは57%。

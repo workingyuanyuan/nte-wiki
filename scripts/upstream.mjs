@@ -41,8 +41,9 @@ const NOTICE_URL = /^https:\/\/nte\.perfectworld\.com\/en\/article\/news\/[a-z]+
 const GAME_DATA = 'https://static.nanoka.cc/nte/';
 const GAME_DATA_URL = /^https:\/\/static\.nanoka\.cc\/nte\/(\d+)\.(\d+)\.(\d+)\//;
 // "Version 1.4 NTE x Porsche Fan Creation Contest" also starts with a version number, so a number alone marks no
-// version. "Update Notice" counts only behind one: "Version 1.6 Crimson Vows and Final Bows Update Notice".
-const VERSION_TITLE = /\bpatch notes\b|\bupdate notes\b|^\s*Version \d+\.\d+\b.*\bupdate notice\s*$/i;
+// version. "Update Notice" counts only behind one, "Version 1.6 Crimson Vows and Final Bows Update Notice", with at
+// most a short qualifier after it, "(UTC+8)" or "- Revised", and not when the title names one part of the version.
+const VERSION_TITLE = /\bpatch notes\b|\bupdate notes\b|^\s*Version \d+\.\d+\b(?!.*\b(?:top-?up|pre-?download|known issues?)\b).*\bupdate notice\s*(?:\([^()]{1,20}\)|[-–—]\s*\w{1,20})?\s*$/i;
 const MAINTENANCE_TITLE = /\bmaintenance\b/i;
 const LANGUAGE_DIRS = new Set(['zh-tw', 'zh-cn', 'ja', 'ko']);
 // A plain client name, without personal details (see the root AGENTS.md).
