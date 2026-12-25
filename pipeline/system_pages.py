@@ -522,12 +522,6 @@ LS = {
         and_=', ', or_=', ', sep=', ', dash='—', pct='{x}%', num='{:,}'),
 }
 
-GAME_SRC = {
-    'en': 'nanoka.cc game data {v}, {what} in {lang}', 'zh-tw': 'nanoka.cc 遊戲資料 {v}，{what}（{lang}）', 'zh-cn': 'nanoka.cc 游戏数据 {v}，{what}（{lang}）',
-    'ja': 'nanoka.cc ゲームデータ{v}、{what}（{lang}）', 'ko': 'nanoka.cc 게임 데이터 {v}, {lang} {what}',
-}
-
-
 def cell(text):
     return md_escape(' '.join(clean(text).split())) if text else '—'
 
