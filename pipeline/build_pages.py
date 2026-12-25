@@ -406,29 +406,33 @@ def set_outfit_column(md, rec, lang, order):
     return md[:s[0]] + '\n'.join(lines) + md[s[1]:], len(order)
 
 
-def set_source(md, lang, kind, example, drop=None):
-    # One source entry for the Traditional Chinese pages of a kind (outfit, Arc, item), naming
-    # one page as the example. Entries this script wrote before are replaced.
-    lab = L[lang]
+def replace_source(md, lang, old, entry):
+    # Drops the source entries whose URL `old` accepts and appends `entry` (title, url), if any.
     end = md.index('\n---\n', 4)
-    front, rest = md[:end], md[end:]
-    lines = front.split('\n')
+    lines = md[:end].split('\n')
     out, i = [], 0
     while i < len(lines):
-        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and re.match(r'    url: https://everness\.info/[^/]+/' + drop, lines[i + 1]):
+        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and old(lines[i + 1].removeprefix('    url: ')):
             i += 2
             continue
         out.append(lines[i])
         i += 1
     front = '\n'.join(out)
-    if example:
-        title = lab['evx'].format(kind=lab['kinds'][kind], name=example['name'], read=example['read'])
+    if entry:
         m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
         if not m:
             sys.exit(f'{lang}: no sources in the frontmatter')
         cut = min(m.end(), len(front))
-        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {example['url']}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
-    return front + rest
+        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(entry[0])}\n    url: {entry[1]}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
+    return front + md[end:]
+
+
+def set_source(md, lang, kind, example, drop=None):
+    # One source entry for the Traditional Chinese pages of a kind (outfit, Arc, item), naming
+    # one page as the example. Entries this script wrote before are replaced.
+    lab = L[lang]
+    entry = example and (lab['evx'].format(kind=lab['kinds'][kind], name=example['name'], read=example['read']), example['url'])
+    return replace_source(md, lang, lambda url: re.match(r'https://everness\.info/[^/]+/' + drop, url), entry)
 
 
 def tw_origins(*objs):
@@ -470,23 +474,7 @@ def nte_source(lang):
 def set_nte_source(md, lang, used):
     # The NTE_Assets source entry, after the other sources, when the page shows text from it.
     from nte_assets import REPO
-    end = md.index('\n---\n', 4)
-    lines, out, i = md[:end].split('\n'), [], 0
-    while i < len(lines):
-        if lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1].startswith('    url: ' + REPO):
-            i += 2
-            continue
-        out.append(lines[i])
-        i += 1
-    front = '\n'.join(out)
-    if used:
-        title, url = nte_source(lang)
-        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
-        if not m:
-            sys.exit(f'{lang}: no sources in the frontmatter')
-        cut = min(m.end(), len(front))
-        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
-    return front + md[end:]
+    return replace_source(md, lang, lambda url: url.startswith(REPO), nte_source(lang) if used else None)
 
 
 def example(o, lang):
@@ -589,22 +577,11 @@ def set_skill_source(md, rec, chars, lang):
     # The everness.info page whose skill tab gives the Traditional Chinese skill text, in every language.
     sk = rec.get('skills') or {}
     url = sk.get('sources', {}).get('zh-tw')
-    end = md.index('\n---\n', 4)
-    lines, out, i = md[:end].split('\n'), [], 0
-    while i < len(lines):
-        if url and lines[i].startswith('  - title: ') and i + 1 < len(lines) and lines[i + 1] == '    url: ' + url:
-            i += 2
-            continue
-        out.append(lines[i])
-        i += 1
-    front = '\n'.join(out)
-    if url:
-        lab = L[lang]
-        title = lab['ev'].format(name=chars[rec['slug']][lang], lang=lab['langs']['zh-tw'], read=sk['reads']['zh-tw'])
-        m = re.search(r'^sources:\n(?:  .*\n?)*', front + '\n', re.M)
-        cut = min(m.end(), len(front))
-        front = front[:cut].rstrip('\n') + f"\n  - title: {yaml_str(title)}\n    url: {url}" + ('\n' + front[cut:].lstrip('\n') if front[cut:].strip() else '')
-    return front + md[end:]
+    if not url:
+        return md
+    lab = L[lang]
+    title = lab['ev'].format(name=chars[rec['slug']][lang], lang=lab['langs']['zh-tw'], read=sk['reads']['zh-tw'])
+    return replace_source(md, lang, lambda u: u == url, (title, url))
 
 
 def set_ui_sources(md, lang, has_skills):
