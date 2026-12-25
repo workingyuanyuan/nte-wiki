@@ -433,8 +433,7 @@ def bosses_record(data, cc, gloss, read):
                 cond = a['FirstLvlUnlockConditionArray']
                 info = {'code': clean(a['VisionCode']), 'levels': [x['Value'] for x in a['CharacterMinLvls']],
                         'seconds': a['ChallengeSecondMap'][0]['Value'], 'difficulties': a['DiffLvlNums'],
-                        'hunter': next((c['HunterLevel'] for c in cond if 'HunterLevel' in c), None),
-                        'after': 'commission' if any('VisionID' in c for c in cond) else 'quest'}
+                        'hunter': next((c['HunterLevel'] for c in cond if 'HunterLevel' in c), None)}
         for lang in ('en', 'ja', 'ko'):
             if han_original(per[lang]['name'], lang, per['zh-cn']['name']) or any(han_original(r['text'], lang, z['text']) for r, z in zip(per[lang]['rules'], per['zh-cn']['rules'])):
                 sys.exit(f'{key}: {lang} text is the Simplified original')

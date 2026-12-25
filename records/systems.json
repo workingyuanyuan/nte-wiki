@@ -6343,7 +6343,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "Brand Anniversary",
      "enemy": "Film - MANISH",
@@ -6521,7 +6520,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "Call of the Lost",
      "enemy": "Nestbound Bird",
@@ -6699,7 +6697,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": null,
-    "after": "commission",
     "en": {
      "name": "Heaven's Forsaken",
      "enemy": "Skyfish Banner",
@@ -6877,7 +6874,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 10,
-    "after": "commission",
     "en": {
      "name": "Kindness Hard to Refuse",
      "enemy": "Expired Invitation",
@@ -7055,7 +7051,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "Let's Go See a Movie",
      "enemy": "Swallowtail",
@@ -7233,7 +7228,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 10,
-    "after": "commission",
     "en": {
      "name": "Lightspeed Tagger",
      "enemy": "Bopp Pop",
@@ -7411,7 +7405,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": null,
-    "after": "quest",
     "en": {
      "name": "Mist Pursuit",
      "enemy": "Teehee Bear",
@@ -7589,7 +7582,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "Rhythm Master",
      "enemy": "Beat King",
@@ -7767,7 +7759,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "Ride Assault",
      "enemy": "Headless Rider",
@@ -7945,7 +7936,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "quest",
     "en": {
      "name": "Silent Garden",
      "enemy": "Serenetti",
@@ -8123,7 +8113,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "The Book of Post-Adolescence",
      "enemy": "Black Tome",
@@ -8301,7 +8290,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": null,
-    "after": "commission",
     "en": {
      "name": "Where Is Home",
      "enemy": "Crimson Hexblade",
@@ -8479,7 +8467,6 @@
     "seconds": 300,
     "difficulties": 6,
     "hunter": 24,
-    "after": "commission",
     "en": {
      "name": "Yarn Ball or Fons?",
      "enemy": "Mammon",
