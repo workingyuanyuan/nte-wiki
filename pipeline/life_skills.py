@@ -14,11 +14,10 @@ import glob
 import json
 import os
 
-from build_pages import DOCS, LANGS, PREFIX, SK, TODAY, L, characters, md_escape, nte_source, ui_label, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, SK, TODAY, L, characters, md_escape, nte_source, ui_label, write_archive, yaml_str
 
 PAGE = 'systems/life-skills.md'
 DATA = 'https://static.nanoka.cc/nte/{v}/{l}/character/{cid}.json'
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # Other names people search the page by, the same set in every language (with the titles).
 ALIASES = ['City Skills']
 

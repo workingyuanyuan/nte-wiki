@@ -13,7 +13,7 @@ import os
 import re
 import sys
 
-from build_pages import DOCS, LANGS, align_dates, PREFIX, TODAY, L, cells, md_escape, nte_source, paragraphs, table_rows, taiwan_share, tw_origins, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, align_dates, PREFIX, TODAY, L, cells, md_escape, nte_source, paragraphs, table_rows, taiwan_share, tw_origins, write_archive, yaml_str
 
 AL = {
     'en': dict(
@@ -78,7 +78,6 @@ AL = {
         src_ax='nanoka.cc 게임 데이터 {v}, {lang} 이상 파일 (예: {name})',
         src_ex='nanoka.cc 게임 데이터 {v}, {lang} 적 파일 (예: {name})'),
 }
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 # The enemy manual's two kinds of boss are the bosses of two activities: the progression page
 # names each boss with its activity (build_anomalies checks that they agree), and its tables
 # give the activity's name in each language.

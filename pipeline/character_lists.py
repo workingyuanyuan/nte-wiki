@@ -11,9 +11,8 @@ import json
 import os
 import re
 
-from build_pages import DOCS, LANGS, PREFIX, TODAY, L, characters, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, TODAY, L, characters, write_archive, yaml_str
 
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 
 CL = {
     'en': dict(a_title='Archives', v_title='Voice lines', char='Character', entries='Entries',

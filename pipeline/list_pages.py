@@ -22,7 +22,7 @@
 import json
 import os
 
-from build_pages import DOCS, LANGS, PREFIX, TODAY, L, align_dates, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
+from build_pages import DOCS, LANGS, NANOKA as SRC, PREFIX, TODAY, L, align_dates, characters, md_escape, nte_source, taiwan_share, tw_origins, write_archive, yaml_str
 
 LL = {
     'en': dict(
@@ -90,7 +90,6 @@ LL = {
         src_evach='Everness, 업적 페이지(번체 중국어, {read} 확인)'),
 }
 ORDER = ['gliders', 'mod-parts', 'figurines', 'gifts', 'achievements', 'profile', 'furniture', 'food']
-SRC = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 NONE = '—'
 
 

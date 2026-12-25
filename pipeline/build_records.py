@@ -28,10 +28,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from build_pages import DOCS, cells, sections, table_rows  # noqa: E402
+from build_pages import DOCS, NANOKA, cells, sections, table_rows  # noqa: E402
 from fetch_nanoka import BASE, CACHE, VERSION, character_ids  # noqa: E402
 
-NANOKA = {'en': 'en', 'zh-cn': 'zh', 'ja': 'ja', 'ko': 'ko'}
 EVERNESS = os.path.join(os.path.dirname(__file__), 'cache', 'everness')
 OUT = 'records/characters'
 
