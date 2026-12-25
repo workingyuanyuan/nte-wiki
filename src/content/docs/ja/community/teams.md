@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 26 本（2026-04-28〜2026-12-20 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25 確認）"
-lastVerified: 2026-12-25
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 28 本（2026-04-28〜2026-12-20 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26 確認）"
+lastVerified: 2026-12-26
 caveat: "チームで「または」でつないだキャラクターは、どれか一人でよい。"
 sources:
+  - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇（Bilibili、叮咣一顿炫、2026-12-20）"
+    url: https://www.bilibili.com/video/BV1rFUWz3EdP/
+  - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学（Bilibili、带侠虎、2026-12-18）"
+    url: https://www.bilibili.com/video/BV1P5UezrETP/
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili、零号攻略组、2026-12-20）"
     url: https://www.bilibili.com/video/BV12eUxzRE6z/
   - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学（Bilibili、叫我棉被、零号攻略组、2026-12-17）"
@@ -72,6 +76,15 @@ sources:
 | [零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV12eUxzRE6z/) | メンバー |
 | --- | --- |
 | チーム | [ニーシャ](/ja/characters/nitsa/) + [クロバネ](/ja/characters/blackbird/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) |
+
+| [叮咣一顿炫，ニーシャ攻略](https://www.bilibili.com/video/BV1rFUWz3EdP/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [ダフォディール](/ja/characters/daffodill/) + [早霧](/ja/characters/sakiri/) + [ハニア](/ja/characters/haniel/) | クロバネもイロヒも使わず、限定S級の味方なし。投稿者はこの編成で「軌道外領域」第12層に挑む。並び順はニーシャ、ダフォディール、早霧、ハニア |
+
+| [带侠虎，ニーシャ攻略](https://www.bilibili.com/video/BV1P5UezrETP/) | メンバー | 注記 |
+| --- | --- | --- |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) | 覚醒0と専用弧盤の構成 |
+| チーム | [ニーシャ](/ja/characters/nitsa/) + [ハニア](/ja/characters/haniel/) + [早霧](/ja/characters/sakiri/) + [ダフォディール](/ja/characters/daffodill/) | クロバネがいない、または別の編成で使っている場合。少し遅いが使え、動かし方はほぼ同じ |
 
 | [叫我棉被、零号攻略组，ニーシャ攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | メンバー | 注記 |
 | --- | --- | --- |

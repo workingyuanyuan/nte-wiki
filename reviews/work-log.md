@@ -2,6 +2,18 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-26: unattended guide watch, four more version 1.6 Nitsa guides taken
+
+- 29 claims, written by Claude Opus 5.6: 叮咣一顿炫 (`BV1HLmZzNEsn`, 6, and `BV1rFUWz3EdP`, 4), 思考喵星人 (`BV1idm9znEBF`, 10, five of them from the creator's replies) and 带侠虎 (`BV1P5UezrETP`, 9). Read from burned-in captions (OCR), frames and replies; Gemini Neon (high) listed the actions of the two rotation videos independently.
+- First check, a draft of 28: Gemini Neon (high, through agy) on the 19 of the first three videos, 18 right, 1 without its conditions; it could not open 带侠虎's video, so a Claude Sonnet subagent checked those 9 against captions and frames, 4 right, 5 to fix. All six rewritten, a 29th claim added.
+- Second check, a new Claude Sonnet subagent on six changed claims and the 29th, against captions, frames and replies in the four written languages: 3 right, 4 to fix (two lost conditions, what the first Skill press does, Skill for the whole kit). It read the four again: right but for two wordings, which the writer then changed. The Claude checks did not hear the audio.
+- Removed: three claims of `BV1L1mozREY1` (seconds 36, 127, 265) on the need for Blackbird, which 叮咣一顿炫 corrects in `BV1HLmZzNEsn`.
+- Team notes of 16 older sources had no zh-cn text, so the zh-cn pages showed them empty; filled with the site's converter. `pipeline/community_zh_cn.py` skips `team` claims and still needs the fix.
+- Left out: a reply on which Arc is meant by 161专武 (unclear), and the name of a character not yet released.
+- Three candidates declined: blind boxes (`BV1qnSszzEP8`), another game (`BV1xAU8zYEZ7`), a developer interview (`BV1yy1CzcEvK`). Eleven wait, over the limit of four a run.
+- Tools: Codex could not start (read-only file system); Gemini Hydrogen timed out after 25 minutes.
+- Prose ledger: 161 units read by Claude Sonnet (`claude -p`), 4 flagged (one step note in four languages that spoke of what the video leaves out), rewritten; none accepted by hand.
+
 ## 2026-12-25: unattended guide watch, four more version 1.6 Nitsa guides taken
 
 - 83 claims, written by Claude Opus 5.6: 卡特亚 (`BV1GBmDzKEhc`, 32), 梦轩dada (`BV1hTmXzNE4g`, 25), 打游戏的老二 (`BV1NAmdzvEAc`, 18) and 叮咣一顿炫 (`BV1L1mozREY1`, 8). Leads were Gemini Neon (medium) transcripts of 60-second chunks; the writer checked the main tables, cards and team demos on frames.

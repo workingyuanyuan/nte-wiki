@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 26편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25 확인)"
-lastVerified: 2026-12-25
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 28편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26 확인)"
+lastVerified: 2026-12-26
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
+  - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-20)"
+    url: https://www.bilibili.com/video/BV1rFUWz3EdP/
+  - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学 (Bilibili, 带侠虎, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1P5UezrETP/
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
     url: https://www.bilibili.com/video/BV12eUxzRE6z/
   - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-12-17)"
@@ -72,6 +76,15 @@ sources:
 | [零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV12eUxzRE6z/) | 멤버 |
 | --- | --- |
 | 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) |
+
+| [叮咣一顿炫, 니샤 공략](https://www.bilibili.com/video/BV1rFUWz3EdP/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) | 레이븐과 일로이 없이, 한정 S급 동료도 없다. 제작자는 이 파티로 「궤도 너머」 12층을 플레이한다. 자리 순서는 니샤, 다포딜, 사키리, 하니엘 |
+
+| [带侠虎, 니샤 공략](https://www.bilibili.com/video/BV1P5UezrETP/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 각성 0과 전용 아크 기준 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 레이븐이 없거나 다른 파티에 있을 때. 조금 느리지만 쓸 수 있고 조작은 비슷하다 |
 
 | [叫我棉被, 零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 멤버 | 비고 |
 | --- | --- | --- |

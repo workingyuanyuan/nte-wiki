@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，國服、國服創作體驗服；26 部 Bilibili 影片（2026-04-28 至 2026-12-20 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25 讀取）"
-lastVerified: 2026-12-25
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，國服、國服創作體驗服；28 部 Bilibili 影片（2026-04-28 至 2026-12-20 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26 讀取）"
+lastVerified: 2026-12-26
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
+  - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇（Bilibili，叮咣一頓炫，2026-12-20）"
+    url: https://www.bilibili.com/video/BV1rFUWz3EdP/
+  - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学（Bilibili，帶俠虎，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1P5UezrETP/
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili，零號攻略組，2026-12-20）"
     url: https://www.bilibili.com/video/BV12eUxzRE6z/
   - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零號攻略組，2026-12-17）"
@@ -72,6 +76,15 @@ sources:
 | [零號攻略組，妮夏攻略](https://www.bilibili.com/video/BV12eUxzRE6z/) | 成員 |
 | --- | --- |
 | 隊伍 | [妮夏](/zh-tw/characters/nitsa/) + [黑羽](/zh-tw/characters/blackbird/) + [達芙蒂爾](/zh-tw/characters/daffodill/) + [早霧](/zh-tw/characters/sakiri/) |
+
+| [叮咣一頓炫，妮夏攻略](https://www.bilibili.com/video/BV1rFUWz3EdP/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [妮夏](/zh-tw/characters/nitsa/) + [達芙蒂爾](/zh-tw/characters/daffodill/) + [早霧](/zh-tw/characters/sakiri/) + [哈尼婭](/zh-tw/characters/haniel/) | 不用黑羽與伊洛伊，隊友都不是限定 S 級；創作者用這隊打軌外之境第 12 層。隊伍順序為妮夏、達芙蒂爾、早霧、哈尼婭 |
+
+| [帶俠虎，妮夏攻略](https://www.bilibili.com/video/BV1P5UezrETP/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [妮夏](/zh-tw/characters/nitsa/) + [黑羽](/zh-tw/characters/blackbird/) + [早霧](/zh-tw/characters/sakiri/) + [達芙蒂爾](/zh-tw/characters/daffodill/) | 0 覺醒加專屬弧盤 |
+| 隊伍 | [妮夏](/zh-tw/characters/nitsa/) + [哈尼婭](/zh-tw/characters/haniel/) + [早霧](/zh-tw/characters/sakiri/) + [達芙蒂爾](/zh-tw/characters/daffodill/) | 沒有黑羽，或黑羽在別隊時；打得慢一點，但也能用，手法類似 |
 
 | [叫我棉被、零號攻略組，妮夏攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 成員 | 備註 |
 | --- | --- | --- |
