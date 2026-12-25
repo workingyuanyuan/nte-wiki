@@ -262,7 +262,8 @@
     "en": "Akane Rin can take slot 4 (pinned comment); the team does not need her",
     "zh-tw": "四號位可以用明音凜（置頂留言）；此隊不需要明音凜",
     "ja": "4枠目は明音凛でもよい（固定コメント）。この編成に彼女は必須ではない",
-    "ko": "4번 자리는 아카네 린도 된다(고정 댓글). 이 파티에 그녀가 꼭 필요하지는 않다"
+    "ko": "4번 자리는 아카네 린도 된다(고정 댓글). 이 파티에 그녀가 꼭 필요하지는 않다",
+    "zh-cn": "四号位可以用明音凛（置顶留言）；此队不需要明音凛"
    }
   },
   {
@@ -15492,7 +15493,8 @@
     "en": "Without {char:明音凛}, the creator's card for that slot shows {char:翳} and {char:哈索尔}; {char:娜娜莉} can replace {char:伊洛伊}",
     "zh-tw": "沒有{char:明音凛}時，該位置的卡片寫{char:翳}與{char:哈索尔}；{char:伊洛伊}可換成{char:娜娜莉}",
     "ja": "{char:明音凛}がいなければ、その枠のカードは{char:翳}と{char:哈索尔}。{char:伊洛伊}は{char:娜娜莉}に替えられる",
-    "ko": "{char:明音凛}가 없으면 그 자리 카드에는 {char:翳}와 {char:哈索尔}가 적혀 있다. {char:伊洛伊}는 {char:娜娜莉}로 바꿀 수 있다"
+    "ko": "{char:明音凛}가 없으면 그 자리 카드에는 {char:翳}와 {char:哈索尔}가 적혀 있다. {char:伊洛伊}는 {char:娜娜莉}로 바꿀 수 있다",
+    "zh-cn": "没有{char:明音凛}时，该位置的卡片写{char:翳}与{char:哈索尔}；{char:伊洛伊}可换成{char:娜娜莉}"
    }
   },
   {
@@ -16626,7 +16628,8 @@
     "en": "a main DPS with three supports; the creator calls the team in his demonstration \"全员01\" (every member \"01\")",
     "zh-tw": "三輔一的隊伍；創作者稱實戰示範的隊伍「全員01」",
     "ja": "1アタッカー3サポートの編成。投稿者は実戦の編成を「全员01」（全員「01」）と呼ぶ",
-    "ko": "메인 딜러 하나에 서포터 셋. 제작자는 실전 시연 파티를 \"全员01\"(전원 \"01\")이라고 부른다"
+    "ko": "메인 딜러 하나에 서포터 셋. 제작자는 실전 시연 파티를 \"全员01\"(전원 \"01\")이라고 부른다",
+    "zh-cn": "三辅一的队伍；创作者称实战示范的队伍「全员01」"
    }
   },
   {
@@ -16691,7 +16694,8 @@
     "en": "the creator's test team: {char:真红} at three Awakenings with her signature Arc (“3+1”), {char:曳尔沐} at Awakening 0 with her signature Arc (“0+1”)",
     "zh-tw": "創作者的實測隊伍：{char:真红}三覺醒加專屬弧盤（「3+1」），{char:曳尔沐}零覺醒加專屬弧盤（「0+1」）",
     "ja": "投稿者の検証編成：{char:真红}は覚醒3つと専用弧盤（「3+1」）、{char:曳尔沐}は覚醒0と専用弧盤（「0+1」）",
-    "ko": "제작자의 검증 파티: {char:真红}는 각성 3개와 전용 아크(\"3+1\"), {char:曳尔沐}는 각성 0과 전용 아크(\"0+1\")"
+    "ko": "제작자의 검증 파티: {char:真红}는 각성 3개와 전용 아크(\"3+1\"), {char:曳尔沐}는 각성 0과 전용 아크(\"0+1\")",
+    "zh-cn": "创作者的实测队伍：{char:真红}三觉醒加专属弧盘（「3+1」），{char:曳尔沐}零觉醒加专属弧盘（「0+1」）"
    }
   },
   {
@@ -16869,7 +16873,8 @@
     "en": "the creator's test line-up in Beyond the Rails, the fourth slot tried with each of the four, all at Awakening 0 with their signature Arc (“0+1”), though the panel he shows has {char:达芙蒂尔}'s Arc at its second tier; he removed {char:浔}'s Awakenings for the test, and says players with more selectors will have more invested in {char:达芙蒂尔} than he has",
     "zh-tw": "創作者在軌外之境的實測陣容，第四位輪流換成這四人，都是零覺醒加專屬弧盤（「0+1」），但他展示的面板上{char:达芙蒂尔}的弧盤是混頻 2 階；他特地把{char:浔}的覺醒拆掉，並說自選較多的玩家，{char:达芙蒂尔}的配置會比他的高",
     "ja": "投稿者が「軌道外領域」で検証した編成。4枠目をこの4人で入れ替え、全員覚醒0と専用弧盤（「0+1」）とするが、画面の{char:达芙蒂尔}の弧盤は2段階。検証のため{char:浔}の覚醒はわざと外しており、選択枠の多いプレイヤーなら{char:达芙蒂尔}への投資は彼より多くなるという",
-    "ko": "제작자가 「궤도 너머」에서 검증한 파티. 4번째 자리를 이 네 명으로 바꿔 가며 썼고, 모두 각성 0과 전용 아크(\"0+1\")라고 하지만, 화면 속 {char:达芙蒂尔}의 아크는 2단계다. 검증을 위해 {char:浔}의 각성은 일부러 해제했으며, 선택권이 많은 플레이어라면 {char:达芙蒂尔}에 대한 투자가 그보다 많을 것이라고 한다"
+    "ko": "제작자가 「궤도 너머」에서 검증한 파티. 4번째 자리를 이 네 명으로 바꿔 가며 썼고, 모두 각성 0과 전용 아크(\"0+1\")라고 하지만, 화면 속 {char:达芙蒂尔}의 아크는 2단계다. 검증을 위해 {char:浔}의 각성은 일부러 해제했으며, 선택권이 많은 플레이어라면 {char:达芙蒂尔}에 대한 투자가 그보다 많을 것이라고 한다",
+    "zh-cn": "创作者在轨外之境的实测阵容，第四位轮流换成这四人，都是零觉醒加专属弧盘（「0+1」），但他展示的面板上{char:达芙蒂尔}的弧盘是混频 2 阶；他特地把{char:浔}的觉醒拆掉，并说自选较多的玩家，{char:达芙蒂尔}的配置会比他的高"
    }
   },
   {
@@ -17578,7 +17583,8 @@
     "en": "{char:真红}, {char:曳尔沐} and {char:伊洛伊} are fixed; for the last, Lakshana slot {char:明音凛} first, then {char:哈索尔} and {char:翳}",
     "zh-tw": "{char:真红}、{char:曳尔沐}、{char:伊洛伊}三個位置鎖定；最後一個相屬性位置首選{char:明音凛}，其次{char:哈索尔}和{char:翳}",
     "ja": "{char:真红}、{char:曳尔沐}、{char:伊洛伊}の3枠は固定。最後の相属性枠は{char:明音凛}が第一候補、次に{char:哈索尔}と{char:翳}",
-    "ko": "{char:真红}, {char:曳尔沐}, {char:伊洛伊} 세 자리는 고정. 마지막 상속성 자리는 {char:明音凛}가 1순위, 그다음 {char:哈索尔}와 {char:翳}"
+    "ko": "{char:真红}, {char:曳尔沐}, {char:伊洛伊} 세 자리는 고정. 마지막 상속성 자리는 {char:明音凛}가 1순위, 그다음 {char:哈索尔}와 {char:翳}",
+    "zh-cn": "{char:真红}、{char:曳尔沐}、{char:伊洛伊}三个位置锁定；最后一个相属性位置首选{char:明音凛}，其次{char:哈索尔}和{char:翳}"
    }
   },
   {
@@ -17831,7 +17837,8 @@
     "en": "{char:明音凛} as main DPS; the last slot is {char:伊洛伊} or {char:早雾}",
     "zh-tw": "{char:明音凛}為主 C；最後一個位置{char:伊洛伊}和{char:早雾}二選一",
     "ja": "{char:明音凛}がメインアタッカー。最後の枠は{char:伊洛伊}か{char:早雾}のどちらか",
-    "ko": "{char:明音凛}가 메인 딜러. 마지막 자리는 {char:伊洛伊}나 {char:早雾} 중 하나"
+    "ko": "{char:明音凛}가 메인 딜러. 마지막 자리는 {char:伊洛伊}나 {char:早雾} 중 하나",
+    "zh-cn": "{char:明音凛}为主 C；最后一个位置{char:伊洛伊}和{char:早雾}二选一"
    }
   },
   {
@@ -18120,7 +18127,8 @@
     "en": "{char:黑羽} is a must in slot 2; {char:伊洛伊} comes first for slot 3; the last slot takes a general support, {char:早雾} or {char:灵可}",
     "zh-tw": "二號位剛需{char:黑羽}；三號位優先{char:伊洛伊}；最後一個位置使用泛用輔助{char:早雾}或{char:灵可}",
     "ja": "2枠目は{char:黑羽}が必須。3枠目は{char:伊洛伊}を優先。最後の枠は汎用サポートの{char:早雾}か{char:灵可}",
-    "ko": "2번 자리는 {char:黑羽} 필수. 3번 자리는 {char:伊洛伊} 우선. 마지막 자리는 범용 서포터 {char:早雾}나 {char:灵可}"
+    "ko": "2번 자리는 {char:黑羽} 필수. 3번 자리는 {char:伊洛伊} 우선. 마지막 자리는 범용 서포터 {char:早雾}나 {char:灵可}",
+    "zh-cn": "二号位刚需{char:黑羽}；三号位优先{char:伊洛伊}；最后一个位置使用泛用辅助{char:早雾}或{char:灵可}"
    }
   },
   {
@@ -18411,7 +18419,8 @@
     "en": "slots 1 to 4 in this order; without {char:明音凛}, {char:翳}; without {char:伊洛伊}, {char:娜娜莉}",
     "zh-tw": "依此順序排 1 至 4 號位；沒有{char:明音凛}可用{char:翳}，沒有{char:伊洛伊}可用{char:娜娜莉}",
     "ja": "この順に1〜4番に置く。{char:明音凛}がいなければ{char:翳}、{char:伊洛伊}がいなければ{char:娜娜莉}",
-    "ko": "이 순서로 1~4번에 둔다. {char:明音凛}이 없으면 {char:翳}, {char:伊洛伊}가 없으면 {char:娜娜莉}"
+    "ko": "이 순서로 1~4번에 둔다. {char:明音凛}이 없으면 {char:翳}, {char:伊洛伊}가 없으면 {char:娜娜莉}",
+    "zh-cn": "依此顺序排 1 至 4 号位；没有{char:明音凛}可用{char:翳}，没有{char:伊洛伊}可用{char:娜娜莉}"
    }
   },
   {
@@ -19881,7 +19890,8 @@
     "en": "0+1 {char:EXE}; slots 1 to 4 in this order",
     "zh-tw": "0+1 的{char:EXE}；依此順序排 1 至 4 號位",
     "ja": "0+1の{char:EXE}。この順で1〜4番に編成",
-    "ko": "0+1 {char:EXE}. 이 순서대로 1~4번 슬롯"
+    "ko": "0+1 {char:EXE}. 이 순서대로 1~4번 슬롯",
+    "zh-cn": "0+1 的{char:EXE}；依此顺序排 1 至 4 号位"
    }
   },
   {
@@ -20439,7 +20449,8 @@
     "en": "slots 1 to 4 in this order; a low-investment full team for Exe at 0+1",
     "zh-tw": "依此順序排 1 至 4 號位；0+1 {char:Exe}的低配完整隊",
     "ja": "この順に1〜4番に置く。0+1の{char:Exe}向けの低コストな完成編成",
-    "ko": "이 순서로 1~4번에 둔다. 0+1 {char:Exe}를 위한 저투자 완성 파티"
+    "ko": "이 순서로 1~4번에 둔다. 0+1 {char:Exe}를 위한 저투자 완성 파티",
+    "zh-cn": "依此顺序排 1 至 4 号位；0+1 {char:Exe}的低配完整队"
    }
   },
   {
@@ -20994,7 +21005,8 @@
     "zh-tw": "首選隊伍",
     "en": "first choice",
     "ja": "第一候補",
-    "ko": "1순위"
+    "ko": "1순위",
+    "zh-cn": "首选队伍"
    }
   },
   {
@@ -21020,7 +21032,8 @@
     "zh-tw": "不帶{char:黑羽}的傾陷隊",
     "en": "Break team without {char:黑羽}",
     "ja": "{char:黑羽}なしのブレイク編成",
-    "ko": "{char:黑羽} 없는 붕괴 파티"
+    "ko": "{char:黑羽} 없는 붕괴 파티",
+    "zh-cn": "不带{char:黑羽}的倾陷队"
    }
   },
   {
@@ -22045,7 +22058,8 @@
     "zh-tw": "{char:哈尼娅}是沒有{char:伊洛伊}時的替代",
     "en": "{char:哈尼娅} stands in when you have no {char:伊洛伊}",
     "ja": "{char:哈尼娅}は{char:伊洛伊}がいない場合の代わり",
-    "ko": "{char:哈尼娅}는 {char:伊洛伊}가 없을 때의 대체"
+    "ko": "{char:哈尼娅}는 {char:伊洛伊}가 없을 때의 대체",
+    "zh-cn": "{char:哈尼娅}是没有{char:伊洛伊}时的替代"
    }
   },
   {
@@ -22071,7 +22085,8 @@
     "zh-tw": "實戰示範的隊伍",
     "en": "the team of the demonstration",
     "ja": "実戦で使った編成",
-    "ko": "실전 시연 파티"
+    "ko": "실전 시연 파티",
+    "zh-cn": "实战示范的队伍"
    }
   },
   {
@@ -22436,7 +22451,8 @@
     "zh-tw": "0 覺醒加專屬弧盤；隊伍順序為{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}",
     "en": "for Awakening 0 with the signature Arc; slot order {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}",
     "ja": "覚醒0と専用弧盤の構成。並び順は{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}",
-    "ko": "각성 0과 전용 아크 기준. 자리 순서는 {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}"
+    "ko": "각성 0과 전용 아크 기준. 자리 순서는 {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}",
+    "zh-cn": "0 觉醒加专属弧盘；队伍顺序为{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}"
    }
   },
   {
@@ -22462,7 +22478,8 @@
     "zh-tw": "覺醒 1 加專屬弧盤，不帶{char:黑羽}；隊伍順序為{char:伊洛伊}、{char:早雾}、{char:达芙蒂尔}、{char:妮夏}",
     "en": "for Awakening 1 with the signature Arc, without {char:黑羽}; slot order {char:伊洛伊}, {char:早雾}, {char:达芙蒂尔}, {char:妮夏}",
     "ja": "覚醒1と専用弧盤、{char:黑羽}なしの構成。並び順は{char:伊洛伊}、{char:早雾}、{char:达芙蒂尔}、{char:妮夏}",
-    "ko": "각성 1과 전용 아크, {char:黑羽} 없는 기준. 자리 순서는 {char:伊洛伊}, {char:早雾}, {char:达芙蒂尔}, {char:妮夏}"
+    "ko": "각성 1과 전용 아크, {char:黑羽} 없는 기준. 자리 순서는 {char:伊洛伊}, {char:早雾}, {char:达芙蒂尔}, {char:妮夏}",
+    "zh-cn": "觉醒 1 加专属弧盘，不带{char:黑羽}；队伍顺序为{char:伊洛伊}、{char:早雾}、{char:达芙蒂尔}、{char:妮夏}"
    }
   },
   {
@@ -23060,7 +23077,8 @@
     "zh-tw": "失諧隊的變體；沒有{char:残虹}可以考慮{char:早雾}，沒有{char:黑羽}時該位置可以隨便帶",
     "en": "a variant of the Discord team; without {char:残虹} consider {char:早雾}, and without {char:黑羽} anyone can take that slot",
     "ja": "失諧編成の変形。{char:残虹}がいなければ{char:早雾}を検討し、{char:黑羽}がいなければその枠は誰でもよい",
-    "ko": "디스코드 파티의 변형. {char:残虹}이 없으면 {char:早雾}를 고려하고, {char:黑羽}가 없으면 그 자리는 누구든 괜찮다"
+    "ko": "디스코드 파티의 변형. {char:残虹}이 없으면 {char:早雾}를 고려하고, {char:黑羽}가 없으면 그 자리는 누구든 괜찮다",
+    "zh-cn": "失谐队的变体；没有{char:残虹}可以考虑{char:早雾}，没有{char:黑羽}时该位置可以随便带"
    }
   },
   {
@@ -23086,7 +23104,8 @@
     "zh-tw": "浸染路線",
     "en": "the Stain route",
     "ja": "浸染を軸にした編成",
-    "ko": "스테인 중심 구성"
+    "ko": "스테인 중심 구성",
+    "zh-cn": "浸染路线"
    }
   },
   {
@@ -23827,7 +23846,8 @@
     "zh-tw": "0 覺醒加專屬弧盤；示範隊伍的順序為{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}",
     "en": "for Awakening 0 with the signature Arc; slot order in the demonstration: {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}",
     "ja": "覚醒0と専用弧盤の構成。実演の並び順は{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}",
-    "ko": "각성 0과 전용 아크 기준. 시연의 자리 순서는 {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}"
+    "ko": "각성 0과 전용 아크 기준. 시연의 자리 순서는 {char:黑羽}, {char:达芙蒂尔}, {char:伊洛伊}, {char:妮夏}",
+    "zh-cn": "0 觉醒加专属弧盘；示范队伍的顺序为{char:黑羽}、{char:达芙蒂尔}、{char:伊洛伊}、{char:妮夏}"
    }
   },
   {
@@ -23854,7 +23874,8 @@
     "zh-tw": "沒有{char:黑羽}時的過渡隊；{char:早雾}有空時換上，增益與覆蓋率更高",
     "en": "a stopgap without {char:黑羽}; {char:早雾}, if free, buffs more and with better uptime",
     "ja": "{char:黑羽}がいない間のつなぎの編成。{char:早雾}が空いていれば替えるとバフ量も維持率も上がる",
-    "ko": "{char:黑羽}가 없을 때의 임시 파티. {char:早雾}가 비어 있으면 바꾼다. 버프량과 유지율이 더 높다"
+    "ko": "{char:黑羽}가 없을 때의 임시 파티. {char:早雾}가 비어 있으면 바꾼다. 버프량과 유지율이 더 높다",
+    "zh-cn": "没有{char:黑羽}时的过渡队；{char:早雾}有空时换上，增益与覆盖率更高"
    }
   },
   {
@@ -24424,42 +24445,6 @@
   {
    "source": "dingguang-nitsa",
    "kind": "pull",
-   "at": 265,
-   "text": {
-    "zh-tw": "{char:黑羽}有空時，直接抽{char:妮夏}加專屬弧盤；{char:黑羽}沒空、但自己只有一隊或還沒有成形的隊伍時，也可以抽。",
-    "en": "If {char:黑羽} is free, go straight for {char:妮夏} with the signature Arc; if {char:黑羽} is busy but you have only one working team or none, pulling her is still fine.",
-    "ja": "{char:黑羽}が空いているなら迷わず{char:妮夏}と専用弧盤を引く。{char:黑羽}が空いていなくても、編成が1つ以下なら引いてよい。",
-    "ko": "{char:黑羽}가 비어 있으면 망설이지 말고 {char:妮夏}와 전용 아크를 뽑는다. {char:黑羽}가 비어 있지 않아도 쓸 만한 파티가 하나 이하라면 뽑아도 된다.",
-    "zh-cn": "{char:黑羽}有空时，直接抽{char:妮夏}加专属弧盘；{char:黑羽}没空、但自己只有一队或还没有成形的队伍时，也可以抽。"
-   }
-  },
-  {
-   "source": "dingguang-nitsa",
-   "kind": "pull",
-   "at": 127,
-   "text": {
-    "zh-tw": "只看強度，沒有{char:黑羽}就不太推薦抽，優先度會下降，但不是沒有價值：{char:妮夏}本身就很強。",
-    "en": "On strength alone, pulling her without {char:黑羽} is not really recommended: her priority drops, but not to nothing, since {char:妮夏} is strong in her own right.",
-    "ja": "強さだけで見れば、{char:黑羽}なしではあまり勧めない。優先度は下がるが価値がないわけではなく、{char:妮夏}自身が十分強い。",
-    "ko": "강함만 보면 {char:黑羽} 없이는 그다지 권하지 않는다. 우선도가 내려가지만 가치가 없는 것은 아니며, {char:妮夏} 자체가 강하다.",
-    "zh-cn": "只看强度，没有{char:黑羽}就不太推荐抽，优先度会下降，但不是没有价值：{char:妮夏}本身就很强。"
-   }
-  },
-  {
-   "source": "dingguang-nitsa",
-   "kind": "pull",
-   "at": 36,
-   "text": {
-    "zh-tw": "她目前還沒有專屬的隊友：技能指向一名暗屬性輔助，而 1.6 版還沒有這樣的角色；創作者認為這名輔助和{char:黑羽}對她同等重要。",
-    "en": "She has no dedicated teammate yet: her kit points to a Chaos support, and version 1.6 has none; the creator rates that support as important to her as {char:黑羽}.",
-    "ja": "専用の相方はまだいない。スキルは闇属性のサポートを前提としているが、バージョン1.6にはいない。投稿者は、そのサポートを{char:黑羽}と同じくらい重要と見ている。",
-    "ko": "아직 전용 파트너가 없다. 스킬이 암속성 서포터를 가리키지만 1.6 버전에는 그런 캐릭터가 없다. 제작자는 그 서포터가 {char:黑羽}만큼 중요하다고 본다.",
-    "zh-cn": "她目前还没有专属的队友：技能指向一名暗属性辅助，而 1.6 版还没有这样的角色；创作者认为这名辅助和{char:黑羽}对她同等重要。"
-   }
-  },
-  {
-   "source": "dingguang-nitsa",
-   "kind": "pull",
    "at": 168,
    "text": {
     "zh-tw": "1 覺醒的選擇：大世界想快速啟動選 1，打群怪選 2（能聚怪），打單體選 3，提升約 20%；覺醒可以隨時更換。",
@@ -24533,7 +24518,8 @@
     "zh-tw": "浸染隊，{char:妮夏}走後台的魂傷打法；相屬性位置{char:明音凛}最強，換別人會差很多",
     "en": "a Stain team with {char:妮夏} played off-field for Psyche damage; {char:明音凛} is by far the best Lakshana pick",
     "ja": "浸染編成で、{char:妮夏}は控えから魂ダメージを出す。相属性枠は{char:明音凛}が最も強く、他のキャラでは大きく落ちる",
-    "ko": "스테인 파티로, {char:妮夏}는 오프필드에서 혼 피해를 낸다. 상속성 자리는 {char:明音凛}이 가장 강하고 다른 캐릭터는 크게 떨어진다"
+    "ko": "스테인 파티로, {char:妮夏}는 오프필드에서 혼 피해를 낸다. 상속성 자리는 {char:明音凛}이 가장 강하고 다른 캐릭터는 크게 떨어진다",
+    "zh-cn": "浸染队，{char:妮夏}走后台的魂伤打法；相属性位置{char:明音凛}最强，换别人会差很多"
    }
   },
   {
@@ -24561,7 +24547,8 @@
     "zh-tw": "黯星隊，{char:妮夏}站場打心靈傷害",
     "en": "a Nova team with {char:妮夏} on the field for Mental damage",
     "ja": "暗星編成で、{char:妮夏}が場に出て精神ダメージを出す",
-    "ko": "노바 파티로, {char:妮夏}가 필드에서 정신 피해를 낸다"
+    "ko": "노바 파티로, {char:妮夏}가 필드에서 정신 피해를 낸다",
+    "zh-cn": "黯星队，{char:妮夏}站场打心灵伤害"
    }
   },
   {
@@ -24950,6 +24937,518 @@
     "ja": "覚醒1での変更点：{char:明音凛}編成は変わらずEXレール終結から始め、すぐ強化状態に入る。{char:妮夏}の次の登場ではエネルギーが少し足りないので、先にスキルを使ってからEXレール終結を撃つ。{char:达芙蒂尔}編成では開幕にEXレール終結を撃たない。撃つと、{char:妮夏}の2回目の登場で重撃を終えたときに間に合わない。",
     "ko": "각성 1에서 달라지는 점: {char:明音凛} 파티는 그대로 울티메이트로 시작해 바로 강화 상태에 들어간다. {char:妮夏}가 다음에 들어올 때는 에너지가 조금 모자라므로 스킬을 먼저 쓰고 울티메이트를 쓴다. {char:达芙蒂尔} 파티는 시작할 때 울티메이트를 쓰지 않는다. 쓰면 {char:妮夏}가 두 번째로 들어와 강공격을 마쳤을 때 울티메이트가 준비되지 않는다.",
     "zh-cn": "觉醒 1 的出招调整：{char:明音凛}队仍以大招开场，接着直接进强化状态；{char:妮夏}下次进场时大招能量会差一点，先放技能再开大。{char:达芙蒂尔}队开场不要放大招，否则{char:妮夏}第二次进场打完重击时大招还没好。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-value",
+   "kind": "pull",
+   "at": 116,
+   "text": {
+    "zh-tw": "更正上一支影片後的建議：{char:妮夏}不是非有{char:黑羽}不可，不必跟別隊搶{char:黑羽}；缺第二隊就抽。",
+    "en": "The advice after a correction to the previous video: {char:妮夏} does not strictly need {char:黑羽}, so there is no need to take {char:黑羽} from another team; pull her if you lack a second team.",
+    "ja": "前の動画を訂正したうえでの勧め：{char:妮夏}に{char:黑羽}は必須ではなく、ほかの編成と取り合う必要はない。2つ目の編成がないなら引く。",
+    "ko": "이전 영상을 정정한 뒤의 조언: {char:妮夏}에게 {char:黑羽}가 꼭 필요한 것은 아니므로 다른 파티와 {char:黑羽}를 두고 다툴 필요가 없다. 두 번째 파티가 없다면 뽑는다.",
+    "zh-cn": "更正上一支影片后的建议：{char:妮夏}不是非有{char:黑羽}不可，不必跟别队抢{char:黑羽}；缺第二队就抽。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-value",
+   "kind": "pull",
+   "at": 17,
+   "text": {
+    "zh-tw": "更正的理由：{char:妮夏}與{char:黑羽}的黯星被動不會疊加，只結算傷害最高的一個；{char:黑羽}在{char:妮夏}隊裡有用的是立即觸發環合與增傷。",
+    "en": "Reason for the correction: the Nova passives of {char:妮夏} and {char:黑羽} do not add up, only the one with the highest damage counts; what {char:黑羽} brings to her team is the instant Esper Cycle and the DMG bonus.",
+    "ja": "訂正の理由：{char:妮夏}と{char:黑羽}の暗星のパッシブは重ならず、ダメージが最も高い方だけが計算される。{char:妮夏}の編成で{char:黑羽}が役立つのは、連環をすぐ起こせることとダメージアップ。",
+    "ko": "정정한 이유: {char:妮夏}와 {char:黑羽}의 노바 패시브는 합쳐지지 않고 피해가 가장 높은 하나만 계산된다. {char:妮夏} 파티에서 {char:黑羽}가 도움이 되는 부분은 즉시 사이클 발동과 피해 증가다.",
+    "zh-cn": "更正的理由：{char:妮夏}与{char:黑羽}的黯星被动不会叠加，只结算伤害最高的一个；{char:黑羽}在{char:妮夏}队里有用的是立即触发环合与增伤。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-value",
+   "kind": "pull",
+   "at": 67,
+   "text": {
+    "zh-tw": "創作者認為{char:妮夏}真正的核心隊友會是日後能立即觸發環合的暗屬性輔助；最終的隊伍裡仍會有{char:黑羽}，因為{char:妮夏}也有魂屬性傷害。",
+    "en": "The creator expects her real core teammate to be a future Chaos support with an instant Esper Cycle; {char:黑羽} would still be in the final team, because {char:妮夏} deals Psyche DMG too.",
+    "ja": "本当の中心となる味方は、今後登場する、連環をすぐ起こせる闇属性サポートだと見ている。{char:妮夏}は魂属性ダメージも与えるため、最終的な編成にはやはり{char:黑羽}が入るという。",
+    "ko": "진짜 핵심 동료는 앞으로 나올, 사이클을 즉시 일으키는 암속성 서포터라고 본다. {char:妮夏}는 혼속성 피해도 주므로 최종 파티에는 여전히 {char:黑羽}가 들어간다고 한다.",
+    "zh-cn": "创作者认为{char:妮夏}真正的核心队友会是日后能立即触发环合的暗属性辅助；最终的队伍里仍会有{char:黑羽}，因为{char:妮夏}也有魂属性伤害。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-value",
+   "kind": "pull",
+   "at": 92,
+   "text": {
+    "zh-tw": "六個覺醒加專屬弧盤的{char:妮夏}對{char:黑羽}的依賴大幅提高。",
+    "en": "With six Awakenings and the signature Arc, {char:妮夏} relies on {char:黑羽} far more.",
+    "ja": "覚醒6つと専用弧盤の{char:妮夏}は、{char:黑羽}への依存が大幅に高まる。",
+    "ko": "각성 6개에 전용 아크를 갖춘 {char:妮夏}는 {char:黑羽}에 대한 의존도가 크게 높아진다.",
+    "zh-cn": "六个觉醒加专属弧盘的{char:妮夏}对{char:黑羽}的依赖大幅提高。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-value",
+   "kind": "pull",
+   "at": 150,
+   "text": {
+    "zh-tw": "更正後推薦的檔位不變：0、1、6 覺醒，都配專屬弧盤，其中 6 覺醒只推薦重課玩家或真心喜歡她的人；已經抽到兩個覺醒加專屬弧盤的，只要不影響抽之後的角色（包括創作者期待的暗屬性輔助），可以補到三個。",
+    "en": "The stopping points stay the same after the correction: Awakening 0, 1 or 6, each with the signature Arc, and 6 only for big spenders or players who love her; if you already have two Awakenings and the Arc, going on to three is fine as long as it does not cut into pulls for later characters, among them the Chaos support the creator expects.",
+    "ja": "訂正後も勧める段階は変わらず、いずれも専用弧盤ありで覚醒0・1・6。うち6は重課金者か本当に好きな人だけ。すでに覚醒2つと専用弧盤まで引いたなら、今後のキャラクター（登場を見込む闇属性サポートを含む）を引くのに響かない限り3つまで進めてよい。",
+    "ko": "정정 뒤에도 권하는 단계는 그대로다. 모두 전용 아크를 갖춘 각성 0, 1, 6이며, 6은 고액 과금자나 정말 좋아하는 사람에게만 권한다. 이미 각성 2개에 전용 아크까지 뽑았다면, 앞으로 나올 캐릭터(제작자가 기대하는 암속성 서포터 포함)를 뽑는 데 지장이 없는 한 3개까지 채워도 좋다.",
+    "zh-cn": "更正后推荐的档位不变：0、1、6 觉醒，都配专属弧盘，其中 6 觉醒只推荐重课玩家或真心喜欢她的人；已经抽到两个觉醒加专属弧盘的，只要不影响抽之后的角色（包括创作者期待的暗属性辅助），可以补到三个。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-value",
+   "kind": "pull",
+   "at": 157,
+   "text": {
+    "zh-tw": "缺第二隊的人，先抽 0 覺醒加專屬弧盤，觀望後再決定要不要第一個覺醒。",
+    "en": "If you lack a second team, take Awakening 0 with the signature Arc first, then wait and see before deciding on the first Awakening.",
+    "ja": "2つ目の編成がない人は、まず覚醒0と専用弧盤を取り、様子を見てから1つ目の覚醒を取るか決める。",
+    "ko": "두 번째 파티가 없다면 먼저 각성 0에 전용 아크를 뽑고, 지켜본 뒤 첫 각성을 할지 정한다.",
+    "zh-cn": "缺第二队的人，先抽 0 觉醒加专属弧盘，观望后再决定要不要第一个觉醒。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-easy",
+   "kind": "team",
+   "at": 0,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "达芙蒂尔"
+    ],
+    [
+     "早雾"
+    ],
+    [
+     "哈尼娅"
+    ]
+   ],
+   "note": {
+    "zh-tw": "不用{char:黑羽}與{char:伊洛伊}，隊友都不是限定 S 級；創作者用這隊打軌外之境第 12 層。隊伍順序為{char:妮夏}、{char:达芙蒂尔}、{char:早雾}、{char:哈尼娅}",
+    "en": "without {char:黑羽} and {char:伊洛伊}, no limited S-Class teammate; the creator plays floor 12 of Beyond the Rails with it. Slot order {char:妮夏}, {char:达芙蒂尔}, {char:早雾}, {char:哈尼娅}",
+    "ja": "{char:黑羽}も{char:伊洛伊}も使わず、限定S級の味方なし。投稿者はこの編成で「軌道外領域」第12層に挑む。並び順は{char:妮夏}、{char:达芙蒂尔}、{char:早雾}、{char:哈尼娅}",
+    "ko": "{char:黑羽}와 {char:伊洛伊} 없이, 한정 S급 동료도 없다. 제작자는 이 파티로 「궤도 너머」 12층을 플레이한다. 자리 순서는 {char:妮夏}, {char:达芙蒂尔}, {char:早雾}, {char:哈尼娅}",
+    "zh-cn": "不用{char:黑羽}与{char:伊洛伊}，队友都不是限定 S 级；创作者用这队打轨外之境第 12 层。队伍顺序为{char:妮夏}、{char:达芙蒂尔}、{char:早雾}、{char:哈尼娅}"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-easy",
+   "kind": "rotation",
+   "at": 36,
+   "team": "@0",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "技能>普攻>技能>普攻",
+     "note": {
+      "zh-tw": "技能好了就放，其餘時間普攻，直到能量條全滿、強化技能亮起；先不要按",
+      "en": "Skill whenever it is ready, Basic Attacks in between, until the energy bar is full and the Enhanced Skill lights up; do not press it yet",
+      "ja": "スキルは使えるたびに使い、それ以外は通常攻撃。ゲージが満タンになり強化スキルが光るまで続け、まだ押さない",
+      "ko": "바이레일 스킬이 준비될 때마다 쓰고 나머지는 일반 공격. 에너지 바가 가득 차 강화 스킬이 켜질 때까지 하고 아직 누르지 않는다",
+      "zh-cn": "技能好了就放，其余时间普攻，直到能量条全满、强化技能亮起；先不要按"
+     }
+    },
+    {
+     "who": "哈尼娅",
+     "do": "大招>技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "大招>技能"
+    },
+    {
+     "who": "妮夏",
+     "do": "强化技能*4>长按普攻>大招>普攻*2",
+     "note": {
+      "zh-tw": "按到三顆豆子全亮，再長按普攻；豆子消失後開大",
+      "en": "press until all three beads are lit, then hold Basic Attack; Ultimate once the beads are gone",
+      "ja": "豆が3つとも点くまで押し、通常攻撃を長押し。豆が消えたらEXレール終結",
+      "ko": "콩 세 개가 모두 켜질 때까지 누른 뒤 일반 공격을 길게 누른다. 콩이 사라지면 울티메이트",
+      "zh-cn": "按到三颗豆子全亮，再长按普攻；豆子消失后开大"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技",
+     "note": {
+      "zh-tw": "觸發黯星",
+      "en": "sets off Nova",
+      "ja": "暗星を起こす",
+      "ko": "노바를 일으킨다",
+      "zh-cn": "触发黯星"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "切回{char:妮夏}從頭再來；隊友的大招兩輪放一次，第二輪三名隊友只放技能，第三輪再先大招後技能",
+    "en": "swap back to {char:妮夏} and start again; teammates use their Ultimates every other round: in the second round the three only use their Skills, in the third again Ultimate, then Skill",
+    "ja": "{char:妮夏}に戻って最初から繰り返す。味方のEXレール終結は2周に1回で、2周目は3人ともスキルだけ、3周目は再びEXレール終結、スキルの順",
+    "ko": "{char:妮夏}로 돌아와 처음부터 반복한다. 동료의 울티메이트는 두 바퀴에 한 번이다. 두 번째 바퀴에는 세 명 모두 바이레일 스킬만, 세 번째 바퀴에는 다시 울티메이트 뒤 바이레일 스킬을 쓴다",
+    "zh-cn": "切回{char:妮夏}从头再来；队友的大招两轮放一次，第二轮三名队友只放技能，第三轮再先大招后技能"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-easy",
+   "kind": "tip",
+   "at": 118,
+   "topic": "team:@0",
+   "text": {
+    "zh-tw": "不必追求每一輪都放隊友的大招。",
+    "en": "Do not try to fit the teammates' Ultimates into every round.",
+    "ja": "味方のEXレール終結を毎周撃とうとしなくてよい。",
+    "ko": "동료의 울티메이트를 매 바퀴 쓰려고 애쓸 필요는 없다.",
+    "zh-cn": "不必追求每一轮都放队友的大招。"
+   }
+  },
+  {
+   "source": "dingguang-nitsa-easy",
+   "kind": "reason",
+   "at": 161,
+   "topic": "team:@0",
+   "text": {
+    "zh-tw": "觸發黯星後就切回{char:妮夏}，因為她的普通攻擊既累積能量，也縮短技能冷卻。",
+    "en": "Swap back to {char:妮夏} right after Nova, because her Basic Attacks both build the energy and shorten the Skill's cooldown.",
+    "ja": "暗星を起こしたら{char:妮夏}に戻す。通常攻撃でエネルギーが溜まり、スキルのクールダウンも縮むため。",
+    "ko": "노바를 일으킨 뒤 바로 {char:妮夏}로 돌아온다. 일반 공격이 에너지를 쌓고 바이레일 스킬의 쿨타임도 줄이기 때문이다.",
+    "zh-cn": "触发黯星后就切回{char:妮夏}，因为她的普通攻击既累积能量，也缩短技能冷却。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "pull",
+   "at": 17,
+   "text": {
+    "zh-tw": "隊裡至少要有一名暗屬性角色（{char:达芙蒂尔}、{char:安魂曲}、{char:Exe} 都可以），黯星相關的被動才不浪費；一個都沒有就不太建議現在抽，除非很喜歡她，願意日後再補隊友。",
+    "en": "{char:妮夏}'s team needs at least one Chaos character ({char:达芙蒂尔}, {char:安魂曲} or {char:Exe} will do), or her Nova passive goes to waste; with none, pulling her now is not really advised unless you love her and will fill in the team later.",
+    "ja": "編成には闇属性が最低1人（{char:达芙蒂尔}、{char:安魂曲}、{char:Exe}のいずれでもよい）必要で、いないと暗星に関わるパッシブが無駄になる。1人もいなければ今引くのはあまり勧めない。とても好きで、後から味方を揃えるつもりなら別。",
+    "ko": "파티에 암속성 캐릭터가 최소 한 명({char:达芙蒂尔}, {char:安魂曲}, {char:Exe} 모두 가능) 있어야 노바 관련 패시브가 낭비되지 않는다. 한 명도 없다면 지금 뽑는 것은 그다지 권하지 않는다. 아주 좋아해서 나중에 동료를 채울 생각이라면 예외다.",
+    "zh-cn": "队里至少要有一名暗属性角色（{char:达芙蒂尔}、{char:安魂曲}、{char:Exe} 都可以），黯星相关的被动才不浪费；一个都没有就不太建议现在抽，除非很喜欢她，愿意日后再补队友。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "pull",
+   "at": 35,
+   "text": {
+    "zh-tw": "0 覺醒加專屬弧盤又沒有{char:黑羽}時，軌外之境這類開場沒有環合值的內容，第一輪會浪費一些傷害在暖機，{char:妮夏}第一次打滿環合值、觸發黯星後，第二輪才完全發揮；有{char:黑羽}就能開場直接觸發黯星。",
+    "en": "At Awakening 0 with the signature Arc but no {char:黑羽}, content that starts with an empty Esper Cycle gauge, such as Beyond the Rails, costs some damage in a first warm-up round: {char:妮夏} is complete only from the second, once she has filled the gauge and set off Nova. With {char:黑羽}, Nova comes right at the start.",
+    "ja": "覚醒0と専用弧盤で{char:黑羽}がいない場合、「軌道外領域」のように連環値が空で始まるコンテンツでは、1周目に準備のためダメージを少し損する。{char:妮夏}が連環値を初めて満たして暗星を起こした後、2周目から本領を発揮する。{char:黑羽}がいれば開幕から暗星を起こせる。",
+    "ko": "각성 0에 전용 아크가 있고 {char:黑羽}가 없다면, 「궤도 너머」처럼 사이클 게이지가 빈 채로 시작하는 콘텐츠에서는 첫 바퀴에 예열하느라 피해를 조금 잃는다. {char:妮夏}가 처음으로 게이지를 채워 노바를 일으킨 뒤인 두 번째 바퀴부터 제 성능이 나온다. {char:黑羽}가 있으면 시작하자마자 노바를 일으킬 수 있다.",
+    "zh-cn": "0 觉醒加专属弧盘又没有{char:黑羽}时，轨外之境这类开场没有环合值的内容，第一轮会浪费一些伤害在暖机，{char:妮夏}第一次打满环合值、触发黯星后，第二轮才完全发挥；有{char:黑羽}就能开场直接触发黯星。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "pull",
+   "at": 62,
+   "text": {
+    "zh-tw": "爭鋒賞宴這類開場環合值就滿的內容，不是非帶{char:黑羽}不可。",
+    "en": "In content that starts with a full Esper Cycle gauge, such as 争锋赏宴, {char:黑羽} is not a must.",
+    "ja": "争鋒賞宴のように連環値が満タンで始まるコンテンツでは、{char:黑羽}は必須ではない。",
+    "ko": "쟁봉상연처럼 사이클 게이지가 가득 찬 채로 시작하는 콘텐츠에서는 {char:黑羽}가 필수가 아니다.",
+    "zh-cn": "争锋赏宴这类开场环合值就满的内容，不是非带{char:黑羽}不可。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "pull",
+   "at": 70,
+   "text": {
+    "zh-tw": "沒有{char:黑羽}或{char:黑羽}被別隊占用時，覺醒 1 最優先：隊友上完增益後，{char:妮夏}進場直接打 4 次強化技能與長按普攻，第一輪的大招放到最後，就能盡量不掉隊友的增益，並疊滿 3 層「煥然的決心」；搭配{char:伊洛伊}全隊回能，一輪可以壓到 20 秒。",
+    "en": "Without {char:黑羽}, or with {char:黑羽} busy in another team, Awakening 1 comes first: once the teammates have given their buffs, {char:妮夏} enters with four Enhanced Skills and the held attack and saves the first Ultimate for last, which keeps as much of the buffs as possible and gives 3 stacks of Renewed Resolve; with {char:伊洛伊} restoring the team's energy, a round can be cut to 20 s.",
+    "ja": "{char:黑羽}がいない、または別の編成で使っているなら覚醒1が最優先。味方がバフをかけた後、{char:妮夏}は入場してすぐ強化スキル4回と長押し攻撃を行い、1周目のEXレール終結を最後に回す。味方のバフをなるべく切らさず「新たな決意」を3スタック溜められる。{char:伊洛伊}がチーム全体のエネルギーを回復すれば、1周を20秒まで縮められる。",
+    "ko": "{char:黑羽}가 없거나 다른 파티에서 쓰고 있다면 각성 1이 최우선이다. 동료가 버프를 건 뒤 {char:妮夏}가 들어오자마자 강화 스킬 4회와 길게 누르기 공격을 하고 첫 바퀴의 울티메이트를 마지막으로 미루면, 동료의 버프를 최대한 유지하면서 「새로운 결심」 3중첩을 채울 수 있다. {char:伊洛伊}가 파티 전체의 에너지를 회복해 주면 한 바퀴를 20초까지 줄일 수 있다.",
+    "zh-cn": "没有{char:黑羽}或{char:黑羽}被别队占用时，觉醒 1 最优先：队友上完增益后，{char:妮夏}进场直接打 4 次强化技能与长按普攻，第一轮的大招放到最后，就能尽量不掉队友的增益，并叠满 3 层「焕然的决心」；搭配{char:伊洛伊}全队回能，一轮可以压到 20 秒。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "pull",
+   "at": 115,
+   "text": {
+    "zh-tw": "條件允許時，1 覺醒加專屬弧盤的性價比最高。",
+    "en": "If you can afford it, Awakening 1 with the signature Arc is the best value.",
+    "ja": "余裕があれば、覚醒1と専用弧盤が最もコストパフォーマンスがよい。",
+    "ko": "여건이 된다면 각성 1에 전용 아크가 가성비가 가장 좋다.",
+    "zh-cn": "条件允许时，1 觉醒加专属弧盘的性价比最高。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "pull",
+   "reply": 327279645888,
+   "text": {
+    "zh-tw": "0 覺醒加專屬弧盤需要{char:黑羽}；如果{char:黑羽}與暗屬性隊友都沒有，體驗會很差。",
+    "en": "Awakening 0 with the signature Arc needs {char:黑羽}; with neither {char:黑羽} nor a Chaos teammate it plays very poorly.",
+    "ja": "覚醒0と専用弧盤では{char:黑羽}が必要。{char:黑羽}も闇属性の味方もいなければ、使用感はかなり悪い。",
+    "ko": "각성 0에 전용 아크라면 {char:黑羽}가 필요하다. {char:黑羽}도 암속성 동료도 없으면 체감이 매우 나쁘다.",
+    "zh-cn": "0 觉醒加专属弧盘需要{char:黑羽}；如果{char:黑羽}与暗属性队友都没有，体验会很差。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "tip",
+   "reply": 327277518528,
+   "topic": "play",
+   "text": {
+    "zh-tw": "想把{char:黑羽}留給別隊時，可以用有一個覺醒、選了能立即觸發環合那一項的{char:安魂曲}代替。",
+    "en": "To leave {char:黑羽} to another team, {char:安魂曲} with one Awakening, the one that sets off an Esper Cycle at once, can take the place.",
+    "ja": "{char:黑羽}を別の編成に回したいなら、連環をすぐ起こせる覚醒を1つ取った{char:安魂曲}で代用できる。",
+    "ko": "{char:黑羽}를 다른 파티에 남겨 두고 싶다면, 사이클을 즉시 일으키는 각성 하나를 고른 {char:安魂曲}로 대신할 수 있다.",
+    "zh-cn": "想把{char:黑羽}留给别队时，可以用有一个觉醒、选了能立即触发环合那一项的{char:安魂曲}代替。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "tip",
+   "reply": 327298787744,
+   "topic": "play",
+   "text": {
+    "zh-tw": "沒有{char:黑羽}、{char:早雾}又放在{char:残虹}隊、{char:妮夏}有一個覺醒時的配隊：{char:妮夏}、{char:达芙蒂尔}、{char:伊洛伊}、{char:哈尼娅}，{char:哈尼娅}帶{arc:休息日}。",
+    "en": "A team without {char:黑羽}, with {char:早雾} busy in the {char:残虹} team and {char:妮夏} at one Awakening: {char:妮夏}, {char:达芙蒂尔}, {char:伊洛伊} and {char:哈尼娅}, with {arc:休息日} on {char:哈尼娅}.",
+    "ja": "{char:黑羽}がおらず、{char:早雾}は{char:残虹}の編成で使い、{char:妮夏}の覚醒が1つの場合の編成：{char:妮夏}、{char:达芙蒂尔}、{char:伊洛伊}、{char:哈尼娅}。{char:哈尼娅}には{arc:休息日}を持たせる。",
+    "ko": "{char:黑羽}가 없고 {char:早雾}는 {char:残虹} 파티에서 쓰며 {char:妮夏}의 각성이 하나일 때의 파티: {char:妮夏}, {char:达芙蒂尔}, {char:伊洛伊}, {char:哈尼娅}. {char:哈尼娅}에게는 {arc:休息日}을 준다.",
+    "zh-cn": "没有{char:黑羽}、{char:早雾}又放在{char:残虹}队、{char:妮夏}有一个觉醒时的配队：{char:妮夏}、{char:达芙蒂尔}、{char:伊洛伊}、{char:哈尼娅}，{char:哈尼娅}带{arc:休息日}。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "tip",
+   "reply": 327483106416,
+   "topic": "play",
+   "text": {
+    "zh-tw": "沒有{char:伊洛伊}時，循環與舒適度會差一點，但還是能玩。",
+    "en": "Without {char:伊洛伊} the rotation and comfort suffer a little, but it still works.",
+    "ja": "{char:伊洛伊}がいないとローテーションと快適さは少し落ちるが、それでも使える。",
+    "ko": "{char:伊洛伊}가 없으면 로테이션과 편의성이 조금 떨어지지만 그래도 쓸 수 있다.",
+    "zh-cn": "没有{char:伊洛伊}时，循环与舒适度会差一点，但还是能玩。"
+   }
+  },
+  {
+   "source": "sikaomiao-nitsa-pull",
+   "kind": "tip",
+   "reply": 327344141760,
+   "also": [
+    327344530096,
+    327344982416
+   ],
+   "topic": "build",
+   "text": {
+    "zh-tw": "{char:达芙蒂尔}的卡帶：覺醒少時堆暴擊率與暴擊傷害，主詞條用暴擊率；覺醒多時再換傾陷強度。不必特別堆環合強度，那適合{char:哈尼娅}這種自身倍率不高的角色。",
+    "en": "{char:达芙蒂尔}'s cartridge: at few Awakenings build CRIT Rate and CRIT DMG with CRIT Rate as the main stat, and change to Break Intensity at many. No need to stack Cycle Intensity; that suits characters with low multipliers of their own, such as {char:哈尼娅}.",
+    "ja": "{char:达芙蒂尔}のカートリッジ：覚醒が少ないうちはクリティカル率とクリティカルダメージを積み、メインはクリティカル率。覚醒が多くなったらブレイクパワーに替える。連環パワーを無理に積む必要はなく、それは{char:哈尼娅}のように自身の倍率が高くないキャラクター向き。",
+    "ko": "{char:达芙蒂尔}의 카트리지: 각성이 적을 때는 치명 확률과 치명 피해를 쌓고 주 옵션은 치명 확률로 한다. 각성이 많아지면 붕괴 강도로 바꾼다. 사이클 강도를 일부러 쌓을 필요는 없으며, 그것은 {char:哈尼娅}처럼 자체 배율이 높지 않은 캐릭터에게 맞는다.",
+    "zh-cn": "{char:达芙蒂尔}的卡带：觉醒少时堆暴击率与暴击伤害，主词条用暴击率；觉醒多时再换倾陷强度。不必特别堆环合强度，那适合{char:哈尼娅}这种自身倍率不高的角色。"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "team",
+   "at": 40,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "早雾"
+    ],
+    [
+     "达芙蒂尔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "0 覺醒加專屬弧盤",
+    "en": "for Awakening 0 with the signature Arc",
+    "ja": "覚醒0と専用弧盤の構成",
+    "ko": "각성 0과 전용 아크 기준",
+    "zh-cn": "0 觉醒加专属弧盘"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "team",
+   "at": 47,
+   "label": null,
+   "members": [
+    [
+     "妮夏"
+    ],
+    [
+     "哈尼娅"
+    ],
+    [
+     "早雾"
+    ],
+    [
+     "达芙蒂尔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "沒有{char:黑羽}，或{char:黑羽}在別隊時；打得慢一點，但也能用，手法類似",
+    "en": "without {char:黑羽}, or with {char:黑羽} in another team; slower but workable, played in much the same way",
+    "ja": "{char:黑羽}がいない、または別の編成で使っている場合。少し遅いが使え、動かし方はほぼ同じ",
+    "ko": "{char:黑羽}가 없거나 다른 파티에 있을 때. 조금 느리지만 쓸 수 있고 조작은 비슷하다",
+    "zh-cn": "没有{char:黑羽}，或{char:黑羽}在别队时；打得慢一点，但也能用，手法类似"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "rotation",
+   "at": 350,
+   "team": "@40",
+   "steps": [
+    {
+     "who": "妮夏",
+     "do": "技能>普攻>技能>强化技能*4",
+     "note": {
+      "zh-tw": "技能與普攻交替，打滿能量條後按 4 次技能：第一次進入強化狀態，後三次各點亮一顆豆子；不要長按普攻",
+      "en": "alternate Skill and Basic Attacks until the energy bar is full, then press Skill four times: the first enters the enhanced state, the next three light one bead each; do not hold Basic Attack",
+      "ja": "スキルと通常攻撃を交互に使ってゲージを満たしたらスキルを4回押す。1回目で強化状態に入り、続く3回で豆が1つずつ点く。通常攻撃の長押しはしない",
+      "ko": "바이레일 스킬과 일반 공격을 번갈아 써 에너지 바를 채운 뒤 바이레일 스킬을 네 번 누른다. 첫 번째로 강화 상태에 들어가고, 이어지는 세 번으로 콩이 하나씩 켜진다. 일반 공격은 길게 누르지 않는다",
+      "zh-cn": "技能与普攻交替，打满能量条后按 4 次技能：第一次进入强化状态，后三次各点亮一颗豆子；不要长按普攻"
+     }
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "援护技>大招>技能",
+     "note": {
+      "zh-tw": "此時環合值剛好打滿；用掉兩顆豆子",
+      "en": "the Esper Cycle gauge is just full by now; this spends two beads",
+      "ja": "この時点で連環値がちょうど満ちる。豆を2つ使う",
+      "ko": "이때 사이클 게이지가 딱 찬다. 콩 두 개를 쓴다",
+      "zh-cn": "此时环合值刚好打满；用掉两颗豆子"
+     }
+    },
+    {
+     "who": "早雾",
+     "do": "大招"
+    },
+    {
+     "who": "黑羽",
+     "do": "大招*2",
+     "note": {
+      "zh-tw": "兩段都放；此時豆子剛好用完，{char:妮夏}的層數到 3",
+      "en": "use both stages; the beads are now spent and {char:妮夏} has 3 stacks",
+      "ja": "2段とも使う。ここで豆を使い切り、{char:妮夏}のスタックが3になる",
+      "ko": "두 단을 모두 쓴다. 이때 콩을 다 써 {char:妮夏}의 중첩이 3이 된다",
+      "zh-cn": "两段都放；此时豆子刚好用完，{char:妮夏}的层数到 3"
+     }
+    },
+    {
+     "who": "妮夏",
+     "do": "大招>技能"
+    },
+    {
+     "who": "达芙蒂尔",
+     "do": "切入",
+     "note": {
+      "zh-tw": "在{char:妮夏}放技能時切入，用掉{char:达芙蒂尔}自己大招給的「幻影移行」",
+      "en": "swap in during {char:妮夏}'s Skill to use the Phantom Step that {char:达芙蒂尔}'s own Ultimate gave",
+      "ja": "{char:妮夏}のスキル中に交代し、{char:达芙蒂尔}自身のEXレール終結で得た「ファントムシフト」を使う",
+      "ko": "{char:妮夏}가 바이레일 스킬을 쓰는 동안 교체해, {char:达芙蒂尔} 자신의 울티메이트로 얻은 「잔상 이동」을 쓴다",
+      "zh-cn": "在{char:妮夏}放技能时切入，用掉{char:达芙蒂尔}自己大招给的「幻影移行」"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "切回{char:妮夏}，用普攻與技能再把能量條打滿，之後重複。實戰開場先把大招放一輪（{char:达芙蒂尔}、{char:早雾}、{char:黑羽}、{char:妮夏}），再開始攢能量",
+    "en": "swap back to {char:妮夏}, fill the energy bar again with Basic Attacks and the Skill, and repeat. The recorded fight opens with one round of Ultimates ({char:达芙蒂尔}, {char:早雾}, {char:黑羽}, {char:妮夏}) before the energy is built",
+    "ja": "{char:妮夏}に戻り、通常攻撃とスキルで再びゲージを満たして繰り返す。実戦の開幕では、先にEXレール終結をひと通り（{char:达芙蒂尔}、{char:早雾}、{char:黑羽}、{char:妮夏}）撃ってからエネルギーを溜める",
+    "ko": "{char:妮夏}로 돌아와 일반 공격과 바이레일 스킬로 에너지 바를 다시 채우고 반복한다. 실전에서는 먼저 울티메이트를 한 차례({char:达芙蒂尔}, {char:早雾}, {char:黑羽}, {char:妮夏}) 쓴 뒤 에너지를 모으기 시작한다",
+    "zh-cn": "切回{char:妮夏}，用普攻与技能再把能量条打满，之后重复。实战开场先把大招放一轮（{char:达芙蒂尔}、{char:早雾}、{char:黑羽}、{char:妮夏}），再开始攒能量"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "reason",
+   "at": 370,
+   "topic": "team:@40",
+   "text": {
+    "zh-tw": "0 覺醒實戰中打滿能量條、點亮三顆豆子約要 20 秒，{char:早雾}第一次大招的增益早已結束；切{char:达芙蒂尔}時她的第二次大招剛好轉好，所以要再開一次，{char:妮夏}開大才吃得到。",
+    "en": "At Awakening 0, filling the bar and lighting all three beads takes about 20 s in a real fight, so the buff of {char:早雾}'s first Ultimate is gone; her second is ready just as {char:达芙蒂尔} comes in, so cast it again for {char:妮夏}'s Ultimate to get the buff.",
+    "ja": "覚醒0の実戦では、ゲージを満たして豆を3つ点けるのに約20秒かかり、{char:早雾}の1回目のEXレール終結のバフは切れている。{char:达芙蒂尔}に交代する頃に2回目がちょうど使えるので、もう一度撃って{char:妮夏}のEXレール終結に乗せる。",
+    "ko": "각성 0 실전에서는 에너지 바를 채우고 콩 세 개를 켜는 데 약 20초가 걸려 {char:早雾}의 첫 울티메이트 버프는 이미 끝나 있다. {char:达芙蒂尔}로 교체할 때쯤 두 번째 울티메이트가 딱 준비되므로 한 번 더 써야 {char:妮夏}의 울티메이트가 버프를 받는다.",
+    "zh-cn": "0 觉醒实战中打满能量条、点亮三颗豆子约要 20 秒，{char:早雾}第一次大招的增益早已结束；切{char:达芙蒂尔}时她的第二次大招刚好转好，所以要再开一次，{char:妮夏}开大才吃得到。"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "reason",
+   "at": 72,
+   "topic": "team:@40",
+   "text": {
+    "zh-tw": "一定要帶一名暗屬性角色。{char:达芙蒂尔}比較多人有，也不太占場上時間，而{char:妮夏}需要時間在前台普攻；手上有覺醒過一次的{char:安魂曲}也可以用。",
+    "en": "A Chaos character is a must. More players have {char:达芙蒂尔}, who also takes little field time, while {char:妮夏} needs time on the field for Basic Attacks; {char:安魂曲} with one Awakening works too.",
+    "ja": "闇属性のキャラクターは必須。{char:达芙蒂尔}は持っている人が多く、場にいる時間も短い。{char:妮夏}は場に出て通常攻撃をする時間が要る。覚醒1つの{char:安魂曲}でもよい。",
+    "ko": "암속성 캐릭터가 반드시 필요하다. {char:达芙蒂尔}는 가진 사람이 많고 필드 시간도 적게 차지하는데, {char:妮夏}는 필드에서 일반 공격할 시간이 필요하다. 각성 하나인 {char:安魂曲}도 괜찮다.",
+    "zh-cn": "一定要带一名暗属性角色。{char:达芙蒂尔}比较多人有，也不太占场上时间，而{char:妮夏}需要时间在前台普攻；手上有觉醒过一次的{char:安魂曲}也可以用。"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "reason",
+   "at": 64,
+   "topic": "team:@40",
+   "text": {
+    "zh-tw": "{char:妮夏}還沒有完全契合的專屬輔助；{char:早雾}與{char:黑羽}提供攻擊力與暴擊傷害加成，所以適合她。",
+    "en": "{char:妮夏} has no support made for her yet; {char:早雾} and {char:黑羽} suit her because they raise ATK and CRIT DMG.",
+    "ja": "{char:妮夏}に完全に合う専用サポートはまだいない。{char:早雾}と{char:黑羽}は攻撃力とクリティカルダメージを上げるため合う。",
+    "ko": "{char:妮夏}에게 딱 맞는 전용 서포터는 아직 없다. {char:早雾}와 {char:黑羽}는 공격력과 치명 피해를 올려 주므로 잘 맞는다.",
+    "zh-cn": "{char:妮夏}还没有完全契合的专属辅助；{char:早雾}与{char:黑羽}提供攻击力与暴击伤害加成，所以适合她。"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "tip",
+   "at": 105,
+   "topic": "build",
+   "text": {
+    "zh-tw": "卡帶用{cart:恶魔之血：诅咒}：{char:妮夏}的心靈傷害與魂傷害大約各半，它的四件套對兩種都有效，{cart:静谧山庄}只加心靈傷害。四件套對帶黯星的敵人加成更高，而{char:妮夏}自身的技能機制很容易替敵人掛上黯星，不帶{char:黑羽}也吃得到。",
+    "en": "Wear {cart:恶魔之血：诅咒}: {char:妮夏}'s damage is about half Mental and half Psyche, and its 4-piece effect raises both, while {cart:静谧山庄} raises only Mental DMG. The 4-piece bonus is higher against enemies with Nova, which {char:妮夏}'s own kit easily puts on them, so you get it even without {char:黑羽}.",
+    "ja": "カートリッジは{cart:恶魔之血：诅咒}。{char:妮夏}のダメージは精神と魂がおよそ半々で、4セット効果は両方に効くが、{cart:静谧山庄}は精神ダメージしか上げない。4セット効果は暗星状態の敵にはさらに高くなり、{char:妮夏}は自身の仕組みで敵に暗星を付けやすいため、{char:黑羽}がいなくても得られる。",
+    "ko": "카트리지는 {cart:恶魔之血：诅咒}를 쓴다. {char:妮夏}의 피해는 정신과 혼이 대략 반반이고, 이 세트의 4세트 효과는 둘 다 올리지만 {cart:静谧山庄}은 정신 피해만 올린다. 4세트 효과는 노바 상태의 적에게 더 높은데, {char:妮夏}는 자체 메커니즘으로 적에게 노바를 쉽게 걸기 때문에 {char:黑羽}가 없어도 받을 수 있다.",
+    "zh-cn": "卡带用{cart:恶魔之血：诅咒}：{char:妮夏}的心灵伤害与魂伤害大约各半，它的四件套对两种都有效，{cart:静谧山庄}只加心灵伤害。四件套对带黯星的敌人加成更高，而{char:妮夏}自身的技能机制很容易替敌人挂上黯星，不带{char:黑羽}也吃得到。"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "tip",
+   "at": 155,
+   "topic": "build",
+   "text": {
+    "zh-tw": "主詞條優先考慮暴擊傷害，但要看暴擊率有沒有堆滿、哪一張副詞條好：不能用藥的內容，創作者戴暴擊率那張，輸出較穩；爭鋒賞宴能用暴擊率藥，就用暴擊傷害。覺醒 2 加 12% 暴擊率，點了之後更適合暴擊傷害。",
+    "en": "Put CRIT DMG first for the main stat, but look at whether CRIT Rate is full and which cartridge has the better sub-stats: where consumables are not allowed, the creator wears the CRIT Rate one for steadier damage; in 争锋赏宴, where a CRIT Rate consumable can be used, CRIT DMG. Awakening 2 adds 12% CRIT Rate, so CRIT DMG fits even better once it is unlocked.",
+    "ja": "メインステータスはクリティカルダメージを優先するが、クリティカル率が足りているかと、どのカートリッジのサブステータスがよいかも見る。薬を使えないコンテンツでは、投稿者はダメージが安定するクリティカル率の方を着け、クリティカル率の薬を使える争鋒賞宴ではクリティカルダメージにする。覚醒2でクリティカル率が12%上がるので、解放後はさらにクリティカルダメージが合う。",
+    "ko": "주 옵션은 치명 피해를 우선하되, 치명 확률을 다 채웠는지와 어느 카트리지의 부옵션이 좋은지도 본다. 약을 쓸 수 없는 콘텐츠에서는 제작자가 피해가 안정적인 치명 확률 쪽을 끼고, 치명 확률 약을 쓸 수 있는 쟁봉상연에서는 치명 피해를 쓴다. 각성 2가 치명 확률을 12% 올리므로 열고 나면 치명 피해가 더 잘 맞는다.",
+    "zh-cn": "主词条优先考虑暴击伤害，但要看暴击率有没有堆满、哪一张副词条好：不能用药的内容，创作者戴暴击率那张，输出较稳；争锋赏宴能用暴击率药，就用暴击伤害。觉醒 2 加 12% 暴击率，点了之后更适合暴击伤害。"
+   }
+  },
+  {
+   "source": "daixiahu-nitsa",
+   "kind": "tip",
+   "at": 239,
+   "topic": "play",
+   "text": {
+    "zh-tw": "{char:妮夏}的普通技能放出後可以切人合軸，強化技能不行。",
+    "en": "You can swap out right after {char:妮夏}'s normal Skill for a swap combo, but not during the Enhanced Skills.",
+    "ja": "{char:妮夏}の通常のスキルは発動後に交代してスワップコンボにできるが、強化スキルではできない。",
+    "ko": "{char:妮夏}의 일반 상태 바이레일 스킬은 쓴 뒤 교체해 스왑 콤보를 할 수 있지만 강화 스킬은 안 된다.",
+    "zh-cn": "{char:妮夏}的普通技能放出后可以切人合轴，强化技能不行。"
    }
   }
  ]

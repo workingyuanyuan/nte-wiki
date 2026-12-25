@@ -2,6 +2,58 @@
  "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played (`cn`, or `cn_creator` for the CN creator test server 创作体验服, which a video's watermark names), the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
   {
+   "id": "dingguang-nitsa-easy",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇",
+   "url": "https://www.bilibili.com/video/BV1rFUWz3EdP/",
+   "published": "2026-12-20",
+   "read": "2026-12-26",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa"
+  },
+  {
+   "id": "daixiahu-nitsa",
+   "creator": "带侠虎",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学",
+   "url": "https://www.bilibili.com/video/BV1P5UezrETP/",
+   "published": "2026-12-18",
+   "read": "2026-12-26",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa"
+  },
+  {
+   "id": "sikaomiao-nitsa-pull",
+   "creator": "思考喵星人",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "妮夏值不值得抽？没暗队友/没黑羽/没觉醒1/没伊洛伊，差别很大！",
+   "url": "https://www.bilibili.com/video/BV1idm9znEBF/",
+   "published": "2026-12-17",
+   "read": "2026-12-26",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa"
+  },
+  {
+   "id": "dingguang-nitsa-value",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "妮夏不刚需黑羽！抽取价值进一步提升！缺二队的玩家抽取优先级直接升至T0！【咣定不翻车】异环篇",
+   "url": "https://www.bilibili.com/video/BV1HLmZzNEsn/",
+   "published": "2026-12-17",
+   "read": "2026-12-26",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "nitsa"
+  },
+  {
    "id": "linghao-nitsa",
    "creator": "零号攻略组",
    "with": [],

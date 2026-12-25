@@ -604,6 +604,14 @@
    "held": true
   },
   {
+   "id": "BV1yy1CzcEvK",
+   "published": "2026-12-02",
+   "decided": "2026-12-26 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: news, a retelling of a developer interview"
+  },
+  {
    "id": "BV1Krk1zcEff",
    "published": "2026-12-03",
    "decided": "2026-12-14 05:48",
@@ -967,6 +975,14 @@
    "reason": "Not a guide: a side-by-side look at a character of another game (Wuthering Waves) and 妮夏 (appearance)"
   },
   {
+   "id": "BV1xAU8zYEZ7",
+   "published": "2026-12-18",
+   "decided": "2026-12-26 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not about this game: a build guide for Elden Ring Nightreign"
+  },
+  {
    "id": "BV1zRU8zoE9P",
    "published": "2026-12-18",
    "decided": "2026-12-21 06:07",
@@ -1057,6 +1073,14 @@
    "creator": "海特洛猫丸",
    "title": "在一场让世界颠倒的雨中出现：异环常驻与主角专武弧盘考据",
    "reason": "Not a guide: the lore and references behind the signature Arcs, no advice for playing"
+  },
+  {
+   "id": "BV1qnSszzEP8",
+   "published": "2026-12-24",
+   "decided": "2026-12-26 05:48",
+   "creator": "",
+   "title": "",
+   "reason": "Not a guide: opening the version 1.6 blind boxes; no advice for a team, build or rotation"
   }
  ]
 }

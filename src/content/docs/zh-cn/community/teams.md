@@ -9,10 +9,14 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，国服、国服创作体验服；26 部 Bilibili 视频（2026-04-28 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25 读取）"
-lastVerified: 2026-12-25
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，国服、国服创作体验服；28 部 Bilibili 视频（2026-04-28 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26 读取）"
+lastVerified: 2026-12-26
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
+  - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇（Bilibili，叮咣一顿炫，2026-12-20）"
+    url: https://www.bilibili.com/video/BV1rFUWz3EdP/
+  - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学（Bilibili，带侠虎，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1P5UezrETP/
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限（Bilibili，零号攻略组，2026-12-20）"
     url: https://www.bilibili.com/video/BV12eUxzRE6z/
   - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学（Bilibili，叫我棉被、零号攻略组，2026-12-17）"
@@ -73,35 +77,44 @@ sources:
 | --- | --- |
 | 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [早雾](/zh-cn/characters/sakiri/) |
 
+| [叮咣一顿炫，妮夏攻略](https://www.bilibili.com/video/BV1rFUWz3EdP/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [早雾](/zh-cn/characters/sakiri/) + [哈尼娅](/zh-cn/characters/haniel/) | 不用黑羽与伊洛伊，队友都不是限定 S 级；创作者用这队打轨外之境第 12 层。队伍顺序为妮夏、达芙蒂尔、早雾、哈尼娅 |
+
+| [带侠虎，妮夏攻略](https://www.bilibili.com/video/BV1P5UezrETP/) | 成员 | 备注 |
+| --- | --- | --- |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) | 0 觉醒加专属弧盘 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [哈尼娅](/zh-cn/characters/haniel/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) | 没有黑羽，或黑羽在别队时；打得慢一点，但也能用，手法类似 |
+
 | [叫我棉被、零号攻略组，妮夏攻略](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 成员 | 备注 |
 | --- | --- | --- |
-| 黯星队 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [早雾](/zh-cn/characters/sakiri/) |  |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [残虹](/zh-cn/characters/zankou/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [灵可](/zh-cn/characters/linko/) |  |
+| 黯星队 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [早雾](/zh-cn/characters/sakiri/) | 首选队伍 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [残虹](/zh-cn/characters/zankou/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [灵可](/zh-cn/characters/linko/) | 不带黑羽的倾陷队 |
 
 | [异环攻略组，妮夏攻略](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [安魂曲](/zh-cn/characters/lacrimosa/)或[达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/)或[哈尼娅](/zh-cn/characters/haniel/) + [早雾](/zh-cn/characters/sakiri/)或[黑羽](/zh-cn/characters/blackbird/) |  |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) |  |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [安魂曲](/zh-cn/characters/lacrimosa/)或[达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/)或[哈尼娅](/zh-cn/characters/haniel/) + [早雾](/zh-cn/characters/sakiri/)或[黑羽](/zh-cn/characters/blackbird/) | 哈尼娅是没有伊洛伊时的替代 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 实战示范的队伍 |
 
 | [思考喵星人，妮夏攻略](https://www.bilibili.com/video/BV14LmRzqEro/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/) |  |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) |  |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [伊洛伊](/zh-cn/characters/iroi/) | 0 觉醒加专属弧盘；队伍顺序为黑羽、达芙蒂尔、伊洛伊、妮夏 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) + [达芙蒂尔](/zh-cn/characters/daffodill/) | 觉醒 1 加专属弧盘，不带黑羽；队伍顺序为伊洛伊、早雾、达芙蒂尔、妮夏 |
 
 | [卡特亚，妮夏攻略](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [黑羽](/zh-cn/characters/blackbird/) + [残虹](/zh-cn/characters/zankou/)或[早雾](/zh-cn/characters/sakiri/) |  |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) |  |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [黑羽](/zh-cn/characters/blackbird/) + [残虹](/zh-cn/characters/zankou/)或[早雾](/zh-cn/characters/sakiri/) | 失谐队的变体；没有残虹可以考虑早雾，没有黑羽时该位置可以随便带 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [明音凛](/zh-cn/characters/akane-rin/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/) | 浸染路线 |
 
 | [梦轩dada，妮夏攻略](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/)或[安魂曲](/zh-cn/characters/lacrimosa/)或[Exe](/zh-cn/characters/exe/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[灵可](/zh-cn/characters/linko/)或[哈尼娅](/zh-cn/characters/haniel/) |  |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [伊洛伊](/zh-cn/characters/iroi/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [哈尼娅](/zh-cn/characters/haniel/)或[早雾](/zh-cn/characters/sakiri/) |  |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [黑羽](/zh-cn/characters/blackbird/) + [达芙蒂尔](/zh-cn/characters/daffodill/)或[安魂曲](/zh-cn/characters/lacrimosa/)或[Exe](/zh-cn/characters/exe/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[灵可](/zh-cn/characters/linko/)或[哈尼娅](/zh-cn/characters/haniel/) | 0 觉醒加专属弧盘；示范队伍的顺序为黑羽、达芙蒂尔、伊洛伊、妮夏 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [伊洛伊](/zh-cn/characters/iroi/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [哈尼娅](/zh-cn/characters/haniel/)或[早雾](/zh-cn/characters/sakiri/) | 没有黑羽时的过渡队；早雾有空时换上，增益与覆盖率更高 |
 
 | [打游戏的老二，妮夏攻略](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [明音凛](/zh-cn/characters/akane-rin/)或[哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) |  |
-| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) |  |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [明音凛](/zh-cn/characters/akane-rin/)或[哈索尔](/zh-cn/characters/hathor/)或[翳](/zh-cn/characters/skia/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) | 浸染队，妮夏走后台的魂伤打法；相属性位置明音凛最强，换别人会差很多 |
+| 队伍 | [妮夏](/zh-cn/characters/nitsa/) + [达芙蒂尔](/zh-cn/characters/daffodill/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/)或[早雾](/zh-cn/characters/sakiri/)或[哈尼娅](/zh-cn/characters/haniel/) | 黯星队，妮夏站场打心灵伤害 |
 
 ## Exe
 
@@ -120,11 +133,11 @@ sources:
 
 | [打游戏的老二，Exe攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) |  |
+| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/) | 三辅一的队伍；创作者称实战示范的队伍「全员01」 |
 
 | [异环攻略组，Exe攻略](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/)或[灵可](/zh-cn/characters/linko/) |  |
+| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [伊洛伊](/zh-cn/characters/iroi/) + [早雾](/zh-cn/characters/sakiri/)或[灵可](/zh-cn/characters/linko/) | 二号位刚需黑羽；三号位优先伊洛伊；最后一个位置使用泛用辅助早雾或灵可 |
 
 ## 曳尔沐
 
@@ -212,11 +225,11 @@ sources:
 
 | [思考喵星人，Exe攻略](https://www.bilibili.com/video/BV1wtymzvEpb/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [哈尼娅](/zh-cn/characters/haniel/) + [黑羽](/zh-cn/characters/blackbird/) + [Exe](/zh-cn/characters/exe/) + [法帝娅](/zh-cn/characters/fadia/) |  |
+| 队伍 | [哈尼娅](/zh-cn/characters/haniel/) + [黑羽](/zh-cn/characters/blackbird/) + [Exe](/zh-cn/characters/exe/) + [法帝娅](/zh-cn/characters/fadia/) | 0+1 的Exe；依此顺序排 1 至 4 号位 |
 
 | [思考喵星人，Exe攻略](https://www.bilibili.com/video/BV17QyyzHE8F/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [哈尼娅](/zh-cn/characters/haniel/) + [早雾](/zh-cn/characters/sakiri/) + [黑羽](/zh-cn/characters/blackbird/) + [Exe](/zh-cn/characters/exe/) |  |
+| 队伍 | [哈尼娅](/zh-cn/characters/haniel/) + [早雾](/zh-cn/characters/sakiri/) + [黑羽](/zh-cn/characters/blackbird/) + [Exe](/zh-cn/characters/exe/) | 依此顺序排 1 至 4 号位；0+1 Exe的低配完整队 |
 
 ## 达芙蒂尔
 
