@@ -72,13 +72,9 @@ def cell(s):
 
 
 def build_endgame():
-    if not os.path.exists(RECORD):
-        return
     items = json.load(open(RECORD, encoding='utf-8'))['items']
     for lang in LANGS:
         path = f'{DOCS}/{PREFIX[lang]}systems/endgame.md'
-        if not os.path.exists(path):
-            continue
         lab = LAB[lang]
         md = open(path, encoding='utf-8').read()
         # Footnote definitions stay at the end of the page, after the table: set them aside
