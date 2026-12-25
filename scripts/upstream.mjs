@@ -24,8 +24,8 @@
 // Prydwen and Game8 are not watched: their pages carry no version and change every week.
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -268,7 +268,6 @@ export async function main() {
 		}
 		const notices = [...byUrl.values()].sort((a, b) => b.date.localeCompare(a.date) || b.url.localeCompare(a.url));
 		const manifest = { origin: OFFICIAL, list: LIST, read: new Date().toISOString().slice(0, 10), notices, cited };
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;
