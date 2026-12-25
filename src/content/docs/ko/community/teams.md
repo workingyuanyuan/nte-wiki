@@ -9,8 +9,8 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 23편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24 확인)"
-lastVerified: 2026-12-24
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 26편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25 확인)"
+lastVerified: 2026-12-25
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
@@ -21,6 +21,12 @@ sources:
     url: https://www.bilibili.com/video/BV1t5mRzMEnh/
   - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐 (Bilibili, 思考喵星人, 2026-12-17)"
     url: https://www.bilibili.com/video/BV14LmRzqEro/
+  - title: "【异环】妮夏综合测评：双马尾荡秋千飞行！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1GBmDzKEhc/
+  - title: "【异环】妮夏攻略！首个心灵系大C值得抽吗？特效最华丽的角色？技能/弧盘/空幕/配队强度/养成/抽取建议！异环1.6 (Bilibili, 梦轩dada, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1hTmXzNE4g/
+  - title: "【异环1.6】妮夏详细攻略 (Bilibili, 打游戏的老二, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1NAmdzvEAc/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
@@ -229,3 +235,18 @@ sources:
 | --- | --- | --- |
 | 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [일로이](/ko/characters/iroi/) | 각성 0과 전용 아크 기준. 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
 | 파티 | 니샤 + [일로이](/ko/characters/iroi/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 각성 1과 전용 아크, 레이븐 없는 기준. 자리 순서는 일로이, 사키리, 다포딜, 니샤 |
+
+| [卡特亚, 니샤 공략](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | 니샤 + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [잔홍](/ko/characters/zankou/) 또는 [사키리](/ko/characters/sakiri/) | 디스코드 파티의 변형. 잔홍이 없으면 사키리를 고려하고, 레이븐이 없으면 그 자리는 누구든 괜찮다 |
+| 파티 | 니샤 + [아카네 린](/ko/characters/akane-rin/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) | 스테인 중심 구성 |
+
+| [梦轩dada, 니샤 공략](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | 니샤 + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) 또는 [라크리모사](/ko/characters/lacrimosa/) 또는 [Exe](/ko/characters/exe/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [링코](/ko/characters/linko/) 또는 [하니엘](/ko/characters/haniel/) | 각성 0과 전용 아크 기준. 시연의 자리 순서는 레이븐, 다포딜, 일로이, 니샤 |
+| 파티 | 니샤 + [일로이](/ko/characters/iroi/) + [다포딜](/ko/characters/daffodill/) + [하니엘](/ko/characters/haniel/) 또는 [사키리](/ko/characters/sakiri/) | 레이븐이 없을 때의 임시 파티. 사키리가 비어 있으면 바꾼다. 버프량과 유지율이 더 높다 |
+
+| [打游戏的老二, 니샤 공략](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | 니샤 + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 스테인 파티로, 니샤는 오프필드에서 혼 피해를 낸다. 상속성 자리는 아카네 린이 가장 강하고 다른 캐릭터는 크게 떨어진다 |
+| 파티 | 니샤 + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 노바 파티로, 니샤가 필드에서 정신 피해를 낸다 |

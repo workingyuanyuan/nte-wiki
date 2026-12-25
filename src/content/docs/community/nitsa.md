@@ -5,8 +5,8 @@ aliases:
   - "妮夏攻略"
   - "ニーシャ攻略"
   - "니샤 공략"
-appliesTo: "Version 1.6, CN server; 4 Bilibili videos (2026-12-17 to 2026-12-20, read 2026-12-24)"
-lastVerified: 2026-12-24
+appliesTo: "Version 1.6, CN server; 8 Bilibili videos (2026-12-17 to 2026-12-20, read 2026-12-24, 2026-12-25)"
+lastVerified: 2026-12-25
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
@@ -17,6 +17,14 @@ sources:
     url: https://www.bilibili.com/video/BV1t5mRzMEnh/
   - title: "【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐 (Bilibili, 思考喵星人, 2026-12-17)"
     url: https://www.bilibili.com/video/BV14LmRzqEro/
+  - title: "【异环】妮夏综合测评：双马尾荡秋千飞行！武器对比+技能解读+空幕选择+觉醒提升！ (Bilibili, 卡特亚, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1GBmDzKEhc/
+  - title: "【异环】妮夏攻略！首个心灵系大C值得抽吗？特效最华丽的角色？技能/弧盘/空幕/配队强度/养成/抽取建议！异环1.6 (Bilibili, 梦轩dada, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1hTmXzNE4g/
+  - title: "没有黑羽也能抽妮夏？妮夏只推荐0+1/1+1/6+1！3+1推荐指数略低！【咣定不翻车】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1L1mozREY1/
+  - title: "【异环1.6】妮夏详细攻略 (Bilibili, 打游戏的老二, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1NAmdzvEAc/
   - title: "LearnLite Express, PC keybind settings screen, YouTube, in English (2026-05-01)"
     url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
   - title: "Sadeqe Mac, PC keybind settings screen, YouTube, in English (2026-04-29)"
@@ -209,6 +217,129 @@ sources:
 | --- | --- |
 | Tip | Teammates: Sakiri with Good Boy's Grand Adventure and Speedy Hedgehog (its effect does not stack; it is for energy), main stat CRIT Rate; Daffodill with Mind Royale and Diabolos; Iroi can take ATK as the main stat for survival. |
 
+### Nitsa, Daffodill, Blackbird, Zankou/Sakiri (卡特亚)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([卡特亚](https://www.bilibili.com/video/BV1GBmDzKEhc/)) |
+| --- | --- | --- | --- |
+| 1 | Zankou | swap in only | Zankou opens |
+| 2 | Daffodill | Support Skill (number key while the portrait pulses) | sets off Scorch |
+| 3 | Zankou | E → left click → E | until both stages of the Ultimate are ready |
+| 4 | Nitsa | E → left click ×5 → E |  |
+| 5 | Blackbird | E → Q |  |
+| 6 | Daffodill | Support Skill (number key while the portrait pulses) → Q → E | sets off Nova; the burst starts here |
+| 7 | Zankou | Q ×2 | both stages of the Ultimate |
+| 8 | Nitsa | E (Enhanced Skill) ×4 → hold left click → Q |  |
+| 9 | Daffodill | Support Skill (number key while the portrait pulses) | when the Esper Cycle gauge is full |
+| 10 | Blackbird | Q | second stage of the Ultimate |
+| Note |  |  | the second round starts the same way, with Zankou warming up |
+
+|  | 卡特亚 |
+| --- | --- |
+| Reason | Warm up everyone who needs it, then set off Nova and pour damage in while it lasts, because the strengthened Nova deals extra damage based on what built up during it. |
+
+### Nitsa, Akane Rin, Blackbird, Daffodill (卡特亚)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (卡特亚) |
+| --- | --- | --- | --- |
+| 1 | Nitsa | E → left click ×5 → E | fills the energy first |
+| 2 | Blackbird | E → Q |  |
+| 3 | Akane Rin | E → Q |  |
+| 4 | Daffodill | Q → E |  |
+| 5 | Nitsa | E (Enhanced Skill) ×4 → hold left click → Q | the first press already sets off Nova |
+| 6 | Daffodill | Support Skill (number key while the portrait pulses) | when the Esper Cycle gauge is full |
+| 7 | Akane Rin | Q | second stage of the Ultimate |
+| 8 | Blackbird | left click → E → Q | half of her usual combo, ending with the second stage of the Ultimate |
+| Note |  |  | the second round opens with Daffodill's Skill, then Nitsa's first step; the rest is the same |
+
+### Nitsa, Blackbird, Daffodill/Lacrimosa/Exe, Iroi/Sakiri/Linko/Haniel (梦轩dada)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([梦轩dada](https://www.bilibili.com/video/BV1hTmXzNE4g/)) |
+| --- | --- | --- | --- |
+| 1 | Blackbird | E |  |
+| 2 | Daffodill | E | swapping in sets off Nova |
+| 3 | Iroi | E |  |
+| 4 | Nitsa | E |  |
+| 5 | Blackbird | Q ×2 | both stages of the Ultimate |
+| 6 | Daffodill | Q |  |
+| 7 | Iroi | Q → hold left click | pre-input the held attack; it restores energy to the team |
+| 8 | Nitsa | Q → left click → E → E (Enhanced Skill) ×4 → hold left click | Basic Attacks until the Skill is ready, with dodge counters as needed; hold Basic Attack when Nitsa tilts her head back in slow motion |
+| 9 | Daffodill | Support Skill (number key while the portrait pulses) | sets off Nova |
+| Note |  |  | 21 to 22 s per round, no swap combos needed; then repeat |
+
+|  | 梦轩dada |
+| --- | --- |
+| Reason | At Awakening 0 and with an empty Esper Cycle gauge at the start, only Blackbird, who can set off an Esper Cycle at once, triggers Nitsa's passive buff from the outset; her own multipliers and swap combos are good too. |
+| Reason | The Nova enhancement needs at least one Chaos teammate; if you own Lacrimosa or Exe, either can replace Daffodill for a higher ceiling at a higher cost. |
+| Reason | Support slot: Sakiri is easy to get and buffs more, which suits short bursts; Iroi buffs a little less but heals and restores the team's energy after her Ultimate, for more rounds in the same time. |
+
+### Nitsa, Iroi, Daffodill, Haniel/Sakiri (梦轩dada)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (梦轩dada) |
+| --- | --- | --- | --- |
+| 1 | Nitsa | E |  |
+| 2 | Iroi | E |  |
+| 3 | Daffodill | Q → E |  |
+| 4 | Haniel | Q → E |  |
+| 5 | Daffodill | swap in only | her special entry attack comes out by itself and builds Ultimate energy |
+| 6 | Iroi | Q → hold left click | pre-input the held attack; it restores energy to the team |
+| 7 | Nitsa | Q → left click → E → E (Enhanced Skill) ×4 → hold left click | Basic Attacks until the Skill is ready, with dodge counters as needed; hold Basic Attack when Nitsa tilts her head back in slow motion |
+| 8 | Daffodill | Support Skill (number key while the portrait pulses) | sets off Nova |
+| 9 | Nitsa | left click → E | attack until the Skill is ready |
+| Note |  |  | then repeat from Iroi's Skill |
+
+|  | 梦轩dada |
+| --- | --- |
+| Reason | Haniel in place of Blackbird costs some start-up speed and swap-combo ceiling, but at Awakening 0 with the signature Arc the team still handles Beyond the Rails; where the Esper Cycle gauge starts full, the gap is smaller. |
+
+### Nitsa, Akane Rin/Hathor/Skia, Blackbird, Iroi/Sakiri/Haniel (打游戏的老二)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([打游戏的老二](https://www.bilibili.com/video/BV1NAmdzvEAc/)) |
+| --- | --- | --- | --- |
+| 1 | Nitsa | Q → E → left click ×5 → E → E (Enhanced Skill) ×4 | swap out once all three beads are lit |
+| 2 | Sakiri | E → Q | spends one bead |
+| 3 | Blackbird | E → Q ×2 | spends one bead; no Basic Attacks between the two Ultimate stages, to leave the buff time to the team |
+| 4 | Akane Rin | Support Skill (number key while the portrait pulses) → E → Q → left click → E (Enhanced Skill) → Q | her entry spends the last bead; hold the Skill against groups; keep the attack button held for two Basic Attack strings to fill the bar, then Enhanced Skill and the second Ultimate stage |
+| 5 | Nitsa | Q → E |  |
+| 6 | Akane Rin | Support Skill (number key while the portrait pulses) | one Esper Cycle, to keep Nitsa's buff going |
+| 7 | Nitsa | left click ×5 → E → E (Enhanced Skill) ×4 |  |
+| Note |  |  | for Awakening 0; then repeat from Sakiri |
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Reason | In the creator's tests on a single Lv. 72 boss, with Blackbird and Iroi as the other two members, the team with Akane Rin out-damaged the team with Daffodill whether Nitsa wore Devil's Blood: Curse or Quiet Manor. |
+| Reason | For Beyond the Rails the creator suggests giving Akane Rin a team of her own. |
+
+### Nitsa, Daffodill, Blackbird, Iroi/Sakiri/Haniel (打游戏的老二)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (打游戏的老二) |
+| --- | --- | --- | --- |
+| 1 | Nitsa | Q → E → left click ×5 → E | fill the energy, then swap |
+| 2 | Sakiri | E → Q |  |
+| 3 | Blackbird | E → Q → left click ×3 → E → Q | the two Ultimates are its first and second stage |
+| 4 | Daffodill | Support Skill (number key while the portrait pulses) → Q → E | from the second round, two Basic Attacks first to fill her Ultimate energy; with Youthful Fantasy and Black Tome unlocked, you can also use the Arc Skill (R) |
+| 5 | Nitsa | E (Enhanced Skill) ×4 → hold left click → Q | hold Basic Attack during the last Enhanced Skill; use the Ultimate once the held attack has dealt its damage |
+| 6 | Nitsa | E |  |
+| 7 | Daffodill | swap in only | her special entry attack |
+| 8 | Nitsa | left click ×5 → E |  |
+| 9 | Daffodill | swap in only | the special entry attack again |
+| Note |  |  | for Awakening 0; then repeat from Sakiri |
+
+|  | 打游戏的老二 |
+| --- | --- |
+| Reason | Blackbird is the better fit for now: she sets off an Esper Cycle at once, so Nitsa's buff starts stacking in the opener; without her, parrying red-circle attacks often also solves it. |
+
 ### Nitsa, Lacrimosa/Daffodill, Iroi/Haniel, Sakiri/Blackbird (异环攻略组)
 
 |  | 异环攻略组 |
@@ -331,3 +462,136 @@ sources:
 | Tip | Short of energy? Check that Iroi's charged attack came out, or give Daffodill Mind Royale at max Ascension. |
 | Tip | Without Iroi, use Sakiri and Haniel with some swap combos; it is enough if the Ultimates are ready by the second round. |
 | Tip | With Awakening 1 and Blackbird, play the Awakening 0 rotation, but Nitsa does the four Enhanced Skills and the held attack before the Ultimate. |
+
+## Pulls and Awakenings
+
+| Advice ([卡特亚](https://www.bilibili.com/video/BV1GBmDzKEhc/)) |
+| --- |
+| Between the signature Arc and one Awakening, the creator leans towards the Awakening: Awakening 3 gives about 23% against a single target, and Awakening 1 makes the start much faster. |
+| Awakening order: 1 first; then 2 if you lack a way to pull enemies together, otherwise 3; after that consider 5, whose resistance to interruption during Basic Attacks is handy. |
+
+| Item | Gain (卡特亚) | Conditions |
+| --- | --- | --- |
+| Awakening 1 | +12.77% | counts only the RES reduction; the faster start is not included and is very noticeable in play |
+| Awakening 2 | +6.67% | with the cartridge main stat changed from CRIT Rate to CRIT DMG |
+| Awakening 3 | +23.40% against one target, +11.25% against several | a strong Awakening against a single target |
+| Awakening 4 | +6.04% at 3 stacks, +10.06% at 5 | by how far its DMG bonus has stacked |
+| Resonance 3 | +8.30% | counts only the damage multipliers |
+| Resonance 6 | +18.42% | counts only the 50% CRIT DMG |
+
+## Arcs and cartridges
+
+| Item | Gain ([卡特亚](https://www.bilibili.com/video/BV1GBmDzKEhc/)) | Conditions |
+| --- | --- | --- |
+| e8=Q# | Ascension 2: 107.92%; Ascension 1: 100% | relative expected damage, Ascension 1 e8=Q# counted as 100% |
+| Marching Beyond Time | Ascension 1: 78.12% | relative to Ascension 1 e8=Q#; the best stand-in |
+| Echoes on Hold | Ascension 1: 75.65% (77.66% over the first 20 s) | relative to Ascension 1 e8=Q# |
+| Hethereau's Keeper | Ascension 1: 76.27% against bosses, 70.48% against ordinary enemies | relative to Ascension 1 e8=Q#; the summon's attacks are not counted |
+| Fluff of Fearlessness | Ascension 5: 75.41%; Ascension 3: 74.20%; Ascension 1: 73.00% | relative to Ascension 1 e8=Q#; a paid Circle Bounty Arc |
+| Reality Refuge | Ascension 1: 70.26% | relative to Ascension 1 e8=Q# |
+| The Rain That Shook the World | Ascension 1: 69.99% | relative to Ascension 1 e8=Q#; the effect of Cycle Intensity is not counted |
+| Blow up the Crowd | Ascension 1: 69.63% | relative to Ascension 1 e8=Q# |
+| Day Off | Ascension 1: 67.58% | relative to Ascension 1 e8=Q# |
+| The Forgotten | Ascension 5: 63.18% | relative to Ascension 1 e8=Q#; an A-Class Arc |
+| Your Happiness is Priceless | Ascension 1: 60.63% | relative to Ascension 1 e8=Q# |
+| Time Bandit | Ascension 5: 59.14% | relative to Ascension 1 e8=Q#; an A-Class Arc |
+
+|  | 卡特亚 |
+| --- | --- |
+| Tip | Cartridge set: Quiet Manor or Devil's Blood: Curse. The first lasts only 6 s per stack and is triggered by Basic Attacks, so it tends to drop during the four Skill presses unless you weave Basic Attacks in; the second gives somewhat less total damage but is simpler, and is what the creator plans to use. |
+| Tip | Cartridge main stat: CRIT Rate first. For sub-stats, look for CRIT DMG, CRIT Rate, Universal DMG Bonus and ATK. |
+
+## Playing tips
+
+|  | [卡特亚](https://www.bilibili.com/video/BV1GBmDzKEhc/) |
+| --- | --- |
+| Tip | On-field order: Skill, a full Basic Attack string and Skill to fill the bar; press Skill four more times to light all three beads; hold Basic Attack, then finish with the Ultimate. |
+| Tip | The other style is half off-field: light all three beads with the Skill presses, swap out, let teammates spend them with Support Skills or Skills, then bring Nitsa back for the Ultimate. |
+| Tip | The Ultimate hits hardest when used last, but in content such as Beyond the Rails, where you usually enter with full Ultimate Energy, further attacks overflow it, so opening with Skill and then the Ultimate is also an option. |
+| Tip | Keep setting off Esper Cycles: one that involves Psyche, triggered by a Support Skill, gives Nitsa and the active character a DMG bonus and also deals damage itself. |
+| Tip | With all six Awakenings, consider opening with the Ultimate: you start with stacks, so it gives the CRIT DMG and the Awakening 4 bonus right away. |
+
+## Pulls and Awakenings
+
+| Advice ([梦轩dada](https://www.bilibili.com/video/BV1hTmXzNE4g/)) |
+| --- |
+| Awakening order: one, take 1; two, 1 and 3; three, 1, 3 and 6; four, add 4 (with a CRIT Rate main stat); five, add 2 and change the main stat to CRIT DMG; 5 comes last. |
+
+| Item | Gain (梦轩dada) | Conditions |
+| --- | --- | --- |
+| Awakening 1 | about +9% to +16.7% | figures only; it also starts faster and frees Blackbird for another team |
+| Awakening 2 | about +8% to +10% | on top of Awakenings 1, 3, 4 and 6; change the main stat to CRIT DMG, or CRIT Rate overflows |
+| Awakening 3 | about +19.9% | on top of Awakening 1; clearer against a single target |
+| Awakening 4 | about +7.5% to +12.5% | on top of Awakenings 1, 3 and 6, with a CRIT Rate main stat |
+| Awakening 5 | healing and DEF | mainly some survivability; take it last |
+| Awakening 6 | about +9.8% | on top of Awakenings 1 and 3; more ATK, and harder to interrupt |
+| Resonance 3 | about +27% | you start with 3 stacks of each of the two buffs, so open the first round with the Ultimate or the stacks overflow |
+| Resonance 6 | about +32% | +50% CRIT DMG at 5 stacks, which every round reaches |
+
+## Arcs and cartridges
+
+| Item | Gain ([梦轩dada](https://www.bilibili.com/video/BV1hTmXzNE4g/)) | Conditions |
+| --- | --- | --- |
+| e8=Q# | Ascension 5: about +36.8% over Ascension 1 | with a CRIT DMG cartridge main stat |
+| Blow up the Crowd | about 73.3% of the signature Arc | with a CRIT Rate main stat; a free standard S-Class Arc, but CRIT Rate tops out at about 66% |
+| Fluff of Fearlessness | about 75% of the signature Arc | a paid Circle Bounty Arc; its ATK buff after the Ultimate lasts only 10 s, so uptime is low |
+| Marching Beyond Time | about 83% of the signature Arc | approached only with a rotation built for it: after the first round, using the Skill again removes the buff; not recommended to ordinary players |
+
+|  | 梦轩dada |
+| --- | --- |
+| Tip | Skill levels: unlock both Passives first; then Ultimate and Skill, then Basic Attack, with all three maxed for a finished build; the Support Skill adds little. |
+| Tip | Quiet Manor or Devil's Blood: Curse: at Awakening 0 with the signature Arc they are close, so use whichever has more useful stats; with many Awakenings and Blackbird, Devil's Blood: Curse pulls further ahead. |
+| Tip | Main stat: at Awakening 0 with the signature Arc, usually CRIT Rate, which just reaches the cap on a finished build without overflowing; with Awakening 2, or in content that allows buff potions and divination, change to CRIT DMG. Sub-stats and drives: CRIT Rate, CRIT DMG, universal DMG bonus, ATK%. |
+
+## Playing tips
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1hTmXzNE4g/) |
+| --- | --- |
+| Tip | The Ultimate comes at the start so that its cooldown does not hold you up and energy does not overflow; once the loop is running, it also uses the buffs left from the round before. |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1L1mozREY1/)) |
+| --- |
+| Only three stopping points are recommended, each with the signature Arc: Awakening 0, 1 or 6. The real sweet spot is Awakening 0 with that Arc; stopping at three Awakenings is not recommended. |
+| If Blackbird is free, go straight for Nitsa with the signature Arc; if Blackbird is busy but you have only one working team or none, pulling her is still fine. |
+| On strength alone, pulling her without Blackbird is not really recommended: her priority drops, but not to nothing, since Nitsa is strong in her own right. |
+| She has no dedicated teammate yet: her kit points to a Chaos support, and version 1.6 has none; the creator rates that support as important to her as Blackbird. |
+| With one Awakening: 1 for a quick start in the open world, 2 against groups (it pulls enemies in), 3 against a single target, for about 20%; Awakenings can be swapped at any time. |
+| Why not to stop at three Awakenings: the Resonance they unlock mainly gives a faster start and its figures are not compelling; it paves the way for six, where the ceiling really rises. |
+| Go to six Awakenings with the signature Arc only if you love her or money is no object; otherwise stay at Awakening 0 or 1 with that Arc, and let your resources decide on the first one. |
+
+## Playing tips
+
+|  | [叮咣一顿炫](https://www.bilibili.com/video/BV1L1mozREY1/) |
+| --- | --- |
+| Tip | Play Nitsa as an on-field main DPS; the creator sets the off-field style aside for now, because it adds little. |
+
+## Pulls and Awakenings
+
+| Advice ([打游戏的老二](https://www.bilibili.com/video/BV1NAmdzvEAc/)) |
+| --- |
+| One Awakening: 3 against a single target; against groups, 1 if a teammate can pull enemies in, otherwise 2. Overall priority: 3, 1 and 2 first, then 6, 4 and 5. |
+
+| Item | Gain (打游戏的老二) | Conditions |
+| --- | --- | --- |
+| Awakening 1 | off-field hit 37970→41767; Ultimate 47221→53301; the Ultimate's extra hit 192418→217194 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 3 | off-field hit 37970→56956, plus an extra 20505 against a single target | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 4 | off-field hit 37970→39603; Ultimate 47221→50026; the Ultimate's extra hit 192418→203849 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+| Awakening 6 | last Enhanced Skill 64470→71283; off-field hit 37970→41371; Ultimate 47221→51102; the Ultimate's extra hit 192418→208233 | single critical hits, off-field play with Akane Rin, against Awakening 0 |
+
+## Arcs and cartridges
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1NAmdzvEAc/) |
+| --- | --- |
+| Tip | Skill levels: both Passives first, then Skill and Ultimate; Basic Attack and the Support Skill can wait. |
+| Tip | Use Devil's Blood: Curse if you have it: it tested slightly higher in both teams; a well-rolled Quiet Manor is fine too. |
+| Tip | Main stats as tested: CRIT DMG is highest with Devil's Blood: Curse; with Quiet Manor, CRIT DMG and Mental DMG bonus are close. All compared hits were critical, so CRIT Rate is an option for steadier damage. |
+| Tip | Arcs in the order of the creator's tests: e8=Q#, Marching Beyond Time, Echoes on Hold, Fluff of Fearlessness, The Rain That Shook the World, Hethereau's Keeper, Blow up the Crowd, Reality Refuge, Day Off. Tested with Devil's Blood: Curse, comparing single critical hits of the last Enhanced Skill, the off-field attack, the Ultimate and its extra damage, without the held attack; with a CRIT DMG main stat where the Arc gives CRIT Rate and a CRIT Rate main stat where it gives ATK or CRIT DMG. |
+
+## Playing tips
+
+|  | [打游戏的老二](https://www.bilibili.com/video/BV1NAmdzvEAc/) |
+| --- | --- |
+| Tip | Once in the enhanced state, use the Enhanced Skill three more times to light the three beads and do not swap out before that, or the energy has to be built again; the ordinary Skill at the start can be swapped out of at once. |
+| Tip | What changes with Awakening 1: the Akane Rin team still opens with the Ultimate, then goes straight into the enhanced state; on Nitsa's next entry the Ultimate is slightly short of energy, so use Skill first. The Daffodill team should not open with the Ultimate, or it will not be ready after the held attack of Nitsa's second entry. |
