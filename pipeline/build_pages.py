@@ -207,14 +207,9 @@ def align_dates(rel):
             open(p, 'w', encoding='utf-8').write(date.sub(f'lastVerified: {max(dates)}', md, count=1))
 
 
-def archive_page(rec, chars, lang):
-    lab, slug, v = L[lang], rec['slug'], rec['version']
-    name = chars[slug][lang]
-    titles = {k: L[k]['title'].format(name=chars[slug][k]) for k in LANGS}
-    entries = rec['archive'][lang]
-    who = named(rec, chars, slug)
-    p = PREFIX[lang]
-    src = []
+def text_frontmatter(rec, chars, lang, titles, desc):
+    lab, v = L[lang], rec['version']
+    name, src = chars[rec['slug']][lang], []
     for k in ['en', 'zh-cn', 'ja', 'ko', 'zh-tw']:
         u = rec['sources'][k]
         if 'everness.info' in u:
@@ -222,7 +217,7 @@ def archive_page(rec, chars, lang):
         else:
             src.append((lab['src'].format(v=v, lang=lab['langs'][k]), u))
     fm = ['---', 'title: ' + yaml_str(titles[lang]),
-          'description: ' + yaml_str(lab['description'].format(name=name, n=len(entries), v=v)),
+          'description: ' + yaml_str(desc),
           'aliases:'] + ['  - ' + yaml_str(titles[k]) for k in LANGS if k != lang] + [
           'appliesTo: ' + yaml_str(lab['applies'].format(v=v)),
           'caveat: ' + yaml_str(lab['caveat']),
@@ -232,7 +227,17 @@ def archive_page(rec, chars, lang):
           'sources:']
     for t, u in src:
         fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    fm.append('---')
+    return fm + ['---']
+
+
+def archive_page(rec, chars, lang):
+    lab, slug, v = L[lang], rec['slug'], rec['version']
+    name = chars[slug][lang]
+    titles = {k: L[k]['title'].format(name=chars[slug][k]) for k in LANGS}
+    entries = rec['archive'][lang]
+    who = named(rec, chars, slug)
+    p = PREFIX[lang]
+    fm = text_frontmatter(rec, chars, lang, titles, lab['description'].format(name=name, n=len(entries), v=v))
     rows = [f"| {lab['no']} | {lab['entry']} | {lab['named']} |", '| --- | --- | --- |']
     for i, (e, w) in enumerate(zip(entries, who), 1):
         links = lab['sep'].join(f'[{chars[s][lang]}](/{p}characters/{s}/)' for s in w) or lab['none']
@@ -272,30 +277,12 @@ def voice_names(chars):
 
 
 def voice_page(rec, chars, lang):
-    lab, slug, v = L[lang], rec['slug'], rec['version']
+    lab, slug = L[lang], rec['slug']
     name = chars[slug][lang]
     titles = {k: L[k]['v_title'].format(name=chars[slug][k]) for k in LANGS}
     lines = rec['lines'][lang]
     p = PREFIX[lang]
-    src = []
-    for k in ['en', 'zh-cn', 'ja', 'ko', 'zh-tw']:
-        u = rec['sources'][k]
-        if 'everness.info' in u:
-            src.append((lab['ev'].format(name=name, lang=lab['langs'][k], read=rec['reads'][k]), u))
-        else:
-            src.append((lab['src'].format(v=v, lang=lab['langs'][k]), u))
-    fm = ['---', 'title: ' + yaml_str(titles[lang]),
-          'description: ' + yaml_str(lab['v_desc'].format(name=name, d=len(lines['daily']), b=len(lines['battle']))),
-          'aliases:'] + ['  - ' + yaml_str(titles[k]) for k in LANGS if k != lang] + [
-          'appliesTo: ' + yaml_str(lab['applies'].format(v=v)),
-          'caveat: ' + yaml_str(lab['caveat']),
-          f'lastVerified: {TODAY}',
-          'hideAnswer: true',
-          'sidebar:', '  hidden: true',
-          'sources:']
-    for t, u in src:
-        fm += ['  - title: ' + yaml_str(t), '    url: ' + u]
-    fm.append('---')
+    fm = text_frontmatter(rec, chars, lang, titles, lab['v_desc'].format(name=name, d=len(lines['daily']), b=len(lines['battle'])))
     body = ['']
     who = voice_named(rec, chars, slug)
     if who:
