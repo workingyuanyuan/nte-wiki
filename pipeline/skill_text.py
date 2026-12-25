@@ -68,10 +68,6 @@ def segments(text):
     return [(s, it) for s, it in merged]
 
 
-def tags(text):
-    return {m.group(1) for m in TAG.finditer(text) if m.group(1)}
-
-
 def plain(text):
     # The text without any markup.
     return ''.join(s for s, _ in segments(text))
