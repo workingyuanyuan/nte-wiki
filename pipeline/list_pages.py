@@ -178,8 +178,6 @@ def item_page(rec, kind, lang):
 
 def videos():
     """The guide videos that give gift prices, in the order of records/gift-prices.json."""
-    if not os.path.exists('records/gift-prices.json'):
-        return [], []
     prices = json.load(open('records/gift-prices.json', encoding='utf-8'))['prices']
     srcs = {s['id']: s for s in json.load(open('records/community/sources.json', encoding='utf-8'))['sources']}
     return prices, [srcs[i] for i in dict.fromkeys(p['source'] for p in prices)]
@@ -193,8 +191,6 @@ def prices(lang, lab, rows, chars):
     # Prices rest on one guide video each, so each row carries a footnote to that video at its gift table
     # (../AGENTS.md, Visible page); the section comes after the game data's tables.
     ps, vids = videos()
-    if not ps:
-        return []
     name = {r['id']: r[lang]['name'] for r in rows}
     num = {v['id']: i + 1 for i, v in enumerate(vids)}
     out = ['', '## ' + lab['prices'], '', f"| {lab['name']['gifts']} | {lab['price']} |", '| --- | --- |']
@@ -254,8 +250,6 @@ def achievements_page(rec, lang):
 
 def build_lists():
     path = 'records/lists.json'
-    if not os.path.exists(path):
-        return
     rec = json.load(open(path, encoding='utf-8'))
     for lang in LANGS:
         d = f'{DOCS}/{PREFIX[lang]}items'
@@ -264,8 +258,7 @@ def build_lists():
             write_archive(f'{d}/{kind}.md', item_page(rec, kind, lang))
         write_archive(f'{d}/achievements.md', achievements_page(rec, lang))
         for kind in SECTIONED:
-            if all(k in rec for k, _ in SECTIONED[kind]):
-                write_archive(f'{d}/{kind}.md', sectioned_page(rec, kind, lang))
+            write_archive(f'{d}/{kind}.md', sectioned_page(rec, kind, lang))
     for kind in [*ORDER[:4], 'achievements', *SECTIONED]:
         align_dates(f'items/{kind}.md')
     print(len(ORDER), 'item and achievement lists written per language')
