@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "NTE player guides: teams and builds for 25 characters from 32 Bilibili guide videos."
+description: "NTE player guides: teams and builds for 25 characters from 36 Bilibili guide videos."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,18 +8,26 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server, CN creator test server; 32 Bilibili videos (2026-04-23 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server, CN creator test server; 36 Bilibili videos (2026-04-23 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every team and build is a named creator's recommendation for the version and server the creator played, not game data."
 sources:
   - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-20)"
     url: https://www.bilibili.com/video/BV1rFUWz3EdP/
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
     url: https://www.bilibili.com/video/BV12eUxzRE6z/
+  - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？ (Bilibili, 思考喵星人, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV11JU7zAEbh/
+  - title: "【异环】01主c妮夏空幕选择，实战告诉你结果！ (Bilibili, 睿智的笨猫猫, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1QVUhzyEnx/
   - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学 (Bilibili, 带侠虎, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1P5UezrETP/
   - title: "【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略 (Bilibili, 零号攻略组, 2026-12-18)"
     url: https://www.bilibili.com/video/BV19DUhzJEhW/
+  - title: "【异环】0+1妮夏强度什么水平？实战评测横向对比 (Bilibili, 带侠虎, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1JzmfzqEf6/
+  - title: "【异环】妮夏手法配队详解，爆发主C养成攻略，觉醒\\空幕\\弧盘 (Bilibili, 莫凡的退休生活, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1Wbmfz5Ems/
   - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1wwmQzSEF2/
   - title: "【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感 (Bilibili, 异环攻略组, 2026-12-17)"
@@ -102,8 +110,12 @@ sources:
 | --- | --- | --- | --- | --- | --- |
 | 叮咣一顿炫 | [妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇](https://www.bilibili.com/video/BV1rFUWz3EdP/) | 2026-12-20 | CN server | Version 1.6 | Nitsa |
 | 零号攻略组 | [【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限](https://www.bilibili.com/video/BV12eUxzRE6z/) | 2026-12-20 | CN server | Version 1.6 | Nitsa |
+| 思考喵星人 | [【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？](https://www.bilibili.com/video/BV11JU7zAEbh/) | 2026-12-19 | CN server | Version 1.6 | Nitsa |
+| 睿智的笨猫猫 | [【异环】01主c妮夏空幕选择，实战告诉你结果！](https://www.bilibili.com/video/BV1QVUhzyEnx/) | 2026-12-18 | CN server | Version 1.6 | Nitsa |
 | 带侠虎 | [【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学](https://www.bilibili.com/video/BV1P5UezrETP/) | 2026-12-18 | CN server | Version 1.6 | Nitsa |
 | 零号攻略组 | [【异环】伊洛伊复刻还值得抽吗？抽取建议、养成配队及两套轮椅手法全攻略](https://www.bilibili.com/video/BV19DUhzJEhW/) | 2026-12-18 | CN server | Version 1.6 | Iroi |
+| 带侠虎 | [【异环】0+1妮夏强度什么水平？实战评测横向对比](https://www.bilibili.com/video/BV1JzmfzqEf6/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
+| 莫凡的退休生活 | [【异环】妮夏手法配队详解，爆发主C养成攻略，觉醒\空幕\弧盘](https://www.bilibili.com/video/BV1Wbmfz5Ems/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
 | 叫我棉被, 零号攻略组 | [【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
 | 异环攻略组 | [【异环】首位双玩法限定主C！妮夏角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战教学/都市好感](https://www.bilibili.com/video/BV1t5mRzMEnh/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
 | 思考喵星人 | [【异环1.6】妮夏实战攻略丨无需合轴，极致20s轮椅循环！0+1完整配队/1+1无黑羽阵容搭配&养成配装推荐](https://www.bilibili.com/video/BV14LmRzqEro/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |

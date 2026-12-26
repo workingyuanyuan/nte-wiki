@@ -2,6 +2,17 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-27: unattended guide watch, four more version 1.6 Nitsa guides taken
+
+- 53 claims, written by Claude Opus 5.6: 思考喵星人 (`BV11JU7zAEbh`, 4), 睿智的笨猫猫 (`BV1QVUhzyEnx`, 11), 带侠虎 (`BV1JzmfzqEf6`, 8) and 莫凡的退休生活 (`BV1Wbmfz5Ems`, 30). Read from burned-in captions (OCR), frames, pinned comments and the creators' replies; one passage of 莫凡 without captions by speech recognition.
+- First check, a draft of 52: Gemini Neon (high, through agy) on every claim against video, captions and comments; for part 1 of 睿智的笨猫猫 it had captions and sound, not the picture. 44 right, 8 to fix (missing test conditions, one Skill press of Daffodill, a fixed place that is free, the version to wait for). One of its points was not taken: it wanted the creator's spelling 换影移行 in place of the game's 幻影移行. A 53rd claim added from two replies.
+- Second check: Gemini Neon (high) on 18 claims (the rotations and those from replies or with test conditions), 15 right, 3 to fix (the test team, the signature Arc at six Awakenings); Gemini Helium (high) compared the five languages of all 53 and named wording in 18, of which most was taken. Kept: beads / 豆 / 콩 and 争锋赏宴, the section's fixed words.
+- Third check: Gemini Neon (high) on the 19 claims reworded since, 16 right, 3 with a wording to fix (sub-stats in Chinese; Awakening 1 as an unlocked one), fixed by the writer and not checked again.
+- Two candidates held (teams for three-line 轨外之境 across the roster). Seven wait, over the limit of four a run.
+- Tools: Codex could not start (read-only file system).
+- The English Nitsa page then failed the 5,000-character limit: every heading stands twice above the answer. Three reasons (带侠虎 at 55 and 149, 莫凡 at 274) left their own team headings for `play` and for 莫凡's main team; 带侠虎's two now name the team, its Awakenings and the stage, taken from his checked team notes. That wording was not checked again by a second model. The answer now starts at about character 4,850, so the next Nitsa guide needs a change to the contents list or to the page script first.
+- Prose ledger: 299 units read by Claude Sonnet (`claude -p`); 8 flagged for naming no source (带侠虎's two reasons in four languages) and accepted, because the table header names and links him.
+
 ## 2026-12-26: unattended guide watch, four more version 1.6 Nitsa guides taken
 
 - 29 claims, written by Claude Opus 5.6: 叮咣一顿炫 (`BV1HLmZzNEsn`, 6, and `BV1rFUWz3EdP`, 4), 思考喵星人 (`BV1idm9znEBF`, 10, five of them from the creator's replies) and 带侠虎 (`BV1P5UezrETP`, 9). Read from burned-in captions (OCR), frames and replies; Gemini Neon (high) listed the actions of the two rotation videos independently.

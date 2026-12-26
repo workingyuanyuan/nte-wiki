@@ -1081,6 +1081,24 @@
    "creator": "",
    "title": "",
    "reason": "Not a guide: opening the version 1.6 blind boxes; no advice for a team, build or rotation"
+  },
+  {
+   "id": "BV18USYzpEVu",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 06:43",
+   "creator": "思考喵星人",
+   "title": "【异环】三路轨外丨配队思路/实战演示（下饭级）安魂曲表演惊天空大！",
+   "reason": "Roster-wide team recommendations for one mode (three-line 轨外之境, version 1.6); build_community.py renders only single-character guides",
+   "held": true
+  },
+  {
+   "id": "BV1AWSYz6E8v",
+   "published": "2026-12-25",
+   "decided": "2026-12-27 06:43",
+   "creator": "带侠虎",
+   "title": "【异环】三路深渊更新后更简单了还多100环石，配队分路攻略",
+   "reason": "Roster-wide team recommendations for one mode (three-line 轨外之境, version 1.6); build_community.py renders only single-character guides",
+   "held": true
   }
  ]
 }

@@ -9,10 +9,18 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 28편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26 확인)"
-lastVerified: 2026-12-26
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 32편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27 확인)"
+lastVerified: 2026-12-27
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
+  - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？ (Bilibili, 思考喵星人, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV11JU7zAEbh/
+  - title: "【异环】01主c妮夏空幕选择，实战告诉你结果！ (Bilibili, 睿智的笨猫猫, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1QVUhzyEnx/
+  - title: "【异环】0+1妮夏强度什么水平？实战评测横向对比 (Bilibili, 带侠虎, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1JzmfzqEf6/
+  - title: "【异环】妮夏手法配队详解，爆发主C养成攻略，觉醒\\空幕\\弧盘 (Bilibili, 莫凡的退休生活, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1Wbmfz5Ems/
   - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-20)"
     url: https://www.bilibili.com/video/BV1rFUWz3EdP/
   - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学 (Bilibili, 带侠虎, 2026-12-18)"
@@ -81,10 +89,18 @@ sources:
 | --- | --- | --- |
 | 파티 | [니샤](/ko/characters/nitsa/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) | 레이븐과 일로이 없이, 한정 S급 동료도 없다. 제작자는 이 파티로 「궤도 너머」 12층을 플레이한다. 자리 순서는 니샤, 다포딜, 사키리, 하니엘 |
 
+| [思考喵星人, 니샤 공략](https://www.bilibili.com/video/BV11JU7zAEbh/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [일로이](/ko/characters/iroi/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) | 각성 1과 전용 아크의 표준 파티. 자리 순서는 일로이, 레이븐, 다포딜, 니샤 |
+
 | [带侠虎, 니샤 공략](https://www.bilibili.com/video/BV1P5UezrETP/) | 멤버 | 비고 |
 | --- | --- | --- |
 | 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 각성 0과 전용 아크 기준 |
 | 파티 | [니샤](/ko/characters/nitsa/) + [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 레이븐이 없거나 다른 파티에 있을 때. 조금 느리지만 쓸 수 있고 조작은 비슷하다 |
+
+| [睿智的笨猫猫, 니샤 공략](https://www.bilibili.com/video/BV1QVUhzyEnx/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) + [사키리](/ko/characters/sakiri/) | 니샤와 레이븐 모두 각성 0에 전용 아크. 제작자가 카트리지 테스트에 쓴 파티 |
 
 | [叫我棉被, 零号攻略组, 니샤 공략](https://www.bilibili.com/video/BV1wwmQzSEF2/) | 멤버 | 비고 |
 | --- | --- | --- |
@@ -115,6 +131,16 @@ sources:
 | --- | --- | --- |
 | 파티 | [니샤](/ko/characters/nitsa/) + [아카네 린](/ko/characters/akane-rin/) 또는 [하토르](/ko/characters/hathor/) 또는 [스키아](/ko/characters/skia/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 스테인 파티로, 니샤는 오프필드에서 혼 피해를 낸다. 상속성 자리는 아카네 린이 가장 강하고 다른 캐릭터는 크게 떨어진다 |
 | 파티 | [니샤](/ko/characters/nitsa/) + [다포딜](/ko/characters/daffodill/) + [레이븐](/ko/characters/blackbird/) + [일로이](/ko/characters/iroi/) 또는 [사키리](/ko/characters/sakiri/) 또는 [하니엘](/ko/characters/haniel/) | 노바 파티로, 니샤가 필드에서 정신 피해를 낸다 |
+
+| [带侠虎, 니샤 공략](https://www.bilibili.com/video/BV1JzmfzqEf6/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 니샤와 레이븐 모두 각성 0에 전용 아크 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [하니엘](/ko/characters/haniel/) + [사키리](/ko/characters/sakiri/) + [다포딜](/ko/characters/daffodill/) | 저비용 파티. 니샤는 각성 0에 전용 아크, 동료는 거의 모두 무료 캐릭터 |
+
+| [莫凡的退休生活, 니샤 공략](https://www.bilibili.com/video/BV1Wbmfz5Ems/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [니샤](/ko/characters/nitsa/) + [레이븐](/ko/characters/blackbird/) + [다포딜](/ko/characters/daffodill/) 또는 [라크리모사](/ko/characters/lacrimosa/) 또는 [Exe](/ko/characters/exe/) + [사키리](/ko/characters/sakiri/) 또는 [일로이](/ko/characters/iroi/) 또는 [엘림](/ko/characters/elyms/) 또는 [링코](/ko/characters/linko/) | 니샤, 레이븐에 암속성 캐릭터 한 명, 마지막 자리는 버프를 주는 서포터 아무나. 링코는 다른 캐릭터가 없을 때의 선택 |
+| 파티 | [니샤](/ko/characters/nitsa/) + [라크리모사](/ko/characters/lacrimosa/) + [사키리](/ko/characters/sakiri/) 또는 [링코](/ko/characters/linko/) 또는 [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) | 레이븐이 없을 때의 파티. 라크리모사에게 각성 6이 필요하다. 나머지 두 자리는 버프 서포터로, 화면의 예시는 사키리와 일로이다 |
 
 ## Exe
 
