@@ -9,10 +9,22 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 26 Bilibili videos (2026-04-28 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 32 Bilibili videos (2026-04-28 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
+  - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？ (Bilibili, 思考喵星人, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV11JU7zAEbh/
+  - title: "【异环】01主c妮夏空幕选择，实战告诉你结果！ (Bilibili, 睿智的笨猫猫, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1QVUhzyEnx/
+  - title: "【异环】0+1妮夏强度什么水平？实战评测横向对比 (Bilibili, 带侠虎, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1JzmfzqEf6/
+  - title: "【异环】妮夏手法配队详解，爆发主C养成攻略，觉醒\\空幕\\弧盘 (Bilibili, 莫凡的退休生活, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1Wbmfz5Ems/
+  - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-20)"
+    url: https://www.bilibili.com/video/BV1rFUWz3EdP/
+  - title: "【异环】无需小作文！实战解析0+1妮夏配队连招攻略教学 (Bilibili, 带侠虎, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1P5UezrETP/
   - title: "【异环】妮夏进阶合轴教学！普攻预输入，提升伤害上限 (Bilibili, 零号攻略组, 2026-12-20)"
     url: https://www.bilibili.com/video/BV12eUxzRE6z/
   - title: "【异环】妮夏全攻略！前后台双修黯星大C，配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-12-17)"
@@ -73,6 +85,23 @@ sources:
 | --- | --- |
 | Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) |
 
+| [叮咣一顿炫, Nitsa guide](https://www.bilibili.com/video/BV1rFUWz3EdP/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) + [Haniel](/characters/haniel/) | without Blackbird and Iroi, no limited S-Class teammate; the creator plays floor 12 of Beyond the Rails with it. Slot order Nitsa, Daffodill, Sakiri, Haniel |
+
+| [思考喵星人, Nitsa guide](https://www.bilibili.com/video/BV11JU7zAEbh/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Iroi](/characters/iroi/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) | the standard team for Awakening 1 with the signature Arc; slot order Iroi, Blackbird, Daffodill, Nitsa |
+
+| [带侠虎, Nitsa guide](https://www.bilibili.com/video/BV1P5UezrETP/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | for Awakening 0 with the signature Arc |
+| Team | [Nitsa](/characters/nitsa/) + [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | without Blackbird, or with Blackbird in another team; slower but workable, played in much the same way |
+
+| [睿智的笨猫猫, Nitsa guide](https://www.bilibili.com/video/BV1QVUhzyEnx/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) | Nitsa and Blackbird both at Awakening 0 with the signature Arc; the creator's team for the cartridge tests |
+
 | [叫我棉被, 零号攻略组, Nitsa guide](https://www.bilibili.com/video/BV1wwmQzSEF2/) | Members | Note |
 | --- | --- | --- |
 | Nova team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) + [Sakiri](/characters/sakiri/) | first choice |
@@ -102,6 +131,16 @@ sources:
 | --- | --- | --- |
 | Team | [Nitsa](/characters/nitsa/) + [Akane Rin](/characters/akane-rin/) or [Hathor](/characters/hathor/) or [Skia](/characters/skia/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | a Stain team with Nitsa played off-field for Psyche damage; Akane Rin is by far the best Lakshana pick |
 | Team | [Nitsa](/characters/nitsa/) + [Daffodill](/characters/daffodill/) + [Blackbird](/characters/blackbird/) + [Iroi](/characters/iroi/) or [Sakiri](/characters/sakiri/) or [Haniel](/characters/haniel/) | a Nova team with Nitsa on the field for Mental damage |
+
+| [带侠虎, Nitsa guide](https://www.bilibili.com/video/BV1JzmfzqEf6/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | Nitsa and Blackbird both at Awakening 0 with the signature Arc |
+| Team | [Nitsa](/characters/nitsa/) + [Haniel](/characters/haniel/) + [Sakiri](/characters/sakiri/) + [Daffodill](/characters/daffodill/) | a low-cost team: Nitsa at Awakening 0 with the signature Arc, teammates nearly all free characters |
+
+| [莫凡的退休生活, Nitsa guide](https://www.bilibili.com/video/BV1Wbmfz5Ems/) | Members | Note |
+| --- | --- | --- |
+| Team | [Nitsa](/characters/nitsa/) + [Blackbird](/characters/blackbird/) + [Daffodill](/characters/daffodill/) or [Lacrimosa](/characters/lacrimosa/) or [Exe](/characters/exe/) + [Sakiri](/characters/sakiri/) or [Iroi](/characters/iroi/) or [Elyms](/characters/elyms/) or [Linko](/characters/linko/) | Nitsa, Blackbird and a Chaos character, with any buffer in the last slot; Linko is the pick when none of the others is available |
+| Team | [Nitsa](/characters/nitsa/) + [Lacrimosa](/characters/lacrimosa/) + [Sakiri](/characters/sakiri/) or [Linko](/characters/linko/) or [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) | for players without Blackbird; Lacrimosa needs Awakening 6, and the last two slots are buffers, shown on screen with Sakiri and Iroi |
 
 ## Exe
 

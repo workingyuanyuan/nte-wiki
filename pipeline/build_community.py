@@ -622,6 +622,8 @@ def main():
                         fill(c[key][lang], lang)
                 for st in c.get('steps', []):
                     slug_of(st['who'])
+                    if 'before_keys' in st and set(st['before_keys']) != set(TEXT_LANGS):
+                        raise SystemExit(f'before_keys needs {TEXT_LANGS}: {st}')
                     acts(st['do'], lang)
                     if 'note' in st:
                         fill(st['note'][lang], lang)
@@ -862,7 +864,13 @@ def main():
             def steps_table(c, src, lead=''):
                 """One rotation, a row per step: whom to switch to, the default PC keys, and when."""
                 k = KEYS[lang]
-                rows = [[i, plain(slug_of(st['who'])), press(st['do'], lang), fill(st['note'][lang], lang) if 'note' in st else '']
+                def step_keys(st):
+                    keys = press(st['do'], lang)
+                    if 'before_keys' in st:
+                        return st['before_keys'][lang] + ' → ' + keys
+                    return keys
+
+                rows = [[i, plain(slug_of(st['who'])), step_keys(st), fill(st['note'][lang], lang) if 'note' in st else '']
                         for i, st in enumerate(c['steps'], 1)]
                 if lead:
                     rows.insert(0, [t['note'], '', '', lead])
