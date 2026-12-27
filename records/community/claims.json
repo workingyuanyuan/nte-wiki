@@ -25069,7 +25069,7 @@
     },
     {
      "who": "妮夏",
-     "do": "强化技能*4>长按普攻>大招>普攻*2",
+     "do": "技能>强化技能*3>长按普攻>大招>普攻*2",
      "note": {
       "zh-tw": "按到三顆豆子全亮，再長按普攻；豆子消失後開大",
       "en": "press until all three beads are lit, then hold Basic Attack; Ultimate once the beads are gone",
@@ -25105,7 +25105,7 @@
    "topic": "team:@0",
    "text": {
     "zh-tw": "不必追求每一輪都放隊友的大招。",
-    "en": "Do not try to fit the teammates' Ultimates into every round.",
+    "en": "The creator sees no need to fit the teammates' Ultimates into every round.",
     "ja": "味方のEXレール終結を毎周撃とうとしなくてよい。",
     "ko": "동료의 울티메이트를 매 바퀴 쓰려고 애쓸 필요는 없다.",
     "zh-cn": "不必追求每一轮都放队友的大招。"
@@ -25118,7 +25118,7 @@
    "topic": "team:@0",
    "text": {
     "zh-tw": "觸發黯星後就切回{char:妮夏}，因為她的普通攻擊既累積能量，也縮短技能冷卻。",
-    "en": "Swap back to {char:妮夏} right after Nova, because her Basic Attacks both build the energy and shorten the Skill's cooldown.",
+    "en": "The creator recommends swapping back to {char:妮夏} right after Nova, because her Basic Attacks both build the energy and shorten the Skill's cooldown.",
     "ja": "暗星を起こしたら{char:妮夏}に戻す。通常攻撃でエネルギーが溜まり、スキルのクールダウンも縮むため。",
     "ko": "노바를 일으킨 뒤 바로 {char:妮夏}로 돌아온다. 일반 공격이 에너지를 쌓고 바이레일 스킬의 쿨타임도 줄이기 때문이다.",
     "zh-cn": "触发黯星后就切回{char:妮夏}，因为她的普通攻击既累积能量，也缩短技能冷却。"
@@ -25154,7 +25154,7 @@
    "at": 62,
    "text": {
     "zh-tw": "爭鋒賞宴這類開場環合值就滿的內容，不是非帶{char:黑羽}不可。",
-    "en": "In content that starts with a full Esper Cycle gauge, such as 争锋赏宴, {char:黑羽} is not a must.",
+    "en": "In content that starts with a full Esper Cycle gauge, such as Hunter's Crucible, {char:黑羽} is not a must.",
     "ja": "争鋒賞宴のように連環値が満タンで始まるコンテンツでは、{char:黑羽}は必須ではない。",
     "ko": "쟁봉상연처럼 사이클 게이지가 가득 찬 채로 시작하는 콘텐츠에서는 {char:黑羽}가 필수가 아니다.",
     "zh-cn": "争锋赏宴这类开场环合值就满的内容，不是非带{char:黑羽}不可。"
@@ -25165,11 +25165,11 @@
    "kind": "pull",
    "at": 70,
    "text": {
-    "zh-tw": "沒有{char:黑羽}或{char:黑羽}被別隊占用時，覺醒 1 最優先：隊友上完增益後，{char:妮夏}進場直接打 4 次強化技能與長按普攻，第一輪的大招放到最後，就能盡量不掉隊友的增益，並疊滿 3 層「煥然的決心」；搭配{char:伊洛伊}全隊回能，一輪可以壓到 20 秒。",
-    "en": "Without {char:黑羽}, or with {char:黑羽} busy in another team, Awakening 1 comes first: once the teammates have given their buffs, {char:妮夏} enters with four Enhanced Skills and the held attack and saves the first Ultimate for last, which keeps as much of the buffs as possible and gives 3 stacks of Renewed Resolve; with {char:伊洛伊} restoring the team's energy, a round can be cut to 20 s.",
-    "ja": "{char:黑羽}がいない、または別の編成で使っているなら覚醒1が最優先。味方がバフをかけた後、{char:妮夏}は入場してすぐ強化スキル4回と長押し攻撃を行い、1周目のEXレール終結を最後に回す。味方のバフをなるべく切らさず「新たな決意」を3スタック溜められる。{char:伊洛伊}がチーム全体のエネルギーを回復すれば、1周を20秒まで縮められる。",
-    "ko": "{char:黑羽}가 없거나 다른 파티에서 쓰고 있다면 각성 1이 최우선이다. 동료가 버프를 건 뒤 {char:妮夏}가 들어오자마자 강화 스킬 4회와 길게 누르기 공격을 하고 첫 바퀴의 울티메이트를 마지막으로 미루면, 동료의 버프를 최대한 유지하면서 「새로운 결심」 3중첩을 채울 수 있다. {char:伊洛伊}가 파티 전체의 에너지를 회복해 주면 한 바퀴를 20초까지 줄일 수 있다.",
-    "zh-cn": "没有{char:黑羽}或{char:黑羽}被别队占用时，觉醒 1 最优先：队友上完增益后，{char:妮夏}进场直接打 4 次强化技能与长按普攻，第一轮的大招放到最后，就能尽量不掉队友的增益，并叠满 3 层「焕然的决心」；搭配{char:伊洛伊}全队回能，一轮可以压到 20 秒。"
+    "zh-tw": "沒有{char:黑羽}或{char:黑羽}被別隊占用時，覺醒 1 最優先：隊友上完增益後，{char:妮夏}進場直接打 1 次技能進入超共感，再打 3 次強化技能與長按普攻，第一輪的大招放到最後，就能盡量不掉隊友的增益，並疊滿 3 層「煥然的決心」；搭配{char:伊洛伊}全隊回能，一輪可以壓到 20 秒。",
+    "en": "Without {char:黑羽}, or with {char:黑羽} busy in another team, Awakening 1 comes first: once the teammates have given their buffs, {char:妮夏} uses one Skill on entry to activate the enhanced state, three Enhanced Skills and the held attack and saves the first Ultimate for last, which keeps as much of the buffs as possible and gives 3 stacks of Renewed Resolve; with {char:伊洛伊} restoring the team's energy, a round can be cut to 20 s.",
+    "ja": "{char:黑羽}がいない、または別の編成で使っているなら覚醒1が最優先。味方がバフをかけた後、{char:妮夏}は入場してすぐスキル1回で強化状態に入り、強化スキル3回と長押し攻撃を行い、1周目のEXレール終結を最後に回す。味方のバフをなるべく切らさず「新たな決意」を3スタック溜められる。{char:伊洛伊}がチーム全体のエネルギーを回復すれば、1周を20秒まで縮められる。",
+    "ko": "{char:黑羽}가 없거나 다른 파티에서 쓰고 있다면 각성 1이 최우선이다. 동료가 버프를 건 뒤 {char:妮夏}가 들어오자마자 스킬 1회로 강화 상태에 진입한 뒤 강화 스킬 3회와 길게 누르기 공격을 하고 첫 바퀴의 울티메이트를 마지막으로 미루면, 동료의 버프를 최대한 유지하면서 「새로운 결심」 3중첩을 채울 수 있다. {char:伊洛伊}가 파티 전체의 에너지를 회복해 주면 한 바퀴를 20초까지 줄일 수 있다.",
+    "zh-cn": "没有{char:黑羽}或{char:黑羽}被别队占用时，觉醒 1 最优先：队友上完增益后，{char:妮夏}进场直接打 1 次技能进入超共感，再打 3 次强化技能与长按普攻，第一轮的大招放到最后，就能尽量不掉队友的增益，并叠满 3 层「焕然的决心」；搭配{char:伊洛伊}全队回能，一轮可以压到 20 秒。"
    }
   },
   {
@@ -25178,7 +25178,7 @@
    "at": 115,
    "text": {
     "zh-tw": "條件允許時，1 覺醒加專屬弧盤的性價比最高。",
-    "en": "If you can afford it, Awakening 1 with the signature Arc is the best value.",
+    "en": "For players with the budget, the creator thinks Awakening 1 with the signature Arc is the best value.",
     "ja": "余裕があれば、覚醒1と専用弧盤が最もコストパフォーマンスがよい。",
     "ko": "여건이 된다면 각성 1에 전용 아크가 가성비가 가장 좋다.",
     "zh-cn": "条件允许时，1 觉醒加专属弧盘的性价比最高。"
@@ -25189,11 +25189,11 @@
    "kind": "pull",
    "reply": 327279645888,
    "text": {
-    "zh-tw": "0 覺醒加專屬弧盤需要{char:黑羽}；如果{char:黑羽}與暗屬性隊友都沒有，體驗會很差。",
-    "en": "Awakening 0 with the signature Arc needs {char:黑羽}; with neither {char:黑羽} nor a Chaos teammate it plays very poorly.",
-    "ja": "覚醒0と専用弧盤では{char:黑羽}が必要。{char:黑羽}も闇属性の味方もいなければ、使用感はかなり悪い。",
-    "ko": "각성 0에 전용 아크라면 {char:黑羽}가 필요하다. {char:黑羽}도 암속성 동료도 없으면 체감이 매우 나쁘다.",
-    "zh-cn": "0 觉醒加专属弧盘需要{char:黑羽}；如果{char:黑羽}与暗属性队友都没有，体验会很差。"
+    "zh-tw": "創作者特別不建議 0 覺醒加專屬弧盤的{char:妮夏}在既沒有{char:黑羽}也沒有暗屬性隊友的隊伍中出戰。",
+    "en": "The creator finds Awakening 0 with the signature Arc particularly uncomfortable when the team lacks both {char:黑羽} and a Chaos teammate.",
+    "ja": "覚醒0で専用弧盤を使う場合、{char:黑羽}も闇属性の味方もいない編成は特に使いにくいという。",
+    "ko": "각성 0에 전용 아크를 쓸 때 {char:黑羽}와 암속성 동료가 모두 없으면 특히 불편하다고 평가한다.",
+    "zh-cn": "创作者特别不建议 0 觉醒加专属弧盘的{char:妮夏}在既没有{char:黑羽}也没有暗属性队友的队伍中出战。"
    }
   },
   {
@@ -25314,7 +25314,7 @@
    "steps": [
     {
      "who": "妮夏",
-     "do": "技能>普攻>技能>强化技能*4",
+     "do": "技能>普攻>技能>技能>强化技能*3",
      "note": {
       "zh-tw": "技能與普攻交替，打滿能量條後按 4 次技能：第一次進入強化狀態，後三次各點亮一顆豆子；不要長按普攻",
       "en": "alternate Skill and Basic Attacks until the energy bar is full, then press Skill four times: the first enters the enhanced state, the next three light one bead each; do not hold Basic Attack",
@@ -25340,18 +25340,25 @@
     },
     {
      "who": "黑羽",
-     "do": "大招*2",
-     "note": {
-      "zh-tw": "兩段都放；此時豆子剛好用完，{char:妮夏}的層數到 3",
-      "en": "use both stages; the beads are now spent and {char:妮夏} has 3 stacks",
-      "ja": "2段とも使う。ここで豆を使い切り、{char:妮夏}のスタックが3になる",
-      "ko": "두 단을 모두 쓴다. 이때 콩을 다 써 {char:妮夏}의 중첩이 3이 된다",
-      "zh-cn": "两段都放；此时豆子刚好用完，{char:妮夏}的层数到 3"
-     }
+     "do": "大招*2"
     },
     {
      "who": "妮夏",
-     "do": "大招>技能"
+     "do": "大招>技能",
+     "note": {
+      "en": "The two Ultimates alone cannot spend the third bead. For 3 stacks before Q, a teammate must spend the last bead with a Redirect Skill (E) or Support Skill (number key while the portrait pulses) while {char:妮夏} is off field.",
+      "zh-tw": "光靠前兩位隊友的大招無法消耗第三顆豆子。要在 Q 前疊滿 3 層，須趁{char:妮夏}在後臺時，由隊友用變軌技能（E）或援護技（頭像律動時按數字鍵）消耗最後一顆。",
+      "zh-cn": "光靠前两位队友的大招无法消耗第三颗豆子。要在 Q 前叠满 3 层，须趁{char:妮夏}在后台时，由队友用变轨技能（E）或援护技（头像律动时按数字键）消耗最后一颗。",
+      "ja": "直前の味方2人のEXレール終結だけでは3つ目の豆を消費できない。Qの前に3スタックにするには、{char:妮夏}が控えにいる間に味方がバイレールスキル（E）かサポートスキル（アイコンの点滅中に数字キー）で最後の豆を消費する必要がある。",
+      "ko": "앞선 두 동료의 울티메이트만으로는 세 번째 콩을 소모할 수 없다. Q 전에 3중첩에 도달하려면 {char:妮夏}가 대기 중일 때 동료가 바이레일 스킬(E)이나 서포트 스킬(프로필이 진동할 때 숫자 키)로 마지막 콩을 소모해야 한다."
+     },
+     "before_keys": {
+      "en": "For 3 stacks, if a bead remains: teammate E or Support Skill → switch to Nitsa",
+      "zh-tw": "若剩一顆豆子且要疊滿 3 層：隊友 E 或援護技 → 切回妮夏",
+      "zh-cn": "若剩一颗豆子且要叠满 3 层：队友 E 或援护技 → 切回妮夏",
+      "ja": "豆が1つ残り3スタックにする場合：味方のEかサポートスキル → ニーシャに交代",
+      "ko": "콩이 하나 남아 3중첩을 채우려면 동료의 E 또는 서포트 스킬 → 니샤로 교체"
+     }
     },
     {
      "who": "达芙蒂尔",
@@ -25419,7 +25426,7 @@
    "topic": "build",
    "text": {
     "zh-tw": "卡帶用{cart:恶魔之血：诅咒}：{char:妮夏}的心靈傷害與魂傷害大約各半，它的四件套對兩種都有效，{cart:静谧山庄}只加心靈傷害。四件套對帶黯星的敵人加成更高，而{char:妮夏}自身的技能機制很容易替敵人掛上黯星，不帶{char:黑羽}也吃得到。",
-    "en": "Wear {cart:恶魔之血：诅咒}: {char:妮夏}'s damage is about half Mental and half Psyche, and its 4-piece effect raises both, while {cart:静谧山庄} raises only Mental DMG. The 4-piece bonus is higher against enemies with Nova, which {char:妮夏}'s own kit easily puts on them, so you get it even without {char:黑羽}.",
+    "en": "The creator recommends {cart:恶魔之血：诅咒}: {char:妮夏}'s damage is about half Mental and half Psyche, and its 4-piece effect raises both, while {cart:静谧山庄} raises only Mental DMG. The 4-piece bonus is higher against enemies with Nova, which {char:妮夏}'s own kit easily puts on them, so it applies even without {char:黑羽}.",
     "ja": "カートリッジは{cart:恶魔之血：诅咒}。{char:妮夏}のダメージは精神と魂がおよそ半々で、4セット効果は両方に効くが、{cart:静谧山庄}は精神ダメージしか上げない。4セット効果は暗星状態の敵にはさらに高くなり、{char:妮夏}は自身の仕組みで敵に暗星を付けやすいため、{char:黑羽}がいなくても得られる。",
     "ko": "카트리지는 {cart:恶魔之血：诅咒}를 쓴다. {char:妮夏}의 피해는 정신과 혼이 대략 반반이고, 이 세트의 4세트 효과는 둘 다 올리지만 {cart:静谧山庄}은 정신 피해만 올린다. 4세트 효과는 노바 상태의 적에게 더 높은데, {char:妮夏}는 자체 메커니즘으로 적에게 노바를 쉽게 걸기 때문에 {char:黑羽}가 없어도 받을 수 있다.",
     "zh-cn": "卡带用{cart:恶魔之血：诅咒}：{char:妮夏}的心灵伤害与魂伤害大约各半，它的四件套对两种都有效，{cart:静谧山庄}只加心灵伤害。四件套对带黯星的敌人加成更高，而{char:妮夏}自身的技能机制很容易替敌人挂上黯星，不带{char:黑羽}也吃得到。"
@@ -25432,7 +25439,7 @@
    "topic": "build",
    "text": {
     "zh-tw": "主詞條優先考慮暴擊傷害，但要看暴擊率有沒有堆滿、哪一張副詞條好：不能用藥的內容，創作者戴暴擊率那張，輸出較穩；爭鋒賞宴能用暴擊率藥，就用暴擊傷害。覺醒 2 加 12% 暴擊率，點了之後更適合暴擊傷害。",
-    "en": "Put CRIT DMG first for the main stat, but look at whether CRIT Rate is full and which cartridge has the better sub-stats: where consumables are not allowed, the creator wears the CRIT Rate one for steadier damage; in 争锋赏宴, where a CRIT Rate consumable can be used, CRIT DMG. Awakening 2 adds 12% CRIT Rate, so CRIT DMG fits even better once it is unlocked.",
+    "en": "The creator prefers CRIT DMG as the main stat but weighs whether CRIT Rate is full and which cartridge has the better sub-stats: where consumables are not allowed, the creator wears the CRIT Rate one for steadier damage; in Hunter's Crucible, where a CRIT Rate consumable can be used, CRIT DMG. Awakening 2 adds 12% CRIT Rate, so CRIT DMG fits even better once it is unlocked.",
     "ja": "メインステータスはクリティカルダメージを優先するが、クリティカル率が足りているかと、どのカートリッジのサブステータスがよいかも見る。薬を使えないコンテンツでは、投稿者はダメージが安定するクリティカル率の方を着け、クリティカル率の薬を使える争鋒賞宴ではクリティカルダメージにする。覚醒2でクリティカル率が12%上がるので、解放後はさらにクリティカルダメージが合う。",
     "ko": "주 옵션은 치명 피해를 우선하되, 치명 확률을 다 채웠는지와 어느 카트리지의 부옵션이 좋은지도 본다. 약을 쓸 수 없는 콘텐츠에서는 제작자가 피해가 안정적인 치명 확률 쪽을 끼고, 치명 확률 약을 쓸 수 있는 쟁봉상연에서는 치명 피해를 쓴다. 각성 2가 치명 확률을 12% 올리므로 열고 나면 치명 피해가 더 잘 맞는다.",
     "zh-cn": "主词条优先考虑暴击伤害，但要看暴击率有没有堆满、哪一张副词条好：不能用药的内容，创作者戴暴击率那张，输出较稳；争锋赏宴能用暴击率药，就用暴击伤害。觉醒 2 加 12% 暴击率，点了之后更适合暴击伤害。"
@@ -25445,7 +25452,7 @@
    "topic": "play",
    "text": {
     "zh-tw": "{char:妮夏}的普通技能放出後可以切人合軸，強化技能不行。",
-    "en": "You can swap out right after {char:妮夏}'s normal Skill for a swap combo, but not during the Enhanced Skills.",
+    "en": "The creator suggests swapping out right after {char:妮夏}'s normal Skill for a swap combo, but not during the Enhanced Skills.",
     "ja": "{char:妮夏}の通常のスキルは発動後に交代してスワップコンボにできるが、強化スキルではできない。",
     "ko": "{char:妮夏}의 일반 상태 바이레일 스킬은 쓴 뒤 교체해 스왑 콤보를 할 수 있지만 강화 스킬은 안 된다.",
     "zh-cn": "{char:妮夏}的普通技能放出后可以切人合轴，强化技能不行。"
@@ -25567,7 +25574,7 @@
     },
     {
      "who": "妮夏",
-     "do": "强化技能*4>长按普攻>大招>技能>普攻*5>技能",
+     "do": "技能>强化技能*3>长按普攻>大招>技能>普攻*5>技能",
      "note": {
       "zh-tw": "最後一次強化技能身體後仰時按住普攻，用掉三顆豆子；大招後先放一次技能，用普攻打到冷卻完畢，再放第二次",
       "en": "hold Basic Attack as she leans back on the last Enhanced Skill, which spends the three beads; after the Ultimate use the Skill, then Basic Attacks until it is ready, then the Skill again",
@@ -25602,11 +25609,11 @@
    "reply": 327542997184,
    "topic": "team:@1",
    "text": {
-    "zh-tw": "0 覺醒也能用這套循環，但{char:妮夏}的大招要提前：隊友上完增益後切{char:妮夏}，一進場就放，再站場打滿能量，接 4 次強化技能與長按普攻，最後切{char:达芙蒂尔}觸發黯星。",
-    "en": "The loop also works at Awakening 0, but with {char:妮夏}'s Ultimate moved forward: once the teammates have buffed, swap to her and use it at once, stay on the field until the energy is full, then four Enhanced Skills and the held Basic Attack, and swap to {char:达芙蒂尔} for Nova.",
-    "ja": "覚醒0でもこのループは使えるが、{char:妮夏}のEXレール終結を前倒しにする。味方がバフをかけ終えたら{char:妮夏}に交代してすぐ撃ち、そのままフィールドに立ってゲージを満タンにし、強化スキル4回と通常攻撃の長押し、最後に{char:达芙蒂尔}へ交代して暗星を起こす。",
-    "ko": "각성 0에서도 이 루프를 쓸 수 있지만 {char:妮夏}의 울티메이트를 앞으로 당겨야 한다. 동료가 버프를 다 걸면 {char:妮夏}로 교체해 바로 쓰고, 필드에 남아 에너지를 가득 채운 뒤 강화 스킬 네 번과 일반 공격 길게 누르기, 마지막으로 {char:达芙蒂尔}로 교체해 노바를 일으킨다.",
-    "zh-cn": "0 觉醒也能用这套循环，但{char:妮夏}的大招要提前：队友上完增益后切{char:妮夏}，一进场就放，再站场打满能量，接 4 次强化技能与长按普攻，最后切{char:达芙蒂尔}触发黯星。"
+    "zh-tw": "0 覺醒也能用這套循環，但{char:妮夏}的大招要提前：隊友上完增益後切{char:妮夏}，一進場就放，再站場打滿能量，接 1 次技能進入超共感，再打 3 次強化技能與長按普攻，最後切{char:达芙蒂尔}觸發黯星。",
+    "en": "The loop also works at Awakening 0, but with {char:妮夏}'s Ultimate moved forward: once the teammates have buffed, swap to her and use it at once, stay on the field until the energy is full, then one Skill to enter the enhanced state, three Enhanced Skills and the held Basic Attack, and swap to {char:达芙蒂尔} for Nova.",
+    "ja": "覚醒0でもこのループは使えるが、{char:妮夏}のEXレール終結を前倒しにする。味方がバフをかけ終えたら{char:妮夏}に交代してすぐ撃ち、そのままフィールドに立ってゲージを満タンにし、スキル1回で強化状態に入り、強化スキル3回と通常攻撃の長押し、最後に{char:达芙蒂尔}へ交代して暗星を起こす。",
+    "ko": "각성 0에서도 이 루프를 쓸 수 있지만 {char:妮夏}의 울티메이트를 앞으로 당겨야 한다. 동료가 버프를 다 걸면 {char:妮夏}로 교체해 바로 쓰고, 필드에 남아 에너지를 가득 채운 뒤 스킬 한 번으로 강화 상태에 진입한 뒤 강화 스킬 세 번과 일반 공격 길게 누르기, 마지막으로 {char:达芙蒂尔}로 교체해 노바를 일으킨다.",
+    "zh-cn": "0 觉醒也能用这套循环，但{char:妮夏}的大招要提前：队友上完增益后切{char:妮夏}，一进场就放，再站场打满能量，接 1 次技能进入超共感，再打 3 次强化技能与长按普攻，最后切{char:达芙蒂尔}触发黯星。"
    }
   },
   {
@@ -25739,7 +25746,7 @@
     },
     {
      "who": "妮夏",
-     "do": "强化技能*4>长按普攻>普攻*5",
+     "do": "技能>强化技能*3>长按普攻>普攻*5",
      "note": {
       "zh-tw": "連續點按技能到三顆豆子全亮，長按普攻全部用掉，再用普攻等技能冷卻",
       "en": "keep tapping the Skill until all three beads are lit, spend them with the held Basic Attack, then use Basic Attacks until the Skill is ready again",
@@ -25804,14 +25811,14 @@
   {
    "source": "benmaomao-nitsa",
    "kind": "tip",
-   "at": 161,
+   "at": 18,
    "topic": "build",
    "text": {
-    "zh-tw": "主詞條用暴擊率或暴擊傷害，魂傷害與心靈傷害都能加成。同一套{cart:恶魔之血：诅咒}的主詞條改成心靈傷害，一輪總傷害是 559,488，約為暴擊率的 80%；改成攻擊力則是 556,011，約 79.7%，創作者認為部分原因可能是隊友已經加了不少攻擊力，換隊伍差距可能小一些。",
-    "en": "Take CRIT Rate or CRIT DMG as the main stat, which raise both Psyche and Mental damage. With the same {cart:恶魔之血：诅咒} build, a Mental DMG main stat gave 559,488 over one loop, about 80% of CRIT Rate; an ATK main stat gave 556,011, about 79.7%. The creator thinks this may be partly because the teammates already add a lot of ATK, so the gap may be smaller in other teams.",
-    "ja": "メインステータスはクリティカル率かクリティカルダメージ。魂と精神の両方のダメージが伸びる。同じ{cart:恶魔之血：诅咒}でメインステータスを精神ダメージにすると1周の合計は559,488でクリティカル率の約80%、攻撃力にすると556,011で約79.7%。後者は味方が攻撃力をかなり上げているせいもあるかもしれず、別の編成なら差は縮まるかもしれないと投稿者は見ている。",
-    "ko": "주 옵션은 치명 확률이나 치명 피해로 한다. 혼 피해와 정신 피해가 모두 오르기 때문이다. 같은 {cart:恶魔之血：诅咒}에서 주 옵션을 정신 피해로 바꾸면 한 바퀴 총 피해가 559,488로 치명 확률의 약 80%, 공격력으로 바꾸면 556,011로 약 79.7%였다. 제작자는 동료가 이미 공격력을 많이 올려 준 탓도 있을 수 있어 다른 파티에서는 차이가 줄 수 있다고 본다.",
-    "zh-cn": "主词条用暴击率或暴击伤害，魂伤害与心灵伤害都能加成。同一套{cart:恶魔之血：诅咒}的主词条改成心灵伤害，一轮总伤害是 559,488，约为暴击率的 80%；改成攻击力则是 556,011，约 79.7%，创作者认为部分原因可能是队友已经加了不少攻击力，换队伍差距可能小一些。"
+    "zh-tw": "主詞條用暴擊率或暴擊傷害，魂傷害與心靈傷害都能加成。同一套{cart:恶魔之血：诅咒}的主詞條改成心靈傷害時攻擊力多 3，一輪總傷害是 559,488，約為暴擊率的 80%；改成攻擊力則是 556,011，約 79.7%，創作者認為部分原因可能是隊友已經加了不少攻擊力，換隊伍差距可能小一些。",
+    "en": "The creator recommends CRIT Rate or CRIT DMG as the main stat because either increases Psyche and Mental damage. With the same {cart:恶魔之血：诅咒} build, the Mental DMG test had 3 more ATK and gave 559,488 over one loop, about 80% of the CRIT Rate build's damage; an ATK main stat gave 556,011, about 79.7%. The creator thinks this may be partly because the teammates already add a lot of ATK, so the gap may be smaller in other teams.",
+    "ja": "メインステータスはクリティカル率かクリティカルダメージ。魂と精神の両方のダメージが伸びる。同じ{cart:恶魔之血：诅咒}でメインステータスを精神ダメージにした場合、攻撃力は3高く、1周の合計は559,488でクリティカル率の約80%、攻撃力にすると556,011で約79.7%。後者は味方が攻撃力をかなり上げているせいもあるかもしれず、別の編成なら差は縮まるかもしれないと投稿者は見ている。",
+    "ko": "주 옵션은 치명 확률이나 치명 피해로 한다. 혼 피해와 정신 피해가 모두 오르기 때문이다. 같은 {cart:恶魔之血：诅咒}에서 주 옵션을 정신 피해로 바꾼 경우 공격력이 3 더 높았고 한 바퀴 총 피해가 559,488로 치명 확률의 약 80%, 공격력으로 바꾸면 556,011로 약 79.7%였다. 제작자는 동료가 이미 공격력을 많이 올려 준 탓도 있을 수 있어 다른 파티에서는 차이가 줄 수 있다고 본다.",
+    "zh-cn": "主词条用暴击率或暴击伤害，魂伤害与心灵伤害都能加成。同一套{cart:恶魔之血：诅咒}的主词条改成心灵伤害时攻击力多 3，一轮总伤害是 559,488，约为暴击率的 80%；改成攻击力则是 556,011，约 79.7%，创作者认为部分原因可能是队友已经加了不少攻击力，换队伍差距可能小一些。"
    }
   },
   {
@@ -25838,7 +25845,7 @@
    "topic": "build",
    "text": {
     "zh-tw": "0 覺醒加專屬弧盤時，軌外之境與大世界用暴擊率主詞條較舒適、輸出穩定；暴擊傷害的單次數字更高，但傷害期望較低，適合能用暴擊率藥的爭鋒賞宴與高難度活動。六個覺醒加專屬弧盤時，詞條相同則暴擊傷害更好。",
-    "en": "At Awakening 0 with the signature Arc, for Beyond the Rails and the open world, a CRIT Rate main stat is more comfortable and steadier; CRIT DMG shows bigger single hits but a lower expected damage, and suits 争锋赏宴 and hard events where a CRIT Rate consumable can be used. At six Awakenings with the signature Arc, CRIT DMG is better when the sub-stats are equal.",
+    "en": "At Awakening 0 with the signature Arc, for Beyond the Rails and the open world, a CRIT Rate main stat is more comfortable and steadier; CRIT DMG shows bigger single hits but a lower expected damage, and suits Hunter's Crucible and hard events where a CRIT Rate consumable can be used. At six Awakenings with the signature Arc, CRIT DMG is better when the sub-stats are equal.",
     "ja": "覚醒0と専用弧盤なら、「軌道外領域」とオープンワールドではメインステータスはクリティカル率の方が扱いやすく安定する。クリティカルダメージは一発の数字は大きいが期待値は低く、クリティカル率の薬を使える争鋒賞宴や高難度イベントに向く。覚醒6つと専用弧盤なら、サブステータスが同じときクリティカルダメージの方がよい。",
     "ko": "각성 0에 전용 아크라면 「궤도 너머」와 오픈 월드에서는 주 옵션으로 치명 확률이 더 편하고 피해가 안정적이다. 치명 피해는 한 방 숫자는 더 크지만 기대 피해가 낮으며, 치명 확률 약을 쓸 수 있는 쟁봉상연과 고난도 이벤트에 맞는다. 각성 여섯에 전용 아크라면 부옵션이 같을 때 치명 피해가 더 낫다.",
     "zh-cn": "0 觉醒加专属弧盘时，轨外之境与大世界用暴击率主词条较舒适、输出稳定；暴击伤害的单次数字更高，但伤害期望较低，适合能用暴击率药的争锋赏宴与高难度活动。六个觉醒加专属弧盘时，词条相同则暴击伤害更好。"
@@ -26142,7 +26149,7 @@
     },
     {
      "who": "妮夏",
-     "do": "强化技能*4>长按普攻>大招>技能>普攻>技能",
+     "do": "技能>强化技能*3>长按普攻>大招>技能>普攻>技能",
      "note": {
       "zh-tw": "第一輪爆發後，用普攻把技能冷卻打完再放一次",
       "en": "after the first burst, Basic Attacks bring the Skill back for a second use",
@@ -26588,7 +26595,7 @@
    "topic": "build",
    "text": {
     "zh-tw": "主詞條選暴擊率、暴擊傷害，甚至攻擊力，不選魂傷害或心靈傷害，因為各只加成一部分；先補暴擊率，夠高了再換暴擊傷害。抽到專屬弧盤、空幕配好後，暴擊率會接近 100%。",
-    "en": "For the main stat take CRIT Rate, CRIT DMG or even ATK, not Psyche or Mental DMG, each of which raises only part of the damage; build CRIT Rate first and change to CRIT DMG once it is high enough. With the signature Arc and a finished Console, CRIT Rate comes close to 100%.",
+    "en": "莫凡的退休生活 recommends CRIT Rate, CRIT DMG or even ATK as the main stat over Psyche or Mental DMG, each of which raises only part of the damage; the creator builds CRIT Rate first and switches to CRIT DMG once it is high enough. With the signature Arc and a finished Console, CRIT Rate comes close to 100%.",
     "ja": "メインステータスはクリティカル率、クリティカルダメージ、あるいは攻撃力。魂ダメージや精神ダメージはそれぞれ一部しか伸ばさないので選ばない。まずクリティカル率を上げ、十分高くなったらクリティカルダメージに替える。専用弧盤と仕上げたギアがあれば、クリティカル率は100%近くになる。",
     "ko": "주 옵션은 치명 확률, 치명 피해, 또는 공격력까지 고르고, 혼 피해나 정신 피해는 각각 일부 피해만 올리므로 고르지 않는다. 치명 확률을 먼저 채우고 충분히 높아지면 치명 피해로 바꾼다. 전용 아크와 완성된 콘솔이 있으면 치명 확률이 100%에 가까워진다.",
     "zh-cn": "主词条选暴击率、暴击伤害，甚至攻击力，不选魂伤害或心灵伤害，因为各只加成一部分；先补暴击率，够高了再换暴击伤害。抽到专属弧盘、空幕配好后，暴击率会接近 100%。"
@@ -26600,11 +26607,11 @@
    "at": 504,
    "topic": "build",
    "text": {
-    "zh-tw": "副詞條優先順序，依每條對全隊 DPS 的提升計算：暴擊率 +8.8%、通用增傷 +5.45%、暴擊傷害 +4.65%、攻擊力% +3.95%、固定攻擊力 +2.07%。",
-    "en": "Sub-stats in order, by what one roll of each adds to team DPS: CRIT Rate +8.8%, Universal DMG Bonus +5.45%, CRIT DMG +4.65%, ATK% +3.95%, flat ATK +2.07%.",
-    "ja": "サブステータスの優先順位。1つごとの編成全体DPSの伸びで、クリティカル率+8.8%、汎用ダメージアップ+5.45%、クリティカルダメージ+4.65%、攻撃力%+3.95%、固定攻撃力+2.07%。",
-    "ko": "부옵션 우선순위. 옵션 하나가 파티 전체 DPS를 올리는 폭으로, 치명 확률 +8.8%, 범용 피해 증가 +5.45%, 치명 피해 +4.65%, 공격력% +3.95%, 고정 공격력 +2.07%.",
-    "zh-cn": "副词条优先顺序，依每条对全队 DPS 的提升计算：暴击率 +8.8%、通用增伤 +5.45%、暴击伤害 +4.65%、攻击力% +3.95%、固定攻击力 +2.07%。"
+    "zh-tw": "副詞條優先順序，依每條對全隊 DPS 的提升計算：暴擊率 +8.8%、通用增傷 +5.45%、暴擊傷害 +4.65%、攻擊力% +3.95%、固定攻擊力 +2.07%。莫凡的退休生活 單獨計算每項收益，百分比不能相加。",
+    "en": "Sub-stats in order, by what one roll of each adds to team DPS: CRIT Rate +8.8%, Universal DMG Bonus +5.45%, CRIT DMG +4.65%, ATK% +3.95%, flat ATK +2.07%. 莫凡的退休生活 calculated each gain separately. Adding these percentages together does not give the combined DPS gain.",
+    "ja": "サブステータスの優先順位。1つごとの編成全体DPSの伸びで、クリティカル率+8.8%、汎用ダメージアップ+5.45%、クリティカルダメージ+4.65%、攻撃力%+3.95%、固定攻撃力+2.07%。莫凡的退休生活は各上昇率を個別に計算しており、数値は加算できない。",
+    "ko": "부옵션 우선순위. 옵션 하나가 파티 전체 DPS를 올리는 폭으로, 치명 확률 +8.8%, 범용 피해 증가 +5.45%, 치명 피해 +4.65%, 공격력% +3.95%, 고정 공격력 +2.07%. 莫凡的退休生活은 각 상승률을 따로 계산했으며 수치는 합산할 수 없다.",
+    "zh-cn": "副词条优先顺序，依每条对全队 DPS 的提升计算：暴击率 +8.8%、通用增伤 +5.45%、暴击伤害 +4.65%、攻击力% +3.95%、固定攻击力 +2.07%。莫凡的退休生活 单独计算每项收益，百分比不能相加。"
    }
   },
   {
@@ -26626,11 +26633,11 @@
    "at": 144,
    "topic": "play",
    "text": {
-    "zh-tw": "覺醒 1 開局能量就滿，可以直接打 4 次強化技能、長按普攻再開大；只有開局如此，之後每輪仍要用技能、普攻、技能攢滿能量。",
-    "en": "With Awakening 1 the energy is full at the start, so go straight into four Enhanced Skills, the held Basic Attack and the Ultimate; this holds for the opening only, and every later loop still needs Skill, Basic Attacks, Skill to fill the energy.",
-    "ja": "覚醒1では開幕からエネルギーが満タンなので、すぐに強化スキル4回、通常攻撃の長押し、EXレール終結と進める。これは開幕だけで、以後のループではスキル、通常攻撃、スキルでエネルギーを溜める必要がある。",
-    "ko": "각성 1이면 시작부터 에너지가 가득 차 있어 바로 강화 스킬 네 번, 일반 공격 길게 누르기, 울티메이트로 이어 갈 수 있다. 시작할 때만 그렇고, 이후 바퀴마다 여전히 바이레일 스킬, 일반 공격, 바이레일 스킬로 에너지를 채워야 한다.",
-    "zh-cn": "觉醒 1 开局能量就满，可以直接打 4 次强化技能、长按普攻再开大；只有开局如此，之后每轮仍要用技能、普攻、技能攒满能量。"
+    "zh-tw": "覺醒 1 開局能量就滿，可以直接打 1 次技能進入超共感，再打 3 次強化技能、長按普攻再開大；只有開局如此，之後每輪仍要用技能、普攻、技能攢滿能量。",
+    "en": "With Awakening 1 the energy is full at the start, so the creator uses one Skill to enter the enhanced state, three Enhanced Skills, the held Basic Attack and the Ultimate; this holds for the opening only, and every later loop still needs Skill, Basic Attacks, Skill to fill the energy.",
+    "ja": "覚醒1では開幕からエネルギーが満タンなので、すぐにスキル1回で強化状態に入り、強化スキル3回、通常攻撃の長押し、EXレール終結と進める。これは開幕だけで、以後のループではスキル、通常攻撃、スキルでエネルギーを溜める必要がある。",
+    "ko": "각성 1이면 시작부터 에너지가 가득 차 있어 바로 스킬 한 번으로 강화 상태에 진입한 뒤 강화 스킬 세 번, 일반 공격 길게 누르기, 울티메이트로 이어 갈 수 있다. 시작할 때만 그렇고, 이후 바퀴마다 여전히 바이레일 스킬, 일반 공격, 바이레일 스킬로 에너지를 채워야 한다.",
+    "zh-cn": "觉醒 1 开局能量就满，可以直接打 1 次技能进入超共感，再打 3 次强化技能、长按普攻再开大；只有开局如此，之后每轮仍要用技能、普攻、技能攒满能量。"
    }
   },
   {

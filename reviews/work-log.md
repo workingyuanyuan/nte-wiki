@@ -238,3 +238,7 @@ Who wrote and checked what, with which model, and how much was checked.
 - Not changed: "Home Time invitations" for the missing voice lines (English and Korean write Bond scenes; `SOURCES.md`), and the English sentence on "Stamina Recharge", which already says that stamina spent and rewards both double.
 - Prose ledger: 80 units read by Claude Sonnet (`claude -p`), 0 flagged. Second-model check of the changed claims: see the pull request.
 - 2026-12-25, after a second check by GPT-6.2 Sol and Gemini 4 Neon: the row of "Pop Toys Selection" in `versions/1-6` gives the Taiwan service's own opening beside the global 08:00, in five languages. 3 prose units read by Claude Sonnet, 0 flagged.
+
+## 2026-12-27: attended source review
+
+GPT-6.3 Astra corrected the Nitsa activation and three enhanced inputs, the third bead prerequisite, Blackbird advice, attribution, cartridge comparison and sub-stat estimates. The conditional teammate input is shown before Q without assigning it to a specific character. Gemini 4 Neon and GPT-6.2 Sol reviewed eight guides against game records, chart and gameplay frames, subtitles and replies. Part 2 and 3 opening frames confirm 559,488 and 556,011. The Mental DMG test had 3 extra ATK.
