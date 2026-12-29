@@ -37,6 +37,13 @@ export const normalize = (text) => text.replace(/\s+/g, ' ').trim();
 /** An archive or voice line page, whose row stands under its character in the sidebar. */
 export const isChild = (id) => /\/(archive|voice)$/.test(id);
 
+/** Readability makes links absolute. Keep complete link targets in Turndown's output,
+ * ignoring the query and fragment, so a child or another language cannot count as the page. */
+export function linkedUrls(extract) {
+	const links = extract.matchAll(/(?<!!)\[(?:\\.|[^\]\\])*\]\(([^?#)\s]+)(?:[?#][^)\s]*)?(?: "[^"]*")?\)/g);
+	return new Set(Array.from(links, ([, url]) => url));
+}
+
 /**
  * Whether a page's sidebar marks an archive or voice line page as the current one. The key of a
  * page's checks leaves the attributes of its sidebar out, so for these pages it holds this.
