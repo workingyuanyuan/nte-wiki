@@ -2,6 +2,17 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-29: unattended guide watch, four version 1.5 Exe guides taken
+
+- 33 claims, written by Claude Opus 5.6: 莫凡的退休生活 (`BV1FYymzwEwp`, 13, and `BV1LdyyzUE4k`, 11) and 叮咣一顿炫 (`BV1bf1yz6EX5`, 5, and `BV1AV1sz6EfL`, 4). Read from burned-in captions (OCR) and automatic subtitles; frames for the easy rotation, 莫凡's Arc percentages, his summon list and pull summary. `BV1bf1yz6EX5`, a talk, was read from its captions only. One claim rests on a reply.
+- First check: Gemini Neon (high, through agy) on all 33 against video, captions and replies: 27 right, 6 to fix. Five fixed; not taken: another name for Resonance 3, the site's own term.
+- Second check, the same model on the five: 3 right, 2 to fix. Fixed: Exe finishes the fourth hit off the field, in four languages; that last wording was read by the writer only. Not taken: "Mixing tier" for an Arc's Ascension, the section's fixed word.
+- Removed: one claim of `BV1z9y2zZE5g` (second 204, Resonance 3), whose reason 叮咣一顿炫 corrects in `BV1bf1yz6EX5`.
+- 47 candidates decided: 13 held (4 because the English Nitsa page is full, 8 game modes, 1 test of Lacrimosa's copied boss forms), 34 declined. Most declines rest on title and tags, or an automatic transcript, as each reason says. One waits, over the limit of four a run.
+- The team note's zh-cn was again filled separately: `pipeline/community_zh_cn.py` still skips `team` claims.
+- Tools: Codex could not start (read-only file system); Bilibili's view endpoint answered HTTP 412, so most descriptions were not read; the watch could not read the keyword search at first (name resolution). It could later, and listed three more candidates, not judged in this run.
+- Prose ledger: 156 units read by Claude Sonnet (`claude -p`), 1 flagged for naming no source (Korean, 叮咣一顿炫's verdict) and accepted, because the table header names and links him.
+
 ## 2026-12-27: unattended guide watch, four more version 1.6 Nitsa guides taken
 
 - 53 claims, written by Claude Opus 5.6: 思考喵星人 (`BV11JU7zAEbh`, 4), 睿智的笨猫猫 (`BV1QVUhzyEnx`, 11), 带侠虎 (`BV1JzmfzqEf6`, 8) and 莫凡的退休生活 (`BV1Wbmfz5Ems`, 30). Read from burned-in captions (OCR), frames, pinned comments and the creators' replies; one passage of 莫凡 without captions by speech recognition.

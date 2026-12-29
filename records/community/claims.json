@@ -18319,28 +18319,6 @@
   },
   {
    "source": "dingguang-exe",
-   "kind": "gain",
-   "at": 204,
-   "item": {
-    "resonance": 3
-   },
-   "value": {
-    "en": "very weak in his view: no damage numbers, and the gain for the whole team is tiny",
-    "zh-tw": "他認為很弱：沒有給數值，放到全隊的增幅「小的可憐」",
-    "ja": "投稿者の評価では非常に弱い：数値の強化がなく、チーム全体での伸びはごくわずか",
-    "ko": "제작자 평가로는 매우 약하다: 수치 강화가 없고 파티 전체로 보면 상승 폭이 아주 작다",
-    "zh-cn": "他认为很弱：没有给数值，放到全队的增幅「小的可怜」"
-   },
-   "cond": {
-    "en": "his reason: the team's Nova already lifts Exe's rating to SS and his own Basic Attacks reach SSS fairly quickly, so the 25% Charge Efficiency adds little",
-    "zh-tw": "他的理由：隊伍觸發黯星時評分已直接到 SS，靠自己的普攻也能相對較快點到 SSS，所以 25% 充能效率用處不大",
-    "ja": "投稿者の理由：チームが暗星を起こせば評価はすでにSSになり、自分の通常攻撃でも比較的早くSSSに届くので、チャージ率+25%はあまり役立たない",
-    "ko": "제작자의 이유: 파티가 노바를 일으키면 평가가 이미 SS가 되고 일반 공격만으로도 비교적 빨리 SSS에 닿으므로 에너지 충전 효율 25%는 쓸모가 적다",
-    "zh-cn": "他的理由：队伍触发黯星时评分已直接到 SS，靠自己的普攻也能相对较快点到 SSS，所以 25% 充能效率用处不大"
-   }
-  },
-  {
-   "source": "dingguang-exe",
    "kind": "pull",
    "at": 294,
    "text": {
@@ -26651,6 +26629,558 @@
     "ja": "{char:妮夏}は{char:明音凛}編成のサブアタッカーには向かない。強化状態に入るまでにスキル、通常攻撃、スキルが必要で、その間に{char:明音凛}は攻撃を終えてしまう。",
     "ko": "{char:妮夏}는 {char:明音凛} 파티의 서브 딜러로는 맞지 않는다. 강화 상태에 들어가려면 바이레일 스킬, 일반 공격, 바이레일 스킬이 필요한데, 그 시간이면 {char:明音凛}은 이미 공격을 다 마친다.",
     "zh-cn": "{char:妮夏}不适合在{char:明音凛}队当副输出：她要先打技能、普攻、技能才能进入强化状态，有那个时间，{char:明音凛}已经打完了。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 21,
+   "text": {
+    "en": "Well worth pulling if you lack a main DPS and have fitting supports; he can be skipped if you do not lack one, or if your {char:黑羽} is already taken by {char:明音凛} or {char:残虹}.",
+    "zh-tw": "缺主 C 又有合適的輔助，就非常值得抽；不缺主 C，或{char:黑羽}已經被{char:明音凛}或{char:残虹}佔用，就可以跳過。",
+    "ja": "メインアタッカーが足りず、合うサポートがいるなら引く価値は十分ある。足りているなら、または{char:黑羽}をすでに{char:明音凛}か{char:残虹}に取られているなら、見送ってよい。",
+    "ko": "메인 딜러가 부족하고 어울리는 서포터가 있다면 뽑을 가치가 아주 크다. 메인 딜러가 충분하거나 {char:黑羽}를 이미 {char:明音凛}이나 {char:残虹}이 쓰고 있다면 건너뛰어도 된다.",
+    "zh-cn": "缺主 C 又有合适的辅助，就非常值得抽；不缺主 C，或{char:黑羽}已经被{char:明音凛}或{char:残虹}占用，就可以跳过。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 35,
+   "text": {
+    "en": "Exe fills one role only: a main DPS, neither a sub-DPS nor a source of buffs for the team.",
+    "zh-tw": "Exe 的定位很專一：只能當主 C，不能當副 C，也不能給隊伍增益。",
+    "ja": "Exeの役割は一つだけで、メインアタッカー専門。サブアタッカーにはならず、チームへのバフもない。",
+    "ko": "Exe의 역할은 하나뿐이다. 메인 딜러 전용이며 서브 딜러로 쓸 수 없고 파티에 버프도 주지 못한다.",
+    "zh-cn": "Exe 的定位很专一：只能当主 C，不能当副 C，也不能给队伍增益。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 75,
+   "text": {
+    "en": "He suits players without {char:明音凛} or {char:安魂曲}, and those who have {char:安魂曲} but find her damage lacking.",
+    "zh-tw": "適合沒有{char:明音凛}或{char:安魂曲}的玩家，也適合有{char:安魂曲}但覺得傷害不夠的玩家。",
+    "ja": "{char:明音凛}や{char:安魂曲}を持たないプレイヤーと、{char:安魂曲}はいるが火力不足を感じるプレイヤーに向く。",
+    "ko": "{char:明音凛}이나 {char:安魂曲}이 없는 플레이어, 그리고 {char:安魂曲}은 있지만 피해가 부족하다고 느끼는 플레이어에게 맞는다.",
+    "zh-cn": "适合没有{char:明音凛}或{char:安魂曲}的玩家，也适合有{char:安魂曲}但觉得伤害不够的玩家。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 199,
+   "text": {
+    "en": "Strongly recommended for new players and anyone short of a second team, starting at 0+1 or 1+1 (Awakenings + signature Arc).",
+    "zh-tw": "非常建議新手或缺第二隊的玩家抽，先以 0+1 或 1+1（覺醒數 + 專屬弧盤）過渡。",
+    "ja": "始めたばかりのプレイヤーや2つ目のチームが足りないプレイヤーには強く勧める。まずは0+1か1+1（覚醒数＋専用弧盤）でつなぐ。",
+    "ko": "신규 플레이어나 두 번째 파티가 부족한 플레이어에게 강력히 추천한다. 우선 0+1이나 1+1(각성 수 + 전용 아크)로 시작한다.",
+    "zh-cn": "非常建议新手或缺第二队的玩家抽，先以 0+1 或 1+1（觉醒数 + 专属弧盘）过渡。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 219,
+   "text": {
+    "en": "For strength-focused players 3+1 is the best value: besides the numbers, Resonance 3 adds energy regeneration and keeps the rating from dropping, so the rotation runs more smoothly.",
+    "zh-tw": "強度向玩家以 3+1 性價比最高：除了數值加成，共鳴 3 還提高充能效率並讓評分不掉，循環更流暢。",
+    "ja": "強さ重視なら3+1が最もコストパフォーマンスが高い。数値の強化に加え、共振3でチャージ効率が上がり評価も下がらなくなるので、立ち回りがより滑らかになる。",
+    "ko": "성능을 중시한다면 3+1의 가성비가 가장 좋다. 수치 강화에 더해 공명 3이 충전 효율을 높이고 평가가 떨어지지 않게 해 로테이션이 더 매끄러워진다.",
+    "zh-cn": "强度向玩家以 3+1 性价比最高：除了数值加成，共鸣 3 还提高充能效率并让评分不掉，循环更流畅。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 234,
+   "text": {
+    "en": "Six Awakenings are the ceiling, but the creator does not recommend going all the way without thought: the added gain is limited and the value is below 3+1.",
+    "zh-tw": "六覺是天花板，但創作者不建議無腦拉滿：提升有限，性價比不如 3+1。",
+    "ja": "覚醒6つが上限の強さだが、考えなしに最後まで引くことは勧めない。伸びは限られ、コストパフォーマンスは3+1に及ばない。",
+    "ko": "각성 6개가 최고점이지만 무작정 끝까지 뽑는 것은 추천하지 않는다. 상승 폭이 제한적이고 가성비는 3+1보다 못하다.",
+    "zh-cn": "六觉是天花板，但创作者不建议无脑拉满：提升有限，性价比不如 3+1。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "pull",
+   "at": 247,
+   "text": {
+    "en": "The one pitfall he names: without a support such as {char:黑羽} or {char:灵可} who raises the rating at the start, Exe has to build it to S or SS himself before his Ultimate, so he starts more slowly.",
+    "zh-tw": "他點出唯一的坑：沒有{char:黑羽}或{char:灵可}這類能在開局提升評分的輔助，Exe 就得自己把評分打到 S 或 SS 再開大，啟動會慢一些。",
+    "ja": "投稿者が挙げる唯一の落とし穴：開幕で評価を上げられる{char:黑羽}や{char:灵可}のようなサポートがいないと、Exeが自力で評価をSかSSまで上げてからEXレール終結を使うことになり、立ち上がりが遅くなる。",
+    "ko": "제작자가 꼽는 유일한 함정: 시작할 때 평가를 올려 줄 {char:黑羽}나 {char:灵可} 같은 서포터가 없으면 Exe가 직접 평가를 S나 SS까지 올린 뒤 울티메이트를 써야 해서 시동이 느려진다.",
+    "zh-cn": "他点出唯一的坑：没有{char:黑羽}或{char:灵可}这类能在开局提升评分的辅助，Exe 就得自己把评分打到 S 或 SS 再开大，启动会慢一些。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "tip",
+   "at": 87,
+   "topic": "play",
+   "text": {
+    "en": "Teammates are fairly free: Psyche {char:黑羽} and {char:哈尼娅}, Incantation {char:早雾}, or all-round supports such as {char:曳尔沐} and {char:伊洛伊}. To fill his DMG bonus, the team needs at least one more source of summons.",
+    "zh-tw": "配隊比較自由：魂屬性的{char:黑羽}與{char:哈尼娅}、咒屬性的{char:早雾}，或{char:曳尔沐}、{char:伊洛伊}這類通用輔助都可以。想吃滿他的增傷，隊裡至少還要有一種召喚物。",
+    "ja": "編成は比較的自由で、魂属性の{char:黑羽}と{char:哈尼娅}、呪属性の{char:早雾}、{char:曳尔沐}や{char:伊洛伊}のような汎用サポートが使える。Exeのダメージアップを最大にするには、チームにもう1種類は召喚物が要る。",
+    "ko": "파티 구성은 꽤 자유롭다. 혼속성 {char:黑羽}와 {char:哈尼娅}, 주속성 {char:早雾}, 또는 {char:曳尔沐}이나 {char:伊洛伊} 같은 범용 서포터를 쓸 수 있다. Exe의 피해 증가를 최대로 받으려면 파티에 소환물이 적어도 한 종류 더 있어야 한다.",
+    "zh-cn": "配队比较自由：魂属性的{char:黑羽}与{char:哈尼娅}、咒属性的{char:早雾}，或{char:曳尔沐}、{char:伊洛伊}这类通用辅助都可以。想吃满他的增伤，队里至少还要有一种召唤物。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "tip",
+   "at": 108,
+   "topic": "play",
+   "text": {
+    "en": "Avoid getting hit, since that lowers the rating: keep at range where you can, or answer attacks with dodge counters.",
+    "zh-tw": "儘量別挨打，被打會掉評分：盡可能保持遠距離，或用閃避反擊躲傷害。",
+    "ja": "被弾すると評価が下がるので、できるだけ攻撃を受けない。なるべく距離を取るか、回避反撃でしのぐ。",
+    "ko": "맞으면 평가가 떨어지므로 되도록 맞지 않는다. 가능하면 거리를 두거나 회피 반격으로 피한다.",
+    "zh-cn": "尽量别挨打，被打会掉评分：尽可能保持远距离，或用闪避反击躲伤害。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "tip",
+   "at": 188,
+   "topic": "build",
+   "text": {
+    "en": "If you already have {arc:预备备} at a high Ascension, it can stand in for the signature Arc, but keep CRIT Rate from overflowing.",
+    "zh-tw": "已經有高階{arc:预备备}的話，也可以當平替，但要避免暴擊率溢出。",
+    "ja": "高段階の{arc:预备备}をすでに持っているなら、専用弧盤の代わりになる。ただしクリティカル率があふれないように注意する。",
+    "ko": "높은 단계의 {arc:预备备}를 이미 가지고 있다면 전용 아크를 대신할 수 있지만 치명 확률이 넘치지 않게 주의한다.",
+    "zh-cn": "已经有高阶{arc:预备备}的话，也可以当平替，但要避免暴击率溢出。"
+   }
+  },
+  {
+   "source": "mofan-exe-pull",
+   "kind": "reason",
+   "reply": 325696748304,
+   "topic": "build",
+   "text": {
+    "en": "Why it takes a high Ascension: in the creator's test the clones do not gain the Basic Attack bonus of {arc:预备备}; at Ascension 5 he puts it at about 98% of an Ascension 1 signature Arc.",
+    "zh-tw": "為什麼要高階：創作者測試過，分身吃不到{arc:预备备}的普攻加成；5 階約為 1 階專屬弧盤的 98%。",
+    "ja": "高段階が必要な理由：投稿者の検証では、分身は{arc:预备备}の通常攻撃ダメージアップを受けない。5段階で、1段階の専用弧盤の約98%とする。",
+    "ko": "높은 단계가 필요한 이유: 제작자의 테스트에서 분신은 {arc:预备备}의 일반 공격 보너스를 받지 못했다. 5단계가 1단계 전용 아크의 약 98%라고 한다.",
+    "zh-cn": "为什么要高阶：创作者测试过，分身吃不到{arc:预备备}的普攻加成；5 阶约为 1 阶专属弧盘的 98%。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "gain",
+   "at": 660,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "very important in his view",
+    "zh-tw": "他認為很重要",
+    "ja": "投稿者は非常に重要とする",
+    "ko": "제작자는 매우 중요하다고 본다",
+    "zh-cn": "他认为很重要"
+   },
+   "cond": {
+    "en": "25% more Charge Efficiency matters because Exe starts from his Ultimate; above all, the rating no longer drops in battle, even when he is hit",
+    "zh-tw": "Exe 靠大招啟動，所以充能效率 +25% 很重要；最重要的是評分在戰鬥中不再下降，挨打也不掉",
+    "ja": "ExeはEXレール終結から動き出すので、チャージ効率+25%が重要。何より、戦闘中は被弾しても評価が下がらなくなる",
+    "ko": "Exe는 울티메이트로 시동하므로 충전 효율 +25%가 중요하다. 무엇보다 전투 중에는 맞아도 평가가 떨어지지 않는다",
+    "zh-cn": "Exe 靠大招启动，所以充能效率 +25% 很重要；最重要的是评分在战斗中不再下降，挨打也不掉"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "gain",
+   "at": 678,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "more important still in his view",
+    "zh-tw": "他認為比共鳴 3 更重要",
+    "ja": "投稿者は共振3よりさらに重要とする",
+    "ko": "제작자는 공명 3보다 더 중요하다고 본다",
+    "zh-cn": "他认为比共鸣 3 更重要"
+   },
+   "cond": {
+    "en": "the Ω rating above SSS, with faster Frame gain; Awakening 2's ATK bonus rises from at most 30% to 50%; during the Ultimate the held Basic Attack executes bosses below 5% HP",
+    "zh-tw": "SSS 之上多了 Ω 評分，幀數累積更快；覺醒 2 的攻擊力加成上限從 30% 提高到 50%；大招期間長按普攻可斬殺生命低於 5% 的 BOSS",
+    "ja": "SSSの上にΩ評価が加わり、フレームが早く溜まる。覚醒2の攻撃力アップの上限が30%から50%に上がり、EXレール終結中は通常攻撃長押しでHP5%未満のボスを処刑できる",
+    "ko": "SSS 위에 Ω 평가가 생겨 프레임이 더 빨리 쌓인다. 각성 2의 공격력 증가 상한이 30%에서 50%로 오르고, 울티메이트 중 일반 공격을 길게 눌러 HP 5% 미만 보스를 처형할 수 있다",
+    "zh-cn": "SSS 之上多了 Ω 评分，帧数累积更快；觉醒 2 的攻击力加成上限从 30% 提高到 50%；大招期间长按普攻可斩杀生命低于 5% 的 BOSS"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "gain",
+   "at": 487,
+   "item": {
+    "arc": "预备备"
+   },
+   "value": {
+    "en": "Ascension 1: 82%; Ascension 5: 98%",
+    "zh-tw": "1 階 82%；5 階 98%",
+    "ja": "1段階82%、5段階98%",
+    "ko": "1단계 82%, 5단계 98%",
+    "zh-cn": "1 阶 82%；5 阶 98%"
+   },
+   "cond": {
+    "en": "relative to Ascension 1 {arc:虚线彼方}",
+    "zh-tw": "以 1 階{arc:虚线彼方}為基準",
+    "ja": "1段階の{arc:虚线彼方}を基準とする",
+    "ko": "1단계 {arc:虚线彼方} 기준",
+    "zh-cn": "以 1 阶{arc:虚线彼方}为基准"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "gain",
+   "at": 498,
+   "item": {
+    "arc": "不屈之绵"
+   },
+   "value": {
+    "en": "Ascension 1: 77%; Ascension 5: 87%",
+    "zh-tw": "1 階 77%；5 階 87%",
+    "ja": "1段階77%、5段階87%",
+    "ko": "1단계 77%, 5단계 87%",
+    "zh-cn": "1 阶 77%；5 阶 87%"
+   },
+   "cond": {
+    "en": "the battle pass Arc, on the same scale as {arc:预备备}",
+    "zh-tw": "通行證弧盤；與{arc:预备备}同一標準",
+    "ja": "バトルパスの弧盤。{arc:预备备}と同じ基準",
+    "ko": "배틀 패스 아크. {arc:预备备}와 같은 기준",
+    "zh-cn": "通行证弧盘；与{arc:预备备}同一标准"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "reason",
+   "at": 502,
+   "topic": "build",
+   "text": {
+    "en": "{char:灵可}'s {arc:远行者之声} has high bonuses, but many of them do nothing for Exe, so leave it to her.",
+    "zh-tw": "{char:灵可}的{arc:远行者之声}加成雖高，但很多地方 Exe 吃不到，不太適配，留給{char:灵可}用。",
+    "ja": "{char:灵可}の{arc:远行者之声}は補正こそ高いが、Exeには効かない部分が多いので、{char:灵可}に使わせる。",
+    "ko": "{char:灵可}의 {arc:远行者之声}은 보너스가 높지만 Exe가 받지 못하는 부분이 많으므로 {char:灵可}에게 남겨 둔다.",
+    "zh-cn": "{char:灵可}的{arc:远行者之声}加成虽高，但很多地方 Exe 吃不到，不太适配，留给{char:灵可}用。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 515,
+   "topic": "build",
+   "text": {
+    "en": "Cartridge set {cart:迪亚波罗斯}. Each Type III drive gives Exe 8% CRIT Rate, which offsets the CRIT Rate his signature Arc lacks; for sub-stats take CRIT Rate and CRIT DMG, ideally with one or two DMG bonus stats.",
+    "zh-tw": "卡帶用{cart:迪亚波罗斯}。Exe 每裝一個 III 型驅動加 8% 暴擊率，補上專屬弧盤沒有的暴擊率；副詞條儘量選雙暴，最好再帶一到兩個增傷詞條。",
+    "ja": "カートリッジは{cart:迪亚波罗斯}。ExeはIII型ドライブ1つにつきクリティカル率が8%上がり、専用弧盤にないクリティカル率を補える。サブステータスはクリティカル率とクリティカルダメージを優先し、ダメージアップが1〜2個付くとなおよい。",
+    "ko": "카트리지는 {cart:迪亚波罗斯}. Exe는 III형 드라이브 하나마다 치명 확률이 8% 올라 전용 아크에 없는 치명 확률을 보충한다. 부 능력치는 치명 확률과 치명 피해를 우선하고 피해 증가가 한두 개 붙으면 더 좋다.",
+    "zh-cn": "卡带用{cart:迪亚波罗斯}。Exe 每装一个 III 型驱动加 8% 暴击率，补上专属弧盘没有的暴击率；副词条尽量选双暴，最好再带一到两个增伤词条。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 536,
+   "topic": "build",
+   "text": {
+    "en": "Cartridge main stat: with CRIT Rate already around 60–70%, Chaos DMG or CRIT DMG; below 50%, secure CRIT Rate first, which makes the damage steadier.",
+    "zh-tw": "卡帶主詞條：暴擊率已有 60 多到 70% 左右，用暗屬性傷害或暴擊傷害都行；低於 50% 就先保證暴擊率，輸出較平穩。",
+    "ja": "カートリッジのメインステータス：クリティカル率がすでに60%台〜70%ほどあれば闇異能ダメージかクリティカルダメージ。50%未満ならまずクリティカル率を確保すると、火力が安定する。",
+    "ko": "카트리지 주 능력치: 치명 확률이 이미 60%대~70% 정도면 암속성 피해나 치명 피해. 50% 미만이면 치명 확률부터 확보해야 피해가 안정적이다.",
+    "zh-cn": "卡带主词条：暴击率已有 60 多到 70% 左右，用暗属性伤害或暴击伤害都行；低于 50% 就先保证暴击率，输出较平稳。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "reason",
+   "at": 98,
+   "topic": "play",
+   "text": {
+    "en": "{char:黑羽} is Exe's best teammate: her Skill's instant Esper Cycle lets him set off Nova as he comes in and go straight to SS, ready for his Ultimate.",
+    "zh-tw": "{char:黑羽}是 Exe 的最佳隊友：她的技能能瞬環合，切出 Exe 就觸發黯星，評分直接到 SS，接著就能開大。",
+    "ja": "Exeの最良の味方は{char:黑羽}。スキルの瞬間連環により、Exeに交代するだけで暗星が起き、評価が一気にSSになってすぐEXレール終結を使える。",
+    "ko": "Exe의 최고의 파트너는 {char:黑羽}다. 스킬의 즉시 사이클 덕분에 Exe로 교대하자마자 노바가 일어나 평가가 바로 SS가 되고 곧장 울티메이트를 쓸 수 있다.",
+    "zh-cn": "{char:黑羽}是 Exe 的最佳队友：她的技能能瞬环合，切出 Exe 就触发黯星，评分直接到 SS，接着就能开大。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 111,
+   "topic": "play",
+   "text": {
+    "en": "Without {char:黑羽}, take {char:灵可}: her Skill and her Ultimate both make Exe attack from off the field, which builds his rating and Frames before he comes in.",
+    "zh-tw": "沒有{char:黑羽}可以改用{char:灵可}：她的技能與大招都會讓 Exe 在後台出手，先把評分與幀數累積起來。",
+    "ja": "{char:黑羽}がいなければ{char:灵可}を使う。スキルでもEXレール終結でもExeが控えから攻撃するので、登場前に評価とフレームを溜められる。",
+    "ko": "{char:黑羽}가 없으면 {char:灵可}를 쓴다. 스킬과 울티메이트 모두 Exe가 필드 밖에서 공격하게 하므로 등장 전에 평가와 프레임을 쌓을 수 있다.",
+    "zh-cn": "没有{char:黑羽}可以改用{char:灵可}：她的技能与大招都会让 Exe 在后台出手，先把评分与帧数累积起来。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 743,
+   "topic": "play",
+   "text": {
+    "en": "Before Resonance 3 it is best to have {char:伊洛伊} in the team for energy, or the rotation does not run smoothly.",
+    "zh-tw": "三覺之前，隊伍裡最好有{char:伊洛伊}輔助充能，循環才會流暢。",
+    "ja": "覚醒3つになるまでは、エネルギー補助として{char:伊洛伊}を入れるのがよい。そうしてこそ立ち回りが滑らかになる。",
+    "ko": "각성 3개 전에는 에너지 보조로 {char:伊洛伊}를 넣는 것이 좋다. 그래야 로테이션이 매끄럽다.",
+    "zh-cn": "三觉之前，队伍里最好有{char:伊洛伊}辅助充能，循环才会流畅。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 741,
+   "topic": "play",
+   "text": {
+    "en": "Reach SS, use the Ultimate first and the Skill right after it, then Basic Attacks and dodge counters, with the Skill again each time it is ready: three to four Skills fit in one Ultimate.",
+    "zh-tw": "評分到 SS 後先開大、再放技能，接著普攻與閃避反擊，技能好了就再放：一次大招內能放三到四次技能。",
+    "ja": "評価がSSになったら先にEXレール終結、続けてスキル。その後は通常攻撃と回避反撃をつなぎ、スキルは使えるたびに使う。1回のEXレール終結中にスキルを3〜4回撃てる。",
+    "ko": "평가가 SS가 되면 울티메이트를 먼저 쓰고 바로 스킬을 쓴다. 이후 일반 공격과 회피 반격을 이어 가며 스킬은 준비될 때마다 쓴다. 울티메이트 한 번에 스킬을 서너 번 쓸 수 있다.",
+    "zh-cn": "评分到 SS 后先开大、再放技能，接着普攻与闪避反击，技能好了就再放：一次大招内能放三到四次技能。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 385,
+   "topic": "play",
+   "text": {
+    "en": "The fourth and fifth Basic Attack hits recover slowly and the fifth gives no Frames, so stop at four and dodge, or swap out on the fourth: Exe finishes the fourth hit off the field.",
+    "zh-tw": "普攻第四、五段後搖大，第五段又不給幀數，所以打四段就閃避；或在第四段切人合軸，Exe 會在後台自動打完第四段。",
+    "ja": "通常攻撃の4段目と5段目は後隙が大きく、5段目はフレームも得られない。4段で止めて回避するか、4段目で交代して合軸する。Exeは控えで4段目を打ち切る。",
+    "ko": "일반 공격 4·5타는 후딜이 크고 5타는 프레임도 주지 않는다. 4타에서 끊고 회피하거나 4타에 교대해 합축한다. Exe는 필드 밖에서 4타를 마저 친다.",
+    "zh-cn": "普攻第四、五段后摇大，第五段又不给帧数，所以打四段就闪避；或在第四段切人合轴，Exe 会在后台自动打完第四段。"
+   }
+  },
+  {
+   "source": "mofan-exe",
+   "kind": "tip",
+   "at": 756,
+   "topic": "play",
+   "text": {
+    "en": "With few Awakenings, meet attacks with dodge counters, which keep the rating up and also bring out clones; with many Awakenings, above all six, he can simply stand and attack.",
+    "zh-tw": "低覺醒時儘量用閃避反擊躲傷害，既不掉評分又能放出分身；高覺醒、尤其六覺時，基本可以站樁輸出。",
+    "ja": "覚醒が少ないうちは回避反撃で攻撃をしのぐ。評価が下がらず分身も出せる。覚醒が多ければ、特に6つなら、ほぼ立ち止まったまま攻撃できる。",
+    "ko": "각성이 적을 때는 회피 반격으로 공격을 피한다. 평가가 떨어지지 않고 분신도 나온다. 각성이 많으면, 특히 6개면 거의 제자리에서 공격만 해도 된다.",
+    "zh-cn": "低觉醒时尽量用闪避反击躲伤害，既不掉评分又能放出分身；高觉醒、尤其六觉时，基本可以站桩输出。"
+   }
+  },
+  {
+   "source": "dingguang-exe-easy",
+   "kind": "team",
+   "at": 17,
+   "label": null,
+   "members": [
+    [
+     "EXE"
+    ],
+    [
+     "黑羽"
+    ],
+    [
+     "早雾"
+    ],
+    [
+     "哈尼娅"
+    ]
+   ],
+   "note": {
+    "en": "slot order {char:Exe}, {char:黑羽}, {char:早雾}, {char:哈尼娅}; demonstrated on floor 12 of Beyond the Rails with a 6+1 Exe who does not wear his signature Arc",
+    "zh-tw": "隊伍順序為 {char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}；在軌外之境第 12 層示範，用的是 6+1 的 Exe，但沒帶專屬弧盤",
+    "ja": "並び順は{char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}。「軌道外領域」第12層での実演で、Exeは6+1だが専用弧盤は装備していない",
+    "ko": "자리 순서는 {char:Exe}, {char:黑羽}, {char:早雾}, {char:哈尼娅}. 「궤도 너머」 12층에서 시연했으며 Exe는 6+1이지만 전용 아크는 끼지 않았다",
+    "zh-cn": "队伍顺序为 {char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}；在轨外之境第 12 层示范，用的是 6+1 的 Exe，但没带专属弧盘"
+   }
+  },
+  {
+   "source": "dingguang-exe-easy",
+   "kind": "rotation",
+   "at": 24,
+   "team": "@17",
+   "steps": [
+    {
+     "who": "哈尼娅",
+     "do": "大招>技能"
+    },
+    {
+     "who": "早雾",
+     "do": "大招>技能"
+    },
+    {
+     "who": "黑羽",
+     "do": "技能",
+     "note": {
+      "en": "an instant Esper Cycle; swap at once",
+      "zh-tw": "瞬環合，隨即切人",
+      "ja": "瞬間連環。すぐ交代する",
+      "ko": "즉시 사이클. 바로 교대한다",
+      "zh-cn": "瞬环合，随即切人"
+     }
+    },
+    {
+     "who": "Exe",
+     "do": "技能",
+     "note": {
+      "en": "entering sets off Nova; slip in one Skill and swap back (it can be left out)",
+      "zh-tw": "切入即觸發黯星；偷一個技能就切回（可省略）",
+      "ja": "登場で暗星が起きる。スキルを1回だけ挟んで戻る（省略可）",
+      "ko": "등장하면 노바가 일어난다. 스킬을 한 번만 쓰고 돌아온다(생략 가능)",
+      "zh-cn": "切入即触发黯星；偷一个技能就切回（可省略）"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招>普攻*3>强化技能",
+     "note": {
+      "en": "the Enhanced Skill as soon as it lights up",
+      "zh-tw": "強化技能亮起就放",
+      "ja": "強化スキルは光ったらすぐ使う",
+      "ko": "강화 스킬이 켜지면 바로 쓴다",
+      "zh-cn": "强化技能亮起就放"
+     }
+    },
+    {
+     "who": "Exe",
+     "do": "大招>(普攻>技能)",
+     "note": {
+      "en": "keep tapping Basic Attack and use the Skill whenever it is ready, until the Cycle gauge is full",
+      "zh-tw": "一直點普攻，技能好了就放，直到環合槽滿",
+      "ja": "通常攻撃を続け、スキルは使えるたびに使う。連環ゲージが満ちるまで続ける",
+      "ko": "일반 공격을 계속하고 스킬은 준비될 때마다 쓴다. 사이클 게이지가 찰 때까지 이어 간다",
+      "zh-cn": "一直点普攻，技能好了就放，直到环合槽满"
+     }
+    },
+    {
+     "who": "黑羽",
+     "do": "大招",
+     "note": {
+      "en": "second-stage Ultimate",
+      "zh-tw": "第二段大招",
+      "ja": "EXレール終結の2段目",
+      "ko": "울티메이트 2단",
+      "zh-cn": "第二段大招"
+     }
+    }
+   ],
+   "note": {
+    "en": "then start over from the supports with the same order; if a support's Ultimate is not ready, use only the Skill and move on",
+    "zh-tw": "接著從輔助重新開始，循環與啟動相同；輔助的大招沒好就不等，只放技能",
+    "ja": "その後はサポートに戻り、同じ順で繰り返す。サポートのEXレール終結が溜まっていなければ待たず、スキルだけ使って次へ進む",
+    "ko": "그다음 서포터부터 같은 순서로 반복한다. 서포터의 울티메이트가 준비되지 않았으면 기다리지 않고 스킬만 쓰고 넘어간다",
+    "zh-cn": "接着从辅助重新开始，循环与启动相同；辅助的大招没好就不等，只放技能"
+   }
+  },
+  {
+   "source": "dingguang-exe-easy",
+   "kind": "reason",
+   "at": 15,
+   "topic": "team:@17",
+   "text": {
+    "en": "Below six Awakenings, Exe cannot do without {char:黑羽}; the other two slots are open, and the creator clears without {char:伊洛伊}'s energy support.",
+    "zh-tw": "Exe 沒到六覺時，{char:黑羽}是剛需；另外兩個位置隨意，創作者連能充能的{char:伊洛伊}都沒帶。",
+    "ja": "覚醒6つに満たないExeには{char:黑羽}が必須。残り2枠は自由で、投稿者はエネルギー補助の{char:伊洛伊}も入れていない。",
+    "ko": "각성 6개 미만의 Exe에게 {char:黑羽}는 필수다. 나머지 두 자리는 자유이며 제작자는 에너지를 채워 주는 {char:伊洛伊}도 넣지 않았다.",
+    "zh-cn": "Exe 没到六觉时，{char:黑羽}是刚需；另外两个位置随意，创作者连能充能的{char:伊洛伊}都没带。"
+   }
+  },
+  {
+   "source": "dingguang-exe-easy",
+   "kind": "tip",
+   "at": 72,
+   "topic": "team:@17",
+   "text": {
+    "en": "No need for four hits and a heavy attack: just keep tapping Basic Attack.",
+    "zh-tw": "不必講究「A4 下接重擊」，一直點普攻就好。",
+    "ja": "「4段から重撃」にこだわる必要はなく、通常攻撃を連打するだけでよい。",
+    "ko": "「4타 뒤 강공격」을 신경 쓸 필요 없이 일반 공격만 계속 누르면 된다.",
+    "zh-cn": "不必讲究「A4 下接重击」，一直点普攻就好。"
+   }
+  },
+  {
+   "source": "dingguang-exe-six",
+   "kind": "pull",
+   "at": 547,
+   "text": {
+    "en": "After pulling and playing him at six Awakenings, his verdict stands: he recommends only not pulling or 6+1 (six Awakenings and the signature Arc). For a player who really lacks a team, has 80 Arc banner keys, plays well and owns a {char:黑羽} not tied to another team, pulling is acceptable, not recommended.",
+    "zh-tw": "抽到六覺並實際玩過後，他的最終評價不變：只推薦不抽，或抽到 6+1（六覺醒加專屬弧盤）。若真的缺隊伍、有 80 把弧盤卡池鑰匙、手法過關，又有沒被別隊鎖死的{char:黑羽}，也只是「可以抽」，不是推薦抽。",
+    "ja": "覚醒6つまで引いて使った後も結論は変わらない。勧めるのは、引かないか、6+1（覚醒6つと専用弧盤）まで引くかのどちらかだけ。チームが本当に足りず、弧盤ガチャの鍵が80本あり、腕前も十分で、他の編成に固定されていない{char:黑羽}がいる場合も、「引いてもよい」だけで勧めてはいない。",
+    "ko": "각성 6개까지 뽑아 써 본 뒤에도 결론은 그대로다. 뽑지 않거나 6+1(각성 6개와 전용 아크)까지 가는 것만 추천한다. 파티가 정말 부족하고 아크 뽑기 열쇠 80개, 충분한 손기술, 다른 파티에 묶이지 않은 {char:黑羽}를 갖췄더라도 「뽑아도 된다」일 뿐 추천은 아니다.",
+    "zh-cn": "抽到六觉并实际玩过后，他的最终评价不变：只推荐不抽，或抽到 6+1（六觉醒加专属弧盘）。若真的缺队伍、有 80 把弧盘卡池钥匙、手法过关，又有没被别队锁死的{char:黑羽}，也只是「可以抽」，不是推荐抽。"
+   }
+  },
+  {
+   "source": "dingguang-exe-six",
+   "kind": "pull",
+   "at": 328,
+   "text": {
+    "en": "He calls 3+1 the most disadvantaged tier, far behind other strong main DPS characters at 3+1.",
+    "zh-tw": "他認為 3+1 是劣勢中的劣勢，跟其他優秀主 C 的 3+1 差太多。",
+    "ja": "3+1は最も不利な段階で、ほかの優秀なメインアタッカーの3+1に大きく劣るとする。",
+    "ko": "3+1은 가장 불리한 구간이며 다른 우수한 메인 딜러의 3+1에 크게 못 미친다고 본다.",
+    "zh-cn": "他认为 3+1 是劣势中的劣势，跟其他优秀主 C 的 3+1 差太多。"
+   }
+  },
+  {
+   "source": "dingguang-exe-six",
+   "kind": "pull",
+   "at": 451,
+   "text": {
+    "en": "At 0+1 Exe's floor is on the low side but his ceiling is high for players with good swap combos, though not necessarily the highest.",
+    "zh-tw": "0+1 的 Exe 下限偏低，但會合軸、有手法的話上限很高，只是不一定最高。",
+    "ja": "0+1のExeは下限が低めだが、合軸の腕があれば上限は高い。ただし最高とは限らない。",
+    "ko": "0+1 Exe는 저점이 낮은 편이지만 합축 실력이 있으면 고점이 높다. 다만 반드시 가장 높은 것은 아니다.",
+    "zh-cn": "0+1 的 Exe 下限偏低，但会合轴、有手法的话上限很高，只是不一定最高。"
+   }
+  },
+  {
+   "source": "dingguang-exe-six",
+   "kind": "gain",
+   "at": 56,
+   "item": {
+    "resonance": 3
+   },
+   "value": {
+    "en": "little, in his view",
+    "zh-tw": "他認為給的不多",
+    "ja": "投稿者の評価では伸びは小さい",
+    "ko": "제작자는 상승 폭이 작다고 본다",
+    "zh-cn": "他认为给的不多"
+   },
+   "cond": {
+    "en": "he corrects his earlier video: the 25% is Charge Efficiency for the Ultimate, not rating gain; with his easy rotation the Ultimate already comes back fairly well at 0+1, and a locked SSS is only slightly better than SS",
+    "zh-tw": "他更正前一支影片：25% 是大招的充能效率，不是評分效率；用他的輪椅軸，0+1 時大招就來得不錯，而鎖定 SSS 比 SS 的提升非常小",
+    "ja": "以前の動画を訂正：25%は評価の上昇ではなく、EXレール終結のチャージ効率。投稿者の簡単な立ち回りなら0+1でもEXレール終結は十分に回り、SSSの維持もSSと比べた伸びはごくわずか",
+    "ko": "이전 영상을 정정했다. 25%는 평가 상승이 아니라 울티메이트 충전 효율이다. 그의 쉬운 로테이션이면 0+1에서도 울티메이트가 꽤 잘 돌아오고, SSS 고정도 SS보다 아주 조금 나을 뿐이다",
+    "zh-cn": "他更正前一支影片：25% 是大招的充能效率，不是评分效率；用他的轮椅轴，0+1 时大招就来得不错，而锁定 SSS 比 SS 的提升非常小"
+   }
+  },
+  {
+   "source": "dingguang-exe-six",
+   "kind": "gain",
+   "at": 385,
+   "item": {
+    "resonance": 6
+   },
+   "value": {
+    "en": "reaches Ω within seconds without any Esper Cycle to start him, and stays there",
+    "zh-tw": "不靠任何環合啟動，上場幾秒就到 Ω，之後不再掉",
+    "ja": "連環による起動がなくても数秒でΩに届き、その後は下がらない",
+    "ko": "사이클 시동 없이도 몇 초 만에 Ω에 도달하고 이후 떨어지지 않는다",
+    "zh-cn": "不靠任何环合启动，上场几秒就到 Ω，之后不再掉"
+   },
+   "cond": {
+    "en": "so {char:黑羽} is no longer required, but the creator would still bring her for her strength and her Nova enhancement; the first burst does not reach Ω, only the Basic Attacks after it do",
+    "zh-tw": "所以不再強制需要{char:黑羽}，但她太強、又有黯星強化，創作者仍會帶她；第一波爆發吃不到 Ω，要在之後普攻幾下才到",
+    "ja": "そのため{char:黑羽}は必須でなくなるが、強さと暗星強化のため投稿者はやはり入れる。最初のバーストではΩに届かず、その後の通常攻撃で届く",
+    "ko": "그래서 {char:黑羽}가 필수는 아니지만, 강력함과 노바 강화 때문에 제작자는 여전히 데려간다. 첫 버스트에서는 Ω에 닿지 못하고 그 뒤 일반 공격 몇 번을 해야 닿는다",
+    "zh-cn": "所以不再强制需要{char:黑羽}，但她太强、又有黯星强化，创作者仍会带她；第一波爆发吃不到 Ω，要在之后普攻几下才到"
    }
   }
  ]

@@ -9,10 +9,12 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 32편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27 확인)"
-lastVerified: 2026-12-27
+appliesTo: "1.0 버전, 1.1 버전, 1.2 버전, 1.3 버전, 1.5 버전, 1.6 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; Bilibili 영상 33편(2026-04-28~2026-12-20 게시, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29 확인)"
+lastVerified: 2026-12-29
 caveat: "파티에서 「또는」으로 이은 캐릭터는 그중 한 명만 있으면 된다."
 sources:
+  - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】 (Bilibili, 叮咣一顿炫, 2026-11-27)"
+    url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？ (Bilibili, 思考喵星人, 2026-12-19)"
     url: https://www.bilibili.com/video/BV11JU7zAEbh/
   - title: "【异环】01主c妮夏空幕选择，实战告诉你结果！ (Bilibili, 睿智的笨猫猫, 2026-12-18)"
@@ -143,6 +145,10 @@ sources:
 | 파티 | [니샤](/ko/characters/nitsa/) + [라크리모사](/ko/characters/lacrimosa/) + [사키리](/ko/characters/sakiri/) 또는 [링코](/ko/characters/linko/) 또는 [엘림](/ko/characters/elyms/) + [일로이](/ko/characters/iroi/) | 레이븐이 없을 때의 파티. 라크리모사에게 각성 6이 필요하다. 나머지 두 자리는 버프 서포터로, 화면의 예시는 사키리와 일로이다 |
 
 ## Exe
+
+| [叮咣一顿炫, Exe 공략](https://www.bilibili.com/video/BV1AV1sz6EfL/) | 멤버 | 비고 |
+| --- | --- | --- |
+| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) | 자리 순서는 Exe, 레이븐, 사키리, 하니엘. 「궤도 너머」 12층에서 시연했으며 Exe는 6+1이지만 전용 아크는 끼지 않았다 |
 
 | [大宅鱼儿, Exe 공략](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 멤버 |
 | --- | --- |

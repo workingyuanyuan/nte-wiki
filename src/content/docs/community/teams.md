@@ -9,10 +9,12 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 32 Bilibili videos (2026-04-28 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.5, Version 1.6, CN server, CN creator test server; 33 Bilibili videos (2026-04-28 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "In a team, characters joined by \"or\" fill one slot: any one of them."
 sources:
+  - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】 (Bilibili, 叮咣一顿炫, 2026-11-27)"
+    url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？ (Bilibili, 思考喵星人, 2026-12-19)"
     url: https://www.bilibili.com/video/BV11JU7zAEbh/
   - title: "【异环】01主c妮夏空幕选择，实战告诉你结果！ (Bilibili, 睿智的笨猫猫, 2026-12-18)"
@@ -143,6 +145,10 @@ sources:
 | Team | [Nitsa](/characters/nitsa/) + [Lacrimosa](/characters/lacrimosa/) + [Sakiri](/characters/sakiri/) or [Linko](/characters/linko/) or [Elyms](/characters/elyms/) + [Iroi](/characters/iroi/) | for players without Blackbird; Lacrimosa needs Awakening 6, and the last two slots are buffers, shown on screen with Sakiri and Iroi |
 
 ## Exe
+
+| [叮咣一顿炫, Exe guide](https://www.bilibili.com/video/BV1AV1sz6EfL/) | Members | Note |
+| --- | --- | --- |
+| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Haniel](/characters/haniel/) | slot order Exe, Blackbird, Sakiri, Haniel; demonstrated on floor 12 of Beyond the Rails with a 6+1 Exe who does not wear his signature Arc |
 
 | [大宅鱼儿, Exe guide](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | Members |
 | --- | --- |

@@ -9,10 +9,12 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，國服、國服創作體驗服；32 部 Bilibili 影片（2026-04-28 至 2026-12-20 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26、2026-12-27 讀取）"
-lastVerified: 2026-12-27
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，國服、國服創作體驗服；33 部 Bilibili 影片（2026-04-28 至 2026-12-20 發布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29 讀取）"
+lastVerified: 2026-12-29
 caveat: "隊伍中以「或」相連的角色只需其中一名。"
 sources:
+  - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】（Bilibili，叮咣一頓炫，2026-11-27）"
+    url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？（Bilibili，思考喵星人，2026-12-19）"
     url: https://www.bilibili.com/video/BV11JU7zAEbh/
   - title: "【异环】01主c妮夏空幕选择，实战告诉你结果！（Bilibili，睿智的笨貓貓，2026-12-18）"
@@ -143,6 +145,10 @@ sources:
 | 隊伍 | [妮夏](/zh-tw/characters/nitsa/) + [安魂曲](/zh-tw/characters/lacrimosa/) + [早霧](/zh-tw/characters/sakiri/)或[靈可](/zh-tw/characters/linko/)或[曳爾沐](/zh-tw/characters/elyms/) + [伊洛伊](/zh-tw/characters/iroi/) | 沒有黑羽時的配隊；安魂曲要有覺醒 6，後兩格都是增益輔助，畫面上示範的是早霧與伊洛伊 |
 
 ## Exe
+
+| [叮咣一頓炫，Exe攻略](https://www.bilibili.com/video/BV1AV1sz6EfL/) | 成員 | 備註 |
+| --- | --- | --- |
+| 隊伍 | [Exe](/zh-tw/characters/exe/) + [黑羽](/zh-tw/characters/blackbird/) + [早霧](/zh-tw/characters/sakiri/) + [哈尼婭](/zh-tw/characters/haniel/) | 隊伍順序為 Exe、黑羽、早霧、哈尼婭；在軌外之境第 12 層示範，用的是 6+1 的 Exe，但沒帶專屬弧盤 |
 
 | [大宅魚兒，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成員 |
 | --- | --- |

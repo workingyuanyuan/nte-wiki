@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "NTE player guides: teams and builds for 25 characters from 36 Bilibili guide videos."
+description: "NTE player guides: teams and builds for 25 characters from 37 Bilibili guide videos."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server, CN creator test server; 36 Bilibili videos (2026-04-23 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server, CN creator test server; 37 Bilibili videos (2026-04-23 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every team and build is a named creator's recommendation for the version and server the creator played, not game data."
 sources:
   - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-20)"
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1hTmXzNE4g/
   - title: "【异环1.6】妮夏详细攻略 (Bilibili, 打游戏的老二, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1NAmdzvEAc/
+  - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】 (Bilibili, 叮咣一顿炫, 2026-11-27)"
+    url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
@@ -122,6 +124,7 @@ sources:
 | 卡特亚 | [【异环】妮夏综合测评：双马尾荡秋千飞行！武器对比+技能解读+空幕选择+觉醒提升！](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
 | 梦轩dada | [【异环】妮夏攻略！首个心灵系大C值得抽吗？特效最华丽的角色？技能/弧盘/空幕/配队强度/养成/抽取建议！异环1.6](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
 | 打游戏的老二 | [【异环1.6】妮夏详细攻略](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 2026-12-17 | CN server | Version 1.6 | Nitsa |
+| 叮咣一顿炫 | [异环EXE 不用懂技能照着按就行【叮咣一顿按】](https://www.bilibili.com/video/BV1AV1sz6EfL/) | 2026-11-27 | CN server | Version 1.5 | Exe |
 | 思考喵星人 | [【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐](https://www.bilibili.com/video/BV1wtymzvEpb/) | 2026-11-26 | CN server | Version 1.5 | Exe |
 | 思考喵星人 | [【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐](https://www.bilibili.com/video/BV17QyyzHE8F/) | 2026-11-26 | CN server | Version 1.5 | Exe |
 | 零号攻略组 | [【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV15AymzQEDP/) | 2026-11-26 | CN server | Version 1.5 | Chaos |

@@ -2,6 +2,58 @@
  "_about": "One record per guide video of the community section (社群攻略): creator, the co-authors (`with`: those the video description names, and the account that posted the summary picture), title, address, publication and reading dates, the game version its tags name, the server the creator played (`cn`, or `cn_creator` for the CN creator test server 创作体验服, which a video's watermark names), the character it is about, and the id of the comment under the video that carries the creator's one-image summary (一图流), with that comment's author. No transcript, frame or copy of the picture is kept.",
  "sources": [
   {
+   "id": "dingguang-exe-six",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "抽到六觉之后，我对EXE的机制设计有了哪些新的理解？【异环】",
+   "url": "https://www.bilibili.com/video/BV1bf1yz6EX5/",
+   "published": "2026-11-29",
+   "read": "2026-12-29",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "dingguang-exe-easy",
+   "creator": "叮咣一顿炫",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "异环EXE 不用懂技能照着按就行【叮咣一顿按】",
+   "url": "https://www.bilibili.com/video/BV1AV1sz6EfL/",
+   "published": "2026-11-27",
+   "read": "2026-12-29",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "mofan-exe",
+   "creator": "莫凡的退休生活",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】无限影分身，EXE角色详解，玩法养成推荐。弧盘/配队/空幕/手法/觉醒",
+   "url": "https://www.bilibili.com/video/BV1FYymzwEwp/",
+   "published": "2026-11-26",
+   "read": "2026-12-29",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
+   "id": "mofan-exe-pull",
+   "creator": "莫凡的退休生活",
+   "with": [],
+   "platform": "Bilibili",
+   "title": "【异环】最强暗队主C，EXE到底值不值得抽？抽卡推荐！觉醒/弧盘/召唤定位解析",
+   "url": "https://www.bilibili.com/video/BV1LdyyzUE4k/",
+   "published": "2026-11-26",
+   "read": "2026-12-29",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "exe"
+  },
+  {
    "id": "sikaomiao-nitsa-swap",
    "creator": "思考喵星人",
    "with": [],
