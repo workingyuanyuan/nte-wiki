@@ -6,10 +6,12 @@ aliases:
   - "曳尔沐攻略"
   - "イェルム攻略"
   - "엘림 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 9 Bilibili videos (2026-11-05 to 2026-11-12, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.5, CN server, CN creator test server; 10 Bilibili videos (2026-11-05 to 2026-11-23, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-17, 2026-12-18, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
+  - title: "进来学硬核手法！曳尔沐真是异环必抽卡？值得加金？别被骗了！跟真红，明音绝配？妮夏将实装！值得花光资源吗？游戏最懂的好男人的详细抽卡养成攻略！ (Bilibili, 老懂是我了_DongGaming, 2026-11-23)"
+    url: https://www.bilibili.com/video/BV1BKyQzKEPN/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
   - title: "【异环】曳尔沐真红盈蓄队轮椅轴教学+养成一图流 (Bilibili, 带侠虎, 2026-11-05)"
@@ -55,6 +57,56 @@ sources:
 - Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Teams and rotations
+
+### Blossom team (老懂是我了_DongGaming)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/)) |
+| --- | --- | --- | --- |
+| 1 | Elyms | E ×2 → left click ×3 → E → Q | the three Basic Attacks light up the third Skill, which raises her to Strong Connection; only then the Ultimate |
+| 2 | Iroi | E → Q → hold left click | swapping in sets off Blossom; after the Ultimate hold Basic Attack and switch while her machine gun keeps firing |
+| 3 | Jiuyuan | E → Q → hold left click | the Ultimate once she has four bullets; then hold Basic Attack to empty them and switch meanwhile |
+| 4 | Nanally | E → Q → left click | press the aim key for the weapon skill along with the Ultimate; then Basic Attacks and Critical Ripostes until the Esper Cycle is full |
+| 5 | Elyms | E → left click ×3 → E → Q | she enters with her Support Skill at Medium Connection and sets off Blossom, so one Skill before the Basic Attacks is enough |
+| Note |  |  | then repeat from Iroi |
+
+### Akane Rin, Elyms, Iroi, Hotori (老懂是我了_DongGaming)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (老懂是我了_DongGaming) |
+| --- | --- | --- | --- |
+| 1 | Hotori | E |  |
+| 2 | Akane Rin | E |  |
+| 3 | Iroi | E |  |
+| 4 | Elyms | E ×2 → left click ×3 → E | no Ultimate yet: her full Esper Cycle is kept for later |
+| 5 | Hotori | swap in only | switch away at once; this is what saves the Cycle of Elyms |
+| 6 | Iroi | Q → hold left click | switch while the machine gun keeps firing |
+| 7 | Elyms | Q |  |
+| 8 | Akane Rin | Q → left click → E (Enhanced Skill) → E → left click → Q | swapping in with the full Cycle sets off Remora; the Enhanced Skill (Synced Resonance) once its energy is full, then the plain Skill, and the second-stage Ultimate before the buffs end |
+| 9 | Hotori | Q → left click | one round of Basic Attacks, three jump attacks, then Basic Attacks until her combo stacks reach 10, which ends the Ultimate |
+| Note |  |  | the next round opens with Elyms: Skill (once in his chart, twice in his narration), three Basic Attacks, Skill; then a quick swap to Hotori; Iroi: Skill, Ultimate, held Basic Attack; then on from step 7 |
+
+### Shinku, Elyms, Iroi, Akane Rin (老懂是我了_DongGaming)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how (老懂是我了_DongGaming) |
+| --- | --- | --- | --- |
+| 1 | Shinku | E ×2 | the first at 8 stacks of Menacing Gaze, the second after 5 more; this fills the Esper Cycle |
+| 2 | Elyms | E ×3 → Q | no Basic Attacks needed, thanks to Resonance 3 |
+| 3 | Iroi | Q → E → hold left click | swapping in sets off Blossom; switch while her machine gun keeps firing |
+| 4 | Shinku | swap in only | she brings the full Esper Cycle; switch away at once |
+| 5 | Akane Rin | Q → E → E (Enhanced Skill) → left click → Q | swapping in sets off Remora and Charge; Basic Attacks until the second-stage Ultimate is ready |
+| 6 | Shinku | Q → (left click → E) ×5 | Basic Attacks until Charge refills the Skill, five times; then the finisher, three dashes and the dragon flame, ends the Ultimate |
+| Note |  |  | against most bosses this one round ends the fight |
+
+|  | 老懂是我了_DongGaming |
+| --- | --- |
+| Tip | If the team is not built up enough to finish in one round, Elyms comes on first with three Skills and her Ultimate, Iroi follows with the machine gun, and Akane Rin finishes with her Ultimate, Skill and Basic Attacks. |
+| Reason | Both Akane Rin and Shinku need a rather high investment to feel good in one team; it is in essence a team of two main DPS. |
+| Reason | He calls Resonance 3 of Akane Rin a qualitative change: with it she can play as a burst sub-DPS who uses Ultimate, two Skills and Ultimate, then leaves. |
 
 ### Charge team (零号攻略组)
 
@@ -335,6 +387,12 @@ sources:
 | Tip | At 0+1, Elyms casts two Skills and her Ultimate at Medium Connection, as in the video; at 3+1 she needs three Skills and her Ultimate at Strong Connection, or the team does not get the full buff. The demo Elyms has the Resonance of three Awakenings but plays the 0+1 rotation. |
 | Tip | Do not bring Elyms back for Basic Attacks after Iroi: Blossom runs short of time, Shinku's Charge passive drops and she cannot reach five Skills. To reach Strong Connection, do it in Elyms's own turn: Skill twice, three Basic Attacks, Skill, Ultimate. |
 
+### Akane Rin, Elyms, Iroi, Blackbird (老懂是我了_DongGaming)
+
+|  | 老懂是我了_DongGaming |
+| --- | --- |
+| Reason | He rates Akane Rin with three supports highly, but calls it something of a luxury for now, since most players keep Blackbird for Chaos and Break teams. |
+
 ### Charge team (带侠虎)
 
 |  | [带侠虎](https://www.bilibili.com/video/BV1xM4t6REpQ/) |
@@ -361,6 +419,43 @@ sources:
 | --- | --- |
 | Reason | With Akane Rin as main DPS, Elyms solves the team's need for both Sakiri and Iroi; her mechanics do not fully fit, but she is strong enough to earn the slot. |
 | Tip | The team card: Akane Rin Far Side of the Moon with Street Boxer, main stat CRIT Rate / CRIT DMG, sub-stats CRIT Rate = CRIT DMG = DMG bonus of any kind > ATK Bonus; Elyms as in Shinku's team (Echoes on Hold, Lost Radiance, main stat CRIT DMG, Cycle Intensity above Iroi's); Blackbird Crime and Punishment with Devil's Blood: Curse, main stat CRIT DMG, sub-stats CRIT Rate > CRIT DMG = DMG bonus of any kind > ATK Bonus; Iroi as in Shinku's team (The Wrong Gate, Speedy Hedgehog, main stat CRIT Rate / Anima DMG bonus). |
+
+## Pulls and Awakenings
+
+| Advice ([老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/)) |
+| --- |
+| Take Elyms at 0+1 or go straight to 3+1. 1+1 adds something, but for its cost he would rather pull a new character at 0+0. |
+| As a support she is practically complete at 3+1: Awakenings 2, 5 and 6 do not help the team, and beyond them only Resonance 6 does. |
+| Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+60% CRIT DMG for the team), or 2, 3 and 6 for a sub-DPS. |
+| For players who care more about strength, he would skip a main DPS or a pure-damage sub-DPS rather than a support like her. For players with a fairly high but not very high budget, he puts the main DPS they like ahead of her 3+1. |
+
+| Item | Gain (老懂是我了_DongGaming) | Conditions |
+| --- | --- | --- |
+| Awakening 1 (404: Island Out of Reach) | +10% team CRIT DMG per stack used, once she casts her Ultimate | alone he finds it clearly worse than Awakening 4; Awakening 3 supplies more stacks, up to 4 |
+| Awakening 3 (504: Gateway Timeout) | her core Awakening, in his view | Awakenings 1, 2 and 6 all lose part of their effect without it |
+| Awakening 4 (302: Wish Redirected) | +20% CRIT DMG for the whole team | his pick for a single Awakening, since it has no setup; it stops if she is defeated |
+| Awakening 5 (304: Nothing Has Changed) | low priority overall | the full Esper Cycle at the start works once per battle, with a 30-second cooldown; it suits certain tactics, such as a faster opening burst for a Shinku team |
+| Resonance 3: For Auld Lang Syne, My Dear | changes how she plays, in his view | three Skills in a row, then the Ultimate, without Basic Attacks in between; this is why he advises against stopping at one or two Awakenings |
+| Resonance 6: Until Next Time, New Friend | the team ignores 12% of all RES | at six Awakenings; together with the ignored DEF of her signature Arc he calls the support top-tier |
+
+## Arcs and cartridges
+
+| Item | Gain ([老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/)) | Conditions |
+| --- | --- | --- |
+| Echoes on Hold | first choice | for the 12% ignored DEF and 8% ignored Cosmos RES it gives the team |
+| Blow up the Crowd | second choice | raises the ATK of the character on the field while she is off it |
+| Marching Beyond Time | usable, not much recommended | its effect does not buff the team, though he sees a hidden boost in its high base ATK; an exception is an Elyms with every Awakening, whose own damage is decent |
+
+|  | 老懂是我了_DongGaming |
+| --- | --- |
+| Reason | Lost Radiance is the least trouble; Speedy Hedgehog also works, but its bonus does not stack, so check whether your other supports already wear it. |
+
+## Playing tips
+
+|  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/) |
+| --- | --- |
+| Tip | Cast her Ultimate at Strong Connection. Below three Awakenings: two Skills, three Basic Attacks, the third Skill, then the Ultimate. From three Awakenings: three Skills in a row, then the Ultimate, sets off all of her buffs. |
+| Reason | In a team without Hathor or Akane Rin, he says Elyms needs Iroi or Nanally to reach the 8 stacks of her Cosmos DMG passive with her own Remora enhancement, since without them Blossom triggers only every two seconds. |
 
 ## Pulls and Awakenings
 

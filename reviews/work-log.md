@@ -2,6 +2,16 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-30: unattended guide watch, two version 1.5 guides taken
+
+- 30 claims, written by Claude Opus 5.6: 老懂是我了_DongGaming on Elyms (`BV1BKyQzKEPN`, 27) and 叮咣一顿炫 on Exe after six Awakenings (`BV1MX1KzcEb1`, 3). Read from burned-in captions (OCR), automatic subtitles and frames; the three rotation charts at full size.
+- First check: Gemini Neon (high, through agy) on the 30 claims of the first draft, against the video, captions and all five languages: 17 right, 13 to fix. All 13 changed, one of them (the fallback order of the Shinku team) in other words than proposed. The writer then found a further chart and team (Akane Rin with three supports) and added it.
+- Second check, the same model on all 31 of the corrected draft: 27 right, 4 to fix. All fixed except one point of the Shinku rotation: that the end of Shinku's Ultimate is not in the video; it is on the chart at 549, outside the part the checker had, so the writer alone read it. The last wordings were read by the writer and the prose reader only.
+- One tip was dropped afterwards because it repeated another.
+- Seven candidates decided: 2 taken, 4 declined, 1 held (the English Nitsa page is full).
+- Tools: Codex could not start (read-only file system).
+- Prose ledger: 236 units read by Claude Sonnet (`claude -p`), 4 flagged (3 repeats of one tip, 1 remark about the chart); all four changed or dropped, none accepted.
+
 ## 2026-12-29: unattended guide watch, four version 1.5 Exe guides taken
 
 - 33 claims, written by Claude Opus 5.6: 莫凡的退休生活 (`BV1FYymzwEwp`, 13, and `BV1LdyyzUE4k`, 11) and 叮咣一顿炫 (`BV1bf1yz6EX5`, 5, and `BV1AV1sz6EfL`, 4). Read from burned-in captions (OCR) and automatic subtitles; frames for the easy rotation, 莫凡's Arc percentages, his summon list and pull summary. `BV1bf1yz6EX5`, a talk, was read from its captions only. One claim rests on a reply.

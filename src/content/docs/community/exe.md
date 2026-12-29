@@ -4,12 +4,14 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 13 Bilibili videos (2026-11-26 to 2026-11-29, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-22, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.5, CN server, CN creator test server; 14 Bilibili videos (2026-11-26 to 2026-11-29, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-22, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
   - title: "抽到六觉之后，我对EXE的机制设计有了哪些新的理解？【异环】 (Bilibili, 叮咣一顿炫, 2026-11-29)"
     url: https://www.bilibili.com/video/BV1bf1yz6EX5/
+  - title: "六觉EXE能解绑黑羽了！解绑前后究竟怎么配队更强？【异环】 (Bilibili, 叮咣一顿炫, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1MX1KzcEb1/
   - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】 (Bilibili, 叮咣一顿炫, 2026-11-27)"
     url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
@@ -326,6 +328,17 @@ sources:
 | --- | --- | --- |
 | Resonance 3: save A Future We Never Imagined | little, in his view | he corrects his earlier video: the 25% is Charge Efficiency for the Ultimate, not rating gain; with his easy rotation the Ultimate already comes back fairly well at 0+1, and a locked SSS is only slightly better than SS |
 | Resonance 6: load The Unprovable Treasure | reaches Ω within seconds without any Esper Cycle to start him, and stays there | so Blackbird is no longer required, but the creator would still bring her for her strength and her Nova enhancement; the first burst does not reach Ω, only the Basic Attacks after it do |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1MX1KzcEb1/)) |
+| --- |
+| Even when six Awakenings let Exe start by himself, he still calls Blackbird the best teammate: when her enhanced Nova ends it deals damage again from what the target took, which suits Exe, who plays for long fights. |
+| He sees little point in freeing Blackbird for another team: if Sakiri would fill the last slot of Exe's team, he would rather replace her with Blackbird. |
+
+| Item | Gain (叮咣一顿炫) | Conditions |
+| --- | --- | --- |
+| Resonance 6: load The Unprovable Treasure | Ω about 8 seconds after his first Skill, by the stage timer | one test against a Lv. 72 boss, with the Ultimate ready and no switch to a teammate: S after the first Skill, SS with the Ultimate, SSS while attacking, Ω with the second Skill; the timer stops during the Ultimate's animation |
 
 ## Pulls and Awakenings
 

@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "NTE player guides: teams and builds for 25 characters from 37 Bilibili guide videos."
+description: "NTE player guides: teams and builds for 25 characters from 38 Bilibili guide videos."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server, CN creator test server; 37 Bilibili videos (2026-04-23 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, Version 1.1, Version 1.2, Version 1.3, Version 1.4, Version 1.5, Version 1.6, CN server, CN creator test server; 38 Bilibili videos (2026-04-23 to 2026-12-20, read 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every team and build is a named creator's recommendation for the version and server the creator played, not game data."
 sources:
   - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇 (Bilibili, 叮咣一顿炫, 2026-12-20)"
@@ -60,6 +60,8 @@ sources:
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
   - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法 (Bilibili, 异环攻略组, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "进来学硬核手法！曳尔沐真是异环必抽卡？值得加金？别被骗了！跟真红，明音绝配？妮夏将实装！值得花光资源吗？游戏最懂的好男人的详细抽卡养成攻略！ (Bilibili, 老懂是我了_DongGaming, 2026-11-23)"
+    url: https://www.bilibili.com/video/BV1BKyQzKEPN/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解 (Bilibili, 零号攻略组, 2026-11-12)"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-05)"
@@ -134,6 +136,7 @@ sources:
 | 梦轩dada | [【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 2026-11-26 | CN server | Version 1.5 | Exe |
 | 打游戏的老二 | [【异环1.5】Exe详细攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 2026-11-26 | CN server | Version 1.5 | Exe |
 | 异环攻略组 | [【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 2026-11-26 | CN server | Version 1.5 | Exe |
+| 老懂是我了_DongGaming | [进来学硬核手法！曳尔沐真是异环必抽卡？值得加金？别被骗了！跟真红，明音绝配？妮夏将实装！值得花光资源吗？游戏最懂的好男人的详细抽卡养成攻略！](https://www.bilibili.com/video/BV1BKyQzKEPN/) | 2026-11-23 | CN server | Version 1.5 | Elyms |
 | 零号攻略组 | [【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 2026-11-12 | CN server | Version 1.5 | Elyms |
 | 叫我棉被, 零号攻略组 | [【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 2026-11-05 | CN server | Version 1.5 | Elyms |
 | 卡特亚 | [【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 2026-11-05 | CN creator test server | Version 1.5 | Elyms |

@@ -9,10 +9,12 @@ aliases:
   - "NTE teams"
   - "異環配隊"
   - "异环配队"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，国服、国服创作体验服；33 部 Bilibili 视频（2026-04-28 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29 读取）"
-lastVerified: 2026-12-29
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.5 版、1.6 版，国服、国服创作体验服；34 部 Bilibili 视频（2026-04-28 至 2026-12-20 发布，2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29、2026-12-30 读取）"
+lastVerified: 2026-12-30
 caveat: "队伍中以「或」相连的角色只需其中一名。"
 sources:
+  - title: "进来学硬核手法！曳尔沐真是异环必抽卡？值得加金？别被骗了！跟真红，明音绝配？妮夏将实装！值得花光资源吗？游戏最懂的好男人的详细抽卡养成攻略！（Bilibili，老懂是我了_DongGaming，2026-11-23）"
+    url: https://www.bilibili.com/video/BV1BKyQzKEPN/
   - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】（Bilibili，叮咣一顿炫，2026-11-27）"
     url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "【异环1.6】1+1妮夏 x 懒人进阶轴丨这一次，融入了一些“简单易上手”的基础合轴！你还能学会吗？（Bilibili，思考喵星人，2026-12-19）"
@@ -240,6 +242,10 @@ sources:
 | 队伍 | [浔](/zh-cn/characters/hotori/) + [娜娜莉](/zh-cn/characters/nanally/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) | 更传统的浔队伍 |
 
 ## 娜娜莉
+
+| [老懂是我了_DongGaming，曳尔沐攻略](https://www.bilibili.com/video/BV1BKyQzKEPN/) | 成员 | 备注 |
+| --- | --- | --- |
+| 创生队 | [娜娜莉](/zh-cn/characters/nanally/) + [曳尔沐](/zh-cn/characters/elyms/) + [伊洛伊](/zh-cn/characters/iroi/) + [九原](/zh-cn/characters/jiuyuan/) | 0+1；依此顺序排 1 至 4 号位；在第 12 层示范 |
 
 | [叫我棉被、零号攻略组，曳尔沐攻略](https://www.bilibili.com/video/BV1Czxo6AEBF/#reply319231791153) | 成员 |
 | --- | --- |

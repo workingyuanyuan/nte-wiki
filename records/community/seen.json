@@ -1139,6 +1139,15 @@
    "held": true
   },
   {
+   "id": "BV1Z9m9zQEu7",
+   "published": "2026-12-17",
+   "decided": "2026-12-30 06:20",
+   "creator": "莫凡的退休生活",
+   "title": "妮夏数值测评|1觉/3觉/6觉，主流队伍实战对比测试。明音/EXE/黑羽",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
    "id": "BV1ZEmdzWEb9",
    "published": "2026-12-17",
    "decided": "2026-12-21 06:06",
@@ -1325,6 +1334,14 @@
    "held": true
   },
   {
+   "id": "BV1pkUxznET3",
+   "published": "2026-12-20",
+   "decided": "2026-12-30 06:20",
+   "creator": "海特洛猫丸",
+   "title": "e8= Q#究竟何意？异环14把up专武含义解密！",
+   "reason": "Not a guide: the lore and references behind the signature Arcs, no advice for playing"
+  },
+  {
    "id": "BV1X1Ufz4END",
    "published": "2026-12-21",
    "decided": "2026-12-29 09:10",
@@ -1449,6 +1466,14 @@
    "held": true
   },
   {
+   "id": "BV1jUSTz4Eod",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 06:20",
+   "creator": "逍遥の幻梦",
+   "title": "数据可视化 10款热门二游武器池大对账 谁是良心谁是区",
+   "reason": "Not a guide: compares the weapon-banner odds of ten games; no advice for a character, team or build (judged by title and description)"
+  },
+  {
    "id": "BV1pEShzNE5r",
    "published": "2026-12-25",
    "decided": "2026-12-29 09:10",
@@ -1488,6 +1513,22 @@
    "creator": "莫凡的退休生活",
    "title": "【异环】2.0下半，夭夭官宣。相属性格斗师。组队定位猜想",
    "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
+   "id": "BV1Pa1ZziEp2",
+   "published": "2026-12-28",
+   "decided": "2026-12-30 06:20",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】海特洛剑人tv之规则破坏者",
+   "reason": "Joke, fan film or music, not a guide (judged by title, description and tags)"
+  },
+  {
+   "id": "BV1QZ1ZzUEMa",
+   "published": "2026-12-28",
+   "decided": "2026-12-30 06:20",
+   "creator": "莫凡的退休生活",
+   "title": "这个你真的不知道，异环早期官网，隐藏彩蛋解析！",
+   "reason": "Not a guide: hidden details of the game's first official website; no advice for playing"
   }
  ]
 }
