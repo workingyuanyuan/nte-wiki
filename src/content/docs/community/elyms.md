@@ -99,7 +99,7 @@ sources:
 | 3 | Iroi | Q → E → hold left click | swapping in sets off Blossom; switch while her machine gun keeps firing |
 | 4 | Shinku | swap in only | she brings the full Esper Cycle; switch away at once |
 | 5 | Akane Rin | Q → E → E (Enhanced Skill) → left click → Q | swapping in sets off Remora and Charge; Basic Attacks until the second-stage Ultimate is ready |
-| 6 | Shinku | Q → (left click → E) ×5 | Basic Attacks until Charge refills the Skill, five times; then the finisher, three dashes and the dragon flame, ends the Ultimate |
+| 6 | Shinku | Q → (left click → E) ×5 | Basic Attacks until Charge refills the Skill, five times |
 | Note |  |  | against most bosses this one round ends the fight |
 
 |  | 老懂是我了_DongGaming |
@@ -425,8 +425,8 @@ sources:
 | Advice ([老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/)) |
 | --- |
 | Take Elyms at 0+1 or go straight to 3+1. 1+1 adds something, but for its cost he would rather pull a new character at 0+0. |
-| As a support she is practically complete at 3+1: Awakenings 2, 5 and 6 do not help the team, and beyond them only Resonance 6 does. |
-| Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+60% CRIT DMG for the team), or 2, 3 and 6 for a sub-DPS. |
+| The creator considers her support build largely complete at 3+1. He does not prioritize Awakenings 2, 5 and 6 for that role. |
+| Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+60% team CRIT DMG for 20s after an Ultimate that consumed 4 stacks of Optical Illusion, while she is on the team and alive), or 2, 3 and 6 for a sub-DPS. |
 | For players who care more about strength, he would skip a main DPS or a pure-damage sub-DPS rather than a support like her. For players with a fairly high but not very high budget, he puts the main DPS they like ahead of her 3+1. |
 
 | Item | Gain (老懂是我了_DongGaming) | Conditions |
@@ -436,26 +436,26 @@ sources:
 | Awakening 4 (302: Wish Redirected) | +20% CRIT DMG for the whole team | his pick for a single Awakening, since it has no setup; it stops if she is defeated |
 | Awakening 5 (304: Nothing Has Changed) | low priority overall | the full Esper Cycle at the start works once per battle, with a 30-second cooldown; it suits certain tactics, such as a faster opening burst for a Shinku team |
 | Resonance 3: For Auld Lang Syne, My Dear | changes how she plays, in his view | three Skills in a row, then the Ultimate, without Basic Attacks in between; this is why he advises against stopping at one or two Awakenings |
-| Resonance 6: Until Next Time, New Friend | the team ignores 12% of all RES | at six Awakenings; together with the ignored DEF of her signature Arc he calls the support top-tier |
+| Resonance 6: Until Next Time, New Friend | the team ignores 12% of all RES | at six Awakenings, while she is on the team and alive; together with the ignored DEF of her signature Arc he calls the support top-tier |
 
 ## Arcs and cartridges
 
 | Item | Gain ([老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/)) | Conditions |
 | --- | --- | --- |
-| Echoes on Hold | first choice | for the 12% ignored DEF and 8% ignored Cosmos RES it gives the team |
+| Echoes on Hold | first choice | at Ascension 1 it gives the team 12% DEF Ignore after the wearer lands three Follow-up Attack hits following her Ultimate, and 8% Cosmos RES Penetration when she casts her Redirect Skill; both also apply when the wearer enters battle |
 | Blow up the Crowd | second choice | raises the ATK of the character on the field while she is off it |
 | Marching Beyond Time | usable, not much recommended | its effect does not buff the team, though he sees a hidden boost in its high base ATK; an exception is an Elyms with every Awakening, whose own damage is decent |
 
 |  | 老懂是我了_DongGaming |
 | --- | --- |
-| Reason | Lost Radiance is the least trouble; Speedy Hedgehog also works, but its bonus does not stack, so check whether your other supports already wear it. |
+| Reason | Lost Radiance is the least trouble. He also recommends Speedy Hedgehog when no other support has it equipped, since its effect does not stack. |
 
 ## Playing tips
 
 |  | [老懂是我了_DongGaming](https://www.bilibili.com/video/BV1BKyQzKEPN/) |
 | --- | --- |
 | Tip | Cast her Ultimate at Strong Connection. Below three Awakenings: two Skills, three Basic Attacks, the third Skill, then the Ultimate. From three Awakenings: three Skills in a row, then the Ultimate, sets off all of her buffs. |
-| Reason | In a team without Hathor or Akane Rin, he says Elyms needs Iroi or Nanally to reach the 8 stacks of her Cosmos DMG passive with her own Remora enhancement, since without them Blossom triggers only every two seconds. |
+| Reason | In a team without Hathor or Akane Rin, he says Elyms needs Iroi or Nanally to reach the 8 stacks of her Cosmos DMG passive with her own Remora enhancement, since an unmodified Vita Bud fires one Vita Pistil every two seconds. |
 
 ## Pulls and Awakenings
 

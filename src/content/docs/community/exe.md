@@ -669,10 +669,10 @@ sources:
 | Advice ([莫凡的退休生活](https://www.bilibili.com/video/BV1LdyyzUE4k/)) |
 | --- |
 | Well worth pulling if you lack a main DPS and have fitting supports; he can be skipped if you do not lack one, or if your Blackbird is already taken by Akane Rin or Zankou. |
-| Exe fills one role only: a main DPS, neither a sub-DPS nor a source of buffs for the team. |
+| He recommends Exe as a main DPS. |
 | He suits players without Akane Rin or Lacrimosa, and those who have Lacrimosa but find her damage lacking. |
 | Strongly recommended for new players and anyone short of a second team, starting at 0+1 or 1+1 (Awakenings + signature Arc). |
-| For strength-focused players 3+1 is the best value: besides the numbers, Resonance 3 adds energy regeneration and keeps the rating from dropping, so the rotation runs more smoothly. |
+| For strength-focused players 3+1 is the best value: besides the numbers, Resonance 3 adds Charge Efficiency and keeps the rating from dropping for the rest of the battle, so the rotation runs more smoothly. |
 | Six Awakenings are the ceiling, but the creator does not recommend going all the way without thought: the added gain is limited and the value is below 3+1. |
 | The one pitfall he names: without a support such as Blackbird or Linko who raises the rating at the start, Exe has to build it to S or SS himself before his Ultimate, so he starts more slowly. |
 
@@ -688,14 +688,14 @@ sources:
 |  | [莫凡的退休生活](https://www.bilibili.com/video/BV1LdyyzUE4k/) |
 | --- | --- |
 | Tip | Teammates are fairly free: Psyche Blackbird and Haniel, Incantation Sakiri, or all-round supports such as Elyms and Iroi. To fill his DMG bonus, the team needs at least one more source of summons. |
-| Tip | Avoid getting hit, since that lowers the rating: keep at range where you can, or answer attacks with dodge counters. |
+| Tip | Before Resonance 3, avoid getting hit, since that lowers the rating: keep at range where you can, or answer attacks with dodge counters. |
 
 ## Pulls and Awakenings
 
 | Item | Gain ([莫凡的退休生活](https://www.bilibili.com/video/BV1FYymzwEwp/)) | Conditions |
 | --- | --- | --- |
 | Resonance 3: save A Future We Never Imagined | very important in his view | 25% more Charge Efficiency matters because Exe starts from his Ultimate; above all, the rating no longer drops in battle, even when he is hit |
-| Resonance 6: load The Unprovable Treasure | more important still in his view | the Ω rating above SSS, with faster Frame gain; Awakening 2's ATK bonus rises from at most 30% to 50%; during the Ultimate the held Basic Attack executes bosses below 5% HP |
+| Resonance 6: load The Unprovable Treasure | more important still in his view | unlocks the Ω rating above SSS; while at Ω, Frames build up faster and Awakening 2 grants 50% ATK, up from the 30% at SSS; during the Ultimate the held Basic Attack executes bosses below 5% HP |
 
 ## Arcs and cartridges
 
@@ -716,7 +716,7 @@ sources:
 | --- | --- |
 | Reason | Blackbird is Exe's best teammate: her Skill's instant Esper Cycle lets him set off Nova as he comes in and go straight to SS, ready for his Ultimate. |
 | Tip | Without Blackbird, take Linko: her Skill and her Ultimate both make Exe attack from off the field, which builds his rating and Frames before he comes in. |
-| Tip | The fourth and fifth Basic Attack hits recover slowly and the fifth gives no Frames, so stop at four and dodge, or swap out on the fourth: Exe finishes the fourth hit off the field. |
+| Tip | The fourth and fifth Basic Attack hits recover slowly and the fifth gives no Frames, so stop at four and dodge. |
 | Tip | Reach SS, use the Ultimate first and the Skill right after it, then Basic Attacks and dodge counters, with the Skill again each time it is ready: three to four Skills fit in one Ultimate. |
 | Tip | Before Resonance 3 it is best to have Iroi in the team for energy, or the rotation does not run smoothly. |
 | Tip | With few Awakenings, meet attacks with dodge counters, which keep the rating up and also bring out clones; with many Awakenings, above all six, he can simply stand and attack. |

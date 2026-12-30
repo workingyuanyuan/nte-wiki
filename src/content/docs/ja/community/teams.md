@@ -150,7 +150,7 @@ sources:
 
 | [叮咣一顿炫，Exe攻略](https://www.bilibili.com/video/BV1AV1sz6EfL/) | メンバー | 注記 |
 | --- | --- | --- |
-| チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [ハニア](/ja/characters/haniel/) | 並び順はExe、クロバネ、早霧、ハニア。「軌道外領域」第12層での実演で、Exeは6+1だが専用弧盤は装備していない |
+| チーム | [Exe](/ja/characters/exe/) + [クロバネ](/ja/characters/blackbird/) + [早霧](/ja/characters/sakiri/) + [ハニア](/ja/characters/haniel/) | 並び順はExe、クロバネ、早霧、ハニア。「軌道外領域」第12層での実演で、Exeは覚醒6つで、専用弧盤は装備していない |
 
 | [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | メンバー |
 | --- | --- |

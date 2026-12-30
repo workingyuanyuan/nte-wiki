@@ -150,7 +150,7 @@ sources:
 
 | [叮咣一顿炫, Exe 공략](https://www.bilibili.com/video/BV1AV1sz6EfL/) | 멤버 | 비고 |
 | --- | --- | --- |
-| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) | 자리 순서는 Exe, 레이븐, 사키리, 하니엘. 「궤도 너머」 12층에서 시연했으며 Exe는 6+1이지만 전용 아크는 끼지 않았다 |
+| 파티 | [Exe](/ko/characters/exe/) + [레이븐](/ko/characters/blackbird/) + [사키리](/ko/characters/sakiri/) + [하니엘](/ko/characters/haniel/) | 자리 순서는 Exe, 레이븐, 사키리, 하니엘. 「궤도 너머」 12층에서 시연했으며 Exe는 각성 6개이고 전용 아크는 장착하지 않았다 |
 
 | [大宅鱼儿, Exe 공략](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 멤버 |
 | --- | --- |

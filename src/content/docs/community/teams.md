@@ -150,7 +150,7 @@ sources:
 
 | [叮咣一顿炫, Exe guide](https://www.bilibili.com/video/BV1AV1sz6EfL/) | Members | Note |
 | --- | --- | --- |
-| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Haniel](/characters/haniel/) | slot order Exe, Blackbird, Sakiri, Haniel; demonstrated on floor 12 of Beyond the Rails with a 6+1 Exe who does not wear his signature Arc |
+| Team | [Exe](/characters/exe/) + [Blackbird](/characters/blackbird/) + [Sakiri](/characters/sakiri/) + [Haniel](/characters/haniel/) | slot order Exe, Blackbird, Sakiri, Haniel; demonstrated on floor 12 of Beyond the Rails with an Exe at six Awakenings, his signature Arc unequipped |
 
 | [大宅鱼儿, Exe guide](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | Members |
 | --- | --- |

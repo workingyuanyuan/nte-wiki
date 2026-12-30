@@ -150,7 +150,7 @@ sources:
 
 | [叮咣一顿炫，Exe攻略](https://www.bilibili.com/video/BV1AV1sz6EfL/) | 成员 | 备注 |
 | --- | --- | --- |
-| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [早雾](/zh-cn/characters/sakiri/) + [哈尼娅](/zh-cn/characters/haniel/) | 队伍顺序为 Exe、黑羽、早雾、哈尼娅；在轨外之境第 12 层示范，用的是 6+1 的 Exe，但没带专属弧盘 |
+| 队伍 | [Exe](/zh-cn/characters/exe/) + [黑羽](/zh-cn/characters/blackbird/) + [早雾](/zh-cn/characters/sakiri/) + [哈尼娅](/zh-cn/characters/haniel/) | 队伍顺序为 Exe、黑羽、早雾、哈尼娅；在轨外之境第 12 层示范，Exe 为六觉醒，未装备专属弧盘 |
 
 | [大宅鱼儿，Exe攻略](https://www.bilibili.com/video/BV1Y4y2zjEeH/) | 成员 |
 | --- | --- |

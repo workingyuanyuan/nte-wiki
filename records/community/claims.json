@@ -26648,11 +26648,11 @@
    "kind": "pull",
    "at": 35,
    "text": {
-    "en": "Exe fills one role only: a main DPS, neither a sub-DPS nor a source of buffs for the team.",
-    "zh-tw": "Exe 的定位很專一：只能當主 C，不能當副 C，也不能給隊伍增益。",
-    "ja": "Exeの役割は一つだけで、メインアタッカー専門。サブアタッカーにはならず、チームへのバフもない。",
-    "ko": "Exe의 역할은 하나뿐이다. 메인 딜러 전용이며 서브 딜러로 쓸 수 없고 파티에 버프도 주지 못한다.",
-    "zh-cn": "Exe 的定位很专一：只能当主 C，不能当副 C，也不能给队伍增益。"
+    "en": "He recommends Exe as a main DPS.",
+    "zh-tw": "他推薦把 Exe 當主 C。",
+    "ja": "投稿者はExeをメインアタッカーとして勧める。",
+    "ko": "제작자는 Exe를 메인 딜러로 추천한다.",
+    "zh-cn": "他推荐把 Exe 当主 C。"
    }
   },
   {
@@ -26684,11 +26684,11 @@
    "kind": "pull",
    "at": 219,
    "text": {
-    "en": "For strength-focused players 3+1 is the best value: besides the numbers, Resonance 3 adds energy regeneration and keeps the rating from dropping, so the rotation runs more smoothly.",
-    "zh-tw": "強度向玩家以 3+1 性價比最高：除了數值加成，共鳴 3 還提高充能效率並讓評分不掉，循環更流暢。",
-    "ja": "強さ重視なら3+1が最もコストパフォーマンスが高い。数値の強化に加え、共振3でチャージ効率が上がり評価も下がらなくなるので、立ち回りがより滑らかになる。",
-    "ko": "성능을 중시한다면 3+1의 가성비가 가장 좋다. 수치 강화에 더해 공명 3이 충전 효율을 높이고 평가가 떨어지지 않게 해 로테이션이 더 매끄러워진다.",
-    "zh-cn": "强度向玩家以 3+1 性价比最高：除了数值加成，共鸣 3 还提高充能效率并让评分不掉，循环更流畅。"
+    "en": "For strength-focused players 3+1 is the best value: besides the numbers, Resonance 3 adds Charge Efficiency and keeps the rating from dropping for the rest of the battle, so the rotation runs more smoothly.",
+    "zh-tw": "強度向玩家以 3+1 性價比最高：除了數值加成，共鳴 3 還提高充能效率並讓評分直到本次戰鬥結束都不掉，循環更流暢。",
+    "ja": "強さ重視なら3+1が最もコストパフォーマンスが高い。数値の強化に加え、共振3でチャージ効率が上がりその戦闘が終わるまで評価も下がらなくなるので、立ち回りがより滑らかになる。",
+    "ko": "성능을 중시한다면 3+1의 가성비가 가장 좋다. 수치 강화에 더해 공명 3이 충전 효율을 높이고 해당 전투가 끝날 때까지 평가가 떨어지지 않게 해 로테이션이 더 매끄러워진다.",
+    "zh-cn": "强度向玩家以 3+1 性价比最高：除了数值加成，共鸣 3 还提高充能效率并让评分直到本次战斗结束都不掉，循环更流畅。"
    }
   },
   {
@@ -26734,11 +26734,11 @@
    "at": 108,
    "topic": "play",
    "text": {
-    "en": "Avoid getting hit, since that lowers the rating: keep at range where you can, or answer attacks with dodge counters.",
-    "zh-tw": "儘量別挨打，被打會掉評分：盡可能保持遠距離，或用閃避反擊躲傷害。",
-    "ja": "被弾すると評価が下がるので、できるだけ攻撃を受けない。なるべく距離を取るか、回避反撃でしのぐ。",
-    "ko": "맞으면 평가가 떨어지므로 되도록 맞지 않는다. 가능하면 거리를 두거나 회피 반격으로 피한다.",
-    "zh-cn": "尽量别挨打，被打会掉评分：尽可能保持远距离，或用闪避反击躲伤害。"
+    "en": "Before Resonance 3, avoid getting hit, since that lowers the rating: keep at range where you can, or answer attacks with dodge counters.",
+    "zh-tw": "未解鎖共鳴 3 時，儘量別挨打，被打會掉評分：盡可能保持遠距離，或用閃避反擊躲傷害。",
+    "ja": "共振3を解放する前は、被弾すると評価が下がるので、できるだけ攻撃を受けない。なるべく距離を取るか、回避反撃でしのぐ。",
+    "ko": "공명 3을 해금하기 전에는 맞으면 평가가 떨어지므로 되도록 맞지 않는다. 가능하면 거리를 두거나 회피 반격으로 피한다.",
+    "zh-cn": "未解锁共鸣 3 时，尽量别挨打，被打会掉评分：尽可能保持远距离，或用闪避反击躲伤害。"
    }
   },
   {
@@ -26804,11 +26804,11 @@
     "zh-cn": "他认为比共鸣 3 更重要"
    },
    "cond": {
-    "en": "the Ω rating above SSS, with faster Frame gain; Awakening 2's ATK bonus rises from at most 30% to 50%; during the Ultimate the held Basic Attack executes bosses below 5% HP",
-    "zh-tw": "SSS 之上多了 Ω 評分，幀數累積更快；覺醒 2 的攻擊力加成上限從 30% 提高到 50%；大招期間長按普攻可斬殺生命低於 5% 的 BOSS",
-    "ja": "SSSの上にΩ評価が加わり、フレームが早く溜まる。覚醒2の攻撃力アップの上限が30%から50%に上がり、EXレール終結中は通常攻撃長押しでHP5%未満のボスを処刑できる",
-    "ko": "SSS 위에 Ω 평가가 생겨 프레임이 더 빨리 쌓인다. 각성 2의 공격력 증가 상한이 30%에서 50%로 오르고, 울티메이트 중 일반 공격을 길게 눌러 HP 5% 미만 보스를 처형할 수 있다",
-    "zh-cn": "SSS 之上多了 Ω 评分，帧数累积更快；觉醒 2 的攻击力加成上限从 30% 提高到 50%；大招期间长按普攻可斩杀生命低于 5% 的 BOSS"
+    "en": "unlocks the Ω rating above SSS; while at Ω, Frames build up faster and Awakening 2 grants 50% ATK, up from the 30% at SSS; during the Ultimate the held Basic Attack executes bosses below 5% HP",
+    "zh-tw": "解鎖 SSS 之上的 Ω 評分；處於 Ω 時幀數累積更快，覺醒 2 的攻擊力加成由 SSS 時的 30% 提高到 50%；大招期間長按普攻可斬殺生命低於 5% 的 BOSS",
+    "ja": "SSSの上にΩ評価が解放される。Ωの間はフレームが早く溜まり、覚醒2の攻撃力アップがSSS時の30%から50%になる。EXレール終結中は通常攻撃長押しでHP5%未満のボスを処刑できる",
+    "ko": "SSS 위의 Ω 평가가 해금된다. Ω 상태에서는 프레임이 더 빨리 쌓이고 각성 2의 공격력 증가가 SSS 때의 30%에서 50%로 오른다. 울티메이트 중 일반 공격을 길게 눌러 HP 5% 미만 보스를 처형할 수 있다",
+    "zh-cn": "解锁 SSS 之上的 Ω 评分；处于 Ω 时帧数累积更快，觉醒 2 的攻击力加成由 SSS 时的 30% 提高到 50%；大招期间长按普攻可斩杀生命低于 5% 的 BOSS"
    }
   },
   {
@@ -26952,11 +26952,11 @@
    "at": 385,
    "topic": "play",
    "text": {
-    "en": "The fourth and fifth Basic Attack hits recover slowly and the fifth gives no Frames, so stop at four and dodge, or swap out on the fourth: Exe finishes the fourth hit off the field.",
-    "zh-tw": "普攻第四、五段後搖大，第五段又不給幀數，所以打四段就閃避；或在第四段切人合軸，Exe 會在後台自動打完第四段。",
-    "ja": "通常攻撃の4段目と5段目は後隙が大きく、5段目はフレームも得られない。4段で止めて回避するか、4段目で交代して合軸する。Exeは控えで4段目を打ち切る。",
-    "ko": "일반 공격 4·5타는 후딜이 크고 5타는 프레임도 주지 않는다. 4타에서 끊고 회피하거나 4타에 교대해 합축한다. Exe는 필드 밖에서 4타를 마저 친다.",
-    "zh-cn": "普攻第四、五段后摇大，第五段又不给帧数，所以打四段就闪避；或在第四段切人合轴，Exe 会在后台自动打完第四段。"
+    "en": "The fourth and fifth Basic Attack hits recover slowly and the fifth gives no Frames, so stop at four and dodge.",
+    "zh-tw": "普攻第四、五段後搖大，第五段又不給幀數，所以打四段就閃避。",
+    "ja": "通常攻撃の4段目と5段目は後隙が大きく、5段目はフレームも得られない。4段で止めて回避する。",
+    "ko": "일반 공격 4·5타는 후딜이 크고 5타는 프레임도 주지 않는다. 4타에서 끊고 회피한다.",
+    "zh-cn": "普攻第四、五段后摇大，第五段又不给帧数，所以打四段就闪避。"
    }
   },
   {
@@ -26992,11 +26992,11 @@
     ]
    ],
    "note": {
-    "en": "slot order {char:Exe}, {char:黑羽}, {char:早雾}, {char:哈尼娅}; demonstrated on floor 12 of Beyond the Rails with a 6+1 Exe who does not wear his signature Arc",
-    "zh-tw": "隊伍順序為 {char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}；在軌外之境第 12 層示範，用的是 6+1 的 Exe，但沒帶專屬弧盤",
-    "ja": "並び順は{char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}。「軌道外領域」第12層での実演で、Exeは6+1だが専用弧盤は装備していない",
-    "ko": "자리 순서는 {char:Exe}, {char:黑羽}, {char:早雾}, {char:哈尼娅}. 「궤도 너머」 12층에서 시연했으며 Exe는 6+1이지만 전용 아크는 끼지 않았다",
-    "zh-cn": "队伍顺序为 {char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}；在轨外之境第 12 层示范，用的是 6+1 的 Exe，但没带专属弧盘"
+    "en": "slot order {char:Exe}, {char:黑羽}, {char:早雾}, {char:哈尼娅}; demonstrated on floor 12 of Beyond the Rails with an Exe at six Awakenings, his signature Arc unequipped",
+    "zh-tw": "隊伍順序為 {char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}；在軌外之境第 12 層示範，Exe 為六覺醒，未裝備專屬弧盤",
+    "ja": "並び順は{char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}。「軌道外領域」第12層での実演で、Exeは覚醒6つで、専用弧盤は装備していない",
+    "ko": "자리 순서는 {char:Exe}, {char:黑羽}, {char:早雾}, {char:哈尼娅}. 「궤도 너머」 12층에서 시연했으며 Exe는 각성 6개이고 전용 아크는 장착하지 않았다",
+    "zh-cn": "队伍顺序为 {char:Exe}、{char:黑羽}、{char:早雾}、{char:哈尼娅}；在轨外之境第 12 层示范，Exe 为六觉醒，未装备专属弧盘"
    }
   },
   {
@@ -27558,11 +27558,11 @@
      "who": "真红",
      "do": "大招>(普攻>技能)*5",
      "note": {
-      "en": "Basic Attacks until Charge refills the Skill, five times; then the finisher, three dashes and the dragon flame, ends the Ultimate",
-      "zh-tw": "普攻等盈蓄把技能充滿，重複五次；再以處決穿梭三次、處決龍炎結束大招",
-      "ja": "充蓄でスキルが溜まるまで通常攻撃、これを5回。最後は処刑技の突進3回と竜炎で終結を締める",
-      "ko": "차지로 스킬이 찰 때까지 일반 공격, 이를 5회 반복. 마지막은 처형기의 돌진 3회와 용염으로 울티메이트를 끝낸다",
-      "zh-cn": "普攻等盈蓄把技能充满，重复五次；再以处决穿梭三次、处决龙炎结束大招"
+      "en": "Basic Attacks until Charge refills the Skill, five times",
+      "zh-tw": "普攻等盈蓄把技能充滿，重複五次",
+      "ja": "充蓄でスキルが溜まるまで通常攻撃、これを5回",
+      "ko": "차지로 스킬이 찰 때까지 일반 공격, 이를 5회 반복",
+      "zh-cn": "普攻等盈蓄把技能充满，重复五次"
      }
     }
    ],
@@ -27645,11 +27645,11 @@
    "at": 808,
    "topic": "play",
    "text": {
-    "en": "In a team without {char:哈索尔} or {char:明音凛}, he says {char:曳尔沐} needs {char:伊洛伊} or {char:娜娜莉} to reach the 8 stacks of her Cosmos DMG passive with her own Remora enhancement, since without them Blossom triggers only every two seconds.",
-    "zh-tw": "隊伍沒有{char:哈索尔}或{char:明音凛}時，他說單靠{char:曳尔沐}自己的延滯強化要疊滿被動的 8 層光屬性增傷，就要帶{char:伊洛伊}或{char:娜娜莉}，因為沒有這兩人，創生每兩秒才觸發一次。",
-    "ja": "{char:哈索尔}も{char:明音凛}もいないチームで、{char:曳尔沐}自身の延滞強化だけでパッシブの光ダメージアップ8スタックを得るには、{char:伊洛伊}か{char:娜娜莉}が必要だという。2人がいないと、創生は2秒に1回しか起きないため。",
-    "ko": "{char:哈索尔}나 {char:明音凛}이 없는 파티에서 {char:曳尔沐} 자신의 레모라 강화만으로 패시브의 빛속성 피해 증가 8중첩을 얻으려면 {char:伊洛伊}나 {char:娜娜莉}가 필요하다고 한다. 두 사람이 없으면 블라썸이 2초에 한 번만 발동하기 때문이다.",
-    "zh-cn": "队伍没有{char:哈索尔}或{char:明音凛}时，他说单靠{char:曳尔沐}自己的延滞强化要叠满被动的 8 层光属性增伤，就要带{char:伊洛伊}或{char:娜娜莉}，因为没有这两人，创生每两秒才触发一次。"
+    "en": "In a team without {char:哈索尔} or {char:明音凛}, he says {char:曳尔沐} needs {char:伊洛伊} or {char:娜娜莉} to reach the 8 stacks of her Cosmos DMG passive with her own Remora enhancement, since an unmodified Vita Bud fires one Vita Pistil every two seconds.",
+    "zh-tw": "隊伍沒有{char:哈索尔}或{char:明音凛}時，他說單靠{char:曳尔沐}自己的延滯強化要疊滿被動的 8 層光屬性增傷，就要帶{char:伊洛伊}或{char:娜娜莉}，因為未受強化的生機之蕾每兩秒才發射一枚生機花蕊。",
+    "ja": "{char:哈索尔}も{char:明音凛}もいないチームで、{char:曳尔沐}自身の延滞強化だけでパッシブの光ダメージアップ8スタックを得るには、{char:伊洛伊}か{char:娜娜莉}が必要だという。強化されていない花蕾は2秒ごとに花蕊を1発放つだけのため。",
+    "ko": "{char:哈索尔}나 {char:明音凛}이 없는 파티에서 {char:曳尔沐} 자신의 레모라 강화만으로 패시브의 빛속성 피해 증가 8중첩을 얻으려면 {char:伊洛伊}나 {char:娜娜莉}가 필요하다고 한다. 강화되지 않은 꽃봉오리는 2초에 한 번만 꽃술을 발사하기 때문이다.",
+    "zh-cn": "队伍没有{char:哈索尔}或{char:明音凛}时，他说单靠{char:曳尔沐}自己的延滞强化要叠满被动的 8 层光属性增伤，就要带{char:伊洛伊}或{char:娜娜莉}，因为未受强化的生机之蕾每两秒才发射一枚生机花蕊。"
    }
   },
   {
@@ -27669,11 +27669,11 @@
    "kind": "pull",
    "at": 386,
    "text": {
-    "en": "As a support she is practically complete at 3+1: Awakenings 2, 5 and 6 do not help the team, and beyond them only Resonance 6 does.",
-    "zh-tw": "當輔助的話，3+1 基本上就到頂了：覺醒 2、5、6 都不是輔助型的覺醒，再往上只有共鳴 6。",
-    "ja": "サポートとしては3+1でほぼ完成。覚醒2、5、6はサポート向けではなく、その先は共振6だけ。",
-    "ko": "서포터로는 3+1이면 사실상 완성이다. 각성 2, 5, 6은 서포트용이 아니고 그 위로는 공명 6뿐이다.",
-    "zh-cn": "当辅助的话，3+1 基本上就到顶了：觉醒 2、5、6 都不是辅助型的觉醒，再往上只有共鸣 6。"
+    "en": "The creator considers her support build largely complete at 3+1. He does not prioritize Awakenings 2, 5 and 6 for that role.",
+    "zh-tw": "當輔助的話，創作者認為 3+1 基本上就到頂了：覺醒 2、5、6 都不是輔助型的覺醒。",
+    "ja": "投稿者は、サポートとしては3+1でほぼ完成とみる。覚醒2、5、6はサポート向けではないという。",
+    "ko": "제작자는 서포터로는 3+1이면 사실상 완성이라고 본다. 각성 2, 5, 6은 서포트용이 아니라고 한다.",
+    "zh-cn": "当辅助的话，创作者认为 3+1 基本上就到顶了：觉醒 2、5、6 都不是辅助型的觉醒。"
    }
   },
   {
@@ -27681,11 +27681,11 @@
    "kind": "pull",
    "at": 962,
    "text": {
-    "en": "Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+60% CRIT DMG for the team), or 2, 3 and 6 for a sub-DPS.",
-    "zh-tw": "覺醒點法：一個點 4；兩個點 1、3；三個時，走輔助點 1、3、4（全隊暴擊傷害 +60%），走副 C 點 2、3、6。",
-    "ja": "覚醒の取り方：1つなら4、2つなら1と3、3つならサポートは1・3・4（チームのクリティカルダメージ+60%）、サブアタッカーは2・3・6。",
-    "ko": "각성 선택: 1개면 4, 2개면 1과 3, 3개면 서포터는 1·3·4(파티 치명 피해 +60%), 서브 딜러는 2·3·6.",
-    "zh-cn": "觉醒点法：一个点 4；两个点 1、3；三个时，走辅助点 1、3、4（全队暴击伤害 +60%），走副 C 点 2、3、6。"
+    "en": "Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+60% team CRIT DMG for 20s after an Ultimate that consumed 4 stacks of Optical Illusion, while she is on the team and alive), or 2, 3 and 6 for a sub-DPS.",
+    "zh-tw": "覺醒點法：一個點 4；兩個點 1、3；三個時，走輔助點 1、3、4（她在編隊內且存活，大招消耗 4 層錯視幻覺後，20 秒內全隊暴擊傷害 +60%），走副 C 點 2、3、6。",
+    "ja": "覚醒の取り方：1つなら4、2つなら1と3、3つならサポートは1・3・4（編成内で生存し、終結で錯視を4スタック消費すると、20秒間チームのクリティカルダメージ+60%）、サブアタッカーは2・3・6。",
+    "ko": "각성 선택: 1개면 4, 2개면 1과 3, 3개면 서포터는 1·3·4(파티에 있고 생존한 상태에서 울티메이트로 착시적 환각 4중첩을 소모하면 20초간 파티 치명 피해 +60%), 서브 딜러는 2·3·6.",
+    "zh-cn": "觉醒点法：一个点 4；两个点 1、3；三个时，走辅助点 1、3、4（她在编队内且存活，大招消耗 4 层错视幻觉后，20 秒内全队暴击伤害 +60%），走副 C 点 2、3、6。"
    }
   },
   {
@@ -27825,11 +27825,11 @@
     "zh-cn": "全队无视 12% 全属性抗性"
    },
    "cond": {
-    "en": "at six Awakenings; together with the ignored DEF of her signature Arc he calls the support top-tier",
-    "zh-tw": "六個覺醒時；再加上專屬弧盤的無視防禦，他認為輔助能力十分頂級",
-    "ja": "覚醒6つの場合。専用弧盤の防御無視と合わせ、サポート力は最上級だとする",
-    "ko": "각성 6개일 때. 전용 아크의 방어 무시와 합치면 서포트 능력이 최상급이라고 본다",
-    "zh-cn": "六个觉醒时；再加上专属弧盘的无视防御，他认为辅助能力十分顶级"
+    "en": "at six Awakenings, while she is on the team and alive; together with the ignored DEF of her signature Arc he calls the support top-tier",
+    "zh-tw": "六個覺醒，且她在編隊內並存活時；再加上專屬弧盤的無視防禦，他認為輔助能力十分頂級",
+    "ja": "覚醒6つで、編成内で生存している間。専用弧盤の防御無視と合わせ、サポート力は最上級だとする",
+    "ko": "각성 6개이며 파티에 있고 생존한 동안. 전용 아크의 방어 무시와 합치면 서포트 능력이 최상급이라고 본다",
+    "zh-cn": "六个觉醒，且她在编队内并存活时；再加上专属弧盘的无视防御，他认为辅助能力十分顶级"
    }
   },
   {
@@ -27847,11 +27847,11 @@
     "zh-cn": "首选"
    },
    "cond": {
-    "en": "for the 12% ignored DEF and 8% ignored Cosmos RES it gives the team",
-    "zh-tw": "給全隊 12% 無視防禦與 8% 光屬性抗性無視",
-    "ja": "チームに防御無視12%と光耐性無視8%を与えるため",
-    "ko": "파티에 방어 무시 12%와 빛속성 저항 무시 8%를 주기 때문",
-    "zh-cn": "给全队 12% 无视防御与 8% 光属性抗性无视"
+    "en": "at Ascension 1 it gives the team 12% DEF Ignore after the wearer lands three Follow-up Attack hits following her Ultimate, and 8% Cosmos RES Penetration when she casts her Redirect Skill; both also apply when the wearer enters battle",
+    "zh-tw": "一階時，開大後打出三次追加攻擊傷害，全隊無視 12% 防禦；施放變軌技能時，全隊無視 8% 光屬性異能抗性；裝備者進入戰鬥時，兩項效果也立即生效",
+    "ja": "1段階では、終結後に追撃で3回ダメージを与えるとチーム全体が防御を12%無視し、バイレールスキルを使うと光異能ダメージ耐性を8%無視する。装備者が戦闘に入ったときも両方がすぐ発動する",
+    "ko": "1단계에서는 울티메이트 후 추가 공격 피해를 3회 주면 파티가 방어를 12% 무시하고, 바이레일 스킬을 쓰면 빛속성 이능력 저항을 8% 무시한다. 착용자가 전투에 진입할 때도 두 효과가 즉시 발동한다",
+    "zh-cn": "一阶时，开大后打出三次追加攻击伤害，全队无视 12% 防御；施放变轨技能时，全队无视 8% 光属性异能抗性；装备者进入战斗时，两项效果也立即生效"
    }
   },
   {
@@ -27904,11 +27904,11 @@
    "at": 1150,
    "topic": "build",
    "text": {
-    "en": "{cart:失落光芒} is the least trouble; {cart:音速蓝刺猬} also works, but its bonus does not stack, so check whether your other supports already wear it.",
-    "zh-tw": "{cart:失落光芒}最省心；{cart:音速蓝刺猬}也能選，但效果不能疊加，要留意隊裡其他輔助是否已經帶了。",
-    "ja": "最も手間がないのは{cart:失落光芒}。{cart:音速蓝刺猬}も選べるが効果は重複しないため、他のサポートがすでに装備していないか確認する。",
-    "ko": "가장 신경 쓸 것이 없는 선택은 {cart:失落光芒}. {cart:音速蓝刺猬}도 가능하지만 효과가 중첩되지 않으므로 다른 서포터가 이미 끼고 있는지 확인한다.",
-    "zh-cn": "{cart:失落光芒}最省心；{cart:音速蓝刺猬}也能选，但效果不能叠加，要留意队里其他辅助是否已经带了。"
+    "en": "{cart:失落光芒} is the least trouble. He also recommends {cart:音速蓝刺猬} when no other support has it equipped, since its effect does not stack.",
+    "zh-tw": "{cart:失落光芒}最省心；他也推薦在其他輔助未裝備{cart:音速蓝刺猬}時使用這套卡帶，因為效果不能疊加。",
+    "ja": "最も手間がないのは{cart:失落光芒}。効果は重複しないため、他のサポートが装備していなければ{cart:音速蓝刺猬}も勧めている。",
+    "ko": "가장 신경 쓸 것이 없는 선택은 {cart:失落光芒}. 효과가 중첩되지 않으므로 다른 서포터가 장착하지 않은 경우 {cart:音速蓝刺猬}도 추천한다.",
+    "zh-cn": "{cart:失落光芒}最省心；他也推荐在其他辅助未装备{cart:音速蓝刺猬}时使用这套卡带，因为效果不能叠加。"
    }
   }
  ]
