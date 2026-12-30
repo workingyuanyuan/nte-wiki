@@ -40,7 +40,7 @@ import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, pageFiles } from '../src/lib/content-index.mjs';
 import { checkFound } from './check-found.mjs';
 import { checkHeadings } from './check-headings.mjs';
-import { TASKS, HEAD_TEXT, COMMUNITY, DECORATION, AROUND, LIMIT, fileOf, isHome, isChild, isCommunity, hasChildRow, normalize, required } from './check-page.mjs';
+import { TASKS, HEAD_TEXT, COMMUNITY, DECORATION, AROUND, LIMIT, fileOf, isHome, isChild, isCommunity, hasChildRow, linkedUrls, normalize, required } from './check-page.mjs';
 import { checkProse, openUnits } from './prose-review.mjs';
 import { rawUnits } from './prose-units.mjs';
 import { runPool, servePool, poolTask, PageCache, hash, codeHash } from './check-pool.mjs';
@@ -331,13 +331,13 @@ async function main() {
 		[HEAD_TEXT.find]: (id) => headTextOf.get(id) ?? [],
 		[COMMUNITY.find]: (id) => communityResults.get(id).failures,
 	};
-	// First 5,000 extracted characters of the home and index pages, for the home page check; <head> facts for check-found.
-	const extracts = new Map();
+	// Links in the first 5,000 extracted characters of the home and index pages; <head> facts for check-found.
+	const linksById = new Map();
 	const headsFound = new Map();
 	for (const [{ item }, result] of resultOf) {
 		if (item.task === 'page') {
 			failures.push(...own.get(item.id), ...result.failures.flatMap((f) => (typeof f === 'string' ? [f] : FINDERS[f.find](item.id))));
-			if (item.index) extracts.set(item.id, result.extract);
+			if (item.index) linksById.set(item.id, linkedUrls(result.extract));
 			headsFound.set(item.id, result.head);
 		} else if (item.task !== 'community') failures.push(...result.failures);
 	}
@@ -370,7 +370,7 @@ async function main() {
 	for (const home of pages.filter((p) => isHome(p.id))) {
 		const lang = localeOf(home.id);
 		const prefix = home.id === 'index' ? '' : home.id + '/';
-		const head = extracts.get(home.id) ?? '';
+		const head = linksById.get(home.id) ?? new Set();
 		const reach = [head];
 		// A game wiki's home page shows an official key visual of the game (root AGENTS.md, Visible page).
 		const homeHtml = read(fileOf(home.id));
@@ -384,13 +384,13 @@ async function main() {
 		}
 		for (const ix of INDEX_PAGES) {
 			const ixId = prefix + ix;
-			if (!extracts.has(ixId)) continue;
-			if (!head.includes(htmlPath(ixId))) fail(home.id, `link to the index page ${htmlPath(ixId)} is not within the first ${LIMIT} extracted characters of the home page`);
-			else reach.push(extracts.get(ixId));
+			if (!linksById.has(ixId)) continue;
+			if (!head.has(SITE + htmlPath(ixId))) fail(home.id, `link to the index page ${htmlPath(ixId)} is not within the first ${LIMIT} extracted characters of the home page`);
+			else reach.push(linksById.get(ixId));
 		}
 		for (const other of pages) {
 			if (other.id === home.id || localeOf(other.id) !== lang) continue;
-			if (!reach.some((h) => h.includes(htmlPath(other.id)))) fail(other.id, `no link within the first ${LIMIT} extracted characters of the home page or of an index page it links`);
+			if (!reach.some((links) => links.has(SITE + htmlPath(other.id)))) fail(other.id, `no link within the first ${LIMIT} extracted characters of the home page or of an index page it links`);
 		}
 	}
 
