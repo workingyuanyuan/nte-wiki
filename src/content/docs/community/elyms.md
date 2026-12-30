@@ -426,7 +426,7 @@ sources:
 | --- |
 | Take Elyms at 0+1 or go straight to 3+1. 1+1 adds something, but for its cost he would rather pull a new character at 0+0. |
 | The creator considers her support build largely complete at 3+1. He does not prioritize Awakenings 2, 5 and 6 for that role. |
-| Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+60% team CRIT DMG for 20s after an Ultimate that consumed 4 stacks of Optical Illusion, while she is on the team and alive), or 2, 3 and 6 for a sub-DPS. |
+| Which Awakenings to take: with one, Awakening 4; with two, 1 and 3; with three, 1, 3 and 4 for a support (+20% team CRIT DMG while she is on the team and alive, plus 40% for 20s after her Ultimate if 4 stacks of Optical Illusion were consumed before casting it), or 2, 3 and 6 for a sub-DPS. |
 | For players who care more about strength, he would skip a main DPS or a pure-damage sub-DPS rather than a support like her. For players with a fairly high but not very high budget, he puts the main DPS they like ahead of her 3+1. |
 
 | Item | Gain (老懂是我了_DongGaming) | Conditions |

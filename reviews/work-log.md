@@ -263,3 +263,7 @@ Who wrote and checked what, with which model, and how much was checked.
 ## 2026-12-27: attended source review
 
 GPT-6.3 Astra corrected the Nitsa activation and three enhanced inputs, the third bead prerequisite, Blackbird advice, attribution, cartridge comparison and sub-stat estimates. The conditional teammate input is shown before Q without assigning it to a specific character. Gemini 4 Neon and GPT-6.2 Sol reviewed eight guides against game records, chart and gameplay frames, subtitles and replies. Part 2 and 3 opening frames confirm 559,488 and 556,011. The Mental DMG test had 3 extra ATK.
+
+## 2026-12-30: review of the Exe and Elyms guides before merging
+
+Claude Opus 5.6 corrected the batch from its records, the client text and two reviews by GPT-6.2 Sol. No video was opened again. Conditions of the client were restored, among them Elyms's team CRIT DMG: 20% while she is on the team and alive, and 40% more for 20 s when four stacks were consumed before the Ultimate. The swap finish at 385 s and the Shinku finisher at 446 s were removed as unchecked.
