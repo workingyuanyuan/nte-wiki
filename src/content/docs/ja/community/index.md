@@ -1,6 +1,6 @@
 ---
 title: "コミュニティ攻略"
-description: "NTE（異環）のプレイヤー攻略：Bilibili の攻略動画 36 本による 25 キャラクターの編成と育成。"
+description: "NTE（異環）のプレイヤー攻略：Bilibili の攻略動画 38 本による 25 キャラクターの編成と育成。"
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,8 +8,8 @@ aliases:
   - "NTE guides"
   - "異環攻略"
   - "异环攻略"
-appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 36 本（2026-04-23〜2026-12-20 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26、2026-12-27 確認）"
-lastVerified: 2026-12-27
+appliesTo: "バージョン 1.0、バージョン 1.1、バージョン 1.2、バージョン 1.3、バージョン 1.4、バージョン 1.5、バージョン 1.6、中国サーバー、中国版クリエイター体験サーバー；Bilibili の動画 38 本（2026-04-23〜2026-12-20 投稿、2026-11-28、2026-12-01、2026-12-02、2026-12-08、2026-12-09、2026-12-14、2026-12-18、2026-12-21、2026-12-22、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29、2026-12-30 確認）"
+lastVerified: 2026-12-30
 caveat: "どの編成と育成も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。"
 sources:
   - title: "妮夏不用懂技能！无黑羽无伊洛伊，梦游都能过轨外12层！薄荷宝宝级轮椅教学【叮咣一顿按】异环篇（Bilibili、叮咣一顿炫、2026-12-20）"
@@ -40,6 +40,8 @@ sources:
     url: https://www.bilibili.com/video/BV1hTmXzNE4g/
   - title: "【异环1.6】妮夏详细攻略（Bilibili、打游戏的老二、2026-12-17）"
     url: https://www.bilibili.com/video/BV1NAmdzvEAc/
+  - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】（Bilibili、叮咣一顿炫、2026-11-27）"
+    url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐（Bilibili、思考喵星人、2026-11-26）"
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐（Bilibili、思考喵星人、2026-11-26）"
@@ -58,6 +60,8 @@ sources:
     url: https://www.bilibili.com/video/BV1WtymzvEEf/
   - title: "【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法（Bilibili、异环攻略组、2026-11-26）"
     url: https://www.bilibili.com/video/BV1jRyyzJEiP/
+  - title: "进来学硬核手法！曳尔沐真是异环必抽卡？值得加金？别被骗了！跟真红，明音绝配？妮夏将实装！值得花光资源吗？游戏最懂的好男人的详细抽卡养成攻略！（Bilibili、老懂是我了_DongGaming、2026-11-23）"
+    url: https://www.bilibili.com/video/BV1BKyQzKEPN/
   - title: "【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解（Bilibili、零号攻略组、2026-11-12）"
     url: https://www.bilibili.com/video/BV1hpWd6MEdW/
   - title: "【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解（Bilibili、叫我棉被、零号攻略组、2026-11-05）"
@@ -122,6 +126,7 @@ sources:
 | 卡特亚 | [【异环】妮夏综合测评：双马尾荡秋千飞行！武器对比+技能解读+空幕选择+觉醒提升！](https://www.bilibili.com/video/BV1GBmDzKEhc/) | 2026-12-17 | 中国サーバー | バージョン 1.6 | ニーシャ |
 | 梦轩dada | [【异环】妮夏攻略！首个心灵系大C值得抽吗？特效最华丽的角色？技能/弧盘/空幕/配队强度/养成/抽取建议！异环1.6](https://www.bilibili.com/video/BV1hTmXzNE4g/) | 2026-12-17 | 中国サーバー | バージョン 1.6 | ニーシャ |
 | 打游戏的老二 | [【异环1.6】妮夏详细攻略](https://www.bilibili.com/video/BV1NAmdzvEAc/) | 2026-12-17 | 中国サーバー | バージョン 1.6 | ニーシャ |
+| 叮咣一顿炫 | [异环EXE 不用懂技能照着按就行【叮咣一顿按】](https://www.bilibili.com/video/BV1AV1sz6EfL/) | 2026-11-27 | 中国サーバー | バージョン 1.5 | Exe |
 | 思考喵星人 | [【异环1.5】Exe黯星流首发！哈尼娅+黑羽+Exe+法帝娅 30s循环轴教学&养成配装推荐](https://www.bilibili.com/video/BV1wtymzvEpb/) | 2026-11-26 | 中国サーバー | バージョン 1.5 | Exe |
 | 思考喵星人 | [【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐](https://www.bilibili.com/video/BV17QyyzHE8F/) | 2026-11-26 | 中国サーバー | バージョン 1.5 | Exe |
 | 零号攻略组 | [【异环】卡厄斯复刻还值得抽吗？抽取建议+养成配队+轮切手法全攻略](https://www.bilibili.com/video/BV15AymzQEDP/) | 2026-11-26 | 中国サーバー | バージョン 1.5 | カオス |
@@ -131,6 +136,7 @@ sources:
 | 梦轩dada | [【异环】EXE攻略！召唤系全新玩法 技能/弧盘/空幕/配队/养成攻略+抽取建议！](https://www.bilibili.com/video/BV16Fy6z6EjZ/) | 2026-11-26 | 中国サーバー | バージョン 1.5 | Exe |
 | 打游戏的老二 | [【异环1.5】Exe详细攻略](https://www.bilibili.com/video/BV1WtymzvEEf/) | 2026-11-26 | 中国サーバー | バージョン 1.5 | Exe |
 | 异环攻略组 | [【异环】召唤物体系主C！EXE角色养成攻略！机制解析/技能空幕/武器觉醒/配队玩法/实战演示/都市玩法](https://www.bilibili.com/video/BV1jRyyzJEiP/) | 2026-11-26 | 中国サーバー | バージョン 1.5 | Exe |
+| 老懂是我了_DongGaming | [进来学硬核手法！曳尔沐真是异环必抽卡？值得加金？别被骗了！跟真红，明音绝配？妮夏将实装！值得花光资源吗？游戏最懂的好男人的详细抽卡养成攻略！](https://www.bilibili.com/video/BV1BKyQzKEPN/) | 2026-11-23 | 中国サーバー | バージョン 1.5 | イェルム |
 | 零号攻略组 | [【异环】曳尔沐盈蓄队怎么合轴？满信号打法，启动轴＋循环轴详解](https://www.bilibili.com/video/BV1hpWd6MEdW/) | 2026-11-12 | 中国サーバー | バージョン 1.5 | イェルム |
 | 叫我棉被、零号攻略组 | [【异环】曳尔沐全攻略！盈蓄&延滞双体系辅助 配队养成＋保姆级操作讲解](https://www.bilibili.com/video/BV1Czxo6AEBF/) | 2026-11-05 | 中国サーバー | バージョン 1.5 | イェルム |
 | 卡特亚 | [【异环】曳尔沐综合测评：大号鉴定师！武器对比+技能解读+空幕选择+觉醒提升！](https://www.bilibili.com/video/BV1Fkxo6wERc/) | 2026-11-05 | 中国版クリエイター体験サーバー | バージョン 1.5 | イェルム |

@@ -2,6 +2,27 @@
 
 Who wrote and checked what, with which model, and how much was checked.
 
+## 2026-12-30: unattended guide watch, two version 1.5 guides taken
+
+- 30 claims, written by Claude Opus 5.6: 老懂是我了_DongGaming on Elyms (`BV1BKyQzKEPN`, 27) and 叮咣一顿炫 on Exe after six Awakenings (`BV1MX1KzcEb1`, 3). Read from burned-in captions (OCR), automatic subtitles and frames; the three rotation charts at full size.
+- First check: Gemini Neon (high, through agy) on the 30 claims of the first draft, against the video, captions and all five languages: 17 right, 13 to fix. All 13 changed, one of them (the fallback order of the Shinku team) in other words than proposed. The writer then found a further chart and team (Akane Rin with three supports) and added it.
+- Second check, the same model on all 31 of the corrected draft: 27 right, 4 to fix. All fixed except one point of the Shinku rotation: that the end of Shinku's Ultimate is not in the video; it is on the chart at 549, outside the part the checker had, so the writer alone read it. The last wordings were read by the writer and the prose reader only.
+- One tip was dropped afterwards because it repeated another.
+- Seven candidates decided: 2 taken, 4 declined, 1 held (the English Nitsa page is full).
+- Tools: Codex could not start (read-only file system).
+- Prose ledger: 236 units read by Claude Sonnet (`claude -p`), 4 flagged (3 repeats of one tip, 1 remark about the chart); all four changed or dropped, none accepted.
+
+## 2026-12-29: unattended guide watch, four version 1.5 Exe guides taken
+
+- 33 claims, written by Claude Opus 5.6: 莫凡的退休生活 (`BV1FYymzwEwp`, 13, and `BV1LdyyzUE4k`, 11) and 叮咣一顿炫 (`BV1bf1yz6EX5`, 5, and `BV1AV1sz6EfL`, 4). Read from burned-in captions (OCR) and automatic subtitles; frames for the easy rotation, 莫凡's Arc percentages, his summon list and pull summary. `BV1bf1yz6EX5`, a talk, was read from its captions only. One claim rests on a reply.
+- First check: Gemini Neon (high, through agy) on all 33 against video, captions and replies: 27 right, 6 to fix. Five fixed; not taken: another name for Resonance 3, the site's own term.
+- Second check, the same model on the five: 3 right, 2 to fix. Fixed: Exe finishes the fourth hit off the field, in four languages; that last wording was read by the writer only. Not taken: "Mixing tier" for an Arc's Ascension, the section's fixed word.
+- Removed: one claim of `BV1z9y2zZE5g` (second 204, Resonance 3), whose reason 叮咣一顿炫 corrects in `BV1bf1yz6EX5`.
+- 47 candidates decided: 13 held (4 because the English Nitsa page is full, 8 game modes, 1 test of Lacrimosa's copied boss forms), 34 declined. Most declines rest on title and tags, or an automatic transcript, as each reason says. One waits, over the limit of four a run.
+- The team note's zh-cn was again filled separately: `pipeline/community_zh_cn.py` still skips `team` claims.
+- Tools: Codex could not start (read-only file system); Bilibili's view endpoint answered HTTP 412, so most descriptions were not read; the watch could not read the keyword search at first (name resolution). It could later, and listed three more candidates, not judged in this run.
+- Prose ledger: 156 units read by Claude Sonnet (`claude -p`), 1 flagged for naming no source (Korean, 叮咣一顿炫's verdict) and accepted, because the table header names and links him.
+
 ## 2026-12-27: unattended guide watch, four more version 1.6 Nitsa guides taken
 
 - 53 claims, written by Claude Opus 5.6: 思考喵星人 (`BV11JU7zAEbh`, 4), 睿智的笨猫猫 (`BV1QVUhzyEnx`, 11), 带侠虎 (`BV1JzmfzqEf6`, 8) and 莫凡的退休生活 (`BV1Wbmfz5Ems`, 30). Read from burned-in captions (OCR), frames, pinned comments and the creators' replies; one passage of 莫凡 without captions by speech recognition.
@@ -242,3 +263,7 @@ Who wrote and checked what, with which model, and how much was checked.
 ## 2026-12-27: attended source review
 
 GPT-6.3 Astra corrected the Nitsa activation and three enhanced inputs, the third bead prerequisite, Blackbird advice, attribution, cartridge comparison and sub-stat estimates. The conditional teammate input is shown before Q without assigning it to a specific character. Gemini 4 Neon and GPT-6.2 Sol reviewed eight guides against game records, chart and gameplay frames, subtitles and replies. Part 2 and 3 opening frames confirm 559,488 and 556,011. The Mental DMG test had 3 extra ATK.
+
+## 2026-12-30: review of the Exe and Elyms guides before merging
+
+Claude Opus 5.6 corrected the batch from its records, the client text and two reviews by GPT-6.2 Sol. No video was opened again. Conditions of the client were restored, among them Elyms's team CRIT DMG: 20% while she is on the team and alive, and 40% more for 20 s when four stacks were consumed before the Ultimate. The swap finish at 385 s and the Shinku finisher at 446 s were removed as unchecked.

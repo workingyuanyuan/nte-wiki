@@ -353,12 +353,44 @@
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
   },
   {
+   "id": "BV1ZtWC6jE74",
+   "published": "2026-11-14",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】妮夏确定1.6登场，魂属性。幽灵新娘终于来了",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
+   "id": "BV1uas367Ek5",
+   "published": "2026-11-14",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "以防你不知道，异环召唤体系已经上线了。",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
    "id": "BV1RjsE66Es2",
    "published": "2026-11-15",
    "decided": "2026-12-14 05:48",
    "creator": "",
    "title": "",
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1aNsH61Eeg",
+   "published": "2026-11-15",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】新角色定位预测，组队解析，心灵伤害空幕选择。",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
+   "id": "BV1apsE6qEJQ",
+   "published": "2026-11-15",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】绘莉1.6压轴登场，咒属性。全民偶像玩偶师",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
   },
   {
    "id": "BV1dHsp6XEhj",
@@ -396,6 +428,14 @@
    "held": true
   },
   {
+   "id": "BV1ywsF6uER8",
+   "published": "2026-11-16",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】炸鱼活动，玩法详解！快速刷方斯，清空活力攻略",
+   "reason": "Rules of a time-limited event; the section carries no time-limited content"
+  },
+  {
    "id": "BV15ysg6nEW4",
    "published": "2026-11-17",
    "decided": "2026-12-01 19:26",
@@ -418,6 +458,22 @@
    "creator": "",
    "title": "",
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1RusU6oEk7",
+   "published": "2026-11-18",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "1000环石，异环确认发放TGA提名朋友费，18日15点到账！",
+   "reason": "News about an award, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1srsC6hEYA",
+   "published": "2026-11-18",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "国产二游最大黑马，异环成功杀入TGA决赛圈！",
+   "reason": "News about an award, not a guide (judged by title and tags)"
   },
   {
    "id": "BV1hKsQ64EFa",
@@ -510,12 +566,29 @@
    "held": true
   },
   {
+   "id": "BV1V2ymzpE83",
+   "published": "2026-11-26",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "安魂曲加强？新增四种BOSS形态，捕获方式，伤害对比测试",
+   "reason": "Test of the four boss forms Lacrimosa can copy since version 1.5: a test result is a game fact, a lead for her page; as the only 1.5 source it would also replace her whole version 1.0 guide page",
+   "held": true
+  },
+  {
    "id": "BV1VMymzEEVr",
    "published": "2026-11-26",
    "decided": "2026-12-18 06:48",
    "creator": "",
    "title": "",
    "reason": "Not a guide: the creator's opinions and suggestions on the game"
+  },
+  {
+   "id": "BV1YmymzQEW6",
+   "published": "2026-11-26",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "海特洛最豪之人，异环黑客玩法实机演示",
+   "reason": "Showcase or reaction, no advice (judged by title and tags)"
   },
   {
    "id": "BV1chymzYEFg",
@@ -561,12 +634,30 @@
    "held": true
   },
   {
+   "id": "BV1vKySztEG7",
+   "published": "2026-11-26",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "新活动卡关？教你一回合速通曳尔沐关卡，异环换牌焚决",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
+  },
+  {
    "id": "BV1xryUzyEvV",
    "published": "2026-11-26",
    "decided": "2026-12-14 05:48",
    "creator": "",
    "title": "",
    "reason": "Game-mode guide (a score or clear of one mode, not a character); the section has no page for game modes and no decision on them",
+   "held": true
+  },
+  {
+   "id": "BV1iH1pzxEZd",
+   "published": "2026-11-27",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】安魂曲关速通攻略，异环铺满全城玩法详解",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
    "held": true
   },
   {
@@ -579,12 +670,39 @@
    "held": true
   },
   {
+   "id": "BV1tN1PzsEQ3",
+   "published": "2026-11-28",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】明音关卡速通攻略，铺满全城第五关",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
+  },
+  {
+   "id": "BV1CS13zqEHd",
+   "published": "2026-11-29",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】EXE关卡速通攻略详解，铺满全城第六关",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
+  },
+  {
    "id": "BV1ZE13zZEA5",
    "published": "2026-11-29",
    "decided": "2026-12-09 07:00",
    "creator": "卡特亚",
    "title": "",
    "reason": "Not a guide: a showcase of an event minigame (坦克大战)"
+  },
+  {
+   "id": "BV1Tu1SzJEk1",
+   "published": "2026-11-30",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】高难01关卡速通攻略详解，铺满全城第七关",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
   },
   {
    "id": "BV1pp1QzEEVK",
@@ -629,6 +747,22 @@
    "held": true
   },
   {
+   "id": "BV1VpkCzvE3U",
+   "published": "2026-12-03",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】Exeの苦夏",
+   "reason": "Joke, fan film or music, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1j3krzNEGV",
+   "published": "2026-12-03",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "异环1.6前瞻官宣，妮夏、绘莉登场。新剧情、NPC曝光",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
    "id": "BV12pkxzrEgH",
    "published": "2026-12-04",
    "decided": "2026-12-08 10:40",
@@ -646,6 +780,14 @@
    "held": true
   },
   {
+   "id": "BV1MxC3zTETc",
+   "published": "2026-12-06",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "异环战力排行",
+   "reason": "Joke, fan film or music, not a guide (judged by title and tags)"
+  },
+  {
    "id": "BV1N9kQzjEwQ",
    "published": "2026-12-07",
    "decided": "2026-12-09 07:00",
@@ -654,12 +796,28 @@
    "reason": "Not a guide: news and predictions for versions 1.6 and 2.0 (new characters, reruns, banners)"
   },
   {
+   "id": "BV1P8kUzKEg6",
+   "published": "2026-12-07",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "妮夏实机演示，特效炸裂。海特洛蜘蛛侠来了",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
    "id": "BV1PSkmzYENu",
    "published": "2026-12-07",
    "decided": "2026-12-14 05:48",
    "creator": "",
    "title": "",
    "reason": "Not a guide: about the popularity of a character not yet released (妮夏)"
+  },
+  {
+   "id": "BV1ErCFz4E73",
+   "published": "2026-12-08",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】自动组队、排轴，智能养成工具，异环战力云2.0优化详解。",
+   "reason": "Presents a player-made calculator, not a guide (judged by title and tags)"
   },
   {
    "id": "BV1Y9CFzEEa4",
@@ -676,6 +834,14 @@
    "creator": "",
    "title": "",
    "reason": "Not a guide: a prediction about a character not yet released (version 1.6)"
+  },
+  {
+   "id": "BV1vuCFzEEEL",
+   "published": "2026-12-08",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】高级场惊现3钻石+鱼+车极品大仓",
+   "reason": "Showcase or reaction, no advice (judged by title and tags)"
   },
   {
    "id": "BV11zCBzGEcN",
@@ -718,6 +884,14 @@
    "reason": "Not a guide: a reaction to the version 1.6 preview broadcast"
   },
   {
+   "id": "BV1PfCqz6EM9",
+   "published": "2026-12-09",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】绘莉技能机制详解，堆料最猛的辅助，1.6新角色实机演示",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
    "id": "BV1aWCBzpE3e",
    "published": "2026-12-09",
    "decided": "2026-12-18 06:48",
@@ -742,12 +916,28 @@
    "reason": "Not a guide: a preview of the version 1.6 livestream and of 2.0 (news)"
   },
   {
+   "id": "BV1wCCBz6EZH",
+   "published": "2026-12-09",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】妮夏技能机制详解，1.6新角色战斗实机演示，双马尾蜘蛛侠登场",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
    "id": "BV17LC7zMEuN",
    "published": "2026-12-10",
    "decided": "2026-12-14 05:48",
    "creator": "",
    "title": "",
    "reason": "Not a guide: an analysis of the version 2.0 setting and trailer (news)"
+  },
+  {
+   "id": "BV1RjCLzfE3F",
+   "published": "2026-12-10",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】2.0新角色PV演示，4K高清角色鉴赏，选出你的最爱",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
   },
   {
    "id": "BV1XcCjzZEf7",
@@ -807,6 +997,14 @@
    "reason": "Not a guide: graphics settings (DLSS) for several games, no advice on how to play"
   },
   {
+   "id": "BV1jhCWzHEP1",
+   "published": "2026-12-11",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】绘莉爆料及空幕选择",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
    "id": "BV1VCywzoESM",
    "published": "2026-12-12",
    "decided": "2026-12-14 05:48",
@@ -838,6 +1036,14 @@
    "creator": "",
    "title": "",
    "reason": "Not a guide: a pitch for an upcoming version to new players, no character advice"
+  },
+  {
+   "id": "BV1c3UTzfEir",
+   "published": "2026-12-15",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】千年以前的声音",
+   "reason": "Joke, fan film or music, not a guide (judged by title and tags)"
   },
   {
    "id": "BV16kmSzCEX6",
@@ -872,6 +1078,15 @@
    "reason": "Pull advice made before Nitsa's release that rests on the expected 2.0 schedule and unreleased characters"
   },
   {
+   "id": "BV147mRzKEnt",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】快速跑图，减消耗。妮夏高速蜘蛛侠，手法教学",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
    "id": "BV17dm9zHE8M",
    "published": "2026-12-17",
    "decided": "2026-12-21 06:07",
@@ -890,6 +1105,31 @@
    "held": true
   },
   {
+   "id": "BV1BXm9zpE5s",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】提前体验2.0新区，新玩法爆料、镇魂街、女浴室、半港区详解",
+   "reason": "Preview of the version 2.0 area, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1ErmfzKEmb",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "喵夏夏夏夏夏",
+   "title": "650W爆发伤害！妮夏手法教学合轴配队空幕选择，简单易懂包教包会，异环最新角色妮夏怎么玩！",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
+   "id": "BV1JhmRz4Et4",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "妮夏封神，异环最强跑图技能诞生",
+   "reason": "Showcase or reaction, no advice (judged by title and tags)"
+  },
+  {
    "id": "BV1RFmRzmE6v",
    "published": "2026-12-17",
    "decided": "2026-12-21 06:07",
@@ -899,12 +1139,45 @@
    "held": true
   },
   {
+   "id": "BV1Z9m9zQEu7",
+   "published": "2026-12-17",
+   "decided": "2026-12-30 06:20",
+   "creator": "莫凡的退休生活",
+   "title": "妮夏数值测评|1觉/3觉/6觉，主流队伍实战对比测试。明音/EXE/黑羽",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
    "id": "BV1ZEmdzWEb9",
    "published": "2026-12-17",
    "decided": "2026-12-21 06:06",
    "creator": "",
    "title": "",
    "reason": "Version 1.6 ranking of every character (a tier list); the community section carries no tier lists"
+  },
+  {
+   "id": "BV1b3mRzgEzL",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】提前体验2.0新区，荒板塔、治安总局、渔人市场，半港区详解",
+   "reason": "Preview of the version 2.0 area, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1e1mozREkL",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】提前体验2.0新区，新缆车、穿山铁路、新房屋、花海、半港区详解",
+   "reason": "Preview of the version 2.0 area, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1jrmoztExe",
+   "published": "2026-12-17",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】提前体验2.0新区，工业园、深湾港、体育场、半港区详解",
+   "reason": "Preview of the version 2.0 area, not a guide (judged by title and tags)"
   },
   {
    "id": "BV1nsmXzXEV8",
@@ -950,6 +1223,15 @@
    "held": true
   },
   {
+   "id": "BV13vUazJEVq",
+   "published": "2026-12-18",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "妮夏|老板娘，妮夏|哈妮娅，手法详解，0觉可抄。异环1.6攻略",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
    "id": "BV16LU8zsEkS",
    "published": "2026-12-18",
    "decided": "2026-12-21 06:07",
@@ -983,6 +1265,14 @@
    "reason": "Not about this game: a build guide for Elden Ring Nightreign"
   },
   {
+   "id": "BV1yDUazMEEp",
+   "published": "2026-12-18",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "又要发环石了？异环入围2026游戏大赏8大奖项。投票通道开启",
+   "reason": "News about an award, not a guide (judged by title and tags)"
+  },
+  {
    "id": "BV1zRU8zoE9P",
    "published": "2026-12-18",
    "decided": "2026-12-21 06:07",
@@ -1009,6 +1299,15 @@
    "reason": "Not a guide: outfits and looks of 妮夏"
   },
   {
+   "id": "BV1rhU7zRE4o",
+   "published": "2026-12-19",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】妮夏魂套心灵伤害竟是陷阱？实战差距居然这么大！",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
    "id": "BV1soUVzHEbQ",
    "published": "2026-12-19",
    "decided": "2026-12-21 06:07",
@@ -1033,6 +1332,22 @@
    "title": "【异环】速拿进化称号！异象竞逐轮椅DOT流 挑战赛无脑通关攻略 轻松拿称号",
    "reason": "Game-mode guide (a clear of one mode, 异象竞逐, not a character); the section has no page for game modes and no decision on them",
    "held": true
+  },
+  {
+   "id": "BV1pkUxznET3",
+   "published": "2026-12-20",
+   "decided": "2026-12-30 06:20",
+   "creator": "海特洛猫丸",
+   "title": "e8= Q#究竟何意？异环14把up专武含义解密！",
+   "reason": "Not a guide: the lore and references behind the signature Arcs, no advice for playing"
+  },
+  {
+   "id": "BV1X1Ufz4END",
+   "published": "2026-12-21",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】是谁给圣诞老人许的愿让穷人消失",
+   "reason": "Joke, fan film or music, not a guide (judged by title and tags)"
   },
   {
    "id": "BV1qvUfzPEtn",
@@ -1067,6 +1382,22 @@
    "reason": "A ranking of the Esper Cycle reactions from best to worst (a tier list, not a character); the community section carries no tier lists"
   },
   {
+   "id": "BV1gVU6ziE1e",
+   "published": "2026-12-22",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "盘点玩异环必发的朋友圈神级文案",
+   "reason": "Joke, fan film or music, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1jZUzz2E8Q",
+   "published": "2026-12-22",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "异环移动端，妮夏快速跑图，优化设置+手法详解，一键六连飞",
+   "reason": "Mostly a controller advertisement and a graphics showcase; its flight technique is that of BV147mRzKEnt (held)"
+  },
+  {
    "id": "BV1YeUCzUEPi",
    "published": "2026-12-23",
    "decided": "2026-12-25 07:27",
@@ -1075,12 +1406,46 @@
    "reason": "Not a guide: the lore and references behind the signature Arcs, no advice for playing"
   },
   {
+   "id": "BV1ZdUDz2ET5",
+   "published": "2026-12-23",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】智能配三队，极速版一条龙毕业养成、自动排轴、规划。组队DPS计算器",
+   "reason": "Presents a player-made calculator, not a guide (judged by title and tags)"
+  },
+  {
+   "id": "BV1CeStz4EVC",
+   "published": "2026-12-24",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】海特洛剑人TV（野狗先生）",
+   "reason": "Joke, fan film or music, not a guide (judged by title and tags)"
+  },
+  {
    "id": "BV1qnSszzEP8",
    "published": "2026-12-24",
    "decided": "2026-12-26 05:48",
    "creator": "",
    "title": "",
    "reason": "Not a guide: opening the version 1.6 blind boxes; no advice for a team, build or rotation"
+  },
+  {
+   "id": "BV1tNSbzKEKt",
+   "published": "2026-12-24",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】一拳超人vs不死之身99%高胜率摆法，异象竞逐攻略，速拿环石",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
+  },
+  {
+   "id": "BV127SYzCEHa",
+   "published": "2026-12-25",
+   "decided": "2026-12-29 09:10",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】0限金轨外3路满星！异环真的膨胀了吗？",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
   },
   {
    "id": "BV18USYzpEVu",
@@ -1099,6 +1464,71 @@
    "title": "【异环】三路深渊更新后更简单了还多100环石，配队分路攻略",
    "reason": "Roster-wide team recommendations for one mode (three-line 轨外之境, version 1.6); build_community.py renders only single-character guides",
    "held": true
+  },
+  {
+   "id": "BV1jUSTz4Eod",
+   "published": "2026-12-25",
+   "decided": "2026-12-30 06:20",
+   "creator": "逍遥の幻梦",
+   "title": "数据可视化 10款热门二游武器池大对账 谁是良心谁是区",
+   "reason": "Not a guide: compares the weapon-banner odds of ten games; no advice for a character, team or build (judged by title and description)"
+  },
+  {
+   "id": "BV1pEShzNE5r",
+   "published": "2026-12-25",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】三层轨外速通攻略，配队指南。萌新轻松满星",
+   "reason": "Game-mode guide; the section has no page for game modes and no decision to add one",
+   "held": true
+  },
+  {
+   "id": "BV1K4SjzYEeF",
+   "published": "2026-12-26",
+   "decided": "2026-12-29 09:10",
+   "creator": "叮咣一顿炫",
+   "title": "霓默咒C，残虹优先级下降？2.0双暗属性角色？我似乎看穿异环2.0布局了",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
+   "id": "BV1nQSVzUEWk",
+   "published": "2026-12-26",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】2.0角色确定，霓默官宣。咒属性双刀确定。组队预测",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
+   "id": "BV1Gd2Ez6ENu",
+   "published": "2026-12-27",
+   "decided": "2026-12-29 09:10",
+   "creator": "叮咣一顿炫",
+   "title": "异环三路轨外恐怖如斯！6+5限定角色极限过关！再次申请降低水温",
+   "reason": "Showcase of a clear with 6+5 characters, no advice (judged by transcript)"
+  },
+  {
+   "id": "BV1Ua2LzbEQB",
+   "published": "2026-12-27",
+   "decided": "2026-12-29 09:10",
+   "creator": "莫凡的退休生活",
+   "title": "【异环】2.0下半，夭夭官宣。相属性格斗师。组队定位猜想",
+   "reason": "Prediction, preview or pre-release demo of a character, not a guide (judged by title, tags or transcript)"
+  },
+  {
+   "id": "BV1Pa1ZziEp2",
+   "published": "2026-12-28",
+   "decided": "2026-12-30 06:20",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】海特洛剑人tv之规则破坏者",
+   "reason": "Joke, fan film or music, not a guide (judged by title, description and tags)"
+  },
+  {
+   "id": "BV1QZ1ZzUEMa",
+   "published": "2026-12-28",
+   "decided": "2026-12-30 06:20",
+   "creator": "莫凡的退休生活",
+   "title": "这个你真的不知道，异环早期官网，隐藏彩蛋解析！",
+   "reason": "Not a guide: hidden details of the game's first official website; no advice for playing"
   }
  ]
 }

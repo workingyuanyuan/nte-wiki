@@ -4,10 +4,16 @@ description: "Bilibili creators' advice on Exe: pulls, Awakening gains, team rot
 aliases:
   - "Exe攻略"
   - "Exe 공략"
-appliesTo: "Version 1.5, CN server, CN creator test server; 9 Bilibili videos (published 2026-11-26, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 1.5, CN server, CN creator test server; 14 Bilibili videos (2026-11-26 to 2026-11-29, read 2026-11-28, 2026-12-01, 2026-12-08, 2026-12-09, 2026-12-14, 2026-12-18, 2026-12-22, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every gain is the creator's own estimate under the conditions in its row, for the game version the creator played."
 sources:
+  - title: "抽到六觉之后，我对EXE的机制设计有了哪些新的理解？【异环】 (Bilibili, 叮咣一顿炫, 2026-11-29)"
+    url: https://www.bilibili.com/video/BV1bf1yz6EX5/
+  - title: "六觉EXE能解绑黑羽了！解绑前后究竟怎么配队更强？【异环】 (Bilibili, 叮咣一顿炫, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1MX1KzcEb1/
+  - title: "异环EXE 不用懂技能照着按就行【叮咣一顿按】 (Bilibili, 叮咣一顿炫, 2026-11-27)"
+    url: https://www.bilibili.com/video/BV1AV1sz6EfL/
   - title: "《异环》EXE培养一图流！召唤物体系核心主C！配队&弧盘&空幕&命座&养成全解析！ (Bilibili, 大宅鱼儿, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1Y4y2zjEeH/
   - title: "【异环】Exe全攻略！分身攻击+残血处决！黯星双C配队养成＋实战流程与进阶合轴教学 (Bilibili, 叫我棉被, 零号攻略组, 2026-11-26)"
@@ -26,6 +32,10 @@ sources:
     url: https://www.bilibili.com/video/BV1wtymzvEpb/
   - title: "【异环1.5】Exe实战/养成攻略：哈尼娅+早雾+黑羽+Exe 30s轮椅轴教学&配装推荐 (Bilibili, 思考喵星人, 2026-11-26)"
     url: https://www.bilibili.com/video/BV17QyyzHE8F/
+  - title: "【异环】最强暗队主C，EXE到底值不值得抽？抽卡推荐！觉醒/弧盘/召唤定位解析 (Bilibili, 莫凡的退休生活, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1LdyyzUE4k/
+  - title: "【异环】无限影分身，EXE角色详解，玩法养成推荐。弧盘/配队/空幕/手法/觉醒 (Bilibili, 莫凡的退休生活, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1FYymzwEwp/
   - title: "LearnLite Express, PC keybind settings screen, YouTube, in English (2026-05-01)"
     url: https://www.youtube.com/watch?v=uyZ9fOZuRXg
   - title: "Sadeqe Mac, PC keybind settings screen, YouTube, in English (2026-04-29)"
@@ -53,6 +63,26 @@ sources:
 - Red Warning Rings call for E at any moment, or for left click when the two rings overlap ([Controls](/systems/controls/)).
 
 ## Teams and rotations
+
+### Exe, Blackbird, Sakiri, Haniel (叮咣一顿炫)
+
+#### Rotation
+
+|  | Character | Keys (PC) | When and how ([叮咣一顿炫](https://www.bilibili.com/video/BV1AV1sz6EfL/)) |
+| --- | --- | --- | --- |
+| 1 | Haniel | Q → E |  |
+| 2 | Sakiri | Q → E |  |
+| 3 | Blackbird | E | an instant Esper Cycle; swap at once |
+| 4 | Exe | E | entering sets off Nova; slip in one Skill and swap back (it can be left out) |
+| 5 | Blackbird | Q → left click ×3 → E (Enhanced Skill) | the Enhanced Skill as soon as it lights up |
+| 6 | Exe | Q → (left click → E) | keep tapping Basic Attack and use the Skill whenever it is ready, until the Cycle gauge is full |
+| 7 | Blackbird | Q | second-stage Ultimate |
+| Note |  |  | then start over from the supports with the same order; if a support's Ultimate is not ready, use only the Skill and move on |
+
+|  | 叮咣一顿炫 |
+| --- | --- |
+| Reason | Below six Awakenings, Exe cannot do without Blackbird; the other two slots are open, and the creator clears without Iroi's energy support. |
+| Tip | No need for four hits and a heavy attack: just keep tapping Basic Attack. |
 
 ### Nova team (叫我棉被, 零号攻略组)
 
@@ -285,6 +315,30 @@ sources:
 |  | 卡特亚 |
 | --- | --- |
 | Reason | Exe's share of Esper Cycles is not high and he still works at a lower rating, so another way is a team of the "upper three" Esper Cycles (上三环), here Akane Rin, Elyms and Iroi: they buff and burst, then Exe comes out alone for a round. |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1bf1yz6EX5/)) |
+| --- |
+| After pulling and playing him at six Awakenings, his verdict stands: he recommends only not pulling or 6+1 (six Awakenings and the signature Arc). For a player who really lacks a team, has 80 Arc banner keys, plays well and owns a Blackbird not tied to another team, pulling is acceptable, not recommended. |
+| He calls 3+1 the most disadvantaged tier, far behind other strong main DPS characters at 3+1. |
+| At 0+1 Exe's floor is on the low side but his ceiling is high for players with good swap combos, though not necessarily the highest. |
+
+| Item | Gain (叮咣一顿炫) | Conditions |
+| --- | --- | --- |
+| Resonance 3: save A Future We Never Imagined | little, in his view | he corrects his earlier video: the 25% is Charge Efficiency for the Ultimate, not rating gain; with his easy rotation the Ultimate already comes back fairly well at 0+1, and a locked SSS is only slightly better than SS |
+| Resonance 6: load The Unprovable Treasure | reaches Ω within seconds without any Esper Cycle to start him, and stays there | so Blackbird is no longer required, but the creator would still bring her for her strength and her Nova enhancement; the first burst does not reach Ω, only the Basic Attacks after it do |
+
+## Pulls and Awakenings
+
+| Advice ([叮咣一顿炫](https://www.bilibili.com/video/BV1MX1KzcEb1/)) |
+| --- |
+| Even when six Awakenings let Exe start by himself, he still calls Blackbird the best teammate: when her enhanced Nova ends it deals damage again from what the target took, which suits Exe, who plays for long fights. |
+| He sees little point in freeing Blackbird for another team: if Sakiri would fill the last slot of Exe's team, he would rather replace her with Blackbird. |
+
+| Item | Gain (叮咣一顿炫) | Conditions |
+| --- | --- | --- |
+| Resonance 6: load The Unprovable Treasure | Ω about 8 seconds after his first Skill, by the stage timer | one test against a Lv. 72 boss, with the Ultimate ready and no switch to a teammate: S after the first Skill, SS with the Ultimate, SSS while attacking, Ω with the second Skill; the timer stops during the Ultimate's animation |
 
 ## Pulls and Awakenings
 
@@ -541,7 +595,6 @@ sources:
 
 | Item | Gain (叮咣一顿炫) | Conditions |
 | --- | --- | --- |
-| Resonance 3: save A Future We Never Imagined | very weak in his view: no damage numbers, and the gain for the whole team is tiny | his reason: the team's Nova already lifts Exe's rating to SS and his own Basic Attacks reach SSS fairly quickly, so the 25% Charge Efficiency adds little |
 | Resonance 6: load The Unprovable Treasure | "certainly enough" in his view | for a player who weighs both attachment and strength, he is 70–80% confident in a 6+1 Exe (six Awakenings and the signature Arc), and only that confident |
 
 ## Pulls and Awakenings
@@ -610,3 +663,60 @@ sources:
 | Tip | Summary card, slot 2 Sakiri (support): Good Boy's Grand Adventure at Ascension 1, Lv. 80; Speedy Hedgehog; main stats CRIT Rate, Incantation DMG bonus, ATK Bonus. |
 | Tip | Summary card, slot 3 Blackbird (damage, core): Crime and Punishment at Ascension 1, Lv. 80; Devil's Blood: Curse; main stats CRIT DMG, Psyche DMG bonus, CRIT Rate. |
 | Tip | Summary card, slot 4 Exe (damage): Dotted Horizon at Ascension 1 (570 ATK, 48% CRIT DMG); the Chaos set Diabolos (2-piece Chaos DMG, 4-piece ignores Chaos RES); main stats Chaos DMG bonus, CRIT DMG, CRIT Rate (for a quick finished build, also an option in the early game). |
+
+## Pulls and Awakenings
+
+| Advice ([莫凡的退休生活](https://www.bilibili.com/video/BV1LdyyzUE4k/)) |
+| --- |
+| Well worth pulling if you lack a main DPS and have fitting supports; he can be skipped if you do not lack one, or if your Blackbird is already taken by Akane Rin or Zankou. |
+| He recommends Exe as a main DPS. |
+| He suits players without Akane Rin or Lacrimosa, and those who have Lacrimosa but find her damage lacking. |
+| Strongly recommended for new players and anyone short of a second team, starting at 0+1 or 1+1 (Awakenings + signature Arc). |
+| For strength-focused players 3+1 is the best value: besides the numbers, Resonance 3 adds Charge Efficiency and keeps the rating from dropping for the rest of the battle, so the rotation runs more smoothly. |
+| Six Awakenings are the ceiling, but the creator does not recommend going all the way without thought: the added gain is limited and the value is below 3+1. |
+| The one pitfall he names: without a support such as Blackbird or Linko who raises the rating at the start, Exe has to build it to S or SS himself before his Ultimate, so he starts more slowly. |
+
+## Arcs and cartridges
+
+|  | [莫凡的退休生活](https://www.bilibili.com/video/BV1LdyyzUE4k/) |
+| --- | --- |
+| Tip | If you already have Ready-Ready at a high Ascension, it can stand in for the signature Arc, but keep CRIT Rate from overflowing. |
+| Reason | Why it takes a high Ascension: in the creator's test the clones do not gain the Basic Attack bonus of Ready-Ready; at Ascension 5 he puts it at about 98% of an Ascension 1 signature Arc. |
+
+## Playing tips
+
+|  | [莫凡的退休生活](https://www.bilibili.com/video/BV1LdyyzUE4k/) |
+| --- | --- |
+| Tip | Teammates are fairly free: Psyche Blackbird and Haniel, Incantation Sakiri, or all-round supports such as Elyms and Iroi. To fill his DMG bonus, the team needs at least one more source of summons. |
+| Tip | Before Resonance 3, avoid getting hit, since that lowers the rating: keep at range where you can, or answer attacks with dodge counters. |
+
+## Pulls and Awakenings
+
+| Item | Gain ([莫凡的退休生活](https://www.bilibili.com/video/BV1FYymzwEwp/)) | Conditions |
+| --- | --- | --- |
+| Resonance 3: save A Future We Never Imagined | very important in his view | 25% more Charge Efficiency matters because Exe starts from his Ultimate; above all, the rating no longer drops in battle, even when he is hit |
+| Resonance 6: load The Unprovable Treasure | more important still in his view | unlocks the Ω rating above SSS; while at Ω, Frames build up faster and Awakening 2 grants 50% ATK, up from the 30% at SSS; during the Ultimate the held Basic Attack executes bosses below 5% HP |
+
+## Arcs and cartridges
+
+| Item | Gain ([莫凡的退休生活](https://www.bilibili.com/video/BV1FYymzwEwp/)) | Conditions |
+| --- | --- | --- |
+| Ready-Ready | Ascension 1: 82%; Ascension 5: 98% | relative to Ascension 1 Dotted Horizon |
+| Fluff of Fortitude | Ascension 1: 77%; Ascension 5: 87% | the battle pass Arc, on the same scale as Ready-Ready |
+
+|  | 莫凡的退休生活 |
+| --- | --- |
+| Reason | Linko's Voice of the Voyager has high bonuses, but many of them do nothing for Exe, so leave it to her. |
+| Tip | Cartridge set Diabolos. Each Type III drive gives Exe 8% CRIT Rate, which offsets the CRIT Rate his signature Arc lacks; for sub-stats take CRIT Rate and CRIT DMG, ideally with one or two DMG bonus stats. |
+| Tip | Cartridge main stat: with CRIT Rate already around 60–70%, Chaos DMG or CRIT DMG; below 50%, secure CRIT Rate first, which makes the damage steadier. |
+
+## Playing tips
+
+|  | [莫凡的退休生活](https://www.bilibili.com/video/BV1FYymzwEwp/) |
+| --- | --- |
+| Reason | Blackbird is Exe's best teammate: her Skill's instant Esper Cycle lets him set off Nova as he comes in and go straight to SS, ready for his Ultimate. |
+| Tip | Without Blackbird, take Linko: her Skill and her Ultimate both make Exe attack from off the field, which builds his rating and Frames before he comes in. |
+| Tip | The fourth and fifth Basic Attack hits recover slowly and the fifth gives no Frames, so stop at four and dodge. |
+| Tip | Reach SS, use the Ultimate first and the Skill right after it, then Basic Attacks and dodge counters, with the Skill again each time it is ready: three to four Skills fit in one Ultimate. |
+| Tip | Before Resonance 3 it is best to have Iroi in the team for energy, or the rotation does not run smoothly. |
+| Tip | With few Awakenings, meet attacks with dodge counters, which keep the rating up and also bring out clones; with many Awakenings, above all six, he can simply stand and attack. |
