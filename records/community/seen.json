@@ -1222,6 +1222,15 @@
    "reason": "Not a guide: a pull session for 妮夏"
   },
   {
+   "id": "BV1rmm9zdEVQ",
+   "published": "2026-12-17",
+   "decided": "2027-01-02 06:43",
+   "creator": "露塔大魔王",
+   "title": "《异环》妮夏抽取养成建议！到底抽不抽妮夏？抽多少合适？专武要不要抽？空幕组队推荐！",
+   "reason": "The English Nitsa page is full: its answer ends at character 4,998 of the 5,000 allowed, so another Nitsa guide waits on a shorter contents list or a change to the page script",
+   "held": true
+  },
+  {
    "id": "BV1t5mRzMEnY",
    "published": "2026-12-17",
    "decided": "2026-12-21 06:06",
@@ -1602,6 +1611,30 @@
    "creator": "睿智的笨猫猫",
    "title": "【异环】海特洛剑人tv之故意接不住店员递来的奶茶",
    "reason": "Not a guide: a 26-second comedy animation; no advice for playing (judged by frames and pinned pictures)"
+  },
+  {
+   "id": "BV1Kc2SzUEdA",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 06:43",
+   "creator": "松原栗生Official",
+   "title": "【异环】紧急避险！绘莉小姐已坠机，等加强",
+   "reason": "Pre-release test of Ellie (绘莉) on the second test build, whose values were still changing; not a guide to the released character (judged by transcript, frames and replies)"
+  },
+  {
+   "id": "BV1qo2szPEwz",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 06:43",
+   "creator": "睿智的笨猫猫",
+   "title": "【异环】牢零在塔吉多身体里建房子",
+   "reason": "Not a guide: a 72-second comedy animation; no advice for playing (judged by frames)"
+  },
+  {
+   "id": "BV1xp2DzpEZ2",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 06:43",
+   "creator": "莫凡的退休生活",
+   "title": "【异环年终盘点】1.0大版本零氪玩家一共能拿多少抽？",
+   "reason": "Not a guide: a year-end count of the free pull currency given out from version 1.0 to 1.6; no advice for a character, team or build (judged by captions)"
   }
  ]
 }
